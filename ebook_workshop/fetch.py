@@ -347,7 +347,14 @@ def pg_text(fetcher: Fetcher, num: str | int) -> tuple[str, str]:
         enc = (m.group(1) if m else "latin-1").lower()
         if enc in ("iso-8859-1", "iso-latin-1", "latin-1", "latin1"):
             enc = "cp1252"  # a superset in practice: PG "Latin-1" files sometimes use cp1252 quotes
-        return url, data.decode(enc)
+        try:
+            return url, data.decode(enc)
+        except (UnicodeDecodeError, LookupError):
+            # the header is wrong (an "ASCII" file with a pound sign): cp1252, then latin-1
+            try:
+                return url, data.decode("cp1252")
+            except UnicodeDecodeError:
+                return url, data.decode("latin-1")
 
 
 def wikisource_api(params: dict[str, str]) -> str:

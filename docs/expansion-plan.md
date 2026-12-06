@@ -223,6 +223,18 @@ An **adjudication** records, for a substantive difference, which reading stands 
 An agent may draft it with a scan URL; a person accepts it in review. Confirmed transcription
 errors in a source should be reported upstream (PG errata, Wikisource edit).
 
+**Accepted by rule** (owner decision, December 2026). `ebook adjudicate draft` sorts drafts into
+five categories. Two are accepted when drafted. The provenance file records them as
+`accepted_by: "rule"` with the rule name and the date, never under a person's name:
+
+| Category | Meaning | Rule name | Who decides |
+|---|---|---|---|
+| `supported` | Another independent witness reads the copy-text's line exactly, so the difference is this witness's own reading | `independent-witness-agrees` | rule |
+| `spelling` | The same word spelled differently: equal once vowels, doubled letters, a final *e* and *s*/*z* are set aside, where one vowel group contains or reorders the other (*som*/*some*, *chaunt*/*chant*, *Langour*/*Languor*). A different consonant or vowel is a different form (*shall*/*shalt*, *hath*/*has*, *sing*/*sang*, *the*/*thy*), and so is a pair of short grammatical words (*on*/*one*) | `same-word-spelling` | rule |
+| `variant` | Any other difference in wording | | owner |
+| `check-scan` | Every other witness differs from the copy-text at this point | | owner, against the scan |
+| `version` | The witness prints another version of the poem (more than a quarter of the lines differ) | | owner chooses the copy-text |
+
 The report (`build/verification.html` and a summary in the terminal) lists only poems that need a
 human: unresolved substantive differences, poems with one source, failed locators.
 
@@ -242,6 +254,19 @@ OCR against either. The provenance file states the family of every witness.
 
 Release gates: nothing at level 0; core tier at level 2 or better; the Sources page prints each
 poem's level and its copy-text edition.
+
+**Named edition and year** (owner decision, December 2026). A poem ships only with a named
+copy-text edition (`edition`, `edition_year`) and a sourced first-publication year (`published`,
+`pub_evidence`). Either of these counts as the named edition:
+
+- the print edition a Project Gutenberg file names in its header or on its transcribed title page;
+- the one source a Standard Ebooks colophon gives for the poem. A collection listing several
+  scans without saying which one the poem follows does not name an edition.
+
+When no first-publication year is sourced (Wikidata P577 with a QID, or a printed imprint), the
+year on that edition's title page is used as an upper bound: `published` is that year and
+`pub_evidence` reads `by YEAR: title page of the copy-text edition, <evidence>`. The status report
+(docs/core-100-report.md) records which kind of evidence each poem's year uses.
 
 ### 3.6 Which source to prefer as copy-text
 

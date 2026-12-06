@@ -393,6 +393,12 @@ def import_poem(
     # core-pending until its witness differences are adjudicated
     if meta.get("tier") in ("core", "core-pending"):
         meta["tier"] = "core" if level >= 2 else "core-pending"
+    # year rule (plan §3.5, owner 2026-12): with no sourced first-publication year, the year on
+    # the title page of the named copy-text edition is an upper bound ("by YEAR")
+    if not meta.get("published") and info.get("edition") and info.get("edition_year"):
+        meta["published"] = str(info["edition_year"])
+        meta["pub_evidence"] = (f"by {info['edition_year']}: title page of the copy-text edition, "
+                                + (info.get("evidence") or info.get("url") or info["key"]))
     source_url = (ex.meta.get("url") if ex.fmt == "ws-html" else "") or info.get("url", "") or ex.url
     fm = {
         "title": title,
