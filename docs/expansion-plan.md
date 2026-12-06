@@ -158,6 +158,7 @@ A locator names a source and a place in it. Proposed forms:
 | `se:<repo>#<article-id>` | Standard Ebooks repo and the poem's element ID | copy-text or witness |
 | `wikisource:<page title>@<revid>` | A Wikisource page at a fixed revision | copy-text if scan-backed with quality 3 or 4; otherwise witness |
 | `gutenberg:<id>` plus `start`/`end` anchor lines (and `occurrence` if the anchor repeats) | A span in a PG text | copy-text or witness |
+| `lic:<Author>/<file>` | A TEI file in the Literature in Context `LiC-data` repo on GitHub | witness independent of the PG family; copy-text when the first printing is the edition wanted (research §1.7) |
 | `poetrydb:<first line>` | PoetryDB lookup | witness only (no edition information) |
 | `ia:<identifier>#<leaf>` | A page image at the Internet Archive | scan evidence for a human check; OCR witness later |
 
@@ -214,7 +215,7 @@ by title; research §1.4), aligns lines with `difflib`, and classifies every dif
 | substantive | a different, missing or extra word; a missing or extra line; lines in another order | must be adjudicated |
 
 Tokenize before comparing (split on dashes and ellipses, detach quotation marks) and keep the
-equivalence table for accidentals in one data file. The experiment in research §1.7 shows what
+equivalence table for accidentals in one data file. The experiment in research §1.8 shows what
 goes wrong otherwise.
 
 An **adjudication** records, for a substantive difference, which reading stands and why ("copy-text
@@ -236,7 +237,7 @@ human: unresolved substantive differences, poems with one source, failed locator
 
 Independence matters. Standard Ebooks, PoetryDB and the Gutenberg Poetry Corpus mostly descend
 from PG transcriptions, so they are one family. Count as independent: a scan-backed Wikisource
-text against a PG-family text; two PG ebooks transcribed from different print editions; later, IA
+text against a PG-family text; a Literature in Context transcription against either; two PG ebooks transcribed from different print editions; later, IA
 OCR against either. The provenance file states the family of every witness.
 
 Release gates: nothing at level 0; core tier at level 2 or better; the Sources page prints each
@@ -383,7 +384,7 @@ All code stays standard-library Python 3.11+ (`urllib`, `json`, `csv`, `html.par
 | **2 Fetch and cache** | `ebook_workshop/fetch.py`: locator parsing, polite fetching, cache, `sources/manifest.json` | Unit tests with a fake opener; a second fetch makes no request | — |
 | **3 Extractors** | Standard Ebooks, PG text (anchor-based), Wikisource (rendered HTML with page quality), PoetryDB | Fixture tests from small saved samples of each source; anchor not found or found twice is an error | 2 |
 | **4 Normalize and import** | `normalize.py`; emendations; `ebook import <locator> --poet … [--witness …]` writing poem, excerpt and provenance files | Golden tests per rule; property test that normalization changes no word characters; importing the same locator twice is byte-identical | 3 |
-| **5 Collate and verify** | `collate.py`; `ebook verify`; levels; HTML and terminal report; offline provenance test in the unit suite | The four findings of research §1.7 are regression tests; a planted one-word change is reported as substantive; a punctuation change is not | 4 |
+| **5 Collate and verify** | `collate.py`; `ebook verify`; levels; HTML and terminal report; offline provenance test in the unit suite | The four findings of research §1.8 are regression tests; a planted one-word change is reported as substantive; a punctuation change is not | 4 |
 | **6 Canon data** | `canon/` layout; `ebook poets sync` (Wikidata); TOC indexers for at least PG #66619, #19221, #11986, #58992; pageview and sitelink signal; `ebook canon score` and `coverage` | Each signal file regenerates identically from cache; coverage report runs on the sample | 2 |
 | **7 Poet notes** | Fact line from Wikidata; period-note extractor (Cousin, PG #13240, first); poet page rendering; delete hand-written headnotes | No poet file contains free prose; every note has a locator; build passes EPUBCheck | 4, 6 |
 | **8 Builder features** | Selection files; "By form" and "By theme" indexes; glosses; excerpts with line numbers; "Not yet in the public domain" page; verification level on the Sources page; reproducible zip | Two builds give the same hash; a selection file builds a valid subset; EPUBCheck clean | 1 |
