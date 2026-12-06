@@ -14,6 +14,7 @@ Anchors are copied by code from the source; nothing here writes verse.
 from __future__ import annotations
 
 import difflib
+from html import unescape as html_unescape
 import re
 import urllib.parse
 from pathlib import Path
@@ -203,7 +204,7 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
             qq = re.search(r'data-page-quality="(\d)"', m.group())
             nn = re.search(r'data-page-name="Page:([^"]+?)/\d+"', m.group())
             if qq and nn:
-                marks.append((m.start(), int(qq.group(1)), nn.group(1)))
+                marks.append((m.start(), int(qq.group(1)), html_unescape(nn.group(1))))
         inside = [m for m in marks if m[0] <= b]
         before = [m for m in inside if m[0] <= a][-1:] + [m for m in inside if m[0] > a]
         if not before:

@@ -108,13 +108,13 @@ def _next_nonblank(L: list[str], i: int) -> int:
     return i
 
 
-def _poem_end(L: list[str], i: int, stop) -> str:
-    """Last verse line of a poem starting at line i, stopping at 2+ blank lines or stop(line)."""
+def _poem_end(L: list[str], i: int, stop, max_blank: int = 2) -> str:
+    """Last verse line of a poem starting at line i, stopping at max_blank blank lines or stop(line)."""
     last, blank = i, 0
     for k in range(i, min(len(L), i + 1500)):
         if not L[k].strip():
             blank += 1
-            if blank >= 2:
+            if blank >= max_blank:
                 break
             continue
         if k > i and stop(L[k]):
@@ -144,7 +144,9 @@ def index_obev(fetcher: Fetcher) -> list[Entry]:
         while j < len(L) and not L[j].startswith("    "):
             j = _next_nonblank(L, j + 1)
         title = clean_title(m.group(2) or "")
-        last = _poem_end(L, j, lambda l: "]" in l or l.startswith("_"))
+        # PG #66619 leaves two blank lines at its page breaks, inside poems: end the poem at the
+        # first line that is not indented verse (the next heading or author) or at a gloss
+        last = _poem_end(L, j, lambda l: "]" in l or not l.startswith(" "), max_blank=10**6)
         out.append(Entry("pg66619-obev", int(m.group(1)), author, title, L[j].strip(), j, last, dates))
     return out
 
