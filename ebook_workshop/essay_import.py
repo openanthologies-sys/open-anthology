@@ -72,8 +72,63 @@ def extract_pg_prose(loc: Locator, fetcher: Fetcher) -> Excerpt:
     body = lines[s:e]
     while body and not body[-1].strip():
         body.pop()
-    return Excerpt(str(loc), "pg-text", "\n".join(body) + "\n", _norm(lines[s]), url, fetcher.sha256(url),
+    title = _norm(lines[s])
+    if p.get("title"):
+        # the printed title, when the span starts below it (after a by-line or a date)
+        hits = [i for i in _find(lines, p["title"], max(0, s - 40)) if i <= s]
+        if not hits:
+            raise ExtractError(f"PG #{loc.source}: title anchor not found within 40 lines above start")
+        title = _norm(lines[hits[-1]])
+    return Excerpt(str(loc), "pg-text", "\n".join(body) + "\n", title, url, fetcher.sha256(url),
                    {"ebook": loc.source, "lines": [s, e]})
+
+
+# ---------------------------------------------------------------- evidence lines
+
+
+def source_lines(spec: str, fetcher: Fetcher) -> tuple[str, list[str]]:
+    """(url, lines) of a source: gutenberg:N, se:<repo>/<file under src/epub/>, wikisource:<title>@<revid>."""
+    from html import unescape
+
+    kind, _, rest = spec.partition(":")
+    if kind == "gutenberg":
+        url, text = pg_text(fetcher, rest)
+        return url, text.replace("\r\n", "\n").split("\n")
+    if kind == "se":
+        repo, _, file = rest.partition("/")
+        url = se_raw(repo, "src/epub/" + file)
+        # one "line" per paragraph: SE breaks a colophon sentence over several source lines
+        paras = re.split(r"</p>|</h\d>|</li>", fetcher.get_text(url))
+        return url, [" ".join(unescape(re.sub(r"<[^>]+>", " ", p)).split()).replace(" .", ".").replace(" ,", ",")
+                     for p in paras]
+    if kind == "wikisource":
+        from .extract import ws_parse
+        from .fetch import wikisource_api
+
+        title, _, rev = rest.rpartition("@")
+        html = ws_parse(fetcher, title, rev)["text"]
+        text = unescape(re.sub(r"<[^>]+>", "\n", html))
+        url = wikisource_api({"action": "parse", "oldid": rev, "prop": "text|revid|displaytitle|templates"})
+        return url, [" ".join(l.split()) for l in text.split("\n") if l.strip()]
+    raise ValueError(f"unknown evidence source {spec!r}")
+
+
+def check_evidence(ev: dict, fetcher: Fetcher) -> dict:
+    """A year read from a line of a cached source: the line must exist and contain the year.
+
+    ``ev`` = {source = "gutenberg:1080", line = "1729", year = 1729, what = "date printed under the title"}.
+    The line is matched by containment after whitespace folding; the first match is recorded.
+    """
+    url, lines = source_lines(ev["source"], fetcher)
+    want = _norm(ev["line"])
+    hits = [i for i, l in enumerate(lines) if want in _norm(l)]
+    if not hits:
+        raise ExtractError(f"evidence line not found in {ev['source']}: {ev['line']!r}")
+    y = str(abs(int(ev["year"])))
+    if y not in want:
+        raise ExtractError(f"evidence line {ev['line']!r} does not contain the year {ev['year']}")
+    return {"source": ev["source"], "url": url, "line_number": hits[0], "line": ev["line"], "year": int(ev["year"]),
+            "what": ev.get("what", "")}
 
 
 def extract_se_prose(loc: Locator, fetcher: Fetcher) -> Excerpt:
@@ -182,14 +237,15 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
     P = paths(wid)
     loc = locator_string(entry["copy_text"])
     ex = extract_prose(loc, fetcher)
-    body = prose.normalize(ex.text, ex.fmt)
+    opts = entry.get("normalize", {})
+    body = prose.normalize(ex.text, ex.fmt, **opts)
     check = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []))
     reason = proofread_reason(ex)
     level = 1 if reason else 0
     rec: dict = {
         "work": wid,
         "normalizer": prose.VERSION,
-        "copy_text": {"locator": ex.locator, "format": ex.fmt, "url": ex.url, "sha256": ex.sha256,
+        "copy_text": {"locator": ex.locator, "format": ex.fmt, "options": opts, "url": ex.url, "sha256": ex.sha256,
                       "excerpt": f"sources/excerpts/essays/{wid}.1.{EXT[ex.fmt]}", "source_heading": ex.title,
                       "proofread": reason, **{k: v for k, v in ex.meta.items() if k in ("ebook", "lines", "repo", "file", "dc_source", "revid", "page", "url", "page_qualities", "scan_pages", "endnotes_url", "endnotes_sha256")}},
         "sanity": {"ok": check.ok, "problems": check.problems, "source_words": check.source_words,
@@ -242,6 +298,70 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
     return rec
 
 
+def check_year(spec: dict, fetcher: Fetcher, author_qid: str = "") -> dict:
+    """Confirm a year from its source. Forms (in locators.toml)::
+
+        {year = 1841, wikidata = "Q1234"}                 the work's Wikidata item, P577 (or P571)
+        {year = 1729, source = "gutenberg:1080", line = "1729", what = "..."}   a line of a source
+        {year = -348, basis = "author-death"}             written by the author's death (P570)
+
+    ``exact = false`` marks an upper bound ("by YEAR"), e.g. a title-page year of a later edition.
+    """
+    from . import wikidata as W
+
+    y = int(spec["year"])
+    out = {"year": y, "exact": bool(spec.get("exact", True))}
+    if spec.get("wikidata"):
+        q = spec["wikidata"]
+        e = W.entities(fetcher, [q])[q]
+        prop = spec.get("property", "P577")
+        got = W.year(e, prop)
+        if got.value != y:
+            raise ExtractError(f"wikidata {q} {prop} gives {got.value} ({got.note}), not {y}")
+        out["evidence"] = f"wikidata:{q} {prop}"
+    elif spec.get("basis") in ("author-death", "translator-death"):
+        if not author_qid:
+            raise ExtractError("author-death basis needs the author's QID")
+        e = W.entities(fetcher, [author_qid])[author_qid]
+        got = W.year(e, "P570")
+        val = got.value
+        if val is None:
+            from .essay_canon import _coarse_year
+
+            val = _coarse_year(e, "P570")
+        if val != y:
+            raise ExtractError(f"wikidata {author_qid} P570 gives {val}, not {y}")
+        out["exact"] = False
+        who = "translator" if spec["basis"] == "translator-death" else "author"
+        out["evidence"] = f"wikidata:{author_qid} P570 (made by the {who}'s death)"
+        out["basis"] = spec["basis"]
+    elif spec.get("source"):
+        rec = check_evidence(spec, fetcher)
+        out["evidence"] = f"{spec['source']} line {rec['line_number']}: \"{spec['line']}\"" + (f" ({spec['what']})" if spec.get("what") else "")
+    else:
+        raise ExtractError(f"year {y} has no source")
+    return out
+
+
+def resolve_facts(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dict:
+    """Front-matter facts for an entry, each confirmed from its source."""
+    author = people[entry["author"]]
+    pub = check_year(entry["published"], fetcher, author.get("qid", ""))
+    facts = {"published": pub["year"], "pub_evidence": pub["evidence"]}
+    if not pub["exact"]:
+        facts["published_exact"] = "no"
+    if entry.get("translator"):
+        if entry["translator"] not in people or not people[entry["translator"]].get("qid"):
+            raise ExtractError(f"translator {entry['translator']} has no Wikidata item")
+        if not entry.get("translation"):
+            raise ExtractError("translation has no year")
+        tr = check_year(entry["translation"], fetcher, people[entry["translator"]]["qid"])
+        facts["translator"] = entry["translator"]
+        facts["translation_published"] = tr["year"]
+        facts["translation_evidence"] = tr["evidence"]
+    return facts
+
+
 def _source_label(ex: Excerpt) -> str:
     if ex.fmt == "pg-text":
         return f"Project Gutenberg ebook #{ex.meta['ebook']}"
@@ -268,4 +388,40 @@ def rederive(work_path: Path) -> tuple[str, str]:
     prov = json.loads((ESSAYS / "provenance" / rel.with_suffix(".json")).read_text(encoding="utf-8"))
     ct = prov["copy_text"]
     excerpt = (REPO / ct["excerpt"]).read_bytes().decode("utf-8")
-    return body, prose.normalize(excerpt, ct["format"])
+    return body, prose.normalize(excerpt, ct["format"], **ct.get("options", {}))
+
+
+# ---------------------------------------------------------------- batch driver
+
+
+def people_index() -> dict[str, dict]:
+    from .essay_canon import RESOLVED, read_csv
+
+    return {r["slug"]: r for r in read_csv(RESOLVED)} if RESOLVED.exists() else {}
+
+
+def dry_run(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dict:
+    """Extract, normalize and check one entry without writing: words, sanity, facts."""
+    out = {"id": entry["id"]}
+    try:
+        ex = extract_prose(locator_string(entry["copy_text"]), fetcher)
+        opts = entry.get("normalize", {})
+        body = prose.normalize(ex.text, ex.fmt, **opts)
+        s = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []))
+        out.update(words=s.words, problems=s.problems, first=s.first_sentence, last=s.last_sentence,
+                   heading=ex.title, level=1 if proofread_reason(ex) else 0)
+    except Exception as e:
+        out["error"] = f"extract: {e}"
+        return out
+    try:
+        out["facts"] = resolve_facts(entry, fetcher, people)
+    except Exception as e:
+        out["error"] = f"facts: {e}"
+    return out
+
+
+def import_entry(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dict:
+    facts = resolve_facts(entry, fetcher, people)
+    e = {**entry, **facts}
+    e["themes"] = entry.get("themes", [])
+    return import_work(e, fetcher)

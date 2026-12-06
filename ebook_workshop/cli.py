@@ -191,6 +191,41 @@ def cmd_poets(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_essays(args: argparse.Namespace) -> int:
+    from . import essay_canon, essay_import
+    from .fetch import Fetcher
+
+    f = Fetcher(offline=args.offline)
+    if args.action == "people":
+        essay_canon.sync_people(f)
+        return 0
+    entries = [e for e in essay_canon.load_locators() if e.get("copy_text")]
+    if args.ids:
+        entries = [e for e in entries if e["id"] in args.ids or e["id"].split("/")[0] in args.ids]
+    people = essay_import.people_index()
+    bad = 0
+    for e in entries:
+        if args.action == "check":
+            r = essay_import.dry_run(e, f, people)
+            if "error" in r or r.get("problems"):
+                bad += 1
+            print(f"{r['id']}: {r.get('words', '?')} words, level {r.get('level', '?')}"
+                  + (f"  ERROR {r['error']}" if "error" in r else "")
+                  + "".join("\n    PROBLEM " + p for p in r.get("problems", [])))
+            if args.verbose and "first" in r:
+                print("    heading: " + r["heading"] + "\n    first: " + r["first"] + "\n    last:  " + r["last"]
+                      + "\n    facts: " + str(r.get("facts")))
+        elif args.action == "import":
+            try:
+                rec = essay_import.import_entry(e, f, people)
+                print(f"{e['id']}: level {rec['level']}, {rec['sanity']['words']} words"
+                      + ("" if rec["sanity"]["ok"] else f"  SANITY {rec['sanity']['problems']}"))
+            except Exception as ex:
+                bad += 1
+                print(f"{e['id']}: FAILED {ex}")
+    return 1 if bad else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -276,6 +311,13 @@ def main(argv: list[str] | None = None) -> int:
     ps.add_argument("--offline", action="store_true")
     ps.add_argument("--write-files", action="store_true", help="also regenerate anthology/poets/*.md")
     ps.set_defaults(func=cmd_poets)
+
+    es = sub.add_parser("essays", help="essays book: people sync, check locators, import")
+    es.add_argument("action", choices=["people", "check", "import"])
+    es.add_argument("ids", nargs="*", help="work ids or author slugs (default: all located)")
+    es.add_argument("--offline", action="store_true")
+    es.add_argument("-v", "--verbose", action="store_true")
+    es.set_defaults(func=cmd_essays)
 
     args = ap.parse_args(argv)
     return args.func(args)

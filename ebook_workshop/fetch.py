@@ -141,9 +141,16 @@ class Fetcher:
         self.sleep = sleep
         self.requests = 0
         self._last: dict[str, float] = {}
-        self.manifest: dict[str, dict] = (
-            json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else {}
-        )
+        self.manifest: dict[str, dict] = self._read_manifest(manifest)
+
+    @staticmethod
+    def _read_manifest(path: Path) -> dict:
+        for attempt in range(50):
+            try:
+                return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+            except PermissionError:  # Windows: the file is being replaced by another process
+                time.sleep(0.1)
+        return json.loads(path.read_text(encoding="utf-8"))
 
     @staticmethod
     def cache_name(url: str) -> str:
@@ -233,13 +240,20 @@ class Fetcher:
         # merge with what other processes recorded since we loaded, then replace atomically
         with FileLock(self.manifest_path.with_suffix(".lock")):
             if self.manifest_path.exists():
-                disk = json.loads(self.manifest_path.read_text(encoding="utf-8"))
+                disk = self._read_manifest(self.manifest_path)
                 disk.update(self.manifest)
                 self.manifest = disk
             text = json.dumps(dict(sorted(self.manifest.items())), indent=1, ensure_ascii=False)
             tmp = self.manifest_path.with_suffix(f".{os.getpid()}.tmp")
             tmp.write_text(text + "\n", encoding="utf-8", newline="\n")
-            os.replace(tmp, self.manifest_path)
+            for attempt in range(50):
+                try:
+                    os.replace(tmp, self.manifest_path)
+                    break
+                except PermissionError:  # Windows: another process is reading the manifest
+                    if attempt == 49:
+                        raise
+                    time.sleep(0.1)
 
 
 # ---------------------------------------------------------------- locators
@@ -347,9 +361,12 @@ def pg_text(fetcher: Fetcher, num: str | int) -> tuple[str, str]:
         head = data[:5000].decode("ascii", "replace")
         m = re.search(r"Character set encoding:\s*([\w-]+)", head)
         enc = (m.group(1) if m else "latin-1").lower()
-        if enc in ("iso-8859-1", "iso-latin-1", "latin-1", "latin1"):
+        if enc in ("iso-8859-1", "iso-latin-1", "latin-1", "latin1", "iso"):  # "ISO Latin-1" reads as "iso"
             enc = "cp1252"  # a superset in practice: PG "Latin-1" files sometimes use cp1252 quotes
-        return url, data.decode(enc)
+        try:
+            return url, data.decode(enc)
+        except LookupError:
+            return url, data.decode("cp1252")
 
 
 def wikisource_api(params: dict[str, str]) -> str:

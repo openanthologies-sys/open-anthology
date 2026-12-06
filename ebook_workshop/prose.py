@@ -130,6 +130,10 @@ def _finish(blocks: list[Block]) -> list[Block]:
     """Typography, footnote references, notes moved to the end in order of first reference."""
     notes = [b for b in blocks if b.kind == "note"]
     rest = [b for b in blocks if b.kind != "note"]
+    while rest and rest[0].kind == "break":  # a separator between works, not part of either
+        rest.pop(0)
+    while rest and rest[-1].kind == "break":
+        rest.pop()
     out = []
     for b in rest:
         if b.kind == "verse":
@@ -161,7 +165,7 @@ _PAGE_LINE = re.compile(r"^\s*[\[{]?\s*(?:Pg\.?|Page|p\.)\s*[\divxlc]+\s*[\]}]?\
 _PAGE_INLINE = re.compile(r"\s*[\[{](?:Pg\.?|Page|p\.)\s*[\divxlc]+[\]}]\s*", re.I)
 _FURNITURE = re.compile(r"^\[(?:Illustration|Transcriber|Transcriber’s|Transcriber's|Note of transcriber|Sidenote|Blank Page)\b", re.I)
 _FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)\s+([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
-_NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]|[*†‡§])\]\s+(?=\S)")
+_NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]\s+(?=\S)")
 _THOUGHT_BREAK = re.compile(r"^[\s*.·]+$")
 
 
@@ -201,7 +205,7 @@ def _strip_page_inline(line: str) -> str:
     return _PAGE_INLINE.sub(repl, line)
 
 
-def parse_pg_prose(excerpt: str) -> list[Block]:
+def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
     raw = []
     for l in excerpt.replace("\r\n", "\n").split("\n"):
         l = l.expandtabs(8).rstrip()
@@ -231,12 +235,15 @@ def parse_pg_prose(excerpt: str) -> list[Block]:
     width = max((len(l) for l in flat), default=70)
 
     blocks: list[Block] = []
-    for g in groups:
+    for gi, g in enumerate(groups):
         g = [l for l in g if l.strip()]
         if not g:
             continue
         text = "\n".join(x.strip() for x in g)
         first = g[0].strip()
+        if gi == 0 and len(g) == 1 and len(first) <= 100 and not first.startswith("["):
+            blocks.append(Block("h", first))  # the excerpt starts at its heading line
+            continue
         if _FURNITURE.match(first):
             continue
         m = _FOOTNOTE_OPEN.match(first)
@@ -272,21 +279,59 @@ def parse_pg_prose(excerpt: str) -> list[Block]:
     for b in blocks:
         if b.kind in ("p", "quote", "verse", "h", "list"):
             t = b.text if b.kind != "verse" else " ".join(x for _, x in b.lines)
-            labels_in_text |= set(re.findall(r"\[([0-9]{1,3}|[A-Z]|[*†‡§])\]", t))
+            labels_in_text |= set(re.findall(r"\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", t))
     for i, b in enumerate(blocks):
-        if b.kind == "p":
-            m = _NOTE_BRACKET.match(b.text)
+        if b.kind in ("p", "quote", "verse"):
+            text = b.text if b.kind != "verse" else " ".join(x for _, x in b.lines)
+            m = _NOTE_BRACKET.match(text)
             if m and m.group(1) in labels_in_text and _first_ref_before(blocks, i, m.group(1)):
-                blocks[i] = Block("note", b.text[m.end():], label=m.group(1))
+                blocks[i] = Block("note", text[m.end():], label=m.group(1))
     note_labels = {b.label for b in blocks if b.kind == "note"}
-    return _finish([_mark_refs(b, note_labels) for b in blocks])
+    blocks = [_mark_refs(b, note_labels) for b in blocks]
+    blocks = _inline_footnotes(blocks)
+    if drop_refs:
+        # the edition's own note references whose notes are elsewhere in the book (an editor's
+        # apparatus, not the author's): page furniture for this excerpt
+        blocks = [_drop_refs(b) for b in blocks]
+    return _finish(blocks)
+
+
+_INLINE_FN = re.compile(r"\s*\[Footnote:\s*((?:[^\[\]]|\[[^\]]*\])+?)\]")
+
+
+def _inline_footnotes(blocks: list[Block]) -> list[Block]:
+    """PG's unnumbered "[Footnote: text]" set inside a paragraph: a numbered note at that point."""
+    n = max((int(b.label) for b in blocks if b.kind == "note" and b.label.isdigit()), default=0)
+    out: list[Block] = []
+    found: list[Block] = []
+    for b in blocks:
+        if b.kind in ("p", "quote") and "[Footnote:" in b.text:
+            def sub(m: re.Match) -> str:
+                nonlocal n
+                n += 1
+                found.append(Block("note", " ".join(m.group(1).split()), label=str(n)))
+                return f"[^{n}]"
+            b = Block(b.kind, _INLINE_FN.sub(sub, b.text), label=b.label)
+        out.append(b)
+    return out + found
+
+
+_EDITOR_REF = re.compile(r"\[(?:[0-9]{1,3}|[A-Z]{1,3})\]")
+
+
+def _drop_refs(b: Block) -> Block:
+    if b.kind == "verse":
+        return Block("verse", lines=[(i, _EDITOR_REF.sub("", t)) for i, t in b.lines])
+    if b.kind in ("note", "break"):
+        return b
+    return Block(b.kind, _EDITOR_REF.sub("", b.text), label=b.label)
 
 
 def _first_ref_before(blocks: list[Block], i: int, label: str) -> bool:
     pat = "[" + label + "]"
     for b in blocks[:i]:
         t = b.text if b.kind != "verse" else " ".join(x for _, x in b.lines)
-        if pat in t and b.kind != "note":
+        if pat in t:  # a note may cite another note (Kant's [A] cites [B])
             return True
     return False
 
@@ -298,12 +343,12 @@ def _mark_refs(b: Block, labels: set[str]) -> Block:
     def sub(t: str) -> str:
         t = re.sub(r"\[(?:Footnote\s+)?([0-9A-Za-z*†‡§]{1,4})\]",
                    lambda m: f"[^{m.group(1)}]" if m.group(1) in labels else m.group(0), t)
+        # Reeve's Tocqueville marks notes "*a" in the running text
+        t = re.sub(r"(?<!\S)\*([a-z])(?=\s)", lambda m: f"[^{m.group(1)}]" if m.group(1) in labels else m.group(0), t)
         return t
 
     if b.kind == "verse":
         return Block("verse", lines=[(i, sub(t)) for i, t in b.lines])
-    if b.kind == "note":
-        return b
     return Block(b.kind, sub(b.text), label=b.label)
 
 
@@ -589,16 +634,18 @@ def ws_page_info(excerpt: str) -> tuple[list[int], list[str]]:
 PARSERS = {"pg-text": parse_pg_prose, "se-xml": parse_se_prose, "ws-html": parse_ws_prose}
 
 
-def parse(excerpt: str, fmt: str) -> list[Block]:
-    try:
-        return PARSERS[fmt](excerpt)
-    except KeyError:
-        raise ValueError(f"unknown prose excerpt format {fmt!r}") from None
+def parse(excerpt: str, fmt: str, **options) -> list[Block]:
+    """``options``: ``drop_refs`` (pg-text) removes note references whose notes are not in the excerpt."""
+    if fmt not in PARSERS:
+        raise ValueError(f"unknown prose excerpt format {fmt!r}")
+    if fmt == "pg-text":
+        return parse_pg_prose(excerpt, **options)
+    return PARSERS[fmt](excerpt)
 
 
-def normalize(excerpt: str, fmt: str) -> str:
+def normalize(excerpt: str, fmt: str, **options) -> str:
     """Raw excerpt -> work body text."""
-    return render(parse(excerpt, fmt))
+    return render(parse(excerpt, fmt, **options))
 
 
 # ---------------------------------------------------------------- sanity checks (these gate)
@@ -615,7 +662,7 @@ def source_words(excerpt: str, fmt: str) -> int:
         text = "\n".join(kept)
         text = re.sub(r"\[(?:Illustration|Transcriber|Sidenote)[^\]]*\]", " ", text, flags=re.I)
         text = re.sub(r"\[Footnote\s+[^:\]]+:", " ", text)
-        text = re.sub(r"\[(?:[0-9]{1,3}|[A-Z]|[*†‡§])\]", " ", text)
+        text = re.sub(r"\[(?:[0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", " ", text)
         return words(text.replace("_", " ").replace("--", " — "))
     if fmt == "se-xml":
         text = re.sub(r'<a[^>]*epub:type="[^"]*(?:noteref|backlink)[^"]*"[^>]*>.*?</a>', " ", excerpt, flags=re.S)
@@ -636,6 +683,7 @@ _LEFTOVERS = [
     (re.compile(r"\[(?:Illustration|Transcriber|Footnote)", re.I), "furniture or unparsed footnote"),
     (re.compile(r"[a-z]- [a-z]"), "line-wrap hyphen left in a word"),
     (re.compile(r"­"), "soft hyphen"),
+    (re.compile(r"(?<!\^)\[(?:[0-9]{1,3}|[A-Z]{1,3})\](?!:)"), "note reference without a note"),
 ]
 
 
@@ -660,7 +708,8 @@ def _sentence(text: str, last: bool = False) -> str:
     return "… " + s[-300:] if last else s[:300] + " …"
 
 
-def sanity(excerpt: str, fmt: str, body: str, allow: list[str] | None = None, tolerance: float = 0.02) -> Sanity:
+def sanity(excerpt: str, fmt: str, body: str, allow: list[str] | None = None, tolerance: float = 0.02,
+           **options) -> Sanity:
     """The checks that gate (plan §6): they catch extraction faults, not variant readings."""
     allow = allow or []
     blocks = parse_body(body)
@@ -676,10 +725,9 @@ def sanity(excerpt: str, fmt: str, body: str, allow: list[str] | None = None, to
                 problems.append(f"{what}: …{ctx.strip()}…")
                 break
     refs: list[str] = []
-    for b in blocks:
-        if b.kind != "note":
-            t = " ".join(x for _, x in b.lines) if b.kind == "verse" else b.text
-            refs += re.findall(r"\[\^([^\]\s]+)\]", t)
+    for b in blocks:  # a note may cite another note
+        t = " ".join(x for _, x in b.lines) if b.kind == "verse" else b.text
+        refs += re.findall(r"\[\^([^\]\s]+)\]", t)
     notes = [b.label for b in blocks if b.kind == "note"]
     for lab in sorted(set(refs) - set(notes)):
         problems.append(f"footnote marker [^{lab}] has no note")
