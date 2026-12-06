@@ -1,0 +1,148 @@
+"""Generate ``docs/essays-report.md`` from the essays data (plan EW8).
+
+Everything counted here is read from ``essays/canon/longlist.csv``, ``selection.csv``,
+``choices.toml`` and the imported works, so the report cannot drift from the data. The
+interpretations section lists, in fixed text, each place the plan left a call open and how it was
+made; those calls are also visible in the data they describe (locators, evidence lines).
+"""
+
+from __future__ import annotations
+
+import json
+import tomllib
+from collections import Counter
+from pathlib import Path
+
+from . import essay_canon as C
+from . import essays
+from .fetch import REPO
+
+REPORT = REPO / "docs" / "essays-report.md"
+
+INTERPRETATIONS = [
+    ("Level 1 sources", "Project Gutenberg texts count as level 1 (proofread by Distributed Proofreaders "
+     "or a named producer); Standard Ebooks counts as level 1; Wikisource would need page quality 3 or 4 "
+     "(no Wikisource text was needed in the end). Plan E4."),
+    ("US clearance of English originals", "A work first published before 1931 is taken to be US public "
+     "domain; the year is machine-checked against a line of the source (title page, imprint, copyright "
+     "line, colophon or dateline) or a Wikidata item."),
+    ("\"By YEAR\" dates", "Where only a later edition's title-page or copyright year is available, the "
+     "year is recorded as an upper bound (`exact = false`) and the book prints \"published by YEAR\". "
+     "For ancient and early works with no printed date in the source, the author's Wikidata death year "
+     "is used as the bound and the book prints \"written by YEAR\"."),
+    ("Translation dates from the translator's death", "Where a translation's copy-text edition prints no "
+     "date, the translator's Wikidata death year bounds it (`basis = \"translator-death\"`); a bound "
+     "before 1931 clears the US gate. The fact line prints \"in print by YEAR\"."),
+    ("Anonymous early translations", "An early printing that names no translator is allowed when the "
+     "printing itself carries a dated line (Erasmus 1533; Tolstoy's Letter to a Hindu, 1909). The "
+     "translator is listed as anonymous."),
+    ("Authors who translated themselves", "Gandhi's Hind Swaraj is his own English translation (1910, "
+     "printed 1922 in the copy-text); he is recorded as his own translator, with the original "
+     "language Gujarati."),
+    ("Short works", "Works under the 1,500-word target are allowed when they are whole (Bacon's essays, "
+     "Lincoln's Second Inaugural, Spectator papers); E8's range is a target, the 20,000-word cap is hard."),
+    ("Editorial notes", "Notes added by a later editor are dropped with their references "
+     "(`normalize = {drop_refs = true}`); the author's own notes are kept."),
+    ("Titles", "A work's printed title is its source heading unless the locator gives one; a given title "
+     "comes from the longlist lead and is recorded as editorial in the work's front matter."),
+    ("Region", "Region is where the author's tradition originates, read geographically: Augustine "
+     "(Roman North Africa, Latin) is tagged europe with the Latin tradition; Zitkala-Ša and the other "
+     "Indigenous and African American writers are tagged north america, so they do not count toward the "
+     "outside-Europe-and-North-America floor."),
+    ("Additions", "Leads with no source were replaced, where possible, by another whole work by the same "
+     "author or in the same tradition, recorded as `addition:` in the lead field."),
+    ("Not pursued", "A lead whose author already had three located works (E9's cap), or whose sibling "
+     "lead was located, was recorded as not-pursued rather than searched further."),
+    ("Joint authorship and joint translation", "The data model names one author and one translator per "
+     "work. Warren and Brandeis's \"The Right to Privacy\" and the Brill-Kuttner Freud were not pursued "
+     "for that reason."),
+    ("Signals", "The \"Writing\" test (§3.1) is checked from data where a signal exists: a Standard Ebooks "
+     "edition, or a listing in the contents page of one of five public-domain essay anthologies indexed "
+     "under essays/canon/signals/. Wikipedia sitelink counts for works' own articles were not collected "
+     "(most essays have no article of their own). A work with no signal was kept on the plan's lead alone."),
+    ("EPUBCheck", "Run with EPUBCHECK_JAR set to the installed jar (registry path "
+     "C:\\Users\\owner\\AppData\\Local\\Programs\\epubcheck\\epubcheck-5.4.0\\epubcheck.jar)."),
+]
+
+
+def _table(header: list[str], rows: list[list]) -> list[str]:
+    out = ["| " + " | ".join(header) + " |", "|" + "---|" * len(header)]
+    out += ["| " + " | ".join(str(c).replace("|", "\\|") for c in r) + " |" for r in rows]
+    return out
+
+
+def build_report() -> str:
+    rows = C.read_csv(C.LONGLIST)
+    sel = C.read_csv(C.SELECTION) if C.SELECTION.exists() else []
+    choices = tomllib.loads(C.CHOICES.read_text(encoding="utf-8")) if C.CHOICES.exists() else {}
+    drops = {d["id"]: d["reason"] for d in choices.get("drop", [])}
+    names = {r["slug"]: r["name"] for r in C.read_csv(C.PEOPLE)}
+    titles = {}
+    levels = {}
+    for p in sorted((essays.ESSAYS / "works").glob("*/*.txt")) if (essays.ESSAYS / "works").exists() else []:
+        w = essays.load_work(p)
+        titles[f"{w.author}/{w.slug}"] = w.title
+        rel = p.relative_to(essays.ESSAYS / "works").with_suffix(".json")
+        levels[f"{w.author}/{w.slug}"] = json.loads((essays.ESSAYS / "provenance" / rel).read_text(encoding="utf-8"))["level"]
+
+    words = sum(int(r["words"]) for r in sel)
+    status = Counter(r["status"] for r in rows)
+    L = ["# Essays book: report", "",
+         "Generated by `python -m ebook_workshop essays report` from `essays/canon/` and `essays/works/`. "
+         "Do not edit by hand.", "",
+         "## Summary", ""]
+    L += [f"- Shipped: {len(sel)} works by {len({r['author'] for r in sel})} authors, {words:,} words "
+          f"(target {C.BOOK_WORDS[0]:,} to {C.BOOK_WORDS[1]:,}).",
+          f"- Levels: " + ", ".join(f"level {k}: {v}" for k, v in sorted(Counter(levels.values()).items())) + ".",
+          f"- Longlist: {len(rows)} leads and additions: " + ", ".join(f"{n} {s}" for s, n in sorted(status.items())) + ".",
+          f"- Located but not chosen: {len(drops)} (reasons below).", ""]
+
+    L += ["## Coverage against the floors", ""]
+    cov = C.coverage(sel)
+    L += _table(["Axis", "Count", "Floor", "Ceiling", "Met"],
+                [[n, c, "" if lo is None else lo, "" if hi is None else hi,
+                  "yes" if (lo is None or c >= lo) and (hi is None or c <= hi) else "**no**"] for n, c, lo, hi in cov])
+    per = Counter(r["author"] for r in sel)
+    L += ["", f"Authors: {len(per)} (floor {C.MIN_AUTHORS}); most works by one author: {max(per.values()) if per else 0} "
+          f"(cap {C.MAX_PER_AUTHOR}).", ""]
+    unmet = C.check_selection(sel) if sel else []
+    if unmet:
+        L += ["Unmet:", ""] + [f"- {p}" for p in unmet] + [""]
+
+    L += ["## What shipped", ""]
+    L += _table(["#", "Work", "Author", "Year", "Strand", "Words", "Level", "Translator", "Signals"],
+                [[i, titles.get(r["id"], r["id"]), names.get(r["author"], r["author"]), r["published"], r["strand"],
+                  r["words"], levels.get(r["id"], ""), names.get(r["translator"], r["translator"]), r["signals"]]
+                 for i, r in enumerate(sel, 1)])
+    L += [""]
+
+    L += ["## Located but not chosen", ""]
+    L += _table(["Work", "Words", "Reason"],
+                [[d, next((r["words"] for r in rows if r["id"] == d), ""), why] for d, why in drops.items()])
+    L += [""]
+
+    L += ["## Leads that did not reach the pool", ""]
+    for st in ("no-source", "fails-rights", "over-length", "not-standalone", "not-prose", "not-pursued", "error"):
+        group = [r for r in rows if r["status"] == st]
+        if not group:
+            continue
+        L += [f"### {st} ({len(group)})", ""]
+        L += [f"- `{r['id']}`: {r['reason']}" for r in group] + [""]
+
+    L += ["## Rules interpreted", "",
+          "Each place the plan left a call open, and the call made. No rule in plan §9 was bent: where a "
+          "rule blocked a work, the work was dropped and the reason recorded above.", ""]
+    L += [f"- **{k}.** {v}" for k, v in INTERPRETATIONS] + [""]
+
+    L += ["## Gaps hunted", "",
+          "Plan §4 \"Gaps to hunt\": what the catalog searches found is recorded in the longlist reasons "
+          "above (searches in `pg_catalog.csv` and the Standard Ebooks catalog). Additions that came from "
+          "the hunt are the rows whose lead starts with `addition:`.", ""]
+    adds = [r for r in rows if r["lead"].startswith("addition:")]
+    L += [f"- `{r['id']}` ({r['status']}): {r['lead'][len('addition:'):].strip()}" for r in adds] + [""]
+    return "\n".join(L)
+
+
+def write_report() -> Path:
+    REPORT.write_text(build_report(), encoding="utf-8", newline="\n")
+    return REPORT

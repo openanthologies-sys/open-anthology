@@ -315,7 +315,7 @@ region = "europe"
 translator = "richard-crawley"
 title = "Pericles’ Funeral Oration"
 copy_text = { source = "gutenberg:7142", start = "“Most of my predecessors in this place have commended him who made this", end = "relatives, you may depart.”" }
-published = { year = -400, basis = "author-death", exact = false }
+published = { year = -395, basis = "author-death", exact = false }
 translation = { year = 1874, source = "se:thucydides_history-of-the-peloponnesian-war_richard-crawley/text/colophon.xhtml", line = "It was translated from Greek in 1874 by Richard Crawley.", what = "Standard Ebooks colophon for the same translation" }
 
 [[work]]
@@ -330,7 +330,7 @@ region = "europe"
 translator = "richard-crawley"
 title = "The Melian Dialogue"
 copy_text = { source = "gutenberg:7142", start = "The next summer Alcibiades sailed with twenty ships to Argos and seized", end = "be most completely deceived.”" }
-published = { year = -400, basis = "author-death", exact = false }
+published = { year = -395, basis = "author-death", exact = false }
 translation = { year = 1874, source = "se:thucydides_history-of-the-peloponnesian-war_richard-crawley/text/colophon.xhtml", line = "It was translated from Greek in 1874 by Richard Crawley.", what = "Standard Ebooks colophon for the same translation" }
 
 [[work]]
@@ -1066,7 +1066,8 @@ title = "Of the Necessity of the Wager"
 copy_text = { source = "gutenberg:18269", start = "SECTION III", stop = "SECTION IV" }
 normalize = { drop_refs = true }
 published = { year = 1662, basis = "author-death" }
-translation = { year = 1931, basis = "translator-death" }
+status = "fails-rights"
+reason = "PG #18269 is the 1958 Dutton reprint and prints no earlier date for Trotter's translation; Trotter died 1945 (wikidata:Q18911421 P570), so no sourced year puts the translation before 1931"
 
 [[work]]
 id = "mary-astell/a-serious-proposal-to-the-ladies"

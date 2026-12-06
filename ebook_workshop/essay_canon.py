@@ -185,7 +185,7 @@ ANTHOLOGIES = {
     "12025": "English Prose: A Series of Related Essays",
 }
 SIGNALS = CANON / "signals"
-_DITTO = re.compile(r'^[\s"“”″\']+$')
+_DITTO = re.compile(r'^[\s"“”″\']+\d*\s*$')  # ditto marks, then perhaps a page number
 
 
 def _contents(lines: list[str]) -> tuple[int, int]:

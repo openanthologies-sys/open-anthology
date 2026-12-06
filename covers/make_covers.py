@@ -89,6 +89,19 @@ def option_d() -> str:
     ])
 
 
+def essays_ring() -> str:
+    """The essays book (docs/essays-plan.md §6): the ring design on a deep green ground."""
+    ground, cream, ochre = "#1f3a33", "#f4eedd", "#e0a83a"
+    return "\n".join([
+        f'<rect width="{W}" height="{H}" fill="{ground}"/>',
+        f'<circle cx="800" cy="1000" r="560" fill="none" stroke="{ochre}" stroke-width="70"/>',
+        text(800, 980, 260, "ONE", cream, length=560),
+        text(800, 1190, 175, "HUNDRED", cream, length=860),
+        text(800, 2000, 220, "ESSAYS", cream, length=1100),
+        text(800, 2400, 80, TAGLINE, ochre, length=900),
+    ])
+
+
 OPTIONS = [
     ("a-band", "A. Band", option_a),
     ("b-big-type", "B. Big type", option_b),
@@ -141,7 +154,9 @@ def main() -> None:
     for slug, _, fn in OPTIONS:
         (out / f"cover-{slug}.svg").write_text(standalone(fn()), encoding="utf-8", newline="\n")
     (out / "preview.svg").write_text(preview(), encoding="utf-8", newline="\n")
-    print("wrote", ", ".join(f"cover-{s}.svg" for s, _, _ in OPTIONS), "and preview.svg")
+    essays_svg = standalone(essays_ring()).replace("An Open Anthology of Poetry in English", "One Hundred Essays")
+    (out / "cover-essays-ring.svg").write_text(essays_svg, encoding="utf-8", newline="\n")
+    print("wrote", ", ".join(f"cover-{s}.svg" for s, _, _ in OPTIONS), "cover-essays-ring.svg and preview.svg")
 
 
 if __name__ == "__main__":

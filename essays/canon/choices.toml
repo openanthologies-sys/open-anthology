@@ -1,0 +1,175 @@
+# EW6: the hundred are every located work at level 1 or better, minus these drops (plan §3, E8, E9).
+# `ebook essays select` applies them and checks the caps and floors; reasons are curatorial calls.
+# "balance" means: lineage was over its ceiling of 70 and the book over 100, so an author with
+# several located works keeps fewer, to keep more authors (E9 asks for 70 or more).
+# `unmet` lists the checks the selection fails, for the report; it is empty when all are met.
+
+unmet = []
+
+[[drop]]
+id = "michel-de-montaigne/of-solitude"
+reason = "E9 cap: Montaigne has five located essays within the cap; kept Of Cannibals and That to Study Philosophy Is to Learn to Die"
+
+[[drop]]
+id = "michel-de-montaigne/of-the-education-of-children"
+reason = "E9 cap (Montaigne); also 16,746 words"
+
+[[drop]]
+id = "michel-de-montaigne/of-friendship"
+reason = "E9 cap and balance: Montaigne kept at two"
+
+[[drop]]
+id = "francis-bacon/of-revenge"
+reason = "E9 cap: Bacon has four located essays; kept Of Truth and Of Studies"
+
+[[drop]]
+id = "francis-bacon/of-death"
+reason = "balance: Bacon kept at two"
+
+[[drop]]
+id = "samuel-johnson/idler-31"
+reason = "E9 cap: Johnson has four located papers; kept Rambler 4"
+
+[[drop]]
+id = "samuel-johnson/idler-103"
+reason = "balance: Johnson kept at one, to make room for more authors"
+
+[[drop]]
+id = "samuel-johnson/rambler-60"
+reason = "balance: Johnson kept at one"
+
+[[drop]]
+id = "seneca/letter-7-on-crowds"
+reason = "E9 cap: Seneca has four located works; kept On the Shortness of Life"
+
+[[drop]]
+id = "seneca/letter-88-on-liberal-and-vocational-studies"
+reason = "balance: Seneca kept at one"
+
+[[drop]]
+id = "seneca/letter-47-on-master-and-slave"
+reason = "balance: Seneca kept at one; lineage over its ceiling of 70"
+
+[[drop]]
+id = "plutarch/on-contentedness-of-mind"
+reason = "balance: Plutarch kept at one (the Consolatory Letter)"
+
+[[drop]]
+id = "cicero/on-old-age"
+reason = "lineage over its ceiling; 13,453 words; Seneca, Marcus Aurelius and Plutarch carry the same themes"
+
+[[drop]]
+id = "epictetus/the-enchiridion"
+reason = "lineage over its ceiling; a handbook of maxims rather than an essay; the Stoics are represented by Seneca and Marcus Aurelius"
+
+[[drop]]
+id = "joseph-addison/spectator-10"
+reason = "balance: Addison kept at one (Spectator 26)"
+
+[[drop]]
+id = "joseph-addison/spectator-69"
+reason = "balance: Addison kept at one"
+
+[[drop]]
+id = "james-madison/federalist-51"
+reason = "balance: Madison kept at one (Federalist 10)"
+
+[[drop]]
+id = "thomas-robert-malthus/essay-on-population-i-ii"
+reason = "lineage over its ceiling; treatise chapters"
+
+[[drop]]
+id = "william-wordsworth/preface-to-lyrical-ballads"
+reason = "lineage over its ceiling; Shelley's Defence of Poetry carries the Romantic poetics"
+
+[[drop]]
+id = "william-hazlitt/on-the-fear-of-death"
+reason = "balance: Hazlitt kept at one (On Going a Journey, which has anthology signals)"
+
+[[drop]]
+id = "william-hazlitt/the-indian-jugglers"
+reason = "balance: Hazlitt kept at one"
+
+[[drop]]
+id = "charles-lamb/the-superannuated-man"
+reason = "balance: Lamb kept at one (Dream-Children)"
+
+[[drop]]
+id = "charles-lamb/a-dissertation-upon-roast-pig"
+reason = "balance: Lamb kept at one"
+
+[[drop]]
+id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
+reason = "balance: De Quincey kept at one (the Knocking at the Gate)"
+
+[[drop]]
+id = "abraham-lincoln/the-lyceum-address"
+reason = "balance: Lincoln kept at one (the Second Inaugural)"
+
+[[drop]]
+id = "ralph-waldo-emerson/experience"
+reason = "balance: Emerson kept at one (Self-Reliance, which has an anthology signal)"
+
+[[drop]]
+id = "ralph-waldo-emerson/circles"
+reason = "balance: Emerson kept at one"
+
+[[drop]]
+id = "henry-david-thoreau/life-without-principle"
+reason = "balance: Thoreau kept at two"
+
+[[drop]]
+id = "john-stuart-mill/of-the-liberty-of-thought-and-discussion"
+reason = "balance: Mill kept at one; 16,688 words"
+
+[[drop]]
+id = "john-stuart-mill/the-subjection-of-women-i"
+reason = "balance: Mill kept at one (On Liberty ch. 3); Harriet Taylor Mill's essay carries the subject"
+
+[[drop]]
+id = "william-james/what-pragmatism-means"
+reason = "balance: James kept at one (The Will to Believe, paired with Clifford)"
+
+[[drop]]
+id = "william-james/on-a-certain-blindness-in-human-beings"
+reason = "balance: James kept at one"
+
+[[drop]]
+id = "w-e-b-du-bois/the-souls-of-white-folk"
+reason = "balance: Du Bois kept at one (Of Our Spiritual Strivings)"
+
+[[drop]]
+id = "anna-julia-cooper/the-higher-education-of-women"
+reason = "balance: Cooper kept at one"
+
+[[drop]]
+id = "bertrand-russell/the-value-of-philosophy"
+reason = "balance: Russell kept at one (A Free Man's Worship)"
+
+[[drop]]
+id = "virginia-woolf/on-not-knowing-greek"
+reason = "balance: Woolf kept at two; 11,685 words"
+
+[[drop]]
+id = "h-l-mencken/professor-veblen"
+reason = "lineage over its ceiling; a review of Veblen, who is in the book"
+
+[[drop]]
+id = "oscar-wilde/the-decay-of-lying"
+reason = "balance: Wilde kept at one (The Soul of Man)"
+
+[[drop]]
+id = "arthur-schopenhauer/on-thinking-for-oneself"
+reason = "balance: words and the branch count; Schopenhauer was the most expendable of the branch authors with two works"
+
+[[drop]]
+id = "arthur-schopenhauer/on-the-sufferings-of-the-world"
+reason = "balance: as above; the book reached 100 with Schopenhauer out"
+
+[[drop]]
+id = "john-henry-newman/knowledge-its-own-end"
+reason = "balance: a lecture from a course (Idea of a University); the branch count stays above 30 without it"
+
+[[drop]]
+id = "jack-london/what-life-means-to-me"
+reason = "balance: the last cut to reach 100; branch stays above 30"

@@ -217,6 +217,11 @@ def cmd_essays(args: argparse.Namespace) -> int:
             if r["status"] == "error":
                 print(f"  {r['id']}: {r['reason']}")
         return 0
+    if args.action == "report":
+        from . import essays_report
+
+        print(essays_report.write_report())
+        return 0
     if args.action == "select":
         sel, problems = essay_canon.select(essay_canon.read_csv(essay_canon.LONGLIST))
         essay_canon.write_selection(sel)
@@ -227,7 +232,10 @@ def cmd_essays(args: argparse.Namespace) -> int:
         for p in problems:
             print("  PROBLEM " + p)
         return 1 if problems else 0
-    entries = [e for e in essay_canon.load_locators() if e.get("copy_text")]
+    entries = [e for e in essay_canon.load_locators() if e.get("copy_text") and not e.get("status")]
+    if args.action == "import" and not args.ids and essay_canon.SELECTION.exists():
+        chosen = {r["id"] for r in essay_canon.read_csv(essay_canon.SELECTION)}  # import the hundred
+        entries = [e for e in entries if e["id"] in chosen]
     if args.ids:
         entries = [e for e in entries if e["id"] in args.ids or e["id"].split("/")[0] in args.ids]
     people = essay_import.people_index()
@@ -341,7 +349,7 @@ def main(argv: list[str] | None = None) -> int:
     ps.set_defaults(func=cmd_poets)
 
     es = sub.add_parser("essays", help="essays book: people sync, signals, check locators, longlist, select, import")
-    es.add_argument("action", choices=["people", "signals", "check", "longlist", "select", "import"])
+    es.add_argument("action", choices=["people", "signals", "check", "longlist", "select", "import", "report"])
     es.add_argument("ids", nargs="*", help="work ids or author slugs (default: all located)")
     es.add_argument("--offline", action="store_true")
     es.add_argument("-v", "--verbose", action="store_true")
