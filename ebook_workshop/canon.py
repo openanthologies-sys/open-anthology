@@ -1013,6 +1013,7 @@ def _same_work(row: dict, wd: dict) -> bool:
     return False
 
 
+WORK_LINKS = CANON / "work-links.toml"
 COLLECTORS = {"Q2344992": "Francis James Child"}
 
 
@@ -1031,6 +1032,13 @@ def _add_wikidata_poems(rows: list[dict], old: dict, poet_of: dict, used: set) -
     by_poet: dict[str, list[dict]] = {}
     for r in rows:
         by_poet.setdefault(r["poet_slug"], []).append(r)
+    # identifications the title and first-line rules miss, each with a printed source
+    # (canon/work-links.toml): the index work then carries the Wikidata item
+    links = WORK_LINKS.exists() and tomllib.loads(WORK_LINKS.read_text(encoding="utf-8")).get("link", []) or []
+    for ln in links:
+        for r in rows:
+            if r["work_id"] == ln["work"] and not r.get("wikidata"):
+                r["wikidata"] = ln["wikidata"]
     for wd in read_csv(path):
         # Wikidata gives the collector of the Child Ballads as their author (P50); they are
         # traditional, and enter as anonymous
@@ -1072,6 +1080,8 @@ def _add_wikidata_poems(rows: list[dict], old: dict, poet_of: dict, used: set) -
             row["wikidata"], row["enwiki"] = wd["work"], wd["enwiki"]
         if row["wikidata"] != wd["work"]:
             continue
+        if not row.get("enwiki"):  # a linked work (canon/work-links.toml) takes the article too
+            row["enwiki"] = wd["enwiki"]
         row["enwikisource"] = wd["enwikisource"]
         label = wd["label"] or wd["title"]
         if label and _title_key(label) != _title_key(row["title"]):

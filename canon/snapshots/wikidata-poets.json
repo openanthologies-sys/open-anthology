@@ -1,4 +1,16 @@
 {
+ "alexander-pope": {
+  "name": "Alexander Pope",
+  "sort_name": "Pope, Alexander",
+  "born": 1688,
+  "died": 1744,
+  "wikidata": "Q164047",
+  "description": "English poet (1688–1744)",
+  "birthplace": "London",
+  "deathplace": "Twickenham",
+  "enwiki": "Alexander Pope",
+  "wikisource": "Author:Alexander Pope"
+ },
  "alfred-tennyson": {
   "name": "Alfred Tennyson",
   "sort_name": "Tennyson, Alfred",
@@ -70,6 +82,30 @@
   "deathplace": "Newport",
   "enwiki": "Clement Clarke Moore",
   "wikisource": "Author:Clement Clarke Moore"
+ },
+ "dorothea-mackellar": {
+  "name": "Dorothea Mackellar",
+  "sort_name": "Mackellar, Dorothea",
+  "born": 1885,
+  "died": 1968,
+  "wikidata": "Q963058",
+  "description": "Australian poet (1885–1968)",
+  "birthplace": "Sydney",
+  "deathplace": "Paddington",
+  "enwiki": "Dorothea Mackellar",
+  "wikisource": "Author:Isobel Marion Dorothea Mackellar"
+ },
+ "edgar-allan-poe": {
+  "name": "Edgar Allan Poe",
+  "sort_name": "Poe, Edgar Allan",
+  "born": 1809,
+  "died": 1849,
+  "wikidata": "Q16867",
+  "description": "American writer and literary critic (1809–1849)",
+  "birthplace": "Boston",
+  "deathplace": "Baltimore",
+  "enwiki": "Edgar Allan Poe",
+  "wikisource": "Author:Edgar Allan Poe"
  },
  "edmund-sears": {
   "name": "Edmund Sears",
@@ -286,6 +322,30 @@
   "deathplace": "Missolonghi",
   "enwiki": "Lord Byron",
   "wikisource": "Author:George Gordon Byron"
+ },
+ "matthew-arnold": {
+  "name": "Matthew Arnold",
+  "sort_name": "Arnold, Matthew",
+  "born": 1822,
+  "died": 1888,
+  "wikidata": "Q271032",
+  "description": "British poet and cultural critic (1822–1888)",
+  "birthplace": "Laleham",
+  "deathplace": "Liverpool",
+  "enwiki": "Matthew Arnold",
+  "wikisource": "Author:Matthew Arnold"
+ },
+ "paul-laurence-dunbar": {
+  "name": "Paul Laurence Dunbar",
+  "sort_name": "Dunbar, Paul Laurence",
+  "born": 1872,
+  "died": 1906,
+  "wikidata": "Q974678",
+  "description": "American poet, novelist, dramatist",
+  "birthplace": "Dayton",
+  "deathplace": "Dayton",
+  "enwiki": "Paul Laurence Dunbar",
+  "wikisource": "Author:Paul Laurence Dunbar"
  },
  "percy-bysshe-shelley": {
   "name": "Percy Bysshe Shelley",
