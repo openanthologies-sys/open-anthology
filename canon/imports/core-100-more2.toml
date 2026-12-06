@@ -1,0 +1,90 @@
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-three-ravens"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=There%20were%20three%20ravens%20sat%20on%20a%20tree%2C", "gutenberg:44593#first=There%20were%20three%20ravens%20sat%20on%20a%20tree%2C"]
+wikidata = "Q1982361"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/sir-patrick-spens"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=The%20king%20sits%20in%20Dunfermline%20town", "gutenberg:44593#first=The%20king%20sits%20in%20Dunfermline%20town"]
+wikidata = "Q943578"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/helen-of-kirconnell"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@103-104#start=I%20wish%20I%20were%20where%20Helen%20lies&end=Since%20my%20Love%20died%20for%20me."
+title_from = "first-line"
+witnesses = ["gutenberg:66619#first=I%20wish%20I%20were%20where%20Helen%20lies%2C", "gutenberg:19221#first=I%20wish%20I%20were%20where%20Helen%20lies%3B", "gutenberg:44593#first=I%20wish%20I%20were%20where%20Helen%20lies%2C", "gutenberg:2620#first=I%20wish%20I%20were%20where%20Helen%20lies%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-twa-corbies"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@104#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99"
+title_from = "first-line"
+witnesses = ["gutenberg:66619#first=As%20I%20was%20walking%20all%20alane", "gutenberg:19221#first=As%20I%20was%20walking%20all%20alane", "gutenberg:44593#first=As%20I%20was%20walking%20all%20alane%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/my-last-duchess"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:2620#first=Ferrara"]
+wikidata = "Q2465048"
+tier = "core"
+published = 1842
+pub_evidence = "wikidata:Q2465048 P577"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/cradle-song"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=O%20my%20deir%20hert%2C%20young%20Jesus%20sweit%2C"]
+wikidata = "Q25182955"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-knight-and-the-shepherds-daughter"
+copy = "wikisource:The English and Scottish Popular Ballads/Part 4/Chapter 110@13827895"
+witnesses = []
+wikidata = "Q7744841"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The English and Scottish Popular Ballads/Part 4/Chapter 110' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-bonny-hind"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = []
+wikidata = "Q3986048"
+tier = "core"
+published = 1771
+pub_evidence = "wikidata:Q3986048 P577"
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/the-lamb"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Lamb@13310592#start=Little%20Lamb%20who%20made%20thee&end=Little%20Lamb%20God%20bless%20thee.&occurrence=2"
+witnesses = ["gutenberg:2619#first=Little%20Lamb%2C%20who%20made%20thee%3F"]
+wikidata = "Q2062525"
+tier = "core"
+published = 1789
+pub_evidence = "wikidata:Q2062525 P577"
+# Wikisource Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf (1826), page quality 3
+

@@ -1,0 +1,241 @@
+{
+ "poem": "william-wordsworth/lucy-gray",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Wordsworth, 1815)/Volume 1/Lucy Gray@6106342#start=Or%20Solitude.&end=That%20whistles%20in%20the%20wind.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6106342&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "89c411900b83519cf376b29d854ad7bbda287bb785a05159ea017a9db98908fd",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-wordsworth/lucy-gray.1.ws.html",
+  "source": "ws:Poems by William Wordsworth (1815) Volume 1.djvu",
+  "edition": "William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+  "edition_year": 1815,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_by_William_Wordsworth_(1815)_Volume_1.djvu&oldid=11885526 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems by William Wordsworth (1815) Volume 1.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Lucy Gray",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/74",
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/75",
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/76",
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/77"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Wordsworth%2C+1815%29%2FVolume+1%2FLucy+Gray&oldid=6106342"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-wordsworth/lucy-gray.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    65,
+    65
+   ],
+   "identical_lines": 28,
+   "accidental_lines": 30,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "23:faggot-band;->fagot-brand.",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "faggot-band;",
+     "witness": "fagot-brand.",
+     "copy_text": "And snapped a faggot-band;",
+     "witness_text": "And snapped a fagot-brand.",
+     "status": "drafted"
+    },
+    {
+     "key": "38:a->the",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "a",
+     "witness": "the",
+     "copy_text": "At day-break on a hill they stood",
+     "witness_text": "At daybreak on the hill they stood",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->They wept,",
+     "copy_line": null,
+     "witness_line": 42,
+     "copy": "",
+     "witness": "They wept,",
+     "copy_text": "A furlong from their door.",
+     "witness_text": "They wept,—and, turning homeward, cried,",
+     "status": "drafted"
+    },
+    {
+     "key": "42:now they->",
+     "copy_line": 42,
+     "witness_line": null,
+     "copy": "now they",
+     "witness": "",
+     "copy_text": "And, turning homeward, now they cried",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "46:downward->downwards",
+     "copy_line": 46,
+     "witness_line": 46,
+     "copy": "downward",
+     "witness": "downwards",
+     "copy_text": "Then downward from the steep hill’s edge",
+     "witness_text": "Then downwards from the steep hill’s edge",
+     "status": "drafted"
+    },
+    {
+     "key": "49:long->low",
+     "copy_line": 49,
+     "witness_line": 49,
+     "copy": "long",
+     "witness": "low",
+     "copy_text": "And by the long stone-wall:",
+     "witness_text": "And by the low stone-wall;",
+     "status": "drafted"
+    },
+    {
+     "key": "55:The->Those",
+     "copy_line": 55,
+     "witness_line": 55,
+     "copy": "The",
+     "witness": "Those",
+     "copy_text": "The footmarks, one by one,",
+     "witness_text": "Those footmarks, one by one,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "23:faggot-band;->fagot-brand.",
+   "category": "variant",
+   "copy": "faggot-band;",
+   "witness_reading": "fagot-brand.",
+   "copy_text": "And snapped a faggot-band;",
+   "witness_text": "And snapped a fagot-brand.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "38:a->the",
+   "category": "variant",
+   "copy": "a",
+   "witness_reading": "the",
+   "copy_text": "At day-break on a hill they stood",
+   "witness_text": "At daybreak on the hill they stood",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "None:->They wept,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "They wept,",
+   "copy_text": "A furlong from their door.",
+   "witness_text": "They wept,—and, turning homeward, cried,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "42:now they->",
+   "category": "variant",
+   "copy": "now they",
+   "witness_reading": "",
+   "copy_text": "And, turning homeward, now they cried",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "46:downward->downwards",
+   "category": "variant",
+   "copy": "downward",
+   "witness_reading": "downwards",
+   "copy_text": "Then downward from the steep hill’s edge",
+   "witness_text": "Then downwards from the steep hill’s edge",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "49:long->low",
+   "category": "variant",
+   "copy": "long",
+   "witness_reading": "low",
+   "copy_text": "And by the long stone-wall:",
+   "witness_text": "And by the low stone-wall;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Or%20Solitude&end=That%20whistles%20in%20the%20wind.",
+   "difference": "55:The->Those",
+   "category": "variant",
+   "copy": "The",
+   "witness_reading": "Those",
+   "copy_text": "The footmarks, one by one,",
+   "witness_text": "Those footmarks, one by one,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -59,6 +59,30 @@
   "enwiki": "Ben Jonson",
   "wikisource": "Author:Ben Jonson"
  },
+ "carl-sandburg": {
+  "name": "Carl Sandburg",
+  "sort_name": "Sandburg, Carl",
+  "born": 1878,
+  "died": 1967,
+  "wikidata": "Q193608",
+  "description": "American writer and editor (1878–1967)",
+  "birthplace": "Galesburg",
+  "deathplace": "Flat Rock",
+  "enwiki": "Carl Sandburg",
+  "wikisource": "Author:Carl August Sandburg"
+ },
+ "christopher-marlowe": {
+  "name": "Christopher Marlowe",
+  "sort_name": "Marlowe, Christopher",
+  "born": 1564,
+  "died": 1593,
+  "wikidata": "Q28975",
+  "description": "English dramatist, poet and translator (1564–1593)",
+  "birthplace": "Canterbury",
+  "deathplace": "Deptford",
+  "enwiki": "Christopher Marlowe",
+  "wikisource": "Author:Christopher Marlowe"
+ },
  "claude-mckay": {
   "name": "Claude McKay",
   "sort_name": "McKay, Claude",
@@ -167,6 +191,30 @@
   "enwiki": "Emily Dickinson",
   "wikisource": "Author:Emily Dickinson"
  },
+ "epes-sargent": {
+  "name": "Epes Sargent",
+  "sort_name": "Sargent, Epes",
+  "born": 1813,
+  "died": 1880,
+  "wikidata": "Q4408564",
+  "description": "American editor, poet and playwright (1813-1880)",
+  "birthplace": "United States",
+  "deathplace": "Boston",
+  "enwiki": "Epes Sargent (poet)",
+  "wikisource": "Author:Epes Sargent"
+ },
+ "eugene-field": {
+  "name": "Eugene Field",
+  "sort_name": "Field, Eugene",
+  "born": 1850,
+  "died": 1895,
+  "wikidata": "Q302880",
+  "description": "American writer (1850-1895)",
+  "birthplace": "St. Louis",
+  "deathplace": "Chicago",
+  "enwiki": "Eugene Field",
+  "wikisource": "Author:Eugene Field"
+ },
  "ezra-pound": {
   "name": "Ezra Pound",
   "sort_name": "Pound, Ezra",
@@ -227,6 +275,18 @@
   "enwiki": "Henry Vaughan",
   "wikisource": "Author:Henry Vaughan"
  },
+ "john-clare": {
+  "name": "John Clare",
+  "sort_name": "Clare, John",
+  "born": 1793,
+  "died": 1864,
+  "wikidata": "Q981572",
+  "description": "English poet (1793-1864)",
+  "birthplace": "Clare Cottage",
+  "deathplace": "St Andrew's Hospital",
+  "enwiki": "John Clare",
+  "wikisource": "Author:John Clare"
+ },
  "john-donne": {
   "name": "John Donne",
   "sort_name": "Donne, John",
@@ -250,6 +310,18 @@
   "deathplace": "London",
   "enwiki": "John Dryden",
   "wikisource": "Author:John Dryden"
+ },
+ "john-greenleaf-whittier": {
+  "name": "John Greenleaf Whittier",
+  "sort_name": "Whittier, John Greenleaf",
+  "born": 1807,
+  "died": 1892,
+  "wikidata": "Q458372",
+  "description": "American Quaker poet and advocate of the abolition of slavery (1807-1892)",
+  "birthplace": "Haverhill",
+  "deathplace": "Hampton Falls",
+  "enwiki": "John Greenleaf Whittier",
+  "wikisource": "Author:John Greenleaf Whittier"
  },
  "john-keats": {
   "name": "John Keats",
@@ -286,6 +358,18 @@
   "deathplace": "Paris",
   "enwiki": "John Suckling (poet)",
   "wikisource": "Author:John Suckling"
+ },
+ "josuah-sylvester": {
+  "name": "Josuah Sylvester",
+  "sort_name": "Sylvester, Josuah",
+  "born": 1563,
+  "died": 1618,
+  "wikidata": "Q14395605",
+  "description": "English poet",
+  "birthplace": "Kent",
+  "deathplace": "Middelburg",
+  "enwiki": "Josuah Sylvester",
+  "wikisource": "Author:Josuah Sylvester"
  },
  "joyce-kilmer": {
   "name": "Joyce Kilmer",
@@ -519,6 +603,68 @@
   "enwiki": "Thomas Campbell (poet)",
   "wikisource": "Author:Thomas Campbell (1777-1844)"
  },
+ "thomas-carew": {
+  "name": "Thomas Carew",
+  "sort_name": "Carew, Thomas",
+  "born": "",
+  "died": "",
+  "wikidata": "Q2040910",
+  "description": "English poet",
+  "birthplace": "London",
+  "deathplace": "",
+  "enwiki": "Thomas Carew",
+  "wikisource": "Author:Thomas Carew",
+  "sort_year": "1594",
+  "sort_year_evidence": "wikidata:Q2040910 P569 earliest of [1594, 1595]"
+ },
+ "thomas-hardy": {
+  "name": "Thomas Hardy",
+  "sort_name": "Hardy, Thomas",
+  "born": 1840,
+  "died": 1928,
+  "wikidata": "Q132805",
+  "description": "English novelist and poet (1840–1928)",
+  "birthplace": "Dorchester",
+  "deathplace": "Dorchester",
+  "enwiki": "Thomas Hardy",
+  "wikisource": "Author:Thomas Hardy"
+ },
+ "thomas-hood": {
+  "name": "Thomas Hood",
+  "sort_name": "Hood, Thomas",
+  "born": 1799,
+  "died": 1845,
+  "wikidata": "Q722533",
+  "description": "British writer; (1799-1845)",
+  "birthplace": "London",
+  "deathplace": "Madagascar",
+  "enwiki": "Thomas Hood",
+  "wikisource": "Author:Thomas Hood (1799-1845)"
+ },
+ "thomas-nashe": {
+  "name": "Thomas Nashe",
+  "sort_name": "Nashe, Thomas",
+  "born": 1567,
+  "died": 1601,
+  "wikidata": "Q443042",
+  "description": "English Elizabethan pamphleteer and poet",
+  "birthplace": "Lowestoft",
+  "deathplace": "London",
+  "enwiki": "Thomas Nashe",
+  "wikisource": "Author:Thomas Nashe"
+ },
+ "wallace-stevens": {
+  "name": "Wallace Stevens",
+  "sort_name": "Stevens, Wallace",
+  "born": 1879,
+  "died": 1955,
+  "wikidata": "Q166835",
+  "description": "American poet (1879–1955)",
+  "birthplace": "Reading",
+  "deathplace": "Hartford",
+  "enwiki": "Wallace Stevens",
+  "wikisource": "Author:Wallace Stevens"
+ },
  "walt-whitman": {
   "name": "Walt Whitman",
   "sort_name": "Whitman, Walt",
@@ -542,6 +688,30 @@
   "deathplace": "London",
   "enwiki": "William Blake",
   "wikisource": "Author:William Blake"
+ },
+ "william-butler-yeats": {
+  "name": "William Butler Yeats",
+  "sort_name": "Yeats, William Butler",
+  "born": 1865,
+  "died": 1939,
+  "wikidata": "Q40213",
+  "description": "Irish poet and playwright (1865–1939)",
+  "birthplace": "Sandymount",
+  "deathplace": "Menton",
+  "enwiki": "W. B. Yeats",
+  "wikisource": "Author:William Butler Yeats"
+ },
+ "william-collins": {
+  "name": "William Collins",
+  "sort_name": "Collins, William",
+  "born": 1721,
+  "died": 1759,
+  "wikidata": "Q919133",
+  "description": "English poet, born 1721",
+  "birthplace": "Chichester",
+  "deathplace": "Chichester",
+  "enwiki": "William Collins (poet)",
+  "wikisource": "Author:William Collins (1721-1759)"
  },
  "william-ernest-henley": {
   "name": "William Ernest Henley",

@@ -59,11 +59,18 @@ MAX_WHOLE_LINES = 300  # longer, and a work known only from Wikidata needs a nam
 
 
 def located() -> dict[str, dict]:
-    """work_id -> drafted or hand-pointed import entry with a copy-text locator."""
+    """work_id -> drafted or hand-pointed import entry with a copy-text locator.
+
+    Works on a held list (canon/imports/*-held.txt: "poet/slug (work_id) reason") are left out:
+    their copy-text was imported and failed the release gate, so they cannot be chosen until
+    the entry is re-pointed."""
+    held = set()
+    for f in IMPORTS.glob("*-held.txt"):
+        held |= set(re.findall(r"\(([^)\s]+)\)", f.read_text(encoding="utf-8")))
     out: dict[str, dict] = {}
     for f in sorted(IMPORTS.glob("*.toml")):
         for e in tomllib.loads(f.read_text(encoding="utf-8")).get("poem", []):
-            if e.get("work_id") and e.get("copy"):
+            if e.get("work_id") and e.get("copy") and e["work_id"] not in held:
                 out.setdefault(e["work_id"], e)
     return out
 
@@ -131,8 +138,11 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
         m = read_front_matter(f)
         k = m.get("work_id") or by_qid.get(m.get("wikidata", ""))
         if k:
-            loc.setdefault(k, {"copy": m.get("copy_text", ""), "published": m.get("published", ""),
-                               "pub_evidence": m.get("pub_evidence", ""), "imported": f"{f.parent.name}/{f.stem}"})
+            e = loc.setdefault(k, {"copy": m.get("copy_text", "")})
+            # the imported poem's year (perhaps set at import from its edition) is the one that holds
+            if m.get("pub_evidence"):
+                e = loc[k] = {**e, "published": m.get("published", ""), "pub_evidence": m["pub_evidence"]}
+            e["imported"] = f"{f.parent.name}/{f.stem}"
 
     def info(wid: str) -> dict:
         w = works[wid]

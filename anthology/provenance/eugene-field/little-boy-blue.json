@@ -1,0 +1,115 @@
+{
+ "poem": "eugene-field/little-boy-blue",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Childhood/Little Boy Blue@14241497#start=THE%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=%E2%86%91%20Cooing%20Dove",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14241497&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "70f4e830b980443f1bf6ac86f82f2fec3cbdf9901ccb1dd3aae52ff5c75e0165",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/eugene-field/little-boy-blue.1.ws.html",
+  "source": "ws:Field Poems of Childhood.djvu",
+  "edition": "Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Field_Poems_of_Childhood.djvu&oldid=11773101 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Field Poems of Childhood.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Little Boy Blue",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Field Poems of Childhood.djvu/92",
+   "Page:Field Poems of Childhood.djvu/93"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Childhood%2FLittle+Boy+Blue&oldid=14241497"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=The%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=Since%20he%20kissed%20them%20and%20put%20them%20there.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/eugene-field/little-boy-blue.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:staunch->stanch",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "staunch",
+     "witness": "stanch",
+     "copy_text": "But sturdy and staunch he stands;",
+     "witness_text": "But sturdy and stanch he stands;",
+     "status": "accepted"
+    },
+    {
+     "key": "17:Aye,->Ay,",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Aye,",
+     "witness": "Ay,",
+     "copy_text": "Aye, faithful to Little Boy Blue they stand,",
+     "witness_text": "Ay, faithful to Little Boy Blue they stand,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=The%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=Since%20he%20kissed%20them%20and%20put%20them%20there.",
+   "difference": "2:staunch->stanch",
+   "category": "spelling",
+   "copy": "staunch",
+   "witness_reading": "stanch",
+   "copy_text": "But sturdy and staunch he stands;",
+   "witness_text": "But sturdy and stanch he stands;",
+   "proposal": "copy",
+   "reason": "spelling only: 'staunch' in the copy-text edition, 'stanch' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AField_Poems_of_Childhood.djvu/92",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=The%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=Since%20he%20kissed%20them%20and%20put%20them%20there.",
+   "difference": "17:Aye,->Ay,",
+   "category": "variant",
+   "copy": "Aye,",
+   "witness_reading": "Ay,",
+   "copy_text": "Aye, faithful to Little Boy Blue they stand,",
+   "witness_text": "Ay, faithful to Little Boy Blue they stand,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AField_Poems_of_Childhood.djvu/92",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "poem": "thomas-hood/the-bridge-of-sighs",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Thomas Hood/The Bridge of Sighs@14960508#start=One%20more%20unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14960508&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "26318ba345d1e325b563507ba4514ce75bfb23edc915f5546a014ce33c40bec8",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-hood/the-bridge-of-sighs.1.ws.html",
+  "source": "ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf",
+  "edition": "Thomas Hood, The Poetical Works of Thomas Hood (New York, G. P. Putnam's sons, 1873)",
+  "edition_year": 1873,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_(IA_poeticalworksoft02hood).pdf&oldid=14963571 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Bridge of Sighs",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/63",
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/64",
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/65",
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/66"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Thomas+Hood%2FThe+Bridge+of+Sighs&oldid=14960508"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=One%20more%20Unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-hood/the-bridge-of-sighs.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    106,
+    106
+   ],
+   "identical_lines": 85,
+   "accidental_lines": 19,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "24:dishonor,->dishonour,",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "dishonor,",
+     "witness": "dishonour,",
+     "copy_text": "Past all dishonor,",
+     "witness_text": "Past all dishonour,",
+     "status": "accepted"
+    },
+    {
+     "key": "91:Through->Thro’",
+     "copy_line": 91,
+     "witness_line": 91,
+     "copy": "Through",
+     "witness": "Thro’",
+     "copy_text": "Through muddy impurity,",
+     "witness_text": "Thro’ muddy impurity,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-hood/the-bridge-of-sighs.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    106,
+    106
+   ],
+   "identical_lines": 79,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "24:dishonor,->dishonour,",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "dishonor,",
+     "witness": "dishonour,",
+     "copy_text": "Past all dishonor,",
+     "witness_text": "Past all dishonour,",
+     "status": "accepted"
+    },
+    {
+     "key": "91:Through->Thro’",
+     "copy_line": 91,
+     "witness_line": 91,
+     "copy": "Through",
+     "witness": "Thro’",
+     "copy_text": "Through muddy impurity,",
+     "witness_text": "Thro’ muddy impurity,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=One%20more%20Unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
+   "difference": "24:dishonor,->dishonour,",
+   "category": "spelling",
+   "copy": "dishonor,",
+   "witness_reading": "dishonour,",
+   "copy_text": "Past all dishonor,",
+   "witness_text": "Past all dishonour,",
+   "proposal": "copy",
+   "reason": "spelling only: 'dishonor,' in the copy-text edition, 'dishonour,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/64",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=One%20more%20Unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
+   "difference": "91:Through->Thro’",
+   "category": "check-scan",
+   "copy": "Through",
+   "witness_reading": "Thro’",
+   "copy_text": "Through muddy impurity,",
+   "witness_text": "Thro’ muddy impurity,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
+   "difference": "24:dishonor,->dishonour,",
+   "category": "spelling",
+   "copy": "dishonor,",
+   "witness_reading": "dishonour,",
+   "copy_text": "Past all dishonor,",
+   "witness_text": "Past all dishonour,",
+   "proposal": "copy",
+   "reason": "spelling only: 'dishonor,' in the copy-text edition, 'dishonour,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/64",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
+   "difference": "91:Through->Thro’",
+   "category": "check-scan",
+   "copy": "Through",
+   "witness_reading": "Thro’",
+   "copy_text": "Through muddy impurity,",
+   "witness_text": "Thro’ muddy impurity,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

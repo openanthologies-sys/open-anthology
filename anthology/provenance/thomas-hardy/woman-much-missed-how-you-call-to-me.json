@@ -1,0 +1,85 @@
+{
+ "poem": "thomas-hardy/woman-much-missed-how-you-call-to-me",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Satires of Circumstance (1915).pdf@125#start=Woman%20much%20missed%2C%20how%20you%20call%20to%20me.%20call%20to%20me%2C&end=December%201912.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Satires+of+Circumstance+%281915%29.pdf%22+from%3D125+to%3D125+%2F%3E&title=Satires+of+Circumstance+%281915%29.pdf",
+  "sha256": "9e5a302009dd488865b2baa0ee6bde56a744e08abd5ffe8424b746d2583b749a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-hardy/woman-much-missed-how-you-call-to-me.1.ws.html",
+  "source": "ws:Satires of Circumstance (1915).pdf",
+  "edition": "Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)",
+  "edition_year": 1914,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Satires_of_Circumstance_(1915).pdf&oldid=16300825 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Satires of Circumstance (1915).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Woman much missed, how you call to me. call to me",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Satires of Circumstance (1915).pdf/125"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ASatires_of_Circumstance_%281915%29.pdf/125"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=Woman%20much%20missed%2C%20how%20you%20call%20to%20me%2C%20call%20to%20me%2C&end=And%20the%20woman%20calling.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/thomas-hardy/woman-much-missed-how-you-call-to-me.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    17,
+    16
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "17:December 1912.->",
+     "copy_line": 17,
+     "witness_line": null,
+     "copy": "December 1912.",
+     "witness": "",
+     "copy_text": "_December_ 1912.",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=Woman%20much%20missed%2C%20how%20you%20call%20to%20me%2C%20call%20to%20me%2C&end=And%20the%20woman%20calling.",
+   "difference": "17:December 1912.->",
+   "category": "variant",
+   "copy": "December 1912.",
+   "witness_reading": "",
+   "copy_text": "_December_ 1912.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASatires_of_Circumstance_%281915%29.pdf/125",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

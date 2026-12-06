@@ -158,6 +158,15 @@ Drafts: version 129
 | version | 36 | to | unto | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 | version | 37 | ‘Nae langer she wept her tears were a spent Despair it was come, and she thought | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 
+## anonymous/i-wish-i-were-where-helen-lies (level 2, tier core)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | Unknown | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/103) |
+
 ## claude-mckay/if-we-must-die (level 1, tier core-pending)
 
 Copy-text: Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)  
@@ -168,6 +177,15 @@ Drafts: variant 3
 | variant | 5 | O | oh, | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79) |
 | variant | 9 | O | Oh, | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79) |
 | variant | 10 | show us | still be | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79) |
+
+## claude-mckay/to-the-white-fiends (level 1, tier core-pending)
+
+Copy-text: The Book of American Negro Poetry, ed. James Weldon Johnson (New York, Harcourt, Brace and company, 1922)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | even | every | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AThe_book_of_American_negro_poetry.djvu/187) |
 
 ## clement-clarke-moore/a-visit-from-st-nicholas (level 1, tier core-pending)
 
@@ -206,6 +224,15 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | None | — | Edna St. Vincent Millay [1892- | gutenberg:2621 | [page](https://en.wikisource.org/w/index.php?title=Poems+%28Millay%29%2FGod%27s+World&oldid=14583883) |
+
+## eugene-field/little-boy-blue (level 1, tier core-pending)
+
+Copy-text: Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 17 | Aye, | Ay, | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AField_Poems_of_Childhood.djvu/92) |
 
 ## george-wither/shall-i-wasting-in-despair (level 1, tier core-pending)
 
@@ -251,6 +278,27 @@ Drafts: check-scan 3, version 34
 | version | 30 | Who | That | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 | version | 30 | dare to | dares her | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 | version | 32 | though | how | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
+
+## john-donne/a-hymn-to-god-the-father (level 1, tier core-pending)
+
+Copy-text: The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 8 | sin | sins | gutenberg:66619 |  |
+| variant | 13 | I have | I’ve | gutenberg:66619 |  |
+
+## john-greenleaf-whittier/maud-muller (level 1, tier core-pending)
+
+Copy-text: John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | health | wealth | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/79) |
+| variant | 10 | tilled | filled | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/79) |
+| variant | 105 | of | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/80) |
 
 ## john-keats/la-belle-dame-sans-merci (level 1, tier core-pending)
 
@@ -511,6 +559,15 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | 30 | Amen. | — | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FRecessional&oldid=14876904) |
 
+## rupert-brooke/the-old-vicarage-grantchester (level 1, tier core-pending)
+
+Copy-text: Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 34 | εἴθε γενοίμην would I were In Grantchester, in Grantchester! Some, it may be, ca | — | gutenberg:9484 | [page](https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66) |
+
 ## samuel-taylor-coleridge/kubla-khan (level 1, tier core-pending)
 
 Copy-text: The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)  
@@ -543,6 +600,52 @@ Drafts: check-scan 2, variant 1
 | check-scan | 29 | havock | havoc | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
 | variant | None | — | Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fa | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331) |
 
+## thomas-carew/he-that-loves-a-rosy-cheek (level 2, tier core)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | No tears, Celia, now shall win My resolved heart to return; I have searched thy  | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90) |
+
+## thomas-hardy/woman-much-missed-how-you-call-to-me (level 1, tier core-pending)
+
+Copy-text: Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 17 | December 1912. | — | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3ASatires_of_Circumstance_%281915%29.pdf/125) |
+
+## thomas-hood/the-bridge-of-sighs (level 1, tier core-pending)
+
+Copy-text: Thomas Hood, The Poetical Works of Thomas Hood (New York, G. P. Putnam's sons, 1873)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 91 | Through | Thro’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66) |
+| check-scan | 91 | Through | Thro’ | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66) |
+
+## wallace-stevens/complacencies-of-the-peignoir-and-late (level 1, tier core-pending)
+
+Copy-text: Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 10 | sonic | some | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113) |
+
+## wallace-stevens/peter-quince-at-the-clavier (level 3, tier core)
+
+Copy-text: Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | In the green water, clear and warm, Susanna lay. She searched The touch of sprin | gutenberg:65807 | [page](https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FPeter+Quince+at+the+Clavier&oldid=13726154) |
+
 ## william-blake/introduction (level 1, tier core-pending)
 
 Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
@@ -565,6 +668,62 @@ Drafts: check-scan 2
 | check-scan | 16 | Is | Are | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 | check-scan | 16 | Is | Are | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 
+## william-collins/to-evening (level 1, tier core-pending)
+
+Copy-text: William Collins, The Poetical Works of William Collins (London, William Pickering, 1830)  
+Drafts: check-scan 11, variant 1, version 36
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 3 | brawling | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 4 | 4 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 10 | 10 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 15 | 15 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 20 | 20 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 25 | 25 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 29 | let me rove | lead, calm votaress, where | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 29 | wild and heathy scene; | sheety lake Cheers the lone heath, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | find | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | ruin, ’midst | time-hallow’d pile, Or upland fallows grey Reflect | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | dreary dells, 30 Whose walls more awful nod By thy religious gleams. | last cool gleam. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 35 | 35 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 40 | 40 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 45 | 45 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 49 | 49 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 50 | smiling Peace, | rose-lipp’d Health | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 52 | love | hymn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 53 | Variations. | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| check-scan | 3 | brawling | solemn | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| check-scan | 4 | 4 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| check-scan | 10 | 10 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| check-scan | 15 | 15 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| check-scan | 20 | 20 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| check-scan | 25 | 25 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| variant | 30 | 30 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| check-scan | 35 | 35 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| check-scan | 40 | 40 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| check-scan | 45 | 45 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| check-scan | 49 | 49 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| check-scan | 53 | Variations. | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 3 | brawling | solemn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 4 | 4 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 10 | 10 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
+| version | 15 | 15 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 20 | 20 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 25 | 25 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 29 | let me rove | lead, calm votaress, where | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 29 | wild and heathy scene; | sheety lake Cheers the lone heath, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | find | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | ruin, ’midst | time-hallowed pile, Or upland fallows gray Reflect | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 30 | dreary dells, 30 Whose walls more awful nod By thy religious gleams. | last cool gleam. | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
+| version | 35 | 35 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 40 | 40 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 45 | 45 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
+| version | 49 | 49 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 52 | love | hymn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 52 | favourite | favorite | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| version | 53 | Variations. | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+
 ## william-miller/willie-winkie (level 1, tier core-pending)
 
 Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
@@ -585,6 +744,21 @@ Drafts: check-scan 2
 |---|---|---|---|---|---|
 | check-scan | 6 | possess’d, | possest, | gutenberg:66619 |  |
 | check-scan | 6 | possess’d, | possest, | gutenberg:19221 |  |
+
+## william-wordsworth/lucy-gray (level 1, tier core-pending)
+
+Copy-text: William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)  
+Drafts: variant 7
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 23 | faggot-band; | fagot-brand. | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75) |
+| variant | 38 | a | the | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75) |
+| variant | None | — | They wept, | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
+| variant | 42 | now they | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
+| variant | 46 | downward | downwards | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
+| variant | 49 | long | low | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
+| variant | 55 | The | Those | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
 
 ## william-wordsworth/the-solitary-reaper (level 1, tier core-pending)
 

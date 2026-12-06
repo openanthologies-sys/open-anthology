@@ -1,0 +1,42 @@
+{
+ "poem": "epes-sargent/a-life-on-the-ocean-wave",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%21&end=A%20life%20on%20the%20ocean%20wave%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13095738&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f8f50f6e692ffcb88a64e1fda9acc42b3eb44ed05ae0b34e1db7d7d2aa2fe3fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/epes-sargent/a-life-on-the-ocean-wave.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Life on the Ocean Wave",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/124"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FA+Life+on+the+Ocean+Wave&oldid=13095738"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:2621#first=A%20life%20on%20the%20ocean%20wave%2C",
+   "error": "PG #2621: 3 places start like 'A life on the ocean wave,' (lines [16045, 16020, 16018]); give occurrence"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

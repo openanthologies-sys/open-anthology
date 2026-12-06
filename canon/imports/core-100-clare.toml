@@ -1,0 +1,15 @@
+# John Clare, "I Am": the familiar text, from the scan-backed Wikisource transcription (page
+# quality 3) of Life and Remains of John Clare (1873), where it is quoted in the editor's prose
+# without a heading. Title from Wikidata Q5975921's label and PG #8672's heading "I Am".
+# Witnesses: the Oxford Book of English Verse (PG #66619, no. 621) and the PG transcription of
+# Life and Remains (#9156). PG #8672 prints the manuscript version and is not a witness.
+
+[[poem]]
+poet = "john-clare"
+work_id = "john-clare/written-in-northampton-county-asylum"
+copy = "wspages:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf@149#start=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F&end=The%20grass%20below%3B%20above%2C%20the%20vaulted%20sky."
+title = "I Am"
+witnesses = ["gutenberg:66619#first=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F", "gutenberg:9156#start=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F&end=The%20grass%20below%3B%20above%2C%20the%20vaulted%20sky."]
+wikidata = "Q5975921"
+lines = 18
+tier = "core"

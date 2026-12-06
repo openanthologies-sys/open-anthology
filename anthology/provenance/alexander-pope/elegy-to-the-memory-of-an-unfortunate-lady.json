@@ -153,21 +153,6 @@
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
-   "difference": "5:Oh,->O,",
-   "category": "variant",
-   "copy": "Oh,",
-   "witness_reading": "O,",
-   "copy_text": "Oh, ever beauteous, ever friendly! tell,",
-   "witness_text": "O, ever beauteous, ever friendly! tell,",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI.",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
    "difference": "18:prisoners->pris’ners",
    "category": "spelling",
    "copy": "prisoners",
@@ -219,6 +204,21 @@
    "accepted_by": "rule",
    "rule": "same-word-spelling",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
+   "difference": "5:Oh,->O,",
+   "category": "variant",
+   "copy": "Oh,",
+   "witness_reading": "O,",
+   "copy_text": "Oh, ever beauteous, ever friendly! tell,",
+   "witness_text": "O, ever beauteous, ever friendly! tell,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",

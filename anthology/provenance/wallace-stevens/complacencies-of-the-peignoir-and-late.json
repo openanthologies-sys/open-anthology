@@ -1,0 +1,89 @@
+{
+ "poem": "wallace-stevens/complacencies-of-the-peignoir-and-late",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@113-115#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Poetry%2C+a+magazine+of+verse%2C+Volume+7+%28October+1915-March+1916%29.djvu%22+from%3D113+to%3D115+%2F%3E&title=Poetry%2C+a+magazine+of+verse%2C+Volume+7+%28October+1915-March+1916%29.djvu",
+  "sha256": "e985c87bef64eeadc891557856c79b42fccc53270fa8ef2daa63f40d8b3860c5",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/wallace-stevens/complacencies-of-the-peignoir-and-late.1.ws.html",
+  "source": "ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu",
+  "edition": "Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poetry,_a_magazine_of_verse,_Volume_7_(October_1915-March_1916).djvu&oldid=7063164 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Complacencies of the peignoir, and late",
+  "title_source": "first line",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu/113",
+   "Page:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu/114",
+   "Page:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu/115"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/wallace-stevens/complacencies-of-the-peignoir-and-late.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    75,
+    75
+   ],
+   "identical_lines": 68,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "10:sonic->some",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "sonic",
+     "witness": "some",
+     "copy_text": "Seem things in sonic procession of the dead,",
+     "witness_text": "Seem things in some procession of the dead,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
+   "difference": "10:sonic->some",
+   "category": "variant",
+   "copy": "sonic",
+   "witness_reading": "some",
+   "copy_text": "Seem things in sonic procession of the dead,",
+   "witness_text": "Seem things in some procession of the dead,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

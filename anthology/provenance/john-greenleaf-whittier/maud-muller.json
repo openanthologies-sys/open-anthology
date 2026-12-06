@@ -1,0 +1,165 @@
+{
+ "poem": "john-greenleaf-whittier/maud-muller",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poetical Works of John Greenleaf Whittier/Maud Muller@14362970#start=Maud%20Muller%20on%20a%20summer%E2%80%99s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14362970&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cf56c987dbe5c289260a1442e1dfedb84f1d39246afd05fec2a590f347b5f9ed",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-greenleaf-whittier/maud-muller.1.ws.html",
+  "source": "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu",
+  "edition": "John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+  "edition_year": 1895,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Complete_Poetical_Works_of_John_Greenleaf_Whittier_(1895).djvu&oldid=16114115 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Maud Muller",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Complete Poetical Works of John Greenleaf Whittier (1895).djvu/79",
+   "Page:Complete Poetical Works of John Greenleaf Whittier (1895).djvu/80"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+John+Greenleaf+Whittier%2FMaud+Muller&oldid=14362970"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/john-greenleaf-whittier/maud-muller.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    110,
+    110
+   ],
+   "identical_lines": 104,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:health->wealth",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "health",
+     "witness": "wealth",
+     "copy_text": "Beneath her torn hat glowed the health",
+     "witness_text": "Beneath her torn hat glowed the wealth",
+     "status": "drafted"
+    },
+    {
+     "key": "10:tilled->filled",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "tilled",
+     "witness": "filled",
+     "copy_text": "And a nameless longing tilled her breast,—",
+     "witness_text": "And a nameless longing filled her breast, -",
+     "status": "drafted"
+    },
+    {
+     "key": "93:spinnet->spinet",
+     "copy_line": 93,
+     "witness_line": 93,
+     "copy": "spinnet",
+     "witness": "spinet",
+     "copy_text": "The weary wheel to a spinnet turned,",
+     "witness_text": "The weary wheel to a spinet turned,",
+     "status": "accepted"
+    },
+    {
+     "key": "105:of->",
+     "copy_line": 105,
+     "witness_line": null,
+     "copy": "of",
+     "witness": "",
+     "copy_text": "For of all sad words of tongue or pen,",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "difference": "3:health->wealth",
+   "category": "variant",
+   "copy": "health",
+   "witness_reading": "wealth",
+   "copy_text": "Beneath her torn hat glowed the health",
+   "witness_text": "Beneath her torn hat glowed the wealth",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/79",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "difference": "10:tilled->filled",
+   "category": "variant",
+   "copy": "tilled",
+   "witness_reading": "filled",
+   "copy_text": "And a nameless longing tilled her breast,—",
+   "witness_text": "And a nameless longing filled her breast, -",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/79",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "difference": "93:spinnet->spinet",
+   "category": "spelling",
+   "copy": "spinnet",
+   "witness_reading": "spinet",
+   "copy_text": "The weary wheel to a spinnet turned,",
+   "witness_text": "The weary wheel to a spinet turned,",
+   "proposal": "copy",
+   "reason": "spelling only: 'spinnet' in the copy-text edition, 'spinet' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/80",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "difference": "105:of->",
+   "category": "variant",
+   "copy": "of",
+   "witness_reading": "",
+   "copy_text": "For of all sad words of tongue or pen,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/80",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

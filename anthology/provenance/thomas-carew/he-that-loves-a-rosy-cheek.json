@@ -1,0 +1,125 @@
+{
+ "poem": "thomas-carew/he-that-loves-a-rosy-cheek",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@90#start=He%20that%20loves%20a%20rosy%20cheek&end=Lovely%20cheeks%20or%20lips%20or%20eyes.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D90+to%3D90+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "ceff7830de3133a16a691e69094c846a62332b13e9c16f3c8d0d4a31016228ef",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-carew/he-that-loves-a-rosy-cheek.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "He that loves a rosy cheek",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/90"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=He%20that%20loves%20a%20rosy%20cheek%2C&end=Lovely%20cheeks%20or%20lips%20or%20eyes.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-carew/he-that-loves-a-rosy-cheek.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=He%20that%20loves%20a%20rosy%20cheek&end=Lovely%20cheeks%20or%20lips%20or%20eyes.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-carew/he-that-loves-a-rosy-cheek.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=He%20that%20loves%20a%20rosy%20cheek%2C&end=That%20love%20to%20her%20I%20cast%20away.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/thomas-carew/he-that-loves-a-rosy-cheek.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    12,
+    20
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->No tears, Celia, now shall win My resolved heart to return; I have searched thy soul within, And find naught but pride and scorn; I have learned thy arts, and now Can disdain as much as thou. Some power, in my revenge, convey That love to her I cast away.",
+     "copy_line": null,
+     "witness_line": 13,
+     "copy": "",
+     "witness": "No tears, Celia, now shall win My resolved heart to return; I have searched thy soul within, And find naught but pride and scorn; I have learned thy arts, and now Can disdain as much as thou. Some power, in my revenge, convey That love to her I cast away.",
+     "copy_text": "Lovely cheeks or lips or eyes.",
+     "witness_text": "No tears, Celia, now shall win",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=He%20that%20loves%20a%20rosy%20cheek%2C&end=That%20love%20to%20her%20I%20cast%20away.",
+   "difference": "None:->No tears, Celia, now shall win My resolved heart to return; I have searched thy soul within, And find naught but pride and scorn; I have learned thy arts, and now Can disdain as much as thou. Some power, in my revenge, convey That love to her I cast away.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "No tears, Celia, now shall win My resolved heart to return; I have searched thy soul within, And find naught but pride and scorn; I have learned thy arts, and now Can disdain as much as thou. Some power, in my revenge, convey That love to her I cast away.",
+   "copy_text": "Lovely cheeks or lips or eyes.",
+   "witness_text": "No tears, Celia, now shall win",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:19221"
+ ]
+}

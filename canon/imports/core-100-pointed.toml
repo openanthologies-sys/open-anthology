@@ -1,0 +1,23 @@
+# Copy-texts pointed by hand on scan-backed Wikisource pages (quality 4); anchors copied from the
+# page wikitext by code (small-caps template and line breaks removed).
+
+[[poem]]
+poet = "christopher-marlowe"
+work_id = "christopher-marlowe/the-passionate-shepherd-to-his-love"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@20#start=Come%20live%20with%20me%20and%20be%20my%20Love%2C&end=Then%20live%20with%20me%20and%20be%20my%20Love."
+title_from = "first-line"
+witnesses = ["gutenberg:19221#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C", "gutenberg:2620#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C"]
+lines = 28
+tier = "core"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/daffodils"
+copy = "wspages:Poems by William Wordsworth (1815) Volume 1.djvu@388-389#start=I%20wandered%20lonely%20as%20a%20Cloud&end=And%20dances%20with%20the%20Daffodils."
+title_from = "first-line"
+witnesses = ["gutenberg:19221#first=I%20wandered%20lonely%20as%20a%20Cloud", "gutenberg:66619#first=I%20wandered%20lonely%20as%20a%20Cloud"]
+wikidata = "Q2295398"
+published = "1807"
+pub_evidence = "wikidata:Q2295398 P577"
+lines = 24
+tier = "core"

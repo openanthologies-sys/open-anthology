@@ -876,21 +876,6 @@
  "adjudications": [
   {
    "witness": "gutenberg:19221#start=Hence%2C%20loath%C3%A9d%20Melancholy%2C&end=Mirth%2C%20with%20thee%20I%20mean%20to%20live.",
-   "difference": "70:landskip->landscape",
-   "category": "variant",
-   "copy": "landskip",
-   "witness_reading": "landscape",
-   "copy_text": "Whilst the landskip round it measures:",
-   "witness_text": "Whilst the landscape round it measures;",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:19221#start=Hence%2C%20loath%C3%A9d%20Melancholy%2C&end=Mirth%2C%20with%20thee%20I%20mean%20to%20live.",
    "difference": "84:savory->savoury",
    "category": "supported",
    "copy": "savory",
@@ -1536,21 +1521,6 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
-  },
-  {
-   "witness": "gutenberg:66619#start=Hence%20loath%C3%A8d%20Melancholy&end=Mirth%20with%20thee%2C%20I%20mean%20to%20live.",
-   "difference": "70:landskip->Lantskip",
-   "category": "variant",
-   "copy": "landskip",
-   "witness_reading": "Lantskip",
-   "copy_text": "Whilst the landskip round it measures:",
-   "witness_text": "Whilst the Lantskip round it measures,",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
   },
   {
    "witness": "gutenberg:66619#start=Hence%20loath%C3%A8d%20Melancholy&end=Mirth%20with%20thee%2C%20I%20mean%20to%20live.",
@@ -2325,6 +2295,36 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=Hence%2C%20loath%C3%A9d%20Melancholy%2C&end=Mirth%2C%20with%20thee%20I%20mean%20to%20live.",
+   "difference": "70:landskip->landscape",
+   "category": "variant",
+   "copy": "landskip",
+   "witness_reading": "landscape",
+   "copy_text": "Whilst the landskip round it measures:",
+   "witness_text": "Whilst the landscape round it measures;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Hence%20loath%C3%A8d%20Melancholy&end=Mirth%20with%20thee%2C%20I%20mean%20to%20live.",
+   "difference": "70:landskip->Lantskip",
+   "category": "variant",
+   "copy": "landskip",
+   "witness_reading": "Lantskip",
+   "copy_text": "Whilst the landskip round it measures:",
+   "witness_text": "Whilst the Lantskip round it measures,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   }
  ],
  "scan_checks": [],

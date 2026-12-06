@@ -1,0 +1,92 @@
+{
+ "poem": "ralph-waldo-emerson/uriel",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Emerson, 1847)/Uriel@5258674#start=It%20fell%20in%20the%20ancient%20periods%2C&end=And%20the%20gods%20shook%2C%20they%20knew%20not%20why.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=5258674&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4e68b75429a4e135cd4e1b45e3aa9a8264c325b429b4dd71430bf259c52969cb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/ralph-waldo-emerson/uriel.1.ws.html",
+  "source": "ws:Poems, Emerson, 1847.djvu",
+  "edition": "Ralph Waldo Emerson, Poems (Boston, James Munroe and Company, 1847)",
+  "edition_year": 1847,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_Emerson,_1847.djvu&oldid=11211386 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, Emerson, 1847.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Uriel",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, Emerson, 1847.djvu/39",
+   "Page:Poems, Emerson, 1847.djvu/40",
+   "Page:Poems, Emerson, 1847.djvu/41"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Emerson%2C+1847%29%2FUriel&oldid=5258674"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=It%20fell%20in%20the%20ancient%20periods&end=And%20the%20gods%20shook%2C%20they%20knew%20not%20why.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/ralph-waldo-emerson/uriel.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    56,
+    56
+   ],
+   "identical_lines": 43,
+   "accidental_lines": 12,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "8:Said->Sayd",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "Said",
+     "witness": "Sayd",
+     "copy_text": "Said overheard the young gods talking;",
+     "witness_text": "Sayd overheard the young gods talking;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=It%20fell%20in%20the%20ancient%20periods&end=And%20the%20gods%20shook%2C%20they%20knew%20not%20why.",
+   "difference": "8:Said->Sayd",
+   "category": "spelling",
+   "copy": "Said",
+   "witness_reading": "Sayd",
+   "copy_text": "Said overheard the young gods talking;",
+   "witness_text": "Sayd overheard the young gods talking;",
+   "proposal": "copy",
+   "reason": "spelling only: 'Said' in the copy-text edition, 'Sayd' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Emerson%2C_1847.djvu/39",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619"
+ ]
+}
