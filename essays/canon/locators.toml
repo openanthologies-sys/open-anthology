@@ -1383,3 +1383,470 @@ title = "Petition of the Manufacturers of Candles"
 copy_text = { source = "gutenberg:44145", start = "VII. OF THE MANUFACTURERS", stop = "VIII. DIFFERENTIAL DUTIES." }
 published = { year = 1850, basis = "author-death" }
 translation = { year = 1873, source = "gutenberg:44145", line = "1873", what = "title page of the copy-text edition (Edinburgh: Oliver and Boyd)" }
+
+[[work]]
+id = "charles-darwin/recapitulation-and-conclusion"
+lead = "plan §4: Darwin, Origin ch. 14 \"Recapitulation and Conclusion\" (#1228)"
+author = "charles-darwin"
+strand = "lineage"
+themes = ["knowledge and science", "nature and place"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Recapitulation and Conclusion"
+copy_text = { source = "gutenberg:1228", start = "RECAPITULATION AND CONCLUSION.", stop = "INDEX." }
+published = { year = 1859, source = "gutenberg:1228", line = "1859.", what = "title page of the copy-text (the first edition)" }
+
+[[work]]
+id = "thomas-henry-huxley/on-a-piece-of-chalk"
+lead = "plan §4: T. H. Huxley, \"On a Piece of Chalk\" (#16729)"
+author = "thomas-henry-huxley"
+strand = "lineage"
+themes = ["knowledge and science", "nature and place"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "On a Piece of Chalk"
+copy_text = { source = "gutenberg:16729", start = "ON A PIECE OF CHALK.", stop = "X." }
+published = { year = 1870, exact = false, source = "gutenberg:16729", line = "LONDON, _June 1870_.", what = "the preface date of the copy-text (Lay Sermons)" }
+
+[[work]]
+id = "walter-pater/conclusion-to-the-renaissance"
+lead = "plan §4: Pater, Conclusion to The Renaissance (#2398)"
+author = "walter-pater"
+strand = "lineage"
+themes = ["art and writing", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Conclusion"
+copy_text = { source = "gutenberg:2398", start = "CONCLUSION*", end = "pass, and simply for those moments' sake." }
+published = { year = 1894, basis = "author-death" }
+
+[[work]]
+id = "william-kingdon-clifford/the-ethics-of-belief"
+lead = "plan §4: Clifford, \"The Ethics of Belief\" (#50189)"
+author = "william-kingdon-clifford"
+strand = "lineage"
+themes = ["knowledge and science", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Ethics of Belief"
+copy_text = { source = "gutenberg:50189", start = "III. THE ETHICS OF BELIEF.", stop = "IV. THE ETHICS OF RELIGION." }
+published = { year = 1879, basis = "author-death" }
+
+[[work]]
+id = "charles-sanders-peirce/the-fixation-of-belief"
+lead = "plan §4: Peirce, \"The Fixation of Belief\" (#65274)"
+author = "charles-sanders-peirce"
+strand = "lineage"
+themes = ["knowledge and science"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Fixation of Belief"
+copy_text = { source = "gutenberg:65274", start = "THE FIXATION OF BELIEF[26]", stop = "HOW TO MAKE OUR IDEAS CLEAR[31]" }
+normalize = { drop_refs = true }
+published = { year = 1877, source = "gutenberg:65274", line = "_Popular Science Monthly_, November, 1877.", what = "the editor's note on first printing, in the copy-text" }
+
+[[work]]
+id = "william-james/the-will-to-believe"
+lead = "plan §4: William James, \"The Will to Believe\" (#26659)"
+author = "william-james"
+strand = "lineage"
+themes = ["religion and doubt", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "The Will to Believe"
+copy_text = { source = "gutenberg:26659", start = "THE WILL TO BELIEVE.[1]", stop = "IS LIFE WORTH LIVING?[1]" }
+published = { year = 1897, source = "gutenberg:26659", line = "First Edition. February, 1897,", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "william-james/on-a-certain-blindness-in-human-beings"
+lead = "plan §4: William James, \"On a Certain Blindness in Human Beings\" (#16287)"
+author = "william-james"
+strand = "lineage"
+themes = ["self and conduct", "nature and place"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "On a Certain Blindness in Human Beings"
+copy_text = { source = "gutenberg:16287", start = "II. ON A CERTAIN BLINDNESS IN HUMAN BEINGS", occurrence = 2, stop = "III. WHAT MAKES A LIFE SIGNIFICANT" }
+published = { year = 1899, exact = false, source = "gutenberg:16287", line = "CAMBRIDGE, MASS., March, 1899.", what = "the preface date of the copy-text (Talks to Teachers)" }
+
+[[work]]
+id = "friedrich-nietzsche/on-truth-and-falsity-in-their-ultramoral-sense"
+lead = "plan §4: Nietzsche, \"On Truth and Falsity in Their Ultramoral Sense\", tr. Mügge (#51548)"
+author = "friedrich-nietzsche"
+strand = "branch"
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "maximilian-mugge"
+title = "On Truth and Falsity in Their Ultramoral Sense"
+copy_text = { source = "gutenberg:51548", start = "ON TRUTH AND FALSITY IN THEIR ULTRAMORAL SENSE", stop = "THE END." }
+published = { year = 1900, basis = "author-death" }
+translation = { year = 1911, exact = false, source = "gutenberg:51548", line = "LONDON, _July_ 1911.", what = "the translator's preface date in the copy-text" }
+
+[[work]]
+id = "robert-louis-stevenson/an-apology-for-idlers"
+lead = "plan §4: Stevenson, \"An Apology for Idlers\" (#386)"
+author = "robert-louis-stevenson"
+strand = "lineage"
+themes = ["self and conduct", "economy and work"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "An Apology for Idlers"
+copy_text = { source = "gutenberg:386", start = "AN APOLOGY FOR IDLERS", stop = "ORDERED SOUTH" }
+published = { year = 1894, basis = "author-death" }
+
+[[work]]
+id = "william-morris/useful-work-versus-useless-toil"
+lead = "plan §4: Morris, \"Useful Work versus Useless Toil\" (#3053)"
+author = "william-morris"
+strand = "branch"
+themes = ["economy and work", "art and writing"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Useful Work versus Useless Toil"
+copy_text = { source = "gutenberg:3053", start = "USEFUL WORK _VERSUS_ USELESS TOIL.", stop = "DAWN OF A NEW EPOCH." }
+published = { year = 1896, basis = "author-death" }
+
+[[work]]
+id = "oscar-wilde/the-soul-of-man"
+lead = "plan §4: Wilde, \"The Soul of Man under Socialism\" (#1017)"
+author = "oscar-wilde"
+strand = "branch"
+themes = ["politics and liberty", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:1017", start = "THE SOUL OF MAN", end = "The new Individualism is the new Hellenism." }
+published = { year = 1900, exact = false, source = "gutenberg:1017", line = "1900", what = "title page of the copy-text (London: Arthur L. Humphreys)" }
+
+[[work]]
+id = "oscar-wilde/the-decay-of-lying"
+lead = "plan §4: Wilde, \"The Decay of Lying\" (#887)"
+author = "oscar-wilde"
+strand = "branch"
+themes = ["art and writing"]
+form = "dialogue"
+language = "en"
+region = "europe"
+title = "The Decay of Lying"
+copy_text = { source = "gutenberg:887", start = "THE DECAY OF LYING:", stop = "PEN, PENCIL AND POISON" }
+published = { year = 1900, basis = "author-death" }
+
+[[work]]
+id = "oliver-wendell-holmes-jr/the-path-of-the-law"
+lead = "plan §4: Holmes Jr., \"The Path of the Law\" (#2373)"
+author = "oliver-wendell-holmes-jr"
+strand = "lineage"
+themes = ["justice and equality", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "The Path of the Law"
+copy_text = { source = "gutenberg:2373", start = "THE PATH OF THE LAW", end = "unfathomable process, a hint of the universal law." }
+published = { year = 1897, source = "gutenberg:2373", line = "10 HARVARD LAW REVIEW 457 (1897)", what = "the citation printed under the title" }
+
+[[work]]
+id = "ida-b-wells/southern-horrors"
+lead = "plan §4: Ida B. Wells, Southern Horrors (#14975)"
+author = "ida-b-wells"
+strand = "lineage"
+themes = ["justice and equality"]
+form = "pamphlet"
+language = "en"
+region = "north america"
+title = "Southern Horrors"
+copy_text = { source = "gutenberg:14975", start = "1 _The_ OFFENSE", end = "who help themselves.\"" }
+published = { year = 1892, exact = false, source = "gutenberg:14975", line = "_New York City_, Oct. 26, 1892", what = "the preface's date in the copy-text" }
+
+[[work]]
+id = "jose-rizal/the-indolence-of-the-filipino"
+lead = "plan §4: José Rizal, \"The Indolence of the Filipino\", tr. Derbyshire (#6885)"
+author = "jose-rizal"
+strand = "branch"
+themes = ["justice and equality", "economy and work"]
+form = "essay"
+language = "es"
+region = "southeast asia"
+status = "fails-rights"
+reason = "PG #6885 prints no date for Derbyshire's translation, and Derbyshire died in 1933, so no sourced year shows the translation was published before 1931"
+
+[[work]]
+id = "alice-meynell/the-rhythm-of-life"
+lead = "plan §4: Alice Meynell, \"The Rhythm of Life\" (#1276)"
+author = "alice-meynell"
+strand = "branch"
+themes = ["self and conduct", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Rhythm of Life"
+copy_text = { source = "gutenberg:1276", start = "THE RHYTHM OF LIFE", stop = "DECIVILISED" }
+published = { year = 1893, exact = false, source = "gutenberg:1276", line = "Transcribed from the 1893 John Lane edition by David Price, email", what = "the PG header naming the print edition" }
+
+[[work]]
+id = "mark-twain/corn-pone-opinions"
+lead = "plan §4: Twain, \"Corn-pone Opinions\" (published 1923; #68604)"
+author = "mark-twain"
+strand = "lineage"
+themes = ["self and conduct", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Corn-pone Opinions"
+copy_text = { source = "gutenberg:68604", start = "CORN-PONE OPINIONS", occurrence = 1, stop = "THE END" }
+published = { year = 1923, source = "gutenberg:68604", line = "Copyright, 1923", what = "copyright notice of the copy-text (Europe and Elsewhere)" }
+
+[[work]]
+id = "mencius/king-hwuy-of-leang"
+lead = "plan §4: Mencius, tr. Legge (lead: Book VI on human nature)"
+author = "mencius"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "dialogue"
+language = "zh"
+region = "east asia"
+translator = "james-legge"
+title = "King Hwuy of Lëang"
+copy_text = { source = "gutenberg:10056", start = "KING HWUY OF LËANG", stop = "[NOTE: _Books II, III, and IV are omitted_]" }
+normalize = { drop_refs = true }
+published = { year = -289, basis = "author-death", exact = false }
+translation = { year = 1900, exact = false, source = "gutenberg:10056", line = "1900", what = "title page of the copy-text (revised edition; Legge's translation)" }
+
+[[work]]
+id = "zitkala-sa/the-great-spirit"
+lead = "plan §4: Zitkala-Ša, \"Why I Am a Pagan\" (1902; in #10376 as \"The Great Spirit\")"
+author = "zitkala-sa"
+strand = "branch"
+themes = ["religion and doubt", "nature and place"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Great Spirit"
+copy_text = { source = "gutenberg:10376", start = "THE GREAT SPIRIT", stop = "THE SOFT-HEARTED SIOUX" }
+published = { year = 1921, exact = false, source = "gutenberg:10376", line = "1921", what = "title page of the copy-text (American Indian Stories)" }
+
+[[work]]
+id = "mahatma-gandhi/civilization"
+lead = "plan §4: Gandhi, Hind Swaraj chapters on civilisation and passive resistance (#40461)"
+author = "mahatma-gandhi"
+strand = "branch"
+themes = ["politics and liberty", "technology and the future"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "Civilization"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER VI", stop = "CHAPTER VII" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "mahatma-gandhi/passive-resistance"
+lead = "plan §4: Gandhi, Hind Swaraj chapters on civilisation and passive resistance (#40461)"
+author = "mahatma-gandhi"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "Passive Resistance"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER XVII", stop = "CHAPTER XVIII" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "rabindranath-tagore/nationalism-in-the-west"
+lead = "plan §4: Tagore, \"Nationalism in the West\" (#40766)"
+author = "rabindranath-tagore"
+strand = "branch"
+themes = ["politics and liberty", "technology and the future"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "Nationalism in the West"
+copy_text = { source = "gutenberg:40766", start = "NATIONALISM IN THE WEST", stop = "NATIONALISM IN JAPAN" }
+published = { year = 1917, source = "gutenberg:40766", line = "_First Edition 1917_", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "rabindranath-tagore/nationalism-in-india"
+lead = "plan §4: Tagore, Nationalism (#40766); the third lecture, for the region floor"
+author = "rabindranath-tagore"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "Nationalism in India"
+copy_text = { source = "gutenberg:40766", start = "NATIONALISM IN INDIA", stop = "THE SUNSET OF THE CENTURY" }
+published = { year = 1917, source = "gutenberg:40766", line = "_First Edition 1917_", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "emma-goldman/anarchism-what-it-really-stands-for"
+lead = "plan §4: Emma Goldman, \"Anarchism: What It Really Stands For\" (#2162)"
+author = "emma-goldman"
+strand = "branch"
+themes = ["politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Anarchism: What It Really Stands For"
+copy_text = { source = "gutenberg:2162", start = "ANARCHISM: WHAT IT REALLY STANDS FOR", stop = "MINORITIES VERSUS MAJORITIES" }
+published = { year = 1910, exact = false, source = "gutenberg:2162", line = "New York, December, 1910.", what = "the preface's date in the copy-text (Anarchism and Other Essays)" }
+
+[[work]]
+id = "jack-london/what-life-means-to-me"
+lead = "plan §4: Jack London, \"What Life Means to Me\" (#4953)"
+author = "jack-london"
+strand = "branch"
+themes = ["economy and work", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "What Life Means to Me"
+copy_text = { source = "gutenberg:4953", start = "WHAT LIFE MEANS TO ME", end = "_November_ 1905." }
+published = { year = 1910, exact = false, source = "gutenberg:4953", line = "_Copyright in the United States of America_, 1910, _by The Macmillan", what = "copyright notice of the copy-text (Revolution and Other Essays)" }
+
+[[work]]
+id = "randolph-bourne/trans-national-america"
+lead = "plan §4: Randolph Bourne, \"Trans-National America\" (#69426)"
+author = "randolph-bourne"
+strand = "lineage"
+themes = ["politics and liberty", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Trans-National America"
+copy_text = { source = "gutenberg:69426", start = "TRANS-NATIONAL AMERICA", stop = "FRAGMENT OF A NOVEL" }
+published = { year = 1920, exact = false, source = "gutenberg:69426", line = "COPYRIGHT, 1920, BY B. W. HUEBSCH, INC.", what = "copyright notice of the copy-text (History of a Literary Radical)" }
+
+[[work]]
+id = "t-s-eliot/tradition-and-the-individual-talent"
+lead = "plan §4: T. S. Eliot, \"Tradition and the Individual Talent\" (#57795)"
+author = "t-s-eliot"
+strand = "lineage"
+themes = ["art and writing", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Tradition and the Individual Talent"
+copy_text = { source = "gutenberg:57795", start = "Tradition and the Individual Talent", occurrence = 1, stop = "The Possibility of a Poetic Drama" }
+published = { year = 1920, exact = false, source = "gutenberg:57795", line = "1920", what = "title page of the copy-text (The Sacred Wood, London: Methuen)" }
+
+[[work]]
+id = "max-beerbohm/going-out-for-a-walk"
+lead = "plan §4: Beerbohm, \"Going Out for a Walk\" (#1956)"
+author = "max-beerbohm"
+strand = "lineage"
+themes = ["nature and place", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Going Out for a Walk"
+copy_text = { source = "gutenberg:1956", start = "GOING OUT FOR A WALK 1918.", stop = "QUIA IMPERFECTUM 1918." }
+published = { year = 1920, exact = false, source = "gutenberg:1956", line = "Rapallo, 1920.", what = "the preface's date in the copy-text (And Even Now)" }
+
+[[work]]
+id = "virginia-woolf/on-not-knowing-greek"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+themes = ["art and writing", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "On Not Knowing Greek"
+copy_text = { source = "gutenberg:64457", start = "_On Not Knowing Greek_", stop = "_Montaigne_" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "virginia-woolf/modern-fiction"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Modern Fiction"
+copy_text = { source = "gutenberg:64457", start = "_Modern Fiction_", stop = "_George Eliot_" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "virginia-woolf/montaigne"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+themes = ["art and writing", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Montaigne"
+copy_text = { source = "gutenberg:64457", start = "_Montaigne_", stop = "_The Duchess of Newcastle_[4]" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "j-b-s-haldane/daedalus"
+lead = "plan §4: J. B. S. Haldane, Daedalus (#70955)"
+author = "j-b-s-haldane"
+strand = "lineage"
+themes = ["technology and the future", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Daedalus, or Science and the Future"
+copy_text = { source = "gutenberg:70955", start = "DAEDALUS", occurrence = 2, end = "could be secularized.]" }
+published = { year = 1924, source = "gutenberg:70955", line = "Copyright, 1924", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "bertrand-russell/a-free-mans-worship"
+lead = "plan §4: Russell, \"A Free Man's Worship\" (#25447)"
+author = "bertrand-russell"
+strand = "lineage"
+themes = ["religion and doubt", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "A Free Man’s Worship"
+copy_text = { source = "gutenberg:25447", start = "A FREE MAN'S WORSHIP[9]", stop = "FOOTNOTES:" }
+normalize = { drop_refs = true }
+published = { year = 1910, exact = false, source = "gutenberg:25447", line = "_First published as \"Philosophical Essays\"_        _October 1910_", what = "edition history of the copy-text" }
+
+[[work]]
+id = "g-k-chesterton/a-piece-of-chalk"
+lead = "plan §4: Chesterton, \"A Piece of Chalk\" (#8092)"
+author = "g-k-chesterton"
+strand = "branch"
+themes = ["art and writing", "nature and place"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "A Piece of Chalk"
+copy_text = { source = "gutenberg:8092", start = "II. A Piece of Chalk", stop = "III. The Secret of a Train" }
+status = "fails-rights"
+reason = "PG #8092 (Tremendous Trifles) prints no date, and Chesterton died in 1936, so no sourced year shows publication before 1931"
+
+[[work]]
+id = "henri-poincare/mathematical-creation"
+lead = "plan §4: Poincaré, \"Mathematical Creation\", tr. Halsted (#39713)"
+author = "henri-poincare"
+strand = "lineage"
+themes = ["knowledge and science", "art and writing"]
+form = "chapter"
+language = "fr"
+region = "europe"
+translator = "george-bruce-halsted"
+title = "Mathematical Creation"
+copy_text = { source = "gutenberg:39713", start = "MATHEMATICAL CREATION", occurrence = 1, stop = "CHAPTER IV" }
+published = { year = 1912, basis = "author-death" }
+translation = { year = 1913, source = "gutenberg:39713", line = "Copyright, 1913", what = "copyright notice of the copy-text (The Foundations of Science)" }

@@ -161,8 +161,8 @@ def _finish(blocks: list[Block]) -> list[Block]:
 
 # ---------------------------------------------------------------- Project Gutenberg plain text
 
-_PAGE_LINE = re.compile(r"^\s*[\[{]?\s*(?:Pg\.?|Page|p\.)\s*[\divxlc]+\s*[\]}]?\s*$", re.I)
-_PAGE_INLINE = re.compile(r"\s*[\[{](?:Pg\.?|Page|p\.)\s*[\divxlc]+[\]}]\s*", re.I)
+_PAGE_LINE = re.compile(r"^\s*(?:[\[{]?\s*(?:Pg\.?|Page|p\.)\s*[\divxlc]+\s*[\]}]?|\{\d+\})\s*$", re.I)
+_PAGE_INLINE = re.compile(r"\s*(?:[\[{](?:Pg\.?|Page|p\.)\s*[\divxlc]+[\]}]|\{\d+\})\s*", re.I)  # {12}: page numbers
 _FURNITURE = re.compile(r"^\[(?:Illustration|Transcriber|Transcriber’s|Transcriber's|Note of transcriber|Sidenote|Blank Page)\b", re.I)
 _FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)\s+([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
 _NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]\s+(?=\S)")
