@@ -1,0 +1,29 @@
+{
+ "work": "emma-goldman/anarchism-what-it-really-stands-for",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:2162#start=ANARCHISM%3A%20WHAT%20IT%20REALLY%20STANDS%20FOR&stop=MINORITIES%20VERSUS%20MAJORITIES",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/2/1/6/2162/2162.txt",
+  "sha256": "b7a928b5266a81d58909bcee8d45c3014a9acb42ecfb4b5f638ef04a9adc4bdf",
+  "excerpt": "sources/excerpts/essays/emma-goldman/anarchism-what-it-really-stands-for.1.pg.txt",
+  "source_heading": "ANARCHISM: WHAT IT REALLY STANDS FOR",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "2162",
+  "lines": [
+   1233,
+   1799
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5259,
+  "words": 5259,
+  "first_sentence": "The history of human growth and development is at the same time the history of the terrible struggle of every new idea heralding the approach of a brighter dawn.",
+  "last_sentence": "It is the great, surging, living truth that is reconstructing the world, and that will usher in the Dawn."
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -1,0 +1,30 @@
+{
+ "work": "booker-t-washington/the-atlanta-exposition-address",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:booker-t-washington_up-from-slavery#chapter-14",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/booker-t-washington_up-from-slavery/master/src/epub/text/chapter-14.xhtml",
+  "sha256": "6b9826d8ded988413c624f7c97a0657ebffec4797ab741ed3801751bc17b294c",
+  "excerpt": "sources/excerpts/essays/booker-t-washington/the-atlanta-exposition-address.1.se.xml",
+  "source_heading": "The Atlanta Exposition Address",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "booker-t-washington_up-from-slavery",
+  "file": "text/chapter-14.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/2376",
+   "https://archive.org/details/upfromslaveryan06washgoog"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4738,
+  "words": 4738,
+  "first_sentence": "The Atlanta Exposition, at which I had been asked to make an address as a representative of the Negro race, as stated in the last chapter, was opened with a short address from Governor Bullock.",
+  "last_sentence": "…  are confronted with peculiar conditions that justify the protection of the ballot in many of the states, for a while at least, either by an education test, a property test, or by both combined; but whatever tests are required, they should be made to apply with equal and exact justice to both races."
+ },
+ "witnesses": [],
+ "level": 1
+}

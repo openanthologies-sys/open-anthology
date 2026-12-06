@@ -1,0 +1,29 @@
+{
+ "work": "rene-descartes/discourse-on-method-parts-i-iv",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:59#start=PART%20I&occurrence=2&stop=PART%20V",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/59/59-0.txt",
+  "sha256": "cf54d428816cb4c24f83652e3e5051f96d8715ed5037600925ec9c111ac9b76b",
+  "excerpt": "sources/excerpts/essays/rene-descartes/discourse-on-method-parts-i-iv.1.pg.txt",
+  "source_heading": "PART I",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "59",
+  "lines": [
+   46,
+   1061
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 11369,
+  "words": 11369,
+  "first_sentence": "Good sense is, of all things among men, the most equally distributed; for every one thinks himself so abundantly provided with it, that those even who are the most difficult to satisfy in everything else, do not usually desire a larger measure of this quality than they already possess.",
+  "last_sentence": "…  then as lively and distinct, if not more so than in our waking moments, reason further dictates that, since all our thoughts cannot be true because of our partial imperfection, those possessing truth must infallibly be found in the experience of our waking moments rather than in that of our dreams."
+ },
+ "witnesses": [],
+ "level": 1
+}

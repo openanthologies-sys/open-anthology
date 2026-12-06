@@ -1,8 +1,8 @@
 slug,qid,label,born,born_circa,died,died_circa,description,gender,citizenship,sitelinks,enwiki,note
 plato,Q859,Plato,-428,yes,-348,yes,4th-century BCE Greek philosopher,Q6581097,Q844930,222,Plato,
 benjamin-jowett,Q817565,Benjamin Jowett,1817,,1893,,English writer and classical scholar (1817–1893),Q6581097,Q174193,17,Benjamin Jowett,
-thucydides,Q11953350,Thucydides,,,,,,Q6581097,,1,,
-richard-crawley,,,,,,,,,,,,no Wikidata search result
+thucydides,Q41683,Thucydides,-460,yes,-395,,5th-century BC Athenian historian and general,Q6581097,Q844930,93,Thucydides,
+richard-crawley,Q7324958,Richard Crawley,1840,yes,1893,yes,Welsh writer and academic (1840–1893),Q6581097,,2,Richard Crawley,
 aristotle,Q868,Aristotle,-384,,-322,,Greek philosopher,Q6581097,,234,Aristotle,
 epicurus,Q43216,Epicurus,-342,,-270,,ancient Greek philosopher,Q6581097,Q844930,99,Epicurus,
 diogenes-laertius,Q59138,Diogenes Laërtius,,,,,3rd-century Roman biographer of Greek philosophers,Q6581097,Q1747689,53,Diogenes Laertius,
@@ -17,12 +17,12 @@ henry-clarke-warren,Q16859198,Henry Clarke Warren,1854,,1899,,American scholar a
 cicero,Q1541,Cicero,-106,,-43,,"Roman statesman, lawyer, orator, and philosopher (106–43 BC)",Q6581097,Q1747689,135,Cicero,
 evelyn-shuckburgh,Q15976241,Evelyn Shirley Shuckburgh,1843,,1906,,English classical scholar and translator (1843–1906),Q6581097,Q174193,1,Evelyn Shirley Shuckburgh,
 seneca,Q2054,Seneca,-4,yes,65,,"Roman Stoic philosopher, statesman and dramatist (c. 4 BCE–65 CE)",Q6581097,Q1747689,101,Seneca the Younger,
-aubrey-stewart,,,,,,,,,,,,no Wikidata search result
+aubrey-stewart,Q16943907,Aubrey Stewart,1844,,1918,,"translator of Plautus, Terence, and Seneca (1844–1918)",Q6581097,Q145,0,,
 richard-gummere,Q18911307,Richard Mott Gummere,1883,,1969,,American classical philologist and educator,Q6581097,Q30,1,Richard Mott Gummere,
-epictetus,Q104417994,Epictetus of Caesaraugusta,,,,,bishop of Caesaraugusta,Q6581097,,1,,
+epictetus,Q183144,Epictetus,50,yes,138,yes,Greek Stoic philosopher (c. 50–c. 138),Q6581097,Q1747689,71,Epictetus,
 thomas-wentworth-higginson,Q707838,Thomas Wentworth Higginson,1823,,1911,,"American soldier, Unitarian minister and author (1823–1911)",Q6581097,Q30,13,Thomas Wentworth Higginson,
-george-long,,,,,,,,,,,,no Wikidata search result
-plutarch,Q115921725,Plutarch,,,,,,Q6581097,,0,,
+george-long,Q1507776,George Long,1800,,1879,,English writer and classical scholar (1800–1879),Q6581097,"Q174193,Q161885",4,George Long (scholar),
+plutarch,Q41523,Plutarch,40,yes,120,yes,Greek philosopher and historian (c. AD 46 – after AD 119),Q6581097,Q1747689,102,Plutarch,
 arthur-richard-shilleto,Q16943884,Arthur Richard Shilleto,1848,,1894,,English clergyman and schoolmaster,Q6581097,Q174193,1,Arthur Richard Shilleto,
 marcus-aurelius,Q1430,Marcus Aurelius,121,,180,,16th Roman Emperor from 161 to 180 and Stoic philosopher,Q6581097,Q1747689,116,Marcus Aurelius,
 lucian,Q177847,Lucian of Samosata,120,yes,180,yes,2nd-century Syrian satirist and rhetorician,Q6581097,,75,Lucian,
@@ -32,7 +32,7 @@ longinus,Q744540,Pseudo-Longinus,100,yes,100,yes,,Q6581097,,17,,
 augustine,Q8018,Augustine of Hippo,354,,430,,"Christian theologian, philosopher, and saint (354–430)",Q6581097,Q1747689,166,Augustine of Hippo,
 edward-bouverie-pusey,Q725186,Edward Bouverie Pusey,1800,,1882,,conservative churchman of the Church of England and Hebraist (1800–1882),Q6581097,"Q174193,Q161885",18,Edward Bouverie Pusey,
 boethius,Q102851,Boethius,480,yes,524,,Roman senator and philosopher of the early 6th century (480–524),Q6581097,Q583038,74,Boethius,
-henry-rosher-james,,,,,,,,,,,,no Wikidata search result
+henry-rosher-james,Q19522573,Henry Rosher James,1862,,1931,,,Q6581097,,0,,
 al-ghazali,Q9546,Al-Ghazali,1058,yes,1111,,Persian Sunni Muslim scholar and mystic (c.1058–1111),Q6581097,Q3708094,126,Al-Ghazali,
 claud-field,Q16775654,Claud Field,1863,,1941,,translator,Q6581097,,0,,
 sei-shonagon,Q231603,Sei Shōnagon,966,yes,1025,yes,Japanese author and court lady,Q6581072,Q17,59,Sei Shōnagon,
@@ -44,7 +44,7 @@ michael-friedlander,Q65048376,Michael Friedländer,1768,,1824,,Prussian physicia
 petrarch,Q1401,Petrarch,1304,yes,1374,yes,Italian scholar and poet (1304-1374),Q6581097,Q148540,114,Petrarch,
 niccolo-machiavelli,Q1399,Niccolò Machiavelli,1469,,1527,,"Florentine statesman, diplomat, and political theorist (1469–1527)",Q6581097,Q148540,162,Niccolò Machiavelli,
 w-k-marriott,Q15983758,William Kenaz Marriott,1847,,1927,,"English businessman, and one time merchant in the West Indies",Q6581097,,0,,
-erasmus,,,,,,,,,,,,"no human among ['Q43499', 'Q18670572', 'Q254168', 'Q27973869', 'Q633529'] matches the catalog dates 1469-1536"
+erasmus,Q43499,Erasmus,1466,yes,1536,,"Dutch Renaissance humanist, Catholic priest, and theologian (1466-1536)",Q6581097,Q330533,105,Erasmus,
 john-wilson-1626,,,,,,,,,,,,no Wikidata search result
 michel-de-montaigne,Q41568,Michel de Montaigne,1533,,1592,,"French author, philosopher, and statesman (1533–1592)",Q6581097,Q70972,89,Michel de Montaigne,
 charles-cotton,Q2958807,Charles Cotton,1630,yes,1687,yes,English poet and angler (1630–1687),Q6581097,,8,Charles Cotton,
@@ -52,7 +52,7 @@ francis-bacon,Q37388,Francis Bacon,1561,,1626,,English philosopher and statesman
 philip-sidney,Q315509,Philip Sidney,1554,,1586,,"English poet, courtier, diplomat (1554-1586)",Q6581097,Q179876,47,Philip Sidney,
 galileo-galilei,Q307,Galileo Galilei,1564,,1642,,Italian polymath (1564–1642),Q6581097,"Q2252973,Q154849",210,Galileo Galilei,
 rene-descartes,Q9191,René Descartes,1596,yes,1650,yes,"French philosopher, mathematician, and scientist (1596–1650)",Q6581097,Q142,187,René Descartes,
-john-veitch,,,,,,,,,,,,no Wikidata search result
+john-veitch,Q6261901,John Veitch,1829,,1894,,"Scottish poet, philosopher, and historian (1829–1894)",Q6581097,Q174193,4,John Veitch (poet),
 blaise-pascal,Q1290,Blaise Pascal,1623,,1662,,"French mathematician, physicist, inventor, writer, and Christian philosopher (1623–1662)",Q6581097,Q70972,138,Blaise Pascal,
 william-finlayson-trotter,Q18911421,William Finlayson Trotter,1871,,1945,,"Scottish barrister, translator and academic",Q6581097,,0,,
 john-milton,Q79759,John Milton,1608,,1674,,English poet and civil servant (1608–1674),Q6581097,Q179876,106,John Milton,
@@ -87,7 +87,7 @@ thomas-de-quincey,Q317160,Thomas De Quincey,1785,,1859,,British author (1785–1
 percy-bysshe-shelley,Q93343,Percy Bysshe Shelley,1792,,1822,,British Romantic poet (1792–1822),Q6581097,"Q174193,Q161885,Q223936,Q39",91,Percy Bysshe Shelley,
 thomas-carlyle,Q151403,Thomas Carlyle,1795,,1881,,"Scottish essayist, historian and philosopher (1795–1881)",Q6581097,"Q174193,Q161885",70,Thomas Carlyle,
 alexis-de-tocqueville,Q140694,Alexis de Tocqueville,1805,,1859,,"French political thinker and historian, minister of Foreign Affairs (1805-1859)",Q6581097,Q142,79,Alexis de Tocqueville,
-henry-reeve,,,,,,,,,,,,no Wikidata search result
+henry-reeve,Q5727465,Henry Reeve,1813,,1895,,English journalist (1813–1895),Q6581097,Q174193,3,Henry Reeve (journalist),
 giacomo-leopardi,Q172599,Giacomo Leopardi,1798,,1837,,"Italian noble, poet, philosopher, and writer (1798-1837)",Q6581097,Q170174,72,Giacomo Leopardi,
 charles-edwardes,Q5081256,"Charles Noel, 1st Earl of Gainsborough",1781,,1866,,British politician and peer,Q6581097,"Q174193,Q161885",5,"Charles Noel, 1st Earl of Gainsborough",
 ralph-waldo-emerson,Q48226,Ralph Waldo Emerson,1803,,1882,,American philosopher (1803–1882),Q6581097,Q30,92,Ralph Waldo Emerson,
@@ -108,10 +108,10 @@ john-stuart-mill,Q50020,John Stuart Mill,1806,,1873,,British philosopher and pol
 harriet-taylor-mill,Q240782,Harriet Taylor Mill,1807,,1858,,British philosopher (1807–1858),Q6581072,Q174193,32,Harriet Taylor Mill,
 karl-marx,Q9061,Karl Marx,1818,,1883,,German-born philosopher (1818–1883),Q6581097,"Q27306,Q223050",217,Karl Marx,
 friedrich-engels,Q34787,Friedrich Engels,1820,,1895,,"German philosopher, sociologist and economist (1820–1895)",Q6581097,"Q27306,Q174193",134,Friedrich Engels,
-samuel-moore,,,,,,,,,,,,no Wikidata search result
+samuel-moore,Q19551496,Samuel Moore,1838,,1911,,translator,Q6581097,Q174193,3,Samuel Moore (translator),
 charles-darwin,Q1035,Charles Darwin,1809,,1882,,English naturalist and biologist (1809–1882),Q6581097,Q174193,213,Charles Darwin,
 thomas-henry-huxley,Q184366,Thomas Henry Huxley,1825,,1895,,British biologist and comparative anatomist (1825–1895),Q6581097,Q174193,75,Thomas Henry Huxley,
-samuel-butler,,,,,,,,,,,,no Wikidata search result
+samuel-butler,Q312829,Samuel Butler,1835,,1902,,English novelist and critic (1835–1902),Q6581097,Q174193,38,Samuel Butler (novelist),
 john-henry-newman,Q44490,John Henry Newman,1801,,1890,,English cleric and cardinal (1801–1890),Q6581097,Q174193,51,John Henry Newman,
 matthew-arnold,Q271032,Matthew Arnold,1822,,1888,,British poet and cultural critic (1822–1888),Q6581097,Q174193,50,Matthew Arnold,
 john-ruskin,Q179126,John Ruskin,1819,,1900,,English writer and art critic (1819–1900),Q6581097,"Q174193,Q145",72,John Ruskin,
@@ -165,3 +165,6 @@ langston-hughes,Q188093,Langston Hughes,1901,,1967,,American writer and social a
 zora-neale-hurston,Q220480,Zora Neale Hurston,1891,,1960,,"African American folklorist, novelist, short story writer, and Civic Rights advocate (1891–1960)",Q6581072,Q30,57,Zora Neale Hurston,
 alain-locke,Q2120917,Alain LeRoy Locke,1885,,1954,,American philosopher and writer (1885–1954),Q6581097,Q30,21,Alain LeRoy Locke,
 john-maynard-keynes,Q9317,John Maynard Keynes,1883,,1946,,British economist (1883–1946),Q6581097,"Q145,Q174193",145,John Maynard Keynes,
+james-harvey-robinson,Q1680536,James Harvey Robinson,1863,,1936,,American historian (1863–1936),Q6581097,Q30,7,James Harvey Robinson,
+alice-drysdale-vickery,Q16030213,Alice Vickery,1844,,1929,,physician,Q6581072,"Q145,Q174193",10,Alice Vickery,
+patrick-james-stirling,Q18910599,Patrick James Stirling,1809,,1891,,Scottish lawyer,Q6581097,Q174193,2,Patrick James Stirling,

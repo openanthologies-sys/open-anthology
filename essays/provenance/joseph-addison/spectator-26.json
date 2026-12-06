@@ -1,0 +1,29 @@
+{
+ "work": "joseph-addison/spectator-26",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:12030#start=No.%2026.%20%20%20%20%20%20%20%20%20%20%20%20Friday%2C%20March%2030%2C%201711.%20%20%20%20%20%20%20%20%20%20%20%20%20Addison.&stop=No.%2027.%20%20%20%20%20%20%20%20%20%20%20%20Saturday%2C%20March%2031%2C%201711.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Steele.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/2/0/3/12030/12030-0.txt",
+  "sha256": "2f398d7d0bcd33c7774b424f7826550b5d4cd5b5383dafec11745ae500ce77fa",
+  "excerpt": "sources/excerpts/essays/joseph-addison/spectator-26.1.pg.txt",
+  "source_heading": "No. 26. Friday, March 30, 1711. Addison.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "12030",
+  "lines": [
+   7271,
+   7431
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1363,
+  "words": 1363,
+  "first_sentence": "When I am in a serious Humour, I very often walk by my self in _Westminster_ Abbey; where the Gloominess of the Place, and the Use to which it is applied, with the Solemnity of the Building, and the Condition of the People who lye in it, are apt to fill the Mind with a kind of Melancholy, or rather  …",
+  "last_sentence": "When I read the several Dates of the Tombs, of some that dy’d Yesterday, and some six hundred Years ago, I consider that great Day when we shall all of us be Contemporaries, and make our Appearance together."
+ },
+ "witnesses": [],
+ "level": 1
+}

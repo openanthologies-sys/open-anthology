@@ -1,0 +1,29 @@
+{
+ "work": "michel-de-montaigne/that-to-study-philosophy-is-to-learn-to-die",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:3600#start=THAT%20TO%20STUDY%20PHILOSOPY%20IS%20TO%20LEARN%20TO%20DIE&stop=CHAPTER%20XX&end_occurrence=1",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/6/0/3600/3600-0.txt",
+  "sha256": "89362d88ef2662fae2d333440102a7e23d0a5630f4c730749c17d6af7ee1cb17",
+  "excerpt": "sources/excerpts/essays/michel-de-montaigne/that-to-study-philosophy-is-to-learn-to-die.1.pg.txt",
+  "source_heading": "THAT TO STUDY PHILOSOPY IS TO LEARN TO DIE",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "3600",
+  "lines": [
+   4404,
+   5180
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7272,
+  "words": 7272,
+  "first_sentence": "Cicero says—[Tusc., i.  31.]—“that to study philosophy is nothing but to prepare one’s self to die.”",
+  "last_sentence": "Happy is the death that deprives us of leisure for preparing such ceremonials."
+ },
+ "witnesses": [],
+ "level": 1
+}

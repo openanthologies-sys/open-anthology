@@ -64,6 +64,16 @@ class ProseNormalizerTests(unittest.TestCase):
         self.assertEqual(blocks[0].kind, "p")
         self.assertTrue(blocks[0].text.startswith("L. Of Studies"))
 
+    def test_notes_numbered_per_chapter_are_renumbered(self):
+        # The Prince XV-XVIII (PG #1232) numbers notes afresh in each chapter.
+        path = Path(__file__).parent.parent / "sources/excerpts/essays/niccolo-machiavelli/the-prince-xv-xviii.1.pg.txt"
+        if not path.exists():
+            self.skipTest("excerpt not imported")
+        ex = path.read_text(encoding="utf-8")
+        blocks = prose.parse_body(prose.normalize(ex, "pg-text"))
+        self.assertEqual([n.label for n in blocks if n.kind == "note"], [str(i) for i in range(1, 8)])
+        self.assertEqual(prose.sanity(ex, "pg-text", prose.normalize(ex, "pg-text")).problems, [])
+
     def test_title_line_heading(self):
         blocks = prose.parse_body(prose.normalize(fixture("bacon-of-studies.pg.txt"), "pg-text"))
         self.assertEqual((blocks[0].kind, blocks[0].text), ("h", "Of Studies"))

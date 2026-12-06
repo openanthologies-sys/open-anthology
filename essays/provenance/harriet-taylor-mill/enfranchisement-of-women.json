@@ -1,0 +1,29 @@
+{
+ "work": "harriet-taylor-mill/enfranchisement-of-women",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:73404#start=Most%20of%20our%20readers%20will%20probably%20learn%20from%20these%20pages%2C%20for%20the&end=and%20that%20literary%20ladies%20are%20likely%20to%20be%20bad%20wives.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/3/4/0/73404/73404-0.txt",
+  "sha256": "56a63dad3ababfae73b9b98ecd67b4757b62ceecc4eb35249e6fbfe727e9e962",
+  "excerpt": "sources/excerpts/essays/harriet-taylor-mill/enfranchisement-of-women.1.pg.txt",
+  "source_heading": "Most of our readers will probably learn from these pages, for the",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "73404",
+  "lines": [
+   56,
+   1004
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 10305,
+  "words": 10305,
+  "first_sentence": "Most of our readers will probably learn from these pages, for the first time, that there has arisen in the United States, and in the most civilized and enlightened portion of them, an organized agitation on a new question,—new, not to thinkers, nor to any one by whom the principles of free and popul …",
+  "last_sentence": "… f these qualities their writings may exhibit on other subjects, by a studied display of submission on this: that they may give no occasion for vulgar men to say—what nothing will prevent vulgar men from saying—that learning makes women unfeminine, and that literary ladies are likely to be bad wives."
+ },
+ "witnesses": [],
+ "level": 1
+}

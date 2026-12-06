@@ -1,0 +1,29 @@
+{
+ "work": "percy-bysshe-shelley/a-defence-of-poetry",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:5428#start=A%20DEFENCE%20OF%20POETRY&occurrence=2&stop=THE%20END",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/4/2/5428/5428.txt",
+  "sha256": "967e7a1e2bba897b4d82df0c7ea9661d8fcb86dacad0c01e2fdd39e536783a4c",
+  "excerpt": "sources/excerpts/essays/percy-bysshe-shelley/a-defence-of-poetry.1.pg.txt",
+  "source_heading": "A DEFENCE OF POETRY",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "5428",
+  "lines": [
+   1707,
+   2907
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 12465,
+  "words": 12462,
+  "first_sentence": "According to one mode of regarding those two classes of mental action, which are called reason and imagination, the former may be considered as mind contemplating the relations borne by one thought to another, however produced; and the latter, as mind acting upon those thoughts so as to colour them  …",
+  "last_sentence": "Poets are the unacknowledged legislators of the world."
+ },
+ "witnesses": [],
+ "level": 1
+}

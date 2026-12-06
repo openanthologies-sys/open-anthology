@@ -1,0 +1,30 @@
+{
+ "work": "peter-kropotkin/mutual-aid-conclusion",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:peter-kropotkin_mutual-aid#conclusion",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/peter-kropotkin_mutual-aid/master/src/epub/text/conclusion.xhtml",
+  "sha256": "93a8e65051a911c465f4882b2a61699d33672fdf351ddda36ba27592287f7e60",
+  "excerpt": "sources/excerpts/essays/peter-kropotkin/mutual-aid-conclusion.1.se.xml",
+  "source_heading": "Conclusion",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "peter-kropotkin_mutual-aid",
+  "file": "text/conclusion.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/4341",
+   "https://www.google.com/books/edition/Mutual_Aid/5zhjAAAAMAAJ"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2115,
+  "words": 2115,
+  "first_sentence": "If we take now the teachings which can be borrowed from the analysis of modern society, in connection with the body of evidence relative to the importance of mutual aid in the evolution of the animal world and of mankind, we may sum up our inquiry as follows.",
+  "last_sentence": "In its wide extension, even at the present time, we also see the best guarantee of a still loftier evolution of our race."
+ },
+ "witnesses": [],
+ "level": 1
+}

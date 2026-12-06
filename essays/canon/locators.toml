@@ -482,7 +482,7 @@ language = "grc"
 region = "europe"
 translator = "george-long"
 copy_text = "se:epictetus_short-works_george-long#the-enchiridion"
-published = { year = 135, basis = "author-death", exact = false }
+published = { year = 138, basis = "author-death", exact = false }
 translation = { year = 1877, source = "se:epictetus_short-works_george-long/text/colophon.xhtml", line = "It was translated from Koine Greek in 1877 by George Long.", what = "Standard Ebooks colophon" }
 
 [[work]]

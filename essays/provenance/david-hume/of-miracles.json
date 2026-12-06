@@ -1,0 +1,32 @@
+{
+ "work": "david-hume/of-miracles",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:david-hume_an-enquiry-concerning-human-understanding#chapter-10",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/david-hume_an-enquiry-concerning-human-understanding/master/src/epub/text/chapter-10.xhtml",
+  "sha256": "be2bd75c7cfb3874433291e983c17478b2302c5c4b27b3a27c65dc42dcc8a4cb",
+  "excerpt": "sources/excerpts/essays/david-hume/of-miracles.1.se.xml",
+  "source_heading": "Of Miracles",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "david-hume_an-enquiry-concerning-human-understanding",
+  "file": "text/chapter-10.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/9662",
+   "https://catalog.hathitrust.org/Record/007125123"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/david-hume_an-enquiry-concerning-human-understanding/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "60d1968097db16aaaf72bcdc874ac6f320240caf63d78e78ed99eee0c2205f65"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8692,
+  "words": 8692,
+  "first_sentence": "There is, in Dr.",
+  "last_sentence": "… son is insufficient to convince us of its veracity: And whoever is moved by _Faith_ to assent to it, is conscious of a continued miracle in his own person, which subverts all the principles of his understanding, and gives him a determination to believe what is most contrary to custom and experience."
+ },
+ "witnesses": [],
+ "level": 1
+}

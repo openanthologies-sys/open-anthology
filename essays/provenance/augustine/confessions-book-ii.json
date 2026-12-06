@@ -1,0 +1,29 @@
+{
+ "work": "augustine/confessions-book-ii",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:3296#start=BOOK%20II&stop=BOOK%20III",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/2/9/3296/3296-0.txt",
+  "sha256": "8578faa876985c32f77a9c561d6193e7506d01c5e6906d6cae1b29c9fecd6282",
+  "excerpt": "sources/excerpts/essays/augustine/confessions-book-ii.1.pg.txt",
+  "source_heading": "BOOK II",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "3296",
+  "lines": [
+   617,
+   940
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3784,
+  "words": 3784,
+  "first_sentence": "I will now call to mind my past foulness, and the carnal corruptions of my soul; not because I love them, but that I may love Thee, O my God.",
+  "last_sentence": "I sank away from Thee, and I wandered, O my God, too much astray from Thee my stay, in these days of my youth, and I became to myself a barren land."
+ },
+ "witnesses": [],
+ "level": 1
+}

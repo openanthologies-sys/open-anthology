@@ -286,6 +286,7 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
             m = _NOTE_BRACKET.match(text)
             if m and m.group(1) in labels_in_text and _first_ref_before(blocks, i, m.group(1)):
                 blocks[i] = Block("note", text[m.end():], label=m.group(1))
+    blocks = _renumber_restarting_notes(blocks)
     note_labels = {b.label for b in blocks if b.kind == "note"}
     blocks = [_mark_refs(b, note_labels) for b in blocks]
     blocks = _inline_footnotes(blocks)
@@ -294,6 +295,44 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
         # apparatus, not the author's): page furniture for this excerpt
         blocks = [_drop_refs(b) for b in blocks]
     return _finish(blocks)
+
+
+_BRACKET_REF = re.compile(r"\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]")
+
+
+def _renumber_restarting_notes(blocks: list[Block]) -> list[Block]:
+    """Notes numbered afresh in each chapter ([1], [2] … then [1] again), each printed after the
+    text that refers to it: give every note and its references one running number. Excerpts whose
+    note labels are all different are returned unchanged."""
+    labels = [b.label for b in blocks if b.kind == "note"]
+    if len(labels) == len(set(labels)):
+        return blocks
+    known = set(labels)
+    n = 0
+    open_: dict[str, str] = {}  # source label -> running label, until its note is seen
+
+    def new(lab: str) -> str:
+        nonlocal n
+        if lab not in open_:
+            n += 1
+            open_[lab] = str(n)
+        return open_[lab]
+
+    def sub(t: str) -> str:
+        return _BRACKET_REF.sub(lambda m: f"[{new(m.group(1))}]" if m.group(1) in known else m.group(0), t)
+
+    out = []
+    for b in blocks:
+        if b.kind == "note":
+            out.append(Block("note", b.text, label=new(b.label)))
+            open_.pop(b.label, None)
+        elif b.kind == "verse":
+            out.append(Block("verse", lines=[(i, sub(t)) for i, t in b.lines]))
+        elif b.kind in ("p", "quote", "h", "list"):
+            out.append(Block(b.kind, sub(b.text), label=b.label))
+        else:
+            out.append(b)
+    return out
 
 
 _INLINE_FN = re.compile(r"\s*\[Footnote:\s*((?:[^\[\]]|\[[^\]]*\])+?)\]")

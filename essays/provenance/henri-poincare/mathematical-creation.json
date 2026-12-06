@@ -1,0 +1,29 @@
+{
+ "work": "henri-poincare/mathematical-creation",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:39713#start=MATHEMATICAL%20CREATION&occurrence=1&stop=CHAPTER%20IV",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/9/7/1/39713/39713-8.txt",
+  "sha256": "be8e109641f61f1f5f1e8ac0dfff39c2d0fc44aabc4ecf0f52fb7ef17d5f6eeb",
+  "excerpt": "sources/excerpts/essays/henri-poincare/mathematical-creation.1.pg.txt",
+  "source_heading": "MATHEMATICAL CREATION",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "39713",
+  "lines": [
+   15192,
+   15654
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4645,
+  "words": 4645,
+  "first_sentence": "The genesis of mathematical creation is a problem which should intensely interest the psychologist.",
+  "last_sentence": "Surely they have need of it, for they are and remain in spite of all very hypothetical: the interest of the questions is so great that I do not repent of having submitted them to the reader."
+ },
+ "witnesses": [],
+ "level": 1
+}

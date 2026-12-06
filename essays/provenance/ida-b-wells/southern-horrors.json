@@ -1,0 +1,29 @@
+{
+ "work": "ida-b-wells/southern-horrors",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:14975#start=1%20_The_%20OFFENSE&end=who%20help%20themselves.%22",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/4/9/7/14975/14975.txt",
+  "sha256": "b0f2599fd8ee1b323db6a86c72f3698d805d7a4f1030ec0f4e28c7821dc75715",
+  "excerpt": "sources/excerpts/essays/ida-b-wells/southern-horrors.1.pg.txt",
+  "source_heading": "1 _The_ OFFENSE",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "14975",
+  "lines": [
+   111,
+   1013
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9010,
+  "words": 9010,
+  "first_sentence": "Wednesday evening May 24, 1892, the city of Memphis was filled with excitement.",
+  "last_sentence": "“The gods help those who help themselves.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

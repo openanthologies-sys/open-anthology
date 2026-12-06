@@ -1,0 +1,31 @@
+{
+ "work": "petrarch/the-ascent-of-mount-ventoux",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:48776#start=_The%20Ascent%20of%20Mount%20Ventoux._&end=MALAUC%C3%88NE%2C%20April%2026.",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/4/8/7/7/48776/48776-0.txt",
+  "sha256": "8d56f28dcdfd8a9231e02c39ce04694ef4b0b86f7b9eaa1993ba8bb0b6c1bd41",
+  "excerpt": "sources/excerpts/essays/petrarch/the-ascent-of-mount-ventoux.1.pg.txt",
+  "source_heading": "_The Ascent of Mount Ventoux._",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "48776",
+  "lines": [
+   7490,
+   7788
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3394,
+  "words": 3394,
+  "first_sentence": "_To Dionisio da Borgo San Sepolcro._",
+  "last_sentence": "MALAUCÈNE, April 26."
+ },
+ "witnesses": [],
+ "level": 1
+}

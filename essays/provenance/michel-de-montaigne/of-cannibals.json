@@ -1,0 +1,29 @@
+{
+ "work": "michel-de-montaigne/of-cannibals",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:3600#start=OF%20CANNIBALS&stop=CHAPTER%20XXXI",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/6/0/3600/3600-0.txt",
+  "sha256": "89362d88ef2662fae2d333440102a7e23d0a5630f4c730749c17d6af7ee1cb17",
+  "excerpt": "sources/excerpts/essays/michel-de-montaigne/of-cannibals.1.pg.txt",
+  "source_heading": "OF CANNIBALS",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "3600",
+  "lines": [
+   10187,
+   10735
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 6031,
+  "words": 6031,
+  "first_sentence": "When King Pyrrhus invaded Italy, having viewed and considered the order of the army the Romans sent out to meet him; “I know not,” said he, “what kind of barbarians” (for so the Greeks called all other nations) “these may be; but the disposition of this army that I see has nothing of barbarism in it …",
+  "last_sentence": "All this does not sound very ill, and the last was not at all amiss, for they wear no breeches."
+ },
+ "witnesses": [],
+ "level": 1
+}

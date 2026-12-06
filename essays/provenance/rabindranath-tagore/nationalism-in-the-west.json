@@ -1,0 +1,29 @@
+{
+ "work": "rabindranath-tagore/nationalism-in-the-west",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:40766#start=NATIONALISM%20IN%20THE%20WEST&stop=NATIONALISM%20IN%20JAPAN",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/0/7/6/40766/40766-0.txt",
+  "sha256": "9c8f51f693e758731eae5e19d29cb8d8bae5f6c08e6f1c87e907eb840d6ee0e1",
+  "excerpt": "sources/excerpts/essays/rabindranath-tagore/nationalism-in-the-west.1.pg.txt",
+  "source_heading": "NATIONALISM IN THE WEST",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "40766",
+  "lines": [
+   108,
+   985
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9356,
+  "words": 9356,
+  "first_sentence": "Man’s history is being shaped according to the difficulties it encounters.",
+  "last_sentence": "… r cleansing the blood-stained steps of the Nation along the highroad of humanity, we shall be called upon to bring our own vessel of sacred water—the water of worship—to sweeten the history of man into purity, and with its sprinkling make the trampled dust of the centuries blessed with fruitfulness."
+ },
+ "witnesses": [],
+ "level": 1
+}

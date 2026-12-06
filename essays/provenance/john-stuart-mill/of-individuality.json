@@ -1,0 +1,32 @@
+{
+ "work": "john-stuart-mill/of-individuality",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:john-stuart-mill_on-liberty#chapter-3",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/john-stuart-mill_on-liberty/master/src/epub/text/chapter-3.xhtml",
+  "sha256": "d4d8304314039c6b6ebd9823eec28ee824be433cbc2ee97a18fa64aa40129075",
+  "excerpt": "sources/excerpts/essays/john-stuart-mill/of-individuality.1.se.xml",
+  "source_heading": "Of Individuality, as One of the Elements of Well-Being",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "john-stuart-mill_on-liberty",
+  "file": "text/chapter-3.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/34901",
+   "https://books.google.com/books?id=uWAJAAAAQAAJ"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/john-stuart-mill_on-liberty/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "e7f5bad02aebe86706364df4347a831fbd1f4d70dde34ee8d0d79249dfd30f40"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8142,
+  "words": 8142,
+  "first_sentence": "Such being the reasons which make it imperative that human beings should be free to form opinions, and to express their opinions without reserve; and such the baneful consequences to the intellectual, and through that to the moral nature of man, unless this liberty is either conceded, or asserted in …",
+  "last_sentence": "Mankind speedily become unable to conceive diversity, when they have been for some time unaccustomed to see it."
+ },
+ "witnesses": [],
+ "level": 1
+}

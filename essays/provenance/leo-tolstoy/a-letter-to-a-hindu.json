@@ -1,0 +1,29 @@
+{
+ "work": "leo-tolstoy/a-letter-to-a-hindu",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:7176#start=A%20LETTER%20TO%20A%20HINDU&occurrence=2&end=December%2014th%2C%201908.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/1/7/7176/7176.txt",
+  "sha256": "17ff97ce832dfe4affd85cc258dfc7e12a13ea962a7bfe5bf98f15ef74e478a7",
+  "excerpt": "sources/excerpts/essays/leo-tolstoy/a-letter-to-a-hindu.1.pg.txt",
+  "source_heading": "A LETTER TO A HINDU",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "7176",
+  "lines": [
+   110,
+   679
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5034,
+  "words": 5034,
+  "first_sentence": "_All that exists is One.",
+  "last_sentence": "December 14th, 1908."
+ },
+ "witnesses": [],
+ "level": 1
+}

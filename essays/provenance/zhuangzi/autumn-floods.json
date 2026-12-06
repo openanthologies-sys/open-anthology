@@ -1,0 +1,29 @@
+{
+ "work": "zhuangzi/autumn-floods",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:59709#start=CHAPTER%20XVII.&stop=CHAPTER%20XVIII.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/9/7/0/59709/59709-0.txt",
+  "sha256": "e439dff44ee0d2702b9cd65e78dbc524acc7d47bef7a2a93577c48a64c27a6d1",
+  "excerpt": "sources/excerpts/essays/zhuangzi/autumn-floods.1.pg.txt",
+  "source_heading": "CHAPTER XVII.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "59709",
+  "lines": [
+   6898,
+   7493
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4563,
+  "words": 4563,
+  "first_sentence": "_Argument_:—Greatness and smallness always relative—Time and space infinite—Abstract dimensions do not exist—Their expression is concrete—Terms are not absolute—Like causes produce unlike effects—In the unconditioned alone can the absolute exist—The only absolute is TAO—Illustrations.",
+  "last_sentence": "From my own feelings above the bridge I infer those of the fishes below."
+ },
+ "witnesses": [],
+ "level": 1
+}

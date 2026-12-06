@@ -60,7 +60,15 @@ INTERPRETATIONS = [
      "edition, or a listing in the contents page of one of five public-domain essay anthologies indexed "
      "under essays/canon/signals/. Wikipedia sitelink counts for works' own articles were not collected "
      "(most essays have no article of their own). A work with no signal was kept on the plan's lead alone."),
-    ("EPUBCheck", "Run with EPUBCHECK_JAR set to the installed jar (registry path "
+    ("Notes numbered per chapter", "Where a copy-text restarts its note numbers in each chapter (The "
+     "Prince XV-XVIII), the normalizer gives notes and references one running number; the notes' text is "
+     "unchanged. Excerpts with unique note labels are untouched."),
+    ("Headings without a title element", "A Standard Ebooks heading made only of a label and an ordinal "
+     "(\"The Crisis I\") is taken as the source heading."),
+    ("Pinned Wikidata items", "Fifteen people the name search could not match (mostly translators) were "
+     "pinned to Wikidata items chosen by description and dates from Wikidata search results "
+     "(essays/canon/people.csv, qid column)."),
+    ("EPUBCheck","Run with EPUBCHECK_JAR set to the installed jar (registry path "
      "C:\\Users\\owner\\AppData\\Local\\Programs\\epubcheck\\epubcheck-5.4.0\\epubcheck.jar)."),
 ]
 

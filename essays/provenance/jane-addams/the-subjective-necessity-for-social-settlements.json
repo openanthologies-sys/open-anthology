@@ -1,0 +1,30 @@
+{
+ "work": "jane-addams/the-subjective-necessity-for-social-settlements",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:jane-addams_twenty-years-at-hull-house#chapter-6",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/jane-addams_twenty-years-at-hull-house/master/src/epub/text/chapter-6.xhtml",
+  "sha256": "082ace98e053fac93e519b1182164cbdb568743e30f17f39d6c126d1aa773bd3",
+  "excerpt": "sources/excerpts/essays/jane-addams/the-subjective-necessity-for-social-settlements.1.se.xml",
+  "source_heading": "Subjective Necessity for Social Settlements",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "jane-addams_twenty-years-at-hull-house",
+  "file": "text/chapter-6.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/1325",
+   "https://www.google.com/books/edition/Twenty_Years_at_Hull_House/RVQpAAAAYAAJ"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4000,
+  "words": 4000,
+  "first_sentence": "The Ethical Culture Societies held a summer school at Plymouth, Massachusetts, in 1892, to which they invited several people representing the then-new Settlement movement, that they might discuss with others the general theme of Philanthropy and Social Progress.",
+  "last_sentence": "… hout the advance and improvement of the whole, no man can hope for any lasting improvement in his own moral or material individual condition; and that the subjective necessity for Social Settlements is therefore identical with that necessity, which urges us on toward social and individual salvation."
+ },
+ "witnesses": [],
+ "level": 1
+}

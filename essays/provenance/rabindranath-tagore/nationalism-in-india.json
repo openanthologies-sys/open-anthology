@@ -1,0 +1,29 @@
+{
+ "work": "rabindranath-tagore/nationalism-in-india",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:40766#start=NATIONALISM%20IN%20INDIA&stop=THE%20SUNSET%20OF%20THE%20CENTURY",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/0/7/6/40766/40766-0.txt",
+  "sha256": "9c8f51f693e758731eae5e19d29cb8d8bae5f6c08e6f1c87e907eb840d6ee0e1",
+  "excerpt": "sources/excerpts/essays/rabindranath-tagore/nationalism-in-india.1.pg.txt",
+  "source_heading": "NATIONALISM IN INDIA",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "40766",
+  "lines": [
+   1846,
+   2515
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7152,
+  "words": 7152,
+  "first_sentence": "Our real problem in India is not political.",
+  "last_sentence": "… ere is such a thing as the harmony of completeness in humanity, where poverty does not take away his riches, where defeat may lead him to victory, death to immortality, and where in the compensation of Eternal Justice those who are the last may yet have their insult transmuted into a golden triumph."
+ },
+ "witnesses": [],
+ "level": 1
+}

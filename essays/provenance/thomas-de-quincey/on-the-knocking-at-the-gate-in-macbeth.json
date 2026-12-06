@@ -1,0 +1,29 @@
+{
+ "work": "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:10708#start=THE%20KNOCKING%20AT%20THE%20GATE%2C&stop=ON%20MURDER%2C",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/0/7/0/10708/10708-0.txt",
+  "sha256": "dcbe0d2cdbb13875b1b7c09c12f07a4be3f2e75d23eb5dbc3c37f5a2a77988b2",
+  "excerpt": "sources/excerpts/essays/thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth.1.pg.txt",
+  "source_heading": "THE KNOCKING AT THE GATE,",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "10708",
+  "lines": [
+   50,
+   217
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1952,
+  "words": 1952,
+  "first_sentence": "From my boyish days I had always felt a great perplexity on one point in Macbeth.",
+  "last_sentence": "… of our own faculties, and in the perfect faith that in them there can be no too much or too little, nothing useless or inert—but that, the further we press in our discoveries, the more we shall see proofs of design and self-supporting arrangement where the careless eye had seen nothing but accident!"
+ },
+ "witnesses": [],
+ "level": 1
+}

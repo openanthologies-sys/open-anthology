@@ -147,6 +147,11 @@ def extract_se_prose(loc: Locator, fetcher: Fetcher) -> Excerpt:
         ex.text += '\n<aside data-endnotes="">\n<ol>\n' + "\n".join(lis) + "\n</ol>\n</aside>\n"
         ex.meta["endnotes_url"] = notes_url
         ex.meta["endnotes_sha256"] = fetcher.sha256(notes_url)
+    if not ex.title:
+        # a heading with no epub:type="title" part (e.g. a label and an ordinal): its text as parsed
+        first = next((b for b in prose.parse_se_prose(ex.text) if b.kind == "h"), None)
+        if first is not None:
+            ex.title = first.text
     return ex
 
 

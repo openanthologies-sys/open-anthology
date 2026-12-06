@@ -1,0 +1,29 @@
+{
+ "work": "thomas-jefferson/the-declaration-of-independence",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1#start=IN%20CONGRESS%2C%20July%204%2C%201776&end=Fortunes%20and%20our%20sacred%20Honor.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/0/1/1-0.txt",
+  "sha256": "46494b6f8a337220f280e48147479b024bd8ee466ad79fb51516416f13eef4d8",
+  "excerpt": "sources/excerpts/essays/thomas-jefferson/the-declaration-of-independence.1.pg.txt",
+  "source_heading": "IN CONGRESS, July 4, 1776",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1",
+  "lines": [
+   62,
+   225
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1338,
+  "words": 1338,
+  "first_sentence": "The unanimous Declaration of the thirteen united States of America",
+  "last_sentence": "And for the support of this Declaration, with a firm reliance on the Protection of Divine Providence, we mutually pledge to each other our Lives, our Fortunes and our sacred Honor."
+ },
+ "witnesses": [],
+ "level": 1
+}

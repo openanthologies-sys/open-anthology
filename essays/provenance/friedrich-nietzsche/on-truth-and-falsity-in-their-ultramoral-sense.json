@@ -1,0 +1,29 @@
+{
+ "work": "friedrich-nietzsche/on-truth-and-falsity-in-their-ultramoral-sense",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:51548#start=ON%20TRUTH%20AND%20FALSITY%20IN%20THEIR%20ULTRAMORAL%20SENSE&stop=THE%20END.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/1/5/4/51548/51548-0.txt",
+  "sha256": "03da12b54f35718f6b59ffb06739504cf8e6cf298969e1781e09b279cf542978",
+  "excerpt": "sources/excerpts/essays/friedrich-nietzsche/on-truth-and-falsity-in-their-ultramoral-sense.1.pg.txt",
+  "source_heading": "ON TRUTH AND FALSITY IN THEIR ULTRAMORAL SENSE",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "51548",
+  "lines": [
+   4225,
+   4727
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5467,
+  "words": 5467,
+  "first_sentence": "(1873)",
+  "last_sentence": "… happiness; he shows no twitching mobile human face but as it were a mask with dignified, harmonious features; he does not cry out and does not even alter his voice; when a heavy thundercloud bursts upon him, he wraps himself up in his cloak and with slow and measured step walks away from beneath it."
+ },
+ "witnesses": [],
+ "level": 1
+}

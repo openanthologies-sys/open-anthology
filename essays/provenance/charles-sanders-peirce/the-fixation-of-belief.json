@@ -1,0 +1,31 @@
+{
+ "work": "charles-sanders-peirce/the-fixation-of-belief",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:65274#start=THE%20FIXATION%20OF%20BELIEF%5B26%5D&stop=HOW%20TO%20MAKE%20OUR%20IDEAS%20CLEAR%5B31%5D",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/6/5/2/7/65274/65274-0.txt",
+  "sha256": "9b4c4578e14e11ec9197bebb253465481d188f47410df7fc60f036979af3c256",
+  "excerpt": "sources/excerpts/essays/charles-sanders-peirce/the-fixation-of-belief.1.pg.txt",
+  "source_heading": "THE FIXATION OF BELIEF[26]",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "65274",
+  "lines": [
+   1129,
+   1803
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7126,
+  "words": 7126,
+  "first_sentence": "Few persons care to study logic, because everybody conceives himself to be proficient enough in the art of reasoning already.",
+  "last_sentence": "I am not speaking of secondary effects occasionally produced by the interference of other impulses."
+ },
+ "witnesses": [],
+ "level": 1
+}

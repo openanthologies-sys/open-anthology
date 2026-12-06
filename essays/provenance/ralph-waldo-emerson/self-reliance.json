@@ -1,0 +1,31 @@
+{
+ "work": "ralph-waldo-emerson/self-reliance",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:ralph-waldo-emerson_essays#self-reliance",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/ralph-waldo-emerson_essays/master/src/epub/text/self-reliance.xhtml",
+  "sha256": "4e42732523d5d083842a6b1eaab7c5ff944085fce40f99fbcbce479e1e3a3693",
+  "excerpt": "sources/excerpts/essays/ralph-waldo-emerson/self-reliance.1.se.xml",
+  "source_heading": "Self-Reliance",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "ralph-waldo-emerson_essays",
+  "file": "text/self-reliance.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/2944",
+   "https://www.gutenberg.org/ebooks/2945",
+   "https://archive.org/details/essaysseries00emerrich"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 10142,
+  "words": 10134,
+  "first_sentence": "Ne te quaesiveris extra.",
+  "last_sentence": "Nothing can bring you peace but the triumph of principles."
+ },
+ "witnesses": [],
+ "level": 1
+}

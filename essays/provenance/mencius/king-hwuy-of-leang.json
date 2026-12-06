@@ -1,0 +1,31 @@
+{
+ "work": "mencius/king-hwuy-of-leang",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:10056#start=KING%20HWUY%20OF%20L%C3%8BANG&stop=%5BNOTE%3A%20_Books%20II%2C%20III%2C%20and%20IV%20are%20omitted_%5D",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/0/0/5/10056/10056-0.txt",
+  "sha256": "d033087693334e5b16f7fd797f4d831678d8bb4e9e0000e68fba3fbd9b211358",
+  "excerpt": "sources/excerpts/essays/mencius/king-hwuy-of-leang.1.pg.txt",
+  "source_heading": "KING HWUY OF LËANG",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "10056",
+  "lines": [
+   4229,
+   4637
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4247,
+  "words": 4247,
+  "first_sentence": "Mencius went to see King Hwuy of Lëang.",
+  "last_sentence": "It has never been that the ruler of a State, where these results were seen, the old wearing silk and eating flesh, and the black-haired people suffering neither from hunger nor cold, did not attain to the Royal dignity.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

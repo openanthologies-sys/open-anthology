@@ -1,0 +1,29 @@
+{
+ "work": "frederic-bastiat/petition-of-the-candlemakers",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:44145#start=VII.%20OF%20THE%20MANUFACTURERS&stop=VIII.%20DIFFERENTIAL%20DUTIES.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/4/1/4/44145/44145-0.txt",
+  "sha256": "e81d3ff3400932eb9cf7543746af3360abba7d2e569502bdf1c83ce6ac991b79",
+  "excerpt": "sources/excerpts/essays/frederic-bastiat/petition-of-the-candlemakers.1.pg.txt",
+  "source_heading": "VII. OF THE MANUFACTURERS",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "44145",
+  "lines": [
+   1964,
+   2140
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1553,
+  "words": 1553,
+  "first_sentence": "To Messieurs the Members of the Chamber of Deputies.",
+  "last_sentence": "Make your choice, but be logical; for as long as you exclude as you do, coal, iron, com, foreign fabrics, in proportion as their price approximates to zero, what inconsistency would it be to admit the light of the sun, the price of which is already at _zero_ during the entire day!"
+ },
+ "witnesses": [],
+ "level": 1
+}

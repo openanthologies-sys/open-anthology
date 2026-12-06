@@ -1,0 +1,29 @@
+{
+ "work": "randolph-bourne/trans-national-america",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:69426#start=TRANS-NATIONAL%20AMERICA&stop=FRAGMENT%20OF%20A%20NOVEL",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/9/4/2/69426/69426-0.txt",
+  "sha256": "584ac5206ee9923e2e4b40bb4a60525c9d654136a94ba8a6853a64a9ca5f5276",
+  "excerpt": "sources/excerpts/essays/randolph-bourne/trans-national-america.1.pg.txt",
+  "source_heading": "TRANS-NATIONAL AMERICA",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "69426",
+  "lines": [
+   5395,
+   6023
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 6455,
+  "words": 6455,
+  "first_sentence": "No reverberatory effect of the great war has caused American public opinion more solicitude than the failure of the “melting-pot.”",
+  "last_sentence": "Here is an enterprise of integration into which we can all pour ourselves, of a spiritual welding which should make us, if the final menace ever came, not weaker, but infinitely strong."
+ },
+ "witnesses": [],
+ "level": 1
+}

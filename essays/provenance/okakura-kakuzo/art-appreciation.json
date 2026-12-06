@@ -1,0 +1,32 @@
+{
+ "work": "okakura-kakuzo/art-appreciation",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:okakura-kakuzo_the-book-of-tea#chapter-5",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/okakura-kakuzo_the-book-of-tea/master/src/epub/text/chapter-5.xhtml",
+  "sha256": "dcc87abe3874869d8eadcc36354fbfcdeb55aee7ecb0b1c5bbe16f0bab3b297e",
+  "excerpt": "sources/excerpts/essays/okakura-kakuzo/art-appreciation.1.se.xml",
+  "source_heading": "Art Appreciation",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "okakura-kakuzo_the-book-of-tea",
+  "file": "text/chapter-5.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/769",
+   "https://archive.org/details/bookoftea00okakrich"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/okakura-kakuzo_the-book-of-tea/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "f787feed2299700860365f48b25015e84f7497b604fdcde0e323a666c56bbee1"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2213,
+  "words": 2213,
+  "first_sentence": "Have you heard the Taoist tale of the Taming of the Harp?",
+  "last_sentence": "Would that some great wizard might from the stem of society shape a mighty harp whose strings would resound to the touch of genius."
+ },
+ "witnesses": [],
+ "level": 1
+}

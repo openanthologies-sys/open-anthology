@@ -1,0 +1,31 @@
+{
+ "work": "niccolo-machiavelli/the-prince-xv-xviii",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1232#start=CHAPTER%20XV.&stop=CHAPTER%20XIX.",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/2/3/1232/1232-0.txt",
+  "sha256": "fa1d336fe2a4f76c256088085c3e8fab7caae7110632f0f6e084bfba24c074ec",
+  "excerpt": "sources/excerpts/essays/niccolo-machiavelli/the-prince-xv-xviii.1.pg.txt",
+  "source_heading": "CHAPTER XV.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1232",
+  "lines": [
+   2236,
+   2611
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3686,
+  "words": 3686,
+  "first_sentence": "It remains now to see what ought to be the rules of conduct for a prince towards subject and friends.",
+  "last_sentence": "One prince[^7] of the present time, whom it is not well to name, never preaches anything else but peace and good faith, and to both he is most hostile, and either, if he had kept it, would have deprived him of reputation and kingdom many a time."
+ },
+ "witnesses": [],
+ "level": 1
+}

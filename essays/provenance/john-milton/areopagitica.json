@@ -1,0 +1,29 @@
+{
+ "work": "john-milton/areopagitica",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:608#start=AREOPAGITICA&end=wisest%20men.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/0/608/608.txt",
+  "sha256": "562d50db41ff5a2f4781a71dd7b51e236d1b96a7f462ee1e23b3c69f85b9ee4f",
+  "excerpt": "sources/excerpts/essays/john-milton/areopagitica.1.pg.txt",
+  "source_heading": "AREOPAGITICA",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "608",
+  "lines": [
+   11,
+   1615
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 18010,
+  "words": 18010,
+  "first_sentence": "They, who to states and governors of the Commonwealth direct their speech, High Court of Parliament, or, wanting such access in a private condition, write that which they foresee may advance the public good; I suppose them, as at the beginning of no mean endeavour, not a little altered and moved inw …",
+  "last_sentence": "… ut to redress willingly and speedily what hath been erred, and in highest authority to esteem a plain advertisement more than others have done a sumptuous bride, is a virtue (honoured Lords and Commons) answerable to your highest actions, and whereof none can participate but greatest and wisest men."
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -1,0 +1,29 @@
+{
+ "work": "thucydides/pericles-funeral-oration",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:7142#start=%E2%80%9CMost%20of%20my%20predecessors%20in%20this%20place%20have%20commended%20him%20who%20made%20this&end=relatives%2C%20you%20may%20depart.%E2%80%9D",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/1/4/7142/7142-0.txt",
+  "sha256": "4bd3a793984581263bfb262bad30eb17eb703459b5b64c2b5fbf270492cabbb1",
+  "excerpt": "sources/excerpts/essays/thucydides/pericles-funeral-oration.1.pg.txt",
+  "source_heading": "“Most of my predecessors in this place have commended him who made this",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "7142",
+  "lines": [
+   3691,
+   3945
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2982,
+  "words": 2982,
+  "first_sentence": "“Most of my predecessors in this place have commended him who made this speech part of the law, telling us that it is well that it should be delivered at the burial of those who fall in battle.",
+  "last_sentence": "“And now that you have brought to a close your lamentations for your relatives, you may depart.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

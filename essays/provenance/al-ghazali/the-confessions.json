@@ -1,0 +1,29 @@
+{
+ "work": "al-ghazali/the-confessions",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:58977#start=GHAZZALI%E2%80%99S%20SEARCH%20FOR%20TRUTH&stop=THE%20ORIENT%20LIBRARY",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/8/9/7/58977/58977-0.txt",
+  "sha256": "807ce1ee163e40c201fa97880ac8e2080815465b4c510ba685eafbd17bb13e3b",
+  "excerpt": "sources/excerpts/essays/al-ghazali/the-confessions.1.pg.txt",
+  "source_heading": "GHAZZALI’S SEARCH FOR TRUTH",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "58977",
+  "lines": [
+   193,
+   1348
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 11582,
+  "words": 11582,
+  "first_sentence": "“_In the name of the most merciful God._”",
+  "last_sentence": "… anks of His chosen, among the number of those whom He directs in the path of safety, in whom He inspires fervour lest they forget Him; whom He cleanses from all defilement, that nothing may remain in them except Himself; yea, of those whom He indwells completely, that they may adore none beside Him."
+ },
+ "witnesses": [],
+ "level": 1
+}

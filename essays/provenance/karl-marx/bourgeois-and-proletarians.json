@@ -1,0 +1,32 @@
+{
+ "work": "karl-marx/bourgeois-and-proletarians",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore#chapter-1",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore/master/src/epub/text/chapter-1.xhtml",
+  "sha256": "7833fd29487505b76bf13a3da90df2d596eaee6476fe74f79c35a18bb67aba66",
+  "excerpt": "sources/excerpts/essays/karl-marx/bourgeois-and-proletarians.1.se.xml",
+  "source_heading": "Bourgeois and Proletarians",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore",
+  "file": "text/chapter-1.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/31193",
+   "https://archive.org/details/manifestoofcommu00marxrich"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "a6619a91f4aefe31332150d19a8d2fc108095f8847103a7839d7cd09713a4149"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4638,
+  "words": 4638,
+  "first_sentence": "The history of all hitherto existing society[^4] is the history of class struggles.",
+  "last_sentence": "Its fall and the victory of the proletariat are equally inevitable."
+ },
+ "witnesses": [],
+ "level": 1
+}

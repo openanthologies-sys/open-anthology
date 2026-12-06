@@ -1,0 +1,29 @@
+{
+ "work": "mary-astell/a-serious-proposal-to-the-ladies",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:54984#start=PROPOSAL&occurrence=2&end=_FINIS._",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/4/9/8/54984/54984-0.txt",
+  "sha256": "b3a7e5d0e0000d35a0f28cd0646e3bdb871a630074a0cfb2b5c8c809437d27d8",
+  "excerpt": "sources/excerpts/essays/mary-astell/a-serious-proposal-to-the-ladies.1.pg.txt",
+  "source_heading": "PROPOSAL",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "54984",
+  "lines": [
+   32,
+   1638
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 18535,
+  "words": 18535,
+  "first_sentence": "Since the Profitable Adventures that have gone abroad in the World have met with so great Encouragement, tho’ the highest advantage they can propose, is an uncertain Lot for such matters as Opinion, not real worth, gives a value to; things which if obtain’d are as flitting and fickle as that Chance  …",
+  "last_sentence": "But if it miss of that, it is but a few hours thrown away, and a little labour in vain, which yet will not be lost, if what is here offer’d may serve to express her hearty Good-will, and how much she desires your Improvement, who is"
+ },
+ "witnesses": [],
+ "level": 1
+}

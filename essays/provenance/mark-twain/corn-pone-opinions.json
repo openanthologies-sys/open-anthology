@@ -1,0 +1,29 @@
+{
+ "work": "mark-twain/corn-pone-opinions",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:68604#start=CORN-PONE%20OPINIONS&occurrence=1&stop=THE%20END",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/8/6/0/68604/68604-0.txt",
+  "sha256": "c5991c884b3bb7c7d1db006760ab225d9c2daee7843527621bfb27f86e203207",
+  "excerpt": "sources/excerpts/essays/mark-twain/corn-pone-opinions.1.pg.txt",
+  "source_heading": "CORN-PONE OPINIONS",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "68604",
+  "lines": [
+   11497,
+   11691
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1928,
+  "words": 1928,
+  "first_sentence": "Fifty years ago, when I was a boy of fifteen and helping to inhabit a Missourian village on the banks of the Mississippi, I had a friend whose society was very dear to me because I was forbidden by my mother to partake of it.",
+  "last_sentence": "Some think it the Voice of God."
+ },
+ "witnesses": [],
+ "level": 1
+}

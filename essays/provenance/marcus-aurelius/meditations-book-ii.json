@@ -1,0 +1,32 @@
+{
+ "work": "marcus-aurelius/meditations-book-ii",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:marcus-aurelius_meditations_george-long#book-2",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/marcus-aurelius_meditations_george-long/master/src/epub/text/book-2.xhtml",
+  "sha256": "e3a9afab24ce370ce28a9bfc6ef2cb108cd9995866d51ea17c980af63f739714",
+  "excerpt": "sources/excerpts/essays/marcus-aurelius/meditations-book-ii.1.se.xml",
+  "source_heading": "",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "marcus-aurelius_meditations_george-long",
+  "file": "text/book-2.xhtml",
+  "dc_source": [
+   "http://classics.mit.edu/Antoninus/meditations.html",
+   "http://books.google.com/books?id=i9iUswYUMmUC"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/marcus-aurelius_meditations_george-long/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "fe598d3821c1659f6856bfb9f7ff040cd7f9d42a5af9b62f9303225643693a4d"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2432,
+  "words": 2432,
+  "first_sentence": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial.",
+  "last_sentence": "This in Carnuntum.[^30]"
+ },
+ "witnesses": [],
+ "level": 1
+}

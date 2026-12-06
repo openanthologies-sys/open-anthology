@@ -1,0 +1,29 @@
+{
+ "work": "zhuangzi/the-identity-of-contraries",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:59709#start=CHAPTER%20II.&stop=CHAPTER%20III.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/9/7/0/59709/59709-0.txt",
+  "sha256": "e439dff44ee0d2702b9cd65e78dbc524acc7d47bef7a2a93577c48a64c27a6d1",
+  "excerpt": "sources/excerpts/essays/zhuangzi/the-identity-of-contraries.1.pg.txt",
+  "source_heading": "CHAPTER II.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "59709",
+  "lines": [
+   1358,
+   1988
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4869,
+  "words": 4869,
+  "first_sentence": "_Argument_:—Contraries spring from our subjective individuality—Identity of subjective and objective—The centre where all distinctions are merged in ONE—How to reach this point—Speech an obstacle—The negative state—Light out of darkness—Illustrations.",
+  "last_sentence": "The transition is called _Metempsychosis_."
+ },
+ "witnesses": [],
+ "level": 1
+}
