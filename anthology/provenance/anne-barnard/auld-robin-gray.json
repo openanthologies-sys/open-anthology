@@ -1,0 +1,1395 @@
+{
+ "poem": "anne-barnard/auld-robin-gray",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Song Book No. 4/Auld Robin Gray@14231715#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=And%20she%20dropp%27d%20like%20a%20lily%20broke%20down%20by%20the%20hail.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14231715&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bc465cc113ae20682217de56ccefe628e4c9aa4886d4ad6e5783dc0831255c44",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/anne-barnard/auld-robin-gray.1.ws.html",
+  "source": "ws:Song book (3).pdf",
+  "edition": "The Song Book No. 4 (Glasgow, 1840)",
+  "edition_year": 1840,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Song_book_(3).pdf&oldid=16105419 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Song book (3).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Auld Robin Gray",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Song book (3).pdf/20",
+   "Page:Song book (3).pdf/21",
+   "Page:Song book (3).pdf/22"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Song+Book+No.+4%2FAuld+Robin+Gray&oldid=14231715"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anne-barnard/auld-robin-gray.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    40,
+    36
+   ],
+   "identical_lines": 6,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:world->warld",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "world",
+     "witness": "warld",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "2:sleep->rest",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "sleep",
+     "witness": "rest",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "5:he->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "he",
+     "witness": "",
+     "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "6:crown->croun",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "None:->else",
+     "copy_line": null,
+     "witness_line": 6,
+     "copy": "",
+     "witness": "else",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "7:mak->make",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "mak",
+     "witness": "make",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:crown->croun",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:pound, my->pund, young",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "pound, my",
+     "witness": "pund, young",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "8:crown->croun",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "8:pound->pund",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "pound",
+     "witness": "pund",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "9:gane->awa’",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "gane",
+     "witness": "awa’",
+     "copy_text": "He hadna been gane a week but only twa,",
+     "witness_text": "He hadna been awa’ a week but only twa,",
+     "status": "open"
+    },
+    {
+     "key": "10:brake->brak",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "brake",
+     "witness": "brak",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the cow was stown awa’;",
+     "status": "open"
+    },
+    {
+     "key": "10:our->the",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "our",
+     "witness": "the",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the cow was stown awa’;",
+     "status": "open"
+    },
+    {
+     "key": "12:a-courting to->a-courtin’",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "a-courting to",
+     "witness": "a-courtin’",
+     "copy_text": "And auld Robin Gray came a-courting to me.",
+     "witness_text": "And auld Robin Gray came a-courtin’ me.",
+     "status": "open"
+    },
+    {
+     "key": "13:fathre->father",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "fathre",
+     "witness": "father",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "13:doughtna->couldna",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "doughtna",
+     "witness": "couldna",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "16:Jenny,->‘Jennie,",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Jenny,",
+     "witness": "‘Jennie,",
+     "copy_text": "Said, Jenny, for their sakes, O marry me!",
+     "witness_text": "Said, ‘Jennie, for their sakes, O, marry me!’",
+     "status": "open"
+    },
+    {
+     "key": "19:The->His",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "The",
+     "witness": "His",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "19:Jenny->Jamie",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Jenny",
+     "witness": "Jamie",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "20:Oh!->Or",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "Oh!",
+     "witness": "Or",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "20:was->do",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "was",
+     "witness": "do",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "20:spared->live",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "spared",
+     "witness": "live",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "None:->me",
+     "copy_line": null,
+     "witness_line": 21,
+     "copy": "",
+     "witness": "me",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urged me sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "21:mither->mother",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "mither",
+     "witness": "mother",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urged me sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "None:->But",
+     "copy_line": null,
+     "witness_line": 22,
+     "copy": "",
+     "witness": "But",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "But she look’d in my face till my heart was like to break:",
+     "status": "open"
+    },
+    {
+     "key": "23:So->",
+     "copy_line": 23,
+     "witness_line": null,
+     "copy": "So",
+     "witness": "",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "23:thoʻ->tho’",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "thoʻ",
+     "witness": "tho’",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
+     "status": "open"
+    },
+    {
+     "key": "23:at->in",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "at",
+     "witness": "in",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
+     "status": "open"
+    },
+    {
+     "key": "24:Now->Sae",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "Now",
+     "witness": "Sae",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "24:is->he was",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "is",
+     "witness": "he was",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+     "copy_line": 26,
+     "witness_line": 26,
+     "copy": "sitting sae mournfully ae night",
+     "witness": "mournfu’ as I sat on the stane",
+     "copy_text": "When sitting sae mournfully ae night at the door,",
+     "witness_text": "When mournfu’ as I sat on the stane at the door,",
+     "status": "open"
+    },
+    {
+     "key": "28:back, love,->hame",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "back, love,",
+     "witness": "hame",
+     "copy_text": "Till he said, I’m come back, love, to marry thee,",
+     "witness_text": "Till he said, ‘I’m come hame to marry thee.’",
+     "status": "open"
+    },
+    {
+     "key": "None:->sair,",
+     "copy_line": null,
+     "witness_line": 29,
+     "copy": "",
+     "witness": "sair,",
+     "copy_text": "O sair did we greet, and muckle did we say;",
+     "witness_text": "O sair, sair did we greet, and muckle did we say;",
+     "status": "open"
+    },
+    {
+     "key": "31:wished->wish that",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "wished",
+     "witness": "wish that",
+     "copy_text": "I wished I were dead; but I’m no like to dee,",
+     "witness_text": "I wish that I were dead, but I’m no like to dee;",
+     "status": "open"
+    },
+    {
+     "key": "32:Oh!->And",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "Oh!",
+     "witness": "And",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:do->was",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "do",
+     "witness": "was",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:live->born",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "live",
+     "witness": "born",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "34:darena->daurna",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "darena",
+     "witness": "daurna",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "34:would->wad",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "would",
+     "witness": "wad",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "35:gudewife->gude wife aye",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "gudewife",
+     "witness": "gude wife aye",
+     "copy_text": "But I’ll do my best a gudewife to be,",
+     "witness_text": "But I’ll do my best a gude wife aye to be,",
+     "status": "open"
+    },
+    {
+     "key": "None:->he",
+     "copy_line": null,
+     "witness_line": 36,
+     "copy": "",
+     "witness": "he",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "36:to->unto",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "to",
+     "witness": "unto",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
+     "copy_line": 37,
+     "witness_line": null,
+     "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+     "witness": "",
+     "copy_text": "‘Nae langer she wept—her tears were a spent—",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/anne-barnard/auld-robin-gray.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    40,
+    36
+   ],
+   "identical_lines": 6,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:world->warld",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "world",
+     "witness": "warld",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "2:sleep->rest",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "sleep",
+     "witness": "rest",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "5:he->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "he",
+     "witness": "",
+     "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "6:crown->croun",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "None:->else",
+     "copy_line": null,
+     "witness_line": 6,
+     "copy": "",
+     "witness": "else",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "7:mak->make",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "mak",
+     "witness": "make",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:crown->croun",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:pound, my->pund, young",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "pound, my",
+     "witness": "pund, young",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "8:crown->croun",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "8:pound->pund",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "pound",
+     "witness": "pund",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "9:gane->awa’",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "gane",
+     "witness": "awa’",
+     "copy_text": "He hadna been gane a week but only twa,",
+     "witness_text": "He hadna been awa’ a week but only twa,",
+     "status": "open"
+    },
+    {
+     "key": "10:brake->brak",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "brake",
+     "witness": "brak",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the cow was stown awa;",
+     "status": "open"
+    },
+    {
+     "key": "10:our->the",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "our",
+     "witness": "the",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the cow was stown awa;",
+     "status": "open"
+    },
+    {
+     "key": "12:a-courting to->a-courtin’",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "a-courting to",
+     "witness": "a-courtin’",
+     "copy_text": "And auld Robin Gray came a-courting to me.",
+     "witness_text": "And auld Robin Gray came a-courtin’ me.",
+     "status": "open"
+    },
+    {
+     "key": "13:fathre->father",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "fathre",
+     "witness": "father",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "13:doughtna->couldna",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "doughtna",
+     "witness": "couldna",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "16:Jenny,->Jennie,",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Jenny,",
+     "witness": "Jennie,",
+     "copy_text": "Said, Jenny, for their sakes, O marry me!",
+     "witness_text": "Said, Jennie, for their sakes, O, marry me!",
+     "status": "open"
+    },
+    {
+     "key": "19:The->His",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "The",
+     "witness": "His",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "19:Jenny->Jamie",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Jenny",
+     "witness": "Jamie",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "20:Oh!->Or",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "Oh!",
+     "witness": "Or",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me?",
+     "status": "open"
+    },
+    {
+     "key": "20:was->do",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "was",
+     "witness": "do",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me?",
+     "status": "open"
+    },
+    {
+     "key": "20:spared->live",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "spared",
+     "witness": "live",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me?",
+     "status": "open"
+    },
+    {
+     "key": "21:urged->urgit",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "urged",
+     "witness": "urgit",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urgit sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "21:mither->mother",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "mither",
+     "witness": "mother",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urgit sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "None:->But",
+     "copy_line": null,
+     "witness_line": 22,
+     "copy": "",
+     "witness": "But",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "But she look’d in my face till my heart was like to break:",
+     "status": "open"
+    },
+    {
+     "key": "23:So->",
+     "copy_line": 23,
+     "witness_line": null,
+     "copy": "So",
+     "witness": "",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "23:thoʻ->but",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "thoʻ",
+     "witness": "but",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "They gi’ed him my hand, but my heart was at the sea;",
+     "status": "open"
+    },
+    {
+     "key": "24:Now->Sae",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "Now",
+     "witness": "Sae",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "24:is->he was",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "is",
+     "witness": "he was",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+     "copy_line": 26,
+     "witness_line": 26,
+     "copy": "sitting sae mournfully ae night",
+     "witness": "mournfu’ as I sat on the stane",
+     "copy_text": "When sitting sae mournfully ae night at the door,",
+     "witness_text": "When mournfu’ as I sat on the stane at the door,",
+     "status": "open"
+    },
+    {
+     "key": "28:back, love,->hame",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "back, love,",
+     "witness": "hame",
+     "copy_text": "Till he said, I’m come back, love, to marry thee,",
+     "witness_text": "Till he said, I’m come hame to marry thee.",
+     "status": "open"
+    },
+    {
+     "key": "None:->sair,",
+     "copy_line": null,
+     "witness_line": 29,
+     "copy": "",
+     "witness": "sair,",
+     "copy_text": "O sair did we greet, and muckle did we say;",
+     "witness_text": "O sair, sair did we greet, and muckle did we say;",
+     "status": "open"
+    },
+    {
+     "key": "30:we tore ourselves->I bad him gang",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "we tore ourselves",
+     "witness": "I bad him gang",
+     "copy_text": "We took but ae kiss, and we tore ourselves away.",
+     "witness_text": "We took but ae kiss, and I bad him gang away;",
+     "status": "open"
+    },
+    {
+     "key": "31:wished->wish that",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "wished",
+     "witness": "wish that",
+     "copy_text": "I wished I were dead; but I’m no like to dee,",
+     "witness_text": "I wish that I were dead, but I’m no like to dee;",
+     "status": "open"
+    },
+    {
+     "key": "32:Oh!->And",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "Oh!",
+     "witness": "And",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:do->was",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "do",
+     "witness": "was",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:live->born",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "live",
+     "witness": "born",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "34:darena->daurna",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "darena",
+     "witness": "daurna",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "34:would->wad",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "would",
+     "witness": "wad",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "35:gudewife->gude wife aye",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "gudewife",
+     "witness": "gude wife aye",
+     "copy_text": "But I’ll do my best a gudewife to be,",
+     "witness_text": "But I’ll do my best a gude wife aye to be,",
+     "status": "open"
+    },
+    {
+     "key": "None:->he",
+     "copy_line": null,
+     "witness_line": 36,
+     "copy": "",
+     "witness": "he",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "36:to->unto",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "to",
+     "witness": "unto",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
+     "copy_line": 37,
+     "witness_line": null,
+     "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+     "witness": "",
+     "copy_text": "‘Nae langer she wept—her tears were a spent—",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=Anne%20Barnard%20%5B1750-1825%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/anne-barnard/auld-robin-gray.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    40,
+    37
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:world->warld",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "world",
+     "witness": "warld",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "2:sleep->rest",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "sleep",
+     "witness": "rest",
+     "copy_text": "And a’ the world to sleep are gane;",
+     "witness_text": "And a’ the warld to rest are gane,",
+     "status": "open"
+    },
+    {
+     "key": "5:he->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "he",
+     "witness": "",
+     "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "6:crown->croun",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "None:->else",
+     "copy_line": null,
+     "witness_line": 6,
+     "copy": "",
+     "witness": "else",
+     "copy_text": "But saving a crown he had naething beside!",
+     "witness_text": "But saving a croun he had naething else beside:",
+     "status": "open"
+    },
+    {
+     "key": "7:mak->make",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "mak",
+     "witness": "make",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:crown->croun",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "7:pound, my->pund, young",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "pound, my",
+     "witness": "pund, young",
+     "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+     "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+     "status": "open"
+    },
+    {
+     "key": "8:crown->croun",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "crown",
+     "witness": "croun",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "8:pound->pund",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "pound",
+     "witness": "pund",
+     "copy_text": "And the crown and the pound were baith for me.",
+     "witness_text": "And the croun and the pund were baith for me.",
+     "status": "open"
+    },
+    {
+     "key": "9:gane->awa’",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "gane",
+     "witness": "awa’",
+     "copy_text": "He hadna been gane a week but only twa,",
+     "witness_text": "He hadna been awa’ a week but only twa,",
+     "status": "open"
+    },
+    {
+     "key": "10:brake->brak",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "brake",
+     "witness": "brak",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the kye was stown awa’;",
+     "status": "open"
+    },
+    {
+     "key": "10:our cow->the kye",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "our cow",
+     "witness": "the kye",
+     "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+     "witness_text": "When my father brak his arm, and the kye was stown awa’;",
+     "status": "open"
+    },
+    {
+     "key": "12:a-courting to->a-courtin’",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "a-courting to",
+     "witness": "a-courtin’",
+     "copy_text": "And auld Robin Gray came a-courting to me.",
+     "witness_text": "And auld Robin Gray came a-courtin’ me.",
+     "status": "open"
+    },
+    {
+     "key": "13:fathre->father",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "fathre",
+     "witness": "father",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "13:doughtna->couldna",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "doughtna",
+     "witness": "couldna",
+     "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+     "witness_text": "My father couldna work, and my mother couldna spin;",
+     "status": "open"
+    },
+    {
+     "key": "16:Jenny,->“Jennie,",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Jenny,",
+     "witness": "“Jennie,",
+     "copy_text": "Said, Jenny, for their sakes, O marry me!",
+     "witness_text": "Said, “Jennie, for their sakes, O, marry me!”",
+     "status": "open"
+    },
+    {
+     "key": "19:The->His",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "The",
+     "witness": "His",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "19:Jenny->Jamie",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Jenny",
+     "witness": "Jamie",
+     "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+     "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
+     "status": "open"
+    },
+    {
+     "key": "20:Oh!->Or",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "Oh!",
+     "witness": "Or",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "20:was->do",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "was",
+     "witness": "do",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "20:spared->live",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "spared",
+     "witness": "live",
+     "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+     "witness_text": "Or why do I live to cry, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "None:->me",
+     "copy_line": null,
+     "witness_line": 21,
+     "copy": "",
+     "witness": "me",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urged me sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "21:mither->mother",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "mither",
+     "witness": "mother",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "My father urged me sair: my mother didna speak;",
+     "status": "open"
+    },
+    {
+     "key": "None:->But",
+     "copy_line": null,
+     "witness_line": 22,
+     "copy": "",
+     "witness": "But",
+     "copy_text": "My father urged sair; my mither didna speak,",
+     "witness_text": "But she looked in my face till my heart was like to break:",
+     "status": "open"
+    },
+    {
+     "key": "23:So->",
+     "copy_line": 23,
+     "witness_line": null,
+     "copy": "So",
+     "witness": "",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "23:thoʻ->though",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "thoʻ",
+     "witness": "though",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
+     "status": "open"
+    },
+    {
+     "key": "23:at->in",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "at",
+     "witness": "in",
+     "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+     "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
+     "status": "open"
+    },
+    {
+     "key": "24:Now->Sae",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "Now",
+     "witness": "Sae",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "24:is->he was",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "is",
+     "witness": "he was",
+     "copy_text": "Now auld Robin Gray is gudeman to me.",
+     "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+     "status": "open"
+    },
+    {
+     "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+     "copy_line": 26,
+     "witness_line": 26,
+     "copy": "sitting sae mournfully ae night",
+     "witness": "mournfu’ as I sat on the stane",
+     "copy_text": "When sitting sae mournfully ae night at the door,",
+     "witness_text": "When mournfu’ as I sat on the stane at the door,",
+     "status": "open"
+    },
+    {
+     "key": "28:back, love,->hame",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "back, love,",
+     "witness": "hame",
+     "copy_text": "Till he said, I’m come back, love, to marry thee,",
+     "witness_text": "Till he said, “I’m come hame to marry thee.”",
+     "status": "open"
+    },
+    {
+     "key": "None:->sair,",
+     "copy_line": null,
+     "witness_line": 29,
+     "copy": "",
+     "witness": "sair,",
+     "copy_text": "O sair did we greet, and muckle did we say;",
+     "witness_text": "O, sair, sair did we greet, and muckle did we say;",
+     "status": "open"
+    },
+    {
+     "key": "31:wished->wish that",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "wished",
+     "witness": "wish that",
+     "copy_text": "I wished I were dead; but I’m no like to dee,",
+     "witness_text": "I wish that I were dead, but I’m no like to dee;",
+     "status": "open"
+    },
+    {
+     "key": "32:Oh!->And",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "Oh!",
+     "witness": "And",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:do->was",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "do",
+     "witness": "was",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "32:live->born",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "live",
+     "witness": "born",
+     "copy_text": "Oh! why do I live to say, Wae’s me!",
+     "witness_text": "And why was I born to say, Wae’s me!",
+     "status": "open"
+    },
+    {
+     "key": "34:darena->daurna",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "darena",
+     "witness": "daurna",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "34:would->wad",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "would",
+     "witness": "wad",
+     "copy_text": "I darena think on Jamie, for that would be a sin.",
+     "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+     "status": "open"
+    },
+    {
+     "key": "35:gudewife->gude wife aye",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "gudewife",
+     "witness": "gude wife aye",
+     "copy_text": "But I’ll do my best a gudewife to be,",
+     "witness_text": "But I’ll do my best a gude wife aye to be,",
+     "status": "open"
+    },
+    {
+     "key": "None:->he",
+     "copy_line": null,
+     "witness_line": 36,
+     "copy": "",
+     "witness": "he",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "36:to->unto",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "to",
+     "witness": "unto",
+     "copy_text": "For auld Robin Gray is kind to me,",
+     "witness_text": "For auld Robin Gray he is kind unto me.",
+     "status": "open"
+    },
+    {
+     "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->Anne Barnard [1750-1825]",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+     "witness": "Anne Barnard [1750-1825]",
+     "copy_text": "‘Nae langer she wept—her tears were a spent—",
+     "witness_text": "Anne Barnard [1750-1825]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

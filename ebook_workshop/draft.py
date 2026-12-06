@@ -181,7 +181,7 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
     years: dict[str, int | None] = {}
     for kind, c in cands:
         key = c if kind == "page" else (c["index"], c["n"])
-        if key in seen:
+        if key in seen or (kind == "page" and re.search(r"(?i)index of first lines|/contents$", c)):
             continue
         seen.add(key)
         try:
@@ -248,10 +248,23 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
     se_repos = se_repos if se_repos is not None else globals()['se_repos'](fetcher)
     se_cache: dict[str, list] = {}
     lines, new_editions = [], []
+    # poems already in the anthology, by Wikidata item: not drafted again
+    from .importer import ANTHOLOGY
+    from .sources import split_front_matter
+
+    have = {}
+    for f in (ANTHOLOGY / "poems").glob("*/*.txt"):
+        m, _ = split_front_matter(f.read_text(encoding="utf-8"), f)
+        if m.get("wikidata"):
+            have[m["wikidata"]] = f"{f.parent.name}/{f.stem}"
     for wid in work_ids:
         w = works.get(wid)
         if not w:
             lines.append(f"# {wid}: not in works.csv\n")
+            continue
+        if w.get("wikidata") in have:
+            lines.append(f"# {wid}: already imported as {have[w['wikidata']]}\n")
+            print(f"have {wid}  {have[w['wikidata']]}", flush=True)
             continue
         rows = index.get(first_line_key(w["first_line"])[:30], [])
         surname = next((r["author"].split()[-1] for r in rows if r.get("author")), "").strip(".,")
@@ -294,7 +307,8 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         poet, _, slug = wid.partition("/")
         lines.append("[[poem]]")
         lines.append(f'poet = "{poet}"')
-        lines.append(f'slug = "{slug}"')
+        # no slug: the file is named from the copy-text's own title at import
+        lines.append(f'work_id = "{wid}"')
         if copy:
             lines.append(f"copy = {_toml_str(copy)}")
         else:

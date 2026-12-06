@@ -1,0 +1,990 @@
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/ode-to-a-nightingale"
+copy = "se:john-keats_poetry#ode-to-a-nightingale?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains", "gutenberg:19221#first=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains", "gutenberg:2621#first=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains"]
+wikidata = "Q3349126"
+tier = "core"
+published = 1820
+pub_evidence = "wikidata:Q3349126 P577"
+
+# william-shakespeare/i-2: already imported as william-shakespeare/sonnet-18
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-the-virgins-to-make-much-of-time"
+copy = "wikisource:The Hesperides & Noble Numbers/Hesperides/To the Virgins, to Make Much of Time@14321654#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=You%20may%20for%20ever%20tarry."
+witnesses = ["gutenberg:66619#first=Gather%20ye%20rosebuds%20while%20ye%20may%2C", "gutenberg:19221#first=Gather%20ye%20rose-buds%20while%20ye%20may%2C", "gutenberg:2619#first=Gather%20ye%20rosebuds%20while%20ye%20may%2C"]
+wikidata = "Q4196945"
+tier = "core"
+published = 1648
+pub_evidence = "wikidata:Q4196945 P577"
+# Wikisource Hesperides Vol 1.djvu (1898), page quality 3
+
+[[poem]]
+poet = "christopher-marlowe"
+work_id = "christopher-marlowe/the-passionate-shepherd-to-his-love"
+copy = ""  # NO COPY-TEXT: the drafted page was a 'Charade' in The Knickerbocker Gallery, not the poem
+witnesses = ["gutenberg:66619#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C", "gutenberg:19221#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C", "gutenberg:2620#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C"]
+wikidata = "Q7756286"
+tier = "core"
+published = 1855
+pub_evidence = "by 1855: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe-knickerbocker-gallery-%28knickerbockergal00clarrich%29.djvu"
+# Wikisource The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu (1855), page quality 3
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/la-belle-dame-sans-merci"
+copy = "wikisource:The Poetical Works of John Keats/La Belle Dame sans Merci@13917845#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&occurrence=2"
+witnesses = ["gutenberg:66619#first=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C", "gutenberg:19221#first=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C", "gutenberg:2620#first=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C"]
+wikidata = "Q2605026"
+tier = "core"
+published = 1819
+pub_evidence = "wikidata:Q2605026 P577"
+# Wikisource Keats - Poetical Works, DeWolfe, 1884.djvu (1884), page quality 3
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/to-autumn"
+copy = "se:john-keats_poetry#to-autumn?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Season%20of%20mists%20and%20mellow%20fruitfulness%21", "gutenberg:19221#first=Season%20of%20mists%20and%20mellow%20fruitfulness%21", "gutenberg:2621#first=Season%20of%20mists%20and%20mellow%20fruitfulness%21"]
+wikidata = "Q2075298"
+tier = "core"
+published = 1820
+pub_evidence = "wikidata:Q2075298 P577"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/the-solitary-reaper"
+copy = "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 2/The solitary Reaper@14699063#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more."
+witnesses = ["gutenberg:66619#first=Behold%20her%2C%20single%20in%20the%20field%2C", "gutenberg:19221#first=Behold%20her%2C%20single%20in%20the%20field%2C", "gutenberg:2619#first=Behold%20her%2C%20single%20in%20the%20field%2C"]
+wikidata = "Q2101872"
+tier = "core"
+published = 1807
+pub_evidence = "wikidata:Q2101872 P577"
+# Wikisource Poems, in two volumes (IA poemsintwovolume00word).pdf (1807), page quality 4
+
+[[poem]]
+poet = "percy-bysshe-shelley"
+work_id = "percy-bysshe-shelley/ode-to-the-west-wind"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%E2%80%99s%20being", "gutenberg:19221#first=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C", "gutenberg:2621#first=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C"]
+wikidata = "Q3880836"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "percy-bysshe-shelley"
+work_id = "percy-bysshe-shelley/to-a-skylark"
+copy = "wikisource:Prometheus Unbound; a lyrical drama in four acts with other poems/To a Skylark@13125681#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now."
+witnesses = ["gutenberg:66619#first=Hail%20to%20thee%2C%20blithe%20spirit%21", "gutenberg:19221#first=Hail%20to%20thee%2C%20blithe%20Spirit%21", "gutenberg:2621#first=Hail%20to%20thee%2C%20blithe%20spirit%21"]
+wikidata = "Q7811196"
+tier = "core"
+published = 1820
+pub_evidence = "by 1820: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APrometheus_Unbound_-_Shelley.djvu"
+# Wikisource Prometheus Unbound - Shelley.djvu (1820), page quality 3
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/elegy-written-in-a-country-churchyard"
+copy = "se:thomas-gray_poetry#elegy-written-in-a-country-churchyard?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=The%20Curfew%20tolls%20the%20knell%20of%20parting%20day%2C", "gutenberg:19221#first=The%20curfew%20tolls%20the%20knell%20of%20parting%20day%2C"]
+wikidata = "Q1936762"
+tier = "core"
+published = 1750
+pub_evidence = "wikidata:Q1936762 P577"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/daffodils"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=I%20wander%E2%80%99d%20lonely%20as%20a%20cloud", "gutenberg:19221#first=I%20wander%27d%20lonely%20as%20a%20cloud"]
+wikidata = "Q2295398"
+tier = "core"
+published = 1807
+pub_evidence = "wikidata:Q2295398 P577"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/ii-2"
+copy = "se:william-shakespeare_poetry#sonnet-29?file=text/sonnets.xhtml"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=When%2C%20in%20disgrace%20with%20Fortune%20and%20men%E2%80%99s%20eyes%2C", "gutenberg:19221#first=When%20in%20disgrace%20with%20Fortune%20and%20men%27s%20eyes"]
+wikidata = "Q595442"
+tier = "core"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q595442)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/xviii"
+copy = "se:william-shakespeare_poetry#sonnet-116?file=text/sonnets.xhtml"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Let%20me%20not%20to%20the%20marriage%20of%20true%20minds", "gutenberg:19221#first=Let%20me%20not%20to%20the%20marriage%20of%20true%20minds"]
+wikidata = "Q2652605"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/lycidas"
+copy = "wikisource:Comus and other poems/Lycidas@11491032#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new."
+witnesses = ["gutenberg:66619#first=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more", "gutenberg:19221#first=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more"]
+wikidata = "Q1645997"
+tier = "core"
+published = 1638
+pub_evidence = "wikidata:Q1645997 P577"
+# Wikisource Comus and other poems - Milton (1906).djvu (1906), page quality 4
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/to-his-coy-mistress"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Had%20we%20but%20world%20enough%2C%20and%20time%2C", "gutenberg:2620#first=Had%20we%20but%20world%20enough%2C%20and%20time%2C"]
+wikidata = "Q932859"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+# percy-bysshe-shelley/ozymandias-of-egypt: already imported as percy-bysshe-shelley/ozymandias
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/iii-2"
+copy = "se:william-shakespeare_poetry#sonnet-30?file=text/sonnets.xhtml"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=When%20to%20the%20Sessions%20of%20sweet%20silent%20thought", "gutenberg:19221#first=When%20to%20the%20sessions%20of%20sweet%20silent%20thought"]
+wikidata = "Q2609021"
+tier = "core"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q2609021)"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/annabel-lee"
+copy = "se:edgar-allan-poe_poetry#annabel-lee?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=It%20was%20many%20and%20many%20a%20year%20ago%2C", "gutenberg:2620#first=It%20was%20many%20and%20many%20a%20year%20ago%2C"]
+wikidata = "Q564072"
+tier = "core"
+published = 1849
+pub_evidence = "wikidata:Q564072 P577"
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/on-first-looking-into-chapmans-homer"
+copy = "se:john-keats_poetry#on-first-looking-into-chapmans-homer?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Much%20have%20I%20travell%E2%80%99d%20in%20the%20realms%20of%20gold%2C", "gutenberg:19221#first=Much%20have%20I%20travell%27d%20in%20the%20realms%20of%20gold"]
+wikidata = "Q7090981"
+tier = "core"
+published = 1816
+pub_evidence = "wikidata:Q7090981 P577"
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/on-his-blindness"
+copy = "wikisource:Poems, &c. Upon Several Occasions/Sonnets/Sonnet 16@15481188#start=When%20I%20consider%20how%20my%20light%20is%20spent%2C&end=They%20also%20serve%20who%20only%20stand%20and%20waite."
+witnesses = ["gutenberg:66619#first=When%20I%20consider%20how%20my%20light%20is%20spent%2C", "gutenberg:19221#first=When%20I%20consider%20how%20my%20light%20is%20spent"]
+wikidata = "Q17012911"
+tier = "core"
+published = 1673
+pub_evidence = "by 1673: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu"
+# Wikisource Poems, etc. upon several occasions - Milton - 1673.djvu (1673), page quality 3
+
+# william-blake/the-tiger: already imported as william-blake/the-tyger
+
+[[poem]]
+poet = "ben-jonson"
+work_id = "ben-jonson/to-celia"
+copy = ""  # NO COPY-TEXT: the drafted page was an essay quoting the poem (In Other Words)
+witnesses = ["gutenberg:66619#first=Drink%20to%20me%20only%20with%20thine%20eyes%2C", "gutenberg:19221#first=Drink%20to%20me%20only%20with%20thine%20eyes%2C", "gutenberg:2620#first=Drink%20to%20me%20only%20with%20thine%20eyes%2C"]
+wikidata = "Q1872158"
+tier = "core"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AIn_Other_Words_%281912%29.djvu"
+# Wikisource In Other Words (1912).djvu (1912), page quality 4
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/highland-mary"
+copy = "wikisource:Five excellent love songs/Highland Mary@14778421#start=Ye%20banks%20and%20braes%2C%20and%20streams%20around&end=shall%20live%20my%20Highland%20Mary"
+witnesses = ["gutenberg:66619#first=Ye%20banks%20and%20braes%20and%20streams%20around", "gutenberg:19221#first=Ye%20banks%20and%20braes%20and%20streams%20around", "gutenberg:2620#first=Ye%20banks%20and%20braes%20and%20streams%20around"]
+wikidata = "Q5758894"
+tier = "core"
+published = 1811
+pub_evidence = "by 1811: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AFive_excellent_love_songs.pdf"
+# Wikisource Five excellent love songs.pdf (1811), page quality 4
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/vii"
+copy = "se:william-shakespeare_poetry#sonnet-57?file=text/sonnets.xhtml"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Being%20your%20slave%2C%20what%20should%20I%20do%20but%20tend", "gutenberg:19221#first=Being%20your%20slave%20what%20should%20I%20do%20but%20tend"]
+wikidata = "Q257129"
+tier = "core"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q257129)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/xi"
+copy = "se:william-shakespeare_poetry#sonnet-94?file=text/sonnets.xhtml"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=They%20that%20have%20power%20to%20hurt%20and%20will%20do%20none%2C", "gutenberg:19221#first=They%20that%20have%20power%20to%20hurt%2C%20and%20will%20do%20none%2C"]
+wikidata = "Q3490609"
+tier = "core"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q3490609)"
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/lallegro"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Hence%20loath%C3%A8d%20Melancholy", "gutenberg:19221#first=Hence%2C%20loath%C3%A9d%20Melancholy%2C"]
+wikidata = "Q3201713"
+tier = "core"
+published = 1645
+pub_evidence = "wikidata:Q3201713 P577"
+
+[[poem]]
+poet = "robert-frost"
+work_id = "robert-frost/mending-wall"
+copy = "wikisource:Collected Poems of Robert Frost (1930)/Mending Wall@16154907#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%98Good%20fences%20make%20good%20neighbours.%E2%80%99&occurrence=2"
+witnesses = ["gutenberg:58992#first=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C", "gutenberg:65807#first=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C"]
+wikidata = "Q12404873"
+tier = "core"
+published = 1930
+pub_evidence = "by 1930: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf"
+# Wikisource Robert Frost - Collected Poems (1930).pdf (1930), page quality 4
+
+[[poem]]
+poet = "lord-byron"
+work_id = "lord-byron/she-walks-in-beauty"
+copy = "wikisource:Hebrew Melodies (Byron, 1815)/She walks in beauty@12270646#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=A%20heart%20whose%20love%20is%20innocent%21"
+witnesses = ["gutenberg:66619#first=She%20walks%20in%20beauty%2C%20like%20the%20night", "gutenberg:2619#first=She%20walks%20in%20beauty%2C%20like%20the%20night"]
+wikidata = "Q7492082"
+tier = "core"
+published = 1815
+pub_evidence = "by 1815: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AHebrew_Melodies.djvu"
+# Wikisource Hebrew Melodies.djvu (1815), page quality 4
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/porphyrias-lover"
+copy = "wikisource:Bells and Pomegranates, First Series/Madhouse Cells@13066309#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21"
+witnesses = ["gutenberg:66619#first=The%20rain%20set%20early%20in%20to-night%2C", "gutenberg:2620#first=The%20rain%20set%20early%20in%20to-night%2C"]
+wikidata = "Q3010429"
+tier = "core"
+published = 1836
+pub_evidence = "wikidata:Q3010429 P577"
+# Wikisource Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf (1896), page quality 3
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/the-rime-of-the-ancient-mariner"
+copy = "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#the-ancient-mariner?file=text/volume-1.xhtml"
+witnesses = ["gutenberg:66619#first=It%20is%20an%20ancient%20Mariner%2C"]
+wikidata = "Q708177"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/the-little-black-boy"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Little Black Boy@16427216#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%20and%20he%20will%20then%20love%20me."
+witnesses = ["gutenberg:66619#first=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C", "gutenberg:2619#first=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C"]
+wikidata = "Q1887296"
+tier = "core"
+published = 1789
+pub_evidence = "wikidata:Q1887296 P577"
+# Wikisource Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf (1826), page quality 3
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/ii-3"
+copy = "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#she-dwelt-among-th-untrodden-ways?file=text/volume-2.xhtml"
+witnesses = ["gutenberg:66619#first=She%20dwelt%20among%20the%20untrodden%20ways", "gutenberg:19221#first=She%20dwelt%20among%20the%20untrodden%20ways"]
+wikidata = "Q7492109"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "william-ernest-henley"
+work_id = "william-ernest-henley/invictus"
+copy = "wikisource:Poems (Henley)/Out of the night that covers me@16165418#start=Out%20of%20the%20night%20that%20covers%20me%2C&end=I%20am%20the%20captain%20of%20my%20soul."
+witnesses = ["gutenberg:66619#first=Out%20of%20the%20night%20that%20covers%20me%2C"]
+wikidata = "Q623508"
+tier = "core"
+published = 1904
+pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Henley.djvu"
+# Wikisource Poems Henley.djvu (1904), page quality 3
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/kubla-khan"
+copy = "wikisource:The Hundred Best Poems (lyrical) in the English language - second series/Kubla Khan@13108596#start=IN%20Xanadu%20did%20Kubla%20Khan&end=And%20drunk%20the%20milk%20of%20Paradise."
+witnesses = ["gutenberg:66619#first=In%20Xanadu%20did%20Kubla%20Khan"]
+wikidata = "Q1089037"
+tier = "core"
+published = 1816
+pub_evidence = "wikidata:Q1089037 P577"
+# Wikisource The Hundred Best Poems (lyrical) in the English language - second series.djvu (1904), page quality 4
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/reeds-of-innocence"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/Introduction@13310254#start=Piping%20down%20the%20valleys%20wild&end=Every%20child%20may%20joy%20to%20hear"
+witnesses = ["gutenberg:66619#first=Piping%20down%20the%20valleys%20wild%2C", "gutenberg:2619#first=Piping%20down%20the%20valleys%20wild%2C"]
+wikidata = "Q3800790"
+tier = "core"
+published = 1789
+pub_evidence = "wikidata:Q3800790 P577"
+# Wikisource Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf (1826), page quality 3
+
+[[poem]]
+poet = "walt-whitman"
+work_id = "walt-whitman/o-captain-my-captain"
+copy = "se:walt-whitman_leaves-of-grass#o-captain-my-captain?file=text/memories-of-president-lincoln.xhtml"
+witnesses = ["gutenberg:66619#first=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C"]
+wikidata = "Q2008338"
+tier = "core"
+published = 1865
+pub_evidence = "wikidata:Q2008338 P577"
+
+[[poem]]
+poet = "joyce-kilmer"
+work_id = "joyce-kilmer/trees"
+copy = "wikisource:Trees and Other Poems/Trees@7353427#start=I%20THINK%20that%20I%20shall%20never%20see&end=But%20only%20God%20can%20make%20a%20tree."
+witnesses = ["gutenberg:65807#first=I%20think%20that%20I%20shall%20never%20see", "gutenberg:2621#first=I%20think%20that%20I%20shall%20never%20see"]
+wikidata = "Q7837713"
+tier = "core"
+published = 1913
+pub_evidence = "wikidata:Q7837713 P577"
+# Wikisource Trees Kilmer.djvu (1914), page quality 4
+
+[[poem]]
+poet = "rupert-brooke"
+work_id = "rupert-brooke/v-the-soldier"
+copy = "wikisource:The Collected poems of Rupert Brooke/The Soldier@15560298#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven."
+witnesses = ["gutenberg:65807#first=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A", "gutenberg:9506#first=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A", "gutenberg:8820#first=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A"]
+tier = "core"
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACollected_poems_of_Rupert_Brooke.djvu"
+# Wikisource Collected poems of Rupert Brooke.djvu (1915), page quality 4
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/a-red-red-rose"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=O%20my%20Luve%E2%80%99s%20like%20a%20red%2C%20red%20rose", "gutenberg:2620#first=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose"]
+wikidata = "Q4659183"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+# john-donne/death: already imported as john-donne/holy-sonnet-10
+
+[[poem]]
+poet = "william-butler-yeats"
+work_id = "william-butler-yeats/the-lake-isle-of-innisfree"
+copy = "se:w-b-yeats_poetry#the-rose-the-lake-isle-of-innisfree?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=I%20will%20arise%20and%20go%20now%2C%20and%20go%20to%20Innisfree%2C", "gutenberg:2621#first=I%20will%20arise%20and%20go%20now%2C%20and%20go%20to%20Innisfree%2C"]
+wikidata = "Q15241318"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "john-dryden"
+work_id = "john-dryden/a-song-for-st-cecilias-day-1687"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@64-65#start=From%20harmony%2C%20from%20heavenly%20harmony&end=And%20Music%20shall%20untune%20the%20sky."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=From%20harmony%2C%20from%20heavenly%20harmony%2C", "gutenberg:19221#first=From%20Harmony%2C%20from%20heavenly%20Harmony"]
+wikidata = "Q111981807"
+tier = "core"
+published = 1687
+pub_evidence = "wikidata:Q111981807 P577"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/to-helen"
+copy = "se:edgar-allan-poe_poetry#to-helen?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Helen%2C%20thy%20beauty%20is%20to%20me", "gutenberg:2620#first=Helen%2C%20thy%20beauty%20is%20to%20me"]
+wikidata = "Q7810956"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/ae-fond-kiss"
+copy = "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2"
+witnesses = ["gutenberg:66619#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B", "gutenberg:2620#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B"]
+wikidata = "Q15726350"
+tier = "core"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+# Wikisource The Book of Scottish Song.djvu (1843), page quality 4
+
+[[poem]]
+poet = "thomas-campbell"
+work_id = "thomas-campbell/the-battle-of-the-baltic"
+copy = "wikisource:The poetical works of Thomas Campbell/Battle of the Baltic@15858331#start=Of%20Nelson%20and%20the%20North%2C&end=Elsinore%21"
+witnesses = ["gutenberg:66619#first=Of%20Nelson%20and%20the%20North", "gutenberg:19221#first=Of%20Nelson%20and%20the%20North"]
+wikidata = "Q4872840"
+tier = "core"
+published = 1837
+pub_evidence = "by 1837: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_poetical_works_of_Thomas_Campbell.djvu"
+# Wikisource The poetical works of Thomas Campbell.djvu (1837), page quality 3
+
+[[poem]]
+poet = "lord-byron"
+work_id = "lord-byron/well-go-no-more-a-roving"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=So%2C%20we%E2%80%99ll%20go%20no%20more%20a-roving", "gutenberg:2620#first=So%2C%20we%27ll%20go%20no%20more%20a%20roving"]
+wikidata = "Q7548962"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "laurence-binyon"
+work_id = "laurence-binyon/for-the-fallen"
+copy = "wikisource:The Times/1914/Arts/For the Fallen@14965874#start=With%20proud%20thanksgiving%2C%20a%20mother%20for%20her%20children%2C&end=To%20the%20end%2C%20to%20the%20end%2C%20they%20remain."
+witnesses = ["gutenberg:8820#first=With%20proud%20thanksgiving%2C%20a%20mother%20for%20her%20children%2C"]
+wikidata = "Q42953329"
+tier = "core"
+published = 1914
+pub_evidence = "by 1914: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABinyon._For_the_Fallen.djvu"
+# Wikisource Binyon. For the Fallen.djvu (1914), page quality 4
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/meeting-at-night"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=The%20gray%20sea%20and%20the%20long%20black%20land%3B", "gutenberg:2620#first=The%20gray%20sea%20and%20the%20long%20black%20land%3B"]
+wikidata = "Q16386956"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "richard-lovelace"
+work_id = "richard-lovelace/to-althea-from-prison"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=When%20Love%20with%20unconfin%C3%A8d%20wings", "gutenberg:19221#first=When%20Love%20with%20unconfin%C3%A9d%20wings", "gutenberg:2620#first=When%20Love%20with%20unconfined%20wings"]
+wikidata = "Q7810824"
+tier = "core"
+published = 1642
+pub_evidence = "wikidata:Q7810824 P577"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/song"
+copy = "se:john-donne_poetry#song-1?file=text/songs-and-sonnets.xhtml"
+witnesses = ["gutenberg:66619#first=Go%20and%20catch%20a%20falling%20star%2C", "gutenberg:2620#first=Go%20and%20catch%20a%20falling%20star%2C"]
+wikidata = "Q124338480"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "clement-clarke-moore"
+work_id = "clement-clarke-moore/a-vtstt-from-st-nicholas"
+copy = "wikisource:Selections from the American Poets/A Visit from St. Nicholas@14890062#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night%21%22"
+witnesses = ["gutenberg:2619#first=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house"]
+wikidata = "Q1704645"
+tier = "core"
+published = 1823
+pub_evidence = "wikidata:Q1704645 P577"
+# Wikisource Selections from the American poets (IA selectamerpoet00bryarich).pdf (1840), page quality 3
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/home-thoughts-from-abroad"
+copy = "wikisource:Bells and Pomegranates, Second Series/Home-Thoughts, from Abroad@16360991#start=Oh%2C%20to%20be%20in%20England&end=%E2%80%94Far%20brighter%20than%20this%20gaudy%20melon-flower%21"
+witnesses = ["gutenberg:2621#first=Oh%2C%20to%20be%20in%20England"]
+wikidata = "Q5888775"
+tier = "core"
+published = 1897
+pub_evidence = "by 1897: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf"
+# Wikisource Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf (1897), page quality 3
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/maud"
+copy = "wikisource:Maud, and other poems/Maud@13869154#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2"
+witnesses = ["gutenberg:66619#first=Come%20into%20the%20garden%2C%20Maud%2C", "gutenberg:2620#first=Come%20into%20the%20garden%2C%20Maud%2C"]
+wikidata = "Q6792271"
+tier = "core"
+published = 1855
+pub_evidence = "wikidata:Q6792271 P577"
+# Wikisource Maud, and other poems.djvu (1855), page quality 4
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/the-millers-daughter"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=It%20is%20the%20miller%E2%80%99s%20daughter%2C", "gutenberg:2620#first=It%20is%20the%20miller%27s%20daughter%2C"]
+wikidata = "Q19093964"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "sarah-josepha-hale"
+work_id = "sarah-josepha-hale/marys-lamb"
+copy = "wikisource:Poems for our Children/Mary's Lamb@14281338#start=Mary%20had%20a%20little%20lamb%2C&end=If%20you%20are%20always%20kind.%27"
+witnesses = ["gutenberg:2619#first=Mary%20had%20a%20little%20lamb%2C"]
+wikidata = "Q1360987"
+tier = "core"
+published = 1830
+pub_evidence = "wikidata:Q1360987 P577"
+# Wikisource Poems For Our Children (1830).djvu (1830), page quality 4
+
+[[poem]]
+poet = "george-peele"
+work_id = "george-peele/a-farewell-to-arms"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=His%20golden%20locks%20Time%20hath%20to%20silver%20turn%E2%80%99d%3B", "gutenberg:2619#first=His%20golden%20locks%20Time%20hath%20to%20silver%20turned%3B"]
+wikidata = "Q112577941"
+tier = "core"
+published = 1590
+pub_evidence = "wikidata:Q112577941 P577"
+
+[[poem]]
+poet = "richard-lovelace"
+work_id = "richard-lovelace/to-lucasta-going-to-the-wars"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@87#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C", "gutenberg:19221#first=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind", "gutenberg:2620#first=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C"]
+wikidata = "Q7811030"
+tier = "core"
+published = 1649
+pub_evidence = "wikidata:Q7811030 P577"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "rudyard-kipling"
+work_id = "rudyard-kipling/recessional"
+copy = "wikisource:Poems That Every Child Should Know/Recessional@14876904#start=God%20of%20our%20fathers%2C%20known%20of%20old%E2%80%94&end=Thy%20mercy%20on%20Thy%20People%2C%20Lord%21%20Amen."
+witnesses = ["gutenberg:66619#first=God%20of%20our%20fathers%2C%20known%20of%20old--"]
+wikidata = "Q7302393"
+tier = "core"
+published = 1897
+pub_evidence = "wikidata:Q7302393 P577"
+# Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/the-bard"
+copy = "se:thomas-gray_poetry#the-bard?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=%22Ruin%20seize%20thee%2C%20ruthless%20King%21"]
+wikidata = "Q10381165"
+tier = "core"
+published = 1757
+pub_evidence = "wikidata:Q10381165 P577"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+work_id = "edwin-arlington-robinson/richard-cory"
+copy = "wikisource:The Children of the Night (1921)/Richard Cory@11037454#start=Whenever%20Richard%20Cory%20went%20down%20town%2C&end=Went%20home%20and%20put%20a%20bullet%20through%20his%20head."
+witnesses = ["gutenberg:65807#first=Whenever%20Richard%20Cory%20went%20down%20town%2C"]
+wikidata = "Q7324910"
+tier = "core"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_children_of_the_night.djvu"
+# Wikisource The children of the night.djvu (1921), page quality 4
+
+[[poem]]
+poet = "dante-gabriel-rossetti"
+work_id = "dante-gabriel-rossetti/the-blessed-damozel"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out"]
+wikidata = "Q124743823"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "phillips-brooks"
+work_id = "phillips-brooks/o-little-town-of-bethlehem"
+copy = "wspages:The University Hymn Book.djvu@142#start=O%20little%20town%20of%20Bethlehem%2C&end=Our%20Lord%20Immanuel."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:2619#first=O%20little%20town%20of%20Bethlehem%2C"]
+wikidata = "Q1619459"
+tier = "core"
+published = 1868
+pub_evidence = "wikidata:Q1619459 P577"
+# Wikisource The University Hymn Book.djvu (1912), page quality 3
+
+[[poem]]
+poet = "ezra-pound"
+work_id = "ezra-pound/in-a-station-of-the-metro"
+copy = "wikisource:Lustra/In a Station of the Metro@5998001#start=The%20apparition%20of%20these%20faces%20in%20the%20crowd%3B&end=Petals%20on%20a%20wet%2C%20black%20bough."
+witnesses = ["gutenberg:58992#first=The%20apparition%20of%20these%20faces%20in%20the%20crowd%3B"]
+wikidata = "Q16386278"
+tier = "core"
+published = 1913
+pub_evidence = "wikidata:Q16386278 P577"
+# Wikisource Lustra.djvu (1916), page quality 3
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+work_id = "ralph-waldo-emerson/brahma"
+copy = "wikisource:Poems (Emerson, Household Edition, 1904)/Brahma@5557910#start=If%20the%20red%20slayer%20think%20he%20slays%2C&end=Find%20me%2C%20and%20turn%20thy%20back%20on%20heaven."
+witnesses = ["gutenberg:66619#first=If%20the%20red%20slayer%20think%20he%20slays%2C"]
+wikidata = "Q4955493"
+tier = "core"
+published = 1857
+pub_evidence = "wikidata:Q4955493 P577"
+# Wikisource Poems, Household Edition, Emerson, 1904.djvu (1904), page quality 3
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/the-scholar-gipsy"
+copy = "se:matthew-arnold_poetry#the-scholar-gipsy?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Go%2C%20for%20they%20call%20you%2C%20Shepherd%2C%20from%20the%20hill%3B"]
+wikidata = "Q7762509"
+tier = "core"
+published = 1853
+pub_evidence = "wikidata:Q7762509 P577"
+
+[[poem]]
+poet = "robert-frost"
+work_id = "robert-frost/after-apple-picking"
+copy = "wspages:Robert Frost - Collected Poems (1930).pdf@106-108#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=%E2%80%98Don%E2%80%99t%20let%20it%20bother%20you.%20You%E2%80%99ve%20found%20out%20something"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:65807#first=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree"]
+wikidata = "Q18353205"
+tier = "core"
+published = 1914
+pub_evidence = "wikidata:Q18353205 P577"
+# Wikisource Robert Frost - Collected Poems (1930).pdf (1930), page quality 3
+
+[[poem]]
+poet = "carl-sandburg"
+work_id = "carl-sandburg/chicago"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:65807#first=Hog-Butcher%20for%20the%20World%2C"]
+wikidata = "Q2963285"
+tier = "core"
+published = 1916
+pub_evidence = "wikidata:Q2963285 P577"
+
+[[poem]]
+poet = "arthur-hugh-clough"
+work_id = "arthur-hugh-clough/say-not-the-struggle-naught-availeth"
+copy = "wikisource:Littell's Living Age/Volume 136/Issue 1758/\"Say Not the Struggle Naught Availeth\"@12514877#start=Say%20not%20the%20struggle%20naught%20availeth%2C&end=But%20westward%2C%20look%2C%20the%20land%20is%20bright."
+witnesses = ["gutenberg:66619#first=Say%20not%20the%20struggle%20naught%20availeth%2C"]
+wikidata = "Q19024265"
+tier = "core"
+published = 1878
+pub_evidence = "by 1878: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ALittell%27s_Living_Age_-_Volume_136.pdf"
+# Wikisource Littell's Living Age - Volume 136.pdf (1878), page quality 3
+
+[[poem]]
+poet = "t-s-eliot"
+work_id = "t-s-eliot/portrait-of-a-lady-i-iii"
+copy = "se:t-s-eliot_poetry#portrait-of-a-lady?file=text/poetry.xhtml"
+witnesses = ["gutenberg:65807#first=Among%20the%20smoke%20and%20fog%20of%20a%20December%20afternoon"]
+wikidata = "Q7232321"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "edmund-sears"
+work_id = "edmund-sears/christmas-carols"
+copy = "wikisource:The Army and Navy Hymnal/Hymns/It Came Upon the Midnight Clear@13830130#start=It%20came%20up%20-on%20the%20mid-night%20clear%2C&end=A-men"
+witnesses = ["gutenberg:2619#first=It%20came%20upon%20the%20midnight%20clear%2C"]
+wikidata = "Q1094974"
+tier = "core"
+published = 1849
+pub_evidence = "wikidata:Q1094974 P577"
+# Wikisource The Army and Navy Hymnal.djvu (1920), page quality 3
+
+[[poem]]
+poet = "mary-howitt"
+work_id = "mary-howitt/the-spider-and-the-fly"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:2619#first=%22Will%20you%20walk%20into%20my%20parlor%3F%22%20said%20the%20Spider%20to%20the%20Fly."]
+wikidata = "Q7765847"
+tier = "core"
+published = 1828
+pub_evidence = "wikidata:Q7765847 P577 (P577 years [1828, 1829]; earliest)"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/ode-on-a-distant-prospect-of-eton-college"
+copy = "se:thomas-gray_poetry#ode-on-a-distant-prospect-of-eton-college?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=Ye%20distant%20spires%2C%20ye%20antique%20towers"]
+wikidata = "Q65059444"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "william-miller"
+work_id = "william-miller/willie-winkie"
+copy = "wikisource:Poems That Every Child Should Know/Willie Winkie@14269979#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=But%20a%20kiss%20frae%20aff%20his%20rosy%20lips%20gies%20strength%20anew%20to%20me."
+witnesses = ["gutenberg:2619#first=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C"]
+wikidata = "Q4018750"
+tier = "core"
+published = 1838
+pub_evidence = "wikidata:Q4018750 P577"
+# Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/delight-in-disorder"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@92-93#start=A%20sweet%20disorder%20in%20the%20dress&end=Is%20too%20precise%20in%20every%20part."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=A%20sweet%20disorder%20in%20the%20dress", "gutenberg:19221#first=A%20sweet%20disorder%20in%20the%20dress", "gutenberg:2619#first=A%20sweet%20disorder%20in%20the%20dress"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-anthea-who-may-command-him-anything"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@94-95#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:19221#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:2620#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "thomas-moore"
+work_id = "thomas-moore/the-light-of-other-days"
+copy = ""  # NO COPY-TEXT: the drafted page was the page of another song (On wi' the Tartan)
+witnesses = ["gutenberg:66619#first=Oft%2C%20in%20the%20stilly%20night%2C", "gutenberg:19221#first=Oft%2C%20in%20the%20stilly%20night%2C", "gutenberg:2619#first=Oft%20in%20the%20stilly%20night%2C"]
+tier = "core"
+published = 1830
+pub_evidence = "by 1830: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ATen_favourite_songs.pdf"
+# Wikisource Ten favourite songs.pdf (1830), page quality 4
+
+[[poem]]
+poet = "walter-scott"
+work_id = "walter-scott/proud-maisie"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Proud%20Maisie%20is%20in%20the%20wood%2C", "gutenberg:19221#first=Proud%20Maisie%20is%20in%20the%20wood%2C", "gutenberg:2620#first=Proud%20Maisie%20is%20in%20the%20wood%2C"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "walter-scott"
+work_id = "walter-scott/the-rovers-adieu"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=A%20weary%20lot%20is%20thine%2C%20fair%20maid%2C", "gutenberg:19221#first=%22A%20weary%20lot%20is%20thine%2C%20fair%20maid%2C", "gutenberg:2620#first=%22A%20weary%20lot%20is%20thine%2C%20fair%20maid%2C"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "ben-jonson"
+work_id = "ben-jonson/hymn-to-diana"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@81-82#start=Queen%20and%20Huntress%2C%20chaste%20and%20fair%2C&end=Goddess%20excellently%20bright%21"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Queen%20and%20huntress%2C%20chaste%20and%20fair%2C", "gutenberg:19221#first=Queen%20and%20Huntress%2C%20chaste%20and%20fair%2C", "gutenberg:2621#first=Queen%20and%20huntress%2C%20chaste%20and%20fair%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/love"
+copy = "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#love?file=text/volume-1.xhtml"
+witnesses = ["gutenberg:66619#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:19221#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:2620#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/thoughts-in-a-garden"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=How%20vainly%20men%20themselves%20amaze", "gutenberg:19221#first=How%20vainly%20men%20themselves%20amaze", "gutenberg:2621#first=How%20vainly%20men%20themselves%20amaze"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "william-cowper"
+work_id = "william-cowper/to-mary-unwin"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Mary%21%20I%20want%20a%20lyre%20with%20other%20strings%2C", "gutenberg:19221#first=Mary%21%20I%20want%20a%20lyre%20with%20other%20strings%2C", "gutenberg:2620#first=Mary%21%20I%20want%20a%20lyre%20with%20other%20strings%2C"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "arthur-davison-ficke"
+work_id = "arthur-davison-ficke/the-three-sisters"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:58992#first=Gone%20are%20the%20three%2C%20those%20sisters%20rare", "gutenberg:65807#first=Gone%20are%20the%20three%2C%20those%20sisters%20rare"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "john-suckling"
+work_id = "john-suckling/why-so-pale-and-wan"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@97-98#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20D%E2%80%94l%20take%20her%21"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F", "gutenberg:19221#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F", "gutenberg:2620#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "edmund-spenser"
+work_id = "edmund-spenser/prothalamion"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Calme%20was%20the%20day%2C%20and%20through%20the%20trembling%20ayre"]
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+work_id = "edna-st-vincent-millay/gods-world"
+copy = "wikisource:Poems (Millay)/God's World@14583883#start=O%20world%2C%20I%20cannot%20hold%20thee%20close%20enough%21&end=No%20burning%20leaf%3B%20prithee%2C%20let%20no%20bird%20call"
+witnesses = ["gutenberg:58992#first=O%20world%2C%20I%20cannot%20hold%20thee%20close%20enough%21", "gutenberg:65807#first=O%20world%2C%20I%20cannot%20hold%20thee%20close%20enough%21", "gutenberg:2621#first=O%20world%2C%20I%20cannot%20hold%20thee%20close%20enough%21"]
+tier = "core"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Millay.djvu"
+# Wikisource Poems Millay.djvu (1926), page quality 3
+
+[[poem]]
+poet = "richard-crashaw"
+work_id = "richard-crashaw/wishes-to-his-supposed-mistress"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@82-84#start=Whoe%E2%80%99er%20she%20be%2C&end=Be%20ye%20my%20fictions%3A%20%E2%80%94%20but%20her%20story."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Whoe%E2%80%99er%20she%20be--", "gutenberg:19221#first=Whoe%27er%20she%20be%2C", "gutenberg:2620#first=Whoe%27er%20she%20be%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "edmund-waller"
+work_id = "edmund-waller/on-a-girdle"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@93-94#start=That%20which%20her%20slender%20waist%20confined&end=Take%20all%20the%20rest%20the%20Sun%20goes%20round."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=That%20which%20her%20slender%20waist%20confined", "gutenberg:19221#first=That%20which%20her%20slender%20waist%20confined", "gutenberg:2620#first=That%20which%20her%20slender%20waist%20confined"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "george-wither"
+work_id = "george-wither/the-lovers-resolution"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@99-100#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F"
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Shall%20I%2C%20wasting%20in%20despair%2C", "gutenberg:19221#first=Shall%20I%2C%20wasting%20in%20despair%2C", "gutenberg:2620#first=Shall%20I%2C%20wasting%20in%20despair%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "george-herbert"
+work_id = "george-herbert/the-pulley"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@79#start=When%20God%20at%20first%20made%20Man%2C&end=May%20toss%20him%20to%20my%20breast."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=When%20God%20at%20first%20made%20Man%2C", "gutenberg:19221#first=When%20God%20at%20first%20made%20Man%2C", "gutenberg:2619#first=When%20God%20at%20first%20made%20Man%2C"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "henry-vaughan"
+work_id = "henry-vaughan/the-retreat"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@79-80#start=Happy%20those%20early%20days%2C%20when%20I&end=In%20that%20state%20I%20came%2C%20return."
+title_from = "first-line"  # the copy-text gives no heading
+witnesses = ["gutenberg:66619#first=Happy%20those%20early%20days%2C%20when%20I", "gutenberg:19221#first=Happy%20those%20early%20days%2C%20when%20I", "gutenberg:2619#first=Happy%20those%20early%20days%2C%20when%20I"]
+tier = "core"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "claude-mckay"
+work_id = "claude-mckay/if-we-must-die"
+copy = "wikisource:Harlem Shadows/If We Must Die@15923499#start=If%20we%20must%20die%2C%20let%20it%20not%20be%20like%20hogs&end=Pressed%20to%20the%20wall%2C%20dying%2C%20but%20fighting%20back%21"
+witnesses = ["gutenberg:11986#first=If%20we%20must%20die--let%20it%20not%20be%20like%20hogs"]
+wikidata = "Q39045609"
+tier = "core"
+published = 1919
+pub_evidence = "wikidata:Q39045609 P577"
+# Wikisource Harlem Shadows (1922).djvu (1922), page quality 3
+
+[[poem]]
+poet = "william-dunbar"
+work_id = "william-dunbar/lament-for-the-makers"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=I%20that%20in%20heill%20was%20and%20gladn%C3%A8ss"]
+wikidata = "Q6481748"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade"]
+wikidata = "Q5358719"
+tier = "core"
+published = 1717
+pub_evidence = "wikidata:Q5358719 P577"
+
+[[poem]]
+poet = "emily-dickinson"
+work_id = "emily-dickinson/the-railway-train"
+copy = "wikisource:Poems: Second Series (Dickinson)/The Railway Train@15378342#start=I%20LIKE%20to%20see%20it%20lap%20the%20miles%2C&end=At%20its%20own%20stable%20door."
+witnesses = ["gutenberg:58992#first=I%20like%20to%20see%20it%20lap%20the%20miles%2C"]
+wikidata = "Q5980190"
+tier = "core"
+published = 1891
+pub_evidence = "wikidata:Q5980190 P577"
+# Wikisource Emily Dickinson Poems - second series (1891).djvu (1891), page quality 4
+
+[[poem]]
+poet = "h-d"
+work_id = "h-d/oread"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:58992#first=Whirl%20up%2C%20sea%E2%80%94", "gutenberg:65807#first=Whirl%20up%2C%20sea%E2%80%94"]
+wikidata = "Q7100987"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "christopher-smart"
+work_id = "christopher-smart/song-to-david"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Sublime--invention%20ever%20young%2C"]
+wikidata = "Q4659703"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "robert-henryson"
+work_id = "robert-henryson/robin-and-makyne"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:66619#first=Robin%20sat%20on%20gude%20green%20hill%2C"]
+wikidata = "Q7341123"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "caroline-keppel"
+work_id = "caroline-keppel/robin-adair"
+copy = ""  # NO COPY-TEXT FOUND
+witnesses = ["gutenberg:2620#first=What%27s%20this%20dull%20town%20to%20me%3F"]
+wikidata = "Q23461206"
+tier = "core"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "anne-barnard"
+work_id = "anne-barnard/auld-robin-gray"
+copy = "wikisource:The Song Book No. 4/Auld Robin Gray@14231715#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=And%20she%20dropp%27d%20like%20a%20lily%20broke%20down%20by%20the%20hail."
+witnesses = ["gutenberg:66619#first=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C", "gutenberg:19221#first=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C", "gutenberg:2620#first=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C"]
+wikidata = "Q4821754"
+tier = "core"
+published = 1840
+pub_evidence = "by 1840: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ASong_book_%283%29.pdf"
+# Wikisource Song book (3).pdf (1840), page quality 4
+

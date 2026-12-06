@@ -1,0 +1,483 @@
+{
+ "poem": "george-wither/shall-i-wasting-in-despair",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@99-100#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D99+to%3D100+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "e78f92270da953efd059da1bbe81d5f4c83471d10534c263e2ccf3b985f4b48b",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/george-wither/shall-i-wasting-in-despair.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Shall I, wasting in despair",
+  "title_source": "first line",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/99",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/100"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/george-wither/shall-i-wasting-in-despair.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 21,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->make pale",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "make pale",
+     "copy_text": "Or my cheeks make pale with care",
+     "witness_text": "Or make pale my cheeks with care",
+     "status": "open"
+    },
+    {
+     "key": "3:make pale->",
+     "copy_line": 3,
+     "witness_line": null,
+     "copy": "make pale",
+     "witness": "",
+     "copy_text": "Or my cheeks make pale with care",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "7:be->think",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "be",
+     "witness": "think",
+     "copy_text": "If she be not so to me",
+     "witness_text": "If she think not well of me,",
+     "status": "open"
+    },
+    {
+     "key": "7:so to->well of",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "so to",
+     "witness": "well of",
+     "copy_text": "If she be not so to me",
+     "witness_text": "If she think not well of me,",
+     "status": "open"
+    },
+    {
+     "key": "9:foolish->silly",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "foolish",
+     "witness": "silly",
+     "copy_text": "Shall my foolish heart be pined",
+     "witness_text": "Shall my silly heart be pined",
+     "status": "open"
+    },
+    {
+     "key": "19:merit’s value->well-deservings",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "merit’s value",
+     "witness": "well-deservings",
+     "copy_text": "Or her merit’s value known",
+     "witness_text": "Or her well-deservings known",
+     "status": "open"
+    },
+    {
+     "key": "20:mine->my",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "mine",
+     "witness": "my",
+     "copy_text": "Make me quite forget mine own?",
+     "witness_text": "Make me quite forget my own?",
+     "status": "open"
+    },
+    {
+     "key": "22:gain her->merit",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "gain her",
+     "witness": "merit",
+     "copy_text": "Which may gain her name of Best;",
+     "witness_text": "Which may merit name of Best,",
+     "status": "open"
+    },
+    {
+     "key": "23:seem->be",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "seem",
+     "witness": "be",
+     "copy_text": "If she seem not such to me.",
+     "witness_text": "If she be not such to me,",
+     "status": "open"
+    },
+    {
+     "key": "27:Those->She",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "Those",
+     "witness": "She",
+     "copy_text": "Those that bear a noble mind",
+     "witness_text": "She that bears a noble mind,",
+     "status": "open"
+    },
+    {
+     "key": "27:bear->bears",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "bear",
+     "witness": "bears",
+     "copy_text": "Those that bear a noble mind",
+     "witness_text": "She that bears a noble mind,",
+     "status": "open"
+    },
+    {
+     "key": "28:Where they want of riches->If not outward helps she",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "Where they want of riches",
+     "witness": "If not outward helps she",
+     "copy_text": "Where they want of riches find,",
+     "witness_text": "If not outward helps she find,",
+     "status": "open"
+    },
+    {
+     "key": "29:Think->Thinks",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "Think",
+     "witness": "Thinks",
+     "copy_text": "Think what with them they would do",
+     "witness_text": "Thinks what with them he would do",
+     "status": "open"
+    },
+    {
+     "key": "29:they->he",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "they",
+     "witness": "he",
+     "copy_text": "Think what with them they would do",
+     "witness_text": "Thinks what with them he would do",
+     "status": "open"
+    },
+    {
+     "key": "30:Who->That",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "Who",
+     "witness": "That",
+     "copy_text": "Who without them dare to woo;",
+     "witness_text": "That without them dares her woo;",
+     "status": "open"
+    },
+    {
+     "key": "30:dare to->dares her",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "dare to",
+     "witness": "dares her",
+     "copy_text": "Who without them dare to woo;",
+     "witness_text": "That without them dares her woo;",
+     "status": "open"
+    },
+    {
+     "key": "32:though->how",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "though",
+     "witness": "how",
+     "copy_text": "What care I though great she be?",
+     "witness_text": "What care I how great she be?",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/george-wither/shall-i-wasting-in-despair.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "20:mine->my",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "mine",
+     "witness": "my",
+     "copy_text": "Make me quite forget mine own?",
+     "witness_text": "Make me quite forget my own?",
+     "status": "open"
+    },
+    {
+     "key": "23:seem->be",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "seem",
+     "witness": "be",
+     "copy_text": "If she seem not such to me.",
+     "witness_text": "If she be not such to me,",
+     "status": "open"
+    },
+    {
+     "key": "32:though->how",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "though",
+     "witness": "how",
+     "copy_text": "What care I though great she be?",
+     "witness_text": "What care I how great she be?",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=George%20Wither%20%5B1588-1667%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/george-wither/shall-i-wasting-in-despair.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    40,
+    41
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->make pale",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "make pale",
+     "copy_text": "Or my cheeks make pale with care",
+     "witness_text": "Or make pale my cheeks with care",
+     "status": "open"
+    },
+    {
+     "key": "3:make pale->",
+     "copy_line": 3,
+     "witness_line": null,
+     "copy": "make pale",
+     "witness": "",
+     "copy_text": "Or my cheeks make pale with care",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "7:be->think",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "be",
+     "witness": "think",
+     "copy_text": "If she be not so to me",
+     "witness_text": "If she think not well of me,",
+     "status": "open"
+    },
+    {
+     "key": "7:so to->well of",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "so to",
+     "witness": "well of",
+     "copy_text": "If she be not so to me",
+     "witness_text": "If she think not well of me,",
+     "status": "open"
+    },
+    {
+     "key": "9:foolish->silly",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "foolish",
+     "witness": "silly",
+     "copy_text": "Shall my foolish heart be pined",
+     "witness_text": "Shall my silly heart be pined",
+     "status": "open"
+    },
+    {
+     "key": "19:merit’s value->well-deservings",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "merit’s value",
+     "witness": "well-deservings",
+     "copy_text": "Or her merit’s value known",
+     "witness_text": "Or her well-deservings known",
+     "status": "open"
+    },
+    {
+     "key": "20:mine->my",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "mine",
+     "witness": "my",
+     "copy_text": "Make me quite forget mine own?",
+     "witness_text": "Make me quite forget my own?",
+     "status": "open"
+    },
+    {
+     "key": "22:gain her->merit",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "gain her",
+     "witness": "merit",
+     "copy_text": "Which may gain her name of Best;",
+     "witness_text": "Which may merit name of Best,",
+     "status": "open"
+    },
+    {
+     "key": "23:seem->be",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "seem",
+     "witness": "be",
+     "copy_text": "If she seem not such to me.",
+     "witness_text": "If she be not such to me,",
+     "status": "open"
+    },
+    {
+     "key": "27:Those->She",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "Those",
+     "witness": "She",
+     "copy_text": "Those that bear a noble mind",
+     "witness_text": "She that bears a noble mind,",
+     "status": "open"
+    },
+    {
+     "key": "27:bear->bears",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "bear",
+     "witness": "bears",
+     "copy_text": "Those that bear a noble mind",
+     "witness_text": "She that bears a noble mind,",
+     "status": "open"
+    },
+    {
+     "key": "28:Where they want of riches->If not outward helps she",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "Where they want of riches",
+     "witness": "If not outward helps she",
+     "copy_text": "Where they want of riches find,",
+     "witness_text": "If not outward helps she find,",
+     "status": "open"
+    },
+    {
+     "key": "29:Think->Thinks",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "Think",
+     "witness": "Thinks",
+     "copy_text": "Think what with them they would do",
+     "witness_text": "Thinks what with them he would do",
+     "status": "open"
+    },
+    {
+     "key": "29:they->he",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "they",
+     "witness": "he",
+     "copy_text": "Think what with them they would do",
+     "witness_text": "Thinks what with them he would do",
+     "status": "open"
+    },
+    {
+     "key": "30:Who->That",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "Who",
+     "witness": "That",
+     "copy_text": "Who without them dare to woo;",
+     "witness_text": "That without them dares her woo;",
+     "status": "open"
+    },
+    {
+     "key": "30:dare to->dares her",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "dare to",
+     "witness": "dares her",
+     "copy_text": "Who without them dare to woo;",
+     "witness_text": "That without them dares her woo;",
+     "status": "open"
+    },
+    {
+     "key": "32:though->how",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "though",
+     "witness": "how",
+     "copy_text": "What care I though great she be?",
+     "witness_text": "What care I how great she be?",
+     "status": "open"
+    },
+    {
+     "key": "None:->George Wither [1588-1667]",
+     "copy_line": null,
+     "witness_line": 41,
+     "copy": "",
+     "witness": "George Wither [1588-1667]",
+     "copy_text": "What care I for whom she be?",
+     "witness_text": "George Wither [1588-1667]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

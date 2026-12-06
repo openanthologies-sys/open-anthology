@@ -1,0 +1,109 @@
+{
+ "poem": "robert-herrick/to-the-virgins-to-make-much-of-time",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Hesperides & Noble Numbers/Hesperides/To the Virgins, to Make Much of Time@14321654#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=You%20may%20for%20ever%20tarry.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14321654&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bd6985921b37f75c130d55cb832d4f37d2f8c78360ea3aea90f1e8bd75b1f39d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-herrick/to-the-virgins-to-make-much-of-time.1.ws.html",
+  "source": "ws:Hesperides Vol 1.djvu",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers, vol. Vol. 1 (London Lawrence & Bullen, 1898)",
+  "edition_year": 1898,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Hesperides_Vol_1.djvu&oldid=15671348 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Hesperides Vol 1.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To the Virgins, to Make Much of Time",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Hesperides Vol 1.djvu/140"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Hesperides+%26+Noble+Numbers%2FHesperides%2FTo+the+Virgins%2C+to+Make+Much+of+Time&oldid=14321654"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=You%20may%20for%20ever%20tarry.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/to-the-virgins-to-make-much-of-time.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=Gather%20ye%20rose-buds%20while%20ye%20may%2C&end=You%20may%20for%20ever%20tarry.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/robert-herrick/to-the-virgins-to-make-much-of-time.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 6,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=Robert%20Herrick%20%5B1591-1674%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/robert-herrick/to-the-virgins-to-make-much-of-time.4.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    17
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->Robert Herrick [1591-1674]",
+     "copy_line": null,
+     "witness_line": 17,
+     "copy": "",
+     "witness": "Robert Herrick [1591-1674]",
+     "copy_text": "You may for ever tarry.",
+     "witness_text": "Robert Herrick [1591-1674]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:19221"
+ ]
+}

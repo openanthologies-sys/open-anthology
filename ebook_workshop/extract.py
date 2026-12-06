@@ -99,7 +99,9 @@ def extract_se(loc: Locator, fetcher: Fetcher) -> Excerpt:
     title = ""
     m = re.search(r'<(h\d|p|span|header)[^>]*epub:type="[^"]*\btitle\b[^"]*"[^>]*>(.*?)</\1>', excerpt, re.S)
     if m:
-        title = re.sub(r"<[^>]+>", "", m.group(2))
+        # a note reference in the heading ("Annabel Lee<a epub:type="noteref">46</a>") is not title
+        title = re.sub(r'<a[^>]*epub:type="[^"]*noteref[^"]*"[^>]*>.*?</a>', "", m.group(2), flags=re.S)
+        title = re.sub(r"<[^>]+>", "", title)
         title = " ".join(unescape(title).split())
     return Excerpt(str(loc), "se-xml", excerpt, title, url, _sha(fetcher, url),
                    {"repo": repo, "file": file, "dc_source": se_sources(fetcher, repo)})

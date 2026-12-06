@@ -1,0 +1,141 @@
+{
+ "poem": "clement-clarke-moore/a-visit-from-st-nicholas",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Selections from the American Poets/A Visit from St. Nicholas@14890062#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night%21%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14890062&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5e5425cfa64bd52f5f5d2e0106347bc7a0b60ad29ba69250e03698f4b446a88d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/clement-clarke-moore/a-visit-from-st-nicholas.1.ws.html",
+  "source": "ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf",
+  "edition": "Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+  "edition_year": 1840,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Selections_from_the_American_poets_(IA_selectamerpoet00bryarich).pdf&oldid=15866042 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Visit from St. Nicholas",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Selections from the American poets (IA selectamerpoet00bryarich).pdf/289",
+   "Page:Selections from the American poets (IA selectamerpoet00bryarich).pdf/290"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Selections+from+the+American+Poets%2FA+Visit+from+St.+Nicholas&oldid=14890062"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=Clement%20Clarke%20Moore%20%5B1779-1863%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/clement-clarke-moore/a-visit-from-st-nicholas.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    56,
+    57
+   ],
+   "identical_lines": 25,
+   "accidental_lines": 23,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "6:through->in",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "through",
+     "witness": "in",
+     "copy_text": "While visions of sugarplums danced through their heads;",
+     "witness_text": "While visions of sugar-plums danced in their heads;",
+     "status": "open"
+    },
+    {
+     "key": "21:now,->and",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "now,",
+     "witness": "and",
+     "copy_text": "“Now, Dasher! now, Dancer! now, Prancer! now, Vixen!",
+     "witness_text": "“Now, Dasher! now, Dancer! now, Prancer and Vixen!",
+     "status": "open"
+    },
+    {
+     "key": "22:Blixen->Blitzen!",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "Blixen",
+     "witness": "Blitzen!",
+     "copy_text": "On! Comet, on! Cupid, on! Donder and Blixen—",
+     "witness_text": "On, Comet! on Cupid! on, Donder and Blitzen!",
+     "status": "open"
+    },
+    {
+     "key": "None:->dry",
+     "copy_line": null,
+     "witness_line": 25,
+     "copy": "",
+     "witness": "dry",
+     "copy_text": "As leaves that before the wild hurricane fly,",
+     "witness_text": "As dry leaves that before the wild hurricane fly,",
+     "status": "open"
+    },
+    {
+     "key": "36:pedler->peddler",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "pedler",
+     "witness": "peddler",
+     "copy_text": "And he look’d like a pedler just opening his pack.",
+     "witness_text": "And he looked like a peddler just opening his pack.",
+     "status": "open"
+    },
+    {
+     "key": "40:on->of",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "on",
+     "witness": "of",
+     "copy_text": "And the beard on his chin was as white as the snow.",
+     "witness_text": "And the beard of his chin was as white as the snow;",
+     "status": "open"
+    },
+    {
+     "key": "44:bowl full->bowlful",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "bowl full",
+     "witness": "bowlful",
+     "copy_text": "That shook, when he laugh’d, like a bowl full of jelly.",
+     "witness_text": "That shook, when he laughed, like a bowlful of jelly.",
+     "status": "open"
+    },
+    {
+     "key": "None:->Clement Clarke Moore [1779-1863]",
+     "copy_line": null,
+     "witness_line": 57,
+     "copy": "",
+     "witness": "Clement Clarke Moore [1779-1863]",
+     "copy_text": "“Happy Christmas to all, and to all a good-night!”",
+     "witness_text": "Clement Clarke Moore [1779-1863]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

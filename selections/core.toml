@@ -5,3 +5,5 @@ slug = "open-anthology-core"
 description = "About a hundred poems in English, chosen from period anthologies and present-day readership, each imported from a named public-domain edition and checked against an independent transcription."
 
 include.tier = ["core"]
+# Core poems are checked against an independent witness (level 2) or a scan (level 3).
+include.min_level = 2

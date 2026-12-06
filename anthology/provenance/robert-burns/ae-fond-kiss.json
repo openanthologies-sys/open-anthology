@@ -1,0 +1,46 @@
+{
+ "poem": "robert-burns/ae-fond-kiss",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14637912&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9a7462343e3ffa9fe578d50657424ec78470d499a2adfb8593f91fbeea5f958f",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-burns/ae-fond-kiss.1.ws.html",
+  "source": "ws:The Book of Scottish Song.djvu",
+  "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Book of Scottish Song.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Ae fond kiss",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The Book of Scottish Song.djvu/446"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FAe+fond+kiss&oldid=14637912"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B",
+   "error": "PG #66619: 2 places start like 'Ae fond kiss, and then we sever;' (lines [21853, 21828]); give occurrence"
+  },
+  {
+   "locator": "gutenberg:2620#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B",
+   "error": "PG #2620: 2 places start like 'Ae fond kiss, and then we sever;' (lines [20241, 20216]); give occurrence"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

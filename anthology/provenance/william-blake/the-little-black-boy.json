@@ -1,0 +1,152 @@
+{
+ "poem": "william-blake/the-little-black-boy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Little Black Boy@16427216#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%20and%20he%20will%20then%20love%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427216&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "44da0dd23d7c20b6ea6f83cea4ac48d55c2e9043935d44de0862bfc2995f3d04",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-blake/the-little-black-boy.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Little Black Boy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/9",
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/10"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Innocence%2FThe+Little+Black+Boy&oldid=16427216"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-blake/the-little-black-boy.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 21,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:on->at",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "on",
+     "witness": "at",
+     "copy_text": "Look on the rising sun: there God does live",
+     "witness_text": "‘Look at the rising sun: there God does live,",
+     "status": "open"
+    },
+    {
+     "key": "11:receiv->receive",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "receiv",
+     "witness": "receive",
+     "copy_text": "And flowers and trees and beasts and men receiv",
+     "witness_text": "And flowers and trees and beasts and men receive",
+     "status": "open"
+    },
+    {
+     "key": "16:Is->Are",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is but a cloud, and like a shady grove.",
+     "witness_text": "Are but a cloud, and like a shady grove.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=William%20Blake%20%5B1757-1827%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-blake/the-little-black-boy.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    28,
+    29
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 20,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:O!->oh,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "O!",
+     "witness": "oh,",
+     "copy_text": "And I am black, but O! my soul is white",
+     "witness_text": "And I am black, but oh, my soul is white!",
+     "status": "open"
+    },
+    {
+     "key": "11:receiv->receive",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "receiv",
+     "witness": "receive",
+     "copy_text": "And flowers and trees and beasts and men receiv",
+     "witness_text": "And flowers and trees and beasts and men receive",
+     "status": "open"
+    },
+    {
+     "key": "16:Is->Are",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is but a cloud, and like a shady grove.",
+     "witness_text": "Are but a cloud, and like a shady grove.",
+     "status": "open"
+    },
+    {
+     "key": "None:->William Blake [1757-1827]",
+     "copy_line": null,
+     "witness_line": 29,
+     "copy": "",
+     "witness": "William Blake [1757-1827]",
+     "copy_text": "And be like him and he will then love me.",
+     "witness_text": "William Blake [1757-1827]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

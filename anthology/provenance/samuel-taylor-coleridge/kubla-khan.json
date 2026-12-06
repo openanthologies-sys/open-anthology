@@ -1,0 +1,73 @@
+{
+ "poem": "samuel-taylor-coleridge/kubla-khan",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Hundred Best Poems (lyrical) in the English language - second series/Kubla Khan@13108596#start=IN%20Xanadu%20did%20Kubla%20Khan&end=And%20drunk%20the%20milk%20of%20Paradise.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13108596&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4d3c1d98864169a5cf9ab39557e6ca59c2c4ede70cf4142993d246e64deafb7a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/kubla-khan.1.ws.html",
+  "source": "ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu",
+  "edition": "The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Hundred_Best_Poems_(lyrical)_in_the_English_language_-_second_series.djvu&oldid=13138643 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Kubla Khan",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Hundred Best Poems (lyrical) in the English language - second series.djvu/66",
+   "Page:The Hundred Best Poems (lyrical) in the English language - second series.djvu/67",
+   "Page:The Hundred Best Poems (lyrical) in the English language - second series.djvu/68"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Hundred+Best+Poems+%28lyrical%29+in+the+English+language+-+second+series%2FKubla+Khan&oldid=13108596"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=In%20Xanadu%20did%20Kubla%20Khan&end=And%20drunk%20the%20milk%20of%20Paradise.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/samuel-taylor-coleridge/kubla-khan.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    54,
+    54
+   ],
+   "identical_lines": 46,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "12:oh!->O,",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "oh!",
+     "witness": "O,",
+     "copy_text": "But oh! that deep romantic chasm which slanted",
+     "witness_text": "But O, that deep romantic chasm which slanted",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "poem": "rudyard-kipling/recessional",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems That Every Child Should Know/Recessional@14876904#start=God%20of%20our%20fathers%2C%20known%20of%20old%E2%80%94&end=Thy%20mercy%20on%20Thy%20People%2C%20Lord%21%20Amen.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14876904&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9230568c806b86d441113f35fe744ca049ac62f857f0d21c26781e08b103c2b3",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/rudyard-kipling/recessional.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Recessional",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/359",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/360"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FRecessional&oldid=14876904"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=God%20of%20our%20fathers%2C%20known%20of%20old--&end=Thy%20Mercy%20on%20Thy%20People%2C%20Lord%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/rudyard-kipling/recessional.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    30,
+    30
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "30:Amen.->",
+     "copy_line": 30,
+     "witness_line": null,
+     "copy": "Amen.",
+     "witness": "",
+     "copy_text": "Thy mercy on Thy People, Lord! Amen.",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

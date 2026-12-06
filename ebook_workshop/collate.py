@@ -46,6 +46,9 @@ def word_key(token: str) -> str:
     t = "".join(c for c in t if c.isalnum())
     if t in WORDS:
         return WORDS[t]
+    for inf in ("s", "es", "ed", "d", "ing"):  # neighbours ~ neighbors: the table's groups, inflected
+        if t.endswith(inf) and t[: -len(inf)] in WORDS:
+            return WORDS[t[: -len(inf)]] + inf
     for a, b, unless in SUFFIXES:
         if t.endswith(a) and not t.endswith(unless) and len(t) > len(a) + 1:
             cand = t[: -len(a)] + b
@@ -118,6 +121,9 @@ def verse_lines(body: str) -> tuple[list[str], list[int]]:
     return lines, starts
 
 
+_ATTRIBUTION = re.compile(r"_[^_]{2,60}_[.,]?")
+
+
 def _fold(s: str) -> str:
     s = s.replace("_", "")
     for a, b in (("“", '"'), ("”", '"'), ("‘", "'"), ("’", "'"), ("⁠", ""), (" ", "")):
@@ -128,6 +134,9 @@ def _fold(s: str) -> str:
 def collate(copy_body: str, witness_body: str) -> Collation:
     a_lines, a_st = verse_lines(copy_body)
     b_lines, b_st = verse_lines(witness_body)
+    # an anthology's attribution after the poem ("_Laurence Binyon_") is not a line of it
+    while b_lines and _ATTRIBUTION.fullmatch(b_lines[-1]) and (not a_lines or _fold(a_lines[-1]) != _fold(b_lines[-1])):
+        b_lines.pop()
     res = Collation(len(a_lines), len(b_lines), stanza_breaks_differ=(a_st != b_st))
 
     def flat(lines):

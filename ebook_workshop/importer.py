@@ -452,7 +452,7 @@ def relevel_offline(poem_path: Path) -> tuple[int, int, dict]:
 
 # ---------------------------------------------------------------- batches
 
-META_KEYS = ("published", "pub_evidence", "wikidata", "tier", "forms", "themes", "collection",
+META_KEYS = ("published", "pub_evidence", "wikidata", "work_id", "tier", "forms", "themes", "collection",
              "basis_published", "basis_editor_died", "order")
 
 
@@ -462,7 +462,7 @@ def import_batch(path: Path, fetcher: Fetcher, only: list[str] = ()) -> int:
     editions = load_editions()
     failures = 0
     for entry in data.get("poem", []):
-        ident = f"{entry['poet']}/{entry.get('slug', '?')}"
+        ident = entry.get("work_id") or f"{entry['poet']}/{entry.get('slug', '?')}"
         if only and ident not in only and entry["poet"] not in only:
             continue
         meta = {}

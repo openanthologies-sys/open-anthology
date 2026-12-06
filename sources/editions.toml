@@ -116,3 +116,215 @@ family = "pg:2619-2622 (Home Book of Verse)"
 [source."pg:2622"]
 edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 4"
 family = "pg:2619-2622 (Home Book of Verse)"
+
+# Wikisource editions drafted for the Core 100 (ebook draft; Index page fields)
+
+[source."ws:Hesperides Vol 1.djvu"]
+edition = "Robert Herrick, The Hesperides & Noble Numbers, vol. Vol. 1 (London Lawrence & Bullen, 1898)"
+edition_year = 1898
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hesperides_Vol_1.djvu&oldid=15671348 (Index page fields; scan of the title page linked there)"
+family = "ws:Hesperides Vol 1.djvu"
+
+[source."ws:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu"]
+edition = "The Knickerbocker Gallery: A Testimonial to the Editor of The Knickerbocker Magazine from Its Contributors (New York, Samuel Hueston, 1855)"
+edition_year = 1855
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu&oldid=14730613 (Index page fields; scan of the title page linked there)"
+family = "ws:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu"
+
+[source."ws:Keats - Poetical Works, DeWolfe, 1884.djvu"]
+edition = "John Keats, The Poetical Works of John Keats (Boston, DeWolfe, Fiske & Company, 1884)"
+edition_year = 1884
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Keats_-_Poetical_Works,_DeWolfe,_1884.djvu&oldid=13158959 (Index page fields; scan of the title page linked there)"
+family = "ws:Keats - Poetical Works, DeWolfe, 1884.djvu"
+
+[source."ws:Poems, in two volumes (IA poemsintwovolume00word).pdf"]
+edition = "William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)"
+edition_year = 1807
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume00word).pdf&oldid=14733325 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf"
+
+[source."ws:Prometheus Unbound - Shelley.djvu"]
+edition = "Percy Bysshe Shelley, Prometheus Unbound; a lyrical drama in four acts with other poems (1820)"
+edition_year = 1820
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Prometheus_Unbound_-_Shelley.djvu&oldid=11207851 (Index page fields; scan of the title page linked there)"
+family = "ws:Prometheus Unbound - Shelley.djvu"
+
+[source."ws:Comus and other poems - Milton (1906).djvu"]
+edition = "John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)"
+edition_year = 1906
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Comus_and_other_poems_-_Milton_(1906).djvu&oldid=11215155 (Index page fields; scan of the title page linked there)"
+family = "ws:Comus and other poems - Milton (1906).djvu"
+
+[source."ws:Poems, etc. upon several occasions - Milton - 1673.djvu"]
+edition = "John Milton, Poems, &c. Upon Several Occasions (London, Thomas Dring, 1673)"
+edition_year = 1673
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_etc._upon_several_occasions_-_Milton_-_1673.djvu&oldid=13881454 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, etc. upon several occasions - Milton - 1673.djvu"
+
+[source."ws:In Other Words (1912).djvu"]
+edition = "Franklin P. Adams, In Other Words (1912) (New York, Doubleday, Page & Company, 1912)"
+edition_year = 1912
+evidence = "https://en.wikisource.org/w/index.php?title=Index:In_Other_Words_(1912).djvu&oldid=15118212 (Index page fields; scan of the title page linked there)"
+family = "ws:In Other Words (1912).djvu"
+
+[source."ws:Five excellent love songs.pdf"]
+edition = "Anonymous, Five excellent love songs (Falkirk, T. Johnston, 1811)"
+edition_year = 1811
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Five_excellent_love_songs.pdf&oldid=15717485 (Index page fields; scan of the title page linked there)"
+family = "ws:Five excellent love songs.pdf"
+
+[source."ws:Hebrew Melodies.djvu"]
+edition = "George Gordon Byron, Hebrew Melodies (London, John Murray, 1815)"
+edition_year = 1815
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hebrew_Melodies.djvu&oldid=12373802 (Index page fields; scan of the title page linked there)"
+family = "ws:Hebrew Melodies.djvu"
+
+[source."ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf"]
+edition = "Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)"
+edition_year = 1896
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Bells_and_pomegranates,_1st_series_(IA_bellspomegranate00brow).pdf&oldid=13067109 (Index page fields; scan of the title page linked there)"
+family = "ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf"
+
+[source."ws:Poems Henley.djvu"]
+edition = "William Ernest Henley, Poems (London, David Nutt, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_Henley.djvu&oldid=14705713 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems Henley.djvu"
+
+[source."ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu"]
+edition = "The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Hundred_Best_Poems_(lyrical)_in_the_English_language_-_second_series.djvu&oldid=13138643 (Index page fields; scan of the title page linked there)"
+family = "ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu"
+
+[source."ws:Trees Kilmer.djvu"]
+edition = "Joyce Kilmer, Trees and Other Poems (George H. Doran, 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Trees_Kilmer.djvu&oldid=11210583 (Index page fields; scan of the title page linked there)"
+family = "ws:Trees Kilmer.djvu"
+
+[source."ws:Collected poems of Rupert Brooke.djvu"]
+edition = "Rupert Brooke, The Collected Poems of Rupert Brooke (New York, John Lane, 1915)"
+edition_year = 1915
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_of_Rupert_Brooke.djvu&oldid=15514346 (Index page fields; scan of the title page linked there)"
+family = "ws:Collected poems of Rupert Brooke.djvu"
+
+[source."ws:Golden Treasury of English Songs and Lyrics.djvu"]
+edition = "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)"
+edition_year = 1861
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)"
+family = "ws:Golden Treasury of English Songs and Lyrics.djvu"
+
+[source."ws:The Book of Scottish Song.djvu"]
+edition = "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)"
+edition_year = 1843
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)"
+family = "ws:The Book of Scottish Song.djvu"
+
+[source."ws:The poetical works of Thomas Campbell.djvu"]
+edition = "Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)"
+edition_year = 1837
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Campbell.djvu&oldid=13400918 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Thomas Campbell.djvu"
+
+[source."ws:Binyon. For the Fallen.djvu"]
+edition = "Laurence Binyon, For the Fallen (London, The Times, 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Binyon._For_the_Fallen.djvu&oldid=11208605 (Index page fields; scan of the title page linked there)"
+family = "ws:Binyon. For the Fallen.djvu"
+
+[source."ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf"]
+edition = "Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)"
+edition_year = 1840
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Selections_from_the_American_poets_(IA_selectamerpoet00bryarich).pdf&oldid=15866042 (Index page fields; scan of the title page linked there)"
+family = "ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf"
+
+[source."ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf"]
+edition = "Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)"
+edition_year = 1897
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Bells_And_Pomegranates_Second_Series_(IA_in.ernet.dli.2015.123086).pdf&oldid=16358943 (Index page fields; scan of the title page linked there)"
+family = "ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf"
+
+[source."ws:Maud, and other poems.djvu"]
+edition = "Alfred Tennyson, Maud, and other poems (London, Edward Moxon, 1855)"
+edition_year = 1855
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Maud,_and_other_poems.djvu&oldid=15399891 (Index page fields; scan of the title page linked there)"
+family = "ws:Maud, and other poems.djvu"
+
+[source."ws:Poems For Our Children (1830).djvu"]
+edition = "Sarah Josepha Buell Hale, Poems for our Children (Boston, Marsh, Capen & Lyon, 1830)"
+edition_year = 1830
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_For_Our_Children_(1830).djvu&oldid=14282411 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems For Our Children (1830).djvu"
+
+[source."ws:Poems that every child should know (ed. Burt, 1904).djvu"]
+edition = "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems that every child should know (ed. Burt, 1904).djvu"
+
+[source."ws:The children of the night.djvu"]
+edition = "Edwin Arlington Robinson, The Children of the Night (New York, Scribner's, 1921)"
+edition_year = 1921
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+family = "ws:The children of the night.djvu"
+
+[source."ws:The University Hymn Book.djvu"]
+edition = "The University Hymn Book, ed. W.S. Milner, Rev. Alexander MacMillan &  Ernest MacMillian (music) (Oxford University Press, 1912)"
+edition_year = 1912
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_University_Hymn_Book.djvu&oldid=13594489 (Index page fields; scan of the title page linked there)"
+family = "ws:The University Hymn Book.djvu"
+
+[source."ws:Lustra.djvu"]
+edition = "Ezra Pound, Lustra (London, Elkin Matthews, 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Lustra.djvu&oldid=16358996 (Index page fields; scan of the title page linked there)"
+family = "ws:Lustra.djvu"
+
+[source."ws:Poems, Household Edition, Emerson, 1904.djvu"]
+edition = "Ralph Waldo Emerson, Poems (Boston and New York, Houghton, Mifflin and Company, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_Household_Edition,_Emerson,_1904.djvu&oldid=11211413 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, Household Edition, Emerson, 1904.djvu"
+
+[source."ws:Littell's Living Age - Volume 136.pdf"]
+edition = "Various, Littell's Living Age, vol. Volume 136, ed. Robert S. Littell (Boston, Littell & Gay, 1878)"
+edition_year = 1878
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Littell's_Living_Age_-_Volume_136.pdf&oldid=10143932 (Index page fields; scan of the title page linked there)"
+family = "ws:Littell's Living Age - Volume 136.pdf"
+
+[source."ws:The Army and Navy Hymnal.djvu"]
+edition = "H. Augustine Smith, The Army and Navy Hymnal (New York, The Century Co, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Army_and_Navy_Hymnal.djvu&oldid=13236607 (Index page fields; scan of the title page linked there)"
+family = "ws:The Army and Navy Hymnal.djvu"
+
+[source."ws:Ten favourite songs.pdf"]
+edition = "Anonymous, Ten Favourite Songs (Newton Stewart, J. M'Nairn, 1830-1837())"
+edition_year = 1830
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Ten_favourite_songs.pdf&oldid=15212705 (Index page fields; scan of the title page linked there)"
+family = "ws:Ten favourite songs.pdf"
+
+[source."ws:Poems Millay.djvu"]
+edition = "Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)"
+edition_year = 1926
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_Millay.djvu&oldid=14583891 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems Millay.djvu"
+
+[source."ws:Harlem Shadows (1922).djvu"]
+edition = "Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)"
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Harlem_Shadows_(1922).djvu&oldid=12203281 (Index page fields; scan of the title page linked there)"
+family = "ws:Harlem Shadows (1922).djvu"
+
+[source."ws:Emily Dickinson Poems - second series (1891).djvu"]
+edition = "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)"
+edition_year = 1891
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_-_second_series_(1891).djvu&oldid=13992156 (Index page fields; scan of the title page linked there)"
+family = "ws:Emily Dickinson Poems - second series (1891).djvu"
+
+[source."ws:Song book (3).pdf"]
+edition = "The Song Book No. 4 (Glasgow, 1840)"
+edition_year = 1840
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Song_book_(3).pdf&oldid=16105419 (Index page fields; scan of the title page linked there)"
+family = "ws:Song book (3).pdf"

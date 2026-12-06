@@ -9,7 +9,7 @@ year precision. If those values disagree on the year it returns None with the re
 from __future__ import annotations
 
 import urllib.parse
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .fetch import Fetcher
 
@@ -71,6 +71,7 @@ class Year:
     value: int | None
     circa: bool = False
     note: str = ""
+    candidates: list[int] = field(default_factory=list)
 
 
 def year(entity: dict, prop: str) -> Year:
@@ -87,7 +88,7 @@ def year(entity: dict, prop: str) -> Year:
     if vals:
         ys = sorted(set(vals))
         if len(ys) > 1:
-            return Year(None, note=f"{prop}: conflicting years {ys} at the same rank")
+            return Year(None, note=f"{prop}: conflicting years {ys} at the same rank", candidates=ys)
         sourcing = any(c.get("qualifiers", {}).get("P1480") for c in statements(entity, prop))  # sourcing circumstances
         return Year(ys[0], circa=sourcing)
     if coarse:

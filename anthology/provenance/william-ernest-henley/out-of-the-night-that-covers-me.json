@@ -1,0 +1,58 @@
+{
+ "poem": "william-ernest-henley/out-of-the-night-that-covers-me",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Henley)/Out of the night that covers me@16165418#start=Out%20of%20the%20night%20that%20covers%20me%2C&end=I%20am%20the%20captain%20of%20my%20soul.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16165418&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "76c21a4acebaf96f906d724a32a185ccd1fdba2f649017188296ca1eb09e7900",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-ernest-henley/out-of-the-night-that-covers-me.1.ws.html",
+  "source": "ws:Poems Henley.djvu",
+  "edition": "William Ernest Henley, Poems (London, David Nutt, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_Henley.djvu&oldid=14705713 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems Henley.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Out of the night that covers me",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems Henley.djvu/141"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Henley%29%2FOut+of+the+night+that+covers+me&oldid=16165418"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Out%20of%20the%20night%20that%20covers%20me%2C&end=I%20am%20the%20captain%20of%20my%20soul.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-ernest-henley/out-of-the-night-that-covers-me.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619"
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "poem": "william-wordsworth/the-solitary-reaper",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 2/The solitary Reaper@14699063#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14699063&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "abb4ce5130f8d58350ce7c6343119a24aea33cbafd39f63681ca332d42a2ccc2",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-wordsworth/the-solitary-reaper.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume00word).pdf&oldid=14733325 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The solitary Reaper",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/23",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/24",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/25"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2FThe+solitary+Reaper&oldid=14699063"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=To%20haunt%2C%20to%20startle%2C%20and%20waylay.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-wordsworth/the-solitary-reaper.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    32,
+    43
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "10:So sweetly->More welcome notes",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "So sweetly",
+     "witness": "More welcome notes",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "10:reposing->weary",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "reposing",
+     "witness": "weary",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "13:No sweeter->A",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "No sweeter",
+     "witness": "A",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "A voice so thrilling ne’er was heard",
+     "status": "open"
+    },
+    {
+     "key": "None:->so thrilling ne’er",
+     "copy_line": null,
+     "witness_line": 13,
+     "copy": "",
+     "witness": "so thrilling ne’er",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "A voice so thrilling ne’er was heard",
+     "status": "open"
+    },
+    {
+     "key": "13:ever->",
+     "copy_line": 13,
+     "witness_line": null,
+     "copy": "ever",
+     "witness": "",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "25:Whate’er->Whatever",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "Whate’er",
+     "witness": "Whatever",
+     "copy_text": "Whate’er the theme, the Maiden sung",
+     "witness_text": "Whatever the theme, the Maiden sang",
+     "status": "open"
+    },
+    {
+     "key": "25:sung->sang",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "sung",
+     "witness": "sang",
+     "copy_text": "Whate’er the theme, the Maiden sung",
+     "witness_text": "Whatever the theme, the Maiden sang",
+     "status": "open"
+    },
+    {
+     "key": "29:till I had my fill:->motionless and still;",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "till I had my fill:",
+     "witness": "motionless and still;",
+     "copy_text": "I listen’d till I had my fill:",
+     "witness_text": "I listen’d, motionless and still;",
+     "status": "open"
+    },
+    {
+     "key": "None:->529. Perfect Woman She was a phantom of delight When first she gleam’d upon my sight; A lovely apparition, sent To be a moment’s ornament; Her eyes as stars of twilight fair; Like twilight’s, too, her dusky hair; But all things else about her drawn From May-time and the cheerful dawn; A dancing shape, an image gay, To haunt, to startle, and waylay.",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "529. Perfect Woman She was a phantom of delight When first she gleam’d upon my sight; A lovely apparition, sent To be a moment’s ornament; Her eyes as stars of twilight fair; Like twilight’s, too, her dusky hair; But all things else about her drawn From May-time and the cheerful dawn; A dancing shape, an image gay, To haunt, to startle, and waylay.",
+     "copy_text": "Long after it was heard no more.",
+     "witness_text": "_529._ _Perfect Woman_",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-wordsworth/the-solitary-reaper.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:So sweetly->More welcome notes",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "So sweetly",
+     "witness": "More welcome notes",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "10:reposing->weary",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "reposing",
+     "witness": "weary",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "25:sung->sang",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "sung",
+     "witness": "sang",
+     "copy_text": "Whate’er the theme, the Maiden sung",
+     "witness_text": "Whate’er the theme, the maiden sang",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=William%20Wordsworth%20%5B1770-1850%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-wordsworth/the-solitary-reaper.4.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    33
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "10:So sweetly->More welcome notes",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "So sweetly",
+     "witness": "More welcome notes",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "10:reposing->weary",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "reposing",
+     "witness": "weary",
+     "copy_text": "So sweetly to reposing bands",
+     "witness_text": "More welcome notes to weary bands",
+     "status": "open"
+    },
+    {
+     "key": "13:No sweeter->A",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "No sweeter",
+     "witness": "A",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "A voice so thrilling ne’er was heard",
+     "status": "open"
+    },
+    {
+     "key": "None:->so thrilling ne’er",
+     "copy_line": null,
+     "witness_line": 13,
+     "copy": "",
+     "witness": "so thrilling ne’er",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "A voice so thrilling ne’er was heard",
+     "status": "open"
+    },
+    {
+     "key": "13:ever->",
+     "copy_line": 13,
+     "witness_line": null,
+     "copy": "ever",
+     "witness": "",
+     "copy_text": "No sweeter voice was ever heard",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "25:sung->sang",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "sung",
+     "witness": "sang",
+     "copy_text": "Whate’er the theme, the Maiden sung",
+     "witness_text": "Whate’er the theme, the Maiden sang",
+     "status": "open"
+    },
+    {
+     "key": "29:till I had my fill:->motionless and still;",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "till I had my fill:",
+     "witness": "motionless and still;",
+     "copy_text": "I listen’d till I had my fill:",
+     "witness_text": "I listened, motionless and still;",
+     "status": "open"
+    },
+    {
+     "key": "None:->William Wordsworth [1770-1850]",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "William Wordsworth [1770-1850]",
+     "copy_text": "Long after it was heard no more.",
+     "witness_text": "William Wordsworth [1770-1850]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

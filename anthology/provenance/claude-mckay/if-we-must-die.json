@@ -1,0 +1,89 @@
+{
+ "poem": "claude-mckay/if-we-must-die",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harlem Shadows/If We Must Die@15923499#start=If%20we%20must%20die%2C%20let%20it%20not%20be%20like%20hogs&end=Pressed%20to%20the%20wall%2C%20dying%2C%20but%20fighting%20back%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15923499&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "985beeafc5d5b712d3feac1e138774c643a0806e4e910a5d67ea5d238118656d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/claude-mckay/if-we-must-die.1.ws.html",
+  "source": "ws:Harlem Shadows (1922).djvu",
+  "edition": "Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)",
+  "edition_year": 1922,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harlem_Shadows_(1922).djvu&oldid=12203281 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harlem Shadows (1922).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "If We Must Die",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Harlem Shadows (1922).djvu/79"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harlem+Shadows%2FIf+We+Must+Die&oldid=15923499"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=If%20we%20must%20die--let%20it%20not%20be%20like%20hogs&end=Pressed%20to%20the%20wall%2C%20dying%2C%20but--fighting%20back%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/if-we-must-die.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:O->oh,",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "O",
+     "witness": "oh,",
+     "copy_text": "If we must die, O let us nobly die,",
+     "witness_text": "If we must die—oh, let us nobly die,",
+     "status": "open"
+    },
+    {
+     "key": "9:O->Oh,",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "O",
+     "witness": "Oh,",
+     "copy_text": "O kinsmen! we must meet the common foe!",
+     "witness_text": "Oh, Kinsmen! We must meet the common foe;",
+     "status": "open"
+    },
+    {
+     "key": "10:show us->still be",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "show us",
+     "witness": "still be",
+     "copy_text": "Though far outnumbered let us show us brave,",
+     "witness_text": "Though far outnumbered, let us still be brave,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

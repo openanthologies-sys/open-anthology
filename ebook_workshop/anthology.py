@@ -63,6 +63,8 @@ def selected(poem: Poem, poet: Poet, sel: dict) -> bool:
     inc, exc = sel.get("include", {}), sel.get("exclude", {})
     if inc.get("tier") and poem.tier not in inc["tier"]:
         return False
+    if inc.get("min_level") and poem.verified < int(inc["min_level"]):
+        return False
     if inc.get("forms") and not set(poem.forms) & set(inc["forms"]):
         return False
     if inc.get("themes") and not set(poem.themes) & set(inc["themes"]):

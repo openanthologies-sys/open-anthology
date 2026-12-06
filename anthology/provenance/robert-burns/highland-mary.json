@@ -1,0 +1,503 @@
+{
+ "poem": "robert-burns/highland-mary",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Five excellent love songs/Highland Mary@14778421#start=Ye%20banks%20and%20braes%2C%20and%20streams%20around&end=shall%20live%20my%20Highland%20Mary",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14778421&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3406f501c1b05ed991531e85c504588b594f3659ba9f5eb7d587121a82908122",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-burns/highland-mary.1.ws.html",
+  "source": "ws:Five excellent love songs.pdf",
+  "edition": "Anonymous, Five excellent love songs (Falkirk, T. Johnston, 1811)",
+  "edition_year": 1811,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Five_excellent_love_songs.pdf&oldid=15717485 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Five excellent love songs.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Highland Mary",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Five excellent love songs.pdf/7",
+   "Page:Five excellent love songs.pdf/8"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Five+excellent+love+songs%2FHighland+Mary&oldid=14778421"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-burns/highland-mary.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    32,
+    28
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 15,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:unfaulds ber->unfauld her",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "unfaulds ber",
+     "witness": "unfauld her",
+     "copy_text": "There simmer first unfaulds ber robes,",
+     "witness_text": "There simmer first unfauld her robes,",
+     "status": "open"
+    },
+    {
+     "key": "6:they->the",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "they",
+     "witness": "the",
+     "copy_text": "and there they langest tarry;",
+     "witness_text": "And there the langest tarry;",
+     "status": "open"
+    },
+    {
+     "key": "8:of->O’",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "of",
+     "witness": "O’",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "8:dear->sweet",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "dear",
+     "witness": "sweet",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "16:Higland->Highland",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Higland",
+     "witness": "Highland",
+     "copy_text": "was my sweet Higland Mary.",
+     "witness_text": "Was my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "17:mony->monie",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "mony",
+     "witness": "monie",
+     "copy_text": "Wi’ mony a vow, and lock’d embrace,",
+     "witness_text": "Wi’ monie a vow and lock’d embrace",
+     "status": "open"
+    },
+    {
+     "key": "20:ourselves->oursels",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "ourselves",
+     "witness": "oursels",
+     "copy_text": "we tore ourselves asunder;",
+     "witness_text": "We tore oursels asunder;",
+     "status": "open"
+    },
+    {
+     "key": "22:flow’r so->flower sae",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "flow’r so",
+     "witness": "flower sae",
+     "copy_text": "that nipt my flow’r so early;",
+     "witness_text": "That nipt my flower sae early!",
+     "status": "open"
+    },
+    {
+     "key": "24:thav->That",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "thav",
+     "witness": "That",
+     "copy_text": "thav wraps my Highland Mary.",
+     "witness_text": "That wraps my Highland Mary!",
+     "status": "open"
+    },
+    {
+     "key": "25:new,->now,",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "new,",
+     "witness": "now,",
+     "copy_text": "O pale, pale new, those rosy lips,",
+     "witness_text": "O pale, pale now, those rosy lips",
+     "status": "open"
+    },
+    {
+     "key": "27:ay->aye",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "ay",
+     "witness": "aye",
+     "copy_text": "And clos’d for ay the sparkling glance",
+     "witness_text": "And closed for aye the sparkling glance",
+     "status": "open"
+    },
+    {
+     "key": "29:And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary->",
+     "copy_line": 29,
+     "witness_line": null,
+     "copy": "And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary",
+     "witness": "",
+     "copy_text": "And mould’ring now in silent dust,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/robert-burns/highland-mary.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 17,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:unfaulds ber->unfauld her",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "unfaulds ber",
+     "witness": "unfauld her",
+     "copy_text": "There simmer first unfaulds ber robes,",
+     "witness_text": "There simmer first unfauld her robes,",
+     "status": "open"
+    },
+    {
+     "key": "6:they->the",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "they",
+     "witness": "the",
+     "copy_text": "and there they langest tarry;",
+     "witness_text": "And there the langest tarry;",
+     "status": "open"
+    },
+    {
+     "key": "8:of->O’",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "of",
+     "witness": "O’",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "8:dear->sweet",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "dear",
+     "witness": "sweet",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "16:Higland->Highland",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Higland",
+     "witness": "Highland",
+     "copy_text": "was my sweet Higland Mary.",
+     "witness_text": "Was my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "20:ourselves->oursels",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "ourselves",
+     "witness": "oursels",
+     "copy_text": "we tore ourselves asunder;",
+     "witness_text": "We tore oursels asunder;",
+     "status": "open"
+    },
+    {
+     "key": "21:oh!->O!",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "oh!",
+     "witness": "O!",
+     "copy_text": "But oh! fell death’s untimely frost,",
+     "witness_text": "But O! fell Death’s untimely frost,",
+     "status": "open"
+    },
+    {
+     "key": "22:flow’r so->flower sae",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "flow’r so",
+     "witness": "flower sae",
+     "copy_text": "that nipt my flow’r so early;",
+     "witness_text": "That nipt my flower sae early!",
+     "status": "open"
+    },
+    {
+     "key": "24:thav->That",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "thav",
+     "witness": "That",
+     "copy_text": "thav wraps my Highland Mary.",
+     "witness_text": "That wraps my Highland Mary!",
+     "status": "open"
+    },
+    {
+     "key": "25:new,->now,",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "new,",
+     "witness": "now,",
+     "copy_text": "O pale, pale new, those rosy lips,",
+     "witness_text": "O pale, pale now, those rosy lips,",
+     "status": "open"
+    },
+    {
+     "key": "27:ay->aye",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "ay",
+     "witness": "aye",
+     "copy_text": "And clos’d for ay the sparkling glance",
+     "witness_text": "And closed for aye the sparkling glance",
+     "status": "open"
+    },
+    {
+     "key": "31:care.->core",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "care.",
+     "witness": "core",
+     "copy_text": "But still within my bosom’s care.",
+     "witness_text": "But still within my bosom’s core",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Robert%20Burns%20%5B1759-1796%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-burns/highland-mary.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    33
+   ],
+   "identical_lines": 1,
+   "accidental_lines": 17,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:unfaulds ber->unfauld her",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "unfaulds ber",
+     "witness": "unfauld her",
+     "copy_text": "There simmer first unfaulds ber robes,",
+     "witness_text": "There simmer first unfauld her robes,",
+     "status": "open"
+    },
+    {
+     "key": "6:they->the",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "they",
+     "witness": "the",
+     "copy_text": "and there they langest tarry;",
+     "witness_text": "And there the langest tarry;",
+     "status": "open"
+    },
+    {
+     "key": "8:of->O’",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "of",
+     "witness": "O’",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "8:dear->sweet",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "dear",
+     "witness": "sweet",
+     "copy_text": "of my dear Highland Mary.",
+     "witness_text": "O’ my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "13:angel-wings,->angel’s wings",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "angel-wings,",
+     "witness": "angel’s wings",
+     "copy_text": "The golden hours, on angel-wings,",
+     "witness_text": "The golden hours on angel’s wings",
+     "status": "open"
+    },
+    {
+     "key": "16:Higland->Highland",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Higland",
+     "witness": "Highland",
+     "copy_text": "was my sweet Higland Mary.",
+     "witness_text": "Was my sweet Highland Mary.",
+     "status": "open"
+    },
+    {
+     "key": "20:ourselves->oursels",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "ourselves",
+     "witness": "oursels",
+     "copy_text": "we tore ourselves asunder;",
+     "witness_text": "We tore oursels asunder;",
+     "status": "open"
+    },
+    {
+     "key": "21:oh!->O!",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "oh!",
+     "witness": "O!",
+     "copy_text": "But oh! fell death’s untimely frost,",
+     "witness_text": "But, O! fell Death’s untimely frost,",
+     "status": "open"
+    },
+    {
+     "key": "22:nipt->nipped",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "nipt",
+     "witness": "nipped",
+     "copy_text": "that nipt my flow’r so early;",
+     "witness_text": "That nipped my flower sae early!",
+     "status": "open"
+    },
+    {
+     "key": "22:flow’r so->flower sae",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "flow’r so",
+     "witness": "flower sae",
+     "copy_text": "that nipt my flow’r so early;",
+     "witness_text": "That nipped my flower sae early!",
+     "status": "open"
+    },
+    {
+     "key": "24:thav->That",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "thav",
+     "witness": "That",
+     "copy_text": "thav wraps my Highland Mary.",
+     "witness_text": "That wraps my Highland Mary!",
+     "status": "open"
+    },
+    {
+     "key": "25:new,->now,",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "new,",
+     "witness": "now,",
+     "copy_text": "O pale, pale new, those rosy lips,",
+     "witness_text": "O pale, pale now, those rosy lips,",
+     "status": "open"
+    },
+    {
+     "key": "27:ay->aye",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "ay",
+     "witness": "aye",
+     "copy_text": "And clos’d for ay the sparkling glance",
+     "witness_text": "And closed for aye the sparkling glance",
+     "status": "open"
+    },
+    {
+     "key": "29:mould’ring->moldering",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "mould’ring",
+     "witness": "moldering",
+     "copy_text": "And mould’ring now in silent dust,",
+     "witness_text": "And moldering now in silent dust",
+     "status": "open"
+    },
+    {
+     "key": "31:care.->core",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "care.",
+     "witness": "core",
+     "copy_text": "But still within my bosom’s care.",
+     "witness_text": "But still within my bosom’s core",
+     "status": "open"
+    },
+    {
+     "key": "None:->Robert Burns [1759-1796]",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "Robert Burns [1759-1796]",
+     "copy_text": "shall live my Highland Mary",
+     "witness_text": "Robert Burns [1759-1796]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

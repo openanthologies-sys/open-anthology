@@ -1,0 +1,58 @@
+{
+ "poem": "ezra-pound/in-a-station-of-the-metro",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lustra/In a Station of the Metro@5998001#start=The%20apparition%20of%20these%20faces%20in%20the%20crowd%3B&end=Petals%20on%20a%20wet%2C%20black%20bough.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=5998001&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "621a15b476706430b3ff3a393dd12ed0f5d5a233c1f85f92845a5aa74ba6c703",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/ezra-pound/in-a-station-of-the-metro.1.ws.html",
+  "source": "ws:Lustra.djvu",
+  "edition": "Ezra Pound, Lustra (London, Elkin Matthews, 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lustra.djvu&oldid=16358996 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lustra.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "In a Station of the Metro",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Lustra.djvu/59"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lustra%2FIn+a+Station+of+the+Metro&oldid=5998001"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=The%20apparition%20of%20these%20faces%20in%20the%20crowd%3B&end=Petals%20on%20a%20wet%2C%20black%20bough.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/ezra-pound/in-a-station-of-the-metro.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    2,
+    2
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:58992"
+ ]
+}

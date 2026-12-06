@@ -1,0 +1,92 @@
+{
+ "poem": "lord-byron/she-walks-in-beauty",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Hebrew Melodies (Byron, 1815)/She walks in beauty@12270646#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=A%20heart%20whose%20love%20is%20innocent%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12270646&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9e4c3af648e9f1dcaa7f63ccf77ad8a1f4146a4cd85fb813ee77972957cc18fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/lord-byron/she-walks-in-beauty.1.ws.html",
+  "source": "ws:Hebrew Melodies.djvu",
+  "edition": "George Gordon Byron, Hebrew Melodies (London, John Murray, 1815)",
+  "edition_year": 1815,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Hebrew_Melodies.djvu&oldid=12373802 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Hebrew Melodies.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "She walks in beauty",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Hebrew Melodies.djvu/15",
+   "Page:Hebrew Melodies.djvu/16"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Hebrew+Melodies+%28Byron%2C+1815%29%2FShe+walks+in+beauty&oldid=12270646"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=A%20heart%20whose%20love%20is%20innocent%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/lord-byron/she-walks-in-beauty.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=George%20Gordon%20Byron%20%5B1788-1824%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/lord-byron/she-walks-in-beauty.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    18,
+    19
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->George Gordon Byron [1788-1824]",
+     "copy_line": null,
+     "witness_line": 19,
+     "copy": "",
+     "witness": "George Gordon Byron [1788-1824]",
+     "copy_text": "A heart whose love is innocent!",
+     "witness_text": "George Gordon Byron [1788-1824]",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

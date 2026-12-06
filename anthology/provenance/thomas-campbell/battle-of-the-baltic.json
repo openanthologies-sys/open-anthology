@@ -1,0 +1,126 @@
+{
+ "poem": "thomas-campbell/battle-of-the-baltic",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The poetical works of Thomas Campbell/Battle of the Baltic@15858331#start=Of%20Nelson%20and%20the%20North%2C&end=Elsinore%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15858331&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "466bcb1736218bf9c597d866e3d633dccecfa65a6c2e4f11c51e712e163e19f2",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-campbell/battle-of-the-baltic.1.ws.html",
+  "source": "ws:The poetical works of Thomas Campbell.djvu",
+  "edition": "Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)",
+  "edition_year": 1837,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Campbell.djvu&oldid=13400918 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Thomas Campbell.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Battle of the Baltic",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Thomas Campbell.djvu/101",
+   "Page:The poetical works of Thomas Campbell.djvu/102",
+   "Page:The poetical works of Thomas Campbell.djvu/103",
+   "Page:The poetical works of Thomas Campbell.djvu/104"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Of%20Nelson%20and%20the%20North&end=Elsinore%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-campbell/battle-of-the-baltic.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    63,
+    54
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 24,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "29:havock->havoc",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "havock",
+     "witness": "havoc",
+     "copy_text": "And the havock did not slack,",
+     "witness_text": "And the havoc did not slack,",
+     "status": "open"
+    },
+    {
+     "key": "46:Then Denmark bless’d our chief, That he gave her wounds repose; And the sounds of joy and grief From her people wildly rose, As death withdrew his shades from the day While the sun look’d smiling bright O’er a wide and woeful sight, Where the fires of funeral light Died away.->",
+     "copy_line": 46,
+     "witness_line": null,
+     "copy": "Then Denmark bless’d our chief, That he gave her wounds repose; And the sounds of joy and grief From her people wildly rose, As death withdrew his shades from the day While the sun look’d smiling bright O’er a wide and woeful sight, Where the fires of funeral light Died away.",
+     "witness": "",
+     "copy_text": "Then Denmark bless’d our chief,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-campbell/battle-of-the-baltic.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    63,
+    72
+   ],
+   "identical_lines": 37,
+   "accidental_lines": 24,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "29:havock->havoc",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "havock",
+     "witness": "havoc",
+     "copy_text": "And the havock did not slack,",
+     "witness_text": "And the havoc did not slack,",
+     "status": "open"
+    },
+    {
+     "key": "None:->Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
+     "copy_line": null,
+     "witness_line": 64,
+     "copy": "",
+     "witness": "Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
+     "copy_text": "Elsinore!",
+     "witness_text": "Brave hearts! to Britain’s pride",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

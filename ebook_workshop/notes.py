@@ -164,7 +164,10 @@ def write_poet_files(fetcher: Fetcher, slugs: list[str] | None = None) -> list[s
             "wikisource": W.sitelink(e, "enwikisource"),
         }
         if born.value is None:
-            meta["sort_year"] = row.get("born") or ""
+            # ordering only, never printed: the earliest of the item's own conflicting years
+            meta["sort_year"] = row.get("born") or (str(min(born.candidates)) if born.candidates else "")
+            if born.candidates:
+                meta["sort_year_evidence"] = f"wikidata:{row['wikidata']} P569 earliest of {born.candidates}"
             problems.append(f"{slug}: birth year not usable ({born.note})")
         snapshot[slug] = {k: meta[k] for k in meta}
         body = ""
