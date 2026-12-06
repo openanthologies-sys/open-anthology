@@ -116,29 +116,39 @@ def ws_index_year(fetcher: Fetcher, index: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
-_BREAK = re.compile(r"^(?:[IVXLC]+\.?|\d+\.?|[A-Z][A-Z’'\- ,.]+|[ivxlc]+)$")
+_BREAK = re.compile(r"^(?:[IVXLC]+\.?|\d+\.?|\d+\.\s+\S.*|[A-Z][A-Z’'\- ,.]+|[ivxlc]+)$")
+MAX_VERSE_CHUNK = 100  # a longer chunk is prose: the span ran out of the poem
 
 
-def _span(chunks: list[str], first_line: str, last_line: str, surname: str) -> tuple[int, int] | None:
-    """Start and end chunk of the poem: start by first line; end at a break whose preceding line
-    best matches the indexed last line (editions differ, so the match may be loose)."""
+def _span(chunks: list[str], first_line: str, last_line: str, surname: str) -> tuple[int, int, bool] | None:
+    """(start, end, loose) chunks of the poem. Start by first line. End at a break (heading, number,
+    attribution, page end) whose preceding line best matches the indexed last line; if none
+    matches (the index's last line can be wrong, editions differ), the first break, marked loose."""
     starts = [(r, i) for i, c in enumerate(chunks) if (r := _ratio(c, first_line)) >= 0.85]
     if not starts:
         return None
     s = max(starts)[1]
-    best = None
+    best = first_break = None
     for e in range(s, min(len(chunks), s + 400)):
+        if len(chunks[e]) > MAX_VERSE_CHUNK:
+            break
+        if not chunks[e].strip():
+            continue
         nxt = next((c for c in chunks[e + 1:] if c.strip()), "")
         is_break = (not nxt or _BREAK.match(nxt.strip()) or (surname and surname[:4].lower() in nxt.lower()
                     and len(nxt) < 40) or e == len(chunks) - 1)
-        if not chunks[e].strip():
+        if not is_break:
             continue
+        if first_break is None and e - s >= 3:
+            first_break = e
         r = _ratio(chunks[e], last_line) if last_line else 0
-        if is_break and r >= 0.6 and (best is None or r > best[0]):
+        if r >= 0.6 and (best is None or r > best[0]):
             best = (r, e)
-        if is_break and best and e > best[1]:
+        if best and e > best[1]:
             break
-    return (s, best[1]) if best else None
+    if best:
+        return s, best[1], False
+    return (s, first_break, True) if first_break is not None else None
 
 
 def _anchors(chunks: list[str], s: int, e: int) -> dict | None:
@@ -182,7 +192,7 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
         sp = _span(chunks, first_line, last_line, surname)
         if not sp:
             continue
-        params = _anchors(chunks, *sp)
+        params = _anchors(chunks, sp[0], sp[1])
         if not params:
             continue
         # quality and index over the poem's own pages only
@@ -215,8 +225,8 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
                             if int(n) >= c["n"]}) or [c["n"]]
             rng = f"{c['n']}-{pages[-1]}" if pages[-1] > c["n"] else str(c["n"])
             loc = f"wspages:{index}@{rng}#" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
-        cand = {"locator": loc, "index": index, "year": year, "quality": q}
-        k = (year, -q)
+        cand = {"locator": loc, "index": index, "year": year, "quality": q, "end": "loose" if sp[2] else "last line"}
+        k = (sp[2], year, -q)
         if best is None or k < best[0]:
             best = (k, cand)
     return best[1] if best else None

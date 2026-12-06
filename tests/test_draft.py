@@ -11,7 +11,7 @@ CHUNKS = ["xxi", "A HEADING", "alpha one", "beta two", "refrain line", "gamma th
 
 class DraftTests(unittest.TestCase):
     def test_span_ends_at_break_matching_last_line(self):
-        self.assertEqual(draft._span(CHUNKS, "alpha one", "closing words", "Author"), (2, 7))
+        self.assertEqual(draft._span(CHUNKS, "alpha one", "closing words", "Author"), (2, 7, False))
 
     def test_span_needs_first_line(self):
         self.assertIsNone(draft._span(CHUNKS, "omega", "closing words here", "Author"))
