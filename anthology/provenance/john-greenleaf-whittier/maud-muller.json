@@ -94,6 +94,24 @@
  "adjudications": [
   {
    "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
+   "difference": "93:spinnet->spinet",
+   "category": "spelling",
+   "copy": "spinnet",
+   "witness_reading": "spinet",
+   "copy_text": "The weary wheel to a spinnet turned,",
+   "witness_text": "The weary wheel to a spinet turned,",
+   "proposal": "copy",
+   "reason": "spelling only: 'spinnet' in the copy-text edition, 'spinet' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/80",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
    "difference": "3:health->wealth",
    "category": "variant",
    "copy": "health",
@@ -121,24 +139,6 @@
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
    "accepted": false
-  },
-  {
-   "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",
-   "difference": "93:spinnet->spinet",
-   "category": "spelling",
-   "copy": "spinnet",
-   "witness_reading": "spinet",
-   "copy_text": "The weary wheel to a spinnet turned,",
-   "witness_text": "The weary wheel to a spinet turned,",
-   "proposal": "copy",
-   "reason": "spelling only: 'spinnet' in the copy-text edition, 'spinet' in the witness",
-   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/80",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": true,
-   "accepted_by": "rule",
-   "rule": "same-word-spelling",
-   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Maud%20Muller%20on%20a%20summer%27s%20day&end=Roll%20the%20stone%20from%20its%20grave%20away%21",

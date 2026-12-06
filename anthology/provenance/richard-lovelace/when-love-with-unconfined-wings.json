@@ -1,0 +1,187 @@
+{
+ "poem": "richard-lovelace/when-love-with-unconfined-wings",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@96#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D96+to%3D96+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "aae5a859fac9a5b5f6e9459cdd409fc84374522f5bea6f76b972b61f20961d73",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/richard-lovelace/when-love-with-unconfined-wings.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "When Love with unconfinéd wings",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/96"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/richard-lovelace/when-love-with-unconfined-wings.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:he->lie",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "he",
+     "witness": "lie",
+     "copy_text": "When I he tangled in her hair",
+     "witness_text": "When I lie tangled in her hair",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/richard-lovelace/when-love-with-unconfined-wings.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 25,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:he->lie",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "he",
+     "witness": "lie",
+     "copy_text": "When I he tangled in her hair",
+     "witness_text": "When I lie tangled in her hair",
+     "status": "drafted"
+    },
+    {
+     "key": "11:crown’d,->bound,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "crown’d,",
+     "witness": "bound,",
+     "copy_text": "Our careless heads with roses crown’d,",
+     "witness_text": "Our careless heads with roses bound,",
+     "status": "accepted"
+    },
+    {
+     "key": "17:linnet-like confinéd,->like committed linnets,",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "linnet-like confinéd,",
+     "witness": "like committed linnets,",
+     "copy_text": "When, linnet-like confinéd, I",
+     "witness_text": "When, like committed linnets, I",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "5:he->lie",
+   "category": "check-scan",
+   "copy": "he",
+   "witness_reading": "lie",
+   "copy_text": "When I he tangled in her hair",
+   "witness_text": "When I lie tangled in her hair",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "5:he->lie",
+   "category": "check-scan",
+   "copy": "he",
+   "witness_reading": "lie",
+   "copy_text": "When I he tangled in her hair",
+   "witness_text": "When I lie tangled in her hair",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "11:crown’d,->bound,",
+   "category": "supported",
+   "copy": "crown’d,",
+   "witness_reading": "bound,",
+   "copy_text": "Our careless heads with roses crown’d,",
+   "witness_text": "Our careless heads with roses bound,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "17:linnet-like confinéd,->like committed linnets,",
+   "category": "supported",
+   "copy": "linnet-like confinéd,",
+   "witness_reading": "like committed linnets,",
+   "copy_text": "When, linnet-like confinéd, I",
+   "witness_text": "When, like committed linnets, I",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

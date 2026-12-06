@@ -143,6 +143,18 @@
   "enwiki": "Edmund Sears",
   "wikisource": "Author:Edmund Hamilton Sears"
  },
+ "edmund-spenser": {
+  "name": "Edmund Spenser",
+  "sort_name": "Spenser, Edmund",
+  "born": 1552,
+  "died": 1599,
+  "wikidata": "Q4352055",
+  "description": "English poet (c. 1552–1599)",
+  "birthplace": "East Smithfield",
+  "deathplace": "London",
+  "enwiki": "Edmund Spenser",
+  "wikisource": "Author:Edmund Spenser"
+ },
  "edmund-waller": {
   "name": "Edmund Waller",
   "sort_name": "Waller, Edmund",
@@ -616,6 +628,18 @@
   "wikisource": "Author:Thomas Carew",
   "sort_year": "1594",
   "sort_year_evidence": "wikidata:Q2040910 P569 earliest of [1594, 1595]"
+ },
+ "thomas-dekker": {
+  "name": "Thomas Dekker",
+  "sort_name": "Dekker, Thomas",
+  "born": 1572,
+  "died": 1632,
+  "wikidata": "Q336189",
+  "description": "English dramatist and pamphleteer (c. 1572–1632)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Thomas Dekker (writer)",
+  "wikisource": "Author:Thomas Dekker"
  },
  "thomas-hardy": {
   "name": "Thomas Hardy",

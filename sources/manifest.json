@@ -359,6 +359,18 @@
   "bytes": 23967,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D47+to%3D51+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "4e5b8610fbae556235cae168.php",
+  "sha256": "a685bb3a68ca4698975af027f4b820df2d1b4298c67884819fee3e59c7afa61b",
+  "bytes": 33464,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D52+to%3D52+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "641304e59e1863051bfb61d1.php",
+  "sha256": "ed41a59232217a74f8366b18a7710dabe55e38b9fa0ca34aaa791d3ad05bd3da",
+  "bytes": 11449,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D52+to%3D54+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
   "file": "d92b4a88e7691b4d4be71200.php",
   "sha256": "90ffbd62461de16c106f5446efcff50f1b1cf37fce35d71d1de299524749f515",
@@ -479,6 +491,12 @@
   "bytes": 22986,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D91+to%3D91+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "bb4d917a4db4e380243ee16a.php",
+  "sha256": "c52544f5f7e8e4a6602ee2c797b0b92ff954a1d097376d386f4809b06205e144",
+  "bytes": 11543,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D92+to%3D93+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
   "file": "181ab499a64b8327e9d4c865.php",
   "sha256": "36944368f8deadf69ea882d7a902eb0614962648778d4482f4e213357debe102",
@@ -513,6 +531,12 @@
   "file": "b2f0b4d86b2fc02e2cba3ec7.php",
   "sha256": "d00569c7575adb48c2c2d733113f074b451ec449c38765bf452c14c1cebccd81",
   "bytes": 24382,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D96+to%3D96+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "de613826e4e49864c3014b49.php",
+  "sha256": "aae5a859fac9a5b5f6e9459cdd409fc84374522f5bea6f76b972b61f20961d73",
+  "bytes": 11465,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D97+to%3D98+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu": {
@@ -10919,6 +10943,18 @@
   "bytes": 190,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F47%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F48%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F49%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F50%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F51": {
+  "file": "bfd745b1372f683cabaa214e.php",
+  "sha256": "6c117a9bcd19bf5c81b89c3c22aa37d91141bf32a1eb2fb7c707075225fc32d6",
+  "bytes": 782,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F52": {
+  "file": "c3ba8de4ac7b21ba3709d8bf.php",
+  "sha256": "295009bfa316da7919ca4faba2870e508845709739c5e4a4698618707fca7dd2",
+  "bytes": 190,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F64%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F65": {
   "file": "34bf5ed3cc9818cb9bbc103e.php",
   "sha256": "ace90809b2d5fb27151c5799f33176c56be8e81b3166268d68d4abdc43eb403c",
@@ -10961,6 +10997,12 @@
   "bytes": 183,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F91": {
+  "file": "3cd46fc21b90fd6a107a2996.php",
+  "sha256": "90e2874cfc31a574b6fc70e491dd897e1a400a1b593466f7b887a220ecc538bf",
+  "bytes": 183,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F92%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F93": {
   "file": "135020784f2b57061a3ed0b9.php",
   "sha256": "8bb1ec80f7209564d0486144a3dc2fd93008fec2a0a5ec5910df30bb1ccc0235",
@@ -10977,6 +11019,12 @@
   "file": "ddf6b277e2813acd954530dc.php",
   "sha256": "65daf7534b78d77805e6318178db17babb1a85a16b394687cf45d7b4ba091aaa",
   "bytes": 324,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F96": {
+  "file": "8df707a032e1be37a2010ec0.php",
+  "sha256": "a2a1f54fa8927606f6874106499b8c0d69abfc41d7e7703fd8081f6827314125",
+  "bytes": 183,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F97%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F98": {
@@ -11031,6 +11079,12 @@
   "file": "8797b63e99aadddb7d76603d.php",
   "sha256": "9983914c02610adab2d1014e806c5c29d2b18fe47218029ff97117aa5c27387d",
   "bytes": 768,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=allpages&apprefix=The%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/&aplimit=500&format=json": {
+  "file": "5fc7fdb498230f4cb933366c.php",
+  "sha256": "537ccab1aeff6b03bb5800f9c0c84e95a10169ad17544c8883572b4cafde382d",
+  "bytes": 3455,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=15&srnamespace=104&srsearch=%22Had%20we%20but%20world%20enough%2C%20and%22": {
@@ -11129,6 +11183,144 @@
   "bytes": 11522,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=%22WEST%20WIND%22%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "7a36cbd1c2e7d3f25daac183.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=ALTHEA%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "c8cea16c3db8e25e9623adb9.php",
+  "sha256": "f921a8437944f9515ee37c63a980d4afbdb33793d326702e974820c4d4500fe6",
+  "bytes": 701,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Corinna%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "28351f2076347a6daf9b3096.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Drink%20to%20me%20only%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "a4d03f066259c132d9a0a037.php",
+  "sha256": "d83396b869bc1163479ec29b5ab5fc8ed1ad4eaec933d944d93ed8df62f121d0",
+  "bytes": 577,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Dunfermline%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "afeb53be64bd53993f239882.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Elegy%20Country%20Churchyard%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "819b7637c8ed6d1b74855788.php",
+  "sha256": "8d104bfc8276c0d9e4e74f74f04f33d4aa0b8efa7d266a14f43048ea4f42f4f1",
+  "bytes": 792,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Had%20we%20but%20world%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "091faaeb6499b9f3ed6dde7c.php",
+  "sha256": "6646b27b005f1f3f2e1b2008ca793fd84dcc0e15e6ee597de143bbfb8abcefc8",
+  "bytes": 872,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=His%20golden%20locks%20Time%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "abe2393dcee0c04ef2b27e40.php",
+  "sha256": "dec952f37046ff90ff8ffb88439f35411c6c613475e56e12042c3e5062713329",
+  "bytes": 472,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Lucasta%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "1bdc7e703955033697021272.php",
+  "sha256": "62628d57e3ce8de43d82f61216588ced6a9de4412b9dd467a24b9d04b9f345f9",
+  "bytes": 1114,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=O%20wild%20West%20Wind%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "4dec61cb2229e8bd71ff131e.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=OVERWHELMING%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "66f8120a4cfa9fae3da62ffe.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Proud%20Maisie%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "1ec2c5a1d958b221f0a40496.php",
+  "sha256": "9bf4109c4a1b8eadd36c444f34fd0269195da25c178a61934122007065c9d8e9",
+  "bytes": 281,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Spence%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "c41a526aba4444404bb6c4fb.php",
+  "sha256": "97787aae36e220f45ac87e1ba0c67527fbfb2182e046ee1190598c02c5134ff3",
+  "bytes": 629,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=Spens%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "57754560feb5bcc44c36b3ab.php",
+  "sha256": "a63bd124c3303bdf71e336419337527241bb4a4605b3772c189eae5679e0a33e",
+  "bytes": 267,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=The%20king%20sits%20in%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "649831c73858a63af6f90907.php",
+  "sha256": "49802a53baa8e9f17b0466e1e249b70287972560679d3b2919787546b91e82df",
+  "bytes": 1829,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=There%20were%20three%20ravens%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "d7770d42b7432273afd67cc4.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=When%20Love%20with%20unconfin%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "c28f3a84a88674aad52d99b0.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=breath%20of%20Autumn%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "6c46203ab43ff23cef74cf90.php",
+  "sha256": "688d401ed6447a04b61b8b5aea327e975f2f69ec5596d800d49a0b230236ea4b",
+  "bytes": 71,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=curfew%20tolls%20prefix%3A%22Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu%22": {
+  "file": "7b027d06d8ddf15617bfca87.php",
+  "sha256": "be12d5824c3e0c9ff96b381d23a0058d79ab47dcddb3d9c0e9172b9bb482a31c",
+  "bytes": 281,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=proofread&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/108": {
+  "file": "86852e33dfbfbfa4a7a27ad8.php",
+  "sha256": "4b7298409855ee883a8c847c18ea652630d4de8c0978f29d7a9eea9ef08c7b7b",
+  "bytes": 203,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=proofread&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/17%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/57%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/63": {
+  "file": "cd4116c8cb0e80412359e328.php",
+  "sha256": "ac26ccd5ad0b03f58e977038959e48d91869cfcb069a81f78d402127c78212cd",
+  "bytes": 512,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=proofread&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/71%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/79": {
+  "file": "27bdf7771b92745a00f4239e.php",
+  "sha256": "0fc6ffa1716211b2489961ed80af484c94fc5f62fa82f54770969eed3345ae20",
+  "bytes": 356,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=proofread&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/91": {
+  "file": "d56e7d8322011f2c397b363b.php",
+  "sha256": "4f9978583c7601dbd8dc26fe59304170a1ce5306c576174be37f5e97730118d9",
+  "bytes": 198,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&prop=proofread&format=json&titles=Page%3ALyra%20heroica.djvu/81%7CPage%3AOxford%20Book%20of%20English%20Verse%201250-1900.djvu/1105": {
   "file": "6a43745141d7b047747ec00d.php",
   "sha256": "aa1efbc310fd11d8e767ba14e619cf4e27030b5dd181a80c62a6e132ec4400e9",
@@ -11213,6 +11405,12 @@
   "bytes": 1546,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/91": {
+  "file": "34f80f3c075c0932b0051be2.php",
+  "sha256": "3e18ca83281832ae45ca5f724928dc80343aab1e0994076e58650bf93d70b902",
+  "bytes": 1712,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Page%3ALife%20and%20remains%20of%20John%20Clare%2C%20the%20Northamptonshire%20peasant%20poet%20%28IA%20liferemainsofjoh00clar%29.pdf/149": {
   "file": "769ad9a045182101968f7968.php",
   "sha256": "41bb36d7c1ee78996497b52d9120ec5196a0300a5767cdc2574fe5e311e2eb76",
@@ -11241,6 +11439,102 @@
   "file": "62bb623cd8a626a90d39772c.php",
   "sha256": "1968406900010ad808a9794bc35d1a0aa1fee956a393d87bb70078e2f773a24e",
   "bytes": 1042,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=The%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%201%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2010%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%202%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2020%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2025%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2026%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2027%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%203%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2036%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%204%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2041%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2042%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2043%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2044%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2045%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2046%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2047%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2048%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2049%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%205%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2050%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2051%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%206%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%2061%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%207%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%208%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%201/Poem%209%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%202%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%202/Poem%20106%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%202/Poem%20111%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Book%202/Poem%20116%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Dedication%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/Preface%7CThe%20Golden%20Treasury%20of%20English%20Songs%20and%20Lyrics/front%20matter": {
+  "file": "4baafa90408f19df2e089f7d.php",
+  "sha256": "c7a72474056a292aafa4ec0796f770d0c659eaffd1468afd495747e323af9056",
+  "bytes": 27783,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/108": {
+  "file": "6a87b4babbadb5fd80109467.php",
+  "sha256": "a4969a34a3b5f8eaee9e59e0e151c51fadfc18a099fc2e63f1bbe7ced18a69de",
+  "bytes": 1934,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/109": {
+  "file": "74e3be655f8b514d797a8af5.php",
+  "sha256": "d36a893b1fbc2eb2d887aa89282ff7e749edd39cc3df3a8d91a6addb0484a35e",
+  "bytes": 137,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/116%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/117%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/118%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/119%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/120%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/121%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/122%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/123%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/124%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/125%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/126%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/127%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/128%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/129%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/130%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/131%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/132%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/133%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/134%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/135%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/136%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/137%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/138%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/139%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/140%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/141%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/142%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/143%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/144%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/145%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/146%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/147%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/148%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/149%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/150%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/151%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/152%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/153%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/154%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/155%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/156%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/157%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/158%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/159%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/160%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/161%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/162%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/163%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/164%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/165": {
+  "file": "0a5481fc689d6dde5e25b04e.php",
+  "sha256": "f3dfb4d8fa99c29f1481f2732d92e7d48aea49ac07815b20b7e98bef9ca6c3d9",
+  "bytes": 13681,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/14": {
+  "file": "1cde070292c9b873aff87c6c.php",
+  "sha256": "da9e3c1a7014d45bc47b00234362c0af272e52e98b61c05db6a282070c17f855",
+  "bytes": 2837,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/15": {
+  "file": "bdf79752cefd0e1a0d641b75.php",
+  "sha256": "d8bc0798eafd05881d12c8a3666b4580335f482b224436a2b89c52cdfc06196e",
+  "bytes": 2972,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/16%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/17%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/18%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/19%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/20%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/21%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/22%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/23%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/24%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/25%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/26%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/27%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/28%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/29%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/30%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/31%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/32%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/33%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/34%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/35%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/36%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/37%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/38%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/39%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/40%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/41%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/42%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/43%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/44%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/45%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/46%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/47%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/48%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/49%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/50%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/51%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/52%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/53%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/54%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/55%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/56%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/57%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/58%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/59%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/60%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/61%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/62%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/63%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/64%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/65": {
+  "file": "3a0be4beffd9dced25a1f0ae.php",
+  "sha256": "7ff499f54eb1dc0f95ee25aaaab771d6540184e053e09324b724808e17c6caa7",
+  "bytes": 99172,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/57": {
+  "file": "9915ffb1fd8504dbd94cf0bb.php",
+  "sha256": "66f65f5ce7481fb55f4ef4dadd235cfc09097798474342b748a7532a2fd6800e",
+  "bytes": 1644,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/58": {
+  "file": "36c331a31d99de7dcbca50eb.php",
+  "sha256": "5e4a289b7469a683ae55d3e9604b7892ee98622c43eb8214159c226898b62e10",
+  "bytes": 1925,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/63": {
+  "file": "cdb973030794974552d5c912.php",
+  "sha256": "87437d51eceed7c45e6ae54884bc65a1dac25a335003da828065b667a4709c91",
+  "bytes": 1958,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/64": {
+  "file": "8e818f49832f3f3df4589db6.php",
+  "sha256": "3bf9d18efea574abd8981b275d8baf12e7030ae4f21232e84f3324b13b8bdff5",
+  "bytes": 1936,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/66%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/67%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/68%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/69%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/70%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/71%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/72%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/73%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/74%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/75%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/76%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/77%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/78%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/79%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/80%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/81%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/82%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/83%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/84%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/85%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/86%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/87%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/88%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/89%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/90%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/91%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/92%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/93%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/94%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/95%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/96%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/97%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/98%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/99%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/100%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/101%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/102%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/103%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/104%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/105%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/106%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/107%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/108%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/109%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/110%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/111%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/112%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/113%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/114%7CPage%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/115": {
+  "file": "8ab17a12f0bee98cfd273692.php",
+  "sha256": "58c1e3f64b9664bf7594c2e3fbdf235c0145de86075f82803454946bb50da589",
+  "bytes": 81093,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/71": {
+  "file": "35522d7b63a8124d8769a3c8.php",
+  "sha256": "7a0778ff9fbfd85bc8283d6e367ffa7f3062c14f7c6066045783b4e0f6fa66bf",
+  "bytes": 2425,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/91": {
+  "file": "4d95cdcca2a567456aabbe29.php",
+  "sha256": "67eac2e79987a5a7af973c9f83f6929dffa8d40b24b0ba5c7764557643f47b86",
+  "bytes": 1765,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/96": {
+  "file": "f268afdb71299596cfe7d4ca.php",
+  "sha256": "b27d4e3ad2db30fa691dbf7c8e11be7bd543086bc20895c1633e99c49c428458",
+  "bytes": 1709,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/97": {
+  "file": "a088a8eb27f8fe5a7b7f7bfc.php",
+  "sha256": "0a91540def0c5302d913b283638ec51ea51ebd67cb8445bcf3bbbb03717d8973",
+  "bytes": 1870,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3APoems%20by%20William%20Wordsworth%20%281815%29%20Volume%201.djvu/388": {
@@ -24617,6 +24911,12 @@
   "bytes": 105730,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q336189%7CQ4352055&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "a2a25ad8b7298941cadd7568.php",
+  "sha256": "86cdaa99f4522301274e8c87b8b09a3a917af479984b9146d1d4bf5d5c635c43",
+  "bytes": 218475,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q336189&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "c80ed0d522554c1c405b2285.php",
   "sha256": "12a179d1cb176ec49e348d8c4c9dd65d94282b052dc7c67b13431364469d5735",
@@ -26145,6 +26445,12 @@
   "file": "1d3bf61e9858ab7f6851ebc1.php",
   "sha256": "7181e26707a1bceb2307ab547e444956f61397959e7139629d08095941bd94e4",
   "bytes": 396,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84%7CQ5288837&props=labels&languages=en&format=json": {
+  "file": "5c6724524d6c67f86a80b90a.php",
+  "sha256": "3ddcbf9039e06f66f4cf6a6af1a1d84d243bdd7ef830705c28ef721508fc38ac",
+  "bytes": 213,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84554359%7CQ87470673%7CQ94286411%7CQ94287008%7CQ94573693%7CQ94644759%7CQ96583203%7CQ99193228%7CQ103073380%7CQ106881512%7CQ108676641%7CQ108676865%7CQ109456945%7CQ109500717%7CQ109695110%7CQ109725444%7CQ109854506%7CQ109854790%7CQ109854943%7CQ109855358%7CQ109859825%7CQ109888313%7CQ110873448%7CQ110907605%7CQ110981496%7CQ110981523%7CQ112122630%7CQ112175968%7CQ112177372%7CQ113467647%7CQ113512432%7CQ113512466%7CQ113519282%7CQ120381491%7CQ123851028%7CQ129749636%7CQ131757397%7CQ133752813%7CQ138003673%7CQ140473939%7CQ141112741&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {

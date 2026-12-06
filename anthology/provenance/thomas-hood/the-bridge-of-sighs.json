@@ -136,21 +136,6 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=One%20more%20Unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
-   "difference": "91:Through->Thro’",
-   "category": "check-scan",
-   "copy": "Through",
-   "witness_reading": "Thro’",
-   "copy_text": "Through muddy impurity,",
-   "witness_text": "Thro’ muddy impurity,",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
    "witness": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
    "difference": "24:dishonor,->dishonour,",
    "category": "spelling",
@@ -167,6 +152,21 @@
    "accepted_by": "rule",
    "rule": "same-word-spelling",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=One%20more%20Unfortunate%2C&end=Her%20sins%20to%20her%20Saviour%21",
+   "difference": "91:Through->Thro’",
+   "category": "check-scan",
+   "copy": "Through",
+   "witness_reading": "Thro’",
+   "copy_text": "Through muddy impurity,",
+   "witness_text": "Thro’ muddy impurity,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   },
   {
    "witness": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",

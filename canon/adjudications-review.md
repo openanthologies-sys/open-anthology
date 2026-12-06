@@ -216,6 +216,16 @@ Drafts: check-scan 2, variant 5
 | variant | None | — | faint | gutenberg:25525 |  |
 | variant | None | — | Published 1845. | gutenberg:25525 |  |
 
+## edmund-spenser/calm-was-the-day-and-through-the-trembling (level 1, tier core-pending)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | There in a meadow by the river’s side, A flock of nymphs I chancéd to espy, All  | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/47) |
+| variant | None | — | There, in a Meadow, by the Rivers side, A Flocke of Nymphes I chauncèd to espy,  | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/47) |
+
 ## edna-st-vincent-millay/gods-world (level 2, tier core)
 
 Copy-text: Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)  
@@ -389,6 +399,16 @@ Drafts: check-scan 3, variant 2
 | variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 | check-scan | 10 | shall | shalt | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
+## richard-lovelace/when-love-with-unconfined-wings (level 1, tier core-pending)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 5 | he | lie | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
+| check-scan | 5 | he | lie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
+
 ## robert-browning/home-thoughts-from-abroad (level 1, tier core-pending)
 
 Copy-text: Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)  
@@ -531,7 +551,7 @@ Drafts: variant 7
 | variant | 41 | and | an’ | gutenberg:2621 |  |
 | variant | 47 | tho’ | though | gutenberg:2621 |  |
 
-## robert-frost/my-long-two-pointed-ladders-sticking-through-a (level 1, tier core-pending)
+## robert-frost/my-long-two-pointed-ladders-sticking-through-a (level 1, tier standard)
 
 Copy-text: Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)  
 Drafts: variant 1
@@ -609,6 +629,15 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | None | — | No tears, Celia, now shall win My resolved heart to return; I have searched thy  | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90) |
 
+## thomas-dekker/art-thou-poor-yet-hast-thou-golden-slumbers (level 1, tier core-pending)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in  | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/52) |
+
 ## thomas-hardy/woman-much-missed-how-you-call-to-me (level 1, tier core-pending)
 
 Copy-text: Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)  
@@ -646,7 +675,7 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | None | — | In the green water, clear and warm, Susanna lay. She searched The touch of sprin | gutenberg:65807 | [page](https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FPeter+Quince+at+the+Clavier&oldid=13726154) |
 
-## william-blake/introduction (level 1, tier core-pending)
+## william-blake/introduction (level 1, tier standard)
 
 Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
 Drafts: check-scan 2, variant 2

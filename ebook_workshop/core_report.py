@@ -58,8 +58,10 @@ def write(out: Path = OUT) -> dict[str, int]:
             poems[wid] = (f"{f.parent.name}/{f.stem}", m, prov)
     core = sorted((w for w, (_, m, _) in poems.items() if m.get("tier") == "core"), key=lambda w: _rank(sel, w))
     pend = sorted(w for w, (_, m, _) in poems.items() if m.get("tier") == "core-pending")
-    held = [h for h in HELD.read_text(encoding="utf-8").splitlines() if h.strip()] if HELD.exists() else []
-    nocopy = sorted((b["work_id"], b.get("_note", "")) for b in batch if not b["copy"])
+    # held and copy-less batch entries matter only while the work is still selected
+    held = [h for h in (HELD.read_text(encoding="utf-8").splitlines() if HELD.exists() else [])
+            if h.strip() and h.split("(")[-1].split(")")[0] in sel]
+    nocopy = sorted((b["work_id"], b.get("_note", "")) for b in batch if not b["copy"] and b["work_id"] in sel and b["work_id"] not in poems)
     copy_notes = {}
     for block in (REPO / "canon" / "imports" / "core-100.toml").read_text(encoding="utf-8").split("[[poem]]"):
         for line in block.splitlines():
@@ -110,6 +112,10 @@ def write(out: Path = OUT) -> dict[str, int]:
           "by first line, or the page found was the wrong text. A locator must be pointed by hand.\n"]
     L += [f"- {w}" + (f": {copy_notes[w]}" if w in copy_notes else "") for w, _ in nocopy]
     L += ["\n## Known issues\n",
+          "- Thomas Carew has conflicting birth years on Wikidata and no usable death year, so the life+70 "
+          "builds leave out his poem; the US build includes it.",
+          "- Poems titled from their first line came from scan pages that print no heading for the transcluded "
+          "section, or that quote the poem in prose. Clare's I Am is titled from Wikidata Q5975921 and PG #8672.",
           "- Scan pages transcluded without their heading (Golden Treasury pages, Frost's *Collected Poems*) "
           "gave no title, so the first line is the title (`title_from = \"first-line\"`); a `title=` anchor on "
           "the locator would take the printed heading.",
