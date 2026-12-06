@@ -9,7 +9,26 @@ from pathlib import Path
 from . import anthology, check
 
 
+def cmd_build_essays(args: argparse.Namespace) -> int:
+    from . import essays
+
+    book = essays.load(args.source or essays.ESSAYS, args.territory or "us", args.selection)
+    epub = essays.build(book, args.out)
+    words = sum(w.words for w in book.works)
+    print(f"Built {epub}  ({len(book.works)} works, {len(book.authors)} authors, {words:,} words, "
+          f"territory={book.config['territory']})")
+    for w, why in book.excluded:
+        print(f"  excluded {w.author}/{w.slug}: {why}")
+    if args.check:
+        return _check(epub)
+    return 0
+
+
 def cmd_build(args: argparse.Namespace) -> int:
+    if args.book == "essays":
+        return cmd_build_essays(args)
+    args.source = args.source or Path("anthology")
+    args.territory = args.territory or "life70"
     anth = anthology.load(args.source, args.territory, args.selection)
     epub = anthology.build(anth, args.out)
     poems = anth.poems
@@ -179,13 +198,16 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="command", required=True)
 
     b = sub.add_parser("build", help="build the anthology EPUB")
-    b.add_argument("source", nargs="?", type=Path, default=Path("anthology"))
+    b.add_argument("source", nargs="?", type=Path, default=None, help="book folder (default: anthology/ or essays/)")
     b.add_argument("-o", "--out", type=Path, default=Path("build"))
+    b.add_argument("--book", choices=["poetry", "essays"], default="poetry",
+                   help="poetry (default) = the anthology in anthology/; essays = the essays book in essays/")
     b.add_argument(
         "--territory",
         choices=["life70", "us", "world"],
-        default="life70",
-        help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70",
+        default=None,
+        help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70 "
+             "(default: life70 for poetry, us for essays)",
     )
     b.add_argument("--check", action="store_true", help="run checks after building")
     b.add_argument("--selection", type=Path, help="selection file, e.g. selections/core.toml")

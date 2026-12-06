@@ -12,6 +12,8 @@ Locators (expansion plan §3.1) name a source and a place in it::
 
     se:<repo>#<article-id>                    Standard Ebooks
     gutenberg:<ebook-id>#start=…&end=…        a span in a Project Gutenberg text, by anchor lines
+                                              (prose: ``stop=`` instead of ``end=`` ends the span
+                                              before the next heading, exclusive)
     wikisource:<page title>@<revid>           a Wikisource page at a fixed revision
     poetrydb:<author>|<first line>            PoetryDB lookup (witness only)
     lic:<Author>/<file>.xml|<first line>      Literature in Context TEI (independent witness family)
@@ -284,7 +286,7 @@ def parse_locator(text: str) -> Locator:
         if not num.isdigit():
             raise LocatorError(f"expected gutenberg:<number>#start=…&end=…, got {text!r}")
         params = dict(urllib.parse.parse_qsl(frag, keep_blank_values=True))
-        if "start" not in params or "end" not in params:
+        if "start" not in params or ("end" not in params and "stop" not in params):
             raise LocatorError(f"gutenberg locator needs start and end anchors: {text!r}")
         return Locator("gutenberg", num, "", params)
     if kind == "wikisource":
