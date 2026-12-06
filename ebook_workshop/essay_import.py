@@ -226,7 +226,7 @@ def paths(work_id: str) -> dict[str, Path]:
 
 
 FRONT_KEYS = ["title", "title_source", "published", "published_exact", "pub_evidence", "original_title",
-              "language", "language_name", "translator", "translation_published", "translation_evidence",
+              "language", "language_name", "region", "translator", "translation_published", "translation_exact", "translation_evidence",
               "edition", "edition_year", "excerpt_of", "source", "source_url", "copy_text", "verified",
               "strand", "themes", "form", "wikidata", "lead", "words"]
 
@@ -351,14 +351,19 @@ def resolve_facts(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dic
     if not pub["exact"]:
         facts["published_exact"] = "no"
     if entry.get("translator"):
-        if entry["translator"] not in people or not people[entry["translator"]].get("qid"):
+        anon = entry["translator"] == "anonymous"  # an early printing that names no translator
+        if not anon and (entry["translator"] not in people or not people[entry["translator"]].get("qid")):
             raise ExtractError(f"translator {entry['translator']} has no Wikidata item")
         if not entry.get("translation"):
             raise ExtractError("translation has no year")
-        tr = check_year(entry["translation"], fetcher, people[entry["translator"]]["qid"])
+        if anon and entry["translation"].get("basis"):
+            raise ExtractError("an anonymous translation needs a dated source line")
+        tr = check_year(entry["translation"], fetcher, "" if anon else people[entry["translator"]]["qid"])
         facts["translator"] = entry["translator"]
         facts["translation_published"] = tr["year"]
         facts["translation_evidence"] = tr["evidence"]
+        if not tr["exact"]:
+            facts["translation_exact"] = "no"
     return facts
 
 

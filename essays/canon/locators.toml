@@ -1509,7 +1509,7 @@ id = "william-morris/useful-work-versus-useless-toil"
 lead = "plan §4: Morris, \"Useful Work versus Useless Toil\" (#3053)"
 author = "william-morris"
 strand = "branch"
-themes = ["economy and work", "art and writing"]
+themes = ["economy and work", "technology and the future"]
 form = "lecture"
 language = "en"
 region = "europe"
@@ -1850,3 +1850,221 @@ title = "Mathematical Creation"
 copy_text = { source = "gutenberg:39713", start = "MATHEMATICAL CREATION", occurrence = 1, stop = "CHAPTER IV" }
 published = { year = 1912, basis = "author-death" }
 translation = { year = 1913, source = "gutenberg:39713", line = "Copyright, 1913", what = "copyright notice of the copy-text (The Foundations of Science)" }
+
+[[work]]
+id = "samuel-butler/darwin-among-the-machines"
+lead = "plan §4: Samuel Butler, \"Darwin among the Machines\" (1863; #3279)"
+author = "samuel-butler"
+strand = "branch"
+themes = ["technology and the future", "nature and place"]
+form = "letter"
+language = "en"
+region = "europe"
+title = "Darwin Among the Machines"
+copy_text = { source = "gutenberg:3279", start = "SIR—There are few things of which the present generation is more justly", stop = "CELLARIUS" }
+published = { year = 1863, source = "gutenberg:3279", line = "PRESS, 13 _June_, 1863.  _It was reprinted by Mr. Festing Jones in his", what = "the editor's note on first printing, in the copy-text" }
+
+[[work]]
+id = "arthur-schopenhauer/on-the-sufferings-of-the-world"
+lead = "plan §4: Schopenhauer, tr. Saunders, \"On the Sufferings of the World\" (#10732)"
+author = "arthur-schopenhauer"
+strand = "branch"
+themes = ["death and time", "religion and doubt"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "thomas-bailey-saunders"
+title = "On the Sufferings of the World"
+copy_text = { source = "gutenberg:10732", start = "ON THE SUFFERINGS OF THE WORLD.", stop = "THE VANITY OF EXISTENCE." }
+normalize = { drop_refs = true }
+published = { year = 1860, basis = "author-death" }
+translation = { year = 1928, basis = "translator-death" }
+
+[[work]]
+id = "arthur-schopenhauer/on-thinking-for-oneself"
+lead = "plan §4: Schopenhauer, tr. Saunders, \"On Thinking for Oneself\" (#10714)"
+author = "arthur-schopenhauer"
+strand = "branch"
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "thomas-bailey-saunders"
+title = "On Thinking for Oneself"
+copy_text = { source = "gutenberg:10714", start = "ON THINKING FOR ONESELF.", stop = "ON CRITICISM." }
+published = { year = 1860, basis = "author-death" }
+translation = { year = 1928, basis = "translator-death" }
+
+[[work]]
+id = "john-henry-newman/knowledge-its-own-end"
+lead = "plan §4: Newman, Idea of a University Discourse V (#24526)"
+author = "john-henry-newman"
+strand = "branch"
+themes = ["knowledge and science"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Knowledge Its Own End"
+copy_text = { source = "gutenberg:24526", start = "Knowledge Its Own End.", occurrence = 2, stop = "Discourse VI." }
+published = { year = 1890, basis = "author-death" }
+
+[[work]]
+id = "erasmus/dulce-bellum-inexpertis"
+lead = "plan §4: Erasmus, \"Dulce bellum inexpertis\" (#39487, Erasmus Against War)"
+author = "erasmus"
+strand = "branch"
+themes = ["politics and liberty", "religion and doubt"]
+form = "essay"
+language = "la"
+region = "europe"
+translator = "anonymous"
+title = "Dulce Bellum Inexpertis"
+copy_text = { source = "gutenberg:39487", start = "DULCE BELLUM INEXPERTIS", stop = "FINIS" }
+published = { year = 1536, basis = "author-death" }
+translation = { year = 1533, source = "gutenberg:39487", line = "1533-4.", what = "Mackail's introduction to the copy-text: the English translation reprinted there was printed in 1533-4" }
+
+[[work]]
+id = "soren-kierkegaard/a-panegyric-on-abraham"
+lead = "plan §4: Kierkegaard, selections tr. Hollander 1923 (#60333)"
+author = "soren-kierkegaard"
+strand = "branch"
+themes = ["religion and doubt"]
+form = "essay"
+language = "da"
+region = "europe"
+translator = "lee-m-hollander"
+title = "A Panegyric on Abraham"
+copy_text = { source = "gutenberg:60333", start = "A PANEGYRIC ON ABRAHAM", stop = "PRELIMINARY EXPECTORATION" }
+normalize = { drop_refs = true }
+published = { year = 1855, basis = "author-death" }
+translation = { year = 1923, source = "gutenberg:60333", line = "NO. 2326: JULY 8, 1923", what = "University of Texas Bulletin number and date on the copy-text title page" }
+
+[[work]]
+id = "leo-tolstoy/a-letter-to-a-hindu"
+lead = "plan §4: Tolstoy, \"A Letter to a Hindu\", find sources"
+author = "leo-tolstoy"
+strand = "branch"
+themes = ["politics and liberty", "religion and doubt"]
+form = "letter"
+language = "ru"
+region = "europe"
+translator = "anonymous"
+title = "A Letter to a Hindu"
+copy_text = { source = "gutenberg:7176", start = "A LETTER TO A HINDU", occurrence = 2, end = "December 14th, 1908." }
+published = { year = 1909, exact = false, source = "gutenberg:7176", line = "[_19th November, 1909_] M. K. GANDHI", what = "the date of Gandhi's introduction to the printed letter" }
+translation = { year = 1909, exact = false, source = "gutenberg:7176", line = "[_19th November, 1909_] M. K. GANDHI", what = "the date of Gandhi's introduction to this English printing" }
+
+[[work]]
+id = "william-wordsworth/preface-to-lyrical-ballads"
+lead = "plan §4: Wordsworth, Preface to Lyrical Ballads (#16550)"
+author = "william-wordsworth"
+strand = "lineage"
+themes = ["art and writing", "nature and place"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Preface to Lyrical Ballads"
+copy_text = { source = "gutenberg:8905", start = "PREFACE.", stop = "EXPOSTULATION AND REPLY." }
+published = { year = 1800, source = "gutenberg:8905", line = "1800", what = "title page of the copy-text (second edition)" }
+
+[[work]]
+id = "harriet-taylor-mill/enfranchisement-of-women"
+lead = "plan §4: Harriet Taylor Mill, \"Enfranchisement of Women\" (1851)"
+author = "harriet-taylor-mill"
+strand = "lineage"
+themes = ["justice and equality", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Enfranchisement of Women"
+copy_text = { source = "gutenberg:73404", start = "Most of our readers will probably learn from these pages, for the", end = "and that literary ladies are likely to be bad wives." }
+published = { year = 1851, source = "gutenberg:73404", line = "FOR JULY, 1851.", what = "the copy-text's note of first printing (Westminster Review)" }
+
+[[work]]
+id = "helen-keller/before-the-soul-dawn"
+lead = "plan §4: Helen Keller, The World I Live In, a chapter (#27683)"
+author = "helen-keller"
+strand = "branch"
+themes = ["self and conduct", "knowledge and science"]
+form = "chapter"
+language = "en"
+region = "north america"
+title = "Before the Soul Dawn"
+copy_text = { source = "gutenberg:27683", start = "BEFORE THE SOUL DAWN", occurrence = 2, stop = "THE LARGER SANCTIONS" }
+published = { year = 1908, exact = false, source = "gutenberg:27683", line = "Copyright 1904, 1908, by The Century Co.", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "swami-vivekananda/the-free-soul"
+lead = "plan §4: Vivekananda, Chicago addresses (1893); not in PG, so a lecture from Jnana Yoga (#72368)"
+author = "swami-vivekananda"
+strand = "branch"
+themes = ["religion and doubt", "self and conduct"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "The Free Soul"
+copy_text = { source = "gutenberg:72368", start = "THE FREE SOUL", stop = "V" }
+published = { year = 1907, source = "gutenberg:72368", line = "COPYRIGHT, 1907", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "sei-shonagon/pillow-book"
+lead = "plan §4: Sei Shonagon, Pillow Book selections, tr. Waley 1928 (#76016)"
+author = "sei-shonagon"
+strand = "branch"
+themes = ["self and conduct", "art and writing"]
+form = "essay"
+language = "ja"
+region = "east asia"
+status = "not-standalone"
+reason = "Waley's book interleaves his own narrative with short passages of the Pillow Book; no source boundary isolates Sei Shonagon's text, and cutting her passages out would be an editorial construction (E7)"
+
+[[work]]
+id = "okakura-kakuzo/art-appreciation"
+lead = "addition: Okakura, Book of Tea ch. 5 (SE), for the region floor"
+author = "okakura-kakuzo"
+strand = "branch"
+themes = ["art and writing"]
+form = "chapter"
+language = "en"
+region = "east asia"
+copy_text = "se:okakura-kakuzo_the-book-of-tea#chapter-5"
+published = { year = 1906, source = "se:okakura-kakuzo_the-book-of-tea/text/colophon.xhtml", line = "The Book of Tea was published in 1906 by Okakura Kakuzō.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "mahatma-gandhi/what-is-true-civilization"
+lead = "addition: Gandhi, Hind Swaraj ch. 13 (#40461), with the plan's chapters"
+author = "mahatma-gandhi"
+strand = "branch"
+themes = ["technology and the future", "religion and doubt"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "What Is True Civilization?"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER XIII", stop = "CHAPTER XIV" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "jane-addams/charitable-effort"
+lead = "addition: Addams, Democracy and Social Ethics ch. 2 (SE)"
+author = "jane-addams"
+strand = "lineage"
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "north america"
+copy_text = "se:jane-addams_democracy-and-social-ethics#chapter-2"
+published = { year = 1902, source = "se:jane-addams_democracy-and-social-ethics/text/colophon.xhtml", line = "Democracy and Social Ethics was published in 1902 by Jane Addams.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "anna-julia-cooper/the-higher-education-of-women"
+lead = "addition: Cooper, A Voice from the South (SE)"
+author = "anna-julia-cooper"
+strand = "lineage"
+themes = ["knowledge and science", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:anna-julia-cooper_a-voice-from-the-south#chapter-1-2"
+published = { year = 1892, source = "se:anna-julia-cooper_a-voice-from-the-south/text/colophon.xhtml", line = "A Voice from the South was published in 1892 by Anna Julia Cooper.", what = "Standard Ebooks colophon" }

@@ -67,6 +67,11 @@ class Person:
         return f"{y(self.born, self.born_circa)}–{y(self.died, self.died_circa)}"
 
 
+def year_text(y) -> str:
+    y = int(y)
+    return f"{-y} BCE" if y < 0 else str(y)
+
+
 def _int(v: str | None) -> int | None:
     if not v:
         return None
@@ -180,6 +185,8 @@ def load(root: Path = ESSAYS, territory: str = "us", selection: Path | None = No
     only = set(sel.get("include", {}).get("works", []))
 
     people = {p.stem: load_person(p) for p in sorted((root / "authors").glob("*.md"))}
+    # an early printing that names no translator (its date is sourced from the printing itself)
+    people.setdefault("anonymous", Person("anonymous", "an anonymous translator", sort_name="anonymous"))
     works: list[Work] = []
     excluded: list[tuple[Work, str]] = []
     for d in sorted(x for x in (root / "works").iterdir() if x.is_dir()) if (root / "works").exists() else []:
@@ -236,7 +243,12 @@ def fact_line(w: Work, people: dict[str, Person]) -> str:
     bits = [a.name + (f" ({a.dates})" if a.dates else "")]
     if a.description:
         bits[0] += ", " + a.description
-    pub = f"First published {w.published}" if w.get("published_exact", "yes") != "no" else f"Published by {w.published}"
+    if "author's death" in w.get("pub_evidence", ""):
+        pub = f"Written by {year_text(w.published)}"
+    elif w.get("published_exact", "yes") != "no":
+        pub = f"First published {year_text(w.published)}"
+    else:
+        pub = f"Published by {year_text(w.published)}"
     if w.get("original_title"):
         pub += f" as {w.get('original_title')}"
     bits.append(pub)
@@ -244,8 +256,10 @@ def fact_line(w: Work, people: dict[str, Person]) -> str:
     if tr:
         t = people[tr]
         lang = w.get("language_name")
+        when = w.get("translation_published")
+        when = f"in print by {when}" if w.get("translation_exact") == "no" else when
         bits.append(f"Translated{' from the ' + lang if lang else ''} by {t.name}"
-                    + (f" ({t.dates})" if t.dates else "") + f", {w.get('translation_published')}")
+                    + (f" ({t.dates})" if t.dates else "") + f", {when}")
     if w.get("excerpt_of"):
         bits.append(f"From {w.get('excerpt_of')}")
     bits.append(f"Text: {w.get('source')}")
@@ -438,7 +452,7 @@ def build(book: EssayBook, out_dir: Path) -> Path:
            "<p>Level 1: the text is taken from a proofread transcription. Level 2: an independent transcription "
            "of the same edition was also compared and agrees word for word, or the differences are counted in the project's records.</p>"]
     for w in works:
-        bits = [f"<i>{inline(w.title)}</i>", escape(people[w.author].name), f"first published {w.published}"
+        bits = [f"<i>{inline(w.title)}</i>", escape(people[w.author].name), f"published {year_text(w.published)}"
                 + (f" ({escape(w.get('pub_evidence'))})" if w.get("pub_evidence") else "")]
         if w.get("translator"):
             bits.append(f"translation by {escape(people[w.get('translator')].name)}, {w.get('translation_published')} ({escape(w.get('translation_evidence'))})")
