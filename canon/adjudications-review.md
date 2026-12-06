@@ -8,6 +8,19 @@ witness, with a drafted ruling. Nothing here is accepted until the owner runs, f
 `version` and `check-scan` rows carry no proposal and cannot be accepted wholesale: a version is a choice of
 copy-text; a copy-text error is fixed by an emendation with scan evidence.
 
+## alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady (level 1, tier core-pending)
+
+Copy-text: THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI.  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | Oh, | O, | gutenberg:66619 |  |
+| variant | 55 | though | tho’ | gutenberg:66619 |  |
+| variant | 59 | though | tho’ | gutenberg:66619 |  |
+| variant | 61 | though | tho’ | gutenberg:66619 |  |
+| variant | 68 | relics | reliques | gutenberg:66619 |  |
+
 ## anne-barnard/auld-robin-gray (level 1, tier core-pending)
 
 Copy-text: The Song Book No. 4 (Glasgow, 1840)  
@@ -170,6 +183,21 @@ Drafts: variant 6
 | variant | 40 | on | of | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
 | variant | 44 | bowl full | bowlful | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
 
+## edgar-allan-poe/the-raven (level 1, tier core-pending)
+
+Copy-text: THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884  
+Drafts: check-scan 2, variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 32 | somewhat | something | gutenberg:1065 |  |
+| check-scan | 57 | further | farther | gutenberg:1065 |  |
+| variant | 32 | again | — | gutenberg:25525 |  |
+| variant | None | — | again | gutenberg:25525 |  |
+| check-scan | 57 | further | farther | gutenberg:25525 |  |
+| variant | None | — | faint | gutenberg:25525 |  |
+| variant | None | — | Published 1845. | gutenberg:25525 |  |
+
 ## edna-st-vincent-millay/gods-world (level 2, tier core)
 
 Copy-text: Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)  
@@ -235,6 +263,25 @@ Drafts: check-scan 3
 | check-scan | 41 | is | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 | check-scan | 41 | is | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 
+## john-keats/ode-on-a-grecian-urn (level 1, tier core-pending)
+
+Copy-text: KEATS POEMS PUBLISHED IN 1820 Edited with Introduction and Notes by M. ROBERTSON Oxford At the Clarendon Press 1909  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 37 | this | its | gutenberg:66619 |  |
+
+## john-milton/lallegro (level 1, tier core-pending)
+
+Copy-text: The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 70 | landskip | landscape | gutenberg:19221 |  |
+| variant | 70 | landskip | Lantskip | gutenberg:66619 |  |
+
 ## john-milton/lycidas (level 1, tier core-pending)
 
 Copy-text: John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)  
@@ -248,6 +295,28 @@ Drafts: check-scan 2, variant 4
 | variant | 69 | Næra ‘s | Neaera’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
 | check-scan | 127 | contagian | contagion | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
 | variant | 155 | where ere they | where’er thy | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
+
+## matthew-arnold/the-scholar-gipsy (level 1, tier core-pending)
+
+Copy-text: POETICAL WORKS OF MATTHEW ARNOLD First Complete Edition printed September 1890. Reprinted November and December 1890. July 1891. POETICAL WORKS OF MATTHEW ARNOLD London MacMillan And Co. and New York 1891  
+Drafts: check-scan 12, variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 43 | enquired; | inquir’d. | se:matthew-arnold_poetry |  |
+| check-scan | 76 | punt’s rope chops | slow punt swings | se:matthew-arnold_poetry |  |
+| check-scan | 87 | anemony, | anemone | se:matthew-arnold_poetry |  |
+| check-scan | 100 | wast | wert | se:matthew-arnold_poetry |  |
+| check-scan | 125 | tow’rd | towards | se:matthew-arnold_poetry |  |
+| check-scan | 172 | Light | Vague | se:matthew-arnold_poetry |  |
+| check-scan | 175 | vague | weak | se:matthew-arnold_poetry |  |
+| variant | 43 | enquired; | inquired. | gutenberg:66619 |  |
+| check-scan | 76 | punt’s rope chops | slow punt swings | gutenberg:66619 |  |
+| check-scan | 87 | anemony, | anemone | gutenberg:66619 |  |
+| check-scan | 100 | wast | wert | gutenberg:66619 |  |
+| check-scan | 125 | tow’rd | towards | gutenberg:66619 |  |
+| check-scan | 172 | Light | Vague | gutenberg:66619 |  |
+| check-scan | 175 | vague | weak | gutenberg:66619 |  |
 
 ## phillips-brooks/o-little-town-of-bethlehem (level 1, tier core-pending)
 
@@ -341,6 +410,79 @@ Drafts: version 39
 | version | 29 | mould’ring | moldering | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 | version | 31 | care. | core | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 
+## robert-burns/tam-o-shanter (level 1, tier core-pending)
+
+Copy-text: THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855  
+Drafts: check-scan 34, variant 16
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 2 | neebors neebors | neibors, neibors, | gutenberg:1279 |  |
+| check-scan | 6 | gettin’ | getting | gutenberg:1279 |  |
+| check-scan | 26 | roaring | roarin’ | gutenberg:1279 |  |
+| check-scan | 28 | Kirton | Kirkton | gutenberg:1279 |  |
+| check-scan | 43 | vera | very | gutenberg:1279 |  |
+| check-scan | 46 | ay | aye | gutenberg:1279 |  |
+| check-scan | 50 | chorus:[105] | chorus: | gutenberg:1279 |  |
+| check-scan | 54 | himself | himsel | gutenberg:1279 |  |
+| check-scan | 67 | or | nor | gutenberg:1279 |  |
+| check-scan | 89 | foord, Whare | ford, Where | gutenberg:1279 |  |
+| check-scan | None | — | near | gutenberg:1279 |  |
+| check-scan | 140 | heft:[106] | heft; | gutenberg:1279 |  |
+| check-scan | 141 | o’ | of | gutenberg:1279 |  |
+| check-scan | 142 | would | wad | gutenberg:1279 |  |
+| check-scan | 150 | linket | linkit | gutenberg:1279 |  |
+| variant | 161 | cummock, | crummock. | gutenberg:1279 |  |
+| check-scan | 163 | kenn’d | kent | gutenberg:1279 |  |
+| check-scan | 164 | a | ae | gutenberg:1279 |  |
+| variant | 175 | kenn’d the | ken’d thy | gutenberg:1279 |  |
+| variant | 182 | strung,) | strang), | gutenberg:1279 |  |
+| variant | 200 | screech | skreich | gutenberg:1279 |  |
+| variant | 206 | key-stane[107] of | key-stone o’ | gutenberg:1279 |  |
+| variant | 206 | brig; | brig;^1 | gutenberg:1279 |  |
+| check-scan | 222 | run | rin | gutenberg:1279 |  |
+| variant | 2 | neebors neebors | neibors neibors | gutenberg:75462 |  |
+| check-scan | 6 | gettin’ | getting | gutenberg:75462 |  |
+| check-scan | 26 | roaring | roarin’ | gutenberg:75462 |  |
+| check-scan | 28 | Kirton | Kirkton | gutenberg:75462 |  |
+| check-scan | 43 | vera | very | gutenberg:75462 |  |
+| check-scan | 46 | ay | aye | gutenberg:75462 |  |
+| check-scan | 50 | chorus:[105] | chorus: | gutenberg:75462 |  |
+| check-scan | 54 | himself | himsel | gutenberg:75462 |  |
+| check-scan | 67 | or | nor | gutenberg:75462 |  |
+| check-scan | 89 | foord, Whare | ford, Where | gutenberg:75462 |  |
+| check-scan | None | — | near | gutenberg:75462 |  |
+| variant | 135 | bluid red-rusted; | blude red rusted; | gutenberg:75462 |  |
+| check-scan | 140 | heft:[106] | heft; | gutenberg:75462 |  |
+| check-scan | 141 | o’ | of | gutenberg:75462 |  |
+| check-scan | 142 | would | wad | gutenberg:75462 |  |
+| check-scan | 150 | linket | linkit | gutenberg:75462 |  |
+| variant | 161 | Lowping an’ | Louping and | gutenberg:75462 |  |
+| variant | 161 | cummock, | crummock, | gutenberg:75462 |  |
+| check-scan | 163 | kenn’d | kent | gutenberg:75462 |  |
+| check-scan | 164 | a | ae | gutenberg:75462 |  |
+| variant | 166 | kenn’d | kent | gutenberg:75462 |  |
+| variant | 175 | kenn’d the | kent thy | gutenberg:75462 |  |
+| variant | 182 | strung,) | strang); | gutenberg:75462 |  |
+| variant | 200 | screech | skriech | gutenberg:75462 |  |
+| variant | 206 | key-stane[107] of | key-stane o’ | gutenberg:75462 |  |
+| check-scan | 222 | run | rin | gutenberg:75462 |  |
+
+## robert-burns/to-a-mouse (level 1, tier core-pending)
+
+Copy-text: THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855  
+Drafts: variant 7
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 22 | foggage | faggage | gutenberg:2621 |  |
+| variant | 24 | and | an’ | gutenberg:2621 |  |
+| variant | 29 | past | passed | gutenberg:2621 |  |
+| variant | 30 | thro’ | through | gutenberg:2621 |  |
+| variant | 41 | nought | naught | gutenberg:2621 |  |
+| variant | 41 | and | an’ | gutenberg:2621 |  |
+| variant | 47 | tho’ | though | gutenberg:2621 |  |
+
 ## robert-frost/my-long-two-pointed-ladders-sticking-through-a (level 1, tier core-pending)
 
 Copy-text: Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)  
@@ -377,6 +519,18 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 12 | oh! | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Hundred_Best_Poems_%28lyrical%29_in_the_English_language_-_second_series.djvu/67) |
+
+## samuel-taylor-coleridge/love (level 1, tier core-pending)
+
+Copy-text: THE COMPLETE POETICAL WORKS OF SAMUEL TAYLOR COLERIDGE INCLUDING POEMS AND VERSIONS OF POEMS NOW PUBLISHED FOR THE FIRST TIME EDITED WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES BY ERNEST HARTLEY COLERIDGE M.A., HON. F.R.S.L. IN TWO VOLUMES VOL. I: POEMS [Illustration] OXFORD AT THE CLARENDON PRESS 1912  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 13 | leant | leaned | se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads |  |
+| variant | None | — | low, the | se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads |  |
+| variant | 13 | leant | lean’d | gutenberg:19221 |  |
+| variant | 13 | leant | leaned | gutenberg:2620 |  |
 
 ## thomas-campbell/battle-of-the-baltic (level 1, tier core-pending)
 

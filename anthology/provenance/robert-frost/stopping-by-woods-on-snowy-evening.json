@@ -1,0 +1,51 @@
+{
+ "poem": "robert-frost/stopping-by-woods-on-snowy-evening",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:58611#start=Whose%20woods%20these%20are%20I%20think%20I%20know.&end=And%20miles%20to%20go%20before%20I%20sleep.&title=STOPPING%20BY%20WOODS%20ON%20SNOWY%20EVENING",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/8/6/1/58611/58611-0.txt",
+  "sha256": "23b0f7e44f4202cfed67ef41ce12b9b188ed09dab1745c4162fd152f996a214d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/stopping-by-woods-on-snowy-evening.1.pg.txt",
+  "source": "pg:58611",
+  "edition": "NEW HAMPSHIRE A POEM WITH NOTES AND GRACE NOTES BY ROBERT FROST WITH WOODCUTS BY J. J. LANKES PUBLISHED BY HENRY HOLT & COMPANY : NEW YORK : MCMXXIII Copyright, 1923",
+  "edition_year": 1923,
+  "edition_evidence": "PG #58611 transcribed title page (lines copied): NEW HAMPSHIRE / A POEM WITH NOTES / AND GRACE NOTES BY / ROBERT FROST / WITH WOODCUTS / BY J. J. LANKES / PUBLISHED BY / HENRY HOLT / & COMPANY : NEW / YORK : MCMXXIII / Copyright, 1923",
+  "family": "pg:58611",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')",
+  "title": "Stopping by Woods on Snowy Evening",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:78327#start=Whose%20woods%20these%20are%20I%20think%20I%20know.&end=And%20miles%20to%20go%20before%20I%20sleep.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+   "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+   "excerpt": "sources/excerpts/robert-frost/stopping-by-woods-on-snowy-evening.2.pg.txt",
+   "source": "pg:78327",
+   "edition": "",
+   "family": "pg:78327",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')",
+  "level 2: agrees with pg:78327"
+ ]
+}

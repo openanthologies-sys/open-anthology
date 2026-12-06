@@ -1,0 +1,78 @@
+{
+ "poem": "john-keats/ode-on-a-grecian-urn",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:23684#start=Thou%20still%20unravish%27d%20bride%20of%20quietness%2C&end=Ye%20know%20on%20earth%2C%20and%20all%20ye%20need%20to%20know.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2050&title=ODE%20ON%20A%20GRECIAN%20URN.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/3/6/8/23684/23684-8.txt",
+  "sha256": "788b5d4cee633ee6987259c9963dc6f7904858e8c2d20a7836f88fe52199e5e5",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-keats/ode-on-a-grecian-urn.1.pg.txt",
+  "source": "pg:23684",
+  "edition": "KEATS POEMS PUBLISHED IN 1820 Edited with Introduction and Notes by M. ROBERTSON Oxford At the Clarendon Press 1909",
+  "edition_year": 1909,
+  "edition_evidence": "PG #23684 transcribed title page (lines copied): KEATS / POEMS PUBLISHED IN 1820 / Edited with Introduction and Notes by / M. ROBERTSON / Oxford / At the Clarendon Press / 1909",
+  "family": "pg:23684",
+  "proofread": "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, Lisa Reigel, and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)')",
+  "title": "Ode on a Grecian Urn",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Thou%20still%20unravish%E2%80%99d%20bride%20of%20quietness%2C&end=Ye%20know%20on%20earth%2C%20and%20all%20ye%20need%20to%20know.%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-keats/ode-on-a-grecian-urn.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    50,
+    50
+   ],
+   "identical_lines": 38,
+   "accidental_lines": 11,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "37:this->its",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "this",
+     "witness": "its",
+     "copy_text": "Is emptied of this folk, this pious morn?",
+     "witness_text": "Is emptied of its folk, this pious morn?",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Thou%20still%20unravish%E2%80%99d%20bride%20of%20quietness%2C&end=Ye%20know%20on%20earth%2C%20and%20all%20ye%20need%20to%20know.%E2%80%99",
+   "difference": "37:this->its",
+   "category": "variant",
+   "copy": "this",
+   "witness_reading": "its",
+   "copy_text": "Is emptied of this folk, this pious morn?",
+   "witness_text": "Is emptied of its folk, this pious morn?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows KEATS POEMS PUBLISHED IN 1820 Edited with Introduction and Notes by M. ROBERTSON Oxford At the Clarendon Press 1909",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, Lisa Reigel, and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

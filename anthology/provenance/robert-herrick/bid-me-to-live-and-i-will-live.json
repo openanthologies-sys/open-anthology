@@ -135,21 +135,6 @@
  "adjudications": [
   {
    "witness": "gutenberg:66619#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
-   "difference": "None:->will",
-   "category": "variant",
-   "copy": "",
-   "witness_reading": "will",
-   "copy_text": "And having none, yet I will keep",
-   "witness_text": "And, having none, yet will I keep",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:66619#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
    "difference": "15:will->",
    "category": "supported",
    "copy": "will",
@@ -165,6 +150,39 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "15:will->",
+   "category": "supported",
+   "copy": "will",
+   "witness_reading": "",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "None:->will",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "will",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "And, having none, yet will I keep",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   },
   {
    "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
@@ -180,24 +198,6 @@
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
    "accepted": false
-  },
-  {
-   "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
-   "difference": "15:will->",
-   "category": "supported",
-   "copy": "will",
-   "witness_reading": "",
-   "copy_text": "And having none, yet I will keep",
-   "witness_text": "",
-   "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:19221",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": true,
-   "accepted_by": "rule",
-   "rule": "independent-witness-agrees",
-   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],

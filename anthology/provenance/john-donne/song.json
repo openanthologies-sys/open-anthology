@@ -69,19 +69,38 @@
      "witness": "go",
      "copy_text": "Things invisible to see,",
      "witness_text": "Things invisible go see,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Go%20and%20catch%20a%20falling%20star%2C&end=False%2C%20ere%20I%20come%2C%20to%20two%20or%20three.",
+   "difference": "11:to->go",
+   "category": "supported",
+   "copy": "to",
+   "witness_reading": "go",
+   "copy_text": "Things invisible to see,",
+   "witness_text": "Things invisible go see,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Standard Ebooks production (proofread against page scans)",
-  "level 2: agrees with pg:66619"
+  "level 2: agrees with pg:66619, pg:2620"
  ]
 }

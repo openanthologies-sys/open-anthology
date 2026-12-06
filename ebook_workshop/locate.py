@@ -83,18 +83,20 @@ def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = ""
 _CAPS_HEAD = re.compile(r"^[A-Z0-9][A-Z0-9 ,.'’:;!?\-—&()]{2,}$")
 
 
+_NUMBER = re.compile(r"^\s*_?([IVXLC]+|\d{1,3})\._?\s*$|^\s*_?[IVXLC]+_?\s*$")
+
+
 def _is_heading(line: str) -> bool:
     s = line.strip().strip("_")
-    if not s or len(s) > 70:
+    if not s or len(s) > 70 or _NUMBER.match(line):
         return False
-    if _CAPS_HEAD.match(s):
-        return True
-    return bool(re.match(r"^[IVXLC]+\.?$", s))
+    return bool(_CAPS_HEAD.match(s))
 
 
 def _span(L: list[str], s: int, max_lines: int = 2500) -> tuple[int, bool]:
     """End line of the poem starting at s: before the next heading that follows a gap of two or
-    more blank lines, or before a gap of four blank lines. (end, loose) — loose if it ran long."""
+    more blank lines, a gap of four blank lines, or notes. Stanza numbers ("II.", "3.") and
+    illustration lines are passed over. (end, loose): loose if it ran long."""
     blank, last = 0, s
     for k in range(s, min(len(L), s + max_lines)):
         line = L[k]
@@ -103,9 +105,11 @@ def _span(L: list[str], s: int, max_lines: int = 2500) -> tuple[int, bool]:
             if blank >= 4:
                 return last, False
             continue
+        if re.match(r"^\s*\[Illustration", line) or _NUMBER.match(line):
+            continue
         if k > s and blank >= 2 and _is_heading(line):
             return last, False
-        if k > s and re.match(r"^\s*(\[Illustration|FOOTNOTES?:|NOTES?\.?$|\*\s+\*\s+\*)", line):
+        if k > s and re.match(r"^\s*(FOOTNOTES?:|NOTES?\.?$|\*\s+\*\s+\*|\[Music)", line):
             return last, False
         blank = 0
         last = k
@@ -161,6 +165,17 @@ def find_in_book(fetcher: Fetcher, num: str, work_id: str, title: str, first_lin
     return found
 
 
+def _roman(s: str) -> int | None:
+    vals = {"M": 1000, "D": 500, "C": 100, "L": 50, "X": 10, "V": 5, "I": 1}
+    if not s or any(c not in vals for c in s):
+        return None
+    total = 0
+    for i, c in enumerate(s):
+        v = vals[c]
+        total += -v if i + 1 < len(s) and vals[s[i + 1]] > v else v
+    return total
+
+
 def title_page(fetcher: Fetcher, num: str, lines: int = 80) -> dict:
     """The book's title page as printed in the PG text: the lines up to the contents, the years on
     them, and the transcriber credit (for 'proofread')."""
@@ -173,9 +188,18 @@ def title_page(fetcher: Fetcher, num: str, lines: int = 80) -> dict:
             break
         if l.strip():
             block.append(" ".join(l.split()))
-    years = sorted({int(y) for y in re.findall(r"\b(1[5-9]\d\d)\b", " ".join(block))})
-    credit = next((" ".join(l.split()) for l in (head + "\n".join(L[:40])).splitlines()
-                   if re.search(r"(?i)produced by|distributed proofread", l)), "")
+    years = {int(y) for y in re.findall(r"\b(1[5-9]\d\d)\b", " ".join(block))}
+    for tok in re.findall(r"\bM[MDCLXVI.]{3,}", " ".join(block)):  # imprints in roman: M.DCCC.LVI.
+        y = _roman(tok.replace(".", ""))
+        if y and 1500 <= y <= 1999:
+            years.add(y)
+    years = sorted(years)
+    # the whole credit paragraph, which often wraps ("... and the Online / Distributed Proofreading Team")
+    paras = [" ".join(p.split()) for p in re.split(r"\r?\n\s*\r?\n", text[:20000])]
+    credit = next((p for p in paras if re.search(r"(?i)distributed proofread|pgdp", p)), "") or next(
+        (p for p in paras if re.search(r"(?i)\b(produced|prepared) by\b", p) and "Thousands of Volunteers" not in p), "")
+    m = re.search(r"\b(?:[Pp]roduced|[Pp]repared) by\b", credit)
+    credit = credit[m.start():][:300] if m else credit[:300]
     return {"lines": block, "years": years, "credit": credit}
 
 

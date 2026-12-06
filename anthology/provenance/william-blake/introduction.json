@@ -122,6 +122,24 @@
  "emendations": [],
  "adjudications": [
   {
+   "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "11:sung->sang",
+   "category": "supported",
+   "copy": "sung",
+   "witness_reading": "sang",
+   "copy_text": "So I sung the same again",
+   "witness_text": "So I sang the same again,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
    "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "difference": "6:chear.->cheer.",
    "category": "check-scan",
@@ -180,24 +198,6 @@
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
    "accepted": false
-  },
-  {
-   "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
-   "difference": "11:sung->sang",
-   "category": "supported",
-   "copy": "sung",
-   "witness_reading": "sang",
-   "copy_text": "So I sung the same again",
-   "witness_text": "So I sang the same again,",
-   "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:66619",
-   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": true,
-   "accepted_by": "rule",
-   "rule": "independent-witness-agrees",
-   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],

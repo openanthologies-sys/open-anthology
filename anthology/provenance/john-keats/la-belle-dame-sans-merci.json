@@ -259,36 +259,6 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
-   "difference": "41:is->",
-   "category": "check-scan",
-   "copy": "is",
-   "witness_reading": "",
-   "copy_text": "And is this is why I sojourn here,",
-   "witness_text": "",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
-   "difference": "41:is->",
-   "category": "check-scan",
-   "copy": "is",
-   "witness_reading": "",
-   "copy_text": "And is this is why I sojourn here,",
-   "witness_text": "",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
    "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
    "difference": "10:faery’s->fairy’s",
    "category": "supported",
@@ -323,6 +293,36 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "difference": "41:is->",
+   "category": "check-scan",
+   "copy": "is",
+   "witness_reading": "",
+   "copy_text": "And is this is why I sojourn here,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
+   "difference": "41:is->",
+   "category": "check-scan",
+   "copy": "is",
+   "witness_reading": "",
+   "copy_text": "And is this is why I sojourn here,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   },
   {
    "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",

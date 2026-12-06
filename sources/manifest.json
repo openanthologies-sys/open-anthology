@@ -9323,6 +9323,102 @@
   "bytes": 5422721,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/0/109/": {
+  "file": "4f90f514d319ebb1260acfa5.bin",
+  "sha256": "8341a2d99aa22ffee4f8faff3190fc012b5cc653befcb93dd1d41d88be1f0f85",
+  "bytes": 485,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/109/109-0.txt": {
+  "file": "c1c84232cfa433a0350551ca.txt",
+  "sha256": "303519d6b733a5902003cf83408f3ad6af97c0bd36f1081c439f512a9e9cbfce",
+  "bytes": 39583,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/2/1/10219/": {
+  "file": "bf0629c7c8724e1827114d1e.bin",
+  "sha256": "5b5afc0b9e5825da1e4befffd60b56ea9ddf928657ccfc82cdb3e3b19f24d031",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/2/1/10219/10219-0.txt": {
+  "file": "4ef2a187b8aab43ab4a2c51b.txt",
+  "sha256": "6bec9d09abf52cb9d588147c753ae65d27bee8905ba4c47d773aef755ea90d81",
+  "bytes": 708299,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/3/1034/": {
+  "file": "b740753565476b1a36ab1f6b.bin",
+  "sha256": "17009c4b3c6f4d79f993ad31e599c1c01dd29eb75ef5f50e34645824bfc60634",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt": {
+  "file": "499788ae0fd112ba0047e0ce.txt",
+  "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+  "bytes": 47207,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/6/1065/": {
+  "file": "b8330965f4a55ddbd6f5c48e.bin",
+  "sha256": "5723ecd98410caa624889ef2c12960d61e2ce43653e341917b644f8655e0e65a",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/6/1065/1065-0.txt": {
+  "file": "7ebaac1c9175075b8f306cc9.txt",
+  "sha256": "028187c839479d16a3320499b47598e1fde71f20e33367d7fb4a9e4b2ab63f76",
+  "bytes": 7445,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/2/5/11254/": {
+  "file": "4d2b508f4861481b6386a689.bin",
+  "sha256": "f1ad0c9ab3223302f7773b8dc1c22276d790bb5d062072d6b0ba279a05416622",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/2/5/11254/11254-0.txt": {
+  "file": "38f76c2b7159b1c0deb93d73.txt",
+  "sha256": "778d6499c33ee9ffbff90d982809065b151e2dc03f94037afc4c8aae43260ffb",
+  "bytes": 358961,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/4/8/11488/": {
+  "file": "8189f15693bceed4cd37c164.bin",
+  "sha256": "e880459378a8006e3826c3fc423dcc11cb09096d3354dcf549d62693cfaa3092",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/4/8/11488/11488-0.txt": {
+  "file": "dd8422cb340cb627f2d56040.txt",
+  "sha256": "da08ada184e72e782d4807a92e409f1aae4f2d461c1bca1f1564eb253828d8ec",
+  "bytes": 589321,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/5/7/11578/": {
+  "file": "5b8b4f4eaa2e8a01880c7ee0.bin",
+  "sha256": "6d8e13324c8e7877b6154163d6220f4cd5d8536111efe01be4607bd618bbdc2e",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/5/7/11578/11578-0.txt": {
+  "file": "5ea54676e1d7d7bff755ee52.txt",
+  "sha256": "16fb9d1323a6ef93a83e490d1db25867cab47a82d60b01a8c77f3fb909b37220",
+  "bytes": 603012,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/6/2/11623/": {
+  "file": "341f37007eb69076dedd37cd.bin",
+  "sha256": "1862d6e98908d904061bd999d1d6292729fc858318ac4409982f044d2dca945e",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/6/2/11623/11623-0.txt": {
+  "file": "97c5ed11c6a7e723897fc7eb.txt",
+  "sha256": "d43d45a96e1f1ca2f96d71fb4a978957f312b5ffbe7096b211184091690dbe15",
+  "bytes": 754350,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/1/1/9/8/11986/": {
   "file": "a8f7e2c9b2382694888d9570.bin",
   "sha256": "02eff84b77e3c3de235b0d4b1be4fefb95a21d25ad92ed98f5ff8746e6b30272",
@@ -9335,6 +9431,102 @@
   "bytes": 211659,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/13/": {
+  "file": "cd80b829aaaf2aa0e3e8a94b.bin",
+  "sha256": "1c5e51b3f5c397833b3531dc16f3b6338833d8edee106a28f753be6020770adf",
+  "bytes": 477,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/13/13-0.txt": {
+  "file": "48710d0c6b69771465564590.txt",
+  "sha256": "3786ae50645f00dcc59ac3e585c683009649fdd5f0f7e3fd03cc7075989c699d",
+  "bytes": 34290,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/19/": {
+  "file": "eaada4c1613eef14bab343b4.bin",
+  "sha256": "b650bbe950484e3245ead0dac820ab6bb61c525ba174a94e40ed4b279c6a1129",
+  "bytes": 477,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/19/19-0.txt": {
+  "file": "762f887bf33a46d7a0212cb3.txt",
+  "sha256": "538839efc9189d82073ce74392f3eb4eb6eaaf2a9b10065903dc7f577bb19022",
+  "bytes": 189638,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/1/4/12145/": {
+  "file": "b08638578359aee03774a77d.bin",
+  "sha256": "190350e79eb7f987989efffae3e07813fd00816e61a31ecebb82d01cb56bf328",
+  "bytes": 1077,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/1/4/12145/12145-0.txt": {
+  "file": "6af8db3b9d2337f667a89a33.txt",
+  "sha256": "e5506b13eaa2c5a7f98c7480bfd45b36ed0339fd3a9e521e1976fe335eefd99f",
+  "bytes": 799041,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/1/6/12166/": {
+  "file": "9a8987d3a063462f69db8aea.bin",
+  "sha256": "5cfa71b177848ddb13e097b00a24c62c124e91db4741a9e4f05eb0f4e952b26c",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/1/6/12166/12166-0.txt": {
+  "file": "6bc8780c5e6252a27ef3affc.txt",
+  "sha256": "559f92b8f9670b9e74c175c3bfa7f4a0bf3229a495bf0f2f2b923e72318a820c",
+  "bytes": 661339,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/3/8/12383/": {
+  "file": "302512137ca998b3317d14be.bin",
+  "sha256": "a1f85a4458cdd573f348160f91f0a6739b3de47b6f1e54ce60672a3d59456a95",
+  "bytes": 1077,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/3/8/12383/12383-0.txt": {
+  "file": "dae17e9d0715bc1cfebb00bd.txt",
+  "sha256": "8f27681be6edac48ea809a89b98a6a4c9b83ffd1a8955108ec3a714cab4958ed",
+  "bytes": 813043,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/6/2/12628/": {
+  "file": "0f0001ac6aad0232c82f10bb.bin",
+  "sha256": "9e1f28da8c1f4a26f864115fb0a379a174c729f82fca9a05eb9f3ed87fcad5f4",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/6/2/12628/12628-0.txt": {
+  "file": "291b65bc3f578a1ff848970d.txt",
+  "sha256": "0a0cf0321e00222dbabc74063c54084ea0a6bdbd0ffb4027e2266bec50f297d2",
+  "bytes": 671742,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/7/1279/": {
+  "file": "b4d6b284d420d26a9193b537.bin",
+  "sha256": "618829c2516e7e1cd673f8d7d0fc43a331e5719ee70440f9d8ec8165963a40a3",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/7/1279/1279-0.txt": {
+  "file": "230b39917ea0a1d3eb5e9d4a.txt",
+  "sha256": "045609cc84f97ceebe85aa5437501bbea8e441d268231c2ab2d5d08aafd00e5b",
+  "bytes": 874747,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/8/8/12882/": {
+  "file": "0e706dad26a588a09706b412.bin",
+  "sha256": "addb996ef150607b9b8c4d514d948f1a7c558baecd662a033e089961ff71e3e7",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/8/8/12882/12882-0.txt": {
+  "file": "950026dce4b9fb021d78a310.txt",
+  "sha256": "aab0d6f4c8773fa29fabbaadc579e887ed14c135cc15a40613d21429c74f355e",
+  "bytes": 455255,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/1/3/0/1304/": {
   "file": "fe3dda8b11cc14a707af9649.bin",
   "sha256": "196051bf25127f6796b83e6625f37fe6a2cd8212359520170987cdb15d8a2e9e",
@@ -9345,6 +9537,18 @@
   "file": "5a2bb58d4efbaec204cc92b8.txt",
   "sha256": "2fbd1d4ced5f73c87255bf57feab1bb40cbbb0f8e88422b43d915017e3e4bb7e",
   "bytes": 1170850,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/1321/": {
+  "file": "505abfee4fdc212a473baebf.bin",
+  "sha256": "8332a1fa8e664f0ff42a3996f16fb5b3e99501ef85a68e3fd782489c6974974e",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/1321/1321-0.txt": {
+  "file": "8a3e31b80fff2e8a28c68b4c.txt",
+  "sha256": "da0cbaf4234f52119013be5c0120fa8c54df65e02d834e1c362662c915486f4d",
+  "bytes": 32567,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/1/3/2/1322/": {
@@ -9371,6 +9575,78 @@
   "bytes": 1480371,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/3/3/6/13364/": {
+  "file": "73560e2465a6ebc027a559fc.bin",
+  "sha256": "efde4b2d0cf1e8dff24f2e113c10ec9359d7b02a28441e6f3c496b5642aef6f5",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/3/6/13364/13364-0.txt": {
+  "file": "0b2335cdf314003a2f289c85.txt",
+  "sha256": "daee99387dec6522ac474c23a6e7896dbb719bfa56849799a5aaa16aeb5454de",
+  "bytes": 376118,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/6/1365/": {
+  "file": "1afc3a12f1fdd798c1515ef8.bin",
+  "sha256": "2511115d4098f432a197bc4c85c7640ac25e671c23871304f4f9686f918b4d63",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/6/1365/1365-0.txt": {
+  "file": "f2c1fd00f9593c337ab25d82.txt",
+  "sha256": "3a287516cfd9c35cbfaf02ab8b5305a37bbbf29980f9048c672ac531caeba67d",
+  "bytes": 1948233,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/4/0/9/14094/": {
+  "file": "110cab74efcfb20c1efdd733.bin",
+  "sha256": "16b75997fee9c65b61ead7bb006e65806e9296f9df0491cea111f5ea64b928fb",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/4/0/9/14094/14094-0.txt": {
+  "file": "131bd91c5126d9fca6d7ad1c.txt",
+  "sha256": "a8c1a2ee874fda162856b5cf3e9eceec8c1c9819bf491bb701dc0ef6a035d20c",
+  "bytes": 134903,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/4/9/4/14947/": {
+  "file": "9427a8050f59b27a2cd97dfb.bin",
+  "sha256": "0c80ab1cf2775e5137babd050a0ea35dd12307cdb392ec9717087534e05607b6",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/4/9/4/14947/14947-8.txt": {
+  "file": "d8021d3972284d7d0a6af233.txt",
+  "sha256": "de54c93501605a5f281fcf81032fcf8e806ff871115c37b17f8464d391fdb012",
+  "bytes": 981004,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/151/": {
+  "file": "6ad52245debf32504f9714a9.bin",
+  "sha256": "251cc18dd520e1dfdb047679944caab1a08247f24a32a8c172680c67ee3dc89d",
+  "bytes": 709,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/151/151.txt": {
+  "file": "3e68af3227a7f70c40adaf77.txt",
+  "sha256": "bd49c8f0363e058d795de635c22870be208a76fca5ba99edffc40e258e0a9554",
+  "bytes": 44188,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/3/9/15390/": {
+  "file": "fb86838484a7390a307c20b8.bin",
+  "sha256": "29c63987934401cc443cf4eaed9f1becf5533592c2a207c30687e277fe3b911c",
+  "bytes": 623,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/3/9/15390/15390-8.txt": {
+  "file": "975e6b0ed1539c9309b33d96.txt",
+  "sha256": "edd06fbb875530380ac5965c7ff6a815b91b403f415d0ca3c77d3be66612924d",
+  "bytes": 168963,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/1/5/5/5/15553/": {
   "file": "752973806cd7532d54a35fea.bin",
   "sha256": "9200a526a88fc0edee8da2e6d36f2e9ffa7242d57b0f93e5612dc1ac579ee8d5",
@@ -9383,6 +9659,102 @@
   "bytes": 251191,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/5/6/1567/": {
+  "file": "39cc45a923f71f628cb91ffb.bin",
+  "sha256": "1dc7d04d185aee55abad63b966cd9cd1e698f5626abcd5470c159012d3e206d8",
+  "bytes": 723,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/6/1567/1567-0.txt": {
+  "file": "4858bff7be1e28f515924233.txt",
+  "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
+  "bytes": 64032,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/5/5/16550/": {
+  "file": "2dc383c75da83fb520a1ef66.bin",
+  "sha256": "7a9a7e961943ef4fd93c1a150dade898e1789ebe51f9c70818296543de480cad",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/5/5/16550/16550-0.txt": {
+  "file": "4b5726920732909543609d99.txt",
+  "sha256": "6edb0b311601c3cf01852f866370f32996d99e82471ac31d09c84921e317287e",
+  "bytes": 2870807,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/9/5/16950/": {
+  "file": "220530aab7bb3ae61a58cc8b.bin",
+  "sha256": "3fb274d08a39fba36e894b97fa03a4a42f2d3821fd3d338c4baef5a2dae4b184",
+  "bytes": 623,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/9/5/16950/16950-8.txt": {
+  "file": "277e072bf1026b8d3a470dd2.txt",
+  "sha256": "dfd700022102b24c894c79440daa0a291081558b1efb07372d4f9ca937671d83",
+  "bytes": 304309,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/7/1/9/17192/": {
+  "file": "91f4c5ffaf09e7ea70b599bf.bin",
+  "sha256": "6e0a5b221f30c7e37cc7c3691b96c1cb6131477f9e02c5d71a63052a75015a94",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/7/1/9/17192/17192-8.txt": {
+  "file": "7237ed80864a9247dfdf8251.txt",
+  "sha256": "68c420256d1fb6fb1082d74baae5075739949be9a896e03a41c0658508a2205f",
+  "bytes": 66420,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/7/4/1745/": {
+  "file": "1380e1499df25bb2e79bf6e7.bin",
+  "sha256": "965c190e66bea5d304d24c561ae608ccbb736f76a4d12c14ade21958d4a0ef1b",
+  "bytes": 719,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/7/4/1745/1745.txt": {
+  "file": "18020168ecd364b57a9f5af8.txt",
+  "sha256": "8c3a464a037288e6099a4104e00e2eb291e0e59ae6b5a1c5a33a5238db23c2f4",
+  "bytes": 952309,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/8/3/3/18338/": {
+  "file": "328beda42654e98296924c2e.bin",
+  "sha256": "646f0779eaa729d059e4fde2961b5ab212bbcef1da6d27e0af6561e56ed2fb50",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/8/3/3/18338/18338-8.txt": {
+  "file": "50ca4b1a5539909e06d819d7.txt",
+  "sha256": "89771d42cd18853c2cba92af47aac394152881d0c5ec500776e5c362122f7327",
+  "bytes": 566756,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/8/5/0/18500/": {
+  "file": "f9453a374c16d7681be3064a.bin",
+  "sha256": "6b30870e4ced05ca5f0b80a1c9cbeffaea073691fd9d9e7edf1646f0d24f25c3",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/8/5/0/18500/18500-8.txt": {
+  "file": "3bc74a56d9dc344d3e3b5578.txt",
+  "sha256": "2ec5f809339606ab55338b94b968e958df529ac8b35260a2c9598e9373856118",
+  "bytes": 2190854,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/9/1/8/19188/": {
+  "file": "6861782d3a46ee1dafac79ce.bin",
+  "sha256": "dc1c1f7c8f76c9b897e94649176eaa026cef2ea244496f5b44c516e5a25088f3",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/9/1/8/19188/19188-8.txt": {
+  "file": "b30d183b5063726e6db2b88a.txt",
+  "sha256": "7caa5348245894839beba8003774ff32ffee57796781da30ddefd07f2edf3510",
+  "bytes": 459697,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/1/9/2/2/19221/": {
   "file": "c9110144e2dfdd964178824a.bin",
   "sha256": "700526b8b5622af3a0ea7610b01ff3826319ee4c407a0ae6ba0272ae07997702",
@@ -9393,6 +9765,90 @@
   "file": "b1d11c6a8a808ce15c253557.txt",
   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
   "bytes": 520670,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/9/3/1934/": {
+  "file": "2f4cfef88ca46e0ff98e8979.bin",
+  "sha256": "fb286c9a8be73f16f3dabd1004d847253600b145663aec8c5d9acbe51818f4fc",
+  "bytes": 723,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/9/3/1934/1934-0.txt": {
+  "file": "0a7c1f1266246764b197e1db.txt",
+  "sha256": "d448789b9325f717a4bfa28170c84cfdb1e31b17c8b7100e372d55ff43818cc2",
+  "bytes": 52627,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/0/3/2039/": {
+  "file": "4708808d9f85da80275ee4fe.bin",
+  "sha256": "71b6cd76174ed2a54375b60c8fcb64bdf080ef9677075e7182069e01b976cf95",
+  "bytes": 722,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/0/3/2039/2039-8.txt": {
+  "file": "2346a53250b0349a383b9cb8.txt",
+  "sha256": "ec2312be46e5b34c29c4f4c18937648f9ad38ba9db8df385499e1c404a8ae071",
+  "bytes": 114223,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/2/6/21262/": {
+  "file": "0367dcaf48a08be70ff02abd.bin",
+  "sha256": "eb36eff0e001dab1cb8ca9ad6e8787b9a5546229f31793a3a6994920f6ad9728",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/2/6/21262/21262-0.txt": {
+  "file": "209f533b46e1c912bef99ab9.txt",
+  "sha256": "773a3b62ef709eeb4992d3cf90b5efd05aa6d021ce4b1e670b057d8c8b718683",
+  "bytes": 488859,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2147/": {
+  "file": "84679475452229cc357427bc.bin",
+  "sha256": "beef0a6b798b242abb4d4873f24738130e1ccf782203f470b7d9391556247533",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2147/2147-0.txt": {
+  "file": "e868fb48e479a11a5fa3bad1.txt",
+  "sha256": "e204fafd90b7904e3eb44e015438c48a93bfcc8622f0260768d2c7284ffc8212",
+  "bytes": 577056,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2148/": {
+  "file": "b5594d4fe6f103853a229038.bin",
+  "sha256": "04babcf208422a998438f70fbb8df95cc62a044ec298239e5164879788690156",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2148/2148-0.txt": {
+  "file": "88007a676afa86ae7688754a.txt",
+  "sha256": "6f1e1f331548a28c2d040a2377f70960ea79cad9cce7c9ba652b7d0eb0ed4bed",
+  "bytes": 608403,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2149/": {
+  "file": "0bb250cc33572da62ed25675.bin",
+  "sha256": "bc2549343fb1b75729b16c23ce75bfa150799b458cd28600e3efec9b580f981b",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/4/2149/2149-0.txt": {
+  "file": "48711fe829237e5f4102f75d.txt",
+  "sha256": "c0c0d69289baacfb120fadeeaf7fe5eb3a25c664cf99955cb723838ec72f628d",
+  "bytes": 626240,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/5/2150/": {
+  "file": "2ae54a3f4d8be53b94cd7d3f.bin",
+  "sha256": "db4e11cfa6f9f73260d82c51e7a2fc48d7b538f40e29d8a62b430c7b26e3a9ab",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/1/5/2150/2150-0.txt": {
+  "file": "cb2f3977d59a0a7d9244996d.txt",
+  "sha256": "f4b344729ba106985e7bdbbabca5ce6ad23421f5c1737c9e13ed0cbc10839c17",
+  "bytes": 562038,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/2/2/4/0/22403/": {
@@ -9411,6 +9867,66 @@
   "file": "4077a1bb6a11438dad1388de.bin",
   "sha256": "893487b93fcdbd4475e08e5f2ce5fa01bab1abd19a8eb3caaccc99f217e88bff",
   "bytes": 841,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/3/2334/": {
+  "file": "f77428ca61fbcbd8506f5903.bin",
+  "sha256": "7342abb17137363c7f40a1d67c2eacf774ed05c375028e8a4f2fb068c30c2ec0",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/3/2334/2334-0.txt": {
+  "file": "0a57041c0f0a87d0c5715232.txt",
+  "sha256": "6571e98b9cf853e6e7a701eb60d454eebee80f1213d3290046dba12e56bab0ae",
+  "bytes": 1774523,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/6/8/23684/": {
+  "file": "b630c5eff51eccbc3e2854b1.bin",
+  "sha256": "a0e645d2a898c98c134345122d323ba0afcc9eac8c8ccc3867ca0222cacc79f6",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/6/8/23684/23684-8.txt": {
+  "file": "0d185ae6627ad64980cfd0dd.txt",
+  "sha256": "788b5d4cee633ee6987259c9963dc6f7904858e8c2d20a7836f88fe52199e5e5",
+  "bytes": 277592,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/8/2383/": {
+  "file": "d37c4967993128916c9447f0.bin",
+  "sha256": "56970ac713c23b9e73031a3e84a410feca0b23847c534a1848b8c6d820ca6acb",
+  "bytes": 723,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/3/8/2383/2383-0.txt": {
+  "file": "5896f3373a98687d426c46af.txt",
+  "sha256": "5b1aa296e77d2c3dba23414d142136c6c9a762648a6470933f9190c4f1115d40",
+  "bytes": 1729089,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/5/257/": {
+  "file": "7323b268f935bcf5fe9eac08.bin",
+  "sha256": "cc75d72ce7836f9ab19dbb44d0a4434d7cbaa3e74e579a6a7b5ce5efc0fd927c",
+  "bytes": 709,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/5/257/257.txt": {
+  "file": "bbdf7108aabd01421f3110cb.txt",
+  "sha256": "0cae7bb9b984633d82b0ba85d594376261b032331c1a2bb37e14f5becc4f8b99",
+  "bytes": 521273,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/5/5/2/25525/": {
+  "file": "8be9433f9920b4c5ec09b66c.bin",
+  "sha256": "72f0cee8de97ecce9862b6db6742bf8edc9e20b20b0e3c09e1140a94a6872bbb",
+  "bytes": 622,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/5/5/2/25525/25525-0.txt": {
+  "file": "51c894d454915c2ca7e8e17d.txt",
+  "sha256": "4419bc7d454ef18d382fa0e29247e9a1c21baa9b0fd79362a4960944a2d04878",
+  "bytes": 2851900,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/2/6/1/2619/": {
@@ -9461,6 +9977,102 @@
   "bytes": 415473,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/2/6/260/": {
+  "file": "76948ac5ab903cee14ef2e39.bin",
+  "sha256": "ed50a96553c4812fbad99e519fef6101933de5de48f0154bcd886fb7bdac2129",
+  "bytes": 937,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/260/260-0.txt": {
+  "file": "8be304e34afdf11a254bd528.txt",
+  "sha256": "e530d2d57838762866e468fa5ae3b6e2767ecb15a248895266ce201f2048da6d",
+  "bytes": 715552,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/7/4/9/27494/": {
+  "file": "955c3c06c0b8aa6dca7f538d.bin",
+  "sha256": "517291f7aa4768c5e94879fcd8e9a5fa1108bdec1579f548778856827c54fd17",
+  "bytes": 975,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/7/4/9/27494/27494-8.txt": {
+  "file": "f7204f59c033e4ed74f82e2b.txt",
+  "sha256": "c5c97cfa40d64218d04e91b912737895d8887efceff2940fd4f540534d0335c7",
+  "bytes": 198884,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/7/7/3/27739/": {
+  "file": "330acb35d27fbc0f7be85ac0.bin",
+  "sha256": "c1b93fb296f0289d59e53b5ec6be9e97281734e70e48f296a5c406b96244c239",
+  "bytes": 975,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/7/7/3/27739/27739-8.txt": {
+  "file": "36408bc921539a79a4936128.txt",
+  "sha256": "7815bfcf3c6652adcce066415fc2a1b2ca53adce2ab3d840d8632d4a401f236f",
+  "bytes": 665717,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/8/1/2819/": {
+  "file": "8abece4a481e141891d08a36.bin",
+  "sha256": "f17c4eca4c8e164ba7da1d12bc48cc80320457ff8d97cf96f25b14753a813dea",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/8/1/2819/2819-0.txt": {
+  "file": "41c29db6198d99d0ac564c88.txt",
+  "sha256": "d450b06a6dcd870c066a9a3162bc4c709019f51b3453009cc739fd048a6fee0a",
+  "bytes": 98315,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/8/2/8/28287/": {
+  "file": "af4ff4d010ef91f78a491620.bin",
+  "sha256": "9891e3356e1bf68cc6cec7a38eb1d295deb3c7bf153294914a8fef648d8ce4cf",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/8/2/8/28287/28287-8.txt": {
+  "file": "c81f03dbb9b6ed3a8b5914f7.txt",
+  "sha256": "486cc068e60ae307740ff5c27d89027b1b89335b457bd121f0ba981326f50715",
+  "bytes": 361733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29090/": {
+  "file": "3e3fd91752f61f0c5b9f3c15.bin",
+  "sha256": "9baba1a04500b63923bc56dd69a562f5dcb9a82806fa2c0c939fe3610bbdbe00",
+  "bytes": 856,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29090/29090-0.txt": {
+  "file": "1f0f13fda6305eed61af98e8.txt",
+  "sha256": "655c59241fd03ebbdc40cc5cf19d8746cb03decb7346b5e49d2b846599395ad1",
+  "bytes": 2796761,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29091/": {
+  "file": "78ebe1d955ccfdbe9c801fb4.bin",
+  "sha256": "84d4513e1d17274de498fd021d876378efacd908fe87c07c9dd2a5a577004a6f",
+  "bytes": 856,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29091/29091-0.txt": {
+  "file": "53ea03c78f3ee34ea1d57b48.txt",
+  "sha256": "a144179467a446d90e569ecea5c1e64f167978cfa662c5de969ba6eaa9623ed1",
+  "bytes": 1208449,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29092/": {
+  "file": "f74473ebf61aec25385be7fb.bin",
+  "sha256": "29124982f7d64f2783f363fa6033b012c6748deb6c4fc54d723dd799f6fef6db",
+  "bytes": 856,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/0/9/29092/29092-0.txt": {
+  "file": "2550395c8682b49ed1c906b5.txt",
+  "sha256": "9d6c05cea091fd0610c1a47495aa9454a48a37866797ff3136e3db44527ee317",
+  "bytes": 1650873,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/2/9/3/4/29345/": {
   "file": "7f1fbb91faa11a42ee9597af.bin",
   "sha256": "02c5e9286e6cf179860e884c6686cb12c9734bb0c3a6d74c15b424100db4ee2d",
@@ -9471,6 +10083,30 @@
   "file": "0354fbcacf0e1d659fbd11b8.txt",
   "sha256": "33074c7a9c0d4e8d90b36542c31224e3d8489899be44fcf4c066ace0b98de20c",
   "bytes": 92295,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/8/8/29888/": {
+  "file": "34402bc8f85c9ad4950ddbf6.bin",
+  "sha256": "3939b9cd2f07c23015a9a58318822faad31b2225c67d6dcdd4beaf606c8b7a8a",
+  "bytes": 1084,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/8/8/29888/29888-0.txt": {
+  "file": "be76b0c77f228593f83c1b58.txt",
+  "sha256": "fac965e2f93041f3ef019ced4d04e2607c6ee21408cdbd6cc8ce7ae68fe57ce5",
+  "bytes": 57247,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/1/3011/": {
+  "file": "1d7380136e7b49e73d76713f.bin",
+  "sha256": "b4e4d664938e4357e717b5e06a2227b007579e598f081ec693799433302d9671",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/1/3011/3011-0.txt": {
+  "file": "a012eab917b982f2239d207b.txt",
+  "sha256": "1700d13f0b19c5208901042086c034f64af119acf6d554a5ab046077eec73030",
+  "bytes": 479396,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/3/0/2/3/30235/": {
@@ -9485,6 +10121,66 @@
   "bytes": 504769,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/3/0/3/5/30357/": {
+  "file": "f390199b33375123cc2f9e7f.bin",
+  "sha256": "2438fa3595de5ec9702c9878ea1532b54a9dc67007683ccfba0b585704b2c6d6",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/3/5/30357/30357-0.txt": {
+  "file": "1aa15eeeee1b8cba125239e4.txt",
+  "sha256": "bede041de506fbd3917e56c75f1d1c0ec0429e33198fa52dfa0693a8f484a472",
+  "bytes": 240098,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/7/9/30795/": {
+  "file": "5e8f6cd3f34a9b9a3c6c19ca.bin",
+  "sha256": "860c7768b1ae738c38b25c87ccdf2d6ac26599c890eae3f40a9d9fb4462cb92a",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/7/9/30795/30795-0.txt": {
+  "file": "8ae3b7b5db4eda22ee40d7f3.txt",
+  "sha256": "75c5f704269e2403891fc59d6a8c7f8add5741b0ee839c432926c44ea6b529cf",
+  "bytes": 302180,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/1/0/1/31015/": {
+  "file": "5564d60edd421f109661b246.bin",
+  "sha256": "9be312506913d1db148b522fdfddba75b260ca8a6554681f5c8fa05f03a85eb5",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/1/0/1/31015/31015-8.txt": {
+  "file": "6a4469e452f2fe2aea43e257.txt",
+  "sha256": "cee5b9ebe8d3f2f56c614ad9de22742f0443514ce877387c36774946e77f3f06",
+  "bytes": 251742,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/1/7/0/31706/": {
+  "file": "350d9a9b86c78a0966589448.bin",
+  "sha256": "33d5e76d11a2502251ff3e7a55458eb56a4571fc39cdd768bf785ddb175b0def",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/1/7/0/31706/31706-8.txt": {
+  "file": "acab3825de122649df65a518.txt",
+  "sha256": "a48a9f1e454644dd57c1b54791dcc8f5f9cb1e7b14d15db86b0853eba4336cac",
+  "bytes": 283292,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/1/9/32190/": {
+  "file": "d132eeaeebeb4ee09e98f09f.bin",
+  "sha256": "81fda90c2db29c6e7e299ff093700d5d92365385250293a4969276315c85fd7c",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/1/9/32190/32190-8.txt": {
+  "file": "520a6bdcffda8b176f85adda.txt",
+  "sha256": "8570c8c5b613119cea128f88539aed65ee1cd78a91d9fc8da3919ff500857492",
+  "bytes": 1204345,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/3/2/3/7/32373/": {
   "file": "3c3bf5695122b948c063f798.bin",
   "sha256": "c37164ef8b14569c544dc9299d94cf9a1cb60cf823d0c554213da9df179fd1d4",
@@ -9495,6 +10191,198 @@
   "file": "08bfd6397b0d1f8744df9bf1.txt",
   "sha256": "754550f693390d28722420f84c98878dd4e7003fd66fea69053887ebde3a0bae",
   "bytes": 592776,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/323/": {
+  "file": "bebdb9d6d1fc352eb9ad17f5.bin",
+  "sha256": "0b07ecbb09309c286760891d2004ea00203baf3a31c3407fb18d06882ddc0a90",
+  "bytes": 937,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/323/323-0.txt": {
+  "file": "76ecd20c0d3df0d13fefd398.txt",
+  "sha256": "78398ace7ebed5383157c679c8871111eb01310ea1abb330e221cb384b9b414e",
+  "bytes": 348891,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/9/3295/": {
+  "file": "561dd5230fab46aff3ca5428.bin",
+  "sha256": "a0bb2574ed7e10833655b0beb00ef18c5186cb788a913a7b9cd649bf38d1fb25",
+  "bytes": 834,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/9/3295/3295-0.txt": {
+  "file": "7ad61944e532571b261e842c.txt",
+  "sha256": "86af5f2398137d0edbb9f8fba1c33954383cb477d188154f05081c7b4f8d41d5",
+  "bytes": 393074,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/3/3/6/33363/": {
+  "file": "3f7e22c98becfefebca49932.bin",
+  "sha256": "c280fdf14e9429ec3628dfe95f5653af338a3e6fb1db66eb296d1b06eb71d0d9",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/3/3/6/33363/33363-8.txt": {
+  "file": "b8503aaf78b2607829318c25.txt",
+  "sha256": "ff06e59450f4887ac2dfc4565adce9a743b88397fe2887013d4638648b8a3b2b",
+  "bytes": 254956,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/4/7/3473/": {
+  "file": "e27217b4bd52c2d38bba6c64.bin",
+  "sha256": "ab2d2970eafaac88ee9879e2542799609ae2c2e7451b61afc9aac7812f0fcc19",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/4/7/3473/3473-8.txt": {
+  "file": "7a584bc1216cb0ae50c66ec8.txt",
+  "sha256": "04678560fc790e406c0d60627be18d7791881afc4d6fabb383144411f8f1aefc",
+  "bytes": 359785,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/353/": {
+  "file": "d6e813d8787a78e8f40f84a9.bin",
+  "sha256": "435898f9cc46017e6e1f03c1437cfe2e6531dac1b80f36649d3f611f400bc4b3",
+  "bytes": 709,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/353/353.txt": {
+  "file": "3e3118482a0e8346098985ad.txt",
+  "sha256": "df3e7d81a915d3126c688e03f56aeac74470ec3dff00012a75787d97fbe5f9bb",
+  "bytes": 187892,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/4/9/35497/": {
+  "file": "e5b1620d2e25f0ed54dd82e9.bin",
+  "sha256": "fb3412f2d186769c5bbc0a2eed298a9f0b0af29bdb13d13d5b094f9cf05a54b3",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/4/9/35497/35497-8.txt": {
+  "file": "bac88ec76b635a2956d0a586.txt",
+  "sha256": "07f919814c6a4cd599489c2aa2688545192638bc5df75feee23184b5f80e3a7e",
+  "bytes": 67444,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/6/6/35667/": {
+  "file": "2388b98b1c0a1178cbd709d8.bin",
+  "sha256": "8c4e9fc61ab6a94bd3e8d6e20161d514ccad818a83fcb30ba53fa966409f7d33",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/6/6/35667/35667-0.txt": {
+  "file": "fec81899d2842afc935ab33f.txt",
+  "sha256": "4bfcebfcc8a3e54b74398209bb22943698fe49df3ac10c6dea200df010e0be76",
+  "bytes": 44773,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/6/3/0/36308/": {
+  "file": "e298494a9c26e619e48ae2da.bin",
+  "sha256": "44596f4d769a98c648d92cc4e9b11eafbb621d4abf1f58c3990189589ccc85b5",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/6/3/0/36308/36308-8.txt": {
+  "file": "524531a5a3089d45b1f6d512.txt",
+  "sha256": "2ec90757f2f354b44b02c1115ec60d3688514d2ad0916f93ae0814133178e56c",
+  "bytes": 43366,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/7/4/5/37452/": {
+  "file": "94f0120c7704947f0409a642.bin",
+  "sha256": "9448ffee9bf8af8411a9ed7bc1aa6461d31eb5860a5dca69c250eb286521fcdc",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/7/4/5/37452/37452-8.txt": {
+  "file": "37d0d93d63b69d2eef963580.txt",
+  "sha256": "1274f4986f72a30608080fc2837290a3defec3b6ae5f73eb27ace0ba73882a6d",
+  "bytes": 327817,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/0/400/": {
+  "file": "d6beccdcd7eebeb8d09107f1.bin",
+  "sha256": "34b5da6236fa4972f4e7d3d7de0bd4cabea797552be7c2b2d65d2fd994123c72",
+  "bytes": 484,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/0/400/400.txt": {
+  "file": "111071102874ed2ad9c06540.txt",
+  "sha256": "0a063a80126a75fe59606da891ce429cbbcab2ce8a04d33fd7eb6dde14f629d1",
+  "bytes": 87745,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/2/7/2/42724/": {
+  "file": "f8d8fc2b5ed975a829d63727.bin",
+  "sha256": "c5fed91c64cf37408aebd67c1b44bdd1ecbe1e2fd9e64e681216b4c31e8af66d",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/2/7/2/42724/42724-0.txt": {
+  "file": "bbac615e827a5ae12fe3ed3b.txt",
+  "sha256": "482f1002a74c197dcbadad4282b9d8702e7a3d562f302972452e62c14bfa3551",
+  "bytes": 522684,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/1/43016/": {
+  "file": "071f9d7702502a8d50ce0d96.bin",
+  "sha256": "bb0125b18595f89ac5ea53bf6dd0e5312e391f4e315278e3aac83d21d51ef615",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/1/43016/43016-0.txt": {
+  "file": "ac34af788720f05aeba887a8.txt",
+  "sha256": "4c8424d9cc96cac99a918627be22c11de8c3bad0aad3e3fbcc23d0f8c23c1c08",
+  "bytes": 1519079,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/8/43089/": {
+  "file": "8186025961315e2c3a96a6d1.bin",
+  "sha256": "08e8a1372ca39d9f66b7f115234cd8a4064de759dd75aba1d8bb57ed7e8b0615",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/8/43089/43089-0.txt": {
+  "file": "f02260c8acf3324cbef1461e.txt",
+  "sha256": "415d0d8cbad4a65453e59346cf362ef703111f526d0fbcc264fec73e7cc887e2",
+  "bytes": 1509243,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/2/7/43271/": {
+  "file": "aa113c15211dfd9f7b1706d2.bin",
+  "sha256": "21df59d893592d2d289a3e28b3ba692d9affc146ac060538317e3bada6740981",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/2/7/43271/43271-0.txt": {
+  "file": "4d651d47282c478c75c9eb9c.txt",
+  "sha256": "807cf5aa1ad93348c2e28fd0ec8b80d660f0c01e357da9cad2ae867da7fa7ea9",
+  "bytes": 1403761,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/7/3/43737/": {
+  "file": "ad75b24888bb4c4694c6a477.bin",
+  "sha256": "ce82ff94b7580172ecae3b97244e9bd4927a4a7fe16765fd2aedb99989bca333",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/7/3/43737/43737-0.txt": {
+  "file": "d71c1046eded908962a70595.txt",
+  "sha256": "4c1c11dcc7ffdba9c0c9137dfc840b2b9444e89b4be2af6b23ee5776d74e223c",
+  "bytes": 570380,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/4/442/": {
+  "file": "249a8294f3c070b175608ea1.bin",
+  "sha256": "cc0c52db5b66040ed4a2eb5826c38bfc11dde8080958d8628ff11123b7179c5b",
+  "bytes": 484,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/4/442/442.txt": {
+  "file": "dfeb2b314a22adafa7fc375d.txt",
+  "sha256": "d530d66f96627bef89265826636674e089d217427af0fa2d5fc1eead61f84647",
+  "bytes": 58325,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/4/4/5/9/44593/": {
@@ -9509,6 +10397,294 @@
   "bytes": 990513,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/4/4/7/3/44733/": {
+  "file": "78297144010edb48dda2e4a7.bin",
+  "sha256": "9b0aec2757e56e5de07a146e70c77d61ae5164f80cb9af028a26a6b42c18e6e9",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/4/7/3/44733/44733-0.txt": {
+  "file": "d2b316264a051a88bcbb7ad0.txt",
+  "sha256": "3d1570a30f4830db00b6cb00afb68e3e49e1441b782e4646ef69fe71defd45e6",
+  "bytes": 627330,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/5/4/8/45484/": {
+  "file": "b16e504f268fe9908f0e2609.bin",
+  "sha256": "152c1f60a56103654666fece872c923764d3e5ec1698808112d3383801fc4410",
+  "bytes": 622,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/5/4/8/45484/45484-0.txt": {
+  "file": "a69392607ba4a770e7483fd7.txt",
+  "sha256": "5f622e9cbe1f10ea25473a1db437e08cf54dcf649144d6e0c054191d2cf649a5",
+  "bytes": 9629,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4797/": {
+  "file": "bc78880046b43515e2c306e5.bin",
+  "sha256": "c7d57540bc6431cc13302afceed501a4fc66fed6b5e3688fe4a165811af98df2",
+  "bytes": 383,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4797/4797.txt": {
+  "file": "9beabd990cedc28223f8ff99.txt",
+  "sha256": "1d6d0fafcaba215db1f797116d7da2d9b6cfec2996257f3e9bcfddcdc0d803f9",
+  "bytes": 1314553,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4798/": {
+  "file": "a8d53698e4f21f246b5de38b.bin",
+  "sha256": "148402cd32e99598dd4f278fb636ff5e0a57e0e8d76c4741d94c78a4e406484c",
+  "bytes": 381,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4798/4798-0.txt": {
+  "file": "f8dee9caa648a2eb85df0293.txt",
+  "sha256": "9491d229914817e080255a1b0d029a598beda054e1bd0fd92936b33b7cf80987",
+  "bytes": 398113,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4799/": {
+  "file": "7db8a378d95a2c7a01b91c50.bin",
+  "sha256": "9ba5787521cb8882ace6e8efd4cb5ba98e2716ed8287968777414ff9f17ece30",
+  "bytes": 498,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/7/9/4799/4799-0.txt": {
+  "file": "5b532651d64a5020fbef32ba.txt",
+  "sha256": "bf975f16c4b0d497de1d60aa39db3fc4d51a02ace9574a6b30106b507aa6e3bc",
+  "bytes": 663443,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/8/0/4800/": {
+  "file": "8f2c8724f8db308bfaac51b6.bin",
+  "sha256": "f1983c701208cb03cedac4b1f99292c1157560bb498ef6f0a43deeffbc39136e",
+  "bytes": 498,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/8/0/4800/4800-0.txt": {
+  "file": "9b92dd5c02c73c7ae751d146.txt",
+  "sha256": "02e6c9033be71d736d5ee93b2326b7cf3ec7817646bfcad8713f388fcf5d5bb4",
+  "bytes": 2381487,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/8/2/2/48227/": {
+  "file": "5cd29ec2dd2755316681d10e.bin",
+  "sha256": "3c8743b89ced3c6861bdd8e08238fb81a2e06fd89c87a6b25c1ffade99f798ff",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/8/2/2/48227/48227-0.txt": {
+  "file": "d5e2b3ffd36ba15e63d66e2e.txt",
+  "sha256": "dee87b68f674bd93dfcbd9f21495b3bd4e2f43e8488d9a1adb70f038bd8b059f",
+  "bytes": 135652,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/0/49608/": {
+  "file": "42b533402caed99fdf00dee4.bin",
+  "sha256": "1b10f7ca931152631a4cbe3d29d8ecb735f42609592f74d04972bf7fce782a7e",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/0/49608/49608-0.txt": {
+  "file": "dc6f0781c08a7c9e921a829b.txt",
+  "sha256": "3ab8a87af119ef2954781c7b452f0d3c675c02f51a5c5266e0aab86b284aa686",
+  "bytes": 191889,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/0/49609/": {
+  "file": "3611991e961e584c794302e9.bin",
+  "sha256": "c99a80ca094cc898aa5cdb9e4e92c04342a8294b3b679df81821195fa76512ab",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/0/49609/49609-0.txt": {
+  "file": "446eea2f6d4983aef3e33d9c.txt",
+  "sha256": "c8c75c6e925bcbfef7216cc796ba8e0240b8364a5a8a3fd6f990f2e351165de7",
+  "bytes": 227212,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/1/49610/": {
+  "file": "1e4f3d48dc2f03ee0998abc9.bin",
+  "sha256": "2d07a8c8ac6543bfc60e26e069d250d3bcc5c18abba621cc9968503a5a5c82f1",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/1/49610/49610-0.txt": {
+  "file": "bc97163e9c8bb740d7d243ab.txt",
+  "sha256": "3f47c148e5cc08648eab1a02e7a15874585dba77effd658ecccfc34cb1104551",
+  "bytes": 247970,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/1/49611/": {
+  "file": "66cab374333b9a292434a443.bin",
+  "sha256": "874432935856c3c88a5c7fc8a9c27cd2cb765def85608833612b687740a7a32a",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/9/6/1/49611/49611-0.txt": {
+  "file": "73ff01afd8fb241cd66cdf56.txt",
+  "sha256": "b7ddab1ab99d1e374be6a62130fc1b53fefaaa32e07b64c4d193edf780039381",
+  "bytes": 338024,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/0/9/5/50954/": {
+  "file": "f3318e3ad2467be9be6351bb.bin",
+  "sha256": "651e56fb39e4f7edfea37d8d41f3f4bf026082d73e3b557bab1f31beb47d7cf7",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/0/9/5/50954/50954-0.txt": {
+  "file": "aba203803734187ac707046a.txt",
+  "sha256": "d7d99def2d5fbcd6fcf5ee64d31b5b894572dae1ab9c56518d4bcd1b45785b19",
+  "bytes": 5383692,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/1/3/5134/": {
+  "file": "f62263e9fd1d90d35e68a094.bin",
+  "sha256": "8b8edfa44fc5679f66b29f76c81f20f99cf7e0b7cea80adcfcd1452d9e705c18",
+  "bytes": 723,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/1/3/5134/5134-0.txt": {
+  "file": "9888ee9ec8a552ccc36eefc9.txt",
+  "sha256": "0128f2add494cd5e4efb0021e759f2d31a9909ef85e4cd18d596887020b5e6f7",
+  "bytes": 221299,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/1/9/9/51997/": {
+  "file": "9f36e8f2fffffe36d2a64f8f.bin",
+  "sha256": "6a4b1842b6b075b1156cec558c44ce1802fe17b7d53f228dedb15d825134ee08",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/1/9/9/51997/51997-0.txt": {
+  "file": "5875b3232ecebbcc8602bde3.txt",
+  "sha256": "e2e0e5cac9c9e07413c70eac9476e94e0ad8a53f88cf4847fff1887e2ce5bac7",
+  "bytes": 65471,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/2/6/9/52695/": {
+  "file": "6eae8c1f24cffa8f14f97fbd.bin",
+  "sha256": "86ac5bc8fb2c2383fabfaa73bb3e7935a03288f79899dd3e0dc50ffc49c30180",
+  "bytes": 1426,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/2/6/9/52695/52695-0.txt": {
+  "file": "4a1e691aca4ad4ec514ecd71.txt",
+  "sha256": "5ad176a2aec5e092d946332de47a20fca67496cf4feef3c6fe8bdb6bc5a8b18c",
+  "bytes": 30959,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/3/3/3/53335/": {
+  "file": "dc576710abe3e466a3a5d2a9.bin",
+  "sha256": "3e424d474a783fde84a8b1e3e7013010ad87c0b2198549be805111362edfc21c",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/3/3/3/53335/53335-0.txt": {
+  "file": "4057c50759f43185b9934fec.txt",
+  "sha256": "d32e74ccaae9a9aee7156244ee7c4c2980dc1539ef9cde247385f7763b42d045",
+  "bytes": 197612,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/4/9/8/54985/": {
+  "file": "c57f050a1d48eb40da3c2a43.bin",
+  "sha256": "b105f43a761c3bc01127e33e44f434bb6c588619de4c51984de07d28187a835f",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/4/9/8/54985/54985-0.txt": {
+  "file": "e220c8b81f7202d245734e59.txt",
+  "sha256": "42632e493f3bd0848d8e9762a5d8a24e6be8ec3bf215520290390d4001924ed0",
+  "bytes": 511599,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/6/6/2/56621/": {
+  "file": "4330a3f967ac99f923185c68.bin",
+  "sha256": "5eaf38f83a5f09638997e9e32a1e46c5559a5e0feb3db061e465dce1757e2e56",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/6/6/2/56621/56621-0.txt": {
+  "file": "1eb6b147842b81b9bb285cb2.txt",
+  "sha256": "31f5d5e7209161881f3afd2c82c8739bc1c1e1acb5aacd7be821d22c487bdbbd",
+  "bytes": 578636,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/5/3/57538/": {
+  "file": "c1de681e0a2ba087e22963b7.bin",
+  "sha256": "f6a520c0549064b1995e310fc3760a420481b137a884f73d8543c544fe07a52e",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/5/3/57538/57538-0.txt": {
+  "file": "34c0ed363445034ebfdd28ca.txt",
+  "sha256": "43f6088d85c4e98bf78f0c3bedad083d59bfbf44fd3dd96814ed86f490cb5daa",
+  "bytes": 37327,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/574/": {
+  "file": "79953c767d7604adc4d9c7a1.bin",
+  "sha256": "d506cf0043a233526b04c234a5f36795aa5c270e405a18692363509c994bb80a",
+  "bytes": 484,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/574/574.txt": {
+  "file": "a6223812edf57e3eb114ab58.txt",
+  "sha256": "982ae7c69f5295d690b97bf03cc757b1ceff8e7ab052fbd7504e5edfb49ee2dc",
+  "bytes": 61254,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/7/9/57795/": {
+  "file": "c39044dc1b1bb371fae8effe.bin",
+  "sha256": "c246d3c5adee80ae6fdebefa81ef2af24aac7adb886643d22a3aae58e2d5d78d",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/7/7/9/57795/57795-0.txt": {
+  "file": "3f95df2b887e5e0824c6242b.txt",
+  "sha256": "f00e9ffc3fd05f812cc6cd67df5cb51c44cc6c1ccbe04ef9bcf008584d9eadf3",
+  "bytes": 281153,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/6/1/58611/": {
+  "file": "e82a27baf6e37dc5a73b6e6a.bin",
+  "sha256": "8d8d4a4ea590ef09d1b5912a18f3cd0520be130175dd4ad2820fa8c4c23a848f",
+  "bytes": 856,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/6/1/58611/58611-0.txt": {
+  "file": "c5ceb956ba4c79afa037c0ad.txt",
+  "sha256": "23b0f7e44f4202cfed67ef41ce12b9b188ed09dab1745c4162fd152f996a214d",
+  "bytes": 138821,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/8/0/58803/": {
+  "file": "2926d7cd6bfdabce69e8fee2.bin",
+  "sha256": "e5ecb36dbae121bf6dc13cea3a852958a65dc9be86f5b1b9cb6885af47f54646",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/8/0/58803/58803-0.txt": {
+  "file": "3b6829b6108427a6e2d5e705.txt",
+  "sha256": "9025d787303d938e370782ca1158090cb6ebfb94181e4bfdcf143c548e93140a",
+  "bytes": 74083,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/8/4/58843/": {
+  "file": "295cd7ebdb8b9868ad917b5f.bin",
+  "sha256": "d26d620e2afc7b621973594b68d4e1663cf73b4e2764e89b74c769c19c4549b4",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/8/4/58843/58843-0.txt": {
+  "file": "bc88f8d593651b50baf70a53.txt",
+  "sha256": "047e758b726202b65b632c71158c1d7a05509f8fbbbd731cb4ba8dfddc2b98d0",
+  "bytes": 34570,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/5/8/9/9/58992/": {
   "file": "7c8ebf80f423beb6a9dd40b0.bin",
   "sha256": "315de51182a07f2654f575eaac52fd9d3d6028c55e8710200f49598c4462397f",
@@ -9519,6 +10695,138 @@
   "file": "d29c94e311626729a3280ca5.txt",
   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
   "bytes": 679398,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/1/59111/": {
+  "file": "6cd3d542f8108d1421729a09.bin",
+  "sha256": "c3e54e56288aa1792d1440387e0a9445a5237e02f2c894c51b1df7a3b5b362c4",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/1/59111/59111-0.txt": {
+  "file": "67bd786aa8764706cee4faac.txt",
+  "sha256": "be539066b8cd865648530121a39d6aebdcaa64ed7b6b81c2668f38ec2960f746",
+  "bytes": 36138,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/2/59123/": {
+  "file": "40a6380cb7a1652cf934a573.bin",
+  "sha256": "e2aaa7138890120adc8e4d73770cc221188dcf66944f00deb1aad32352e24985",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/2/59123/59123-0.txt": {
+  "file": "4a1964dad2f25742bfc14dbf.txt",
+  "sha256": "e42d1aaf3601d3ce81375c79d41b51e1caf817ebc0dadfd71e6481950a15e047",
+  "bytes": 16838,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/6/59167/": {
+  "file": "409140ba0782eac7dde26b49.bin",
+  "sha256": "4c47e5709c1bb113f3a5f159587853712cc768588ffd16787c5e78e96131760e",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/1/6/59167/59167-0.txt": {
+  "file": "2fa933a25b8986c27f7f0456.txt",
+  "sha256": "57f729dc620a2eebd7bc3c5da98b84079b5160703f204ca70731bb25f173ca76",
+  "bytes": 107411,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/2/7/59279/": {
+  "file": "32ba3c891989e9484ab5dbe4.bin",
+  "sha256": "078c6d16244f215b8621bd0c9568ec5edad81b9687071e459b183ab894d1d816",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/2/7/59279/59279-0.txt": {
+  "file": "9f2dd297dd8827b7b3d44f49.txt",
+  "sha256": "6af53dbaf902798140fc9b08700d999bef03118b08b503200841180a86db0331",
+  "bytes": 28580,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/2/8/59281/": {
+  "file": "4def1ab36e7ebccb83558122.bin",
+  "sha256": "abf01ddd6eaf850492b587dfa1e92fe541af43588fe26b879647239c2925b2b3",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/2/8/59281/59281-0.txt": {
+  "file": "d72736873fc661ba6f410355.txt",
+  "sha256": "7ff04adb69e507baf7d35cfa90d8e69c498de4ecaf43a8b678506b616ee6e0a3",
+  "bytes": 63592,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/4/7/59474/": {
+  "file": "c98fe6080e37d80c9aa81d7d.bin",
+  "sha256": "622682e37c8f7e24d03c632055fd8b16af0e6f754db6d2ed7c56dd22b9dd4610",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/4/7/59474/59474-0.txt": {
+  "file": "d51018e482e38c69856a32f0.txt",
+  "sha256": "725e423ba20b4c0efa5fc8d519965226789bba88f797a227af79dcd5b72f91a6",
+  "bytes": 69434,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/5/7/59571/": {
+  "file": "60c9636c77207c96861a73b5.bin",
+  "sha256": "2e7a38842df39bfda8ac4087f4bb3dace368cc3c5389615a2d0bbc44b2e5ae71",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/5/7/59571/59571-0.txt": {
+  "file": "319a0f8983dacd39b7da1d09.txt",
+  "sha256": "71ca1d316a80bab274a221e9fc5939c12886ec580f41b11d8ae8416ecd981b3e",
+  "bytes": 79437,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/8/2/59824/": {
+  "file": "e728139483bfb8cce486bb09.bin",
+  "sha256": "4fc0f3ee0dd2a33fff2124f65b226852bcc953e0c90eb32612e708d926d99d62",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/9/8/2/59824/59824-0.txt": {
+  "file": "c593b9df25560a9518688c4b.txt",
+  "sha256": "9464fef58e701ddba51095c0263794833e30d7825053a5e238770b80afed18fd",
+  "bytes": 138049,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/1/610/": {
+  "file": "6743ae4188315efc408b6473.bin",
+  "sha256": "822e5000ed151048fe90c48a1d1452652f7374b34a193bf50d9366d14818ff9a",
+  "bytes": 713,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/1/610/610-0.txt": {
+  "file": "d63249954fc3cfd6a5f95d3e.txt",
+  "sha256": "d98f32a17d9e28c85eeef2b64bee3b16ca5e01e30d3f130c6806bb089a58d894",
+  "bytes": 514440,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/3/5/4/63547/": {
+  "file": "fc26c79e59b58f444b176da6.bin",
+  "sha256": "07a2d108a960c3fd6a314bad381bf42f4d40e55f3b3e9d90535c18bd2505de55",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/3/5/4/63547/63547-0.txt": {
+  "file": "7d54de0c1040ef69924ba8dc.txt",
+  "sha256": "74e2b56bac4309d436ca98ab6a64bf79205281fc6f53aec95bb8763740fd4e43",
+  "bytes": 65851,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/5/651/": {
+  "file": "d197b85b18a6a98ca47e1852.bin",
+  "sha256": "2bb5bcb31547fb7e790070b1b6587bf201dfcbaae744059e5861e25b1cf8c136",
+  "bytes": 713,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/5/651/651-0.txt": {
+  "file": "eb5058ff33c9bf512adcde2b.txt",
+  "sha256": "bd07222f41e907f106734618119003722e486d57fa6142b60b1c2175717e46c8",
+  "bytes": 110312,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/6/5/8/0/65807/": {
@@ -9545,6 +10853,210 @@
   "bytes": 1345401,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/6/7/679/": {
+  "file": "2ef009b5ef83becf216c1af8.bin",
+  "sha256": "dd3e5cc5028fdf2a70655d67cf58cfbda8d6e1215702ed7bee350df4e2f6e33e",
+  "bytes": 712,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/7/679/679-8.txt": {
+  "file": "72d72f8a05833690f35a0592.txt",
+  "sha256": "96bf3afb18618680d1c0bdab66286a1fb8631a42796e63c0b1ea37ae1edae1b0",
+  "bytes": 96247,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/9/2/4/69248/": {
+  "file": "e5251c26d645948f572e807c.bin",
+  "sha256": "a8025a16f3e8894d349821a691817a3240a758796b300a93b6a1eb969ea12b24",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/9/2/4/69248/69248-0.txt": {
+  "file": "9d278254aa0828988bd83741.txt",
+  "sha256": "887ad2338a7b44606acc465a66ad6b71369ad5d2da49125d2af67d92dae0d2d8",
+  "bytes": 94947,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/9/2/6929/": {
+  "file": "5543e46e52488da76511b78c.bin",
+  "sha256": "133f47a32fb7e7b277c036c5100da494b2187aa9a745b4a587d522ac2ef42b95",
+  "bytes": 383,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/6/9/2/6929/6929.txt": {
+  "file": "c093bc21a2f0d8456292353c.txt",
+  "sha256": "6b8488c942062a7fdf0f33495f271fdb93e39911032dd7b459ef6e7a9595cf08",
+  "bytes": 146343,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/7/7275/": {
+  "file": "16f8c678913fffb7af785de2.bin",
+  "sha256": "6d4be7f725fbaaef1f052ab9694d14ee133775fdea9ecc3c895e941f255b2458",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/7/7275/7275-8.txt": {
+  "file": "77ce88e406a7df687ca863c7.txt",
+  "sha256": "622537123a10b365e13bd046579eff136646ee6eed081e9feaf36c80f10f80d6",
+  "bytes": 65073,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/4/0/7409/": {
+  "file": "03659ef93d06fffecb7ccff8.bin",
+  "sha256": "75358d6b62c8f5a1c69e8d25de898a59adab607d50c1c7e392de4e678e720e39",
+  "bytes": 719,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/4/0/7409/7409.txt": {
+  "file": "86893ad40b7e3c413e1e1f0c.txt",
+  "sha256": "bcf4cc7f0b76e7fb43391898a2924d2587bae6c34fad93c283a20e795c925c17",
+  "bytes": 76350,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/4/5/2/74527/": {
+  "file": "8770bbae6fbd1c74870347bc.bin",
+  "sha256": "7f3c621dc49a99c471b059a0d7dc46d2cfe50ef14c5aa26f57bb40d8659fc44b",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/4/5/2/74527/74527-0.txt": {
+  "file": "bdcac271df8426b492779a7c.txt",
+  "sha256": "76628e12fc4039a6f970eb93ad77dac75af5e4489a5190c2e7640251fa9cca3b",
+  "bytes": 85948,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/5/4/6/75462/": {
+  "file": "a610c2aea686a663f65b920d.bin",
+  "sha256": "ab2254047861d17ed3aa7fcc7b6b07d5f05d71df0340dfb78e7c0b7066b7229c",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/5/4/6/75462/75462-0.txt": {
+  "file": "55429a460552268984f1f8b4.txt",
+  "sha256": "41d98ab9a6f4bc9069dbd8f286f4369c06e189310ded5b1704f1981c50c88870",
+  "bytes": 332806,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/6/0/2/76027/": {
+  "file": "203275bac1b4b93d3bc90138.bin",
+  "sha256": "9dffee51a171b3f668982ae4e9ada730b047b764fb9252ae6282f757eaa28c1c",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/6/0/2/76027/76027-0.txt": {
+  "file": "eabbba53675a0c768c3333c1.txt",
+  "sha256": "1d2751a070a7aff466082d63e4a2c19f1cff22c39cde93635aa3aff972f3a5fb",
+  "bytes": 310038,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/7/4/4/77442/": {
+  "file": "8a7fac454455f1a83d4bec08.bin",
+  "sha256": "a56cbc0eeb9c79291a4a32722c3d2a4b89ace05ecd653af8d08b39e4609d7cc4",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/7/4/4/77442/77442-0.txt": {
+  "file": "a53a32c677b97319411c823c.txt",
+  "sha256": "049f7d16d4a6911d1fbcf54291cdaef13c811bcaa761795557096587e32b9beb",
+  "bytes": 75203,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/7/8/0/77809/": {
+  "file": "6bda4d12d7fd0aaeff87d0c1.bin",
+  "sha256": "f07b151c3982152b0ff68d5b2cfc28d79b2144c8359763ff492a1787ba2f5d27",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/7/8/0/77809/77809-0.txt": {
+  "file": "0343960ac05428b9053471c4.txt",
+  "sha256": "02ce18823942e01871988e164979883dd47dd65537521ae1fe2bf69f43a1ce2e",
+  "bytes": 175248,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/8/3/2/78327/": {
+  "file": "fbc5a819baddccc493d99197.bin",
+  "sha256": "db0fa10ca0421788bc0d1ffc26b4c8a11cb94fe6ece40b85f4a288a5215690a6",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt": {
+  "file": "f3f7bb49e1702edeae6c2bab.txt",
+  "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+  "bytes": 355530,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/9/3/6/79363/": {
+  "file": "411c85bc26ea29143ec276fe.bin",
+  "sha256": "bd7d9796d654e4d348117d48769916bd674ca221747d9bcad74ed4888050b365",
+  "bytes": 622,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/9/3/6/79363/79363-0.txt": {
+  "file": "a2f9a6a2174e02d6e543cead.txt",
+  "sha256": "03778929c9612aa01c870689b0d1b7840535988a39f5d946a6ecffb95ea2e726",
+  "bytes": 187251,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/9/9/5/79952/": {
+  "file": "701eabd4a8d0c0462d226cf7.bin",
+  "sha256": "153297bc895d8d249548a9573c78a2115db52036f5c3f7c3eaa3a0f9b91df486",
+  "bytes": 622,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/9/9/5/79952/79952-0.txt": {
+  "file": "97729d8e93feb903752ff31a.txt",
+  "sha256": "0dbb1ab5690770cd099d1e7b3974ec52a32c4822169fc37b5e49906f0afff1fa",
+  "bytes": 1390856,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/2/0/8208/": {
+  "file": "0111b507f38f6cc2d6e81e79.bin",
+  "sha256": "a65c71db3d6e0fe02ae7751d6124734f75f53ef27cdd22c7a35db0c51611527f",
+  "bytes": 387,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/2/0/8208/8208-8.txt": {
+  "file": "cf8ad2474d2ffb9261802823.txt",
+  "sha256": "8ba9b05784f121cf07db3a38e2733dcb32887ebcb0b526b299e40c91e648b275",
+  "bytes": 296567,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/2/0/8209/": {
+  "file": "213f626bb8ca9dc06099cc46.bin",
+  "sha256": "295ae816b17fa089cdbf4ac69f49bf1b69b5a5bb41f3b08a17f17a96caeb341c",
+  "bytes": 719,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/2/0/8209/8209.txt": {
+  "file": "2ce53ca79ef4881f98db3053.txt",
+  "sha256": "21dac76b556d17c3534c54a028323d645c708bcad07bb67bbc689fb0e41d327e",
+  "bytes": 100636,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/6/0/8601/": {
+  "file": "f3b5f9d6aa824ebfcf98a3f5.bin",
+  "sha256": "d44ccc58ec062067df45261e23db12b5ce521a4bb7f804d329354e713410d24b",
+  "bytes": 1179,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/6/0/8601/8601-0.txt": {
+  "file": "a9214d0a1b9c1cb1d540fbbc.txt",
+  "sha256": "f249579db66f07f5b5a57e52a9811f2bb79b5a89ed5491c8b3f1fc0926c5c457",
+  "bytes": 628600,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/8/1/8813/": {
+  "file": "fd15d085f0273fd032a3ed98.bin",
+  "sha256": "99ae12127aafeaa91be04223b2b2ae0481a3698fe76a3f6d48c1d1b7cc21154b",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/8/8/1/8813/8813-8.txt": {
+  "file": "444180a2c3bb6c0b88c4b479.txt",
+  "sha256": "7b61cffdd717639cdf37e323837c0906ad29c7604a2a9be1a4e9dda82952d0a6",
+  "bytes": 1448874,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/8/8/2/8820/": {
   "file": "eae57ae4e30986b50b6ac0d6.bin",
   "sha256": "78d3db521ec0e6a2c5b1150a7c48b2d4139ccf05c18ab8cfd966b41b15378440",
@@ -9555,6 +11067,30 @@
   "file": "8e5cd86b32f244b6f30e0e76.txt",
   "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
   "bytes": 267358,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/3/2/9323/": {
+  "file": "dbac8dbb667cebd6ba23db01.bin",
+  "sha256": "fbc32f39c61d562ca8d16e1ea794c524b0f3e36fafc7e40f1012588a07e81ddc",
+  "bytes": 719,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/3/2/9323/9323.txt": {
+  "file": "d4b2858ecb6331bf0c2fa2ba.txt",
+  "sha256": "48250c83db3bd1f84b9c198d9f4a4a68bb420f84dfd715d3d921b0c01922c35e",
+  "bytes": 64961,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/4/1/9413/": {
+  "file": "7abc6388320ea78a58cca233.bin",
+  "sha256": "b8cfb796edc94a70899d0ff8ab60f9222b50dfc343dec8e027de77e8e0df45d4",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/4/1/9413/9413-8.txt": {
+  "file": "ba73e2076dd9278977aa2d98.txt",
+  "sha256": "103320969e840fcf3212c210c65ba6949a3e46c0c59f462a29ba8789c4b7de57",
+  "bytes": 579135,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/9/4/8/9484/": {
@@ -9593,6 +11129,18 @@
   "bytes": 144138,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/9/6/0/9601/": {
+  "file": "468ff10c82fabc456df0bfba.bin",
+  "sha256": "8f727b84595b731af2c9f30ba21fa21803ec06cc8d5a1a63f447f8c1d51c0f77",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/6/0/9601/9601-8.txt": {
+  "file": "5677f06cc8fe44203a2b385e.txt",
+  "sha256": "ffa21fbd4deedbdd2e6f29b5d125668a57672982ab056c1f08ff4fe342829718",
+  "bytes": 644236,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/9/6/2/9621/": {
   "file": "e3e94107dcbc7e111227abf3.bin",
   "sha256": "b27037b90ce37383db183b7ec8453473fba6c2d50683522fc08b51d412491250",
@@ -9615,6 +11163,18 @@
   "file": "e79781a059ccefaae14c8699.txt",
   "sha256": "c4093fd32cbeef0ee11c0294d49e3dc72d8f5a691274429cf356221a01e89b0d",
   "bytes": 185357,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/8/0/9800/": {
+  "file": "0d7fec69861f25ceeb739fa9.bin",
+  "sha256": "3518a6bf4330332029309dd5b7ea17d8a5dfd79fac790dc14e57fe6637385246",
+  "bytes": 949,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/9/8/0/9800/9800-8.txt": {
+  "file": "6d7ed36d8d06e756e1ac7021.txt",
+  "sha256": "25956a34e528827635679d13089ead8f7fc0a39d12b2acf47e915a725eb205b2",
+  "bytes": 368869,
   "fetched": "2026-12-06"
  },
  "https://poetrydb.org/author/William%20Blake/title,author,lines.json": {
@@ -20183,6 +21743,12 @@
   "bytes": 57382,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16867%7CQ164047%7CQ271032%7CQ963058%7CQ974678&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "bc2ecbddd9476d97eed05859.php",
+  "sha256": "fbec99908bf8ac3d000556829a40216dcc69b433725bb86c4a308f4a3ed65036",
+  "bytes": 852045,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16867%7CQ691055%7CQ833154%7CQ3047421%7CQ3719035%7CQ46981872%7CQ79510366&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "93d33543b97fc3ecac526213.php",
   "sha256": "c9a6dc08d8ee8ebb60dbbf3b156844572715044218fbc2ad135fcc4b3fd09fd6",
@@ -22545,6 +24111,12 @@
   "file": "5d3b6a6efc7c709a87d3f3df.php",
   "sha256": "bc7cd4cd9cd2c90bfdeba7b2a1a41013976348757374a67ce1cd9dfbacec55d1",
   "bytes": 205683,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84%7CQ100%7CQ3130%7CQ5092%7CQ24826%7CQ34739%7CQ984973%7CQ1027823%7CQ1143278&props=labels&languages=en&format=json": {
+  "file": "e856bd01fc3e92b1294b92d5.php",
+  "sha256": "a9ee7279fc0fec22888028ecc0de6f554d4efeaee22e8fcf123e0b0a2b0f786e",
+  "bytes": 847,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84%7CQ23311%7CQ124110%7CQ1006232&props=labels&languages=en&format=json": {

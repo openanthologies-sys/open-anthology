@@ -94,6 +94,24 @@
  "adjudications": [
   {
    "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "difference": "14:body’s->bodie’s",
+   "category": "spelling",
+   "copy": "body’s",
+   "witness_reading": "bodie’s",
+   "copy_text": "Waumblin’ aff a body’s knee like a vera eel,",
+   "witness_text": "Waumblin’ aff a bodie’s knee like a vera eel,",
+   "proposal": "copy",
+   "reason": "spelling only: 'body’s' in the copy-text edition, 'bodie’s' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
    "difference": "4:now->noo",
    "category": "variant",
    "copy": "now",
@@ -121,24 +139,6 @@
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
    "accepted": false
-  },
-  {
-   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
-   "difference": "14:body’s->bodie’s",
-   "category": "spelling",
-   "copy": "body’s",
-   "witness_reading": "bodie’s",
-   "copy_text": "Waumblin’ aff a body’s knee like a vera eel,",
-   "witness_text": "Waumblin’ aff a bodie’s knee like a vera eel,",
-   "proposal": "copy",
-   "reason": "spelling only: 'body’s' in the copy-text edition, 'bodie’s' in the witness",
-   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": true,
-   "accepted_by": "rule",
-   "rule": "same-word-spelling",
-   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",

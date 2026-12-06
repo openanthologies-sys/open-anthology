@@ -170,21 +170,6 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
-   "difference": "16:Is->Are",
-   "category": "check-scan",
-   "copy": "Is",
-   "witness_reading": "Are",
-   "copy_text": "Is but a cloud, and like a shady grove.",
-   "witness_text": "Are but a cloud, and like a shady grove.",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
    "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
    "difference": "2:O!->oh,",
    "category": "supported",
@@ -219,6 +204,21 @@
    "accepted_by": "rule",
    "rule": "same-word-spelling",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "16:Is->Are",
+   "category": "check-scan",
+   "copy": "Is",
+   "witness_reading": "Are",
+   "copy_text": "Is but a cloud, and like a shady grove.",
+   "witness_text": "Are but a cloud, and like a shady grove.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   },
   {
    "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",

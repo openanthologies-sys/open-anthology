@@ -440,7 +440,8 @@ def clean_title(raw: str) -> str:
     """Turn a source heading into a title: drop markup and numbering, fix all-caps headings."""
     t = raw.replace("_", " ").strip()
     t = re.sub(r"^\d+\.\s*", "", t)  # "1. Cuckoo Song" (anthology numbering)
-    t = " ".join(t.split()).rstrip(".").strip()
+    t = re.sub(r"\[\d+(?::\d+)?\]", "", t)  # note references: "LOVE[330:1]", "THE SCHOLAR-GIPSY[16]"
+    t = " ".join(t.split()).rstrip(".,;:").strip()
     if t.isupper() and not _ROMAN.match(t):
         words = t.lower().split(" ")
         out = []
