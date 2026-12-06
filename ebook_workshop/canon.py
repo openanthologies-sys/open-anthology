@@ -39,18 +39,30 @@ def fold(text: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c)).casefold()
 
 
-def name_key(name: str) -> str:
-    """Key for matching poet names across sources: letters of the surname plus first initial."""
+def _name_parts(name: str) -> list[str]:
     n = fold(name)
     n = re.sub(r"\(.*?\)|\b(sir|lord|lady|dr|rev|mrs|mr|jr|sr)\b\.?", " ", n)
     n = re.sub(r"[^a-z ,]", " ", n)
     if "," in n:  # "Lowell, Amy"
         last, _, first = n.partition(",")
         n = f"{first} {last}"
-    parts = n.split()
-    if not parts:
-        return ""
-    return f"{parts[0][0]}-{parts[-1]}"
+    return n.split()
+
+
+def name_key(name: str) -> str:
+    """Loose key: first initial and surname. Used to find candidates, never to merge."""
+    parts = _name_parts(name)
+    return f"{parts[0][0]}-{parts[-1]}" if parts else ""
+
+
+def full_key(name: str) -> str:
+    """Every given name and the surname ("john-gould-fletcher"); "j-fletcher" if only initials."""
+    return "-".join(_name_parts(name))
+
+
+def _initials_only(name: str) -> bool:
+    parts = _name_parts(name)
+    return len(parts) >= 2 and all(len(x) == 1 for x in parts[:-1])
 
 
 def first_line_key(line: str) -> str:
@@ -264,14 +276,58 @@ def _years(dates: str) -> tuple[int | None, int | None]:
     return (ys[0] if ys else None), (ys[1] if len(ys) > 1 else None)
 
 
+# The latest birth year a poet in each anthology can have (the book's year less 15). Used to
+# reject a same-name match from the wrong century. Palgrave (1861) printed no living poets.
+LATEST_BORN = {"pg19221-golden-treasury": 1846, "pg66619-obev": 1885, "pg11986-negro-poetry": 1907,
+               "pg58992-untermeyer": 1906}
+
+
+def author_keys() -> dict[str, str]:
+    """Index author string -> poet group key.
+
+    Names with full given names group by all of them, so "John Fletcher" and "John Gould
+    Fletcher" stay apart. A name with initials only ("T. NASH") joins the one full-name group
+    with the same initial and surname (preferring one in the same anthology); otherwise it
+    stays a group of its own.
+    """
+    rows = _index_rows()
+    full: dict[str, set[str]] = {}  # loose key -> full keys
+    anth_of: dict[str, set[str]] = {}
+    born_of: dict[str, int] = {}
+    for r in rows:
+        a = r["author"].strip().rstrip(".")
+        if a and not ANON.match(a) and not _initials_only(a) and full_key(a):
+            full.setdefault(name_key(a), set()).add(full_key(a))
+            anth_of.setdefault(full_key(a), set()).add(r["anthology"])
+            b, _ = _years(r.get("author_dates", ""))
+            if b:
+                born_of[full_key(a)] = b
+    out = {}
+    for r in rows:
+        a = r["author"].strip().rstrip(".")
+        if not a or ANON.match(a) or not full_key(a):
+            continue
+        if not _initials_only(a):
+            out[a] = full_key(a)
+            continue
+        cands = sorted(full.get(name_key(a), ()))
+        if len(cands) > 1:  # drop poets born too late for this anthology, then prefer one in it
+            latest = LATEST_BORN.get(r["anthology"], 9999)
+            cands = [c for c in cands if born_of.get(c, 0) <= latest] or cands
+        if len(cands) > 1:
+            same = [c for c in cands if r["anthology"] in anth_of.get(c, ())]
+            cands = same if len(same) == 1 else cands
+        out[a] = cands[0] if len(cands) == 1 else full_key(a)
+    return out
+
+
 def poet_groups() -> dict[str, dict]:
-    """Group index author strings by name key; keep the fullest name and any dates."""
+    """Group index author strings (see author_keys); keep the fullest name and any dates."""
     groups: dict[str, dict] = {}
+    keys = author_keys()
     for r in _index_rows():
         a = r["author"].strip().rstrip(".")
-        if not a or ANON.match(a):
-            continue
-        key = name_key(a)
+        key = keys.get(a)
         if not key:
             continue
         g = groups.setdefault(key, {"names": set(), "dates": set(), "anthologies": set()})
@@ -315,12 +371,23 @@ def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> 
         ids = [h["id"] for h in hits]
         ents = W.entities(fetcher, ids, "claims|descriptions|labels") if ids else {}
         best = None
+        parts = _name_parts(name)
+        surname = parts[-1] if parts else ""
+        latest = min((LATEST_BORN.get(a, 9999) for a in g["anthologies"]), default=9999)
         for q in ids:
             e = ents.get(q, {})
             if "Q5" not in W.item_values(e, "P31"):
                 continue
             desc = W.description(e).lower()
             wb, wd = W.year(e, "P569").value, W.year(e, "P570").value
+            # reject another surname, dates that contradict the index, or a birth too late
+            label = _name_parts(W.label(e))
+            if surname and surname not in label and surname not in "".join(label):
+                continue
+            if (born and wb and abs(wb - born) > 5) or (died and wd and abs(wd - died) > 5):
+                continue
+            if wb and wb > latest:
+                continue
             score = 0
             if any(w in desc for w in ("poet", "writer", "author", "hymn", "playwright", "dramatist", "novelist",
                                        "clergyman", "cleric", "essayist", "critic", "songwriter")):
@@ -361,7 +428,7 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
     from .importer import slugify
 
     path = CANON / "poets.csv"
-    old = {r.get("key") or name_key(r["name"]): r for r in read_csv(path)}
+    old = {r.get("key") or full_key(r["name"]): r for r in read_csv(path)}
     resolved = resolve_poets(fetcher, old)
     for r in extra or []:
         if r["key"] not in {x["key"] for x in resolved}:
@@ -413,11 +480,12 @@ def build_works() -> list[dict]:
     from .importer import slugify
 
     poets = {r["key"]: r for r in read_csv(CANON / "poets.csv")}
+    keys = author_keys()
     old = {r["work_id"]: r for r in read_csv(CANON / "works.csv")}
     works: dict[tuple[str, str], dict] = {}
     for r in _index_rows():
         a = r["author"].strip().rstrip(".")
-        poet = "anonymous" if (not a or ANON.match(a)) else (poets.get(name_key(a), {}).get("poet_slug") or "")
+        poet = "anonymous" if (not a or ANON.match(a)) else (poets.get(keys.get(a, ""), {}).get("poet_slug") or "")
         if not poet:
             continue
         fl = first_line_key(r["first_line"])
@@ -609,7 +677,7 @@ def period_of(born: int | None, periods: list[dict]) -> str:
     if born is None:
         return "unknown"
     for p in periods:
-        if born < p["until"]:
+        if born < p.get("until", 10**6):
             return p["title"]
     return periods[-1]["title"] if periods else "unknown"
 
