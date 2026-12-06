@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/LiteratureInContext/LiC-data/development/schema/LiC_schema_3.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="shelley-ozymandias">
+    
+    <teiHeader xml:lang="en">
+        <fileDesc><sourceDesc>
+                
+                <biblStruct>
+                    
+                    <analytic>
+                        
+                        <title>"Ode to the West Wind"></title>
+                        
+                    </analytic>
+                    
+                    <monogr>
+                        <author>
+                            <name>
+                                <forename>Percy Bysshe</forename>
+                                <surname>Shelley</surname>
+                                
+                            </name>
+                        </author>
+                        
+                        <title>The Examiner</title>
+                        
+                        <imprint>
+                            <pubPlace>
+                                <placeName type="tgn" key="77011781"
+                                    >London</placeName>
+                            </pubPlace>
+                            <publisher>Leigh and John Hunt</publisher>
+                            <date when="1818">1818</date>
+                            <note>Shelley's poem "Ozymandias" was first published in a weekly newspaper called <hi rend="italic">The Examiner</hi> on January 11, 1818. <hi rend="italic">The Examiner</hi> was published in London by the brothers Leigh and John Hunt, who regularly published poetry in the pages of their journal. Our edition is transcribed from that first printing. We have, however, corrected a typographical error, adding a final quotation mark at the end of the poem that is missing in the original. The image is taken from Wikimedia Commons.</note>
+                            
+                        </imprint>
+                        
+                        
+                        
+                        <extent><?oxy-placeholder content="physical dimensions from catalog record"?></extent>
+                        <biblScope>24</biblScope>
+                        <!-- Indicate page numbers of the poem from the book described in this <monogr> -->
+                        
+                    </monogr>
+                    
+                </biblStruct>
+                
+            </sourceDesc></fileDesc></teiHeader>
+<text><body>
+<pb facs="pageImages/1.png"/>
+        <div type="poem">
+        
+        <head>OZYMANDIAS</head>
+            <lg met="sonnet">
+            <l n="1">I met a Traveller from an antique land,</l>
+            <l n="2">Who said, “Two vast and trunkless legs of stone</l>
+            <l n="3">Stand in the desart. Near them, on the sand,</l>
+            <l n="4">Half sunk a shattered visage lies, whose frown,</l>
+            <l n="5">And wrinkled lip, and sneer of cold command,</l>
+            <l n="6">Tell that its sculptor well those passions read</l>
+            <l n="7">Which yet survive, stamped on these lifeless things,</l>
+            <l n="8">The hand that mocked them, and the heart that fed;</l>
+            <l n="9">And on the pedestal, these words appear:</l>
+            <l n="10">'My name is OZYMANDIAS, King of Kings;</l>
+            <l n="11">Look on my works, ye Mighty, and despair!'</l>
+            <l n="12">Nothing beside remains. Round the decay</l>
+            <l n="13">Of that Colossal Wreck, boundless and bare</l>
+            <l n="14">The lone and level sands stretch far away."</l></lg>
+            <signed><ref target="Glirastes_" corresp="Glirastes">GLIRASTES.</ref><note xml:id="Glirastes" target="Glirastes_">"Glirastes," the made-up name by which Shelley signed this poem in its first printing in <hi rend="italic">The Examiner</hi> on January 11, 1818, is an inside joke and a note of affection for his wife Mary Shelley. (Remarkably, Mary Shelley's novel <ref target="https://anthology.lib.virginia.edu/work/Shelley/shelley-frankenstein-1818"><hi rend="italic">Frankenstein: or, the Modern Prometheus</hi></ref>, had been published less than two weeks earlier, on January 1.) Percy Shelley's pet name for Mary was (for reasons unknown) "dormouse." "Glirastes" is a compound word that Shelley made up, combining the the Latin word "gliradae," the scientific name for dormice, and the Greek "erastes," meaning "lover of." Hence "lover of dormouse"--an affectionate, coded gesture to Mary.</note></signed>
+            
+           
+            </div>
+<div type="poem">
+            <!-- note structure for poetry -->
+            <head type="title">DOVER BEACH.</head>
+
+            <lg>
+               <l n="1">THE SEA is calm to-night,</l>
+               <l n="2">The tide is full, the moon lies fair</l>
+
+               <l n="3">Upon the <placeName type="tgn" key="7017930">Straits</placeName>;--on the <placeName type="tgn" key="7009002">French coast</placeName>, the light</l>
+               <l n="4">Gleams, and is gone; the cliffs of England stand,</l>
+               <l n="5">Glimmering and vast, out in the tranquil bay.</l>
+               <l n="6">Come to the window, sweet is the night air!</l>
+               <l n="7">Only, from the long line of spray</l>
+               <l n="8">Where the ebb meets the moon-blanched sand,</l>
+           
+               <l n="9">Listen! you hear the grating roar</l>
+               <l n="10">Of pebbles which the waves suck back, and fling,</l>
+               <l n="11">At their return, up the high strand,</l>
+               <l n="12">Begin, and cease, and then again begin,</l>
+               <l n="13">With tremulous cadence slow, and bring</l>
+               <l n="14">The eternal note of sadness in.</l></lg>
+            <pb n="113" facs="pageImages/113.jpg"/><lg>
+               <l n="15" rend="indent"><persName type="lcnaf" key="n79127755">Sophocles</persName> long ago</l>
+               <l n="16">Heard it on the <placeName type="tgn" key="7002675">AEgean</placeName>, and it brought</l>
+            
+               <l n="17">Into his mind the turbid ebb and flow</l>
+               <l n="18">of human misery; we</l>
+               <l n="19">Find also in the sound a thought,</l>
+               <l n="20">Hearing it by this distant northern sea.</l>
+            </lg>
+            <lg>
+               <l n="21">The sea of faith</l>
+               <l n="22">Was once, too, at the full, and round earth's shore</l>
+               <l n="23">Lay like the folds of a bright girdle furl'd;</l>
+               <l n="24">But now I only hear</l>
+            
+               <l n="25">Its melancholy, long, withdrawing roar,</l>
+               <l n="26">Retreating to the breath</l>
+               <l n="27">Of the night-wind down the vast edges drear</l>
+               <l n="28">And naked shingles of the world.</l></lg>
+            <lg>
+               <l n="29">Ah, love, let us be true</l>
+               <l n="30">To one another! for the world, which seems</l>
+               <l n="31">To lie before us like a land of dreams,</l>
+               <l n="32">So various, so beautiful, so new,</l>
+         
+            <pb n="114" facs="pageImages/114.jpg"/>
+           
+               <l n="33">Hath really neither joy, nor love, nor light,</l>
+               <l n="34">Nor certitude, nor peace, nor help for pain;</l>
+               <l n="35">And we are here as on a darkling plain</l>
+               <l n="36">Swept with confused alarms of struggle and flight,</l>
+               <l n="37">Where ignorant armies clash by night.</l>
+               
+            </lg>
+           
+
+         </div>
+</body></text>
+</TEI>

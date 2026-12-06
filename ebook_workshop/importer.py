@@ -82,7 +82,8 @@ def source_info(ex: Excerpt, editions: dict[str, dict]) -> dict:
     info = dict(editions.get(key, {}))
     info["key"] = key
     if "family" not in info:
-        info["family"] = "poetrydb" if key == "poetrydb" else ("unknown" if key.startswith("ws-page:") else key)
+        info["family"] = ("poetrydb" if key == "poetrydb" else "lic" if key.startswith("lic:")
+                          else "unknown" if key.startswith("ws-page:") else key)
     return info
 
 

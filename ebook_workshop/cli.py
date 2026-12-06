@@ -104,6 +104,24 @@ def cmd_canon(args: argparse.Namespace) -> int:
         print(f"{len(rows)} works scored; suggested core: {sum(r['suggested_tier'] == 'core' for r in rows)}")
     elif args.action == "coverage":
         return canon.coverage_report(args.selection)
+    elif args.action == "choose":
+        from . import choose
+
+        rows = choose.choose(args.n, args.per_poet)
+        print(f"{len(rows)} rows in {choose.OUT.relative_to(choose.CANON.parent)}")
+        return canon.coverage_report(str(choose.OUT))
+    return 0
+
+
+def cmd_draft(args: argparse.Namespace) -> int:
+    from . import draft
+    from .canon import read_csv
+    from .fetch import Fetcher
+
+    ids = list(args.works)
+    if args.from_csv:
+        ids += [r["work_id"] for r in read_csv(args.from_csv)]
+    draft.draft(Fetcher(offline=args.offline), ids, args.out)
     return 0
 
 
@@ -173,11 +191,20 @@ def main(argv: list[str] | None = None) -> int:
     fd.set_defaults(func=cmd_find)
 
     cn = sub.add_parser("canon", help="selection data: index, works, present, score, coverage")
-    cn.add_argument("action", choices=["index", "works", "present", "score", "coverage"])
+    cn.add_argument("action", choices=["index", "works", "present", "score", "coverage", "choose"])
+    cn.add_argument("-n", type=int, default=100, help="choose: how many works")
+    cn.add_argument("--per-poet", type=int, default=3, help="choose: at most this many works per poet")
     cn.add_argument("--offline", action="store_true")
     cn.add_argument("--no-pageviews", action="store_true")
-    cn.add_argument("--selection", default="anthology", help="coverage of: 'anthology' (imported poems) or 'core'")
+    cn.add_argument("--selection", default="anthology", help="coverage of: 'anthology' (imported poems), 'core', or a CSV of work_ids")
     cn.set_defaults(func=cmd_canon)
+
+    dr = sub.add_parser("draft", help="discovery: draft copy-text and witness locators for works (review before import)")
+    dr.add_argument("works", nargs="*", help="work ids from canon/works.csv")
+    dr.add_argument("--from", dest="from_csv", type=Path, help="a CSV with a work_id column")
+    dr.add_argument("-o", "--out", type=Path, required=True, help="batch TOML to write")
+    dr.add_argument("--offline", action="store_true")
+    dr.set_defaults(func=cmd_draft)
 
     ps = sub.add_parser("poets", help="poets sync: canon/poets.csv from Wikidata by QID")
     ps.add_argument("action", choices=["sync"])

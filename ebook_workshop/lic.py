@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import difflib
 import re
+import urllib.parse
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -92,27 +93,32 @@ def _first_line(fragment: str) -> str:
     return p.stanzas[0][0].text if p.stanzas else ""
 
 
-def _source_desc(raw: str) -> str:
+def _source_strings(raw: str) -> dict:
+    """The title, publisher and date strings of the sourceDesc, as found (may be wrong)."""
     m = re.search(r"<sourceDesc\b.*?</sourceDesc>", raw, re.S)
-    if not m:
-        return ""
-    try:
-        el = ET.fromstring(f'<root xmlns="{TEI_NS}">{m.group()}</root>')
-    except ET.ParseError:
-        return " ".join(re.sub(r"<[^>]+>", " ", m.group()).split())
-    return " ".join("".join(el.itertext()).split())
+    desc = m.group() if m else ""
+    out = {}
+    for key, tag in (("title", "title"), ("publisher", "publisher"), ("date", "date")):
+        out[key] = [" ".join(re.sub(r"<[^>]+>", "", x).split()) for x in re.findall(rf"<{tag}\b[^>]*>(.*?)</{tag}>", desc, re.S)]
+    out["date_when"] = re.findall(r"<date\b[^>]*\bwhen=\"([^\"]*)\"", desc)
+    return out
 
 
 # ---------------------------------------------------------------- extractor
 
 
+def _loc_str(loc: Locator) -> str:
+    return str(loc)
+
+
 def extract_lic(loc: Locator, fetcher: Fetcher) -> Excerpt:
     path = loc.source
+    loc_s = _loc_str(loc)
     url = LIC_RAW + "data/" + path
     raw = fetcher.get_text(url)
     spans = poem_spans(raw)
     if not spans:
-        raise ExtractError(f"{loc}: no <div type=\"poem\"> in {path}")
+        raise ExtractError(f"{loc_s}: no <div type=\"poem\"> in {path}")
     firsts = [_first_line(raw[a:b]) for a, b in spans]
     if loc.place:
         key = word_chars(loc.place).casefold()
@@ -121,18 +127,27 @@ def extract_lic(loc: Locator, fetcher: Fetcher) -> Excerpt:
             reverse=True,
         )
         if scored[0][0] < MIN_RATIO:
-            raise ExtractError(f"{loc}: no poem in {path} starts like {loc.place!r} (first lines: {firsts})")
+            raise ExtractError(f"{loc_s}: no poem in {path} starts like {loc.place!r} (first lines: {firsts})")
         if len(scored) > 1 and scored[1][0] >= MIN_RATIO:
-            raise ExtractError(f"{loc}: first line {loc.place!r} matches {sum(s[0] >= MIN_RATIO for s in scored)} poems in {path}")
+            raise ExtractError(f"{loc_s}: first line {loc.place!r} matches {sum(s[0] >= MIN_RATIO for s in scored)} poems in {path}")
         idx = scored[0][1]
     elif len(spans) == 1:
         idx = 0
     else:
-        raise ExtractError(f"{loc}: {path} holds {len(spans)} poems; add the first line after '|'")
+        raise ExtractError(f"{loc_s}: {path} holds {len(spans)} poems; add the first line after '|'")
     a, b = spans[idx]
     text = raw[a:b]
-    return Excerpt(str(loc), "lic-xml", text, _head(_wrap(text)[0]), url, fetcher.sha256(url),
-                   {"source_desc": _source_desc(raw), "path": path})
+    # page breaks: those inside the poem, and the last one before it (the page it begins on).
+    # The page images are not in the repository; the URLs resolve facs next to the TEI file
+    # (a guess at where they are served) and are never fetched. TEI metadata is reported as found.
+    pb = re.compile(r"""<pb\b[^>]*\bfacs=["']([^"']+)["']""")
+    before = pb.findall(raw[:a])
+    facs = ([before[-1]] if before else []) + pb.findall(text)
+    base = url.rsplit("/", 1)[0] + "/"
+    meta = {"path": path, "pb_facs": facs,
+            "pb_urls": [urllib.parse.urljoin(base, f) for f in facs], "pb_before_poem": bool(before),
+            "source_strings": _source_strings(raw)}
+    return Excerpt(loc_s, "lic-xml", text, _head(_wrap(text)[0]), url, fetcher.sha256(url), meta)
 
 
 # ---------------------------------------------------------------- parser (normalize format "lic-xml")
@@ -209,7 +224,7 @@ def index_lic(fetcher: Fetcher) -> list[dict]:
         spans = poem_spans(raw)
         if not spans:
             continue
-        desc = _source_desc(raw)
+        when = _source_strings(raw)["date_when"]
         for a, b in spans:
             frag = raw[a:b]
             p = parse_lic_xml(frag)
@@ -219,12 +234,13 @@ def index_lic(fetcher: Fetcher) -> list[dict]:
                 "title": _head(_wrap(frag)[0]),
                 "first_line": p.stanzas[0][0].text if p.stanzas else "",
                 "n_lines": sum(len(s) for s in p.stanzas),
-                "source_desc": desc,
+                "source_date_when": " ".join(when),  # as LiC states it; its metadata has errors
             })
     return rows
 
 
-COLUMNS = ["path", "author_dir", "title", "first_line", "n_lines", "source_desc"]
+# No sourceDesc prose: LiC's notes are its own writing under an unclear licence.
+COLUMNS = ["path", "author_dir", "title", "first_line", "n_lines", "source_date_when"]
 
 
 def write_index(fetcher: Fetcher, out_path: Path) -> int:
@@ -236,19 +252,3 @@ def write_index(fetcher: Fetcher, out_path: Path) -> int:
         w.writeheader()
         w.writerows(rows)
     return len(rows)
-
-
-# ---------------------------------------------------------------- hooks still to wire (one line each)
-#
-# 1. extract.py, in extract(): add the kind to the dispatch (lazy import avoids a cycle)
-#        from .lic import extract_lic            # first line inside extract()
-#        fn = {..., "lic": extract_lic}
-# 2. normalize.py, in parse(): PARSERS cannot import lic at module level (lic imports normalize), so
-#        if fmt == "lic-xml": from .lic import parse_lic_xml; parser = parse_lic_xml
-#    placed before the PARSERS lookup (or add `from .lic import parse_lic_xml` inside parse()).
-# 3. importer.py: EXT gets   "lic-xml": "lic.xml"
-# 4. fetch.py, in parse_locator(): add
-#        if kind == "lic":
-#            path, sep, line = rest.partition("|")
-#            return Locator("lic", path, line)      # lic:<Author>/<file>.xml|<first line>
-#    and in Locator.__str__:  if self.kind == "lic": return f"lic:{self.source}|{self.place}"

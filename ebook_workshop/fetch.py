@@ -14,6 +14,7 @@ Locators (expansion plan §3.1) name a source and a place in it::
     gutenberg:<ebook-id>#start=…&end=…        a span in a Project Gutenberg text, by anchor lines
     wikisource:<page title>@<revid>           a Wikisource page at a fixed revision
     poetrydb:<author>|<first line>            PoetryDB lookup (witness only)
+    lic:<Author>/<file>.xml|<first line>      Literature in Context TEI (independent witness family)
 """
 
 from __future__ import annotations
@@ -231,6 +232,8 @@ class Locator:
             return base + ("#" + urllib.parse.urlencode(self.params, quote_via=urllib.parse.quote) if self.params else "")
         if self.kind == "poetrydb":
             return f"poetrydb:{self.source}|{self.place}"
+        if self.kind == "lic":
+            return f"lic:{self.source}|{self.place}"
         raise LocatorError(self.kind)
 
 
@@ -263,6 +266,11 @@ def parse_locator(text: str) -> Locator:
         if not sep:
             raise LocatorError(f"expected poetrydb:<author>|<first line>, got {text!r}")
         return Locator("poetrydb", author, line)
+    if kind == "lic":
+        path, sep, line = rest.partition("|")
+        if not sep or not path.endswith(".xml"):
+            raise LocatorError(f"expected lic:<Author>/<file>.xml|<first line>, got {text!r}")
+        return Locator("lic", path, line)
     raise LocatorError(f"unknown locator kind {kind!r}")
 
 

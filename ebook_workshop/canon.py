@@ -573,3 +573,116 @@ def score() -> list[dict]:
     write_csv(CANON / "scores.csv", ["work_id", "historical", "present", "total", "suggested_tier", "pageviews",
                                      "sitelinks", "anthologies"], out)
     return out
+
+
+# ---------------------------------------------------------------- coverage
+
+
+def _split(v: str) -> list[str]:
+    return [x for x in re.split(r"[;,\s]+", v or "") if x]
+
+
+def selection_rows(selection: str) -> list[dict]:
+    """Rows (poet_slug, forms, themes, work_id) for a selection.
+
+    'anthology': every imported poem; 'core': imported poems with tier = core; otherwise a path
+    to a CSV with work_id (and optionally forms, themes) columns, e.g. canon/core-selection.csv.
+    """
+    from .importer import ANTHOLOGY, read_front_matter
+
+    if selection in ("anthology", "core"):
+        rows = []
+        for p in sorted((ANTHOLOGY / "poems").glob("*/*.txt")):
+            m = read_front_matter(p)
+            if selection == "core" and m.get("tier") != "core":
+                continue
+            rows.append({"work_id": f"{p.parent.name}/{p.stem}", "poet_slug": p.parent.name,
+                         "forms": m.get("forms", ""), "themes": m.get("themes", "")})
+        return rows
+    rows = read_csv(Path(selection))
+    for r in rows:
+        r.setdefault("poet_slug", r["work_id"].split("/", 1)[0])
+    return rows
+
+
+def period_of(born: int | None, periods: list[dict]) -> str:
+    if born is None:
+        return "unknown"
+    for p in periods:
+        if born < p["until"]:
+            return p["title"]
+    return periods[-1]["title"] if periods else "unknown"
+
+
+def coverage(selection: str) -> dict[str, dict[str, int]]:
+    """Counts of works per coverage cell (and of poets for regions and voices)."""
+    from .importer import ANTHOLOGY
+
+    book = tomllib.loads((ANTHOLOGY / "book.toml").read_text(encoding="utf-8"))
+    periods = book.get("periods", [])
+    poets = {r["poet_slug"]: r for r in read_csv(CANON / "poets.csv")}
+    rows = selection_rows(selection)
+    out: dict[str, dict[str, int]] = {"period": {}, "region": {}, "voice": {}, "form": {}, "theme": {}}
+    seen_region, seen_voice = set(), set()
+
+    def bump(cell: str, key: str, n: int = 1):
+        out[cell][key] = out[cell].get(key, 0) + n
+
+    for r in rows:
+        slug = r["poet_slug"]
+        p = poets.get(slug, {})
+        born = int(p["born"]) if p.get("born", "").lstrip("-").isdigit() else None
+        bump("period", "anonymous" if slug == "anonymous" else period_of(born, periods))
+        regions = ["anonymous and oral"] if slug == "anonymous" else (_split(p.get("regions", "").replace(" ", "_"))
+                                                                     or ["unknown"])
+        for reg in regions:
+            reg = reg.replace("_", " ")
+            if (slug, reg) not in seen_region:
+                seen_region.add((slug, reg))
+                bump("region", reg)
+        voices = []
+        if p.get("gender") == "female":
+            voices.append("women")
+        if any(t.startswith("black:") for t in p.get("tags", "").split()):
+            voices.append("black")
+        if any(t.startswith("labouring-class") for t in p.get("tags", "").split()):
+            voices.append("labouring-class")
+        for v in voices:
+            if (slug, v) not in seen_voice:
+                seen_voice.add((slug, v))
+                bump("voice", v)
+        for f in _split(r.get("forms", "")):
+            bump("form", f)
+        for t in _split(r.get("themes", "")):
+            bump("theme", t)
+    out["total"] = {"works": len(rows), "poets": len({r["poet_slug"] for r in rows})}
+    return out
+
+
+def coverage_report(selection: str = "anthology") -> int:
+    """Print counts per cell against canon/coverage-targets.toml. Returns 0 (floors are advice)."""
+    targets = tomllib.loads((CANON / "coverage-targets.toml").read_text(encoding="utf-8"))
+    c = coverage(selection)
+    n = c["total"]["works"]
+    print(f"selection {selection}: {n} works by {c['total']['poets']} poets")
+    floor = targets["period"]["min_share"] * n
+    print("\nperiod (works; floor %.0f%%)" % (100 * targets["period"]["min_share"]))
+    for k, v in sorted(c["period"].items(), key=lambda kv: -kv[1]):
+        print(f"  {'  ' if v >= floor else '! '}{v:4d}  {k}")
+    print("\nregion (poets; floor %d each)" % targets["region"]["min_poets"])
+    for reg in targets["region"]["regions"] + sorted(set(c["region"]) - set(targets["region"]["regions"])):
+        v = c["region"].get(reg, 0)
+        print(f"  {'  ' if v >= targets['region']['min_poets'] else '! '}{v:4d}  {reg}")
+    print("\nvoice (poets)")
+    for k, want in targets["voice"].items():
+        v = c["voice"].get(k, 0)
+        print(f"  {'  ' if v >= want else '! '}{v:4d}  {k} (floor {want})")
+    print("\nform (works)")
+    for f in targets["form"]["forms"] + sorted(set(c["form"]) - set(targets["form"]["forms"])):
+        v = c["form"].get(f, 0)
+        print(f"  {'  ' if v >= targets['form']['min_examples'] else '! '}{v:4d}  {f}")
+    print("\ntheme (works)")
+    for t in targets["theme"]["themes"] + sorted(set(c["theme"]) - set(targets["theme"]["themes"])):
+        print(f"  {'  ' if c['theme'].get(t, 0) else '! '}{c['theme'].get(t, 0):4d}  {t}")
+    print("\n'!' marks a cell below its floor.")
+    return 0

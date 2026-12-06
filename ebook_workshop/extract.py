@@ -37,7 +37,10 @@ class Excerpt:
 def extract(loc: Locator | str, fetcher: Fetcher) -> Excerpt:
     if isinstance(loc, str):
         loc = parse_locator(loc)
-    fn = {"se": extract_se, "gutenberg": extract_pg, "wikisource": extract_ws, "poetrydb": extract_poetrydb}
+    from .lic import extract_lic  # lic imports this module
+
+    fn = {"se": extract_se, "gutenberg": extract_pg, "wikisource": extract_ws, "poetrydb": extract_poetrydb,
+          "lic": extract_lic}
     return fn[loc.kind](loc, fetcher)
 
 

@@ -373,6 +373,10 @@ PARSERS = {
 
 
 def parse(excerpt: str, fmt: str) -> Parsed:
+    if fmt == "lic-xml":
+        from .lic import parse_lic_xml  # lic imports this module
+
+        return _drop_section_numbers(parse_lic_xml(excerpt))
     try:
         parser = PARSERS[fmt]
     except KeyError:
