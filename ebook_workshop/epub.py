@@ -54,6 +54,7 @@ class BookMeta:
     rights: str = ""
     description: str = ""
     subjects: list[str] = field(default_factory=list)
+    cover_id: str = ""  # manifest id of the cover image, for the EPUB 2 <meta name="cover"/> fallback
 
 
 def xhtml_page(title: str, body: str, lang: str = "en", css: str = "style.css") -> bytes:
@@ -112,6 +113,8 @@ def _opf(meta: BookMeta, items: list[Item]) -> str:
             md.append(f"<dc:{tag}>{escape(value)}</dc:{tag}>")
     md += [f"<dc:subject>{escape(s)}</dc:subject>" for s in meta.subjects]
     md.append(f'<meta property="dcterms:modified">{_modified()}</meta>')
+    if meta.cover_id:
+        md.append(f'<meta name="cover" content="{escape(meta.cover_id)}"/>')  # Kindle, Calibre
 
     manifest = [
         '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
@@ -241,5 +244,7 @@ def write_epub(
         z.writestr(*entry("OEBPS/nav.xhtml", _nav(meta, toc, landmarks), deflate))
         z.writestr(*entry("OEBPS/toc.ncx", _ncx(meta, toc), deflate))
         for it in items:
-            z.writestr(*entry(f"OEBPS/{it.href}", it.data, deflate))
+            # images are already compressed: store them byte for byte
+            method = zipfile.ZIP_STORED if it.media_type.startswith("image/") else deflate
+            z.writestr(*entry(f"OEBPS/{it.href}", it.data, method))
     return path

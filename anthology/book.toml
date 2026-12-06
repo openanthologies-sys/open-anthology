@@ -10,6 +10,10 @@ date = "2026"
 description = "Poems in English from the Middle Ages to early modernism, each imported from a named public-domain edition and checked against an independent transcription."
 subjects = ["Poetry", "Anthologies", "English poetry", "American poetry"]
 
+# Optional cover image (JPEG or PNG), relative to this file. Made from covers/cover-d-ring.svg
+# by covers/export_cover.ps1. The build includes it byte for byte.
+cover = "cover.jpg"
+
 # Public-domain cutoffs are computed from this year (see ebook_workshop/rights.py).
 as_of = 2026
 

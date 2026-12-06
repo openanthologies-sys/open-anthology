@@ -252,6 +252,22 @@ def build(anth: Anthology, out_dir: Path) -> Path:
     css += "\n/* generated indentation levels */\n" + indent_css(poems) + "\n"
     items.append(Item("css", "style.css", css.encode("utf-8"), "text/css", spine=False))
 
+    # Cover (optional): the image as given, never re-encoded, and a first page that shows it
+    cover_id = ""
+    if cfg.get("cover"):
+        cover_path = anth.root / cfg["cover"]
+        media = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}.get(cover_path.suffix.lower())
+        if media is None:
+            raise ValueError(f"cover must be a JPEG or PNG: {cover_path}")
+        cover_id = "cover-image"
+        href = "images/cover" + cover_path.suffix.lower()
+        items.append(Item(cover_id, href, cover_path.read_bytes(), media, spine=False, properties="cover-image"))
+        cover_body = (
+            '<section class="cover" epub:type="cover">' + NL
+            + f'<img class="cover" src="{href}" alt="{escape(title)}"/>' + NL + "</section>"
+        )
+        items.append(Item("cover", "cover.xhtml", xhtml_page("Cover", cover_body, lang)))
+
     # Title page
     editor = cfg.get("editor", "")
     title_body = (
@@ -340,7 +356,8 @@ def build(anth: Anthology, out_dir: Path) -> Path:
     toc.append(TocEntry("Sources and Rights", "sources.xhtml"))
 
     first_poet = anth.poets[0].file if anth.poets else "contents.xhtml"
-    landmarks = [
+    landmarks = [Landmark("cover", "Cover", "cover.xhtml")] if cover_id else []
+    landmarks += [
         Landmark("toc", "Contents", "contents.xhtml"),
         Landmark("bodymatter", "Start of Content", first_poet),
         Landmark("index", "Index of First Lines", "index-first-lines.xhtml"),
@@ -355,6 +372,7 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         rights=cfg.get("rights", ""),
         description=cfg.get("description", ""),
         subjects=list(cfg.get("subjects", [])),
+        cover_id=cover_id,
     )
     name = f"{cfg.get('slug', 'anthology')}-{cfg['territory']}.epub"
     return write_epub(out_dir / name, meta, items, toc, landmarks)

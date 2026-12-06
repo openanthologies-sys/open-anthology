@@ -58,9 +58,6 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(z.infolist()[0].filename, "mimetype")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class ReproducibleTests(unittest.TestCase):
     def test_two_builds_same_hash(self):
@@ -86,3 +83,36 @@ class ReproducibleTests(unittest.TestCase):
         epub = anthology.build(anth, Path(tempfile.mkdtemp()))
         self.assertEqual(check.structural_check(epub), [])
         self.assertTrue(epub.name.startswith("subset-"))
+
+
+class CoverTests(unittest.TestCase):
+    def test_cover_is_one_manifest_item_and_in_zip(self):
+        import re
+
+        anth = anthology.load(ROOT, "life70")
+        self.assertTrue(anth.config.get("cover"), "book.toml names no cover")
+        epub = anthology.build(anth, Path(tempfile.mkdtemp()))
+        with zipfile.ZipFile(epub) as z:
+            opf = z.read("OEBPS/content.opf").decode("utf-8")
+            items = [i for i in re.findall(r"<item\s[^>]*>", opf) if 'properties="cover-image"' in i]
+            self.assertEqual(len(items), 1)
+            href = re.search(r'href="([^"]+)"', items[0]).group(1)
+            ident = re.search(r'id="([^"]+)"', items[0]).group(1)
+            data = z.read("OEBPS/" + href)
+            self.assertEqual(data, (ROOT / anth.config["cover"]).read_bytes())  # not re-encoded
+            self.assertIn(f'<meta name="cover" content="{ident}"/>', opf)
+            spine = re.findall(r'<itemref idref="([^"]+)"', opf)
+            self.assertEqual(spine[0], "cover")
+            self.assertIn('epub:type="cover" href="cover.xhtml"', z.read("OEBPS/nav.xhtml").decode("utf-8"))
+
+    def test_build_without_cover(self):
+        anth = anthology.load(ROOT, "life70")
+        anth.config.pop("cover", None)
+        epub = anthology.build(anth, Path(tempfile.mkdtemp()))
+        self.assertEqual(check.structural_check(epub), [])
+        with zipfile.ZipFile(epub) as z:
+            self.assertNotIn("cover-image", z.read("OEBPS/content.opf").decode("utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()
