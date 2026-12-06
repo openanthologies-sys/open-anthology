@@ -16,7 +16,10 @@ Rules (owner, 2026-12):
 - No floor pick without a present-day signal (pageviews, sitelinks, a teaching anthology) or an
   owner ``include``. A floor that cannot be met that way is left unmet and reported.
 - At most ``per_poet`` works per poet, ranked within the poet by score; the cap never excludes
-  a work in the top half of the ranking (``Ode on a Grecian Urn``).
+  a work in the top quarter of the ranking (``Ode on a Grecian Urn``). The top half let in
+  fifteen Shakespeare sonnets.
+- A work printed whole in none of the indexed anthologies (known only from Wikidata) needs an
+  ``excerpt`` or an owner ``include``: its length and authorship are unchecked.
 - Forms are tagged only where checkable: an ode or elegy named in the title (14-line sonnets
   are tagged at import, from the line count).
 
@@ -107,6 +110,10 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
             return "not in the public domain in any territory"
         if w.get("book_kind") and not w.get("excerpt"):
             return f"a book ({w['book_kind']}); name an excerpt to make it a candidate"
+        if not w.get("anthologies", "").strip() and not w.get("excerpt"):
+            # known only from Wikidata: nothing shows the poem is short enough to print whole
+            # (Paradise Lost, Confessio Amantis), and authorship is unchecked against a book
+            return "printed whole in no indexed anthology; name an excerpt, or override after checking its length"
         return ""
 
     # a work sharing its Wikipedia article with an earlier one is the same poem
@@ -123,7 +130,7 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                                s["work_id"]))
     ranked = [s for s in scores if s["work_id"] not in excluded | dupes and not blocked(s["work_id"])]
     rank_of = {s["work_id"]: i + 1 for i, s in enumerate(ranked)}
-    exempt = {s["work_id"] for s in ranked[: n // 2]}  # the cap never cuts these
+    exempt = {s["work_id"] for s in ranked[: n // 4]}  # the cap never cuts these
     present = {s["work_id"] for s in ranked if float(s["present"]) > 0}
     chosen: dict[str, str] = {}
     per: dict[str, int] = {}

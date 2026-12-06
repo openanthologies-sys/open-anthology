@@ -1077,10 +1077,14 @@ def _add_wikidata_poems(rows: list[dict], old: dict, poet_of: dict, used: set) -
         if label and _title_key(label) != _title_key(row["title"]):
             row["aliases"] = "; ".join(sorted(set(filter(None, row.get("aliases", "").split("; "))) | {label}))
         row["book_kind"] = "; ".join(BOOK_KINDS[k] for k in wd["kinds"].split() if k in BOOK_KINDS)
-        if wd["published"] and not row.get("first_published"):
+        # a year set by a person stays; one set from Wikidata is refreshed
+        if wd["published"] and (not row.get("first_published") or row.get("pub_evidence", "").startswith("wikidata:")):
             row["first_published"] = wd["published"]
-            row["pub_evidence"] = f"wikidata:{wd['work']} P577" + (f" ({wd['published_note']}; earliest)"
-                                                                     if wd["published_note"] else "")
+            if wd.get("published_via"):
+                row["pub_evidence"] = f"wikidata:{wd['published_via']} P577 (P361 of {wd['work']})"
+            else:
+                row["pub_evidence"] = f"wikidata:{wd['work']} P577" + (f" ({wd['published_note']}; earliest)"
+                                                                         if wd["published_note"] else "")
 
 
 # ---------------------------------------------------------------- present-day signals
@@ -1127,7 +1131,8 @@ BOOK_KINDS = {"Q12106333": "poetry collection", "Q37484": "epic poem",
               "Q571": "book", "Q105420": "anthology", "Q2668072": "collection",
               "Q1279564": "short story collection"}
 WD_POEMS_HEADER = ["work", "label", "title", "author", "author_label", "born", "died", "enwiki", "enwikisource",
-                   "sitelinks", "published", "published_note", "first_line", "kinds", "language_basis"]
+                   "sitelinks", "published", "published_note", "published_via", "first_line", "kinds",
+                   "language_basis"]
 
 
 def _xsd_year(v: str) -> str:
@@ -1190,8 +1195,28 @@ def wikidata_poems(fetcher: Fetcher) -> list[dict]:
             "kinds": " ".join(sorted({q(x) for x in v.get("kinds", "").split()}, key=lambda k: int(k[1:]))),
             "language_basis": basis, "authors": set()})
         w["authors"].add(q(v["author"]))
+        tlang = b.get("title", {}).get("xml:lang", "en")
+        if not tlang.startswith("en") and tlang not in ("ang", "sco", "mul", "und"):
+            # the item describes a translation or edition (Comin' Thro' the Rye: "Jak šla žitem",
+            # 1970): its P577 is not the poem's
+            w["foreign_title"] = tlang
         if v.get("date") and int(v.get("prec", "0")) >= 9:
             w["years"].add(int(v["date"][: v["date"].index("-", 1)]))
+    # A poem first printed in a book: Wikidata often dates the part by a later edition (most of
+    # Shakespeare's sonnet items carry 1840) while the book (P361) carries the first printing.
+    # The book must have the same author (P50): Paradise Lost is also P361 of a series begun in 1559.
+    parts_query = """SELECT ?work ?whole ?wa ?date ?prec WHERE {
+ { ?work wdt:P7937/wdt:P279* wd:Q5185279 } UNION { ?work wdt:P31/wdt:P279* wd:Q5185279 }
+ ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> .
+ ?work wdt:P361 ?whole . ?whole p:P577/psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision ?prec ] .
+ OPTIONAL { ?whole wdt:P50 ?wa } }"""
+    url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": parts_query, "format": "json"})
+    whole_years: dict[str, list[tuple[int, str]]] = {}
+    for b in fetcher.get_json(url)["results"]["bindings"]:
+        if int(b["prec"]["value"]) >= 9 and "wa" in b:
+            d = b["date"]["value"]
+            whole_years.setdefault(q(b["work"]["value"]), []).append(
+                (int(d[: d.index("-", 1)]), q(b["whole"]["value"]), q(b["wa"]["value"])))
     rows = []
     for w in works.values():
         if len(w.pop("authors")) > 1:  # joint or disputed authorship: leave for a person
@@ -1199,6 +1224,13 @@ def wikidata_poems(fetcher: Fetcher) -> list[dict]:
         ys = sorted(w.pop("years"))
         w["published"] = ys[0] if ys else ""
         w["published_note"] = f"P577 years {ys}" if len(ys) > 1 else ""
+        if w.pop("foreign_title", "") and ys:
+            w["published"], w["published_note"] = "", f"P577 years {ys} not used: P1476 title is not English"
+        w["published_via"] = ""
+        whole = min((x for x in whole_years.get(w["work"], []) if x[2] == w["author"]), default=None)
+        if whole and (not ys or whole[0] < ys[0]):
+            w["published"], w["published_via"] = whole[0], whole[1]
+            w["published_note"] = f"P577 of the whole (P361) {whole[1]}" + (f"; the item's own P577 years {ys}" if ys else "")
         rows.append(w)
     rows.sort(key=lambda r: int(r["work"][1:]))
     write_csv(SIGNALS / "wikidata-poems.csv", WD_POEMS_HEADER, rows)

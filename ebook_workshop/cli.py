@@ -95,6 +95,7 @@ def cmd_canon(args: argparse.Namespace) -> int:
     if args.action == "index":
         for name, n in canon.run_indexers(f).items():
             print(f"{name}: {n} entries")
+        print(f"wikidata-poems: {len(canon.wikidata_poems(f))} poems")
     elif args.action == "works":
         print(f"{len(canon.build_works())} works")
     elif args.action == "present":
