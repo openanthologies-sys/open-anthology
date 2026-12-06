@@ -666,6 +666,8 @@ def match_present(fetcher: Fetcher, with_pageviews: bool = True) -> dict[str, in
             score = max(
                 difflib.SequenceMatcher(None, tk, _title_key(c["label"])).ratio(),
                 difflib.SequenceMatcher(None, tk, _title_key(c["enwiki"])).ratio(),
+                # old spellings: "The Tiger" (OBEV) is "The Tyger" (Wikipedia); same author only
+                difflib.SequenceMatcher(None, tk.replace("y", "i"), _title_key(c["enwiki"]).replace("y", "i")).ratio(),
                 difflib.SequenceMatcher(None, fk[:25], _title_key(c["label"])[:25]).ratio(),
                 1.0 if c["first_line"] and first_line_key(c["first_line"])[:25] == fk[:25] else 0,
             )
