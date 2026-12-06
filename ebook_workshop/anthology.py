@@ -114,6 +114,9 @@ def load(root: Path, territory: str = "life70", selection: Path | None = None) -
                 poet=poet.slug,
             )
             ok, reason = rights.allowed(territory, poem.published, poet.died, as_of, work=work, traps=traps)
+            if ok and not poem.pub_evidence.strip():
+                # a year must come from a source (a Wikidata P577, a title page): owner, 2026-12
+                ok, reason = False, "publication year has no pub_evidence"
             if ok:
                 poet.poems.append(poem)
             else:

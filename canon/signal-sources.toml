@@ -104,3 +104,26 @@ historical_saturation = 3.0
 core_historical = 0.25
 core_present = 0.45
 strong_total = 0.5
+
+# Imprint years of the indexed books, read from each book's own title page or verso in the
+# cached Project Gutenberg text (the quoted line is the evidence). A poem printed in one of
+# them was published by that year: `ebook canon choose` uses it for US status while the poem's
+# own first-publication year is still to be sourced. It is never written into a poem.
+# Books whose PG text carries no imprint line (OBEV, Golden Treasury, Oxford Book of Ballads,
+# Georgian Poetry 1911-12, 1913-15, 1918-19 and 1920-22, A Treasury of War Poetry, the Home
+# Book of Verse) are left out: a preface date or a span in the title is not an imprint.
+[printed.pg58992-untermeyer]
+year = 1921
+evidence = "Project Gutenberg #58992, title verso: \"COPYRIGHT, 1919, 1921, BY\""
+
+[printed.pg65807-new-poetry]
+year = 1920
+evidence = "Project Gutenberg #65807, title page: \"THE MACMILLAN COMPANY / 1920\"; PG note \"originally published in 1920\""
+
+[printed.pg9546-georgian-poetry-1916-17]
+year = 1917
+evidence = "Project Gutenberg #9546, title verso: \"Published November 1917\""
+
+[printed.pg11986-negro-poetry]
+year = 1922
+evidence = "Project Gutenberg #11986, title page: \"1922 / Harcourt, Brace and Company,\""

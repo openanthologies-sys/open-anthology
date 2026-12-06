@@ -10,9 +10,14 @@ signals behind it (scores, pageviews, sitelinks, anthologies) and the reason it 
 
 Rules (owner, 2026-12):
 
-- A work is selectable only with a sourced first-publication year (``first_published`` and
-  ``pub_evidence`` in works.csv), in the public domain in at least one territory, and not a
-  book (a collection or epic, ``book_kind``) unless an excerpt is named in ``excerpt``.
+- A work is selectable with a sourced first-publication year (``first_published`` and
+  ``pub_evidence`` in works.csv), or, if an indexed anthology prints it, with the year still
+  to source at import from a title page (owner, 2026-12: ``note`` says "year to source at
+  import"). The build refuses a poem whose year has no ``pub_evidence``.
+- It must be in the public domain in at least one territory. With no year yet: life+70 from
+  the author's death (poets.csv, from Wikidata), US from the imprint of the earliest
+  anthology that prints it (``[printed]`` in signal-sources.toml, quoted from the title page).
+- Not a book (a collection or epic, ``book_kind``) unless an excerpt is named in ``excerpt``.
 - No floor pick without a present-day signal (pageviews, sitelinks, a teaching anthology) or an
   owner ``include``. A floor that cannot be met that way is left unmet and reported.
 - At most ``per_poet`` works per poet, ranked within the poet by score; the cap never excludes
@@ -93,18 +98,27 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
         p = poets.get(slug, {})
         anon = slug == "anonymous"
         pub = _int(w.get("first_published", "")) if w.get("pub_evidence") else None
-        return {"slug": slug, "title": w["title"], "published": pub,
+        bound = None if pub is not None else printed_by(wid)
+        return {"slug": slug, "title": w["title"], "published": pub, "bound": bound,
                 "period": "anonymous" if anon else period_of(_int(p.get("born", "")), periods),
                 "regions": ["anonymous and oral"] if anon else [x for x in p.get("regions", "").split(";") if x],
                 "region_evidence": p.get("region_evidence", ""), "voices": _voices(p),
-                "territory": territory(_int(p.get("died", "")), pub, as_of, anon)}
+                "territory": territory(_int(p.get("died", "")), pub if pub is not None else (bound or (None,))[0],
+                                       as_of, anon)}
+
+    printed = {k: int(v["year"]) for k, v in tomllib.loads(
+        (CANON / "signal-sources.toml").read_text(encoding="utf-8")).get("printed", {}).items()}
+
+    def printed_by(wid: str) -> tuple[int, str] | None:
+        """(year, index) of the earliest imprint among the anthologies that print the work."""
+        return min(((printed[a], a) for a in works[wid].get("anthologies", "").split() if a in printed), default=None)
 
     by_id = {s["work_id"]: s for s in scores}
 
     def blocked(wid: str) -> str:
         """Why a work cannot be selected ('' if it can)."""
         w, i = works[wid], info(wid)
-        if i["published"] is None:
+        if i["published"] is None and not w.get("anthologies", "").strip():
             return "no sourced first-publication year"
         if not i["territory"]:
             return "not in the public domain in any territory"
@@ -144,6 +158,13 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
         chosen[wid] = why
         per[slug] = per.get(slug, 0) + 1
         return True
+
+    def pending(wid: str) -> str:
+        i = info(wid)
+        if i["published"] is not None:
+            return ""
+        b = i["bound"]
+        return "year to source at import" + (f" (printed by {b[0]}: {b[1]})" if b else "")
 
     for wid in included:
         take(wid, "override")
@@ -198,7 +219,7 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                      "form_evidence": old.get(wid, {}).get("form_evidence") or ("title" if title_forms(i["title"]) else ""),
                      "wikidata": w.get("wikidata", ""), "enwiki": w.get("enwiki", ""),
                      "override": old.get(wid, {}).get("override", ""),
-                     "note": blocked(wid) if why == "override" else ""})
+                     "note": blocked(wid) if why == "override" else pending(wid)})
     for wid in excluded:
         if wid in works and wid not in chosen:
             i = info(wid)
