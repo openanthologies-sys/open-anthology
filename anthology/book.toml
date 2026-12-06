@@ -1,0 +1,39 @@
+# Anthology configuration. Poets are placed in the first period whose `until`
+# (birth year, exclusive) is greater than their birth year.
+
+title = "An Open Anthology of Poetry in English"
+subtitle = "Sample Build"
+slug = "open-anthology-of-poetry"
+editor = "The Editors"
+language = "en"
+identifier = "urn:uuid:5b0f6c2e-8f1a-4d3b-9c47-2e6a1d9f7b30"
+date = "2026"
+description = "Poems in English from the Middle Ages to early modernism, all in the public domain, with original headnotes and indexes."
+subjects = ["Poetry", "Anthologies", "English poetry", "American poetry"]
+rights = "The poems in this collection are in the public domain in the United States. The selection, headnotes, and arrangement are the editors' own work."
+
+# Public-domain cutoffs are computed from this year (see ebook_workshop/rights.py).
+as_of = 2026
+
+[[periods]]
+title = "The Middle Ages"
+until = 1500
+
+[[periods]]
+title = "The Sixteenth and Early Seventeenth Centuries"
+until = 1610
+
+[[periods]]
+title = "The Restoration and the Eighteenth Century"
+until = 1750
+
+[[periods]]
+title = "The Romantic Period"
+until = 1800
+
+[[periods]]
+title = "The Victorian Age and Nineteenth-Century America"
+until = 1855
+
+[[periods]]
+title = "The Early Twentieth Century"

@@ -1,0 +1,65 @@
+# ebook-workshop
+
+Tools for processing and creating Kindle-ready ebooks. The first project is
+**An Open Anthology of Poetry in English**: a large, Norton-style survey anthology in
+which every poem is in the public domain.
+
+- [docs/tooling-survey.md](docs/tooling-survey.md): open-source Kindle/EPUB tooling and text sources
+- [docs/prior-art.md](docs/prior-art.md): does this anthology already exist? (No. Closest matches listed.)
+- [docs/anthology-plan.md](docs/anthology-plan.md): scope, copyright rules, editorial policy, milestones
+
+## Quick start
+
+Python 3.11+ and nothing else (the builder uses only the standard library).
+
+```powershell
+python -m ebook_workshop build --check              # world edition: PD in US and life+70
+python -m ebook_workshop build --territory us       # US edition: adds e.g. Frost, Eliot (pre-1931)
+python -m ebook_workshop kindle build\open-anthology-of-poetry.epub   # AZW3 via Calibre
+python -m unittest                                  # tests
+```
+
+With uv you can also use `uv run ebook build`.
+
+Output goes to `build/`. To read it on a Kindle, either:
+
+- **Send to Kindle** (email, app or web): send the `.epub` directly, and Amazon converts it.
+- **USB:** run `ebook kindle` (needs Calibre) and copy the `.azw3` to the device's `documents/` folder.
+
+## Adding poems
+
+```
+anthology/
+  book.toml                         title, identifier, periods, as_of year
+  poets/<poet-slug>.md              front matter (name, born, died) + headnote
+  poems/<poet-slug>/<poem>.txt      front matter + verse
+```
+
+A poem file:
+
+```
+---
+title: Pied Beauty
+published: 1918                     # first publication year: drives the copyright check
+source: Poems of Gerard Manley Hopkins, ed. Robert Bridges (1918)
+source_url: https://...
+verified: no                         # yes once checked line-by-line against scans
+---
+Glory be to God for dappled things—
+   For skies of couple-colour as a brinded cow;
+```
+
+- A blank line starts a new stanza.
+- Leading spaces are indentation (each space renders as 0.5em).
+- `_text_` renders as italics.
+- Long lines get a hanging indent automatically, so wrapped lines on a small screen stay
+  distinguishable from real line breaks.
+
+## External tools
+
+| Tool | Why | Install (this machine) |
+|---|---|---|
+| Java (Temurin 21 JRE) + [EPUBCheck](https://github.com/w3c/epubcheck) 5.4 | Required validation; `build --check` runs it automatically | `winget install EclipseAdoptium.Temurin.21.JRE`; EPUBCheck unzipped to `%LOCALAPPDATA%\Programs\epubcheck`, with user env var `EPUBCHECK_JAR` pointing at `epubcheck.jar` |
+| [Calibre](https://calibre-ebook.com) | `ebook kindle` → AZW3, plus a second renderer | `winget install calibre.calibre` |
+| Kindle Previewer 4 | Amazon's reference renderer (free, not open source). Open the `.epub` in the app. | `winget install Amazon.KindlePreviewer --interactive` (the silent install doesn't take). Installs as an MSIX app with a `kindlepreviewer4` command. The v3-style `-convert` command line returned exit 1 on the first try and hasn't been looked into yet. |
+| [Sigil](https://sigil-ebook.com) | Hand-editing EPUBs (optional) | not installed |

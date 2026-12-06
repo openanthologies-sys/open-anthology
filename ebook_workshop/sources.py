@@ -1,0 +1,174 @@
+"""Source-file formats for poets and poems.
+
+Both are UTF-8 text files with a small front-matter block::
+
+    ---
+    key: value
+    ---
+    body
+
+Poet files (``anthology/poets/<slug>.md``): the body is the headnote, one paragraph
+per blank-line-separated block.
+
+Poem files (``anthology/poems/<poet-slug>/<poem-slug>.txt``): the body is the verse.
+One verse line per text line; a blank line separates stanzas; leading spaces are kept
+as indentation (each space renders as 0.5em); ``_words_`` renders as italics.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+TRUE_WORDS = {"yes", "true", "y", "1"}
+
+
+class SourceError(ValueError):
+    def __init__(self, path: Path, message: str):
+        super().__init__(f"{path}: {message}")
+        self.path = path
+
+
+def split_front_matter(text: str, path: Path) -> tuple[dict[str, str], str]:
+    text = text.lstrip("﻿").replace("\r\n", "\n")
+    if not text.startswith("---\n"):
+        raise SourceError(path, "missing front matter (file must start with '---')")
+    end = text.find("\n---\n", 3)
+    if end == -1:
+        raise SourceError(path, "front matter is not closed with '---'")
+    meta: dict[str, str] = {}
+    for line in text[4:end].split("\n"):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        key, sep, value = line.partition(":")
+        if not sep:
+            raise SourceError(path, f"bad front-matter line {line!r} (expected 'key: value')")
+        meta[key.strip()] = value.strip()
+    return meta, text[end + len("\n---\n"):]
+
+
+def _year(value: str | None, path: Path, key: str) -> int | None:
+    if not value:
+        return None
+    match = re.search(r"-?\d{3,4}", value)
+    if not match:
+        raise SourceError(path, f"{key}: expected a year, got {value!r}")
+    return int(match.group())
+
+
+def _slug(path: Path) -> str:
+    slug = path.stem
+    if not SLUG_RE.match(slug):
+        raise SourceError(path, "file name must be a lowercase-hyphenated slug")
+    return slug
+
+
+@dataclass
+class Line:
+    text: str
+    indent: int = 0  # number of leading spaces in the source
+
+
+@dataclass
+class Poem:
+    slug: str
+    poet: str
+    title: str
+    stanzas: list[list[Line]]
+    published: int | None = None
+    first_line: str = ""
+    order: int = 0
+    collection: str = ""
+    source: str = ""
+    source_url: str = ""
+    verified: bool = False
+    path: Path | None = None
+
+    @property
+    def anchor(self) -> str:
+        return f"poem-{self.slug}"
+
+
+@dataclass
+class Poet:
+    slug: str
+    name: str
+    sort_name: str
+    born: int
+    died: int | None
+    dates: str
+    bio: list[str]
+    poems: list[Poem] = field(default_factory=list)
+    path: Path | None = None
+
+    @property
+    def file(self) -> str:
+        return f"poet-{self.slug}.xhtml"
+
+
+def parse_stanzas(body: str) -> list[list[Line]]:
+    stanzas: list[list[Line]] = []
+    current: list[Line] = []
+    for raw in body.split("\n"):
+        raw = raw.rstrip().expandtabs(4)
+        if not raw.strip():
+            if current:
+                stanzas.append(current)
+                current = []
+            continue
+        stripped = raw.lstrip(" ")
+        current.append(Line(stripped, len(raw) - len(stripped)))
+    if current:
+        stanzas.append(current)
+    return stanzas
+
+
+def load_poet(path: Path) -> Poet:
+    meta, body = split_front_matter(path.read_text(encoding="utf-8"), path)
+    name = meta.get("name") or ""
+    if not name:
+        raise SourceError(path, "'name' is required")
+    born = _year(meta.get("born"), path, "born")
+    if born is None:
+        raise SourceError(path, "'born' is required (used for chronological order)")
+    died = _year(meta.get("died"), path, "died")
+    parts = name.rsplit(" ", 1)
+    default_sort = f"{parts[1]}, {parts[0]}" if len(parts) == 2 else name
+    dates = meta.get("dates") or f"{born}–{died if died is not None else ''}"
+    bio = [" ".join(p.split()) for p in re.split(r"\n\s*\n", body.strip()) if p.strip()]
+    return Poet(
+        slug=_slug(path),
+        name=name,
+        sort_name=meta.get("sort_name") or default_sort,
+        born=born,
+        died=died,
+        dates=dates,
+        bio=bio,
+        path=path,
+    )
+
+
+def load_poem(path: Path, poet_slug: str) -> Poem:
+    meta, body = split_front_matter(path.read_text(encoding="utf-8"), path)
+    stanzas = parse_stanzas(body)
+    if not stanzas:
+        raise SourceError(path, "poem has no text")
+    title = meta.get("title") or ""
+    if not title:
+        raise SourceError(path, "'title' is required")
+    return Poem(
+        slug=_slug(path),
+        poet=poet_slug,
+        title=title,
+        stanzas=stanzas,
+        published=_year(meta.get("published"), path, "published"),
+        first_line=meta.get("first_line") or stanzas[0][0].text.replace("_", ""),
+        order=int(meta.get("order") or 0),
+        collection=meta.get("collection", ""),
+        source=meta.get("source", ""),
+        source_url=meta.get("source_url", ""),
+        verified=meta.get("verified", "").lower() in TRUE_WORDS,
+        path=path,
+    )

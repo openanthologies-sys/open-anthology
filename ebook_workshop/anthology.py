@@ -1,0 +1,293 @@
+"""Build a poetry anthology EPUB from an ``anthology/`` source folder.
+
+Layout::
+
+    anthology/
+      book.toml               title, identifier, periods, as_of year
+      poets/<poet>.md         poet headnote + dates
+      poems/<poet>/<poem>.txt one poem per file
+      style.css               (optional) overrides the packaged stylesheet
+"""
+
+from __future__ import annotations
+
+import re
+import tomllib
+import unicodedata
+from dataclasses import dataclass, field
+from html import escape
+from importlib import resources
+from pathlib import Path
+
+from . import rights
+from .epub import BookMeta, Item, Landmark, TocEntry, write_epub, xhtml_page
+from .sources import Line, Poem, Poet, SourceError, load_poem, load_poet
+
+INDENT_EM = 0.5  # rendered width of one leading space in the source
+HANG_EM = 2.0  # hanging indent for wrapped long lines
+
+
+@dataclass
+class Period:
+    title: str
+    until: int | None = None  # poets born before this year belong here
+    intro: str = ""
+    poets: list[Poet] = field(default_factory=list)
+
+
+@dataclass
+class Excluded:
+    poem: Poem
+    reason: str
+
+
+@dataclass
+class Anthology:
+    root: Path
+    config: dict
+    periods: list[Period]
+    excluded: list[Excluded]
+
+    @property
+    def poets(self) -> list[Poet]:
+        return [p for period in self.periods for p in period.poets]
+
+    @property
+    def poems(self) -> list[Poem]:
+        return [poem for poet in self.poets for poem in poet.poems]
+
+
+def load(root: Path, territory: str = "world") -> Anthology:
+    config = tomllib.loads((root / "book.toml").read_text(encoding="utf-8"))
+    as_of = int(config.get("as_of", 2026))
+
+    poets: dict[str, Poet] = {}
+    for f in sorted((root / "poets").glob("*.md")):
+        poet = load_poet(f)
+        poets[poet.slug] = poet
+
+    excluded: list[Excluded] = []
+    poems_dir = root / "poems"
+    for d in sorted(p for p in poems_dir.iterdir() if p.is_dir()) if poems_dir.exists() else []:
+        poet = poets.get(d.name)
+        if poet is None:
+            raise SourceError(d, f"no matching poets/{d.name}.md")
+        for f in sorted(d.glob("*.txt")):
+            poem = load_poem(f, poet.slug)
+            ok, reason = rights.allowed(territory, poem.published, poet.died, as_of)
+            if ok:
+                poet.poems.append(poem)
+            else:
+                excluded.append(Excluded(poem, reason))
+
+    for poet in poets.values():
+        poet.poems.sort(key=lambda p: (p.order, p.published or 9999, p.title))
+        seen: set[str] = set()
+        for p in poet.poems:
+            if p.anchor in seen:
+                raise SourceError(p.path, "duplicate poem slug")
+            seen.add(p.anchor)
+
+    periods = [Period(**pc) for pc in config.get("periods", [])] or [Period("Poems")]
+    ordered = sorted((p for p in poets.values() if p.poems), key=lambda p: (p.born, p.sort_name))
+    for poet in ordered:
+        for period in periods:
+            if period.until is None or poet.born < period.until:
+                period.poets.append(poet)
+                break
+        else:
+            raise SourceError(poet.path, f"born {poet.born} falls after the last period")
+    periods = [p for p in periods if p.poets]
+    return Anthology(root, config, periods, excluded)
+
+
+# ---------------------------------------------------------------- rendering
+
+_ITALIC = re.compile(r"(?<![\w_])_(?=\S)(.+?)(?<=\S)_(?![\w_])")
+
+
+def inline(text: str) -> str:
+    return _ITALIC.sub(r"<i>\1</i>", escape(text, quote=False))
+
+
+def _indent_class(line: Line) -> str:
+    return f"line i{line.indent}" if line.indent else "line"
+
+
+def render_poem(poem: Poem) -> str:
+    out = [
+        f'<section class="poem" id="{poem.anchor}" epub:type="z3998:poem">',
+        f'<h3 class="poem-title">{inline(poem.title)}</h3>',
+    ]
+    for stanza in poem.stanzas:
+        out.append('<div class="stanza">')
+        out += [f'<p class="{_indent_class(l)}">{inline(l.text)}</p>' for l in stanza]
+        out.append("</div>")
+    if poem.published:
+        out.append(f'<p class="pub-date">{poem.published}</p>')
+    out.append("</section>")
+    return "\n".join(out)
+
+
+def render_poet(poet: Poet) -> str:
+    bio = "\n".join(f"<p>{inline(p)}</p>" for p in poet.bio)
+    poems = "\n\n".join(render_poem(p) for p in poet.poems)
+    return (
+        f'<section class="poet" id="poet-{poet.slug}" epub:type="chapter">\n'
+        f'<h2 class="poet-name">{escape(poet.name)}</h2>\n'
+        f'<p class="poet-dates">{escape(poet.dates)}</p>\n'
+        f'<div class="headnote">\n{bio}\n</div>\n\n{poems}\n</section>'
+    )
+
+
+def indent_css(poems: list[Poem]) -> str:
+    used = sorted({l.indent for p in poems for s in p.stanzas for l in s if l.indent})
+    return "\n".join(
+        f"p.line.i{n} {{ padding-left: {HANG_EM + n * INDENT_EM:g}em; }}" for n in used
+    )
+
+
+def _sort_key(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    text = re.sub(r"^[^\w]+", "", text)
+    return text.casefold()
+
+
+def _index_page(title: str, entries: list[tuple[str, str, str]], lang: str) -> bytes:
+    """entries: (label, detail, href). Grouped under initial letters."""
+    entries = sorted(entries, key=lambda e: (_sort_key(e[0]), e[1]))
+    out = [f'<section class="index" epub:type="index">', f"<h2>{escape(title)}</h2>"]
+    letter = None
+    for label, detail, href in entries:
+        initial = (_sort_key(label)[:1] or "#").upper()
+        if initial != letter:
+            letter = initial
+            out.append(f'<h4 class="index-letter">{escape(letter)}</h4>')
+        out.append(
+            f'<p class="index-entry"><a href="{escape(href)}">{inline(label)}</a>'
+            f'<span class="index-detail"> — {escape(detail)}</span></p>'
+        )
+    out.append("</section>")
+    return xhtml_page(title, "\n".join(out), lang)
+
+
+def build(anth: Anthology, out_dir: Path) -> Path:
+    cfg = anth.config
+    lang = cfg.get("language", "en")
+    title = cfg["title"]
+    subtitle = cfg.get("subtitle", "")
+
+    items: list[Item] = []
+    toc: list[TocEntry] = []
+    poems = anth.poems
+
+    # Stylesheet
+    css_path = anth.root / "style.css"
+    css = (
+        css_path.read_text(encoding="utf-8")
+        if css_path.exists()
+        else resources.files("ebook_workshop").joinpath("style.css").read_text(encoding="utf-8")
+    )
+    css += "\n/* generated indentation levels */\n" + indent_css(poems) + "\n"
+    items.append(Item("css", "style.css", css.encode("utf-8"), "text/css", spine=False))
+
+    # Title page
+    editor = cfg.get("editor", "")
+    title_body = (
+        '<section class="titlepage" epub:type="titlepage">\n'
+        f'<h1 class="book-title">{escape(title)}</h1>\n'
+        + (f'<p class="book-subtitle">{escape(subtitle)}</p>\n' if subtitle else "")
+        + (f'<p class="book-editor">Edited by {escape(editor)}</p>\n' if editor else "")
+        + f'<p class="book-count">{len(poems)} poems by {len(anth.poets)} poets</p>\n'
+        "</section>"
+    )
+    items.append(Item("titlepage", "titlepage.xhtml", xhtml_page(title, title_body, lang)))
+
+    # Contents (HTML, in the reading order: Kindle shows it as the "Contents" landmark)
+    contents = ['<section class="contents" epub:type="toc">', "<h2>Contents</h2>"]
+    for n, period in enumerate(anth.periods, 1):
+        contents.append(f'<p class="toc-period"><a href="part-{n}.xhtml">{escape(period.title)}</a></p>')
+        for poet in period.poets:
+            contents.append(
+                f'<p class="toc-poet"><a href="{poet.file}">{escape(poet.name)}</a> '
+                f'<span class="toc-dates">({escape(poet.dates)})</span></p>'
+            )
+    contents.append('<p class="toc-period"><a href="index-first-lines.xhtml">Index of First Lines</a></p>')
+    contents.append('<p class="toc-period"><a href="index-titles.xhtml">Index of Titles</a></p>')
+    contents.append('<p class="toc-period"><a href="index-poets.xhtml">Index of Poets</a></p>')
+    contents.append('<p class="toc-period"><a href="sources.xhtml">Sources and Rights</a></p>')
+    contents.append("</section>")
+    items.append(Item("contents", "contents.xhtml", xhtml_page("Contents", "\n".join(contents), lang)))
+    toc.append(TocEntry("Contents", "contents.xhtml"))
+
+    # Periods and poets
+    for n, period in enumerate(anth.periods, 1):
+        part_href = f"part-{n}.xhtml"
+        intro = "\n".join(f"<p>{inline(p.strip())}</p>" for p in period.intro.split("\n\n") if p.strip())
+        part_body = (
+            f'<section class="part" epub:type="part">\n<h1 class="part-title">{escape(period.title)}</h1>\n'
+            f"{intro}\n</section>"
+        )
+        items.append(Item(f"part{n}", part_href, xhtml_page(period.title, part_body, lang)))
+        part_entry = TocEntry(period.title, part_href)
+        for poet in period.poets:
+            items.append(Item(f"poet-{poet.slug}", poet.file, xhtml_page(poet.name, render_poet(poet), lang)))
+            part_entry.children.append(
+                TocEntry(
+                    poet.name,
+                    poet.file,
+                    [TocEntry(p.title, f"{poet.file}#{p.anchor}") for p in poet.poems],
+                )
+            )
+        toc.append(part_entry)
+
+    # Indexes
+    first_lines = [(p.first_line, poet.name, f"{poet.file}#{p.anchor}") for poet in anth.poets for p in poet.poems]
+    titles = [(p.title, poet.name, f"{poet.file}#{p.anchor}") for poet in anth.poets for p in poet.poems]
+    poet_idx = [(poet.sort_name, poet.dates, poet.file) for poet in anth.poets]
+    for ident, href, label, entries in (
+        ("idx-first", "index-first-lines.xhtml", "Index of First Lines", first_lines),
+        ("idx-titles", "index-titles.xhtml", "Index of Titles", titles),
+        ("idx-poets", "index-poets.xhtml", "Index of Poets", poet_idx),
+    ):
+        items.append(Item(ident, href, _index_page(label, entries, lang)))
+        toc.append(TocEntry(label, href))
+
+    # Sources and rights
+    src = [
+        '<section class="sources" epub:type="appendix">',
+        "<h2>Sources and Rights</h2>",
+        f"<p>{inline(cfg.get('rights', ''))}</p>",
+    ]
+    for poet in anth.poets:
+        src.append(f'<h4>{escape(poet.name)}</h4>')
+        for p in poet.poems:
+            bits = [f"<i>{inline(p.title)}</i>"]
+            if p.source:
+                bits.append(inline(p.source))
+            if not p.verified:
+                bits.append('<span class="unverified">[text not yet verified]</span>')
+            src.append(f'<p class="source-entry">{". ".join(bits)}</p>')
+    src.append("</section>")
+    items.append(Item("sources", "sources.xhtml", xhtml_page("Sources and Rights", "\n".join(src), lang)))
+    toc.append(TocEntry("Sources and Rights", "sources.xhtml"))
+
+    first_poet = anth.poets[0].file if anth.poets else "contents.xhtml"
+    landmarks = [
+        Landmark("toc", "Contents", "contents.xhtml"),
+        Landmark("bodymatter", "Start of Content", first_poet),
+        Landmark("index", "Index of First Lines", "index-first-lines.xhtml"),
+    ]
+    meta = BookMeta(
+        identifier=cfg["identifier"],
+        title=title if not subtitle else f"{title}: {subtitle}",
+        language=lang,
+        editors=[editor] if editor else [],
+        publisher=cfg.get("publisher", ""),
+        date=str(cfg.get("date", "")),
+        rights=cfg.get("rights", ""),
+        description=cfg.get("description", ""),
+        subjects=list(cfg.get("subjects", [])),
+    )
+    return write_epub(out_dir / f"{cfg.get('slug', 'anthology')}.epub", meta, items, toc, landmarks)
