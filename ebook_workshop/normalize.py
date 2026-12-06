@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 
-VERSION = "1"
+VERSION = "2"
 
 XHTML_NS = "http://www.w3.org/1999/xhtml"
 EPUB_NS = "http://www.idpf.org/2007/ops"
@@ -250,7 +250,7 @@ class _WSParser(HTMLParser):
     @staticmethod
     def _em(style: str) -> float:
         total = 0.0
-        for prop in ("margin-left", "padding-left", "margin-inline-start"):
+        for prop in ("margin-left", "padding-left", "margin-inline-start", "inline-size", "width"):
             m = re.search(prop + r"\s*:\s*([\d.]+)\s*em", style)
             if m:
                 total += float(m.group(1))

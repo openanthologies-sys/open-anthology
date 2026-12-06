@@ -29,7 +29,7 @@ from pathlib import Path
 
 from . import collate as C
 from .extract import Excerpt, ExtractError, extract, pg_body, pg_find_first_line, ws_quality
-from .fetch import REPO, Fetcher, Locator, parse_locator, pg_text
+from .fetch import REPO, FetchError, Fetcher, Locator, parse_locator, pg_text
 from .normalize import VERSION as NORMALIZER_VERSION
 from .normalize import apply_emendations, clean_title, normalize, parse, word_chars
 
@@ -103,6 +103,7 @@ def proofread_reason(ex: Excerpt, info: dict) -> str:
 # ---------------------------------------------------------------- witness resolution
 
 _HEADING = re.compile(r"^\s*(_?\d+\._?\s|[A-Z][A-Z .,'’\-]{3,}$|_[A-Z].*_$)")
+_ATTRIBUTION = re.compile(r"^(?=.*[A-Z]{2})[A-Z][A-Z .,'’\-]*\.$")
 _GLOSS = re.compile(r"\S\]\s")
 
 
@@ -156,6 +157,8 @@ def resolve_pg_witness(fetcher: Fetcher, num: str, copy_body: str, first: str | 
             break
         if k > s and blank >= 2 and len(line) - len(line.lstrip()) < base:
             break
+        if k > s and _ATTRIBUTION.match(line.strip()):
+            break  # "W. SHAKESPEARE." after a poem in an anthology
         blank = 0
         got += 1
         last = k
@@ -323,6 +326,7 @@ def import_poem(
         old.unlink()
     _write(p1, ex.text)
     wit = []
+    failed: list[dict] = []
     for n, wl in enumerate(witnesses, 2):
         wloc = parse_locator(wl) if not wl.startswith("gutenberg:") or "start=" in wl else None
         if wloc is None:  # gutenberg:<n> or gutenberg:<n>#first=… -> resolve anchors
@@ -331,9 +335,17 @@ def import_poem(
             import urllib.parse as up
 
             params = {k: up.unquote(v) for k, v in params.items()}
-            wloc = resolve_pg_witness(fetcher, num, final, params.get("first"),
-                                      int(params["occurrence"]) if "occurrence" in params else None)
-        wex = extract(wloc, fetcher)
+            try:
+                wloc = resolve_pg_witness(fetcher, num, final, params.get("first"),
+                                          int(params["occurrence"]) if "occurrence" in params else None)
+            except (ExtractError, FetchError) as e:
+                failed.append({"locator": wl, "error": str(e)})
+                continue
+        try:
+            wex = extract(wloc, fetcher)
+        except (ExtractError, FetchError) as e:
+            failed.append({"locator": str(wloc), "error": str(e)})
+            continue
         pw = paths.excerpt(n, wex.fmt)
         _write(pw, wex.text)
         wit.append(witness_record(final, wex, source_info(wex, editions), info["family"], pw, adjudications))
@@ -361,6 +373,7 @@ def import_poem(
             **({"dc_source": ex.meta.get("dc_source")} if ex.fmt == "se-xml" else {}),
         },
         "witnesses": wit,
+        "failed_witnesses": failed,
         "emendations": emendations,
         "adjudications": adjudications,
         "scan_checks": scan_checks,

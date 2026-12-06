@@ -1,0 +1,78 @@
+{
+ "poem": "william-blake/the-tyger",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Experience/The Tyger@16427527#start=Tyger%20Tyger%2C%20burning%20bright%2C&end=Dare%20frame%20thy%20fearful%20symmetry%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427527&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6bbfb6cee2d14f25935291912d387a21d5640382c36e7f0aca6cfb8d3b7233c7",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-blake/the-tyger.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Tyger",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/42"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Tyger&oldid=16427527"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Tiger%2C%20tiger%2C%20burning%20bright&end=Dare%20frame%20thy%20fearful%20symmetry%3F&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-blake/the-tyger.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 16,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "poetrydb:William Blake|Tyger Tyger, burning bright,",
+   "format": "poetrydb-json",
+   "url": "https://poetrydb.org/author/William%20Blake/title,author,lines.json",
+   "sha256": "941ece9dc572548e9fcff0fa544c1f9e846319917ca21cf37df74003212d9148",
+   "excerpt": "sources/excerpts/william-blake/the-tyger.3.pdb.json",
+   "source": "poetrydb",
+   "edition": "",
+   "family": "poetrydb",
+   "independent": false,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 15,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619"
+ ]
+}

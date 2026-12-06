@@ -24,6 +24,8 @@ def needs_human(prov: dict) -> list[str]:
         out += [r for r in prov["level_reasons"] if r.startswith("not") or "not from" in r]
     if not prov["witnesses"]:
         out.append("only one source")
+    for w in prov.get("failed_witnesses", []):
+        out.append(f"witness locator failed: {w['locator']}: {w['error']}")
     for w in prov["witnesses"]:
         for d in w["substantive"]:
             if d["status"] != "accepted":

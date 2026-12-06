@@ -67,7 +67,7 @@ class Fetcher:
     ):
         self.cache_dir = cache_dir
         self.manifest_path = manifest
-        self.opener = opener or (lambda req: urllib.request.urlopen(req, timeout=120))
+        self.opener = opener or (lambda req: urllib.request.urlopen(req, timeout=60))
         self.delay = delay
         self.offline = offline
         self.clock = clock
@@ -113,16 +113,25 @@ class Fetcher:
             if wait > 0:
                 self.sleep(wait)
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "identity"})
-        self.requests += 1
-        try:
-            with self.opener(req) as resp:
-                data = resp.read()
-        except urllib.error.HTTPError as e:
-            raise FetchError(f"HTTP {e.code} for {url}") from e
-        except urllib.error.URLError as e:
-            raise FetchError(f"{e.reason} for {url}") from e
-        finally:
-            self._last[host] = self.clock()
+        for attempt in range(4):
+            self.requests += 1
+            try:
+                with self.opener(req) as resp:
+                    data = resp.read()
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 503) and attempt < 3:
+                    # back off as the server asks (Retry-After), or 30 s, 60 s, 120 s
+                    retry = e.headers.get("Retry-After", "") if e.headers else ""
+                    self.sleep(float(retry) if retry.isdigit() else 30.0 * 2**attempt)
+                    continue
+                raise FetchError(f"HTTP {e.code} for {url}") from e
+            except urllib.error.URLError as e:
+                raise FetchError(f"{e.reason} for {url}") from e
+            except (TimeoutError, OSError) as e:
+                raise FetchError(f"{type(e).__name__} for {url}") from e
+            finally:
+                self._last[host] = self.clock()
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         (self.cache_dir / self.cache_name(url)).write_bytes(data)
         self._record(url, data)

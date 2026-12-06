@@ -101,10 +101,88 @@
   "bytes": 675367,
   "fetched": "2026-12-06"
  },
+ "https://archive.org/download/completepoetical01keat/completepoetical01keat_djvu.txt": {
+  "file": "a062c7900994d8dffcb7f730.txt",
+  "sha256": "d1df0d5fa8bf604f73f246b3c49d0c0c697336b139e0c2af63df2830d2c2e8b9",
+  "bytes": 808303,
+  "fetched": "2026-12-06"
+ },
+ "https://archive.org/download/poemsofjohndonne01donn_1/poemsofjohndonne01donn_1_djvu.txt": {
+  "file": "4e055842a80946e2a893c450.txt",
+  "sha256": "0749f3a2d41691b3ae1e8c3f9519ba6b9c38e7cf704fcda9aabf469079ed7430",
+  "bytes": 978895,
+  "fetched": "2026-12-06"
+ },
+ "https://archive.org/metadata/completepoetical01keat/metadata": {
+  "file": "e8fb2ec52cb5423a13749d3b.bin",
+  "sha256": "fef83e7b297c6066fbc5dff0a3da1480bc9cc8664b3e514399211e552044f9c9",
+  "bytes": 1584,
+  "fetched": "2026-12-06"
+ },
+ "https://archive.org/metadata/leavesgrass03whitgoog/metadata": {
+  "file": "b04d2f2a1e223a77044b1c84.bin",
+  "sha256": "49fb8fea8d654451b6e2ec72157307251fee68587f9a210b4f36ff97c1f62be9",
+  "bytes": 1327,
+  "fetched": "2026-12-06"
+ },
+ "https://archive.org/metadata/poemsofjohndonne01donn_1/metadata": {
+  "file": "884dfd715cf8db95c1bb510f.bin",
+  "sha256": "40c83831284c68320586e0758e154d31d8ddaec401e3c76a8da44f9c55687026",
+  "bytes": 1982,
+  "fetched": "2026-12-06"
+ },
+ "https://catalog.hathitrust.org/api/volumes/brief/recordnumber/004135080.json": {
+  "file": "7d42db38fc014329ea60ce83.json",
+  "sha256": "71d92d2455ef7f65b9553ac7b3e3c590f1a714cb2317361bb9bedf1d725c39db",
+  "bytes": 1505,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10274820&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "25975ff7ad210268b68575d8.php",
+  "sha256": "4cb8f3710867aa9079555489eb9de9ecd8349a88578ca44ec75c792448dc92fe",
+  "bytes": 8756,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13980707&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "0bed6cf0b5e62930c2aa7b6e.php",
+  "sha256": "b489b9a7c218a21db1d5437b8bc2ff5c1c3ffc1833fb1dbb56cea269a17a868a",
+  "bytes": 12034,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15697264&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "5f7a80516887a1d096b4e4c7.php",
+  "sha256": "7ef36ac3ebc04fab52fb753052f0c9920024fb6eb2f64cbff36c404a099c806c",
+  "bytes": 20057,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15697279&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "ad0e80c01bce73e9cdc09cc2.php",
+  "sha256": "7589638f4b42bd947bd4ad6d99d6b5902a523c1bdf8a6d3ac393f3eea3a0d198",
+  "bytes": 16619,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15822691&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "ee2bf798177098ecb9e1b9d8.php",
+  "sha256": "83586f1002264c51ffa8c1a09077c35619968ff1233b4a92cdb5ef27667650ca",
+  "bytes": 16736,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15995913&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "0699713b5376452372443d12.php",
+  "sha256": "5b1017abe211af5e6ac243d9ea3b76d4abe09cf2d52ddd4048d081b5044aefeb",
+  "bytes": 23900,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427527&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "d1a75da2f47b62509f4a940e.php",
   "sha256": "6bbfb6cee2d14f25935291912d387a21d5640382c36e7f0aca6cfb8d3b7233c7",
   "bytes": 15848,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593179&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "68f2535c00a577780fb47822.php",
+  "sha256": "62a8b5a7db05fc920c0db68455939c7bbac425c0299219785a0b196847fd9775",
+  "bytes": 12002,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Tyger&prop=text%7Crevid%7Cdisplaytitle": {
@@ -113,10 +191,88 @@
   "bytes": 12999,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Collected+Poems+of+Robert+Frost+%281930%29%2FThe+Road+Not+Taken": {
+  "file": "052b5941bbe4b95c288861cc.php",
+  "sha256": "c7314956b9c893d43dec17b639f8d3b7c79bca5911587c11e39b2481140d5b03",
+  "bytes": 220,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Holy+Sonnets%2FHoly+Sonnet+10": {
+  "file": "f8e4a947eca061e75191dded.php",
+  "sha256": "5d554227a0f639d598937ca2ed16fff7fb4c8b8a849c765fc3568ee1ae3f0809",
+  "bytes": 196,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Leaves+of+Grass+%281882%29%2FWhispers+of+Heavenly+Death%2FA+Noiseless+Patient+Spider": {
+  "file": "8e59458f994e69820b6629e3.php",
+  "sha256": "153ee25461c858b060279fa23ad9a358c93311493c0b3492c451effe7b9f9b78",
+  "bytes": 246,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Mountain+Interval%2FThe+Road+Not+Taken": {
+  "file": "9dee91e2a5be75479b7ef521.php",
+  "sha256": "8999a4d05bb18fb186d0b38197d90d3a6cbfae7164cbbd2912360af7c37588a0",
+  "bytes": 203,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Poems+of+Gerard+Manley+Hopkins%2FPied+Beauty": {
+  "file": "0c0259c623606e2731b9935e.php",
+  "sha256": "7774daa51a79791efab24a929c88d2fbdece1ec2c8ce0967e0f105ce616e5619",
+  "bytes": 208,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Rosalind+and+Helen%2C+A+Modern+Eclogue+%281819%29%2FSonnet": {
+  "file": "6f99fd8c2a2cc369b2347ee0.php",
+  "sha256": "0c0340929ee42ea3ba33c5491b799a44d9f2ddf3752c10e9317bd75918bc5bcf",
+  "bytes": 220,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Tyger": {
   "file": "e352893541940370fb787edd.php",
   "sha256": "d9b41b8982b2395976ddc4308f4e05bedd75dbfac7cf0e024c72362b7c212a7c",
   "bytes": 242,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Examiner+%28London%29%2FOzymandias": {
+  "file": "b6eb5089ffee0f62b8bc2489.php",
+  "sha256": "4a05b74fa0ccc7c6395dffa2c3cc8b54246f735f7cf1df07a6be3a7c3f82f920",
+  "bytes": 202,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22A+noiseless+patient+spider%22": {
+  "file": "78e9f966fd4c252cfac3fb77.php",
+  "sha256": "b91d988c9ff4e3d0cde5ccd48451420ce6ca6f206c37878bfac0ca78830743ec",
+  "bytes": 2405,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22Death+be+not+proud%22": {
+  "file": "219a5d5968f23313da018578.php",
+  "sha256": "07d6cb7aa544ab7301cf4961a9617d9277453a9f0a00118b6ed978c021f005e9",
+  "bytes": 1391,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22Glory+be+to+God+for+dappled+things%22": {
+  "file": "45955482d8ca5311ded4d892.php",
+  "sha256": "2ad4c85b14bbed6a0b65d1d6d639f40cf1e10a4f98f1f9f82a702b6733202ea6",
+  "bytes": 627,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22Ozymandias%22+Shelley+%22traveller+from+an+antique+land%22": {
+  "file": "421632592fbde3e103008e3e.php",
+  "sha256": "992659b39f2a835f661365e5a045da0c6626dfd81375cca74d23435e7d16e190",
+  "bytes": 5001,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22Shall+I+compare+thee+to+a+summer%22": {
+  "file": "ae2ddca65b6658d7a090f171.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srsearch=%22Two+roads+diverged+in+a+yellow+wood%22": {
+  "file": "19bb8215b1b648d201bbe3d7.php",
+  "sha256": "927f5b9d31455d2de46ef8908e4f882d43f7092663d0c8f38f95846b087e76c7",
+  "bytes": 1192,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srsearch=Tyger+Tyger+burning+bright": {
@@ -131,10 +287,106 @@
   "bytes": 4619,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ALeaves+of+Grass+%281882%29.djvu": {
+  "file": "4b61ef14d78f42eb6653d7f2.php",
+  "sha256": "5222524579f9006631dc0460c5930c937b46308d4d4425e4cc97f6e2defee3b7",
+  "bytes": 1066,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3APoems+of+Gerard+Manley+Hopkins%2C+1918.djvu": {
+  "file": "bd745f897960d60a7103953f.php",
+  "sha256": "2b760be24a33e2c2006890bb9c78dbd46c2306ce3d775a6f55d99b9badd7e2da",
+  "bytes": 8312,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ARobert+Frost+-+Collected+Poems+%281930%29.pdf": {
+  "file": "6129fb33f40dfa2b5c7c33c0.php",
+  "sha256": "d2dad4b15091e4617e05fffb63757563b706c32156bf1c76b76bcdc5b902cb6a",
+  "bytes": 1483,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ARosalind+and+Helen+%28Shelley%29.djvu": {
+  "file": "b51e8496e247c4681f2dc1e1.php",
+  "sha256": "a38156a4d7f9aaa0e69af14c6309ade259d0cf3d36932d33ac1080ffa38b87fd",
+  "bytes": 894,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ASongs+of+Innocence+and+of+Experience%2C+copy+Z%2C+1826+%28Library+of+Congress%29.pdf": {
   "file": "4b62abec2ca522a8719e968f.php",
   "sha256": "8d41f8bf0831088a4eda8597195f55f88154f7316bff14ede0188900d582255a",
   "bytes": 831,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/100/": {
+  "file": "7cb7406b5751515399410dbe.bin",
+  "sha256": "e3e3e6d6df37518dde64afa488c7890f70d270f52f2cb66c3e119e2081e0b825",
+  "bytes": 606,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/0/100/100-0.txt": {
+  "file": "e0f402b8900f096257bdc40b.txt",
+  "sha256": "a023115c2d4e2ee12221bdd780fdf2ac5a864fe225948656f51f8be462c7fffb",
+  "bytes": 5422721,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/9/8/11986/": {
+  "file": "a8f7e2c9b2382694888d9570.bin",
+  "sha256": "02eff84b77e3c3de235b0d4b1be4fefb95a21d25ad92ed98f5ff8746e6b30272",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt": {
+  "file": "1242ea01f287dad174738462.txt",
+  "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+  "bytes": 211659,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/0/1304/": {
+  "file": "fe3dda8b11cc14a707af9649.bin",
+  "sha256": "196051bf25127f6796b83e6625f37fe6a2cd8212359520170987cdb15d8a2e9e",
+  "bytes": 383,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/0/1304/1304.txt": {
+  "file": "5a2bb58d4efbaec204cc92b8.txt",
+  "sha256": "2fbd1d4ced5f73c87255bf57feab1bb40cbbb0f8e88422b43d915017e3e4bb7e",
+  "bytes": 1170850,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/1322/": {
+  "file": "beff25bda006b70ed9aa9a90.bin",
+  "sha256": "ae77827050ad89c6f58b74b2af6cedb4bce78fc8398e4c6a7b3f6931d8a0cb8d",
+  "bytes": 493,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/1322/1322-0.txt": {
+  "file": "fecaf39b89cb7ab50f5299c1.txt",
+  "sha256": "5c4221e465249cac0e5e2f93fedfbd619f25f213210ae5622ae9245cfe3b285d",
+  "bytes": 760829,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/4/13240/": {
+  "file": "bbfcbd36c135973e927f0d51.bin",
+  "sha256": "b67daddb3af6fc1176c75054bfb8581848363a6e5adbcd4231ebe5120c3ecaa1",
+  "bytes": 501,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/3/2/4/13240/13240-0.txt": {
+  "file": "53951f12dff9e6b2f75a7dc5.txt",
+  "sha256": "b7b17831dde2663fa8f9b0a22686e523746bfea188d2086891352e01a3cc656f",
+  "bytes": 1480371,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/5/5/15553/": {
+  "file": "752973806cd7532d54a35fea.bin",
+  "sha256": "9200a526a88fc0edee8da2e6d36f2e9ffa7242d57b0f93e5612dc1ac579ee8d5",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/5/5/5/15553/15553-8.txt": {
+  "file": "b2c15cc1d936c88a304c3ebb.txt",
+  "sha256": "8cd8e0788bd98e5ea28bab958b5bc221f7435b6e9d5697f09dce31cd3a6d00dd",
+  "bytes": 251191,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/1/9/2/2/19221/": {
@@ -149,6 +401,24 @@
   "bytes": 520670,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/2/2/4/0/22403/": {
+  "file": "6611fe63aef09512533c8fea.bin",
+  "sha256": "bf67c02dbf376e802c4ba8d50b5ea7ae7dafc467859e2968881ef783a94f9089",
+  "bytes": 623,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/2/4/0/22403/22403-8.txt": {
+  "file": "7117d76fbfe1fdae18693e97.txt",
+  "sha256": "493aa8b1a3e37dddba9d09a7f818d376ec0233666528a1e65ef5de7868760258",
+  "bytes": 192571,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/2/4/4/22447/": {
+  "file": "4077a1bb6a11438dad1388de.bin",
+  "sha256": "893487b93fcdbd4475e08e5f2ce5fa01bab1abd19a8eb3caaccc99f217e88bff",
+  "bytes": 841,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/2/6/1/2619/": {
   "file": "25bc2fb47fbba58fa68c3027.bin",
   "sha256": "b89880f41b0e143d79a728d58af59ef7062f10a196b3df149ebe15bc0e6d2948",
@@ -159,6 +429,90 @@
   "file": "1f4aea85148fc4bf4b5840fa.txt",
   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
   "bytes": 663240,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2620/": {
+  "file": "14335e479b5013fa7efc8868.bin",
+  "sha256": "43b47dd64914364dbf1de705f1830ad9293fe632f1c8f5e2064e6af293b7220d",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt": {
+  "file": "2b0ec2bffe97727a08fd607b.txt",
+  "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+  "bytes": 960102,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2621/": {
+  "file": "487b813231ff1071a8a443ed.bin",
+  "sha256": "2e9ee04d4827be89ac3a5906e8ae668c131de6227c4e95eea4cb84634dfb57e3",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt": {
+  "file": "9536cdc376f3e0812517cd86.txt",
+  "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+  "bytes": 609282,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2622/": {
+  "file": "15712b9893d5a9f66e6afd5b.bin",
+  "sha256": "cf2253cc8fff6236ace687bde8b61e26bdb20dc727f8223c87bd1b620071ad96",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/2/2622/2622-0.txt": {
+  "file": "98c2d0c4ee73b0ff572f4a3e.txt",
+  "sha256": "0aea3be1d68a7df1ec40442bd98e958f9fb88cfc5b8333337b86ea15c9c87f4e",
+  "bytes": 415473,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/3/4/29345/": {
+  "file": "7f1fbb91faa11a42ee9597af.bin",
+  "sha256": "02c5e9286e6cf179860e884c6686cb12c9734bb0c3a6d74c15b424100db4ee2d",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/9/3/4/29345/29345-8.txt": {
+  "file": "0354fbcacf0e1d659fbd11b8.txt",
+  "sha256": "33074c7a9c0d4e8d90b36542c31224e3d8489899be44fcf4c066ace0b98de20c",
+  "bytes": 92295,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/2/3/30235/": {
+  "file": "b914bc39afae9355bed745e3.bin",
+  "sha256": "bbcb29698b29090bd7cb3788ac70a5016f3992f7fbaa304b19f930514df9f4d8",
+  "bytes": 849,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/2/3/30235/30235-0.txt": {
+  "file": "805da350a6b2494efba15804.txt",
+  "sha256": "1d95f3d9f223c1f58acc286c62f797f53d925faf2ea92d3a01f76cdbec7d3a3c",
+  "bytes": 504769,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/3/7/32373/": {
+  "file": "3c3bf5695122b948c063f798.bin",
+  "sha256": "c37164ef8b14569c544dc9299d94cf9a1cb60cf823d0c554213da9df179fd1d4",
+  "bytes": 617,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/2/3/7/32373/32373-0.txt": {
+  "file": "08bfd6397b0d1f8744df9bf1.txt",
+  "sha256": "754550f693390d28722420f84c98878dd4e7003fd66fea69053887ebde3a0bae",
+  "bytes": 592776,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/9/9/58992/": {
+  "file": "7c8ebf80f423beb6a9dd40b0.bin",
+  "sha256": "315de51182a07f2654f575eaac52fd9d3d6028c55e8710200f49598c4462397f",
+  "bytes": 624,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt": {
+  "file": "d29c94e311626729a3280ca5.txt",
+  "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+  "bytes": 679398,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/6/6/6/1/66619/": {
@@ -179,6 +533,24 @@
   "bytes": 52331,
   "fetched": "2026-12-06"
  },
+ "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/content.opf": {
+  "file": "4a714ad4a61839b004c3deb9.opf",
+  "sha256": "c3357a30e1621ad15d79953a19835ff1bdd3c52ee5ba6a4a28a7876d4efc9004",
+  "bytes": 10643,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/text/divine-poems.xhtml": {
+  "file": "4427e13fc96168b6a0e4fa16.xhtml",
+  "sha256": "87ed28f23163d6722279dcec641d15a30592564850883d511815d605740d4a15",
+  "bytes": 120869,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/toc.xhtml": {
+  "file": "67712131b7b023dc693b0c97.xhtml",
+  "sha256": "3fc9ba561d3bd54eabe77b70af253ae38a78c08d2b4e6b8e0d92334e7716fbe9",
+  "bytes": 31059,
+  "fetched": "2026-12-06"
+ },
  "https://raw.githubusercontent.com/standardebooks/john-keats_poetry/master/src/epub/content.opf": {
   "file": "e3fef5e9eea722cbeb55c36c.opf",
   "sha256": "93648a312ddb7e8d369e07e577c921b8e38b4b107dff5aa296f729c0420f9af6",
@@ -197,10 +569,94 @@
   "bytes": 45180,
   "fetched": "2026-12-06"
  },
+ "https://raw.githubusercontent.com/standardebooks/walt-whitman_leaves-of-grass/master/src/epub/content.opf": {
+  "file": "0cb6182f1da22dcab32d48e5.opf",
+  "sha256": "aed96b84b7e2e81c2d25bcb7b56348d7108d1e30cf4ea35bc767c74bc0f98ee2",
+  "bytes": 15721,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/walt-whitman_leaves-of-grass/master/src/epub/text/whispers-of-heavenly-death.xhtml": {
+  "file": "220e804bacb85099d10a5296.xhtml",
+  "sha256": "554692ff1d28ebcb5cd54c86d65639c6a3849279fe7b52e5ca5938d549aa09ad",
+  "bytes": 24216,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/walt-whitman_leaves-of-grass/master/src/epub/toc.xhtml": {
+  "file": "60d9c8b94f13e50e1692d0be.xhtml",
+  "sha256": "80ec366182b091edb7262a4f975a1d75d503a76cbb9ed540debc031bf383264d",
+  "bytes": 81632,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/content.opf": {
+  "file": "619a1abb783c8dd03f2d3c2f.opf",
+  "sha256": "db6953c9cb22fd5dd59cb2304a2903e260931c18466fb73ee1fcd02959af5593",
+  "bytes": 9757,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml": {
+  "file": "c1787432e3bc8fe4b6ec13f1.xhtml",
+  "sha256": "96eff6fd4b0d05f7ccfba4d33a8b75e2aa1f8834442e43fd9a05097101f588fb",
+  "bytes": 205284,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/toc.xhtml": {
+  "file": "da73b8909578ab3325b576cd.xhtml",
+  "sha256": "c19711cd54b839bfbe91b62bf9bd4be8243a8a4fb4aeb8ee0814670bc3e25145",
+  "bytes": 20404,
+  "fetched": "2026-12-06"
+ },
  "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv": {
   "file": "c9eacd71e3e1b9eb9809dd08.csv",
   "sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6",
   "bytes": 21290329,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q662166%7CQ1933024%7CQ2088281%7CQ2503329%7CQ2527863%7CQ4658656%7CQ7191467&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "1a9f115cea87f6e092aa6139.php",
+  "sha256": "616aff854f4fc4bcb7a0d6e17ddf47407c48b57bc0eae230883a78f8e19c17fd",
+  "bytes": 78147,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=A+Noiseless+Patient+Spider&language=en&limit=5&format=json": {
+  "file": "f9be53ed840abb4cb4930181.php",
+  "sha256": "15a475bd72bfbc4776a76a45c3f2972000a866c9739f6efd18eb7b2706a5a51c",
+  "bytes": 544,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Death+Be+Not+Proud&language=en&limit=5&format=json": {
+  "file": "7bc4fddb14a16fce052ba054.php",
+  "sha256": "bee18b2519c04ab29630edf12b6a18c6618890adfec68e5540bd25d618ec1310",
+  "bytes": 2386,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ozymandias&language=en&limit=5&format=json": {
+  "file": "17bff62671d5477ae75146b4.php",
+  "sha256": "81603b358f5ccd0b855e06ec986a39d2ed6c5be734cf98ccc283a8ae350f1ef5",
+  "bytes": 2311,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Pied+Beauty&language=en&limit=5&format=json": {
+  "file": "d63b4b62ee2933b8d04dd120.php",
+  "sha256": "f27ef8b45484b16a6b4cf55a4499a6cbe868e8a91f8605b7f2437f429d0e9273",
+  "bytes": 925,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Sonnet+18&language=en&limit=5&format=json": {
+  "file": "80a94265204744beb10c650d.php",
+  "sha256": "787d6fd6af472623558772a6cf3aa60fce08c3f94db337696f0cd1bc7de5dc37",
+  "bytes": 1688,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=The+Road+Not+Taken&language=en&limit=5&format=json": {
+  "file": "88429df8aee1d1ac908602bf.php",
+  "sha256": "97f3f52c77ef8337642175ab8a1724cc77d331d2a8877f55878ba8dffafe1c2f",
+  "bytes": 2376,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=The+Tyger&language=en&limit=5&format=json": {
+  "file": "fd08026c23a1721feeef713d.php",
+  "sha256": "a5d4ef1627028d193142faedd82f8f0caf91f1efc137d1199a61eba84a08983e",
+  "bytes": 2275,
   "fetched": "2026-12-06"
  }
 }

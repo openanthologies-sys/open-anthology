@@ -1,0 +1,69 @@
+# WP10: the seven sample poems, re-imported from named editions. Each entry is a locator into
+# a cached source (copy) plus witnesses; `ebook import --batch` does the copying.
+# `published` comes from Wikidata P577 of the work item where it exists; otherwise it is an
+# upper bound taken from the copy-text edition, and pub_evidence says so.
+
+[[poem]]
+poet = "william-shakespeare"
+slug = "sonnet-18"
+title = "Sonnet 18"
+copy = "se:william-shakespeare_poetry#sonnet-18"
+witnesses = ["gutenberg:19221", "gutenberg:66619"]
+published = 1609
+pub_evidence = "wikidata:Q2527863 P577"
+wikidata = "Q2527863"
+
+[[poem]]
+poet = "john-donne"
+slug = "holy-sonnet-10"
+title = "Holy Sonnet X"
+copy = "se:john-donne_poetry#holy-sonnet-10"
+witnesses = ["gutenberg:66619"]
+published = 1633
+pub_evidence = "wikidata:Q2088281 P577"
+wikidata = "Q2088281"
+
+[[poem]]
+poet = "william-blake"
+slug = "the-tyger"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Experience/The Tyger@16427527#start=Tyger%20Tyger%2C%20burning%20bright%2C&end=Dare%20frame%20thy%20fearful%20symmetry%3F"
+witnesses = ["gutenberg:66619", "poetrydb:William Blake|Tyger Tyger, burning bright,"]
+published = 1794
+pub_evidence = "wikidata:Q2503329 P577"
+wikidata = "Q2503329"
+
+[[poem]]
+poet = "percy-bysshe-shelley"
+slug = "ozymandias"
+copy = "wikisource:Rosalind and Helen, A Modern Eclogue (1819)/Sonnet@13980707#start=I%20met%20a%20traveller%20from%20an%20antique%20land&end=The%20lone%20and%20level%20sands%20stretch%20far%20away.&title=OZYMANDIAS."
+witnesses = ["gutenberg:19221"]
+published = 1818
+pub_evidence = "wikidata:Q662166 P577"
+wikidata = "Q662166"
+
+[[poem]]
+poet = "gerard-manley-hopkins"
+slug = "pied-beauty"
+copy = "wikisource:Poems of Gerard Manley Hopkins/Pied Beauty@6593179#start=Glory%20be%20to%20God%20for%20dappled%20things%E2%80%94&end=Praise%20him."
+witnesses = ["gutenberg:22403"]
+published = 1918
+pub_evidence = "not later than the copy-text edition (sources/editions.toml, Poems of Gerard Manley Hopkins, 1918); Wikidata Q7191467 has no P577"
+wikidata = "Q7191467"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "a-noiseless-patient-spider"
+copy = "wikisource:Leaves of Grass (1882)/Whispers of Heavenly Death/A Noiseless Patient Spider@15822691#start=A%20noiseless%20patient%20spider%2C&end=Till%20the%20gossamer%20thread%20you%20fling%20catch%20somewhere%2C%20O%20my%20soul.&title=A%20NOISELESS%20PATIENT%20SPIDER."
+witnesses = ["se:walt-whitman_leaves-of-grass#a-noiseless-patient-spider"]
+published = 1868
+pub_evidence = "wikidata:Q4658656 P577"
+wikidata = "Q4658656"
+
+[[poem]]
+poet = "robert-frost"
+slug = "the-road-not-taken"
+copy = "wikisource:Collected Poems of Robert Frost (1930)/The Road Not Taken@15697264#start=Two%20roads%20diverged%20in%20a%20yellow%20wood%2C&end=And%20that%20has%20made%20all%20the%20difference."
+witnesses = ["gutenberg:29345"]
+published = 1915
+pub_evidence = "wikidata:Q1933024 P577"
+wikidata = "Q1933024"

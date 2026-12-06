@@ -25,3 +25,94 @@ note = "Witness only: the impression transcribed is dated 1931."
 [source."pg:19221"]
 edition = "The Golden Treasury, ed. Francis Turner Palgrave"
 family = "pg:19221 (Golden Treasury)"
+
+# ---- WP10 samples
+[source."ws:Rosalind and Helen (Shelley).djvu"]
+edition = "Percy Bysshe Shelley, Rosalind and Helen, A Modern Eclogue (1819) (London, Printed for C. and J. Ollier, 1819)"
+edition_year = 1819
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Rosalind_and_Helen_(Shelley).djvu&oldid=12914451 (Index page fields; scan of the title page linked there)"
+family = "ws:Rosalind and Helen (Shelley).djvu"
+
+[source."ws:Poems of Gerard Manley Hopkins, 1918.djvu"]
+edition = "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)"
+edition_year = 1918
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems of Gerard Manley Hopkins, 1918.djvu"
+
+[source."ws:Leaves of Grass (1882).djvu"]
+edition = "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)"
+edition_year = 1882
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+family = "ws:Leaves of Grass (1882).djvu"
+
+[source."ws:Robert Frost - Collected Poems (1930).pdf"]
+edition = "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)"
+edition_year = 1930
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)"
+family = "ws:Robert Frost - Collected Poems (1930).pdf"
+
+[source."se:william-shakespeare_poetry"]
+edition = "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition"
+edition_year = 1887
+evidence = "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)"
+family = "pg:100"
+
+[source."se:john-donne_poetry"]
+edition = "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)"
+edition_year = 1912
+evidence = "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+family = "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)"
+
+[source."se:john-keats_poetry"]
+edition = "The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition"
+edition_year = 1900
+evidence = "https://archive.org/details/completepoetical01keat (title page and copyright page 'Copyright, 1900'; named in the SE content.opf dc:source)"
+family = "se:john-keats_poetry"
+
+[source."se:walt-whitman_leaves-of-grass"]
+family = "pg:1322"
+note = "Witness only: the print edition behind PG #1322 is not named in the file; the IA scan named by SE has an unreliable catalog date."
+
+[source."pg:22403"]
+edition = "Poems of Gerard Manley Hopkins Now First Published, ed. Robert Bridges (1918)"
+family = "pg:22403"
+note = "Witness only. Produced by Lewis Jones (credits line in the PG file); not a Distributed Proofreaders production."
+
+[source."pg:29345"]
+edition = "Robert Frost, Mountain Interval (1916)"
+family = "pg:29345"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by David Starner, Katherine Ward and the Online Distributed Proofreading Team')"
+
+[source."pg:58992"]
+edition = "Modern American Poetry, ed. Louis Untermeyer"
+family = "pg:58992"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Richard Tonsing, David Starner, Stephen Hope and the Online Distributed Proofreading Team')"
+note = "Witness only: Untermeyer died 1977, so his selection and notes are not life+70 public domain."
+
+[source."pg:32373"]
+edition = "The Golden Treasury, ed. Francis Turner Palgrave"
+family = "pg:32373 (Golden Treasury)"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Sankar Viswanathan, Juliet Sutherland, and the Online Distributed Proofreading Team')"
+note = "Same anthology as PG #19221 in a different transcription; the two are not independent for poems whose text Palgrave fixed."
+
+[source."pg:15553"]
+edition = "The Golden Treasury of American Songs and Lyrics, ed. Frederic Lawrence Knowles"
+family = "pg:15553"
+proofread = "Distributed Proofreaders (PG file credits)"
+
+[source."pg:11986"]
+edition = "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)"
+family = "pg:11986"
+
+[source."pg:2619"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2620"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2621"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2622"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 4"
+family = "pg:2619-2622 (Home Book of Verse)"

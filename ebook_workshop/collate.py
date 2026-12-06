@@ -53,6 +53,16 @@ def word_key(token: str) -> str:
     return t
 
 
+_APOS = re.compile(r"(?<=\w)['’](?=\w)|(?<=\w)['’]$")
+
+
+def elided_e(raw: str, other_key: str) -> bool:
+    """True if restoring an elided "e" at each apostrophe in ``raw`` gives ``other_key``."""
+    if not _APOS.search(raw):
+        return False
+    return word_key(_APOS.sub("e", raw).replace(" ", "")) == other_key or         "".join(word_key(t) for t in _APOS.sub("e", raw).split()) == other_key
+
+
 def tokens(line: str) -> list[str]:
     line = line.replace("_", " ")
     out = []
@@ -137,6 +147,8 @@ def collate(copy_body: str, witness_body: str) -> Collation:
         kb = "".join(k for k, _, _ in B[j1:j2])
         if ka == kb:
             continue  # compounding / hyphenation / word division only
+        if elided_e(" ".join(t for _, t, _ in A[i1:i2]), kb) or elided_e(" ".join(t for _, t, _ in B[j1:j2]), ka):
+            continue  # wander’st / wanderest, whisp’ring / whispering, th’ / the
         ca = A[i1][2] if i1 < i2 else None
         cb = B[j1][2] if j1 < j2 else None
         line_a = ca if ca is not None else (A[i1 - 1][2] if i1 else 0)

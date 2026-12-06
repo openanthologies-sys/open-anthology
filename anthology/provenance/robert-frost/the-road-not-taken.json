@@ -1,0 +1,59 @@
+{
+ "poem": "robert-frost/the-road-not-taken",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Collected Poems of Robert Frost (1930)/The Road Not Taken@15697264#start=Two%20roads%20diverged%20in%20a%20yellow%20wood%2C&end=And%20that%20has%20made%20all%20the%20difference.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15697264&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7ef36ac3ebc04fab52fb753052f0c9920024fb6eb2f64cbff36c404a099c806c",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/the-road-not-taken.1.ws.html",
+  "source": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "edition": "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)",
+  "edition_year": 1930,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Road Not Taken",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Robert Frost - Collected Poems (1930).pdf/149"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Collected+Poems+of+Robert+Frost+%281930%29%2FThe+Road+Not+Taken&oldid=15697264"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:29345#start=_Two%20roads%20diverged%20in%20a%20yellow%20wood%2C&end=And%20that%20has%20made%20all%20the%20difference._",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/9/3/4/29345/29345-8.txt",
+   "sha256": "33074c7a9c0d4e8d90b36542c31224e3d8489899be44fcf4c066ace0b98de20c",
+   "excerpt": "sources/excerpts/robert-frost/the-road-not-taken.2.pg.txt",
+   "source": "pg:29345",
+   "edition": "Robert Frost, Mountain Interval (1916)",
+   "family": "pg:29345",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:29345",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

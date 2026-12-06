@@ -40,3 +40,37 @@ def find(fetcher: Fetcher, source: str, text: str, context: int = 12) -> int:
         return 0
     print("source must be pg:<n> or ws:<title>")
     return 2
+
+
+def ws_index_entry(fetcher: Fetcher, index: str) -> str:
+    """A sources/editions.toml stanza for a Wikisource scan index, built from the Index page's fields."""
+    import re
+
+    title = "Index:" + index
+    d = fetcher.get_json(wikisource_api({"action": "query", "titles": title, "prop": "revisions",
+                                         "rvprop": "ids|content", "rvslots": "main"}))
+    page = d["query"]["pages"][0]
+    rev = page["revisions"][0]["revid"]
+    text = page["revisions"][0]["slots"]["main"]["content"]
+    fields = {}
+    for k in ("Title", "Author", "Editor", "Publisher", "Address", "Year", "Volume"):
+        m = re.search(r"^\|\s*" + k + r"\s*=(.*)$", text, re.M)
+        v = m.group(1).strip() if m else ""
+        v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
+        v = re.sub(r"''+", "", v)
+        fields[k] = re.sub(r"\{\{[^}]*\}\}", "", v).strip()
+    bits = [fields["Author"], fields["Title"]]
+    if fields["Volume"]:
+        bits.append(f"vol. {fields['Volume']}")
+    if fields["Editor"]:
+        bits.append(f"ed. {fields['Editor']}")
+    imprint = ", ".join(x for x in (fields["Address"], fields["Publisher"], fields["Year"]) if x)
+    edition = ", ".join(b for b in bits if b) + (f" ({imprint})" if imprint else "")
+    year = re.search(r"\d{4}", fields["Year"])
+    url = f"https://en.wikisource.org/w/index.php?title={title.replace(' ', '_')}&oldid={rev}"
+    out = [f'[source."ws:{index}"]', f'edition = "{edition}"']
+    if year:
+        out.append(f"edition_year = {year.group()}")
+    out.append(f'evidence = "{url} (Index page fields; scan of the title page linked there)"')
+    out.append(f'family = "ws:{index}"')
+    return "\n".join(out) + "\n"

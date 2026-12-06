@@ -72,6 +72,7 @@ words = [
   ["agonize", "agonise"],
   ["ago", "agone"],
   ["seize", "sieze"],
+  ["desert", "desart"],
 ]
 
 # Suffix rules applied when the whole word is not in the table: [from, to, unless].

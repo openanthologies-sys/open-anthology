@@ -231,7 +231,14 @@ def extract_ws(loc: Locator, fetcher: Fetcher) -> Excerpt:
     excerpt = prefix + html[a:b]
     if b < len(html):
         excerpt += "\n"
-    title = loc.params.get("title") or loc.source.rsplit("/", 1)[-1]
+    if p.get("title"):
+        # the title must be a heading in the page above the start of the poem
+        hits = [c for c in chunks if c[0] == _plain(p["title"]) and c[1] <= a]
+        if not hits:
+            raise ExtractError(f"{loc}: title anchor not found above the start anchor")
+        title = hits[-1][0]
+    else:
+        title = loc.source.rsplit("/", 1)[-1]
     pr = parse_ws_html(excerpt)
     meta = {
         "revid": loc.place,
