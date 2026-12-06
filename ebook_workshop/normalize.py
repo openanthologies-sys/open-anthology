@@ -202,6 +202,7 @@ def parse_se_xml(excerpt: str) -> Parsed:
 _SKIP_CLASSES = (
     "pagenum", "ws-noexport", "wst-header", "licenseContainer", "mw-references-wrap",
     "reference", "mw-editsection", "noprint", "wst-sidenote", "ws-sidenote", "printfooter",
+    "wst-pline",  # {{pline}}: the printed line number in the margin
 )
 _BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "dd", "dt", "blockquote",
           "center", "tr", "table", "ul", "ol", "dl", "section", "pre"}

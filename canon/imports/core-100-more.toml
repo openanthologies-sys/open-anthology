@@ -367,7 +367,7 @@ tier = "core"
 poet = "epes-sargent"
 work_id = "epes-sargent/a-life-on-the-ocean-wave"
 copy = "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%21&end=A%20life%20on%20the%20ocean%20wave%21"
-witnesses = ["gutenberg:2621#first=A%20life%20on%20the%20ocean%20wave%2C"]
+witnesses = ["gutenberg:2621#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21", "gutenberg:16436#first=A%20life%20on%20the%20ocean%20wave%2C"]
 wikidata = "Q4657737"
 tier = "core"
 published = 1904

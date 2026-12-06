@@ -11447,6 +11447,48 @@
   "bytes": 27783,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195": {
+  "file": "d4ce2ed03c048ee96eba1b4b.php",
+  "sha256": "d8ad74d2e48135d46d6a5b3bafe6ba490a315b5f15b58cbf47e0ec562a91566e",
+  "bytes": 1913,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/79": {
+  "file": "a0be2f76c2ca9c580f446a65.php",
+  "sha256": "6662ba676b91ccca7a53e0f478c3a1b5604f2d20182ae00e6854b48b26574cb1",
+  "bytes": 4147,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65": {
+  "file": "c3222f85a2e0057f3977b454.php",
+  "sha256": "de6fd3d7d8d4bf80e6fa22455a0fef511bfa1677b96079cc9fc512c752f0c736",
+  "bytes": 2223,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66": {
+  "file": "e5acecb9c40bba57f0b3238b.php",
+  "sha256": "a22b0b949e96b268a9341cafcc5d5ebce43e6d506d6103d14839ed2c91737c41",
+  "bytes": 2264,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67": {
+  "file": "7ad35029db84ca435d5b1075.php",
+  "sha256": "da50861cb152f672f0014e987a912d35e74fdefd9939ebb524678b3dcec8ea51",
+  "bytes": 2536,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AFive_excellent_love_songs.pdf/7": {
+  "file": "b0ad452e1ea061950801bad6.php",
+  "sha256": "e7643318e4e4fb96e79b9876b8b160b80dc25d036ead67d8da18aafc82868245",
+  "bytes": 1591,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AFive_excellent_love_songs.pdf/8": {
+  "file": "aaedbf3f50c7f74a8ee288ad.php",
+  "sha256": "62fec51330e032c18bcd835509e8941d3b683c0503ddaee3c413b43641e7a0f6",
+  "bytes": 1809,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/108": {
   "file": "6a87b4babbadb5fd80109467.php",
   "sha256": "a4969a34a3b5f8eaee9e59e0e151c51fadfc18a099fc2e63f1bbe7ced18a69de",
@@ -11537,6 +11579,36 @@
   "bytes": 1870,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87": {
+  "file": "746217734a41c3b86ca6e257.php",
+  "sha256": "e8e9dbe9516c7d1d757edf0ae6ea9bc41c8bd7bfdb64a8564da06f1d6ba5cce5",
+  "bytes": 1938,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96": {
+  "file": "e231262fb5e191d84e9938ee.php",
+  "sha256": "1f727adec3e4c874e92cd97f2f9d2d2c8415a0285f977474246a919016954d06",
+  "bytes": 1856,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99": {
+  "file": "1e6902b6c229ada885565257.php",
+  "sha256": "bc07cd051c01e52622d08854b5c84591ae107efb9d43fc7cb0df503ee92a65f9",
+  "bytes": 1836,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AHarlem_Shadows_%281922%29.djvu/79": {
+  "file": "e45ba7d7baea94dc731c23e7.php",
+  "sha256": "883a2adebd588d5ce2dd4c4f1226de02c63447f91739b610a48244b10fab82b4",
+  "bytes": 1280,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258": {
+  "file": "b2e3ad0908c1873d3204694d.php",
+  "sha256": "368a520606cbad0f4b7f27bcc921644098e01ddb17dd0a0772d29de8dee5dd93",
+  "bytes": 1656,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3APoems%20by%20William%20Wordsworth%20%281815%29%20Volume%201.djvu/388": {
   "file": "d5214c1ab0d3b23a3f99040b.php",
   "sha256": "4b5a9d43905e3e1b2b52f62c19de6bee4b528cadeb5e987104d7cc9f511b31d3",
@@ -11559,6 +11631,48 @@
   "file": "2c73c07ab4bff140a214e73a.php",
   "sha256": "7c38a4d201581604338f7f47f4baa4c892b027c3c07f1d3cc4fa822c84a7bdbe",
   "bytes": 640,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24": {
+  "file": "1c43677e4a981b4706a3010f.php",
+  "sha256": "edf4de1f6b8212ee1be7769b72e351544b8142aeab5cedc3594d5b819cbc1878",
+  "bytes": 1115,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113": {
+  "file": "2a5c5083470d6e397b224b40.php",
+  "sha256": "23aff6b19153a0a301a8edc8343100ffac3be857e9c5b3eeb4824e6b62db0d31",
+  "bytes": 1733,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289": {
+  "file": "ce74d0437cf3c0b834f9e6aa.php",
+  "sha256": "13b9d83b0eb33692142e8833df3f308d63ee0a5031424b57e1f7620c37fda876",
+  "bytes": 2417,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3ASong_book_%283%29.pdf/21": {
+  "file": "303da8b30362a355ee1213ac.php",
+  "sha256": "c788a8849ebc0261cbea240c4d2968438e50aa2b2f39f24437325fc18a5ea2c0",
+  "bytes": 1688,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9": {
+  "file": "1842a8da8ae010d4823a0ca4.php",
+  "sha256": "e13686653a4524185aab65c96dc179eb2153217eb18fff24d6068552cebf3151",
+  "bytes": 1745,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AThe_book_of_American_negro_poetry.djvu/187": {
+  "file": "a453a5c786b3cfd29bdd105d.php",
+  "sha256": "f597b7b63c7328376980bb64b71d4b4cd1a790699b1c5ba7999bae002c112509",
+  "bytes": 1223,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=content&rvslots=main&format=json&titles=Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103": {
+  "file": "36f3fa13959ba1b382af60d7.php",
+  "sha256": "05ca0e42cd45bf4eef9ee842d2df7cd3f18eb2b4c6ebe8170133aa563e1539ab",
+  "bytes": 1478,
   "fetched": "2026-12-06"
  },
  "https://en.wikisource.org/w/api.php?action=query&prop=revisions|proofread&rvprop=ids|content&rvslots=main&format=json&titles=Page%3AGolden%20Treasury%20of%20English%20Songs%20and%20Lyrics.djvu/20": {
@@ -11937,6 +12051,18 @@
   "file": "4858bff7be1e28f515924233.txt",
   "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
   "bytes": 64032,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/4/3/16436/": {
+  "file": "fdfbda66e14af854deec9b17.bin",
+  "sha256": "8f0dfefc72f3477f19c4ccd9d0a53a3ace2fc4245452477f9eb09d97d7f9d768",
+  "bytes": 733,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/6/4/3/16436/16436-0.txt": {
+  "file": "c7032b77b16427c4af6efb1f.txt",
+  "sha256": "2042a8a1180141ab6025e97b75b02417273e14d1f7518abd1a1530b81d60687a",
+  "bytes": 459989,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/1/6/5/5/16550/": {
@@ -13473,6 +13599,18 @@
   "file": "6d7ed36d8d06e756e1ac7021.txt",
   "sha256": "25956a34e528827635679d13089ead8f7fc0a39d12b2acf47e915a725eb205b2",
   "bytes": 368869,
+  "fetched": "2026-12-06"
+ },
+ "https://poetrydb.org/author,title/Yeats;Byzantium": {
+  "file": "7429102a4d0474128dedd697.bin",
+  "sha256": "f1761c25ad27afeebb2aa61c16df492d8be7e90568a8de863265e09f1822f2fc",
+  "bytes": 35,
+  "fetched": "2026-12-06"
+ },
+ "https://poetrydb.org/author/Mackellar": {
+  "file": "52c8502ee24678624735f0f4.bin",
+  "sha256": "f1761c25ad27afeebb2aa61c16df492d8be7e90568a8de863265e09f1822f2fc",
+  "bytes": 35,
   "fetched": "2026-12-06"
  },
  "https://poetrydb.org/author/William%20Blake/title,author,lines.json": {

@@ -45,8 +45,8 @@
     53,
     52
    ],
-   "identical_lines": 25,
-   "accidental_lines": 11,
+   "identical_lines": 29,
+   "accidental_lines": 16,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -57,56 +57,6 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
-    },
-    {
-     "key": "4:4->",
-     "copy_line": 4,
-     "witness_line": null,
-     "copy": "4",
-     "witness": "",
-     "copy_text": "Thy springs, and dying gales; 4",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "10:10->",
-     "copy_line": 10,
-     "witness_line": null,
-     "copy": "10",
-     "witness": "",
-     "copy_text": "With short shrill shriek flits by on leathern wing; 10",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "15:15->",
-     "copy_line": 15,
-     "witness_line": null,
-     "copy": "15",
-     "witness": "",
-     "copy_text": "Now teach me, maid composed, 15",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "20:20->",
-     "copy_line": 20,
-     "witness_line": null,
-     "copy": "20",
-     "witness": "",
-     "copy_text": "Thy genial loved return! 20",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "25:25->",
-     "copy_line": 25,
-     "witness_line": null,
-     "copy": "25",
-     "witness": "",
-     "copy_text": "And many a Nymph who wreathes her brows with sedge, 25",
-     "witness_text": "",
      "status": "drafted"
     },
     {
@@ -135,7 +85,7 @@
      "witness_line": null,
      "copy": "find",
      "witness": "",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "",
      "status": "drafted"
     },
@@ -145,59 +95,19 @@
      "witness_line": 30,
      "copy": "ruin, ’midst",
      "witness": "time-hallow’d pile, Or upland fallows grey Reflect",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "Cheers the lone heath, or some time-hallow’d pile,",
      "status": "drafted"
     },
     {
-     "key": "30:dreary dells, 30 Whose walls more awful nod By thy religious gleams.->last cool gleam.",
+     "key": "30:dreary dells, Whose walls more awful nod By thy religious gleams.->last cool gleam.",
      "copy_line": 30,
      "witness_line": 32,
-     "copy": "dreary dells, 30 Whose walls more awful nod By thy religious gleams.",
+     "copy": "dreary dells, Whose walls more awful nod By thy religious gleams.",
      "witness": "last cool gleam.",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "Reflect its last cool gleam.",
-     "status": "drafted"
-    },
-    {
-     "key": "35:35->",
-     "copy_line": 35,
-     "witness_line": null,
-     "copy": "35",
-     "witness": "",
-     "copy_text": "That from the mountain’s side, 35",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "40:40->",
-     "copy_line": 40,
-     "witness_line": null,
-     "copy": "40",
-     "witness": "",
-     "copy_text": "The gradual dusky veil. 40",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "45:45->",
-     "copy_line": 45,
-     "witness_line": null,
-     "copy": "45",
-     "witness": "",
-     "copy_text": "While sallow Autumn fills thy lap with leaves; 45",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "49:49->",
-     "copy_line": 49,
-     "witness_line": null,
-     "copy": "49",
-     "witness": "",
-     "copy_text": "So long, regardful of thy quiet rule, 49",
-     "witness_text": "",
-     "status": "drafted"
+     "status": "open"
     },
     {
      "key": "50:smiling Peace,->rose-lipp’d Health",
@@ -246,8 +156,8 @@
     53,
     52
    ],
-   "identical_lines": 26,
-   "accidental_lines": 15,
+   "identical_lines": 31,
+   "accidental_lines": 20,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -258,106 +168,6 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
-    },
-    {
-     "key": "4:4->",
-     "copy_line": 4,
-     "witness_line": null,
-     "copy": "4",
-     "witness": "",
-     "copy_text": "Thy springs, and dying gales; 4",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "10:10->",
-     "copy_line": 10,
-     "witness_line": null,
-     "copy": "10",
-     "witness": "",
-     "copy_text": "With short shrill shriek flits by on leathern wing; 10",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "15:15->",
-     "copy_line": 15,
-     "witness_line": null,
-     "copy": "15",
-     "witness": "",
-     "copy_text": "Now teach me, maid composed, 15",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "20:20->",
-     "copy_line": 20,
-     "witness_line": null,
-     "copy": "20",
-     "witness": "",
-     "copy_text": "Thy genial loved return! 20",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "25:25->",
-     "copy_line": 25,
-     "witness_line": null,
-     "copy": "25",
-     "witness": "",
-     "copy_text": "And many a Nymph who wreathes her brows with sedge, 25",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "30:30->",
-     "copy_line": 30,
-     "witness_line": null,
-     "copy": "30",
-     "witness": "",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "35:35->",
-     "copy_line": 35,
-     "witness_line": null,
-     "copy": "35",
-     "witness": "",
-     "copy_text": "That from the mountain’s side, 35",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "40:40->",
-     "copy_line": 40,
-     "witness_line": null,
-     "copy": "40",
-     "witness": "",
-     "copy_text": "The gradual dusky veil. 40",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "45:45->",
-     "copy_line": 45,
-     "witness_line": null,
-     "copy": "45",
-     "witness": "",
-     "copy_text": "While sallow Autumn fills thy lap with leaves; 45",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "49:49->",
-     "copy_line": 49,
-     "witness_line": null,
-     "copy": "49",
-     "witness": "",
-     "copy_text": "So long, regardful of thy quiet rule, 49",
-     "witness_text": "",
      "status": "drafted"
     },
     {
@@ -387,8 +197,8 @@
     53,
     52
    ],
-   "identical_lines": 26,
-   "accidental_lines": 11,
+   "identical_lines": 31,
+   "accidental_lines": 15,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -399,56 +209,6 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
-    },
-    {
-     "key": "4:4->",
-     "copy_line": 4,
-     "witness_line": null,
-     "copy": "4",
-     "witness": "",
-     "copy_text": "Thy springs, and dying gales; 4",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "10:10->",
-     "copy_line": 10,
-     "witness_line": null,
-     "copy": "10",
-     "witness": "",
-     "copy_text": "With short shrill shriek flits by on leathern wing; 10",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "15:15->",
-     "copy_line": 15,
-     "witness_line": null,
-     "copy": "15",
-     "witness": "",
-     "copy_text": "Now teach me, maid composed, 15",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "20:20->",
-     "copy_line": 20,
-     "witness_line": null,
-     "copy": "20",
-     "witness": "",
-     "copy_text": "Thy genial loved return! 20",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "25:25->",
-     "copy_line": 25,
-     "witness_line": null,
-     "copy": "25",
-     "witness": "",
-     "copy_text": "And many a Nymph who wreathes her brows with sedge, 25",
-     "witness_text": "",
      "status": "drafted"
     },
     {
@@ -477,7 +237,7 @@
      "witness_line": null,
      "copy": "find",
      "witness": "",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "",
      "status": "drafted"
     },
@@ -487,59 +247,19 @@
      "witness_line": 30,
      "copy": "ruin, ’midst",
      "witness": "time-hallowed pile, Or upland fallows gray Reflect",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "Cheers the lone heath, or some time-hallowed pile,",
      "status": "drafted"
     },
     {
-     "key": "30:dreary dells, 30 Whose walls more awful nod By thy religious gleams.->last cool gleam.",
+     "key": "30:dreary dells, Whose walls more awful nod By thy religious gleams.->last cool gleam.",
      "copy_line": 30,
      "witness_line": 32,
-     "copy": "dreary dells, 30 Whose walls more awful nod By thy religious gleams.",
+     "copy": "dreary dells, Whose walls more awful nod By thy religious gleams.",
      "witness": "last cool gleam.",
-     "copy_text": "Or find some ruin, ’midst its dreary dells, 30",
+     "copy_text": "Or find some ruin, ’midst its dreary dells,",
      "witness_text": "Reflect its last cool gleam.",
-     "status": "drafted"
-    },
-    {
-     "key": "35:35->",
-     "copy_line": 35,
-     "witness_line": null,
-     "copy": "35",
-     "witness": "",
-     "copy_text": "That from the mountain’s side, 35",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "40:40->",
-     "copy_line": 40,
-     "witness_line": null,
-     "copy": "40",
-     "witness": "",
-     "copy_text": "The gradual dusky veil. 40",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "45:45->",
-     "copy_line": 45,
-     "witness_line": null,
-     "copy": "45",
-     "witness": "",
-     "copy_text": "While sallow Autumn fills thy lap with leaves; 45",
-     "witness_text": "",
-     "status": "drafted"
-    },
-    {
-     "key": "49:49->",
-     "copy_line": 49,
-     "witness_line": null,
-     "copy": "49",
-     "witness": "",
-     "copy_text": "So long, regardful of thy quiet rule, 49",
-     "witness_text": "",
-     "status": "drafted"
+     "status": "open"
     },
     {
      "key": "52:love->hymn",
