@@ -17,6 +17,30 @@ OUT = REPO / "docs" / "core-100-report.md"
 HELD = REPO / "canon" / "imports" / "core-100-held.txt"
 
 
+def year_kind(ev: str) -> str:
+    """Which kind of evidence a poem's year uses."""
+    if ev.startswith("by ") and "title page" in ev:
+        return "title page of the copy-text edition (upper bound)"
+    if "(P361 of" in ev:
+        return "Wikidata P577 of the book it is part of"
+    if ev.startswith("wikidata:"):
+        return "Wikidata P577"
+    return ev.split(":", 1)[0] if ev else "none"
+
+
+def edition_kind(prov: dict) -> str:
+    """Which kind of evidence names the copy-text edition."""
+    ct = prov.get("copy_text", {})
+    ev = ct.get("edition_evidence", "")
+    if ct.get("format") == "ws-html" or "Index:" in ev:
+        return "Wikisource Index page"
+    if ct.get("format") == "se-xml":
+        return "Standard Ebooks dc:source, title page checked (sources/editions.toml)"
+    if ct.get("format") == "pg-text" or ev.startswith("PG #"):
+        return "Project Gutenberg header / title page"
+    return ev[:40] or "none"
+
+
 def _rank(sel: dict, wid: str) -> int:
     return int(sel.get(wid, {}).get("rank") or 999)
 
@@ -52,15 +76,20 @@ def write(out: Path = OUT) -> dict[str, int]:
          "Build the edition with `python -m ebook_workshop build --territory us --selection selections/core.toml "
          "--check` (or `--territory life70`). The selection admits only `tier = core` poems at level 2 or better.\n",
          f"## In the core tier ({len(core)})\n",
-         "| Work | Poem file | Level | Published | Evidence |", "|---|---|---|---|---|"]
+         "Year and edition evidence follow the owner's rule (plan §3.5): a title-page year from the named "
+         "copy-text edition is an upper bound.\n",
+         "| Work | Poem file | Level | Published | Year evidence | Edition evidence |", "|---|---|---|---|---|---|"]
     for w in core:
-        p, m, _ = poems[w]
-        L.append(f"| {w} | {p} | {m.get('verified')} | {m.get('published')} | {m.get('pub_evidence', '')[:70]} |")
+        p, m, prov = poems[w]
+        L.append(f"| {w} | {p} | {m.get('verified')} | {m.get('published')} | "
+                 f"{year_kind(m.get('pub_evidence', ''))} | {edition_kind(prov)} |")
     L += [f"\n## Imported, waiting for adjudication ({len(pend)}, `tier = core-pending`)\n",
           "Level 1: a witness differs in wording. Drafted adjudications are in canon/adjudications-review.md; "
           "the owner accepts them with `ebook adjudicate accept` (a poem moves to the core tier when it reaches "
           "level 2). `version` drafts mean the witnesses print another version: choose the copy-text.\n",
-          "| Work | Poem file | Drafted adjudications |", "|---|---|---|"]
+          "`supported` and `spelling` drafts are accepted by rule when drafted (plan §3.4); the counts are "
+          "what still waits for the owner.\n",
+          "| Work | Poem file | Waiting for the owner | Year evidence |", "|---|---|---|---|"]
     for w in pend:
         p, _, prov = poems[w]
         cats: dict[str, int] = {}
@@ -70,7 +99,7 @@ def write(out: Path = OUT) -> dict[str, int]:
         what = ", ".join(f"{k} {v}" for k, v in sorted(cats.items())) or (
             f"none: no independent witness ({len(prov.get('failed_witnesses', []))} failed to resolve); "
             "a witness must be found")
-        L.append(f"| {w} | {p} | {what} |")
+        L.append(f"| {w} | {p} | {what} | {year_kind(poems[w][1].get('pub_evidence', ''))} |")
     L += [f"\n## Imported but held back ({len(held)})\n",
           "Taken out of anthology/ because the copy-text has no named edition (a Standard Ebooks collection that "
           "draws on several scans without saying which one this poem follows) or the poem has no sourced year. "

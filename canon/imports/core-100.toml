@@ -285,7 +285,8 @@ copy = "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#the-ancien
 witnesses = ["gutenberg:66619#first=It%20is%20an%20ancient%20Mariner%2C"]
 wikidata = "Q708177"
 tier = "core"
-# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+published = "1798"
+pub_evidence = "wikidata:Q708177 P577"
 
 [[poem]]
 poet = "william-blake"
@@ -410,7 +411,8 @@ copy = "se:edgar-allan-poe_poetry#to-helen?file=text/poetry.xhtml"
 witnesses = ["gutenberg:66619#first=Helen%2C%20thy%20beauty%20is%20to%20me", "gutenberg:2620#first=Helen%2C%20thy%20beauty%20is%20to%20me"]
 wikidata = "Q7810956"
 tier = "core"
-# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+published = "1831"
+pub_evidence = "wikidata:Q7810956 P577"
 
 [[poem]]
 poet = "robert-burns"
