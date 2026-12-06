@@ -1,0 +1,201 @@
+"""Point copy-text locators in Project Gutenberg collected editions (discovery; reviewed before import).
+
+For works the automatic draft could not place (canon/imports/core-100.toml entries with an empty
+``copy``) and works known only from Wikidata, this looks in the poet's own Project Gutenberg
+books (from the catalog CSV, never by crawling gutenberg.org) for the poem: by first line where
+one is known, else by its title as a heading. It proposes an explicit ``gutenberg:<n>#start=…&end=…``
+locator whose anchors are lines copied by code from the text, the line count, and the book's
+title page (for the edition record). A person reviews the table before anything is imported.
+
+Nothing here writes verse: every anchor is a line of the source.
+"""
+
+from __future__ import annotations
+
+import csv
+import difflib
+import io
+import re
+from dataclasses import dataclass, field
+
+from .canon import fold
+from .extract import pg_body, pg_find_first_line
+from .fetch import PG_CATALOG, FetchError, Fetcher, pg_text
+from .normalize import word_chars
+
+VERSE_WORDS = ("poem", "poetical", "poetry", "verse", "ballad", "songs", "lyrics", "sonnets", "odes", "works",
+               "leaves of grass", "idylls")
+
+
+@dataclass
+class Found:
+    work_id: str
+    ebook: str
+    book_title: str
+    start: int
+    end: int
+    title_line: str
+    first: str
+    last: str
+    lines: int
+    how: str
+    loose: bool = False
+    params: dict = field(default_factory=dict)
+
+
+def catalog(fetcher: Fetcher) -> list[dict]:
+    return list(csv.DictReader(io.StringIO(fetcher.get_text(PG_CATALOG))))
+
+
+def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = "", limit: int = 4) -> list[dict]:
+    """The poet's English verse books in the catalog: author entry 'Surname, Forename, born-died'
+    as an author (not editor or contributor); collected editions first."""
+    parts = name.replace(".", " ").split()
+    if not parts:
+        return []
+    surname = parts[-1]
+    out = []
+    for r in cat:
+        if r["Language"] != "en" or r["Type"] != "Text":
+            continue
+        for a in r["Authors"].split(";"):
+            a = a.strip()
+            if "[" in a and not re.search(r"\[(Author|Poet)\]", a):
+                continue
+            m = re.match(r"([^,]+),\s*([^,]+)(?:,\s*(\d{3,4})\??-(\d{3,4})?)?", a)
+            if not m or fold(m.group(1)) != fold(surname):
+                continue
+            if fold(m.group(2)).split()[0][:1] != fold(parts[0])[:1]:
+                continue
+            if born and m.group(3) and abs(int(m.group(3)) - int(born)) > 2:
+                continue
+            t = r["Title"].lower()
+            verse = any(v in t for v in VERSE_WORDS)
+            own = bool(title) and fold(title)[:20] in fold(t)
+            if verse or own:
+                big = any(v in t for v in ("complete", "poetical works", "collected", "poems of", "works of"))
+                out.append((0 if own else 1 if big else 2, -len(t), r))
+            break
+    out.sort(key=lambda x: (x[0], int(x[2]["Text#"])))
+    return [r for _, _, r in out[:limit]]
+
+
+_CAPS_HEAD = re.compile(r"^[A-Z0-9][A-Z0-9 ,.'’:;!?\-—&()]{2,}$")
+
+
+def _is_heading(line: str) -> bool:
+    s = line.strip().strip("_")
+    if not s or len(s) > 70:
+        return False
+    if _CAPS_HEAD.match(s):
+        return True
+    return bool(re.match(r"^[IVXLC]+\.?$", s))
+
+
+def _span(L: list[str], s: int, max_lines: int = 2500) -> tuple[int, bool]:
+    """End line of the poem starting at s: before the next heading that follows a gap of two or
+    more blank lines, or before a gap of four blank lines. (end, loose) — loose if it ran long."""
+    blank, last = 0, s
+    for k in range(s, min(len(L), s + max_lines)):
+        line = L[k]
+        if not line.strip():
+            blank += 1
+            if blank >= 4:
+                return last, False
+            continue
+        if k > s and blank >= 2 and _is_heading(line):
+            return last, False
+        if k > s and re.match(r"^\s*(\[Illustration|FOOTNOTES?:|NOTES?\.?$|\*\s+\*\s+\*)", line):
+            return last, False
+        blank = 0
+        last = k
+    return last, True
+
+
+def _title_hits(L: list[str], title: str) -> list[int]:
+    want = word_chars(title).casefold()
+    want = re.sub(r"^(the|a|an) ", "", want)
+    out = []
+    for i, l in enumerate(L):
+        s = l.strip().strip("_").rstrip(".")
+        if not s or len(s) > 90:
+            continue
+        got = re.sub(r"^(the|a|an) ", "", word_chars(s).casefold())
+        if got and difflib.SequenceMatcher(None, want, got).ratio() >= 0.9:
+            out.append(i)
+    return out
+
+
+def find_in_book(fetcher: Fetcher, num: str, work_id: str, title: str, first_line: str) -> list[Found]:
+    _, text = pg_text(fetcher, num)
+    L = pg_body(text)
+    book = next((l.strip() for l in L if l.strip()), "")
+    found = []
+    starts: list[tuple[int, str]] = []
+    if first_line:
+        for r, i in pg_find_first_line(L, first_line, 0.85)[:4]:
+            starts.append((i, f"first line ({r:.2f})"))
+    if not starts and title:
+        for t in _title_hits(L, title)[:6]:
+            k = next((j for j in range(t + 1, min(len(L), t + 12)) if L[j].strip() and not _is_heading(L[j])), None)
+            if k is not None:
+                starts.append((k, "title heading"))
+    seen = set()
+    for s, how in starts:
+        if s in seen:
+            continue
+        seen.add(s)
+        e, loose = _span(L, s)
+        head = next((L[j] for j in range(s - 1, max(0, s - 12), -1) if L[j].strip()), "")
+        params = {"start": L[s].strip(), "end": L[e].strip()}
+        same = [i for i, l in enumerate(L) if " ".join(l.split()) == " ".join(L[s].split())]
+        if len(same) > 1:
+            params["occurrence"] = str(same.index(s) + 1)
+        ends = [i for i in range(s, e + 1) if " ".join(L[i].split()) == " ".join(L[e].split())]
+        if len(ends) > 1:
+            params["end_occurrence"] = str(len(ends))
+        if head.strip() and _is_heading(head) or (title and _title_hits([head], title)):
+            params["title"] = head.strip()
+        n = sum(1 for x in L[s: e + 1] if x.strip())
+        found.append(Found(work_id, num, book, s, e, head.strip(), L[s].strip(), L[e].strip(), n, how, loose, params))
+    return found
+
+
+def title_page(fetcher: Fetcher, num: str, lines: int = 80) -> dict:
+    """The book's title page as printed in the PG text: the lines up to the contents, the years on
+    them, and the transcriber credit (for 'proofread')."""
+    _, text = pg_text(fetcher, num)
+    head = text[: text.find("*** START")] if "*** START" in text else ""
+    L = pg_body(text)
+    block = []
+    for l in L[:lines]:
+        if re.match(r"^\s*(CONTENTS|TABLE OF CONTENTS|INDEX)\b", l, re.I) and block:
+            break
+        if l.strip():
+            block.append(" ".join(l.split()))
+    years = sorted({int(y) for y in re.findall(r"\b(1[5-9]\d\d)\b", " ".join(block))})
+    credit = next((" ".join(l.split()) for l in (head + "\n".join(L[:40])).splitlines()
+                   if re.search(r"(?i)produced by|distributed proofread", l)), "")
+    return {"lines": block, "years": years, "credit": credit}
+
+
+def locate(fetcher: Fetcher, todo: list[dict], cat: list[dict] | None = None) -> list[Found]:
+    """todo: dicts with work_id, title, first_line, poet name, born, died."""
+    cat = cat if cat is not None else catalog(fetcher)
+    out = []
+    for w in todo:
+        books = poet_books(cat, w["name"], w.get("born", ""), w.get("died", ""), w["title"])
+        hits = []
+        for b in books:
+            try:
+                hits += find_in_book(fetcher, b["Text#"], w["work_id"], w["title"], w.get("first_line", ""))
+            except FetchError as e:
+                print(f"  {w['work_id']}: PG #{b['Text#']}: {e}", flush=True)
+        if hits:
+            out += hits
+            best = min(hits, key=lambda h: (h.loose, h.how != "first line", -h.lines if h.lines < 400 else h.lines))
+            print(f"ok   {w['work_id']}  #{best.ebook} {best.how} {best.lines} lines  {best.first[:40]!r} .. {best.last[:40]!r}",
+                  flush=True)
+        else:
+            print(f"NONE {w['work_id']}  books: {[b['Text#'] for b in books]}", flush=True)
+    return out
