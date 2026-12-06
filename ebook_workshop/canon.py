@@ -75,7 +75,7 @@ def read_csv(path: Path) -> list[dict]:
 
 # ---------------------------------------------------------------- indexers
 
-INDEX_HEADER = ["anthology", "n", "author", "title", "first_line", "line", "last_line"]
+INDEX_HEADER = ["anthology", "n", "author", "author_dates", "title", "first_line", "line", "last_line"]
 
 
 @dataclass
@@ -87,6 +87,7 @@ class Entry:
     first_line: str
     line: int  # 0-based line in the PG body where the verse starts
     last_line: str = ""
+    author_dates: str = ""
 
 
 def _next_nonblank(L: list[str], i: int) -> int:
@@ -115,12 +116,12 @@ def index_obev(fetcher: Fetcher) -> list[Entry]:
     """PG #66619, Oxford Book of English Verse: `_N._ _Title_`, author in capitals above."""
     _, text = pg_text(fetcher, 66619)
     L = pg_body(text)
-    out, author = [], "Anonymous"
+    out, author, dates = [], "Anonymous", ""
     start = next(i for i, l in enumerate(L) if l.startswith("_1._ "))
     for i in range(start, len(L)):
         line = L[i]
         if re.match(r"^[A-Z][A-Z .’'\-,]{3,}$", line) and i + 2 < len(L) and re.search(r"\d{3,4}|b\.|d\.", L[i + 2]):
-            author = line.strip()
+            author, dates = line.strip(), L[i + 2].strip()
         m = re.match(r"^_(\d+)\._(?:\s+_(.*)_)?\s*$", line)
         if not m:
             continue
@@ -132,7 +133,7 @@ def index_obev(fetcher: Fetcher) -> list[Entry]:
             j = _next_nonblank(L, j + 1)
         title = clean_title(m.group(2) or "")
         last = _poem_end(L, j, lambda l: "]" in l or l.startswith("_"))
-        out.append(Entry("pg66619-obev", int(m.group(1)), author, title, L[j].strip(), j, last))
+        out.append(Entry("pg66619-obev", int(m.group(1)), author, title, L[j].strip(), j, last, dates))
     return out
 
 
@@ -193,15 +194,15 @@ def index_untermeyer(fetcher: Fetcher) -> list[Entry]:
     """
     _, text = pg_text(fetcher, 58992)
     L = pg_body(text)
-    toc, author = [], ""
+    toc, author, dates = [], "", ""
     for line in L[:1500]:
-        m = re.match(r"^ ([A-Z][A-Z .’'\-]+?) \(\d{4}", line)
+        m = re.match(r"^ ([A-Z][A-Z .’'\-]+?) \((\d{4}.*?)\)", line)
         if m:
-            author = m.group(1).strip()
+            author, dates = m.group(1).strip(), m.group(2).strip()
             continue
         m = re.match(r"^ {5}(\S.*?)\s{2,}\d+\s*$", line)
         if m and author:
-            toc.append((author, m.group(1).strip()))
+            toc.append((author, dates, m.group(1).strip()))
     body = []
     for i in range(1500, len(L)):
         s_ = L[i].strip()
@@ -210,13 +211,14 @@ def index_untermeyer(fetcher: Fetcher) -> list[Entry]:
             if L[j].startswith("   "):
                 body.append((i, s_, j))
     out, ptr = [], 0
-    for author, title in toc:
+    for author, dates, title in toc:
         key = fold(re.sub(r"^(from|From) ", "", title))
         for k in range(ptr, min(len(body), ptr + 6)):
             if difflib.SequenceMatcher(None, key, fold(body[k][1])).ratio() >= 0.8:
                 _, head, j = body[k]
                 last = _poem_end(L, j, lambda l: False)
-                out.append(Entry("pg58992-untermeyer", len(out) + 1, author, clean_title(head), L[j].strip(), j, last))
+                out.append(Entry("pg58992-untermeyer", len(out) + 1, author, clean_title(head), L[j].strip(), j, last,
+                                 dates))
                 ptr = k + 1
                 break
     return out
@@ -239,3 +241,335 @@ def run_indexers(fetcher: Fetcher, names: list[str] | None = None) -> dict[str, 
         write_csv(SIGNALS / f"{name}.csv", INDEX_HEADER, rows)
         counts[name] = len(rows)
     return counts
+
+
+# ---------------------------------------------------------------- poets
+
+POETS_HEADER = ["poet_slug", "name", "sort_name", "wikidata", "born", "died", "gender", "regions", "tags",
+                "match", "index_names", "anthologies"]
+ANON = re.compile(r"^(anon|anonymous|unknown|traditional|old ballad|the epitaph)\b", re.I)
+
+
+def _index_rows() -> list[dict]:
+    rows = []
+    for name in INDEXERS:
+        rows += read_csv(SIGNALS / f"{name}.csv")
+    return rows
+
+
+def _years(dates: str) -> tuple[int | None, int | None]:
+    ys = [int(y) for y in re.findall(r"\d{4}", dates)]
+    if dates.strip().startswith(("d.", "d ")):
+        return None, (ys[0] if ys else None)
+    return (ys[0] if ys else None), (ys[1] if len(ys) > 1 else None)
+
+
+def poet_groups() -> dict[str, dict]:
+    """Group index author strings by name key; keep the fullest name and any dates."""
+    groups: dict[str, dict] = {}
+    for r in _index_rows():
+        a = r["author"].strip().rstrip(".")
+        if not a or ANON.match(a):
+            continue
+        key = name_key(a)
+        if not key:
+            continue
+        g = groups.setdefault(key, {"names": set(), "dates": set(), "anthologies": set()})
+        g["names"].add(a)
+        if r.get("author_dates"):
+            g["dates"].add(r["author_dates"])
+        g["anthologies"].add(r["anthology"])
+    return groups
+
+
+def _titlecase_name(n: str) -> str:
+    if not n.isupper():
+        return n
+    return " ".join(w if re.match(r"^[A-Z]\.$", w) else w.capitalize() for w in n.split())
+
+
+def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> list[dict]:
+    """Match each poet group to a Wikidata item: search by name, require a human, check years."""
+    from . import wikidata as W
+
+    existing = existing or {}
+    out = []
+    groups = poet_groups()
+    for key in sorted(groups):
+        g = groups[key]
+        full = max(g["names"], key=lambda n: (len(n.replace(".", "")), n))
+        name = _titlecase_name(full)
+        born = died = None
+        for d in sorted(g["dates"]):
+            b, dd = _years(d)
+            born, died = born or b, died or dd
+        prev = existing.get(key)
+        if prev and prev.get("match", "").startswith("manual"):
+            out.append(prev)
+            continue
+        qid, match = "", ""
+        try:
+            hits = W.search(fetcher, re.sub(r"\b(of|OF) [A-Z].*$", "", name) if " of " in name.lower() else name)
+        except Exception:
+            hits = []
+        ids = [h["id"] for h in hits]
+        ents = W.entities(fetcher, ids, "claims|descriptions|labels") if ids else {}
+        best = None
+        for q in ids:
+            e = ents.get(q, {})
+            if "Q5" not in W.item_values(e, "P31"):
+                continue
+            desc = W.description(e).lower()
+            wb, wd = W.year(e, "P569").value, W.year(e, "P570").value
+            score = 0
+            if any(w in desc for w in ("poet", "writer", "author", "hymn", "playwright", "dramatist", "novelist",
+                                       "clergyman", "cleric", "essayist", "critic", "songwriter")):
+                score += 2
+            if born and wb and abs(wb - born) <= 3:
+                score += 3
+            if died and wd and abs(wd - died) <= 3:
+                score += 3
+            if score >= 2 and (best is None or score > best[0]):
+                best = (score, q)
+        if best:
+            qid = best[1]
+            match = "name+dates" if best[0] >= 5 else "name+description"
+        out.append({"key": key, "name": name, "wikidata": qid, "match": match, "index_names": "; ".join(sorted(g["names"])),
+                    "anthologies": " ".join(sorted(g["anthologies"]))})
+    return out
+
+
+# Wikidata country items -> coverage regions (expansion plan §1.4).
+REGION_OF_COUNTRY = {
+    "Q179876": "England", "Q21": "England", "Q174193": "England", "Q161885": "England", "Q145": "England",
+    "Q22": "Scotland", "Q230791": "Scotland", "Q25": "Wales", "Q27": "Ireland", "Q215530": "Ireland",
+    "Q26": "Ireland", "Q31747": "Ireland", "Q30": "United States", "Q16": "Canada", "Q1033": "Canada",
+    "Q408": "Australia and New Zealand", "Q664": "Australia and New Zealand", "Q668": "South Asia",
+    "Q129286": "South Asia", "Q766": "Caribbean", "Q244": "Caribbean", "Q258": "Africa", "Q117": "Africa",
+    "Q1028": "Africa", "Q1033": "Canada",
+}
+FEMALE = "Q6581072"
+AFRICAN_AMERICAN = "Q49085"
+
+
+def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
+    """Write canon/poets.csv: resolve names, then fill facts from Wikidata by QID.
+
+    Rows whose `match` starts with "manual" keep their QID (a person checked it). `tags` is kept.
+    """
+    from . import wikidata as W
+    from .importer import slugify
+
+    path = CANON / "poets.csv"
+    old = {r.get("key") or name_key(r["name"]): r for r in read_csv(path)}
+    resolved = resolve_poets(fetcher, old)
+    for r in extra or []:
+        if r["key"] not in {x["key"] for x in resolved}:
+            resolved.append(r)
+    ents = W.entities(fetcher, [r["wikidata"] for r in resolved if r["wikidata"]])
+    countries: dict[str, dict] = {}
+    rows = []
+    for r in resolved:
+        e = ents.get(r["wikidata"], {}) if r["wikidata"] else {}
+        name = W.label(e) or r["name"]
+        born, died = W.year(e, "P569"), W.year(e, "P570")
+        prev = old.get(r["key"], {})
+        regions = sorted({REGION_OF_COUNTRY[c] for c in W.item_values(e, "P27") if c in REGION_OF_COUNTRY})
+        tags = set(t for t in prev.get("tags", "").split() if t)
+        if AFRICAN_AMERICAN in W.item_values(e, "P172"):
+            tags.add("black:wikidata-P172")
+        if "pg11986-negro-poetry" in r["anthologies"]:
+            tags.add("black:pg11986")
+        parts = name.rsplit(" ", 1)
+        rows.append({
+            "key": r["key"],
+            "poet_slug": prev.get("poet_slug") or slugify(name),
+            "name": name,
+            "sort_name": f"{parts[1]}, {parts[0]}" if len(parts) == 2 else name,
+            "wikidata": r["wikidata"],
+            "born": born.value or "",
+            "died": died.value or "",
+            "gender": "female" if FEMALE in W.item_values(e, "P21") else ("male" if e else ""),
+            "regions": " ".join(prev.get("regions", "").split()) or ";".join(regions),
+            "tags": " ".join(sorted(tags)),
+            "match": r["match"],
+            "index_names": r["index_names"],
+            "anthologies": r["anthologies"],
+        })
+    rows.sort(key=lambda r: r["poet_slug"])
+    write_csv(path, ["key", *POETS_HEADER], rows)
+    return rows
+
+
+# ---------------------------------------------------------------- works
+
+WORKS_HEADER = ["work_id", "poet_slug", "title", "first_line", "first_published", "pub_evidence", "lines",
+                "forms", "themes", "tier", "status", "note", "anthologies", "wikidata", "enwiki"]
+HUMAN_COLUMNS = ("first_published", "pub_evidence", "forms", "themes", "tier", "status", "note", "wikidata", "enwiki")
+
+
+def build_works() -> list[dict]:
+    """Merge index rows into works.csv, one row per (poet, first line). Keeps human columns."""
+    from .importer import slugify
+
+    poets = {r["key"]: r for r in read_csv(CANON / "poets.csv")}
+    old = {r["work_id"]: r for r in read_csv(CANON / "works.csv")}
+    works: dict[tuple[str, str], dict] = {}
+    for r in _index_rows():
+        a = r["author"].strip().rstrip(".")
+        poet = "anonymous" if (not a or ANON.match(a)) else (poets.get(name_key(a), {}).get("poet_slug") or "")
+        if not poet:
+            continue
+        fl = first_line_key(r["first_line"])
+        if not fl:
+            continue
+        k = (poet, fl[:30])
+        w = works.get(k)
+        if w is None:
+            title = r["title"] or typography(r["first_line"].rstrip(",;:"))
+            w = works[k] = {"poet_slug": poet, "title": title, "first_line": typography(r["first_line"]),
+                            "anthologies": set()}
+        w["anthologies"].add(r["anthology"])
+    rows = []
+    used = set()
+    for (poet, _), w in sorted(works.items()):
+        wid = f"{poet}/{slugify(w['title'])}"
+        n = 2
+        while wid in used:
+            wid = f"{poet}/{slugify(w['title'])}-{n}"
+            n += 1
+        used.add(wid)
+        row = {"work_id": wid, "poet_slug": poet, "title": w["title"], "first_line": w["first_line"],
+               "anthologies": " ".join(sorted(w["anthologies"])), "status": "candidate"}
+        prev = old.get(wid, {})
+        for c in HUMAN_COLUMNS:
+            if prev.get(c):
+                row[c] = prev[c]
+        rows.append(row)
+    write_csv(CANON / "works.csv", WORKS_HEADER, rows)
+    return rows
+
+
+# ---------------------------------------------------------------- present-day signals
+
+
+def wikidata_works(fetcher: Fetcher, poet_qids: list[str]) -> list[dict]:
+    """Works by the given authors that have an English Wikipedia article (SPARQL, cached)."""
+    import json
+    import urllib.parse
+
+    out = []
+    qids = sorted(set(q for q in poet_qids if q), key=lambda q: int(q[1:]))
+    for i in range(0, len(qids), 60):
+        values = " ".join(f"wd:{q}" for q in qids[i: i + 60])
+        query = (
+            "SELECT ?work ?label ?author ?article ?sl ?date ?fl WHERE { VALUES ?author { " + values + " } "
+            "?work wdt:P50 ?author . ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> . "
+            "?work wikibase:sitelinks ?sl . OPTIONAL { ?work wdt:P577 ?date } OPTIONAL { ?work wdt:P1922 ?fl } "
+            "?work rdfs:label ?label . FILTER(LANG(?label) = 'en') }"
+        )
+        url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query, "format": "json"})
+        data = json.loads(fetcher.get(url).decode("utf-8"))
+        for b in data["results"]["bindings"]:
+            out.append({
+                "work": b["work"]["value"].rsplit("/", 1)[1],
+                "label": b["label"]["value"],
+                "author": b["author"]["value"].rsplit("/", 1)[1],
+                "enwiki": urllib.parse.unquote(b["article"]["value"].rsplit("/wiki/", 1)[1]).replace("_", " "),
+                "sitelinks": int(b["sl"]["value"]),
+                "date": b.get("date", {}).get("value", "")[:5].lstrip("+"),
+                "first_line": b.get("fl", {}).get("value", ""),
+            })
+    return out
+
+
+def _title_key(t: str) -> str:
+    t = fold(t)
+    t = re.sub(r"\((poem|shelley|keats|blake|.*?)\)", "", t)
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"^(the|a|an) ", "", t.strip()))
+
+
+def match_present(fetcher: Fetcher, with_pageviews: bool = True) -> dict[str, int]:
+    """Link works.csv rows to Wikidata work items; write sitelink and pageview signal files."""
+    from . import wikidata as W
+
+    poets = {r["poet_slug"]: r for r in read_csv(CANON / "poets.csv")}
+    works = read_csv(CANON / "works.csv")
+    wd = wikidata_works(fetcher, [p["wikidata"] for p in poets.values()])
+    by_author: dict[str, list[dict]] = {}
+    for w in wd:
+        by_author.setdefault(w["author"], []).append(w)
+    sl_rows, pv_rows = [], []
+    for row in works:
+        p = poets.get(row["poet_slug"])
+        if not p or not p["wikidata"]:
+            continue
+        cands = by_author.get(p["wikidata"], [])
+        tk, fk = _title_key(row["title"]), first_line_key(row["first_line"])
+        best = None
+        for c in cands:
+            score = max(
+                difflib.SequenceMatcher(None, tk, _title_key(c["label"])).ratio(),
+                difflib.SequenceMatcher(None, tk, _title_key(c["enwiki"])).ratio(),
+                difflib.SequenceMatcher(None, fk[:25], _title_key(c["label"])[:25]).ratio(),
+                1.0 if c["first_line"] and first_line_key(c["first_line"])[:25] == fk[:25] else 0,
+            )
+            if score >= 0.88 and (best is None or score > best[0]):
+                best = (score, c)
+        if not best:
+            continue
+        c = best[1]
+        if not row.get("wikidata"):
+            row["wikidata"], row["enwiki"] = c["work"], c["enwiki"]
+        sl_rows.append({"work_id": row["work_id"], "value": c["sitelinks"], "wikidata": c["work"], "match": f"{best[0]:.2f}"})
+        if with_pageviews:
+            pv = W.pageviews(fetcher, c["enwiki"])
+            if pv is not None:
+                pv_rows.append({"work_id": row["work_id"], "value": pv, "enwiki": c["enwiki"]})
+    write_csv(CANON / "works.csv", WORKS_HEADER, works)
+    write_csv(SIGNALS / "wikidata-sitelinks.csv", ["work_id", "value", "wikidata", "match"], sl_rows)
+    if with_pageviews:
+        write_csv(SIGNALS / "wikipedia-pageviews-2025.csv", ["work_id", "value", "enwiki"], pv_rows)
+    return {"sitelinks": len(sl_rows), "pageviews": len(pv_rows)}
+
+
+# ---------------------------------------------------------------- score
+
+
+def load_signal_sources() -> dict:
+    return tomllib.loads((CANON / "signal-sources.toml").read_text(encoding="utf-8"))
+
+
+def score() -> list[dict]:
+    """Combine signals into historical and present scores; suggest a tier. Writes canon/scores.csv."""
+    cfg = load_signal_sources()
+    works = read_csv(CANON / "works.csv")
+    hist_total = sum(s["weight"] for s in cfg["signal"].values() if s["family"] == "historical")
+    sig = {name: {r["work_id"]: float(r["value"]) for r in read_csv(SIGNALS / f"{name}.csv")}
+           for name, s in cfg["signal"].items() if s["family"] == "present"}
+    out = []
+    for w in works:
+        anth = set(w.get("anthologies", "").split())
+        hist = sum(s["weight"] for name, s in cfg["signal"].items() if s["family"] == "historical" and name in anth)
+        hist = hist / hist_total if hist_total else 0
+        pres = 0.0
+        for name, s in cfg["signal"].items():
+            if s["family"] != "present":
+                continue
+            v = sig[name].get(w["work_id"])
+            if v:
+                pres += s["weight"] * min(1.0, math.log10(1 + v) / s["log_scale"])
+        pres_total = sum(s["weight"] for s in cfg["signal"].values() if s["family"] == "present")
+        pres = pres / pres_total if pres_total else 0
+        t = cfg["tiers"]
+        tier = "core" if hist >= t["core_historical"] and pres >= t["core_present"] else (
+            "strong" if hist + pres >= t["strong_total"] else "")
+        out.append({"work_id": w["work_id"], "historical": f"{hist:.3f}", "present": f"{pres:.3f}",
+                    "total": f"{hist + pres:.3f}", "suggested_tier": tier,
+                    "pageviews": int(sig.get("wikipedia-pageviews-2025", {}).get(w["work_id"], 0)),
+                    "sitelinks": int(sig.get("wikidata-sitelinks", {}).get(w["work_id"], 0)),
+                    "anthologies": w.get("anthologies", "")})
+    out.sort(key=lambda r: -float(r["total"]))
+    write_csv(CANON / "scores.csv", ["work_id", "historical", "present", "total", "suggested_tier", "pageviews",
+                                     "sitelinks", "anthologies"], out)
+    return out

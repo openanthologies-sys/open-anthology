@@ -108,6 +108,7 @@ class Poem:
     forms: list[str] = field(default_factory=list)
     themes: list[str] = field(default_factory=list)
     tier: str = ""
+    published_exact: bool = False  # True when `published` comes from a cited source, not an upper bound
     basis_published: int | None = None
     basis_editor_died: int | None = None
     path: Path | None = None
@@ -226,6 +227,7 @@ def load_poem(path: Path, poet_slug: str) -> Poem:
         forms=_list(meta.get("forms")),
         themes=_list(meta.get("themes")),
         tier=meta.get("tier", ""),
+        published_exact=meta.get("pub_evidence", "").startswith("wikidata:"),
         basis_published=_year(meta.get("basis_published"), path, "basis_published"),
         basis_editor_died=_year(meta.get("basis_editor_died"), path, "basis_editor_died"),
         path=path,

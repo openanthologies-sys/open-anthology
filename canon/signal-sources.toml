@@ -1,0 +1,54 @@
+# Selection signals (expansion plan §1.3). `ebook canon score` combines them with these weights.
+# Historical signals: membership in a period anthology (1 if the work is in it). Present-day
+# signals: log10(1 + value) / log_scale, capped at 1. Scores are advice; a person sets `tier`.
+
+[signal.pg66619-obev]
+family = "historical"
+what = "In The Oxford Book of English Verse 1250-1900, ed. Quiller-Couch (first ed. 1900)"
+source = "Project Gutenberg #66619 (mirror gutenberg.pglaf.org), indexed by ebook_workshop.canon.index_obev"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg19221-golden-treasury]
+family = "historical"
+what = "In The Golden Treasury, ed. Palgrave"
+source = "Project Gutenberg #19221, indexed by ebook_workshop.canon.index_golden_treasury"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg11986-negro-poetry]
+family = "historical"
+what = "In The Book of American Negro Poetry, ed. James Weldon Johnson (1922)"
+source = "Project Gutenberg #11986, indexed by ebook_workshop.canon.index_negro_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg58992-untermeyer]
+family = "historical"
+what = "In Modern American Poetry, ed. Untermeyer (revised edition, 1921)"
+source = "Project Gutenberg #58992, indexed by ebook_workshop.canon.index_untermeyer"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.wikipedia-pageviews-2025]
+family = "present"
+what = "English Wikipedia user pageviews of the poem's own article, January-December 2025"
+source = "Wikimedia REST API per-article monthly pageviews"
+fetched = "2026-12-06"
+weight = 2.0
+log_scale = 5.5   # 10^5.5 ~ 316,000 views a year scores 1
+
+[signal.wikidata-sitelinks]
+family = "present"
+what = "Number of Wikipedia language editions with an article on the poem"
+source = "Wikidata sitelinks via query.wikidata.org"
+fetched = "2026-12-06"
+weight = 1.0
+log_scale = 1.5   # ~30 language editions scores 1
+
+[tiers]
+# Anthology coverage is uneven (the four indexed books overlap little), so membership in one
+# counts. Present-day attention decides "core".
+core_historical = 0.25
+core_present = 0.45
+strong_total = 0.5

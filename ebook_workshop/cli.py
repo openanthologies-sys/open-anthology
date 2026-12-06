@@ -10,7 +10,7 @@ from . import anthology, check
 
 
 def cmd_build(args: argparse.Namespace) -> int:
-    anth = anthology.load(args.source, args.territory)
+    anth = anthology.load(args.source, args.territory, args.selection)
     epub = anthology.build(anth, args.out)
     poems = anth.poems
     unverified = sum(not p.verified for p in poems)
@@ -87,6 +87,39 @@ def cmd_find(args: argparse.Namespace) -> int:
     return discover.find(Fetcher(), args.source, args.text, args.context)
 
 
+def cmd_canon(args: argparse.Namespace) -> int:
+    from . import canon
+    from .fetch import Fetcher
+
+    f = Fetcher(offline=args.offline)
+    if args.action == "index":
+        for name, n in canon.run_indexers(f).items():
+            print(f"{name}: {n} entries")
+    elif args.action == "works":
+        print(f"{len(canon.build_works())} works")
+    elif args.action == "present":
+        print(canon.match_present(f, with_pageviews=not args.no_pageviews))
+    elif args.action == "score":
+        rows = canon.score()
+        print(f"{len(rows)} works scored; suggested core: {sum(r['suggested_tier'] == 'core' for r in rows)}")
+    elif args.action == "coverage":
+        return canon.coverage_report(args.selection)
+    return 0
+
+
+def cmd_poets(args: argparse.Namespace) -> int:
+    from . import canon
+    from .fetch import Fetcher
+
+    rows = canon.sync_poets(Fetcher(offline=args.offline))
+    print(f"{len(rows)} poets; {sum(1 for r in rows if r['wikidata'])} with a Wikidata item")
+    if args.write_files:
+        from . import notes
+
+        notes.write_poet_files(Fetcher(offline=args.offline))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -103,6 +136,7 @@ def main(argv: list[str] | None = None) -> int:
         help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70",
     )
     b.add_argument("--check", action="store_true", help="run checks after building")
+    b.add_argument("--selection", type=Path, help="selection file, e.g. selections/core.toml")
     b.set_defaults(func=cmd_build)
 
     c = sub.add_parser("check", help="structural check + EPUBCheck (if installed)")
@@ -137,6 +171,19 @@ def main(argv: list[str] | None = None) -> int:
     fd.add_argument("text")
     fd.add_argument("--context", type=int, default=12)
     fd.set_defaults(func=cmd_find)
+
+    cn = sub.add_parser("canon", help="selection data: index, works, present, score, coverage")
+    cn.add_argument("action", choices=["index", "works", "present", "score", "coverage"])
+    cn.add_argument("--offline", action="store_true")
+    cn.add_argument("--no-pageviews", action="store_true")
+    cn.add_argument("--selection", default="anthology", help="coverage of: 'anthology' (imported poems) or 'core'")
+    cn.set_defaults(func=cmd_canon)
+
+    ps = sub.add_parser("poets", help="poets sync: canon/poets.csv from Wikidata by QID")
+    ps.add_argument("action", choices=["sync"])
+    ps.add_argument("--offline", action="store_true")
+    ps.add_argument("--write-files", action="store_true", help="also regenerate anthology/poets/*.md")
+    ps.set_defaults(func=cmd_poets)
 
     args = ap.parse_args(argv)
     return args.func(args)

@@ -101,6 +101,12 @@
   "bytes": 675367,
   "fetched": "2026-12-06"
  },
+ "https://api.github.com/repos/LiteratureInContext/LiC-data/git/trees/main?recursive=1": {
+  "file": "a745ef9bf6558e0ac32bce85.bin",
+  "sha256": "ba8eaa4b857db2c898ad31051cfdbbb2cccb03c0b29783c14c98255881e965f6",
+  "bytes": 110688,
+  "fetched": "2026-12-06"
+ },
  "https://archive.org/download/completepoetical01keat/completepoetical01keat_djvu.txt": {
   "file": "a062c7900994d8dffcb7f730.txt",
   "sha256": "d1df0d5fa8bf604f73f246b3c49d0c0c697336b139e0c2af63df2830d2c2e8b9",
@@ -533,6 +539,288 @@
   "bytes": 52331,
   "fetched": "2026-12-06"
  },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Alcott/alcott-little-women.xml": {
+  "file": "ffd70b4d605a919cbe7beb9a.xml",
+  "sha256": "77e7d9ec0108c129b13adb74389be4b23cb81b4a7fa254c33db96f444fb00ecf",
+  "bytes": 558614,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Anonymous/anonymous-gawain.xml": {
+  "file": "0d212386ddd22ceefad38d4c.xml",
+  "sha256": "7c1d7b616d99760c82ca374a8ffd66fdfcf117c2b737c6aedf4e47a0c18458f2",
+  "bytes": 129676,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Anonymous/beowulf-hall.xml": {
+  "file": "d5bcddfbf47ad8ca76345aa9.xml",
+  "sha256": "bb3a8f7e841049076e5b3022bd7c7b6095138fb7592510c5b5ed3fdca7a0a94b",
+  "bytes": 289548,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Anonymous/sir-gawain.xml": {
+  "file": "dbf23c460c8fc183d180c027.xml",
+  "sha256": "81e53bdb8e5227828ce8040b1210924e6c10770f8645fc318a1a271527afe872",
+  "bytes": 170603,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Anonymous/woman-of-colour.xml": {
+  "file": "7357e210c45dcbd1cbf18523.xml",
+  "sha256": "09aa0244482292577a0403163dd486820ed48a570c00da8dd0fdcefaf3f89f1d",
+  "bytes": 372707,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Arnold/arnold-dover-beach.xml": {
+  "file": "e0ab2a8bb3a7d0afd0b446f8.xml",
+  "sha256": "59263e3b2e96220af4c5cb4c257173b9f1c31d567e8f30e659e17d9503e5ac41",
+  "bytes": 13348,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Astell/astell-serious-proposal.xml": {
+  "file": "d38486f37a6edc5092260fcd.xml",
+  "sha256": "05de836ac173c960e7e0db60d84002d66fb3c69738d76f26b5047d8dc3c64dd4",
+  "bytes": 151683,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Austen/austen-lady-susan.xml": {
+  "file": "5961cd8a2eade9f3cd14af5c.xml",
+  "sha256": "eb68c6e235ec08312f9717cb0c688410a21a450402ee57271386dad30229672c",
+  "bytes": 264602,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Austen/austen-northanger-abbey.xml": {
+  "file": "75525589f410ae5121a69e74.xml",
+  "sha256": "b86a4369fcd0ec3041fd4d18d61289008b10aea23c3e102fce9307c89f2f5180",
+  "bytes": 469681,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Austen/austen-pride.xml": {
+  "file": "24d713026b0b7ecd5d6965e5.xml",
+  "sha256": "a983c069fdadb90793e206cd5905dd041880d82e12cb42bdb210f69d6b8f7dec",
+  "bytes": 821386,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Austen/austen-sanditon-ms.xml": {
+  "file": "586cfbb6e6e2447b86356de2.xml",
+  "sha256": "27bbc000dd78ba43409b5ed4c427e5f3df9ac0da0f93ca720ca2ed5508caa711",
+  "bytes": 180965,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Behn/behn-clarinda.xml": {
+  "file": "d99c201dcd3d255c04f63dda.xml",
+  "sha256": "b6d217ee596d942550aa9bf4106dd04375685d717880ee6fbfca238d0909697b",
+  "bytes": 13342,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Behn/behn-oroonoko.xml": {
+  "file": "953dcee80f220bcbd183b796.xml",
+  "sha256": "2355bbba52f5b9e06db74da411a75b818fb4a93242be47aa7e8e1008dbc603a7",
+  "bytes": 264307,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Behn/behn-rover.xml": {
+  "file": "88ef2762c0f74511ee09346f.xml",
+  "sha256": "74415c049fb392e4eefd2903c55e7b5fec1471b3e31d656c95e1220629e1d111",
+  "bytes": 420167,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Blake/blake-songs.xml": {
+  "file": "104d30cf69042c41645ab2c2.xml",
+  "sha256": "109e56ee3779bbed522e8857aa80bf6ed4a7b2a832a407db8af4058320266de4",
+  "bytes": 48305,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-childhood.xml": {
+  "file": "2332554adfc10f24c773ae91.xml",
+  "sha256": "d8f883e47975055510d74210d1782bb322538c05df81a12a2223d6ecb6b1a324",
+  "bytes": 21086,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-davids-lamentation.xml": {
+  "file": "b56a8ae20d59fc3baefb9c9c.xml",
+  "sha256": "ca5ff376de25984372c309c030cbf1a90859b8953cdad86e6d3b3083354864fd",
+  "bytes": 16534,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-dialogue.xml": {
+  "file": "aeca92de135a399dc6ccf8f8.xml",
+  "sha256": "bef74764d2c39eecb1c16d6403afea1a4308fc02ae8ec2104d181705e3d4c526",
+  "bytes": 28560,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-old-age.xml": {
+  "file": "1c81297981f2aa1ef3a345cc.xml",
+  "sha256": "1b73b998ecc4dbb675553c5ee553943fb1e18c555c295949accec148709ada4a",
+  "bytes": 23746,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-prologue.xml": {
+  "file": "506746083d7d60ee192420dd.xml",
+  "sha256": "7523d57936a887ad418dbbc0a6ab64556aa4f296b5f42b22a5f89fbd18fc13d1",
+  "bytes": 15268,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-vanity.xml": {
+  "file": "13e4198dbbfe520a405515ab.xml",
+  "sha256": "f4badc7896533633e59e0fcbe56d993336b880b9bf78675df24b9b9bf774e28d",
+  "bytes": 16043,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bradstreet/bradstreet-youth.xml": {
+  "file": "942dc080ebbd1698b0c30919.xml",
+  "sha256": "d53357f9a579cd18b728732f78e097a1f86ea7852f198b877cabc988a5630700",
+  "bytes": 18949,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/BronteC/bronte-jane-eyre.xml": {
+  "file": "f2e9a0fa449c408731bc39b4.xml",
+  "sha256": "9d47f5cf1fb362a538f1df1f43c59830ae0c909e3bfda0d3befa8cce8ca11502",
+  "bytes": 1148666,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/BronteE/bronte-wuthering.xml": {
+  "file": "2901af68c80ee4f2301b35d8.xml",
+  "sha256": "f74fca73f836b43e8af29bfd2917d27bb31d4e1197deb6a323777d7cb1988a53",
+  "bytes": 883651,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Brooke/brooke-soldier.xml": {
+  "file": "94e5637f5bc482292c86e07f.xml",
+  "sha256": "303c444d154c7cfc7bf4e88f3075e8eb07aa2a711ed0387ee8222ff93fb43099",
+  "bytes": 8118,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Browning/browning-fra-lippo-lippi.xml": {
+  "file": "1f7e154ad6d847584216cbcf.xml",
+  "sha256": "f2c5506a80ef40ef731ec292ac81e338a0d658e0c985782435c4ddd13083992b",
+  "bytes": 39696,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Browning/browning-last-duchess.xml": {
+  "file": "66d498623db77bb75da03f6c.xml",
+  "sha256": "877924e443aa11e898e4194d613e4a3bf8ac71a51fee5444f65d0713e1b45574",
+  "bytes": 14200,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Browning/browning-porphyria.xml": {
+  "file": "12d87be77c33dc7be223ea9a.xml",
+  "sha256": "5db6f853f9c54a80894756ccdb9a1e37b7d1a2fb8042cd0181a1f1d69c36ffe2",
+  "bytes": 15474,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/BrowningE/browninge-sonnets.xml": {
+  "file": "45b1a93fa49d0db12b6db1ca.xml",
+  "sha256": "d5cb689f621dba3cc08cc113db4b8ac844eaf83c0d4ace308e3904f96c7b900f",
+  "bytes": 50271,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Bunyan/bunyan-pilgrim.xml": {
+  "file": "4b5bf1f183f2bf7d7df4b14e.xml",
+  "sha256": "f96f0c5c0c09d950e2aa8ba4dce2bf03a49559ff202b087a672835070adf57e9",
+  "bytes": 457706,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Burke/burke-reflections.xml": {
+  "file": "0eab217a28e316c33e3ea0a1.xml",
+  "sha256": "71fc7751ef8f61f5c336e5118337de26bc69ca8326fd9570086b7bc68d2013ad",
+  "bytes": 596796,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Burney/burney-evelina.xml": {
+  "file": "eda77efcd5fcaf216b0d4fa3.xml",
+  "sha256": "f1fb1373578552132985ea4a9f1b9bce0c1d5a8f2c5b870a8dca83070a74921d",
+  "bytes": 1294128,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Burney/burney-letter-march-22-1812.xml": {
+  "file": "87ce82f1b75403c9f7c96ce0.xml",
+  "sha256": "a73de92a6ec0bf5a9b1e20966f5f7b1bd8087a8c68596321610051810c2ea7e3",
+  "bytes": 54391,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Burney/burney-letter-march-27-1768.xml": {
+  "file": "d22e0a88d460963e4a41449b.xml",
+  "sha256": "f64d9c754e8558925e11ba145eae89e566031e566caa8714167eed0755fe8633",
+  "bytes": 10186,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Carroll/carroll-alice.xml": {
+  "file": "45360769e53ee1368baf5236.xml",
+  "sha256": "c41c1aad42536e494fe353b431dd01314a88d98208e5f50c1f102ba211e9da41",
+  "bytes": 188088,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Cather/cather-pauls-case.xml": {
+  "file": "a16460f442f3d7bd69a2b77a.xml",
+  "sha256": "9c11aa4f4e91a4aa4030e2e1dfa10532d9bb152337f20b9651efbbcb6ea9955c",
+  "bytes": 68217,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Cavendish/cavendish-blazing.xml": {
+  "file": "8dc5e242cfce9db565b3af28.xml",
+  "sha256": "8d8b9da82d8cdd12953b1ed63748c3881c6d2f0a301da1eb0dd1a2734dba3a52",
+  "bytes": 251613,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Centlivre/centlivre-bold-stroke.xml": {
+  "file": "26a01ca30dc1ef0af6cd0175.xml",
+  "sha256": "ab00fee6cc2350d978ed04b1bf9b5ec72b553804d0db384d08658594cdc30152",
+  "bytes": 249581,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Centlivre/centlivre-busie.xml": {
+  "file": "cd5506c6e42a0b36b46fb2be.xml",
+  "sha256": "f16bf43276ccaaf5c77c9a87f724c9270978038d67542e52126117ccef1783f4",
+  "bytes": 355569,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chaucer/chaucer-miller.xml": {
+  "file": "142e6f28a90c4a21f7c4c019.xml",
+  "sha256": "7e7a0ced6fc96e7a253c56e62520b81c97c8c764a9d43f810fdd2414298ab47b",
+  "bytes": 140548,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chaucer/chaucer-prologue.xml": {
+  "file": "aaaf52d07833ea779a3ba085.xml",
+  "sha256": "b75e7b226046f02afe7a95e16bcb8601c9e43e56878156b5af077a01031baae4",
+  "bytes": 209003,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chaucer/chaucer-wifeofbath.xml": {
+  "file": "e27572383c95533404fca541.xml",
+  "sha256": "83e7ec24a89353febd7b3025a6b5bec82429728d2b043c7defa91fabe1bc5747",
+  "bytes": 220978,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chaucer/chaucer-wifeofbath[working].xml": {
+  "file": "bb436812b8818866b6495d8c.xml",
+  "sha256": "3c6eb373b315989401fe5052a775fe994dee69ed9bc86a30b7c1f0b8a586d6c6",
+  "bytes": 222280,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chopin/chopin-awakening.xml": {
+  "file": "e17607ecd81207988597fb99.xml",
+  "sha256": "f39fda19f9ac1d8d7cd6e53cea78304cf7d2aaf2ab0bde26b5c60e2f4122629e",
+  "bytes": 322771,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chopin/chopin-hour.xml": {
+  "file": "af4bb6b9c178a4c45caa6982.xml",
+  "sha256": "54c132b1fab4823fd3b10386c90754a501fffba61289c1780b673d1e6501f0aa",
+  "bytes": 15438,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/Chudleigh/chudleigh-ladies.xml": {
+  "file": "f85368f4d7cf8b93c583a338.xml",
+  "sha256": "89c31e5c630814dd6d3e1c1a105bf61fd2a7787b0fa65cb1672bbf39f9ab9f9c",
+  "bytes": 17956,
+  "fetched": "2026-12-06"
+ },
+ "https://raw.githubusercontent.com/LiteratureInContext/LiC-data/main/data/ShelleyP/shelley-ozymandias.xml": {
+  "file": "1f74dca932535fc12910b98e.xml",
+  "sha256": "4fbe25432e914695ebedbef6e3695cfefe7d11902258310b1cada84b5e1da0f2",
+  "bytes": 11698,
+  "fetched": "2026-12-06"
+ },
  "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/content.opf": {
   "file": "4a714ad4a61839b004c3deb9.opf",
   "sha256": "c3357a30e1621ad15d79953a19835ff1bdd3c52ee5ba6a4a28a7876d4efc9004",
@@ -611,10 +899,100 @@
   "bytes": 21290329,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1150101%7CQ64035422&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "ee0a30738934496a3026b5f2.php",
+  "sha256": "ecb342a9de3696f3d576981554aaa7bac87329b6db0169f5a46c3f0f6f5570de",
+  "bytes": 59562,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q231886%7CQ23699652%7CQ50810785%7CQ52637167%7CQ87280504%7CQ117488183%7CQ136157433&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "c84f090bb7f7d388acd56a28.php",
+  "sha256": "ffeb95cceb17750f87cfbdf4978feac59fd3fb0ecda772368b11c98cc5a1d006",
+  "bytes": 194636,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2673043%7CQ4719148%7CQ4719150%7CQ4719151%7CQ4719176%7CQ18670676%7CQ139553984&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "9b4c2d7755a52e7c6a07c8df.php",
+  "sha256": "6b533c033dd74931a30a74561d7946d830abcc43d7cffffca09e95d6dd7e6927",
+  "bytes": 127054,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q329896%7CQ28044049%7CQ28044395%7CQ65079851%7CQ65217469%7CQ65368391%7CQ65368652&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "cef97d1693bbd4f2bcb6207e.php",
+  "sha256": "33de9456451f48d22f20dba8f8d819fb841dde46d07fb39d98d04fc499a1b6da",
+  "bytes": 170904,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3510181%7CQ4768245%7CQ75251954%7CQ75262969%7CQ75263044&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "14f6c5b48d9eb178222e9f04.php",
+  "sha256": "407b48c787ac3b68cbff8afc1a0ec5ce94a957091caa5548cf640e23013b2e74",
+  "bytes": 107220,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q404526%7CQ545888%7CQ2062341%7CQ27966467%7CQ28049608%7CQ76025126%7CQ100362226&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "ef21e2c84be67a5444d8fd5d.php",
+  "sha256": "20bd4ae2473ed2821f5f397200f012b999707ad3023a5d7aebe1f063736cf9c1",
+  "bytes": 213433,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4681702%7CQ137640585&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "7930bc89403d02453938a0d2.php",
+  "sha256": "b454d16d2b2be023346e5d538b9b70976b15258548485da329b2f442cb3084c3",
+  "bytes": 54668,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4718430&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "43ed23821a0199931498490d.php",
+  "sha256": "f6cfa47320506a52f9e6d23e722b24560221c8671eb19042fff04866e278c608",
+  "bytes": 37861,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4742281&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "5e4650cd7dc08d8ef98f3113.php",
+  "sha256": "94a54ba11a30d1df78a581747c6088108510361d96c3a8e1e1e135c7c17c4f24",
+  "bytes": 14835,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4798423&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "ef2e6906d303cb5d5475fe13.php",
+  "sha256": "d923734ba3a4235502b03d59aa5bd9499bd3633648d4701f15f9aaaebaad0b64",
+  "bytes": 36681,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q505827%7CQ3616282%7CQ4758469%7CQ39711451%7CQ110178559%7CQ112601316%7CQ130527286&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "ec910455d9615aa17675bce7.php",
+  "sha256": "070447427725b5fce2b209bf16108fe40f099213b261b07dd26cdf8dd5149956",
+  "bytes": 206113,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q662166%7CQ1933024%7CQ2088281%7CQ2503329%7CQ2527863%7CQ4658656%7CQ7191467&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "1a9f115cea87f6e092aa6139.php",
   "sha256": "616aff854f4fc4bcb7a0d6e17ddf47407c48b57bc0eae230883a78f8e19c17fd",
   "bytes": 78147,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q708934&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "66e40a6005b934d7ec56972e.php",
+  "sha256": "5d5f95d4bd21363d5461537c3acbdc7d3f84aa0518f5e997007a8ea5fc7b6174",
+  "bytes": 95667,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q709930%7CQ54640048%7CQ126574957%7CQ127196076%7CQ140118419%7CQ140318228&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "c340bc4fa771e3be86b6a50f.php",
+  "sha256": "c4ada02c932a80c98c548e905dffca4e303d2120094a6318e874fb6bb36060be",
+  "bytes": 122488,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q80816263&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
+  "file": "ed5275505947c619cad4ec02.php",
+  "sha256": "63da7270f6543c8db56924557775bc727d54fa5b80cccea908e0d7eb5a05ddd3",
+  "bytes": 14673,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=A+L.+Barbauld&language=en&limit=7&format=json": {
+  "file": "6cb6b9c718a6030ed3beaab9.php",
+  "sha256": "b478b3a4778531dc66202bd5a7569448199eca4c568a3bcab60f0db5d191bcda",
+  "bytes": 65,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=A+Noiseless+Patient+Spider&language=en&limit=5&format=json": {
@@ -623,10 +1001,100 @@
   "bytes": 544,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Abraham+Cowley&language=en&limit=7&format=json": {
+  "file": "40f46561b719905329584b56.php",
+  "sha256": "a947a1b1148a0d6dc6b3af6a2eeab04ee5f1769f9b385481ce911929235899c9",
+  "bytes": 3375,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Adelaide+Crapsey&language=en&limit=7&format=json": {
+  "file": "5a3dac868d0ca7d68c3cb8bf.php",
+  "sha256": "25625e88076ddb6c258bc02aa83a5e3e9739d050a469481b9517b67f9cdb1284",
+  "bytes": 975,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alexander+Brome&language=en&limit=7&format=json": {
+  "file": "2695f21cdf1a99c8d7fe1332.php",
+  "sha256": "0a8d8907ef5b7f888af62ccf08e7d23aed5268f4765f93f473d2c698d50f7993",
+  "bytes": 480,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alexander+Hume&language=en&limit=7&format=json": {
+  "file": "935717d51f4d67ff1577e4b5.php",
+  "sha256": "75c6158037e79184c851a91171f8671cfcf5281ecf2bca0c9ae769ab6ece1226",
+  "bytes": 3544,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alfred+Kreymborg&language=en&limit=7&format=json": {
+  "file": "9cd53ef1adedd95356a7ef91.php",
+  "sha256": "62c55bdd474ef35b0146642de7f6d38216f632c97dddbdf6bd4eb62e52d3fb53",
+  "bytes": 1024,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Allan+Cunningham&language=en&limit=7&format=json": {
+  "file": "0c3e49e71fcf0372cf9ef7c2.php",
+  "sha256": "4544c13fd23f8137de057b3eaa73fe87b573594a812842c253135776203e0869",
+  "bytes": 3429,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alter+Brody&language=en&limit=7&format=json": {
+  "file": "59e9d3dc0b998848ade6851b.php",
+  "sha256": "299370ea7098c95481508fef34e341013aa0089dad7f07936e1233cc8037c213",
+  "bytes": 457,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Amelia+Josephine+Burr&language=en&limit=7&format=json": {
+  "file": "93e690e69802d55e43261e16.php",
+  "sha256": "a6f9938f38b23b0f0672b6be929dc30a2f4b5d897206f25b66cb7c84fdb42491",
+  "bytes": 562,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Amy+Lowell&language=en&limit=7&format=json": {
+  "file": "6fca5fd15269a0e57d279e0f.php",
+  "sha256": "b6bdae9f68ee6c1674618b21d031a10341d3658c363ddd8a94887746cc4a6223",
+  "bytes": 2695,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andrew+Lang&language=en&limit=7&format=json": {
+  "file": "876e65f8ff9fcba7731d50dc.php",
+  "sha256": "181ec9bbb1aa879f0e960ce93f63a607b79b70414c12034f545647444898d297",
+  "bytes": 3188,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Aphra+Behn&language=en&limit=7&format=json": {
+  "file": "b73a1047afc5cce1c86c0688.php",
+  "sha256": "bd9ab6acd93c24433b9d55bf3ec8bc6baf559562d34d8fc05b04eadcd1b91fcb",
+  "bytes": 3792,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Arthur+Christopher+Benson&language=en&limit=7&format=json": {
+  "file": "6e957b9912fb59c978dc7e4c.php",
+  "sha256": "7b2c9ee2caee7f27d83be80e3f5346d3d26d04dd3705ae7566ed0e286b36539e",
+  "bytes": 589,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Arthur+Davison+Ficke&language=en&limit=7&format=json": {
+  "file": "ab65988512b1f4ad13c2a8ae.php",
+  "sha256": "9081c161ce0ddc7285a9e00aee6956878c50af640b17baa6a70092e60241ce22",
+  "bytes": 558,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Arthur+Hugh+Clough&language=en&limit=7&format=json": {
+  "file": "284669fd586117c1d5fb8e32.php",
+  "sha256": "44ab810c8a85e8badfb4bde8e762835e5d6e6c9c13483294c746666874557c32",
+  "bytes": 3238,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Death+Be+Not+Proud&language=en&limit=5&format=json": {
   "file": "7bc4fddb14a16fce052ba054.php",
   "sha256": "bee18b2519c04ab29630edf12b6a18c6618890adfec68e5540bd25d618ec1310",
   "bytes": 2386,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lady+Anne+Lindsay&language=en&limit=7&format=json": {
+  "file": "595a4fa96e970abfef1bb55c.php",
+  "sha256": "b8740adb9c5281bf0d26cd30d86bab4695cf5cd90c826f7de32ea5e5d9ef6edf",
+  "bytes": 2409,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ozymandias&language=en&limit=5&format=json": {

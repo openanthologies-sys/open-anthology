@@ -1,0 +1,7 @@
+# The Core 100 edition (expansion plan §1.5, D10): poems whose tier is "core".
+title = "An Open Anthology of Poetry in English"
+subtitle = "Core 100"
+slug = "open-anthology-core"
+description = "About a hundred poems in English, chosen from period anthologies and present-day readership, each imported from a named public-domain edition and checked against an independent transcription."
+
+include.tier = ["core"]

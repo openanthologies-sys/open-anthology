@@ -21,6 +21,7 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import os
 import re
 import time
 import urllib.error
@@ -49,6 +50,40 @@ class LocatorError(ValueError):
     pass
 
 
+class FileLock:
+    """A lock shared between processes: a file created exclusively, removed on release.
+
+    Several importers may run at once (background jobs, subagents). Per-host politeness and the
+    manifest are shared state, so both are guarded by one of these.
+    """
+
+    def __init__(self, path: Path, stale: float = 600.0):
+        self.path = path
+        self.stale = stale
+
+    def __enter__(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        while True:
+            try:
+                fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.close(fd)
+                return self
+            except FileExistsError:
+                try:
+                    if time.time() - self.path.stat().st_mtime > self.stale:
+                        self.path.unlink()  # left behind by a killed process
+                        continue
+                except FileNotFoundError:
+                    continue
+                time.sleep(0.2)
+
+    def __exit__(self, *exc):
+        try:
+            self.path.unlink()
+        except FileNotFoundError:
+            pass
+
+
 def _today() -> str:
     return datetime.date.today().isoformat()
 
@@ -62,7 +97,7 @@ class Fetcher:
         opener: Callable | None = None,
         delay: float = 2.0,
         offline: bool = False,
-        clock: Callable[[], float] = time.monotonic,
+        clock: Callable[[], float] = time.time,
         sleep: Callable[[float], None] = time.sleep,
     ):
         self.cache_dir = cache_dir
@@ -107,18 +142,33 @@ class Fetcher:
         if self.offline:
             raise FetchError(f"offline and not cached: {url}")
         host = urllib.parse.urlsplit(url).netloc
-        last = self._last.get(host)
-        if last is not None:
-            wait = self.delay - (self.clock() - last)
-            if wait > 0:
-                self.sleep(wait)
+        locks = self.cache_dir / ".locks"
+        # Serial per host across processes: hold the host's lock for the whole request, and
+        # keep the time of the last request to that host in a file every process reads.
+        with FileLock(locks / f"{host}.lock"):
+            stamp = locks / f"{host}.last"
+            try:
+                last = float(stamp.read_text())
+            except (FileNotFoundError, ValueError):
+                last = self._last.get(host)
+            if last is not None:
+                wait = self.delay - (self.clock() - last)
+                if wait > 0:
+                    self.sleep(wait)
+            data = self._request(url, host)
+            stamp.write_text(repr(self.clock()))
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        (self.cache_dir / self.cache_name(url)).write_bytes(data)
+        self._record(url, data)
+        return data
+
+    def _request(self, url: str, host: str) -> bytes:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "identity"})
         for attempt in range(4):
             self.requests += 1
             try:
                 with self.opener(req) as resp:
-                    data = resp.read()
-                break
+                    return resp.read()
             except urllib.error.HTTPError as e:
                 if e.code in (429, 503) and attempt < 3:
                     # back off as the server asks (Retry-After), or 30 s, 60 s, 120 s
@@ -132,10 +182,7 @@ class Fetcher:
                 raise FetchError(f"{type(e).__name__} for {url}") from e
             finally:
                 self._last[host] = self.clock()
-        self.cache_dir.mkdir(parents=True, exist_ok=True)
-        (self.cache_dir / self.cache_name(url)).write_bytes(data)
-        self._record(url, data)
-        return data
+        raise FetchError(f"gave up on {url}")
 
     def get_text(self, url: str) -> str:
         return self.get(url).decode("utf-8")
@@ -151,8 +198,16 @@ class Fetcher:
             "fetched": _today(),
         }
         self.manifest_path.parent.mkdir(parents=True, exist_ok=True)
-        text = json.dumps(dict(sorted(self.manifest.items())), indent=1, ensure_ascii=False)
-        self.manifest_path.write_text(text + "\n", encoding="utf-8", newline="\n")
+        # merge with what other processes recorded since we loaded, then replace atomically
+        with FileLock(self.manifest_path.with_suffix(".lock")):
+            if self.manifest_path.exists():
+                disk = json.loads(self.manifest_path.read_text(encoding="utf-8"))
+                disk.update(self.manifest)
+                self.manifest = disk
+            text = json.dumps(dict(sorted(self.manifest.items())), indent=1, ensure_ascii=False)
+            tmp = self.manifest_path.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(text + "\n", encoding="utf-8", newline="\n")
+            os.replace(tmp, self.manifest_path)
 
 
 # ---------------------------------------------------------------- locators

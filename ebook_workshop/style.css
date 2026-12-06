@@ -47,3 +47,10 @@ span.index-detail { font-size: 0.85em; }
 /* Sources */
 p.source-entry { margin: 0 0 0.4em; padding-left: 1.5em; text-indent: -1.5em; text-align: left; }
 span.unverified { font-size: 0.85em; }
+
+/* Poet pages: generated fact line, attributed period quotation, links */
+p.fact-line { text-indent: 0; margin: 0 0 0.8em; }
+blockquote.period-note { margin: 0 1.5em 0.8em; font-size: 0.95em; }
+blockquote.period-note p { text-indent: 0; margin: 0; }
+p.attribution { text-align: right; font-style: italic; margin-top: 0.3em; }
+p.poet-links { font-size: 0.85em; text-indent: 0; margin: 0 0 1.5em; }

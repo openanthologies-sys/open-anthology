@@ -60,3 +60,29 @@ class BuildTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReproducibleTests(unittest.TestCase):
+    def test_two_builds_same_hash(self):
+        import hashlib
+        import os
+
+        os.environ["SOURCE_DATE_EPOCH"] = "1767225600"
+        try:
+            hashes = []
+            for _ in range(2):
+                anth = anthology.load(ROOT, "us")
+                epub = anthology.build(anth, Path(tempfile.mkdtemp()))
+                hashes.append(hashlib.sha256(epub.read_bytes()).hexdigest())
+        finally:
+            del os.environ["SOURCE_DATE_EPOCH"]
+        self.assertEqual(hashes[0], hashes[1])
+
+    def test_selection_builds_subset(self):
+        sel = Path(tempfile.mkdtemp()) / "sel.toml"
+        sel.write_text('title = "Subset"\nslug = "subset"\ninclude.poets = ["william-blake"]\n', encoding="utf-8")
+        anth = anthology.load(ROOT, "us", sel)
+        self.assertEqual([p.slug for p in anth.poets], ["william-blake"])
+        epub = anthology.build(anth, Path(tempfile.mkdtemp()))
+        self.assertEqual(check.structural_check(epub), [])
+        self.assertTrue(epub.name.startswith("subset-"))
