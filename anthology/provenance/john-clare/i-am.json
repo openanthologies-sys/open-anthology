@@ -1,0 +1,78 @@
+{
+ "poem": "john-clare/i-am",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf@149#start=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F&end=The%20grass%20below%3B%20above%2C%20the%20vaulted%20sky.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Life+and+remains+of+John+Clare%2C+the+Northamptonshire+peasant+poet+%28IA+liferemainsofjoh00clar%29.pdf%22+from%3D149+to%3D149+%2F%3E&title=Life+and+remains+of+John+Clare%2C+the+Northamptonshire+peasant+poet+%28IA+liferemainsofjoh00clar%29.pdf",
+  "sha256": "737b6b3e09b2da5b0331c5ec822e9910b056af9664fbbfd6e431d481faa91004",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-clare/i-am.1.ws.html",
+  "source": "ws:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf",
+  "edition": "John Clare, Life and Remains of John Clare, ed. J. L. Cherry (London, Frederick Warne & Co., 1873)",
+  "edition_year": 1873,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Life_and_remains_of_John_Clare,_the_Northamptonshire_peasant_poet_(IA_liferemainsofjoh00clar).pdf&oldid=16063418 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "I Am",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf/149"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ALife_and_remains_of_John_Clare%2C_the_Northamptonshire_peasant_poet_%28IA_liferemainsofjoh00clar%29.pdf/149"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F&end=The%20grass%20below%3B%20above%2C%20the%20vaulted%20sky.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-clare/i-am.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:9156#start=I%20am%21%20yet%20what%20I%20am%20who%20cares%2C%20or%20knows%3F&end=The%20grass%20below%3B%20above%2C%20the%20vaulted%20sky.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/1/5/9156/9156.txt",
+   "sha256": "300293c9fb9ea7f46a3c2ccc7587dcd742ba8246679ccbe882d9e81d2d5742eb",
+   "excerpt": "sources/excerpts/john-clare/i-am.3.pg.txt",
+   "source": "pg:9156",
+   "edition": "",
+   "family": "pg:9156",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:9156"
+ ]
+}
