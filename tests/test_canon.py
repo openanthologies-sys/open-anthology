@@ -29,6 +29,29 @@ class AuthorKeyTests(unittest.TestCase):
         self.assertFalse(canon._initials_only("THOMAS NASHE"))
 
 
+class IndexTests(unittest.TestCase):
+    """Regressions found while choosing the Core 100 (committed index files, no network)."""
+
+    @staticmethod
+    def rows(name):
+        return {r["n"]: r for r in canon.read_csv(canon.SIGNALS / f"{name}.csv")}
+
+    def test_obev_anonymous_poems_are_not_given_the_last_author(self):
+        obev = self.rows("pg66619-obev")
+        self.assertEqual(obev["26"]["author"], "Anonymous")  # under William Dunbar's poems
+        self.assertEqual(obev["759"]["author"], "WILLIAM (JOHNSON) CORY")
+        self.assertEqual(obev["629"]["author"], "JOHN KEATS")  # "(_Written on May-Day, 1818_)"
+
+    def test_obev_poems_run_past_page_break_blanks(self):
+        self.assertTrue(self.rows("pg66619-obev")["121"]["last_line"].startswith("Then live with me"))
+
+    def test_first_lines_skip_subtitles_and_dates(self):
+        for name in ("pg19221-golden-treasury", "pg11986-negro-poetry"):
+            for r in self.rows(name).values():
+                with self.subTest(index=name, n=r["n"]):
+                    self.assertNotRegex(r["first_line"], r"^_[^_]+_\.?$|^\(|^\d{4}\.?$")
+
+
 class CoverageTests(unittest.TestCase):
     def test_coverage_runs_on_the_anthology(self):
         c = canon.coverage("anthology")

@@ -108,6 +108,35 @@ def _next_nonblank(L: list[str], i: int) -> int:
     return i
 
 
+_PREAMBLE = [
+    re.compile(r"^_?\(.*\)_?\.?$"),                       # (_To My Mother_), _(In the Chapel)_
+    re.compile(r"^_?(?:Part\s+)?[IVXLC]+\.?_?$"),         # I.   _Part I_
+    re.compile(r"^[_A-Za-z.,\s\d]{0,30}\d{4}\.?$"),      # 1687.   _Sept._ 3, 1802.
+    re.compile(r"^_[^_]+_\.?$"),                          # _Pindaric Ode._   _Bro. Simmons_
+]
+
+
+def _skip_preamble(L: list[str], j: int, italic_blocks: bool = False) -> int:
+    """Skip subtitle, dedication, date and section-number lines above the first verse line.
+
+    With italic_blocks, an italic subtitle running over two or three lines is skipped too.
+    """
+    for _ in range(6):
+        s = L[j].strip()
+        if any(rx.match(s) for rx in _PREAMBLE):
+            j = _next_nonblank(L, j + 1)
+            continue
+        if italic_blocks and s.startswith("_") and "_" not in s[1:]:
+            k = j + 1
+            while k < min(len(L), j + 3) and L[k].strip() and not L[k].strip().endswith(("_", "_.")):
+                k += 1
+            if k < len(L) and L[k].strip().endswith(("_", "_.")) and not L[k + 1].strip():
+                j = _next_nonblank(L, k + 1)
+                continue
+        break
+    return j
+
+
 def _poem_end(L: list[str], i: int, stop, max_blank: int = 2) -> str:
     """Last verse line of a poem starting at line i, stopping at max_blank blank lines or stop(line)."""
     last, blank = i, 0
@@ -132,12 +161,20 @@ def index_obev(fetcher: Fetcher) -> list[Entry]:
     start = next(i for i, l in enumerate(L) if l.startswith("_1._ "))
     for i in range(start, len(L)):
         line = L[i]
-        if re.match(r"^[A-Z][A-Z .’'\-,]{3,}$", line) and i + 2 < len(L) and re.search(r"\d{3,4}|b\.|d\.", L[i + 2]):
+        if re.match(r"^[A-ZÀ-ÞÆŒ][A-ZÀ-ÞÆŒ .’'\-,()&]{3,}$", line) and i + 2 < len(L) and re.search(r"\d{3,4}|b\.|d\.", L[i + 2]):
             author, dates = line.strip(), L[i + 2].strip()
         m = re.match(r"^_(\d+)\._(?:\s+_(.*)_)?\s*$", line)
         if not m:
             continue
         j = _next_nonblank(L, i + 1)
+        # An anonymous poem has no author heading; under its title is a date ("c. 1250",
+        # "16th Cent.") or the book it is taken from ("Tottel’s Miscellany, 1557", "Christ
+        # Church MS."). An italic subtitle alone ("_An Elegy_") is not such a line.
+        under = L[j].strip()
+        # A bare year ("1593") or a note ("(_Written on May-Day, 1818_)") is the author's.
+        anon = (r"^c\.\s*\d{4}|\bCent\.|\bMS\.|’s\s+_|Miscellany|^_[^_]+_,\s*\d{4}")
+        if not L[j].startswith("    ") and re.search(anon, under) and not under.startswith("("):
+            author, dates = "Anonymous", under
         if re.match(r"^\s*(c\.\s*)?\d{4}\s*$|^\s*_.*_\s*$", L[j]) and not L[j].startswith("    "):
             j = _next_nonblank(L, j + 1)  # a date line under the heading
         # a heading may be followed by an anonymous-source note; verse is indented 4 spaces
@@ -166,6 +203,7 @@ def index_golden_treasury(fetcher: Fetcher) -> list[Entry]:
         if re.match(r"^\s{3,}[A-Z][^a-z]*$", L[i + 1]):  # title continued on the next line
             title += " " + L[i + 1].strip()
             j = _next_nonblank(L, i + 2)
+        j = _skip_preamble(L, j, italic_blocks=True)
         for k in range(j, min(len(L), j + 800)):
             s = L[k].strip()
             if re.match(r"^[A-Z][A-Z .’'\-]+\.$", s) and k > j and not L[k + 1].strip() and not L[k + 2].strip():
@@ -194,7 +232,7 @@ def index_negro_poetry(fetcher: Fetcher) -> list[Entry]:
             author = line.strip()
             continue
         if author and re.match(r"^[A-Z][A-Z0-9 ,.'’!?;:\-]+$", line) and not L[i - 1].strip() and not L[i - 2].strip():
-            j = _next_nonblank(L, i + 1)
+            j = _skip_preamble(L, _next_nonblank(L, i + 1), italic_blocks=True)
             last = _poem_end(L, j, lambda l: False)
             out.append(Entry("pg11986-negro-poetry", len(out) + 1, author, clean_title(line), L[j].strip(), j, last))
     return out
@@ -230,6 +268,7 @@ def index_untermeyer(fetcher: Fetcher) -> list[Entry]:
         for k in range(ptr, min(len(body), ptr + 6)):
             if difflib.SequenceMatcher(None, key, fold(body[k][1])).ratio() >= 0.8:
                 _, head, j = body[k]
+                j = _skip_preamble(L, j)
                 last = _poem_end(L, j, lambda l: False)
                 out.append(Entry("pg58992-untermeyer", len(out) + 1, author, clean_title(head), L[j].strip(), j, last,
                                  dates))
@@ -443,7 +482,10 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
     from .importer import slugify
 
     path = CANON / "poets.csv"
-    old = {r.get("key") or full_key(r["name"]): r for r in read_csv(path)}
+    old = {}
+    for r in read_csv(path):
+        for k in (r.get("key") or full_key(r["name"])).split():
+            old[k] = r
     resolved = resolve_poets(fetcher, old)
     for r in extra or []:
         if r["key"] not in {x["key"] for x in resolved}:
@@ -453,7 +495,7 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
     rows = []
     for r in resolved:
         e = ents.get(r["wikidata"], {}) if r["wikidata"] else {}
-        name = W.label(e) or r["name"]
+        name = clean_name(W.label(e) or r["name"])
         born, died = W.year(e, "P569"), W.year(e, "P570")
         prev = old.get(r["key"], {})
         regions = sorted({REGION_OF_COUNTRY[c] for c in W.item_values(e, "P27") if c in REGION_OF_COUNTRY})
@@ -465,7 +507,10 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
         parts = name.rsplit(" ", 1)
         rows.append({
             "key": r["key"],
-            "poet_slug": prev.get("poet_slug") or slugify(name),
+            # the slug follows the Wikidata name; a person's choice (match "manual…") or the slug
+            # already given to the same item is kept
+            "poet_slug": (prev["poet_slug"] if prev.get("poet_slug") and prev.get("match", "").startswith("manual")
+                          else slugify(name)),
             "name": name,
             "sort_name": f"{parts[1]}, {parts[0]}" if len(parts) == 2 else name,
             "wikidata": r["wikidata"],
@@ -478,9 +523,36 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
             "index_names": r["index_names"],
             "anthologies": r["anthologies"],
         })
+    rows = _merge_same_item(rows)
     rows.sort(key=lambda r: r["poet_slug"])
     write_csv(path, ["key", *POETS_HEADER], rows)
     return rows
+
+
+def clean_name(name: str) -> str:
+    """'Sir Charles Sedley, 5th Baronet' -> 'Charles Sedley' (for slugs and sort names)."""
+    name = re.sub(r",?\s+\d+(?:st|nd|rd|th)\s+Baronet$", "", name)
+    return re.sub(r"^(?:Sir|Dame)\s+", "", name).strip()
+
+
+def _merge_same_item(rows: list[dict]) -> list[dict]:
+    """Index groups that resolved to one Wikidata item are one poet ("SIR W. SCOTT", "SIR WALTER SCOTT")."""
+    by_q: dict[str, list[dict]] = {}
+    out = []
+    for r in rows:
+        if r["wikidata"]:
+            by_q.setdefault(r["wikidata"], []).append(r)
+        else:
+            out.append(r)
+    for group in by_q.values():
+        m = dict(max(group, key=lambda r: (r["match"] == "name+dates", len(r["index_names"]))))
+        if len(group) > 1:
+            m["key"] = " ".join(sorted({k for r in group for k in r["key"].split()}))
+            m["index_names"] = "; ".join(sorted({n for r in group for n in r["index_names"].split("; ") if n}))
+            m["anthologies"] = " ".join(sorted({a for r in group for a in r["anthologies"].split()}))
+            m["tags"] = " ".join(sorted({t for r in group for t in r["tags"].split()}))
+        out.append(m)
+    return out
 
 
 # ---------------------------------------------------------------- works
@@ -494,7 +566,7 @@ def build_works() -> list[dict]:
     """Merge index rows into works.csv, one row per (poet, first line). Keeps human columns."""
     from .importer import slugify
 
-    poets = {r["key"]: r for r in read_csv(CANON / "poets.csv")}
+    poets = {k: r for r in read_csv(CANON / "poets.csv") for k in r["key"].split()}
     keys = author_keys()
     old = {r["work_id"]: r for r in read_csv(CANON / "works.csv")}
     works: dict[tuple[str, str], dict] = {}
