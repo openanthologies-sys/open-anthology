@@ -19,7 +19,8 @@ import urllib.parse
 from pathlib import Path
 
 from .canon import CANON, INDEXERS, SIGNALS, first_line_key, read_csv
-from .extract import ExtractError, extract, se_files, ws_current_revid, ws_lines_with_offsets, ws_parse
+from .extract import (ExtractError, extract, se_files, ws_current_revid, ws_lines_with_offsets, ws_pages_url,
+                      ws_parse)
 from .fetch import FetchError, Fetcher, Locator, se_raw, wikisource_api
 from .importer import load_editions
 from .normalize import normalize, word_chars
@@ -75,11 +76,33 @@ def se_first_lines(fetcher: Fetcher, repo: str) -> list[tuple[str, str, str]]:
     return out
 
 
+def _phrase(first_line: str) -> str:
+    return '"' + " ".join(first_line.replace("_", "").split()[:8]).strip(",;:.!?\"“”") + '"'
+
+
 def ws_candidates(fetcher: Fetcher, first_line: str, limit: int = 6) -> list[str]:
-    q = '"' + " ".join(first_line.replace("_", "").split()[:8]).strip(",;:.!?") + '"'
-    d = fetcher.get_json(wikisource_api({"action": "query", "list": "search", "srsearch": q,
-                                         "srlimit": str(limit), "srnamespace": "0"}))
+    d = fetcher.get_json(wikisource_api({"action": "query", "list": "search", "srsearch": _phrase(first_line),
+                                         "srlimit": str(limit), "srnamespace": "0", "srprop": ""}))
     return [r["title"] for r in d.get("query", {}).get("search", [])]
+
+
+def ws_page_hits(fetcher: Fetcher, first_line: str, limit: int = 10) -> list[dict]:
+    """Proofread scan pages (quality >= 3) containing the first line, with where they are transcluded."""
+    d = fetcher.get_json(wikisource_api({"action": "query", "list": "search", "srsearch": _phrase(first_line),
+                                         "srlimit": str(limit), "srnamespace": "104", "srprop": ""}))
+    titles = [r["title"] for r in d.get("query", {}).get("search", [])]
+    if not titles:
+        return []
+    d = fetcher.get_json(wikisource_api({"action": "query", "titles": "|".join(titles), "prop": "proofread|transcludedin",
+                                         "tinamespace": "0", "tilimit": "max"}))
+    out = []
+    for pg in d["query"]["pages"]:
+        q = (pg.get("proofread") or {}).get("quality", 0)
+        m = re.match(r"Page:(.+)/(\d+)$", pg["title"])
+        if q >= 3 and m:
+            out.append({"index": m.group(1), "n": int(m.group(2)), "quality": q,
+                        "transcluded": [t["title"] for t in pg.get("transcludedin", [])]})
+    return out
 
 
 def ws_index_year(fetcher: Fetcher, index: str) -> int | None:
@@ -93,43 +116,109 @@ def ws_index_year(fetcher: Fetcher, index: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
-def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int) -> dict | None:
-    """Best scan-backed Wikisource copy-text for a poem, or None."""
+_BREAK = re.compile(r"^(?:[IVXLC]+\.?|\d+\.?|[A-Z][A-Z’'\- ,.]+|[ivxlc]+)$")
+
+
+def _span(chunks: list[str], first_line: str, last_line: str, surname: str) -> tuple[int, int] | None:
+    """Start and end chunk of the poem: start by first line; end at a break whose preceding line
+    best matches the indexed last line (editions differ, so the match may be loose)."""
+    starts = [(r, i) for i, c in enumerate(chunks) if (r := _ratio(c, first_line)) >= 0.85]
+    if not starts:
+        return None
+    s = max(starts)[1]
     best = None
-    for title in ws_candidates(fetcher, first_line):
+    for e in range(s, min(len(chunks), s + 400)):
+        nxt = next((c for c in chunks[e + 1:] if c.strip()), "")
+        is_break = (not nxt or _BREAK.match(nxt.strip()) or (surname and surname[:4].lower() in nxt.lower()
+                    and len(nxt) < 40) or e == len(chunks) - 1)
+        if not chunks[e].strip():
+            continue
+        r = _ratio(chunks[e], last_line) if last_line else 0
+        if is_break and r >= 0.6 and (best is None or r > best[0]):
+            best = (r, e)
+        if is_break and best and e > best[1]:
+            break
+    return (s, best[1]) if best else None
+
+
+def _anchors(chunks: list[str], s: int, e: int) -> dict | None:
+    params = {"start": chunks[s], "end": chunks[e]}
+    starts = [i for i, c in enumerate(chunks) if c == chunks[s]]
+    if len(starts) > 1:
+        params["occurrence"] = str(starts.index(s) + 1)
+    if next(i for i, c in enumerate(chunks) if i >= s and c == chunks[e]) != e:
+        return None  # the end line recurs inside the poem (a refrain); leave for a person
+    return params
+
+
+def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, surname: str = "") -> dict | None:
+    """Best scan-backed Wikisource copy-text for a poem (earliest edition, then quality), or None."""
+    cands = []
+    hits = ws_page_hits(fetcher, first_line)
+    for h in hits:
+        if h["transcluded"]:
+            cands += [("page", t) for t in h["transcluded"][:2]]
+        else:
+            cands.append(("pages", h))
+    if not hits:
+        cands = [("page", t) for t in ws_candidates(fetcher, first_line, 4)]
+    best, seen = None, set()
+    years: dict[str, int | None] = {}
+    for kind, c in cands:
+        key = c if kind == "page" else (c["index"], c["n"])
+        if key in seen:
+            continue
+        seen.add(key)
         try:
-            t, rev = ws_current_revid(fetcher, title)
-            html = ws_parse(fetcher, t, rev)["text"]
+            if kind == "page":
+                t, rev = ws_current_revid(fetcher, c)
+                html = ws_parse(fetcher, t, rev)["text"]
+            else:
+                rng = f"{c['n']}-{c['n'] + 2}"
+                html = fetcher.get_json(ws_pages_url(c["index"], rng))["parse"]["text"]
         except (ExtractError, FetchError, KeyError):
             continue
-        q = [int(x) for x in re.findall(r'data-page-quality="(\d)"', html)]
-        idx = sorted(set(re.findall(r'data-page-name="Page:([^"]+?)/\d+"', html)))
-        if not q or min(q) < 3 or len(idx) != 1:
+        chunks = [x[0] for x in ws_lines_with_offsets(html)]
+        sp = _span(chunks, first_line, last_line, surname)
+        if not sp:
             continue
-        chunks = [c[0] for c in ws_lines_with_offsets(html)]
-        starts = sorted(((_ratio(c, first_line), i) for i, c in enumerate(chunks)), reverse=True)
-        if not starts or starts[0][0] < 0.85:
+        params = _anchors(chunks, *sp)
+        if not params:
             continue
-        s = starts[0][1]
-        if last_line:
-            ends = sorted(((_ratio(c, last_line), i) for i, c in enumerate(chunks) if i >= s), reverse=True)
-            if not ends or ends[0][0] < 0.8:
-                continue
-            e = ends[0][1]
-        else:
+        # quality and index over the poem's own pages only
+        offs = ws_lines_with_offsets(html)
+        a, b = offs[sp[0]][1], offs[sp[1]][2]
+        marks = []
+        for m in re.finditer(r"<span[^>]*data-page-quality[^>]*>", html):
+            qq = re.search(r'data-page-quality="(\d)"', m.group())
+            nn = re.search(r'data-page-name="Page:([^"]+?)/\d+"', m.group())
+            if qq and nn:
+                marks.append((m.start(), int(qq.group(1)), nn.group(1)))
+        inside = [m for m in marks if m[0] <= b]
+        before = [m for m in inside if m[0] <= a][-1:] + [m for m in inside if m[0] > a]
+        if not before:
             continue
-        if e - s > 400:
+        q = min(m[1] for m in before)
+        idx = {m[2] for m in before}
+        if q < 3 or len(idx) != 1:
             continue
-        year = ws_index_year(fetcher, idx[0])
+        index = idx.pop()
+        if index not in years:
+            years[index] = ws_index_year(fetcher, index)
+        year = years[index]
         if year is None or year > max_year:
             continue
-        if chunks.count(chunks[s]) > 1 or chunks.count(chunks[e]) > 1:
-            continue  # an ambiguous anchor; leave for a person
-        cand = {"title": t, "revid": rev, "index": idx[0], "year": year, "quality": min(q),
-                "start": chunks[s], "end": chunks[e]}
-        key = (year, -min(q))
-        if best is None or key < best[0]:
-            best = (key, cand)
+        if kind == "page":
+            loc = f"wikisource:{t}@{rev}#" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
+        else:
+            pages = sorted({int(n) for n in re.findall(r'data-page-name="Page:[^"]+?/(\d+)"', html[:b + 1])
+                            if int(n) >= c["n"]}) or [c["n"]]
+            rng = f"{c['n']}-{pages[-1]}" if pages[-1] > c["n"] else str(c["n"])
+            loc = f"wspages:{index}@{rng}#" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
+        cand = {"locator": loc, "index": index, "year": year, "quality": q}
+        k = (year, -q)
+        if best is None or k < best[0]:
+            best = (k, cand)
     return best[1] if best else None
 
 
@@ -149,6 +238,7 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
             lines.append(f"# {wid}: not in works.csv\n")
             continue
         rows = index.get(first_line_key(w["first_line"])[:30], [])
+        surname = next((r["author"].split()[-1] for r in rows if r.get("author")), "").strip(".,")
         last = rows[0]["last_line"] if rows else ""
         wit = [f"gutenberg:{PG_OF[r['anthology']]}#first=" + urllib.parse.quote(r["first_line"]) for r in rows]
         copy = None
@@ -165,12 +255,11 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         note = ""
         if copy is None:
             try:
-                ws = ws_draft(fetcher, w["first_line"], last, 1930)
+                ws = ws_draft(fetcher, w["first_line"], last, 1930, surname)
             except FetchError as e:
                 ws, note = None, f"wikisource search failed: {e}"
             if ws:
-                params = urllib.parse.urlencode({"start": ws["start"], "end": ws["end"]}, quote_via=urllib.parse.quote)
-                copy = f"wikisource:{ws['title']}@{ws['revid']}#{params}"
+                copy = ws["locator"]
                 note = f"Wikisource {ws['index']} ({ws['year']}), page quality {ws['quality']}"
                 if f"ws:{ws['index']}" not in editions:
                     from .discover import ws_index_entry

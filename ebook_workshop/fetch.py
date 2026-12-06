@@ -15,6 +15,8 @@ Locators (expansion plan §3.1) name a source and a place in it::
     wikisource:<page title>@<revid>           a Wikisource page at a fixed revision
     poetrydb:<author>|<first line>            PoetryDB lookup (witness only)
     lic:<Author>/<file>.xml|<first line>      Literature in Context TEI (independent witness family)
+    wspages:<index file>@<from>-<to>          proofread Wikisource scan pages not transcluded into any
+                                              main-namespace page, rendered with <pages/>
 """
 
 from __future__ import annotations
@@ -51,6 +53,30 @@ class LocatorError(ValueError):
     pass
 
 
+def _pid_alive(pid: int) -> bool:
+    """Whether a process exists (a lock whose holder is gone is stale)."""
+    if pid == os.getpid():
+        return True
+    if os.name == "nt":
+        import ctypes
+
+        k = ctypes.windll.kernel32
+        h = k.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not h:
+            return False
+        code = ctypes.c_ulong()
+        ok = k.GetExitCodeProcess(h, ctypes.byref(code))
+        k.CloseHandle(h)
+        return bool(ok) and code.value == 259  # STILL_ACTIVE
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        return True
+    return True
+
+
 class FileLock:
     """A lock shared between processes: a file created exclusively, removed on release.
 
@@ -67,11 +93,14 @@ class FileLock:
         while True:
             try:
                 fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.write(fd, str(os.getpid()).encode())
                 os.close(fd)
                 return self
             except FileExistsError:
                 try:
-                    if time.time() - self.path.stat().st_mtime > self.stale:
+                    holder = self.path.read_text().strip()
+                    dead = holder.isdigit() and not _pid_alive(int(holder))
+                    if dead or time.time() - self.path.stat().st_mtime > self.stale:
                         self.path.unlink()  # left behind by a killed process
                         continue
                 except FileNotFoundError:
@@ -234,6 +263,9 @@ class Locator:
             return f"poetrydb:{self.source}|{self.place}"
         if self.kind == "lic":
             return f"lic:{self.source}|{self.place}"
+        if self.kind == "wspages":
+            base = f"wspages:{self.source}@{self.place}"
+            return base + ("#" + urllib.parse.urlencode(self.params, quote_via=urllib.parse.quote) if self.params else "")
         raise LocatorError(self.kind)
 
 
@@ -266,6 +298,12 @@ def parse_locator(text: str) -> Locator:
         if not sep:
             raise LocatorError(f"expected poetrydb:<author>|<first line>, got {text!r}")
         return Locator("poetrydb", author, line)
+    if kind == "wspages":
+        body, _, frag = rest.partition("#")
+        index, sep, rng = body.rpartition("@")
+        if not sep or not re.fullmatch(r"\d+(-\d+)?", rng):
+            raise LocatorError(f"expected wspages:<index file>@<from>-<to>, got {text!r}")
+        return Locator("wspages", index, rng, dict(urllib.parse.parse_qsl(frag)))
     if kind == "lic":
         path, sep, line = rest.partition("|")
         if not sep or not path.endswith(".xml"):

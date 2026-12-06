@@ -67,7 +67,7 @@ def source_key(ex: Excerpt) -> str:
         return f"se:{loc.source}"
     if loc.kind == "gutenberg":
         return f"pg:{loc.source}"
-    if loc.kind == "wikisource":
+    if loc.kind in ("wikisource", "wspages"):
         pages = ex.meta.get("scan_pages") or []
         if pages:
             return "ws:" + pages[0].split(":", 1)[1].rsplit("/", 1)[0]

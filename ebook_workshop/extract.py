@@ -40,7 +40,7 @@ def extract(loc: Locator | str, fetcher: Fetcher) -> Excerpt:
     from .lic import extract_lic  # lic imports this module
 
     fn = {"se": extract_se, "gutenberg": extract_pg, "wikisource": extract_ws, "poetrydb": extract_poetrydb,
-          "lic": extract_lic}
+          "lic": extract_lic, "wspages": extract_wspages}
     return fn[loc.kind](loc, fetcher)
 
 
@@ -210,6 +210,40 @@ def extract_ws(loc: Locator, fetcher: Fetcher) -> Excerpt:
     html = parsed["text"]
     if str(parsed.get("revid")) != loc.place:
         raise ExtractError(f"Wikisource returned revid {parsed.get('revid')} for {loc}")
+    meta = {
+        "revid": loc.place,
+        "page": loc.source,
+        "url": "https://en.wikisource.org/w/index.php?" + urllib.parse.urlencode({"title": loc.source, "oldid": loc.place}),
+    }
+    return _ws_excerpt(loc, html, url, fetcher, loc.source.rsplit("/", 1)[-1], meta)
+
+
+def ws_pages_url(index: str, rng: str) -> str:
+    a, _, b = rng.partition("-")
+    text = f'<pages index="{index}" from={a} to={b or a} />'
+    return wikisource_api({"action": "parse", "text": text, "contentmodel": "wikitext", "title": index,
+                           "prop": "text", "disablelimitreport": "1"})
+
+
+def extract_wspages(loc: Locator, fetcher: Fetcher) -> Excerpt:
+    """Scan pages rendered as a transclusion would render them (same HTML, with page quality).
+
+    The Page: pages are read at their current revisions when first fetched; those revision IDs
+    are recorded (and the response is cached), as for transclusion from a main-namespace page.
+    """
+    url = ws_pages_url(loc.source, loc.place)
+    html = fetcher.get_json(url)["parse"]["text"]
+    a, _, b = loc.place.partition("-")
+    titles = [f"Page:{loc.source}/{n}" for n in range(int(a), int(b or a) + 1)]
+    rv = fetcher.get_json(wikisource_api({"action": "query", "titles": "|".join(titles), "prop": "revisions",
+                                          "rvprop": "ids"}))
+    revids = {p["title"]: p["revisions"][0]["revid"] for p in rv["query"]["pages"] if "revisions" in p}
+    meta = {"index": loc.source, "page_revids": revids,
+            "url": "https://en.wikisource.org/wiki/" + urllib.parse.quote(titles[0].replace(" ", "_"))}
+    return _ws_excerpt(loc, html, url, fetcher, "", meta)
+
+
+def _ws_excerpt(loc: Locator, html: str, url: str, fetcher: Fetcher, default_title: str, meta: dict) -> Excerpt:
     chunks = ws_lines_with_offsets(html)
     p = loc.params
     if p.get("start"):
@@ -241,15 +275,9 @@ def extract_ws(loc: Locator, fetcher: Fetcher) -> Excerpt:
             raise ExtractError(f"{loc}: title anchor not found above the start anchor")
         title = hits[-1][0]
     else:
-        title = loc.source.rsplit("/", 1)[-1]
+        title = default_title
     pr = parse_ws_html(excerpt)
-    meta = {
-        "revid": loc.place,
-        "page": loc.source,
-        "page_qualities": pr.meta["qualities"],
-        "scan_pages": pr.meta["pages"],
-        "url": "https://en.wikisource.org/w/index.php?" + urllib.parse.urlencode({"title": loc.source, "oldid": loc.place}),
-    }
+    meta = {**meta, "page_qualities": pr.meta["qualities"], "scan_pages": pr.meta["pages"]}
     return Excerpt(str(loc), "ws-html", excerpt, title, url, _sha(fetcher, url), meta)
 
 
