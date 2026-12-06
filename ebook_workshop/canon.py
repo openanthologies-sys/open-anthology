@@ -371,9 +371,27 @@ def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> 
         except Exception:
             hits = []
         ids = [h["id"] for h in hits]
-        ents = W.entities(fetcher, ids, "claims|descriptions|labels") if ids else {}
-        best = None
-        parts = _name_parts(name)
+        best = _best_match(W, fetcher, ids, name, born, died, g)
+        if best is None:  # the plain search lists other people first: ask for poets by name
+            try:
+                ids = W.search_people(fetcher, re.sub(r"(?i)\b(sir|lord|lady)\b\.?", "", name).strip())
+            except Exception:
+                ids = []
+            best = _best_match(W, fetcher, ids, name, born, died, g)
+        if best:
+            qid = best[1]
+            match = "name+dates" if best[0] >= 5 else "name+description"
+        out.append({"key": key, "name": name, "wikidata": qid, "match": match, "index_names": "; ".join(sorted(g["names"])),
+                    "anthologies": " ".join(sorted(g["anthologies"]))})
+    return out
+
+
+def _best_match(W, fetcher: Fetcher, ids: list[str], name: str, born, died, g: dict):
+    """Score candidate items for a poet group; None if no candidate passes the checks."""
+    ents = W.entities(fetcher, ids, "claims|descriptions|labels") if ids else {}
+    best = None
+    parts = _name_parts(name)
+    if parts:
         surname = parts[-1] if parts else ""
         latest = min((LATEST_BORN.get(a, 9999) for a in g["anthologies"]), default=9999)
         for q in ids:
@@ -400,12 +418,7 @@ def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> 
                 score += 3
             if score >= 2 and (best is None or score > best[0]):
                 best = (score, q)
-        if best:
-            qid = best[1]
-            match = "name+dates" if best[0] >= 5 else "name+description"
-        out.append({"key": key, "name": name, "wikidata": qid, "match": match, "index_names": "; ".join(sorted(g["names"])),
-                    "anthologies": " ".join(sorted(g["anthologies"]))})
-    return out
+    return best
 
 
 # Wikidata country items -> coverage regions (expansion plan §1.4).
@@ -610,8 +623,26 @@ def load_signal_sources() -> dict:
     return tomllib.loads((CANON / "signal-sources.toml").read_text(encoding="utf-8"))
 
 
+def match_lic() -> int:
+    """canon/signals/lic-teaching.csv: works in Literature in Context, by first line (offline).
+
+    A present-day teaching signal: LiC is a classroom anthology in use now. Membership only;
+    nothing of LiC's own writing is copied.
+    """
+    lic = {first_line_key(r["first_line"])[:30]: r["path"] for r in read_csv(SIGNALS / "lic-index.csv")
+           if r.get("first_line")}
+    rows = []
+    for w in read_csv(CANON / "works.csv"):
+        path = lic.get(first_line_key(w["first_line"])[:30])
+        if path:
+            rows.append({"work_id": w["work_id"], "value": 1, "lic_path": path})
+    write_csv(SIGNALS / "lic-teaching.csv", ["work_id", "value", "lic_path"], rows)
+    return len(rows)
+
+
 def score() -> list[dict]:
     """Combine signals into historical and present scores; suggest a tier. Writes canon/scores.csv."""
+    match_lic()
     cfg = load_signal_sources()
     works = read_csv(CANON / "works.csv")
     hist_total = sum(s["weight"] for s in cfg["signal"].values() if s["family"] == "historical")

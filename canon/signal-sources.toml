@@ -46,6 +46,14 @@ fetched = "2026-12-06"
 weight = 1.0
 log_scale = 1.5   # ~30 language editions scores 1
 
+[signal.lic-teaching]
+family = "present"
+what = "In Literature in Context (University of Virginia), a classroom anthology in use in 2026"
+source = "github.com/LiteratureInContext/LiC-data, indexed by ebook_workshop.lic.write_index; matched by first line"
+fetched = "2026-12-06"
+weight = 0.5
+log_scale = 0.30103   # membership: log10(1 + 1) scores 1
+
 [tiers]
 # Anthology coverage is uneven (the four indexed books overlap little), so membership in one
 # counts. Present-day attention decides "core".

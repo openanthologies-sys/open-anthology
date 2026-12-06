@@ -21,8 +21,20 @@ from .canon import CANON, coverage, period_of, read_csv, write_csv
 from .importer import ANTHOLOGY
 
 OUT = CANON / "core-selection.csv"
-HEADER = ["work_id", "title", "poet_slug", "chosen_for", "rank", "total", "historical", "present", "pageviews",
-          "sitelinks", "anthologies", "period", "regions", "voices", "territory", "override"]
+HEADER = ["work_id", "title", "first_line", "poet_slug", "chosen_for", "rank", "total", "historical", "present", "pageviews",
+          "sitelinks", "anthologies", "period", "regions", "voices", "territory", "forms", "form_evidence", "override"]
+
+# A form named in the work's title (the title as the index prints it). Evidence is recorded;
+# line counts (14 lines: sonnet) are added at import, and a person may correct any of it.
+TITLE_FORMS = [("sonnet", r"\bsonnets?\b"), ("ode", r"\bode\b"), ("elegy", r"\belegy\b|\belegiac\b"),
+               ("ballad", r"\bballad\b"), ("song", r"\bsong\b"), ("hymn", r"\bhymn\b"),
+               ("epigram", r"\bepigram\b|\bepitaph\b"), ("dirge", r"\bdirge\b")]
+
+
+def title_forms(title: str) -> list[str]:
+    import re
+
+    return [f for f, rx in TITLE_FORMS if re.search(rx, title, re.I)]
 
 
 def _voices(p: dict) -> list[str]:
@@ -63,7 +75,19 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                 "regions": ["anonymous and oral"] if slug == "anonymous" else [x for x in p.get("regions", "").split(";") if x],
                 "voices": _voices(p), "territory": territory}
 
-    ranked = [s for s in scores if s["work_id"] not in excluded and info(s["work_id"])["territory"] != "unknown"]
+    # ties (many works have no present-day signal) go to the poet indexed most often
+    appearances: dict[str, int] = {}
+    for w in works.values():
+        appearances[w["poet_slug"]] = appearances.get(w["poet_slug"], 0) + len(w.get("anthologies", "").split())
+    article: dict[str, str] = {}
+    for w in works.values():
+        if w.get("enwiki"):
+            article.setdefault(w["enwiki"], w["work_id"])
+    dupes = {w["work_id"] for w in works.values() if w.get("enwiki") and article[w["enwiki"]] != w["work_id"]}
+    scores.sort(key=lambda s: (-float(s["total"]), -appearances.get(works[s["work_id"]]["poet_slug"], 0),
+                               s["work_id"]))
+    ranked = [s for s in scores if s["work_id"] not in excluded | dupes
+              and info(s["work_id"])["territory"] != "unknown"]
     rank_of = {s["work_id"]: i + 1 for i, s in enumerate(scores)}
     chosen: dict[str, str] = {}
     per: dict[str, int] = {}
@@ -115,12 +139,16 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     rows = []
     for wid, why in chosen.items():
         s, i = by_id.get(wid, {}), info(wid)
-        rows.append({"work_id": wid, "title": i["title"], "poet_slug": i["slug"], "chosen_for": why,
+        rows.append({"work_id": wid, "title": i["title"], "first_line": works[wid]["first_line"],
+                     "poet_slug": i["slug"], "chosen_for": why,
                      "rank": rank_of.get(wid, ""), "total": s.get("total", ""), "historical": s.get("historical", ""),
                      "present": s.get("present", ""), "pageviews": s.get("pageviews", ""),
                      "sitelinks": s.get("sitelinks", ""), "anthologies": s.get("anthologies", ""),
                      "period": i["period"], "regions": ";".join(i["regions"]), "voices": " ".join(i["voices"]),
-                     "territory": i["territory"], "override": old.get(wid, {}).get("override", "")})
+                     "territory": i["territory"],
+                     "forms": old.get(wid, {}).get("forms") or works[wid].get("forms") or " ".join(title_forms(i["title"])),
+                     "form_evidence": old.get(wid, {}).get("form_evidence") or ("title" if title_forms(i["title"]) else ""),
+                     "override": old.get(wid, {}).get("override", "")})
     for wid in excluded:
         if wid in works and wid not in chosen:
             i = info(wid)

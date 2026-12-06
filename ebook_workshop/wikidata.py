@@ -37,6 +37,15 @@ def search(fetcher: Fetcher, text: str, limit: int = 7) -> list[dict]:
     return fetcher.get_json(url).get("search", [])
 
 
+def search_people(fetcher: Fetcher, text: str, occupation: str = "Q49757", limit: int = 10) -> list[str]:
+    """QIDs of humans with this occupation (default: poet) whose names match, via CirrusSearch."""
+    url = API + urllib.parse.urlencode({
+        "action": "query", "list": "search", "format": "json", "srlimit": str(limit), "srprop": "",
+        "srsearch": f"{text} haswbstatement:P31=Q5 haswbstatement:P106={occupation}",
+    })
+    return [r["title"] for r in fetcher.get_json(url).get("query", {}).get("search", [])]
+
+
 def statements(entity: dict, prop: str) -> list[dict]:
     claims = [c for c in entity.get("claims", {}).get(prop, []) if c.get("rank") != "deprecated"]
     if not claims:
