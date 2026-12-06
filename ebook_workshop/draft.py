@@ -9,6 +9,11 @@ For a work in canon/works.csv this finds:
   published by 1930, with start and end anchors taken from the page's own lines.
 
 Anchors are copied by code from the source; nothing here writes verse.
+
+The year: ``published`` and ``pub_evidence`` from works.csv when a source gave them (a Wikidata
+P577). Otherwise, when the copy-text is a scan on Wikisource, the year on that edition's title
+page (its Index page) as an upper bound, and pub_evidence says so; the book prints no date for
+it. With neither, the entry is marked YEAR TO SOURCE and the build will refuse the poem.
 """
 
 from __future__ import annotations
@@ -232,7 +237,8 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
     return best[1] if best else None
 
 
-def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, list[str]] | None = None) -> None:
+def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, list[str]] | None = None,
+          tier: str = "") -> None:
     works = {w["work_id"]: w for w in read_csv(CANON / "works.csv")}
     index = {}
     for name in INDEXERS:
@@ -263,6 +269,7 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
                 copy = f"se:{repo}#{hits[0][1]}?file={hits[0][2]}"
                 break
         note = ""
+        ws = None
         if copy is None and not w["first_line"] and w.get("enwikisource"):
             # a poem known only from Wikidata: its own Wikisource page (the item's sitelink), whole
             try:
@@ -293,6 +300,20 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         else:
             lines.append('copy = ""  # NO COPY-TEXT FOUND')
         lines.append("witnesses = [" + ", ".join(_toml_str(x) for x in wit) + "]")
+        if w.get("wikidata"):
+            lines.append(f'wikidata = "{w["wikidata"]}"')
+        if tier:
+            lines.append(f'tier = "{tier}"')
+        year = (w.get("first_published") or "").strip()
+        if year.isdigit() and w.get("pub_evidence"):
+            lines.append(f"published = {int(year)}")
+            lines.append(f"pub_evidence = {_toml_str(w['pub_evidence'])}")
+        elif ws:
+            page = "https://en.wikisource.org/wiki/" + urllib.parse.quote(("Index:" + ws["index"]).replace(" ", "_"))
+            lines.append(f"published = {ws['year']}")
+            lines.append(f"pub_evidence = {_toml_str('by ' + str(ws['year']) + ': title page of the copy-text edition, ' + page)}")
+        else:
+            lines.append("# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)")
         if note:
             lines.append(f"# {note}")
         lines.append("")

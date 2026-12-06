@@ -122,7 +122,7 @@ def cmd_draft(args: argparse.Namespace) -> int:
     ids = list(args.works)
     if args.from_csv:
         ids += [r["work_id"] for r in read_csv(args.from_csv)]
-    draft.draft(Fetcher(offline=args.offline), ids, args.out)
+    draft.draft(Fetcher(offline=args.offline), ids, args.out, tier=args.tier)
     return 0
 
 
@@ -205,6 +205,7 @@ def main(argv: list[str] | None = None) -> int:
     dr.add_argument("--from", dest="from_csv", type=Path, help="a CSV with a work_id column")
     dr.add_argument("-o", "--out", type=Path, required=True, help="batch TOML to write")
     dr.add_argument("--offline", action="store_true")
+    dr.add_argument("--tier", default="", help="tier to write on every entry (core, standard)")
     dr.set_defaults(func=cmd_draft)
 
     ps = sub.add_parser("poets", help="poets sync: canon/poets.csv from Wikidata by QID")

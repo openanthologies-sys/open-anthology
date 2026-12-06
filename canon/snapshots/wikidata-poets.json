@@ -1,0 +1,86 @@
+{
+ "gerard-manley-hopkins": {
+  "name": "Gerard Manley Hopkins",
+  "sort_name": "Hopkins, Gerard Manley",
+  "born": 1844,
+  "died": 1889,
+  "wikidata": "Q313693",
+  "description": "English poet (1844–1889)",
+  "birthplace": "Stratford",
+  "deathplace": "Dublin",
+  "enwiki": "Gerard Manley Hopkins",
+  "wikisource": "Author:Gerard Manley Hopkins"
+ },
+ "john-donne": {
+  "name": "John Donne",
+  "sort_name": "Donne, John",
+  "born": 1572,
+  "died": 1631,
+  "wikidata": "Q140412",
+  "description": "English poet and cleric (1572–1631)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "John Donne",
+  "wikisource": "Author:John Donne"
+ },
+ "percy-bysshe-shelley": {
+  "name": "Percy Bysshe Shelley",
+  "sort_name": "Shelley, Percy Bysshe",
+  "born": 1792,
+  "died": 1822,
+  "wikidata": "Q93343",
+  "description": "British Romantic poet (1792–1822)",
+  "birthplace": "Horsham",
+  "deathplace": "Gulf of La Spezia",
+  "enwiki": "Percy Bysshe Shelley",
+  "wikisource": "Author:Percy Bysshe Shelley"
+ },
+ "robert-frost": {
+  "name": "Robert Frost",
+  "sort_name": "Frost, Robert",
+  "born": 1874,
+  "died": 1963,
+  "wikidata": "Q168728",
+  "description": "American poet (1874–1963)",
+  "birthplace": "San Francisco",
+  "deathplace": "Boston",
+  "enwiki": "Robert Frost",
+  "wikisource": "Author:Robert Lee Frost"
+ },
+ "walt-whitman": {
+  "name": "Walt Whitman",
+  "sort_name": "Whitman, Walt",
+  "born": 1819,
+  "died": 1892,
+  "wikidata": "Q81438",
+  "description": "American poet, essayist and journalist (1819–1892)",
+  "birthplace": "West Hills",
+  "deathplace": "Camden",
+  "enwiki": "Walt Whitman",
+  "wikisource": "Author:Walt Whitman"
+ },
+ "william-blake": {
+  "name": "William Blake",
+  "sort_name": "Blake, William",
+  "born": 1757,
+  "died": 1827,
+  "wikidata": "Q41513",
+  "description": "English poet and artist (1757–1827)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "William Blake",
+  "wikisource": "Author:William Blake"
+ },
+ "william-shakespeare": {
+  "name": "William Shakespeare",
+  "sort_name": "Shakespeare, William",
+  "born": 1564,
+  "died": 1616,
+  "wikidata": "Q692",
+  "description": "English playwright and poet (1564–1616)",
+  "birthplace": "Stratford-upon-Avon",
+  "deathplace": "Stratford-upon-Avon",
+  "enwiki": "William Shakespeare",
+  "wikisource": "Author:William Shakespeare (1564-1616)"
+ }
+}
