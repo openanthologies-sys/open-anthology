@@ -1,5 +1,9 @@
 # Plan: an open anthology of poetry in English
 
+> **Status (6 December 2026):** [expansion-plan.md](expansion-plan.md) now governs selection, the
+> text pipeline, poet notes, public release and the work packages. This file remains the reference
+> for scope and the copyright table. Where the two differ, the expansion plan wins.
+
 Working title: **An Open Anthology of Poetry in English**. Don't use "Norton" anywhere in the
 title or marketing.
 
@@ -24,9 +28,11 @@ Both cutoffs move forward every 1 January (`as_of` in `book.toml`).
 - `ebook build --territory us` includes everything PD in the US, such as Frost's *North of Boston*
   (1914) and Eliot's *The Waste Land* (1922). Those poets aren't PD under life + 70, so on KDP
   that edition must be **restricted to US territory**.
-- `--territory world` (the default) also requires life + 70. It drops Frost, Eliot, Stevens,
-  Pound, Moore, W. C. Williams and others.
-  - It keeps Yeats (d. 1939), Hardy (d. 1928), Owen (d. 1918), Dickinson, Hopkins and others.
+- `--territory world` (the default) also requires life + 70. It drops Frost, Eliot, Pound,
+  Moore, W. C. Williams and others.
+  - It keeps Yeats (d. 1939), Hardy (d. 1928), Owen (d. 1918), Stevens (d. 1955, free under
+    life + 70 since 1 January 2026), Dickinson, Hopkins and others.
+  - Life + 70 is not every country's rule. The expansion plan renames this edition `life70`.
 - Traps:
   - **Posthumous editions.** Dickinson's 1890s printed texts are PD. The restored Johnson (1955)
     and Franklin (1998) texts are not. Hopkins (Bridges, 1918) is fine.
@@ -45,6 +51,10 @@ Both cutoffs move forward every 1 January (`as_of` in `book.toml`).
   Chaucer and Spenser stay in original spelling, with glosses.
 
 ## Original editorial apparatus
+
+> Superseded. The project now avoids written apparatus: poet notes come from Wikidata and
+> public-domain reference works, and KDP is out of scope. See expansion-plan.md, "Poet notes
+> without writing prose" and decision D9.
 
 This is what makes it better than the 1900–1912 anthologies, and what qualifies it as
 "(Annotated)" under KDP's public-domain rules:
@@ -68,6 +78,8 @@ This is what makes it better than the 1900–1912 anthologies, and what qualifie
 
 ## Pipeline
 
+> Superseded by expansion-plan.md (Threads 1, 3 and 4).
+
 1. **Canon list.** Spreadsheet or CSV of candidate poets (birth/death years) and poems (first
    publication year), scored by how often they appear across the PD anthologies listed in
    `docs/prior-art.md`.
@@ -83,9 +95,5 @@ This is what makes it better than the 1900–1912 anthologies, and what qualifie
 
 - [x] M0: project scaffold, source format, EPUB 3 builder, indexes, rights filter, sample poems
 - [x] M1a: install EPUBCheck, Calibre and Kindle Previewer. The sample passes EPUBCheck 5.4 with no errors or warnings, and Calibre converts it to AZW3.
-- [ ] M1b: check the sample visually in Kindle Previewer on device profiles (Paperwhite, Scribe, phone)
-- [ ] M2: canon list (poets and candidate poems, with dates)
-- [ ] M3: importers (Gutenberg, Standard Ebooks, Wikisource) and typography normalizer
-- [ ] M4: footnote and gloss support, cover generation
-- [ ] M5: full text ingestion and verification
-- [ ] M6: apparatus writing, final QA, release
+- [x] M1b: sample checked in Kindle Previewer by the owner. Indentation is fine; one Whitman line wraps and reads clearly as a wrap.
+- Later milestones are replaced by the work packages in [expansion-plan.md](expansion-plan.md) (WP1–WP12, Phases A–C).

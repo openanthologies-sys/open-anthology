@@ -6,7 +6,12 @@ which every poem is in the public domain.
 
 - [docs/tooling-survey.md](docs/tooling-survey.md): open-source Kindle/EPUB tooling and text sources
 - [docs/prior-art.md](docs/prior-art.md): does this anthology already exist? (No. Closest matches listed.)
-- [docs/anthology-plan.md](docs/anthology-plan.md): scope, copyright rules, editorial policy, milestones
+- [docs/anthology-plan.md](docs/anthology-plan.md): scope and copyright rules
+- [docs/expansion-plan.md](docs/expansion-plan.md): **current plan** — selection, source-based text pipeline, verification, public release, work packages
+- [docs/expansion-research.md](docs/expansion-research.md): what was tested (source APIs, rights, selection signals) and what is still a lead
+
+The sample poems and headnotes under `anthology/` were typed from memory to exercise the builder.
+They will be replaced by texts imported from named sources; don't treat them as checked.
 
 ## Quick start
 
