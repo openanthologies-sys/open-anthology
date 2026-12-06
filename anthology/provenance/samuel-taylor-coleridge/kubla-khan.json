@@ -55,7 +55,7 @@
      "witness": "O,",
      "copy_text": "But oh! that deep romantic chasm which slanted",
      "witness_text": "But O, that deep romantic chasm which slanted",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -63,7 +63,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=In%20Xanadu%20did%20Kubla%20Khan&end=And%20drunk%20the%20milk%20of%20Paradise.",
+   "difference": "12:oh!->O,",
+   "category": "variant",
+   "copy": "oh!",
+   "witness_reading": "O,",
+   "copy_text": "But oh! that deep romantic chasm which slanted",
+   "witness_text": "But O, that deep romantic chasm which slanted",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Hundred_Best_Poems_%28lyrical%29_in_the_English_language_-_second_series.djvu/67",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

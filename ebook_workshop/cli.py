@@ -80,6 +80,39 @@ def cmd_verify(args: argparse.Namespace) -> int:
     return report.verify_all(Fetcher(offline=args.offline), args.poems, args.out)
 
 
+def cmd_adjudicate(args: argparse.Namespace) -> int:
+    from . import adjudicate as A
+    from .importer import ANTHOLOGY
+
+    def poems(ids):
+        if ids:
+            return [ANTHOLOGY / "poems" / f"{i}.txt" for i in ids]
+        return sorted((ANTHOLOGY / "poems").glob("*/*.txt"))
+
+    if args.action == "draft":
+        n = 0
+        for p in poems(args.poems):
+            got = A.draft_poem(p)
+            if got:
+                cats = {}
+                for a in got:
+                    cats[a["category"]] = cats.get(a["category"], 0) + 1
+                print(f"{p.parent.name}/{p.stem}: {len(got)} drafted ({', '.join(f'{k} {v}' for k, v in sorted(cats.items()))})")
+            n += len(got)
+        print(f"{n} drafted; {A.review_sheet()} awaiting review in {A.REVIEW.relative_to(A.REPO)}")
+    elif args.action == "accept":
+        if not args.by or not args.poems:
+            print("accept needs poem ids and --by NAME (the person accepting)")
+            return 2
+        for p in poems(args.poems):
+            n, level = A.accept(p, args.by, args.category or None, args.key or None)
+            print(f"{p.parent.name}/{p.stem}: {n} accepted; level {level}")
+        A.review_sheet()
+    else:
+        print(f"{A.review_sheet()} drafted adjudications awaiting review in {A.REVIEW.relative_to(A.REPO)}")
+    return 0
+
+
 def cmd_find(args: argparse.Namespace) -> int:
     from . import discover
     from .fetch import Fetcher
@@ -207,6 +240,14 @@ def main(argv: list[str] | None = None) -> int:
     dr.add_argument("--offline", action="store_true")
     dr.add_argument("--tier", default="", help="tier to write on every entry (core, standard)")
     dr.set_defaults(func=cmd_draft)
+
+    ad = sub.add_parser("adjudicate", help="draft adjudications for witness differences; a person accepts them")
+    ad.add_argument("action", choices=["draft", "accept", "review"])
+    ad.add_argument("poems", nargs="*", help="poet/slug ids (default: every poem)")
+    ad.add_argument("--by", help="accept: the person accepting (recorded)")
+    ad.add_argument("--category", action="append", default=[], help="accept: only these categories")
+    ad.add_argument("--key", action="append", default=[], help="accept: only these difference keys")
+    ad.set_defaults(func=cmd_adjudicate)
 
     ps = sub.add_parser("poets", help="poets sync: canon/poets.csv from Wikidata by QID")
     ps.add_argument("action", choices=["sync"])

@@ -121,7 +121,7 @@ def verse_lines(body: str) -> tuple[list[str], list[int]]:
     return lines, starts
 
 
-_ATTRIBUTION = re.compile(r"_[^_]{2,60}_[.,]?")
+_ATTRIBUTION = re.compile(r"_[^_]{2,60}_[.,]?|[A-Z][\w .,'’\-]{2,60} \[[^\]]*\d{3,4}[^\]]*\]")
 
 
 def _fold(s: str) -> str:

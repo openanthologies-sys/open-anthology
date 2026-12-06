@@ -104,7 +104,8 @@ def proofread_reason(ex: Excerpt, info: dict) -> str:
 # ---------------------------------------------------------------- witness resolution
 
 _HEADING = re.compile(r"^\s*(_?\d+\._?\s|[A-Z][A-Z .,'’\-]{3,}$|_[A-Z].*_$)")
-_ATTRIBUTION = re.compile(r"^(?=.*[A-Z]{2})[A-Z][A-Z .,'’\-]*\.$")
+_ATTRIBUTION = re.compile(r"^(?=.*[A-Z]{2})[A-Z][A-Z .,'’\-]*\.$"
+                          r"|^[A-Z][\w .,'’\-]{2,60} \[[^\]]*\d{3,4}[^\]]*\]$")  # "Ben Jonson [1573?-1637]"
 _GLOSS = re.compile(r"\S\]\s")
 
 
@@ -171,6 +172,9 @@ def resolve_pg_witness(fetcher: Fetcher, num: str, copy_body: str, first: str | 
     exact = [i for i, l in enumerate(L) if " ".join(l.split()) == " ".join(start_text.split())]
     if len(exact) > 1:
         params["occurrence"] = str(exact.index(s) + 1)
+    ends = [i for i in range(s, last + 1) if " ".join(L[i].split()) == " ".join(end_text.split())]
+    if len(ends) > 1:  # the last line is a refrain
+        params["end_occurrence"] = str(len(ends))
     return Locator("gutenberg", str(num), "", params)
 
 
@@ -385,6 +389,10 @@ def import_poem(
     _write(paths.provenance, json.dumps(prov, indent=1, ensure_ascii=False) + "\n")
 
     meta = dict(extra_meta or {})
+    # release gate (plan §3.5): the core tier needs level 2; below it a core poem waits as
+    # core-pending until its witness differences are adjudicated
+    if meta.get("tier") in ("core", "core-pending"):
+        meta["tier"] = "core" if level >= 2 else "core-pending"
     source_url = (ex.meta.get("url") if ex.fmt == "ws-html" else "") or info.get("url", "") or ex.url
     fm = {
         "title": title,

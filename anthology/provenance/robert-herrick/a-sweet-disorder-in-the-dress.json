@@ -68,7 +68,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2619#start=A%20sweet%20disorder%20in%20the%20dress&end=Robert%20Herrick%20%5B1591-1674%5D",
+   "locator": "gutenberg:2619#start=A%20sweet%20disorder%20in%20the%20dress&end=Is%20too%20precise%20in%20every%20part.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -79,11 +79,11 @@
    "independent": true,
    "lines": [
     14,
-    15
+    14
    ],
-   "identical_lines": 6,
+   "identical_lines": 7,
    "accidental_lines": 6,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "8:Ribbands->Ribbons",
@@ -93,17 +93,7 @@
      "witness": "Ribbons",
      "copy_text": "Ribbands to flow confusedly,—",
      "witness_text": "Ribbons to flow confusedly:",
-     "status": "open"
-    },
-    {
-     "key": "None:->Robert Herrick [1591-1674]",
-     "copy_line": null,
-     "witness_line": 15,
-     "copy": "",
-     "witness": "Robert Herrick [1591-1674]",
-     "copy_text": "Is too precise in every part.",
-     "witness_text": "Robert Herrick [1591-1674]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -111,7 +101,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=A%20sweet%20disorder%20in%20the%20dress&end=Is%20too%20precise%20in%20every%20part.",
+   "difference": "8:Ribbands->Ribbons",
+   "category": "supported",
+   "copy": "Ribbands",
+   "witness_reading": "Ribbons",
+   "copy_text": "Ribbands to flow confusedly,—",
+   "witness_text": "Ribbons to flow confusedly:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/92",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

@@ -56,7 +56,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2620#start=Come%20into%20the%20garden%2C%20Maud%2C&end=Alfred%20Tennyson%20%5B1809-1892%5D&occurrence=2",
+   "locator": "gutenberg:2620#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -67,11 +67,11 @@
    "independent": true,
    "lines": [
     72,
-    73
+    72
    ],
-   "identical_lines": 56,
+   "identical_lines": 57,
    "accidental_lines": 14,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "4:roses->rose is",
@@ -81,17 +81,7 @@
      "witness": "rose is",
      "copy_text": "And the musk of the roses blown.",
      "witness_text": "And the musk of the rose is blown.",
-     "status": "open"
-    },
-    {
-     "key": "None:->Alfred Tennyson [1809-1892]",
-     "copy_line": null,
-     "witness_line": 73,
-     "copy": "",
-     "witness": "Alfred Tennyson [1809-1892]",
-     "copy_text": "And blossom in purple and red.",
-     "witness_text": "Alfred Tennyson [1809-1892]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -99,7 +89,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
+   "difference": "4:roses->rose is",
+   "category": "supported",
+   "copy": "roses",
+   "witness_reading": "rose is",
+   "copy_text": "And the musk of the roses blown.",
+   "witness_text": "And the musk of the rose is blown.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMaud%2C_and_other_poems.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 3,
  "level_reasons": [

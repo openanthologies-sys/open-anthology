@@ -53,7 +53,7 @@
      "witness": "sat",
      "copy_text": "And, last, she sate down by my side",
      "witness_text": "And, last, she sat down by my side",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:And->So,",
@@ -63,7 +63,7 @@
      "witness": "So,",
      "copy_text": "And she was come through wind and rain.",
      "witness_text": "So, she was come through wind and rain.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:Proud, very->Happy and",
@@ -73,13 +73,13 @@
      "witness": "Happy and",
      "copy_text": "Proud, very proud; at last I knew",
      "witness_text": "Happy and proud; at last I knew",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=Robert%20Browning%20%5B1812-1889%5D",
+   "locator": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -90,11 +90,11 @@
    "independent": true,
    "lines": [
     60,
-    61
+    60
    ],
-   "identical_lines": 44,
+   "identical_lines": 45,
    "accidental_lines": 10,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "14:sate->sat",
@@ -104,7 +104,7 @@
      "witness": "sat",
      "copy_text": "And, last, she sate down by my side",
      "witness_text": "And, last, she sat down by my side",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:endeavour,->endeavor,",
@@ -114,7 +114,7 @@
      "witness": "endeavor,",
      "copy_text": "Too weak, for all her heart’s endeavour,",
      "witness_text": "Too weak, for all her heart’s endeavor,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:And->So,",
@@ -124,7 +124,7 @@
      "witness": "So,",
      "copy_text": "And she was come through wind and rain.",
      "witness_text": "So, she was come through wind and rain.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:Proud, very->Happy and",
@@ -134,7 +134,7 @@
      "witness": "Happy and",
      "copy_text": "Proud, very proud; at last I knew",
      "witness_text": "Happy and proud; at last I knew",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "57:be->he",
@@ -144,17 +144,7 @@
      "witness": "he",
      "copy_text": "Her darling one wish would be heard.",
      "witness_text": "Her darling one wish would he heard.",
-     "status": "open"
-    },
-    {
-     "key": "None:->Robert Browning [1812-1889]",
-     "copy_line": null,
-     "witness_line": 61,
-     "copy": "",
-     "witness": "Robert Browning [1812-1889]",
-     "copy_text": "And yet God has not said a word!",
-     "witness_text": "Robert Browning [1812-1889]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -162,7 +152,128 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "14:sate->sat",
+   "category": "spelling",
+   "copy": "sate",
+   "witness_reading": "sat",
+   "copy_text": "And, last, she sate down by my side",
+   "witness_text": "And, last, she sat down by my side",
+   "proposal": "copy",
+   "reason": "spelling only: 'sate' in the copy-text edition, 'sat' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "30:And->So,",
+   "category": "check-scan",
+   "copy": "And",
+   "witness_reading": "So,",
+   "copy_text": "And she was come through wind and rain.",
+   "witness_text": "So, she was come through wind and rain.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "32:Proud, very->Happy and",
+   "category": "check-scan",
+   "copy": "Proud, very",
+   "witness_reading": "Happy and",
+   "copy_text": "Proud, very proud; at last I knew",
+   "witness_text": "Happy and proud; at last I knew",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "14:sate->sat",
+   "category": "spelling",
+   "copy": "sate",
+   "witness_reading": "sat",
+   "copy_text": "And, last, she sate down by my side",
+   "witness_text": "And, last, she sat down by my side",
+   "proposal": "copy",
+   "reason": "spelling only: 'sate' in the copy-text edition, 'sat' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "22:endeavour,->endeavor,",
+   "category": "supported",
+   "copy": "endeavour,",
+   "witness_reading": "endeavor,",
+   "copy_text": "Too weak, for all her heart’s endeavour,",
+   "witness_text": "Too weak, for all her heart’s endeavor,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "30:And->So,",
+   "category": "check-scan",
+   "copy": "And",
+   "witness_reading": "So,",
+   "copy_text": "And she was come through wind and rain.",
+   "witness_text": "So, she was come through wind and rain.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "32:Proud, very->Happy and",
+   "category": "check-scan",
+   "copy": "Proud, very",
+   "witness_reading": "Happy and",
+   "copy_text": "Proud, very proud; at last I knew",
+   "witness_text": "Happy and proud; at last I knew",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
+   "difference": "57:be->he",
+   "category": "supported",
+   "copy": "be",
+   "witness_reading": "he",
+   "copy_text": "Her darling one wish would be heard.",
+   "witness_text": "Her darling one wish would he heard.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/196",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

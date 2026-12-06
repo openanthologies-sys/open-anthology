@@ -61,7 +61,7 @@
      "witness": "hymeneal,",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "67:chaunt,->chant,",
@@ -71,7 +71,7 @@
      "witness": "chant,",
      "copy_text": "Or triumphal chaunt,",
      "witness_text": "Or triumphal chant,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "77:Langour->Languor",
@@ -81,7 +81,7 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -112,7 +112,7 @@
      "witness": "brightening,",
      "copy_text": "O’er which clouds are brightning,",
      "witness_text": "O’er which clouds are brightening,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:these->those",
@@ -122,7 +122,7 @@
      "witness": "those",
      "copy_text": "Makes faint with too much sweet these heavy-winged thieves:",
      "witness_text": "Makes faint with too much sweet those heavy-wingéd thieves.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "66:Hymenæal,->hymeneal",
@@ -132,7 +132,7 @@
      "witness": "hymeneal",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "77:Langour->Languor",
@@ -142,13 +142,13 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=Percy%20Bysshe%20Shelley%20%5B1792-1822%5D",
+   "locator": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
    "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
@@ -159,11 +159,11 @@
    "independent": true,
    "lines": [
     105,
-    106
+    105
    ],
-   "identical_lines": 92,
+   "identical_lines": 93,
    "accidental_lines": 10,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "66:Hymenæal,->hymeneal,",
@@ -173,7 +173,7 @@
      "witness": "hymeneal,",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "77:Langour->Languor",
@@ -183,17 +183,7 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "open"
-    },
-    {
-     "key": "None:->Percy Bysshe Shelley [1792-1822]",
-     "copy_line": null,
-     "witness_line": 106,
-     "copy": "",
-     "witness": "Percy Bysshe Shelley [1792-1822]",
-     "copy_text": "The world should listen then, as I am listening now.",
-     "witness_text": "Percy Bysshe Shelley [1792-1822]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -201,7 +191,143 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
+   "difference": "66:Hymenæal,->hymeneal,",
+   "category": "supported",
+   "copy": "Hymenæal,",
+   "witness_reading": "hymeneal,",
+   "copy_text": "Chorus Hymenæal,",
+   "witness_text": "Chorus hymeneal,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
+   "difference": "67:chaunt,->chant,",
+   "category": "supported",
+   "copy": "chaunt,",
+   "witness_reading": "chant,",
+   "copy_text": "Or triumphal chaunt,",
+   "witness_text": "Or triumphal chant,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
+   "difference": "77:Langour->Languor",
+   "category": "spelling",
+   "copy": "Langour",
+   "witness_reading": "Languor",
+   "copy_text": "Langour cannot be:",
+   "witness_text": "Languor cannot be:",
+   "proposal": "copy",
+   "reason": "spelling only: 'Langour' in the copy-text edition, 'Languor' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
+   "difference": "13:brightning,->brightening,",
+   "category": "supported",
+   "copy": "brightning,",
+   "witness_reading": "brightening,",
+   "copy_text": "O’er which clouds are brightning,",
+   "witness_text": "O’er which clouds are brightening,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/206",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
+   "difference": "55:these->those",
+   "category": "supported",
+   "copy": "these",
+   "witness_reading": "those",
+   "copy_text": "Makes faint with too much sweet these heavy-winged thieves:",
+   "witness_text": "Makes faint with too much sweet those heavy-wingéd thieves.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
+   "difference": "66:Hymenæal,->hymeneal",
+   "category": "supported",
+   "copy": "Hymenæal,",
+   "witness_reading": "hymeneal",
+   "copy_text": "Chorus Hymenæal,",
+   "witness_text": "Chorus hymeneal",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
+   "difference": "77:Langour->Languor",
+   "category": "spelling",
+   "copy": "Langour",
+   "witness_reading": "Languor",
+   "copy_text": "Langour cannot be:",
+   "witness_text": "Languor cannot be:",
+   "proposal": "copy",
+   "reason": "spelling only: 'Langour' in the copy-text edition, 'Languor' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
+   "difference": "66:Hymenæal,->hymeneal,",
+   "category": "supported",
+   "copy": "Hymenæal,",
+   "witness_reading": "hymeneal,",
+   "copy_text": "Chorus Hymenæal,",
+   "witness_text": "Chorus hymeneal,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
+   "difference": "77:Langour->Languor",
+   "category": "spelling",
+   "copy": "Langour",
+   "witness_reading": "Languor",
+   "copy_text": "Langour cannot be:",
+   "witness_text": "Languor cannot be:",
+   "proposal": "copy",
+   "reason": "spelling only: 'Langour' in the copy-text edition, 'Languor' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

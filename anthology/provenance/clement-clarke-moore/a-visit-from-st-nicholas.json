@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=Clement%20Clarke%20Moore%20%5B1779-1863%5D",
+   "locator": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -39,11 +39,11 @@
    "independent": true,
    "lines": [
     56,
-    57
+    56
    ],
    "identical_lines": 25,
-   "accidental_lines": 23,
-   "stanza_breaks_differ": true,
+   "accidental_lines": 24,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "6:through->in",
@@ -53,7 +53,7 @@
      "witness": "in",
      "copy_text": "While visions of sugarplums danced through their heads;",
      "witness_text": "While visions of sugar-plums danced in their heads;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:now,->and",
@@ -63,7 +63,7 @@
      "witness": "and",
      "copy_text": "“Now, Dasher! now, Dancer! now, Prancer! now, Vixen!",
      "witness_text": "“Now, Dasher! now, Dancer! now, Prancer and Vixen!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:Blixen->Blitzen!",
@@ -73,7 +73,7 @@
      "witness": "Blitzen!",
      "copy_text": "On! Comet, on! Cupid, on! Donder and Blixen—",
      "witness_text": "On, Comet! on Cupid! on, Donder and Blitzen!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->dry",
@@ -83,7 +83,7 @@
      "witness": "dry",
      "copy_text": "As leaves that before the wild hurricane fly,",
      "witness_text": "As dry leaves that before the wild hurricane fly,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:pedler->peddler",
@@ -93,7 +93,7 @@
      "witness": "peddler",
      "copy_text": "And he look’d like a pedler just opening his pack.",
      "witness_text": "And he looked like a peddler just opening his pack.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "40:on->of",
@@ -103,7 +103,7 @@
      "witness": "of",
      "copy_text": "And the beard on his chin was as white as the snow.",
      "witness_text": "And the beard of his chin was as white as the snow;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:bowl full->bowlful",
@@ -113,17 +113,7 @@
      "witness": "bowlful",
      "copy_text": "That shook, when he laugh’d, like a bowl full of jelly.",
      "witness_text": "That shook, when he laughed, like a bowlful of jelly.",
-     "status": "open"
-    },
-    {
-     "key": "None:->Clement Clarke Moore [1779-1863]",
-     "copy_line": null,
-     "witness_line": 57,
-     "copy": "",
-     "witness": "Clement Clarke Moore [1779-1863]",
-     "copy_text": "“Happy Christmas to all, and to all a good-night!”",
-     "witness_text": "Clement Clarke Moore [1779-1863]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -131,7 +121,113 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "6:through->in",
+   "category": "variant",
+   "copy": "through",
+   "witness_reading": "in",
+   "copy_text": "While visions of sugarplums danced through their heads;",
+   "witness_text": "While visions of sugar-plums danced in their heads;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "21:now,->and",
+   "category": "variant",
+   "copy": "now,",
+   "witness_reading": "and",
+   "copy_text": "“Now, Dasher! now, Dancer! now, Prancer! now, Vixen!",
+   "witness_text": "“Now, Dasher! now, Dancer! now, Prancer and Vixen!",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "22:Blixen->Blitzen!",
+   "category": "spelling",
+   "copy": "Blixen",
+   "witness_reading": "Blitzen!",
+   "copy_text": "On! Comet, on! Cupid, on! Donder and Blixen—",
+   "witness_text": "On, Comet! on Cupid! on, Donder and Blitzen!",
+   "proposal": "copy",
+   "reason": "spelling only: 'Blixen' in the copy-text edition, 'Blitzen!' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "None:->dry",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "dry",
+   "copy_text": "As leaves that before the wild hurricane fly,",
+   "witness_text": "As dry leaves that before the wild hurricane fly,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "36:pedler->peddler",
+   "category": "spelling",
+   "copy": "pedler",
+   "witness_reading": "peddler",
+   "copy_text": "And he look’d like a pedler just opening his pack.",
+   "witness_text": "And he looked like a peddler just opening his pack.",
+   "proposal": "copy",
+   "reason": "spelling only: 'pedler' in the copy-text edition, 'peddler' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "40:on->of",
+   "category": "variant",
+   "copy": "on",
+   "witness_reading": "of",
+   "copy_text": "And the beard on his chin was as white as the snow.",
+   "witness_text": "And the beard of his chin was as white as the snow;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
+   "difference": "44:bowl full->bowlful",
+   "category": "variant",
+   "copy": "bowl full",
+   "witness_reading": "bowlful",
+   "copy_text": "That shook, when he laugh’d, like a bowl full of jelly.",
+   "witness_text": "That shook, when he laughed, like a bowlful of jelly.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

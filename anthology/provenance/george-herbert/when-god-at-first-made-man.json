@@ -66,7 +66,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2619#start=When%20God%20at%20first%20made%20Man%2C&end=George%20Herbert%20%5B1593-1633%5D",
+   "locator": "gutenberg:2619#start=When%20God%20at%20first%20made%20Man%2C&end=May%20toss%20him%20to%20My%20breast.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -77,24 +77,13 @@
    "independent": true,
    "lines": [
     20,
-    21
+    20
    ],
    "identical_lines": 9,
-   "accidental_lines": 10,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->George Herbert [1593-1633]",
-     "copy_line": null,
-     "witness_line": 21,
-     "copy": "",
-     "witness": "George Herbert [1593-1633]",
-     "copy_text": "May toss him to my breast.",
-     "witness_text": "George Herbert [1593-1633]",
-     "status": "open"
-    }
-   ],
-   "agrees": false
+   "accidental_lines": 11,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -104,6 +93,6 @@
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:66619, pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2619"
  ]
 }

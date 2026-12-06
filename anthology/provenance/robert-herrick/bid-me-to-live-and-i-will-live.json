@@ -53,7 +53,7 @@
      "witness": "will",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "And, having none, yet will I keep",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:will->",
@@ -63,7 +63,7 @@
      "witness": "",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -89,7 +89,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=Robert%20Herrick%20%5B1591-1674%5D",
+   "locator": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -100,11 +100,11 @@
    "independent": true,
    "lines": [
     24,
-    25
+    24
    ],
-   "identical_lines": 13,
+   "identical_lines": 14,
    "accidental_lines": 9,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "None:->will",
@@ -114,7 +114,7 @@
      "witness": "will",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "And having none, yet will I keep",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:will->",
@@ -124,17 +124,7 @@
      "witness": "",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "",
-     "status": "open"
-    },
-    {
-     "key": "None:->Robert Herrick [1591-1674]",
-     "copy_line": null,
-     "witness_line": 25,
-     "copy": "",
-     "witness": "Robert Herrick [1591-1674]",
-     "copy_text": "To live and die for thee.",
-     "witness_text": "Robert Herrick [1591-1674]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -142,7 +132,68 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "None:->will",
+   "category": "supported",
+   "copy": "",
+   "witness_reading": "will",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "And, having none, yet will I keep",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "15:will->",
+   "category": "supported",
+   "copy": "will",
+   "witness_reading": "",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "None:->will",
+   "category": "supported",
+   "copy": "",
+   "witness_reading": "will",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "And having none, yet will I keep",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
+   "difference": "15:will->",
+   "category": "supported",
+   "copy": "will",
+   "witness_reading": "",
+   "copy_text": "And having none, yet I will keep",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

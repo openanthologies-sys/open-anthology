@@ -55,7 +55,7 @@
      "witness": "",
      "copy_text": "_The Code_",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -63,7 +63,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=Or%20just%20some%20human%20sleep.",
+   "difference": "43:The Code There were three in the meadow by the brook Gathering up windrows, piling cocks of hay, With an eye always lifted toward the west Where an irregular sun-bordered cloud Darkly advanced with a perpetual dagger Flickering across its bosom. Suddenly One helper, thrusting pitchfork in the ground, Marched himself off the field and home. One stayed. The town-bred farmer failed to understand. “What is there wrong?’ “What is there wrong?’‘Something you just now said.’ ‘What did I say?’ ‘What did I say?’‘About our taking pains.’ ‘To cock the hay? because it’s going to shower? I said that more than half an hour ago. I said it to myself as much as you.’ ‘You didn’t know. But James is one big fool. He thought you meant to find fault with his work. That’s what the average farmer would have meant. James would take time, of course, to chew it over Before he acted: he’s just got round to act.’ ‘He is a fool if that’s the way he takes me.’ ‘Don’t let it bother you. You’ve found out something->",
+   "category": "variant",
+   "copy": "The Code There were three in the meadow by the brook Gathering up windrows, piling cocks of hay, With an eye always lifted toward the west Where an irregular sun-bordered cloud Darkly advanced with a perpetual dagger Flickering across its bosom. Suddenly One helper, thrusting pitchfork in the ground, Marched himself off the field and home. One stayed. The town-bred farmer failed to understand. “What is there wrong?’ “What is there wrong?’‘Something you just now said.’ ‘What did I say?’ ‘What did I say?’‘About our taking pains.’ ‘To cock the hay? because it’s going to shower? I said that more than half an hour ago. I said it to myself as much as you.’ ‘You didn’t know. But James is one big fool. He thought you meant to find fault with his work. That’s what the average farmer would have meant. James would take time, of course, to chew it over Before he acted: he’s just got round to act.’ ‘He is a fool if that’s the way he takes me.’ ‘Don’t let it bother you. You’ve found out something",
+   "witness_reading": "",
+   "copy_text": "_The Code_",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/108",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

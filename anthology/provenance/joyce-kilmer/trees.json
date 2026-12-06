@@ -46,7 +46,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2621#start=I%20think%20that%20I%20shall%20never%20see&end=Joyce%20Kilmer%20%5B1886-1918%5D",
+   "locator": "gutenberg:2621#start=I%20think%20that%20I%20shall%20never%20see&end=But%20only%20God%20can%20make%20a%20tree.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
    "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
@@ -57,24 +57,13 @@
    "independent": true,
    "lines": [
     12,
-    13
+    12
    ],
-   "identical_lines": 7,
+   "identical_lines": 8,
    "accidental_lines": 4,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->Joyce Kilmer [1886-1918]",
-     "copy_line": null,
-     "witness_line": 13,
-     "copy": "",
-     "witness": "Joyce Kilmer [1886-1918]",
-     "copy_text": "But only God can make a tree.",
-     "witness_text": "Joyce Kilmer [1886-1918]",
-     "status": "open"
-    }
-   ],
-   "agrees": false
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -84,7 +73,7 @@
  "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "level 2: agrees with pg:65807",
+  "level 2: agrees with pg:65807, pg:2621",
   "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

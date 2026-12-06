@@ -68,7 +68,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2620#start=That%20which%20her%20slender%20waist%20confined&end=Edmund%20Waller%20%5B1606-1687%5D",
+   "locator": "gutenberg:2620#start=That%20which%20her%20slender%20waist%20confined&end=Take%20all%20the%20rest%20the%20sun%20goes%20round%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -79,11 +79,11 @@
    "independent": true,
    "lines": [
     12,
-    13
+    12
    ],
    "identical_lines": 7,
-   "accidental_lines": 3,
-   "stanza_breaks_differ": true,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "11:ribband->ribbon",
@@ -93,17 +93,7 @@
      "witness": "ribbon",
      "copy_text": "Give me but what this ribband bound,",
      "witness_text": "Give me but what this ribbon bound,",
-     "status": "open"
-    },
-    {
-     "key": "None:->Edmund Waller [1606-1687]",
-     "copy_line": null,
-     "witness_line": 13,
-     "copy": "",
-     "witness": "Edmund Waller [1606-1687]",
-     "copy_text": "Take all the rest the Sun goes round.",
-     "witness_text": "Edmund Waller [1606-1687]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -111,7 +101,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=That%20which%20her%20slender%20waist%20confined&end=Take%20all%20the%20rest%20the%20sun%20goes%20round%21",
+   "difference": "11:ribband->ribbon",
+   "category": "supported",
+   "copy": "ribband",
+   "witness_reading": "ribbon",
+   "copy_text": "Give me but what this ribband bound,",
+   "witness_text": "Give me but what this ribbon bound,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

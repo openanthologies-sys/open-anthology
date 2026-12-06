@@ -55,7 +55,7 @@
      "witness": "warld",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "2:sleep->rest",
@@ -65,7 +65,7 @@
      "witness": "rest",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:he->",
@@ -75,7 +75,7 @@
      "witness": "",
      "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:crown->croun",
@@ -85,7 +85,7 @@
      "witness": "croun",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->else",
@@ -95,7 +95,7 @@
      "witness": "else",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:mak->make",
@@ -105,7 +105,7 @@
      "witness": "make",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:crown->croun",
@@ -115,7 +115,7 @@
      "witness": "croun",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:pound, my->pund, young",
@@ -125,7 +125,7 @@
      "witness": "pund, young",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:crown->croun",
@@ -135,7 +135,7 @@
      "witness": "croun",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:pound->pund",
@@ -145,7 +145,7 @@
      "witness": "pund",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:gane->awa’",
@@ -155,7 +155,7 @@
      "witness": "awa’",
      "copy_text": "He hadna been gane a week but only twa,",
      "witness_text": "He hadna been awa’ a week but only twa,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:brake->brak",
@@ -165,7 +165,7 @@
      "witness": "brak",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the cow was stown awa’;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:our->the",
@@ -175,7 +175,7 @@
      "witness": "the",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the cow was stown awa’;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:a-courting to->a-courtin’",
@@ -185,7 +185,7 @@
      "witness": "a-courtin’",
      "copy_text": "And auld Robin Gray came a-courting to me.",
      "witness_text": "And auld Robin Gray came a-courtin’ me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:fathre->father",
@@ -195,7 +195,7 @@
      "witness": "father",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:doughtna->couldna",
@@ -205,7 +205,7 @@
      "witness": "couldna",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:Jenny,->‘Jennie,",
@@ -215,7 +215,7 @@
      "witness": "‘Jennie,",
      "copy_text": "Said, Jenny, for their sakes, O marry me!",
      "witness_text": "Said, ‘Jennie, for their sakes, O, marry me!’",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:The->His",
@@ -225,7 +225,7 @@
      "witness": "His",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:Jenny->Jamie",
@@ -235,7 +235,7 @@
      "witness": "Jamie",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:Oh!->Or",
@@ -245,7 +245,7 @@
      "witness": "Or",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:was->do",
@@ -255,7 +255,7 @@
      "witness": "do",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:spared->live",
@@ -265,7 +265,7 @@
      "witness": "live",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->me",
@@ -275,7 +275,7 @@
      "witness": "me",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urged me sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:mither->mother",
@@ -285,7 +285,7 @@
      "witness": "mother",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urged me sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->But",
@@ -295,7 +295,7 @@
      "witness": "But",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "But she look’d in my face till my heart was like to break:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:So->",
@@ -305,7 +305,7 @@
      "witness": "",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:thoʻ->tho’",
@@ -315,7 +315,7 @@
      "witness": "tho’",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:at->in",
@@ -325,7 +325,7 @@
      "witness": "in",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:Now->Sae",
@@ -335,7 +335,7 @@
      "witness": "Sae",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:is->he was",
@@ -345,7 +345,7 @@
      "witness": "he was",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
@@ -355,7 +355,7 @@
      "witness": "mournfu’ as I sat on the stane",
      "copy_text": "When sitting sae mournfully ae night at the door,",
      "witness_text": "When mournfu’ as I sat on the stane at the door,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:back, love,->hame",
@@ -365,7 +365,7 @@
      "witness": "hame",
      "copy_text": "Till he said, I’m come back, love, to marry thee,",
      "witness_text": "Till he said, ‘I’m come hame to marry thee.’",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->sair,",
@@ -375,7 +375,7 @@
      "witness": "sair,",
      "copy_text": "O sair did we greet, and muckle did we say;",
      "witness_text": "O sair, sair did we greet, and muckle did we say;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "31:wished->wish that",
@@ -385,7 +385,7 @@
      "witness": "wish that",
      "copy_text": "I wished I were dead; but I’m no like to dee,",
      "witness_text": "I wish that I were dead, but I’m no like to dee;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:Oh!->And",
@@ -395,7 +395,7 @@
      "witness": "And",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:do->was",
@@ -405,7 +405,7 @@
      "witness": "was",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:live->born",
@@ -415,7 +415,7 @@
      "witness": "born",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:darena->daurna",
@@ -425,7 +425,7 @@
      "witness": "daurna",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:would->wad",
@@ -435,7 +435,7 @@
      "witness": "wad",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "35:gudewife->gude wife aye",
@@ -445,7 +445,7 @@
      "witness": "gude wife aye",
      "copy_text": "But I’ll do my best a gudewife to be,",
      "witness_text": "But I’ll do my best a gude wife aye to be,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->he",
@@ -455,7 +455,7 @@
      "witness": "he",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:to->unto",
@@ -465,7 +465,7 @@
      "witness": "unto",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
@@ -475,7 +475,7 @@
      "witness": "",
      "copy_text": "‘Nae langer she wept—her tears were a spent—",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -506,7 +506,7 @@
      "witness": "warld",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "2:sleep->rest",
@@ -516,7 +516,7 @@
      "witness": "rest",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:he->",
@@ -526,7 +526,7 @@
      "witness": "",
      "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:crown->croun",
@@ -536,7 +536,7 @@
      "witness": "croun",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->else",
@@ -546,7 +546,7 @@
      "witness": "else",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:mak->make",
@@ -556,7 +556,7 @@
      "witness": "make",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:crown->croun",
@@ -566,7 +566,7 @@
      "witness": "croun",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:pound, my->pund, young",
@@ -576,7 +576,7 @@
      "witness": "pund, young",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:crown->croun",
@@ -586,7 +586,7 @@
      "witness": "croun",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:pound->pund",
@@ -596,7 +596,7 @@
      "witness": "pund",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:gane->awa’",
@@ -606,7 +606,7 @@
      "witness": "awa’",
      "copy_text": "He hadna been gane a week but only twa,",
      "witness_text": "He hadna been awa’ a week but only twa,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:brake->brak",
@@ -616,7 +616,7 @@
      "witness": "brak",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the cow was stown awa;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:our->the",
@@ -626,7 +626,7 @@
      "witness": "the",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the cow was stown awa;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:a-courting to->a-courtin’",
@@ -636,7 +636,7 @@
      "witness": "a-courtin’",
      "copy_text": "And auld Robin Gray came a-courting to me.",
      "witness_text": "And auld Robin Gray came a-courtin’ me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:fathre->father",
@@ -646,7 +646,7 @@
      "witness": "father",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:doughtna->couldna",
@@ -656,7 +656,7 @@
      "witness": "couldna",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:Jenny,->Jennie,",
@@ -666,7 +666,7 @@
      "witness": "Jennie,",
      "copy_text": "Said, Jenny, for their sakes, O marry me!",
      "witness_text": "Said, Jennie, for their sakes, O, marry me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:The->His",
@@ -676,7 +676,7 @@
      "witness": "His",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:Jenny->Jamie",
@@ -686,7 +686,7 @@
      "witness": "Jamie",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:Oh!->Or",
@@ -696,7 +696,7 @@
      "witness": "Or",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:was->do",
@@ -706,7 +706,7 @@
      "witness": "do",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:spared->live",
@@ -716,7 +716,7 @@
      "witness": "live",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:urged->urgit",
@@ -726,7 +726,7 @@
      "witness": "urgit",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urgit sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:mither->mother",
@@ -736,7 +736,7 @@
      "witness": "mother",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urgit sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->But",
@@ -746,7 +746,7 @@
      "witness": "But",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "But she look’d in my face till my heart was like to break:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:So->",
@@ -756,7 +756,7 @@
      "witness": "",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:thoʻ->but",
@@ -766,7 +766,7 @@
      "witness": "but",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "They gi’ed him my hand, but my heart was at the sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:Now->Sae",
@@ -776,7 +776,7 @@
      "witness": "Sae",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:is->he was",
@@ -786,7 +786,7 @@
      "witness": "he was",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
@@ -796,7 +796,7 @@
      "witness": "mournfu’ as I sat on the stane",
      "copy_text": "When sitting sae mournfully ae night at the door,",
      "witness_text": "When mournfu’ as I sat on the stane at the door,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:back, love,->hame",
@@ -806,7 +806,7 @@
      "witness": "hame",
      "copy_text": "Till he said, I’m come back, love, to marry thee,",
      "witness_text": "Till he said, I’m come hame to marry thee.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->sair,",
@@ -816,7 +816,7 @@
      "witness": "sair,",
      "copy_text": "O sair did we greet, and muckle did we say;",
      "witness_text": "O sair, sair did we greet, and muckle did we say;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:we tore ourselves->I bad him gang",
@@ -826,7 +826,7 @@
      "witness": "I bad him gang",
      "copy_text": "We took but ae kiss, and we tore ourselves away.",
      "witness_text": "We took but ae kiss, and I bad him gang away;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "31:wished->wish that",
@@ -836,7 +836,7 @@
      "witness": "wish that",
      "copy_text": "I wished I were dead; but I’m no like to dee,",
      "witness_text": "I wish that I were dead, but I’m no like to dee;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:Oh!->And",
@@ -846,7 +846,7 @@
      "witness": "And",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:do->was",
@@ -856,7 +856,7 @@
      "witness": "was",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:live->born",
@@ -866,7 +866,7 @@
      "witness": "born",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:darena->daurna",
@@ -876,7 +876,7 @@
      "witness": "daurna",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:would->wad",
@@ -886,7 +886,7 @@
      "witness": "wad",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "35:gudewife->gude wife aye",
@@ -896,7 +896,7 @@
      "witness": "gude wife aye",
      "copy_text": "But I’ll do my best a gudewife to be,",
      "witness_text": "But I’ll do my best a gude wife aye to be,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->he",
@@ -906,7 +906,7 @@
      "witness": "he",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:to->unto",
@@ -916,7 +916,7 @@
      "witness": "unto",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
@@ -926,13 +926,13 @@
      "witness": "",
      "copy_text": "‘Nae langer she wept—her tears were a spent—",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=Anne%20Barnard%20%5B1750-1825%5D",
+   "locator": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -943,7 +943,7 @@
    "independent": true,
    "lines": [
     40,
-    37
+    36
    ],
    "identical_lines": 5,
    "accidental_lines": 8,
@@ -957,7 +957,7 @@
      "witness": "warld",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "2:sleep->rest",
@@ -967,7 +967,7 @@
      "witness": "rest",
      "copy_text": "And a’ the world to sleep are gane;",
      "witness_text": "And a’ the warld to rest are gane,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:he->",
@@ -977,7 +977,7 @@
      "witness": "",
      "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:crown->croun",
@@ -987,7 +987,7 @@
      "witness": "croun",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->else",
@@ -997,7 +997,7 @@
      "witness": "else",
      "copy_text": "But saving a crown he had naething beside!",
      "witness_text": "But saving a croun he had naething else beside:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:mak->make",
@@ -1007,7 +1007,7 @@
      "witness": "make",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:crown->croun",
@@ -1017,7 +1017,7 @@
      "witness": "croun",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:pound, my->pund, young",
@@ -1027,7 +1027,7 @@
      "witness": "pund, young",
      "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
      "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:crown->croun",
@@ -1037,7 +1037,7 @@
      "witness": "croun",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:pound->pund",
@@ -1047,7 +1047,7 @@
      "witness": "pund",
      "copy_text": "And the crown and the pound were baith for me.",
      "witness_text": "And the croun and the pund were baith for me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:gane->awa’",
@@ -1057,7 +1057,7 @@
      "witness": "awa’",
      "copy_text": "He hadna been gane a week but only twa,",
      "witness_text": "He hadna been awa’ a week but only twa,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:brake->brak",
@@ -1067,7 +1067,7 @@
      "witness": "brak",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the kye was stown awa’;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:our cow->the kye",
@@ -1077,7 +1077,7 @@
      "witness": "the kye",
      "copy_text": "When my father brake his arm, and our cow was stown awa’,",
      "witness_text": "When my father brak his arm, and the kye was stown awa’;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:a-courting to->a-courtin’",
@@ -1087,7 +1087,7 @@
      "witness": "a-courtin’",
      "copy_text": "And auld Robin Gray came a-courting to me.",
      "witness_text": "And auld Robin Gray came a-courtin’ me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:fathre->father",
@@ -1097,7 +1097,7 @@
      "witness": "father",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:doughtna->couldna",
@@ -1107,7 +1107,7 @@
      "witness": "couldna",
      "copy_text": "My fathre couldna work, and my mother doughtna spin;",
      "witness_text": "My father couldna work, and my mother couldna spin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:Jenny,->“Jennie,",
@@ -1117,7 +1117,7 @@
      "witness": "“Jennie,",
      "copy_text": "Said, Jenny, for their sakes, O marry me!",
      "witness_text": "Said, “Jennie, for their sakes, O, marry me!”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:The->His",
@@ -1127,7 +1127,7 @@
      "witness": "His",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:Jenny->Jamie",
@@ -1137,7 +1137,7 @@
      "witness": "Jamie",
      "copy_text": "The ship it was a wrack, why didna Jenny dee?",
      "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:Oh!->Or",
@@ -1147,7 +1147,7 @@
      "witness": "Or",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:was->do",
@@ -1157,7 +1157,7 @@
      "witness": "do",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:spared->live",
@@ -1167,7 +1167,7 @@
      "witness": "live",
      "copy_text": "Oh! why was I spared to cry, Wae’s me!",
      "witness_text": "Or why do I live to cry, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->me",
@@ -1177,7 +1177,7 @@
      "witness": "me",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urged me sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:mither->mother",
@@ -1187,7 +1187,7 @@
      "witness": "mother",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "My father urged me sair: my mother didna speak;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->But",
@@ -1197,7 +1197,7 @@
      "witness": "But",
      "copy_text": "My father urged sair; my mither didna speak,",
      "witness_text": "But she looked in my face till my heart was like to break:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:So->",
@@ -1207,7 +1207,7 @@
      "witness": "",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:thoʻ->though",
@@ -1217,7 +1217,7 @@
      "witness": "though",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:at->in",
@@ -1227,7 +1227,7 @@
      "witness": "in",
      "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
      "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:Now->Sae",
@@ -1237,7 +1237,7 @@
      "witness": "Sae",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:is->he was",
@@ -1247,7 +1247,7 @@
      "witness": "he was",
      "copy_text": "Now auld Robin Gray is gudeman to me.",
      "witness_text": "Sae auld Robin Gray he was gudeman to me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
@@ -1257,7 +1257,7 @@
      "witness": "mournfu’ as I sat on the stane",
      "copy_text": "When sitting sae mournfully ae night at the door,",
      "witness_text": "When mournfu’ as I sat on the stane at the door,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:back, love,->hame",
@@ -1267,7 +1267,7 @@
      "witness": "hame",
      "copy_text": "Till he said, I’m come back, love, to marry thee,",
      "witness_text": "Till he said, “I’m come hame to marry thee.”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->sair,",
@@ -1277,7 +1277,7 @@
      "witness": "sair,",
      "copy_text": "O sair did we greet, and muckle did we say;",
      "witness_text": "O, sair, sair did we greet, and muckle did we say;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "31:wished->wish that",
@@ -1287,7 +1287,7 @@
      "witness": "wish that",
      "copy_text": "I wished I were dead; but I’m no like to dee,",
      "witness_text": "I wish that I were dead, but I’m no like to dee;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:Oh!->And",
@@ -1297,7 +1297,7 @@
      "witness": "And",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:do->was",
@@ -1307,7 +1307,7 @@
      "witness": "was",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:live->born",
@@ -1317,7 +1317,7 @@
      "witness": "born",
      "copy_text": "Oh! why do I live to say, Wae’s me!",
      "witness_text": "And why was I born to say, Wae’s me!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:darena->daurna",
@@ -1327,7 +1327,7 @@
      "witness": "daurna",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "34:would->wad",
@@ -1337,7 +1337,7 @@
      "witness": "wad",
      "copy_text": "I darena think on Jamie, for that would be a sin.",
      "witness_text": "I daurna think on Jamie, for that wad be a sin;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "35:gudewife->gude wife aye",
@@ -1347,7 +1347,7 @@
      "witness": "gude wife aye",
      "copy_text": "But I’ll do my best a gudewife to be,",
      "witness_text": "But I’ll do my best a gude wife aye to be,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->he",
@@ -1357,7 +1357,7 @@
      "witness": "he",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:to->unto",
@@ -1367,17 +1367,17 @@
      "witness": "unto",
      "copy_text": "For auld Robin Gray is kind to me,",
      "witness_text": "For auld Robin Gray he is kind unto me.",
-     "status": "open"
+     "status": "drafted"
     },
     {
-     "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->Anne Barnard [1750-1825]",
+     "key": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
      "copy_line": 37,
-     "witness_line": 37,
+     "witness_line": null,
      "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
-     "witness": "Anne Barnard [1750-1825]",
+     "witness": "",
      "copy_text": "‘Nae langer she wept—her tears were a spent—",
-     "witness_text": "Anne Barnard [1750-1825]",
-     "status": "open"
+     "witness_text": "",
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -1385,7 +1385,1943 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:world->warld",
+   "category": "version",
+   "copy": "world",
+   "witness_reading": "warld",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:sleep->rest",
+   "category": "version",
+   "copy": "sleep",
+   "witness_reading": "rest",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "5:he->",
+   "category": "version",
+   "copy": "he",
+   "witness_reading": "",
+   "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "6:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->else",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "else",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:mak->make",
+   "category": "version",
+   "copy": "mak",
+   "witness_reading": "make",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:pound, my->pund, young",
+   "category": "version",
+   "copy": "pound, my",
+   "witness_reading": "pund, young",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:pound->pund",
+   "category": "version",
+   "copy": "pound",
+   "witness_reading": "pund",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "9:gane->awa’",
+   "category": "version",
+   "copy": "gane",
+   "witness_reading": "awa’",
+   "copy_text": "He hadna been gane a week but only twa,",
+   "witness_text": "He hadna been awa’ a week but only twa,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:brake->brak",
+   "category": "version",
+   "copy": "brake",
+   "witness_reading": "brak",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the cow was stown awa’;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:our->the",
+   "category": "version",
+   "copy": "our",
+   "witness_reading": "the",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the cow was stown awa’;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "12:a-courting to->a-courtin’",
+   "category": "version",
+   "copy": "a-courting to",
+   "witness_reading": "a-courtin’",
+   "copy_text": "And auld Robin Gray came a-courting to me.",
+   "witness_text": "And auld Robin Gray came a-courtin’ me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:fathre->father",
+   "category": "version",
+   "copy": "fathre",
+   "witness_reading": "father",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:doughtna->couldna",
+   "category": "version",
+   "copy": "doughtna",
+   "witness_reading": "couldna",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "16:Jenny,->‘Jennie,",
+   "category": "version",
+   "copy": "Jenny,",
+   "witness_reading": "‘Jennie,",
+   "copy_text": "Said, Jenny, for their sakes, O marry me!",
+   "witness_text": "Said, ‘Jennie, for their sakes, O, marry me!’",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:The->His",
+   "category": "version",
+   "copy": "The",
+   "witness_reading": "His",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:Jenny->Jamie",
+   "category": "version",
+   "copy": "Jenny",
+   "witness_reading": "Jamie",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:Oh!->Or",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "Or",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:was->do",
+   "category": "version",
+   "copy": "was",
+   "witness_reading": "do",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:spared->live",
+   "category": "version",
+   "copy": "spared",
+   "witness_reading": "live",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->me",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "me",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urged me sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "21:mither->mother",
+   "category": "version",
+   "copy": "mither",
+   "witness_reading": "mother",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urged me sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->But",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "But",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "But she look’d in my face till my heart was like to break:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:So->",
+   "category": "version",
+   "copy": "So",
+   "witness_reading": "",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:thoʻ->tho’",
+   "category": "version",
+   "copy": "thoʻ",
+   "witness_reading": "tho’",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:at->in",
+   "category": "version",
+   "copy": "at",
+   "witness_reading": "in",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "They gi’ed him my hand, tho’ my heart was in the sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:Now->Sae",
+   "category": "version",
+   "copy": "Now",
+   "witness_reading": "Sae",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:is->he was",
+   "category": "version",
+   "copy": "is",
+   "witness_reading": "he was",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+   "category": "version",
+   "copy": "sitting sae mournfully ae night",
+   "witness_reading": "mournfu’ as I sat on the stane",
+   "copy_text": "When sitting sae mournfully ae night at the door,",
+   "witness_text": "When mournfu’ as I sat on the stane at the door,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "28:back, love,->hame",
+   "category": "version",
+   "copy": "back, love,",
+   "witness_reading": "hame",
+   "copy_text": "Till he said, I’m come back, love, to marry thee,",
+   "witness_text": "Till he said, ‘I’m come hame to marry thee.’",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->sair,",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "sair,",
+   "copy_text": "O sair did we greet, and muckle did we say;",
+   "witness_text": "O sair, sair did we greet, and muckle did we say;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "31:wished->wish that",
+   "category": "version",
+   "copy": "wished",
+   "witness_reading": "wish that",
+   "copy_text": "I wished I were dead; but I’m no like to dee,",
+   "witness_text": "I wish that I were dead, but I’m no like to dee;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:Oh!->And",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "And",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:do->was",
+   "category": "version",
+   "copy": "do",
+   "witness_reading": "was",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:live->born",
+   "category": "version",
+   "copy": "live",
+   "witness_reading": "born",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:darena->daurna",
+   "category": "version",
+   "copy": "darena",
+   "witness_reading": "daurna",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:would->wad",
+   "category": "version",
+   "copy": "would",
+   "witness_reading": "wad",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "35:gudewife->gude wife aye",
+   "category": "version",
+   "copy": "gudewife",
+   "witness_reading": "gude wife aye",
+   "copy_text": "But I’ll do my best a gudewife to be,",
+   "witness_text": "But I’ll do my best a gude wife aye to be,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->he",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "he",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "36:to->unto",
+   "category": "version",
+   "copy": "to",
+   "witness_reading": "unto",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
+   "category": "version",
+   "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+   "witness_reading": "",
+   "copy_text": "‘Nae langer she wept—her tears were a spent—",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:world->warld",
+   "category": "version",
+   "copy": "world",
+   "witness_reading": "warld",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:sleep->rest",
+   "category": "version",
+   "copy": "sleep",
+   "witness_reading": "rest",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "5:he->",
+   "category": "version",
+   "copy": "he",
+   "witness_reading": "",
+   "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "6:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->else",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "else",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:mak->make",
+   "category": "version",
+   "copy": "mak",
+   "witness_reading": "make",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:pound, my->pund, young",
+   "category": "version",
+   "copy": "pound, my",
+   "witness_reading": "pund, young",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:pound->pund",
+   "category": "version",
+   "copy": "pound",
+   "witness_reading": "pund",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "9:gane->awa’",
+   "category": "version",
+   "copy": "gane",
+   "witness_reading": "awa’",
+   "copy_text": "He hadna been gane a week but only twa,",
+   "witness_text": "He hadna been awa’ a week but only twa,",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:brake->brak",
+   "category": "version",
+   "copy": "brake",
+   "witness_reading": "brak",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the cow was stown awa;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:our->the",
+   "category": "version",
+   "copy": "our",
+   "witness_reading": "the",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the cow was stown awa;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "12:a-courting to->a-courtin’",
+   "category": "version",
+   "copy": "a-courting to",
+   "witness_reading": "a-courtin’",
+   "copy_text": "And auld Robin Gray came a-courting to me.",
+   "witness_text": "And auld Robin Gray came a-courtin’ me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:fathre->father",
+   "category": "version",
+   "copy": "fathre",
+   "witness_reading": "father",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:doughtna->couldna",
+   "category": "version",
+   "copy": "doughtna",
+   "witness_reading": "couldna",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "16:Jenny,->Jennie,",
+   "category": "version",
+   "copy": "Jenny,",
+   "witness_reading": "Jennie,",
+   "copy_text": "Said, Jenny, for their sakes, O marry me!",
+   "witness_text": "Said, Jennie, for their sakes, O, marry me!",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:The->His",
+   "category": "version",
+   "copy": "The",
+   "witness_reading": "His",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:Jenny->Jamie",
+   "category": "version",
+   "copy": "Jenny",
+   "witness_reading": "Jamie",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack—Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:Oh!->Or",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "Or",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me?",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:was->do",
+   "category": "version",
+   "copy": "was",
+   "witness_reading": "do",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me?",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:spared->live",
+   "category": "version",
+   "copy": "spared",
+   "witness_reading": "live",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me?",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "21:urged->urgit",
+   "category": "version",
+   "copy": "urged",
+   "witness_reading": "urgit",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urgit sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "21:mither->mother",
+   "category": "version",
+   "copy": "mither",
+   "witness_reading": "mother",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urgit sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->But",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "But",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "But she look’d in my face till my heart was like to break:",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:So->",
+   "category": "version",
+   "copy": "So",
+   "witness_reading": "",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:thoʻ->but",
+   "category": "version",
+   "copy": "thoʻ",
+   "witness_reading": "but",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "They gi’ed him my hand, but my heart was at the sea;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:Now->Sae",
+   "category": "version",
+   "copy": "Now",
+   "witness_reading": "Sae",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:is->he was",
+   "category": "version",
+   "copy": "is",
+   "witness_reading": "he was",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+   "category": "version",
+   "copy": "sitting sae mournfully ae night",
+   "witness_reading": "mournfu’ as I sat on the stane",
+   "copy_text": "When sitting sae mournfully ae night at the door,",
+   "witness_text": "When mournfu’ as I sat on the stane at the door,",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "28:back, love,->hame",
+   "category": "version",
+   "copy": "back, love,",
+   "witness_reading": "hame",
+   "copy_text": "Till he said, I’m come back, love, to marry thee,",
+   "witness_text": "Till he said, I’m come hame to marry thee.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->sair,",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "sair,",
+   "copy_text": "O sair did we greet, and muckle did we say;",
+   "witness_text": "O sair, sair did we greet, and muckle did we say;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "30:we tore ourselves->I bad him gang",
+   "category": "version",
+   "copy": "we tore ourselves",
+   "witness_reading": "I bad him gang",
+   "copy_text": "We took but ae kiss, and we tore ourselves away.",
+   "witness_text": "We took but ae kiss, and I bad him gang away;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "31:wished->wish that",
+   "category": "version",
+   "copy": "wished",
+   "witness_reading": "wish that",
+   "copy_text": "I wished I were dead; but I’m no like to dee,",
+   "witness_text": "I wish that I were dead, but I’m no like to dee;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:Oh!->And",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "And",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:do->was",
+   "category": "version",
+   "copy": "do",
+   "witness_reading": "was",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:live->born",
+   "category": "version",
+   "copy": "live",
+   "witness_reading": "born",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:darena->daurna",
+   "category": "version",
+   "copy": "darena",
+   "witness_reading": "daurna",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:would->wad",
+   "category": "version",
+   "copy": "would",
+   "witness_reading": "wad",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "35:gudewife->gude wife aye",
+   "category": "version",
+   "copy": "gudewife",
+   "witness_reading": "gude wife aye",
+   "copy_text": "But I’ll do my best a gudewife to be,",
+   "witness_text": "But I’ll do my best a gude wife aye to be,",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->he",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "he",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "36:to->unto",
+   "category": "version",
+   "copy": "to",
+   "witness_reading": "unto",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
+   "category": "version",
+   "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+   "witness_reading": "",
+   "copy_text": "‘Nae langer she wept—her tears were a spent—",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 22 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:world->warld",
+   "category": "version",
+   "copy": "world",
+   "witness_reading": "warld",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "2:sleep->rest",
+   "category": "version",
+   "copy": "sleep",
+   "witness_reading": "rest",
+   "copy_text": "And a’ the world to sleep are gane;",
+   "witness_text": "And a’ the warld to rest are gane,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "5:he->",
+   "category": "version",
+   "copy": "he",
+   "witness_reading": "",
+   "copy_text": "Young Jamie lo’ed me weel and he sought me for his bride;",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "6:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->else",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "else",
+   "copy_text": "But saving a crown he had naething beside!",
+   "witness_text": "But saving a croun he had naething else beside:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:mak->make",
+   "category": "version",
+   "copy": "mak",
+   "witness_reading": "make",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "7:pound, my->pund, young",
+   "category": "version",
+   "copy": "pound, my",
+   "witness_reading": "pund, young",
+   "copy_text": "To mak the crown a pound, my Jamie gaed to sea;",
+   "witness_text": "To make the croun a pund, young Jamie gaed to sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:crown->croun",
+   "category": "version",
+   "copy": "crown",
+   "witness_reading": "croun",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "8:pound->pund",
+   "category": "version",
+   "copy": "pound",
+   "witness_reading": "pund",
+   "copy_text": "And the crown and the pound were baith for me.",
+   "witness_text": "And the croun and the pund were baith for me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "9:gane->awa’",
+   "category": "version",
+   "copy": "gane",
+   "witness_reading": "awa’",
+   "copy_text": "He hadna been gane a week but only twa,",
+   "witness_text": "He hadna been awa’ a week but only twa,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:brake->brak",
+   "category": "version",
+   "copy": "brake",
+   "witness_reading": "brak",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the kye was stown awa’;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "10:our cow->the kye",
+   "category": "version",
+   "copy": "our cow",
+   "witness_reading": "the kye",
+   "copy_text": "When my father brake his arm, and our cow was stown awa’,",
+   "witness_text": "When my father brak his arm, and the kye was stown awa’;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "12:a-courting to->a-courtin’",
+   "category": "version",
+   "copy": "a-courting to",
+   "witness_reading": "a-courtin’",
+   "copy_text": "And auld Robin Gray came a-courting to me.",
+   "witness_text": "And auld Robin Gray came a-courtin’ me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:fathre->father",
+   "category": "version",
+   "copy": "fathre",
+   "witness_reading": "father",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "13:doughtna->couldna",
+   "category": "version",
+   "copy": "doughtna",
+   "witness_reading": "couldna",
+   "copy_text": "My fathre couldna work, and my mother doughtna spin;",
+   "witness_text": "My father couldna work, and my mother couldna spin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "16:Jenny,->“Jennie,",
+   "category": "version",
+   "copy": "Jenny,",
+   "witness_reading": "“Jennie,",
+   "copy_text": "Said, Jenny, for their sakes, O marry me!",
+   "witness_text": "Said, “Jennie, for their sakes, O, marry me!”",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:The->His",
+   "category": "version",
+   "copy": "The",
+   "witness_reading": "His",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "19:Jenny->Jamie",
+   "category": "version",
+   "copy": "Jenny",
+   "witness_reading": "Jamie",
+   "copy_text": "The ship it was a wrack, why didna Jenny dee?",
+   "witness_text": "His ship it was a wrack - Why didna Jamie dee?",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:Oh!->Or",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "Or",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:was->do",
+   "category": "version",
+   "copy": "was",
+   "witness_reading": "do",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "20:spared->live",
+   "category": "version",
+   "copy": "spared",
+   "witness_reading": "live",
+   "copy_text": "Oh! why was I spared to cry, Wae’s me!",
+   "witness_text": "Or why do I live to cry, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->me",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "me",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urged me sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "21:mither->mother",
+   "category": "version",
+   "copy": "mither",
+   "witness_reading": "mother",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "My father urged me sair: my mother didna speak;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->But",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "But",
+   "copy_text": "My father urged sair; my mither didna speak,",
+   "witness_text": "But she looked in my face till my heart was like to break:",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:So->",
+   "category": "version",
+   "copy": "So",
+   "witness_reading": "",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:thoʻ->though",
+   "category": "version",
+   "copy": "thoʻ",
+   "witness_reading": "though",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "23:at->in",
+   "category": "version",
+   "copy": "at",
+   "witness_reading": "in",
+   "copy_text": "So they gied him my hand, thoʻ my heart was at the sea,",
+   "witness_text": "They gi’ed him my hand, though my heart was in the sea;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:Now->Sae",
+   "category": "version",
+   "copy": "Now",
+   "witness_reading": "Sae",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "24:is->he was",
+   "category": "version",
+   "copy": "is",
+   "witness_reading": "he was",
+   "copy_text": "Now auld Robin Gray is gudeman to me.",
+   "witness_text": "Sae auld Robin Gray he was gudeman to me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "26:sitting sae mournfully ae night->mournfu’ as I sat on the stane",
+   "category": "version",
+   "copy": "sitting sae mournfully ae night",
+   "witness_reading": "mournfu’ as I sat on the stane",
+   "copy_text": "When sitting sae mournfully ae night at the door,",
+   "witness_text": "When mournfu’ as I sat on the stane at the door,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "28:back, love,->hame",
+   "category": "version",
+   "copy": "back, love,",
+   "witness_reading": "hame",
+   "copy_text": "Till he said, I’m come back, love, to marry thee,",
+   "witness_text": "Till he said, “I’m come hame to marry thee.”",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->sair,",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "sair,",
+   "copy_text": "O sair did we greet, and muckle did we say;",
+   "witness_text": "O, sair, sair did we greet, and muckle did we say;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "31:wished->wish that",
+   "category": "version",
+   "copy": "wished",
+   "witness_reading": "wish that",
+   "copy_text": "I wished I were dead; but I’m no like to dee,",
+   "witness_text": "I wish that I were dead, but I’m no like to dee;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:Oh!->And",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "And",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:do->was",
+   "category": "version",
+   "copy": "do",
+   "witness_reading": "was",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "32:live->born",
+   "category": "version",
+   "copy": "live",
+   "witness_reading": "born",
+   "copy_text": "Oh! why do I live to say, Wae’s me!",
+   "witness_text": "And why was I born to say, Wae’s me!",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:darena->daurna",
+   "category": "version",
+   "copy": "darena",
+   "witness_reading": "daurna",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "34:would->wad",
+   "category": "version",
+   "copy": "would",
+   "witness_reading": "wad",
+   "copy_text": "I darena think on Jamie, for that would be a sin.",
+   "witness_text": "I daurna think on Jamie, for that wad be a sin;",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "35:gudewife->gude wife aye",
+   "category": "version",
+   "copy": "gudewife",
+   "witness_reading": "gude wife aye",
+   "copy_text": "But I’ll do my best a gudewife to be,",
+   "witness_text": "But I’ll do my best a gude wife aye to be,",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "None:->he",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "he",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "36:to->unto",
+   "category": "version",
+   "copy": "to",
+   "witness_reading": "unto",
+   "copy_text": "For auld Robin Gray is kind to me,",
+   "witness_text": "For auld Robin Gray he is kind unto me.",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20the%20sheep%20are%20in%20the%20fauld%2C%20and%20the%20kye%20at%20hame%2C&end=For%20auld%20Robin%20Gray%20he%20is%20kind%20unto%20me.",
+   "difference": "37:‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.->",
+   "category": "version",
+   "copy": "‘Nae langer she wept her tears were a spent Despair it was come, and she thought it content; She thought it content, but her cheek it grew pale, And she dropp’d like a lily broke down by the hail.",
+   "witness_reading": "",
+   "copy_text": "‘Nae langer she wept—her tears were a spent—",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 20 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

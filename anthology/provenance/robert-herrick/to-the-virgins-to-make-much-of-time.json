@@ -66,7 +66,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2619#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=Robert%20Herrick%20%5B1591-1674%5D",
+   "locator": "gutenberg:2619#start=Gather%20ye%20rosebuds%20while%20ye%20may%2C&end=You%20may%20for%20ever%20tarry.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -77,24 +77,13 @@
    "independent": true,
    "lines": [
     16,
-    17
+    16
    ],
-   "identical_lines": 11,
+   "identical_lines": 12,
    "accidental_lines": 4,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->Robert Herrick [1591-1674]",
-     "copy_line": null,
-     "witness_line": 17,
-     "copy": "",
-     "witness": "Robert Herrick [1591-1674]",
-     "copy_text": "You may for ever tarry.",
-     "witness_text": "Robert Herrick [1591-1674]",
-     "status": "open"
-    }
-   ],
-   "agrees": false
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -104,6 +93,6 @@
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:66619, pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2619"
  ]
 }

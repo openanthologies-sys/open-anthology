@@ -53,7 +53,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:if->when",
@@ -63,7 +63,7 @@
      "witness": "when",
      "copy_text": "Will, if looking well can’t move her,",
      "witness_text": "Will, when looking well can’t move her,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:Prythee,->Prithee,",
@@ -73,7 +73,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:Prythee,->Prithee,",
@@ -83,7 +83,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:Prythee,->Prithee,",
@@ -93,7 +93,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:D l->devil",
@@ -103,7 +103,7 @@
      "witness": "devil",
      "copy_text": "The D—l take her!",
      "witness_text": "The devil take her!",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -129,7 +129,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=John%20Suckling%20%5B1609-1642%5D",
+   "locator": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -140,11 +140,11 @@
    "independent": true,
    "lines": [
     15,
-    16
+    15
    ],
    "identical_lines": 7,
    "accidental_lines": 2,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "2:Prythee,->Prithee,",
@@ -154,7 +154,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:if->when",
@@ -164,7 +164,7 @@
      "witness": "when",
      "copy_text": "Will, if looking well can’t move her,",
      "witness_text": "Will, when looking well can’t move her,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:Prythee,->Prithee,",
@@ -174,7 +174,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:Prythee,->Prithee,",
@@ -184,7 +184,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:Prythee,->Prithee,",
@@ -194,7 +194,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:D l->devil",
@@ -204,17 +204,7 @@
      "witness": "devil",
      "copy_text": "The D—l take her!",
      "witness_text": "The devil take her!",
-     "status": "open"
-    },
-    {
-     "key": "None:->John Suckling [1609-1642]",
-     "copy_line": null,
-     "witness_line": 16,
-     "copy": "",
-     "witness": "John Suckling [1609-1642]",
-     "copy_text": "The D—l take her!",
-     "witness_text": "John Suckling [1609-1642]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -222,7 +212,188 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "2:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so pale?",
+   "witness_text": "Prithee, why so pale?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "3:if->when",
+   "category": "supported",
+   "copy": "if",
+   "witness_reading": "when",
+   "copy_text": "Will, if looking well can’t move her,",
+   "witness_text": "Will, when looking well can’t move her,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "5:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so pale?",
+   "witness_text": "Prithee, why so pale?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "7:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so mute?",
+   "witness_text": "Prithee, why so mute?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "10:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so mute?",
+   "witness_text": "Prithee, why so mute?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "15:D l->devil",
+   "category": "supported",
+   "copy": "D l",
+   "witness_reading": "devil",
+   "copy_text": "The D—l take her!",
+   "witness_text": "The devil take her!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "2:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so pale?",
+   "witness_text": "Prithee, why so pale?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "3:if->when",
+   "category": "supported",
+   "copy": "if",
+   "witness_reading": "when",
+   "copy_text": "Will, if looking well can’t move her,",
+   "witness_text": "Will, when looking well can’t move her,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "5:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so pale?",
+   "witness_text": "Prithee, why so pale?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "7:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so mute?",
+   "witness_text": "Prithee, why so mute?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "10:Prythee,->Prithee,",
+   "category": "supported",
+   "copy": "Prythee,",
+   "witness_reading": "Prithee,",
+   "copy_text": "Prythee, why so mute?",
+   "witness_text": "Prithee, why so mute?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
+   "difference": "15:D l->devil",
+   "category": "supported",
+   "copy": "D l",
+   "witness_reading": "devil",
+   "copy_text": "The D—l take her!",
+   "witness_text": "The devil take her!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

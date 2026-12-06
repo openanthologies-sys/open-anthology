@@ -51,7 +51,7 @@
      "witness": "thou",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:shall->shalt",
@@ -61,7 +61,7 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -92,13 +92,13 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As you too shalt adore;",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Richard%20Lovelace%20%5B1618-1658%5D",
+   "locator": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -109,11 +109,11 @@
    "independent": true,
    "lines": [
     12,
-    13
+    12
    ],
    "identical_lines": 8,
-   "accidental_lines": 2,
-   "stanza_breaks_differ": true,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "10:you->thou",
@@ -123,7 +123,7 @@
      "witness": "thou",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:shall->shalt",
@@ -133,17 +133,7 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "open"
-    },
-    {
-     "key": "None:->Richard Lovelace [1618-1658]",
-     "copy_line": null,
-     "witness_line": 13,
-     "copy": "",
-     "witness": "Richard Lovelace [1618-1658]",
-     "copy_text": "Loved I not Honour more.",
-     "witness_text": "Richard Lovelace [1618-1658]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -151,7 +141,83 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honour%20more.",
+   "difference": "10:you->thou",
+   "category": "supported",
+   "copy": "you",
+   "witness_reading": "thou",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honour%20more.",
+   "difference": "10:shall->shalt",
+   "category": "spelling",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "spelling only: 'shall' in the copy-text edition, 'shalt' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more.&occurrence=1",
+   "difference": "10:shall->shalt",
+   "category": "spelling",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As you too shalt adore;",
+   "proposal": "copy",
+   "reason": "spelling only: 'shall' in the copy-text edition, 'shalt' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
+   "difference": "10:you->thou",
+   "category": "supported",
+   "copy": "you",
+   "witness_reading": "thou",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
+   "difference": "10:shall->shalt",
+   "category": "spelling",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "spelling only: 'shall' in the copy-text edition, 'shalt' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

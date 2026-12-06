@@ -26,7 +26,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:2619#start=O%20little%20town%20of%20Bethlehem%2C&end=Phillips%20Brooks%20%5B1835-1893%5D",
+   "locator": "gutenberg:2619#start=O%20little%20town%20of%20Bethlehem%2C&end=Our%20Lord%20Emmanuel%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -37,11 +37,11 @@
    "independent": true,
    "lines": [
     32,
-    33
+    32
    ],
    "identical_lines": 19,
    "accidental_lines": 11,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "29:heavenly->Christmas",
@@ -51,17 +51,17 @@
      "witness": "Christmas",
      "copy_text": "We hear the heavenly angels",
      "witness_text": "We hear the Christmas angels",
-     "status": "open"
+     "status": "drafted"
     },
     {
-     "key": "32:Immanuel.->Emmanuel! Phillips Brooks [1835-1893]",
+     "key": "32:Immanuel.->Emmanuel!",
      "copy_line": 32,
      "witness_line": 32,
      "copy": "Immanuel.",
-     "witness": "Emmanuel! Phillips Brooks [1835-1893]",
+     "witness": "Emmanuel!",
      "copy_text": "Our Lord Immanuel.",
      "witness_text": "Our Lord Emmanuel!",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -69,7 +69,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=O%20little%20town%20of%20Bethlehem%2C&end=Our%20Lord%20Emmanuel%21",
+   "difference": "29:heavenly->Christmas",
+   "category": "variant",
+   "copy": "heavenly",
+   "witness_reading": "Christmas",
+   "copy_text": "We hear the heavenly angels",
+   "witness_text": "We hear the Christmas angels",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The University Hymn Book, ed. W.S. Milner, Rev. Alexander MacMillan &  Ernest MacMillian (music) (Oxford University Press, 1912)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=O%20little%20town%20of%20Bethlehem%2C&end=Our%20Lord%20Emmanuel%21",
+   "difference": "32:Immanuel.->Emmanuel!",
+   "category": "variant",
+   "copy": "Immanuel.",
+   "witness_reading": "Emmanuel!",
+   "copy_text": "Our Lord Immanuel.",
+   "witness_text": "Our Lord Emmanuel!",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The University Hymn Book, ed. W.S. Milner, Rev. Alexander MacMillan &  Ernest MacMillian (music) (Oxford University Press, 1912)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

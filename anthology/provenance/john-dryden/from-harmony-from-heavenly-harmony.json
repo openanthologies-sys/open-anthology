@@ -53,7 +53,7 @@
      "witness": "clangour",
      "copy_text": "The trumpet’s loud clangor",
      "witness_text": "The trumpet’s loud clangour",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:oh!->O,",
@@ -63,7 +63,7 @@
      "witness": "O,",
      "copy_text": "But oh! what art can teach,",
      "witness_text": "But O, what art can teach,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "39:uprooted->unrooted",
@@ -73,7 +73,7 @@
      "witness": "unrooted",
      "copy_text": "And trees uprooted left their place",
      "witness_text": "And trees unrooted left their place,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:Grand Chorus As from the power of sacred lays The spheres began to move, And sung the great Creator’s praise To all the blest above; So when the last and dreadful hour This crumbling pageant shall devour, The trumpet shall be heard on high, The dead shall live, the living die, And Music shall untune the sky.->",
@@ -83,7 +83,7 @@
      "witness": "",
      "copy_text": "_Grand Chorus_",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -111,7 +111,68 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
+   "difference": "15:clangor->clangour",
+   "category": "supported",
+   "copy": "clangor",
+   "witness_reading": "clangour",
+   "copy_text": "The trumpet’s loud clangor",
+   "witness_text": "The trumpet’s loud clangour",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/64",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
+   "difference": "32:oh!->O,",
+   "category": "supported",
+   "copy": "oh!",
+   "witness_reading": "O,",
+   "copy_text": "But oh! what art can teach,",
+   "witness_text": "But O, what art can teach,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
+   "difference": "39:uprooted->unrooted",
+   "category": "supported",
+   "copy": "uprooted",
+   "witness_reading": "unrooted",
+   "copy_text": "And trees uprooted left their place",
+   "witness_text": "And trees unrooted left their place,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
+   "difference": "45:Grand Chorus As from the power of sacred lays The spheres began to move, And sung the great Creator’s praise To all the blest above; So when the last and dreadful hour This crumbling pageant shall devour, The trumpet shall be heard on high, The dead shall live, the living die, And Music shall untune the sky.->",
+   "category": "supported",
+   "copy": "Grand Chorus As from the power of sacred lays The spheres began to move, And sung the great Creator’s praise To all the blest above; So when the last and dreadful hour This crumbling pageant shall devour, The trumpet shall be heard on high, The dead shall live, the living die, And Music shall untune the sky.",
+   "witness_reading": "",
+   "copy_text": "_Grand Chorus_",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

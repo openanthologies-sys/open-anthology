@@ -48,7 +48,7 @@
      "witness": "possest,",
      "copy_text": "Featured like him, like him with friends possess’d,",
      "witness_text": "Featured like him, like him with friends possest,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -79,7 +79,7 @@
      "witness": "possest,",
      "copy_text": "Featured like him, like him with friends possess’d,",
      "witness_text": "Featured like him, like him with friends possest,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -87,7 +87,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=When%2C%20in%20disgrace%20with%20Fortune%20and%20men%E2%80%99s%20eyes%2C&end=That%20then%20I%20scorn%20to%20change%20my%20state%20with%20Kings.",
+   "difference": "6:possess’d,->possest,",
+   "category": "spelling",
+   "copy": "possess’d,",
+   "witness_reading": "possest,",
+   "copy_text": "Featured like him, like him with friends possess’d,",
+   "witness_text": "Featured like him, like him with friends possest,",
+   "proposal": "copy",
+   "reason": "spelling only: 'possess’d,' in the copy-text edition, 'possest,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20in%20disgrace%20with%20Fortune%20and%20men%27s%20eyes&end=That%20then%20I%20scorn%20to%20change%20my%20state%20with%20kings.",
+   "difference": "6:possess’d,->possest,",
+   "category": "spelling",
+   "copy": "possess’d,",
+   "witness_reading": "possest,",
+   "copy_text": "Featured like him, like him with friends possess’d,",
+   "witness_text": "Featured like him, like him with friends possest,",
+   "proposal": "copy",
+   "reason": "spelling only: 'possess’d,' in the copy-text edition, 'possest,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

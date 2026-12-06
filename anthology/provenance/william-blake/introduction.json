@@ -51,7 +51,7 @@
      "witness": "cheer.",
      "copy_text": "So I piped with merry chear.",
      "witness_text": "So I piped with merry cheer.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:chear->cheer!’",
@@ -61,13 +61,13 @@
      "witness": "cheer!’",
      "copy_text": "Sing thy songs of happy chear",
      "witness_text": "Sing thy songs of happy cheer!’",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=William%20Blake%20%5B1757-1827%5D",
+   "locator": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -78,11 +78,11 @@
    "independent": true,
    "lines": [
     20,
-    21
+    20
    ],
    "identical_lines": 2,
-   "accidental_lines": 14,
-   "stanza_breaks_differ": true,
+   "accidental_lines": 15,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "6:chear.->cheer.",
@@ -92,7 +92,7 @@
      "witness": "cheer.",
      "copy_text": "So I piped with merry chear.",
      "witness_text": "So I piped with merry cheer.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:chear->cheer!”",
@@ -102,7 +102,7 @@
      "witness": "cheer!”",
      "copy_text": "Sing thy songs of happy chear",
      "witness_text": "Sing thy songs of happy cheer!”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:sung->sang",
@@ -112,17 +112,7 @@
      "witness": "sang",
      "copy_text": "So I sung the same again",
      "witness_text": "So I sang the same again,",
-     "status": "open"
-    },
-    {
-     "key": "None:->William Blake [1757-1827]",
-     "copy_line": null,
-     "witness_line": 21,
-     "copy": "",
-     "witness": "William Blake [1757-1827]",
-     "copy_text": "Every child may joy to hear",
-     "witness_text": "William Blake [1757-1827]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -130,7 +120,83 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "6:chear.->cheer.",
+   "category": "spelling",
+   "copy": "chear.",
+   "witness_reading": "cheer.",
+   "copy_text": "So I piped with merry chear.",
+   "witness_text": "So I piped with merry cheer.",
+   "proposal": "copy",
+   "reason": "spelling only: 'chear.' in the copy-text edition, 'cheer.' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "10:chear->cheer!’",
+   "category": "supported",
+   "copy": "chear",
+   "witness_reading": "cheer!’",
+   "copy_text": "Sing thy songs of happy chear",
+   "witness_text": "Sing thy songs of happy cheer!’",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "6:chear.->cheer.",
+   "category": "spelling",
+   "copy": "chear.",
+   "witness_reading": "cheer.",
+   "copy_text": "So I piped with merry chear.",
+   "witness_text": "So I piped with merry cheer.",
+   "proposal": "copy",
+   "reason": "spelling only: 'chear.' in the copy-text edition, 'cheer.' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "10:chear->cheer!”",
+   "category": "supported",
+   "copy": "chear",
+   "witness_reading": "cheer!”",
+   "copy_text": "Sing thy songs of happy chear",
+   "witness_text": "Sing thy songs of happy cheer!”",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
+   "difference": "11:sung->sang",
+   "category": "supported",
+   "copy": "sung",
+   "witness_reading": "sang",
+   "copy_text": "So I sung the same again",
+   "witness_text": "So I sang the same again,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

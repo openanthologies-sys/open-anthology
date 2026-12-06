@@ -48,7 +48,7 @@
      "witness": "thy",
      "copy_text": "But being too happy in thine happiness,—",
      "witness_text": "But being too happy in thy happiness,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -74,7 +74,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=John%20Keats%20%5B1795-1821%5D",
+   "locator": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--Do%20I%20wake%20or%20sleep%3F",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
    "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
@@ -85,11 +85,11 @@
    "independent": true,
    "lines": [
     80,
-    81
+    80
    ],
    "identical_lines": 67,
-   "accidental_lines": 10,
-   "stanza_breaks_differ": true,
+   "accidental_lines": 11,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "6:thine->thy",
@@ -99,7 +99,7 @@
      "witness": "thy",
      "copy_text": "But being too happy in thine happiness,—",
      "witness_text": "But being too happy in thy happiness,—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "26:spectre-thin,->specter-thin,",
@@ -109,17 +109,7 @@
      "witness": "specter-thin,",
      "copy_text": "Where youth grows pale, and spectre-thin, and dies;",
      "witness_text": "Where youth grows pale, and specter-thin, and dies;",
-     "status": "open"
-    },
-    {
-     "key": "None:->John Keats [1795-1821]",
-     "copy_line": null,
-     "witness_line": 81,
-     "copy": "",
-     "witness": "John Keats [1795-1821]",
-     "copy_text": "Fled is that music:—do I wake or sleep?",
-     "witness_text": "John Keats [1795-1821]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -127,7 +117,53 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--do%20I%20wake%20or%20sleep%3F",
+   "difference": "6:thine->thy",
+   "category": "supported",
+   "copy": "thine",
+   "witness_reading": "thy",
+   "copy_text": "But being too happy in thine happiness,—",
+   "witness_text": "But being too happy in thy happiness,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--Do%20I%20wake%20or%20sleep%3F",
+   "difference": "6:thine->thy",
+   "category": "supported",
+   "copy": "thine",
+   "witness_reading": "thy",
+   "copy_text": "But being too happy in thine happiness,—",
+   "witness_text": "But being too happy in thy happiness,—",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--Do%20I%20wake%20or%20sleep%3F",
+   "difference": "26:spectre-thin,->specter-thin,",
+   "category": "supported",
+   "copy": "spectre-thin,",
+   "witness_reading": "specter-thin,",
+   "copy_text": "Where youth grows pale, and spectre-thin, and dies;",
+   "witness_text": "Where youth grows pale, and specter-thin, and dies;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

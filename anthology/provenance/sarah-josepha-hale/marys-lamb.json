@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:2619#start=Mary%20had%20a%20little%20lamb%2C&end=Sarah%20Josepha%20Hale%20%5B1788-1879%5D",
+   "locator": "gutenberg:2619#start=Mary%20had%20a%20little%20lamb%2C&end=If%20you%20are%20always%20kind.%22",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -39,33 +39,23 @@
    "independent": true,
    "lines": [
     24,
-    25
+    24
    ],
    "identical_lines": 18,
-   "accidental_lines": 5,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->Sarah Josepha Hale [1788-1879]",
-     "copy_line": null,
-     "witness_line": 25,
-     "copy": "",
-     "witness": "Sarah Josepha Hale [1788-1879]",
-     "copy_text": "If you are always _kind_.’",
-     "witness_text": "Sarah Josepha Hale [1788-1879]",
-     "status": "open"
-    }
-   ],
-   "agrees": false
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

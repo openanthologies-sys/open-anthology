@@ -53,7 +53,7 @@
      "witness": "make pale",
      "copy_text": "Or my cheeks make pale with care",
      "witness_text": "Or make pale my cheeks with care",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:make pale->",
@@ -63,7 +63,7 @@
      "witness": "",
      "copy_text": "Or my cheeks make pale with care",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:be->think",
@@ -73,7 +73,7 @@
      "witness": "think",
      "copy_text": "If she be not so to me",
      "witness_text": "If she think not well of me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:so to->well of",
@@ -83,7 +83,7 @@
      "witness": "well of",
      "copy_text": "If she be not so to me",
      "witness_text": "If she think not well of me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:foolish->silly",
@@ -93,7 +93,7 @@
      "witness": "silly",
      "copy_text": "Shall my foolish heart be pined",
      "witness_text": "Shall my silly heart be pined",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:merit’s value->well-deservings",
@@ -103,7 +103,7 @@
      "witness": "well-deservings",
      "copy_text": "Or her merit’s value known",
      "witness_text": "Or her well-deservings known",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:mine->my",
@@ -113,7 +113,7 @@
      "witness": "my",
      "copy_text": "Make me quite forget mine own?",
      "witness_text": "Make me quite forget my own?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:gain her->merit",
@@ -123,7 +123,7 @@
      "witness": "merit",
      "copy_text": "Which may gain her name of Best;",
      "witness_text": "Which may merit name of Best,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:seem->be",
@@ -133,7 +133,7 @@
      "witness": "be",
      "copy_text": "If she seem not such to me.",
      "witness_text": "If she be not such to me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:Those->She",
@@ -143,7 +143,7 @@
      "witness": "She",
      "copy_text": "Those that bear a noble mind",
      "witness_text": "She that bears a noble mind,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:bear->bears",
@@ -153,7 +153,7 @@
      "witness": "bears",
      "copy_text": "Those that bear a noble mind",
      "witness_text": "She that bears a noble mind,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:Where they want of riches->If not outward helps she",
@@ -163,7 +163,7 @@
      "witness": "If not outward helps she",
      "copy_text": "Where they want of riches find,",
      "witness_text": "If not outward helps she find,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:Think->Thinks",
@@ -173,7 +173,7 @@
      "witness": "Thinks",
      "copy_text": "Think what with them they would do",
      "witness_text": "Thinks what with them he would do",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:they->he",
@@ -183,7 +183,7 @@
      "witness": "he",
      "copy_text": "Think what with them they would do",
      "witness_text": "Thinks what with them he would do",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:Who->That",
@@ -193,7 +193,7 @@
      "witness": "That",
      "copy_text": "Who without them dare to woo;",
      "witness_text": "That without them dares her woo;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:dare to->dares her",
@@ -203,7 +203,7 @@
      "witness": "dares her",
      "copy_text": "Who without them dare to woo;",
      "witness_text": "That without them dares her woo;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:though->how",
@@ -213,7 +213,7 @@
      "witness": "how",
      "copy_text": "What care I though great she be?",
      "witness_text": "What care I how great she be?",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -244,7 +244,7 @@
      "witness": "my",
      "copy_text": "Make me quite forget mine own?",
      "witness_text": "Make me quite forget my own?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:seem->be",
@@ -254,7 +254,7 @@
      "witness": "be",
      "copy_text": "If she seem not such to me.",
      "witness_text": "If she be not such to me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:though->how",
@@ -264,13 +264,13 @@
      "witness": "how",
      "copy_text": "What care I though great she be?",
      "witness_text": "What care I how great she be?",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=George%20Wither%20%5B1588-1667%5D",
+   "locator": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -281,11 +281,11 @@
    "independent": true,
    "lines": [
     40,
-    41
+    40
    ],
-   "identical_lines": 20,
+   "identical_lines": 21,
    "accidental_lines": 7,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "None:->make pale",
@@ -295,7 +295,7 @@
      "witness": "make pale",
      "copy_text": "Or my cheeks make pale with care",
      "witness_text": "Or make pale my cheeks with care",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:make pale->",
@@ -305,7 +305,7 @@
      "witness": "",
      "copy_text": "Or my cheeks make pale with care",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:be->think",
@@ -315,7 +315,7 @@
      "witness": "think",
      "copy_text": "If she be not so to me",
      "witness_text": "If she think not well of me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:so to->well of",
@@ -325,7 +325,7 @@
      "witness": "well of",
      "copy_text": "If she be not so to me",
      "witness_text": "If she think not well of me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:foolish->silly",
@@ -335,7 +335,7 @@
      "witness": "silly",
      "copy_text": "Shall my foolish heart be pined",
      "witness_text": "Shall my silly heart be pined",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:merit’s value->well-deservings",
@@ -345,7 +345,7 @@
      "witness": "well-deservings",
      "copy_text": "Or her merit’s value known",
      "witness_text": "Or her well-deservings known",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:mine->my",
@@ -355,7 +355,7 @@
      "witness": "my",
      "copy_text": "Make me quite forget mine own?",
      "witness_text": "Make me quite forget my own?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:gain her->merit",
@@ -365,7 +365,7 @@
      "witness": "merit",
      "copy_text": "Which may gain her name of Best;",
      "witness_text": "Which may merit name of Best,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:seem->be",
@@ -375,7 +375,7 @@
      "witness": "be",
      "copy_text": "If she seem not such to me.",
      "witness_text": "If she be not such to me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:Those->She",
@@ -385,7 +385,7 @@
      "witness": "She",
      "copy_text": "Those that bear a noble mind",
      "witness_text": "She that bears a noble mind,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:bear->bears",
@@ -395,7 +395,7 @@
      "witness": "bears",
      "copy_text": "Those that bear a noble mind",
      "witness_text": "She that bears a noble mind,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:Where they want of riches->If not outward helps she",
@@ -405,7 +405,7 @@
      "witness": "If not outward helps she",
      "copy_text": "Where they want of riches find,",
      "witness_text": "If not outward helps she find,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:Think->Thinks",
@@ -415,7 +415,7 @@
      "witness": "Thinks",
      "copy_text": "Think what with them they would do",
      "witness_text": "Thinks what with them he would do",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:they->he",
@@ -425,7 +425,7 @@
      "witness": "he",
      "copy_text": "Think what with them they would do",
      "witness_text": "Thinks what with them he would do",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:Who->That",
@@ -435,7 +435,7 @@
      "witness": "That",
      "copy_text": "Who without them dare to woo;",
      "witness_text": "That without them dares her woo;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:dare to->dares her",
@@ -445,7 +445,7 @@
      "witness": "dares her",
      "copy_text": "Who without them dare to woo;",
      "witness_text": "That without them dares her woo;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:though->how",
@@ -455,17 +455,7 @@
      "witness": "how",
      "copy_text": "What care I though great she be?",
      "witness_text": "What care I how great she be?",
-     "status": "open"
-    },
-    {
-     "key": "None:->George Wither [1588-1667]",
-     "copy_line": null,
-     "witness_line": 41,
-     "copy": "",
-     "witness": "George Wither [1588-1667]",
-     "copy_text": "What care I for whom she be?",
-     "witness_text": "George Wither [1588-1667]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -473,7 +463,563 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "None:->make pale",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "make pale",
+   "copy_text": "Or my cheeks make pale with care",
+   "witness_text": "Or make pale my cheeks with care",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "3:make pale->",
+   "category": "version",
+   "copy": "make pale",
+   "witness_reading": "",
+   "copy_text": "Or my cheeks make pale with care",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "7:be->think",
+   "category": "version",
+   "copy": "be",
+   "witness_reading": "think",
+   "copy_text": "If she be not so to me",
+   "witness_text": "If she think not well of me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "7:so to->well of",
+   "category": "version",
+   "copy": "so to",
+   "witness_reading": "well of",
+   "copy_text": "If she be not so to me",
+   "witness_text": "If she think not well of me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "9:foolish->silly",
+   "category": "version",
+   "copy": "foolish",
+   "witness_reading": "silly",
+   "copy_text": "Shall my foolish heart be pined",
+   "witness_text": "Shall my silly heart be pined",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "19:merit’s value->well-deservings",
+   "category": "version",
+   "copy": "merit’s value",
+   "witness_reading": "well-deservings",
+   "copy_text": "Or her merit’s value known",
+   "witness_text": "Or her well-deservings known",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "20:mine->my",
+   "category": "version",
+   "copy": "mine",
+   "witness_reading": "my",
+   "copy_text": "Make me quite forget mine own?",
+   "witness_text": "Make me quite forget my own?",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "22:gain her->merit",
+   "category": "version",
+   "copy": "gain her",
+   "witness_reading": "merit",
+   "copy_text": "Which may gain her name of Best;",
+   "witness_text": "Which may merit name of Best,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "23:seem->be",
+   "category": "version",
+   "copy": "seem",
+   "witness_reading": "be",
+   "copy_text": "If she seem not such to me.",
+   "witness_text": "If she be not such to me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "27:Those->She",
+   "category": "version",
+   "copy": "Those",
+   "witness_reading": "She",
+   "copy_text": "Those that bear a noble mind",
+   "witness_text": "She that bears a noble mind,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "27:bear->bears",
+   "category": "version",
+   "copy": "bear",
+   "witness_reading": "bears",
+   "copy_text": "Those that bear a noble mind",
+   "witness_text": "She that bears a noble mind,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "28:Where they want of riches->If not outward helps she",
+   "category": "version",
+   "copy": "Where they want of riches",
+   "witness_reading": "If not outward helps she",
+   "copy_text": "Where they want of riches find,",
+   "witness_text": "If not outward helps she find,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "29:Think->Thinks",
+   "category": "version",
+   "copy": "Think",
+   "witness_reading": "Thinks",
+   "copy_text": "Think what with them they would do",
+   "witness_text": "Thinks what with them he would do",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "29:they->he",
+   "category": "version",
+   "copy": "they",
+   "witness_reading": "he",
+   "copy_text": "Think what with them they would do",
+   "witness_text": "Thinks what with them he would do",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "30:Who->That",
+   "category": "version",
+   "copy": "Who",
+   "witness_reading": "That",
+   "copy_text": "Who without them dare to woo;",
+   "witness_text": "That without them dares her woo;",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "30:dare to->dares her",
+   "category": "version",
+   "copy": "dare to",
+   "witness_reading": "dares her",
+   "copy_text": "Who without them dare to woo;",
+   "witness_text": "That without them dares her woo;",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "32:though->how",
+   "category": "version",
+   "copy": "though",
+   "witness_reading": "how",
+   "copy_text": "What care I though great she be?",
+   "witness_text": "What care I how great she be?",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "20:mine->my",
+   "category": "check-scan",
+   "copy": "mine",
+   "witness_reading": "my",
+   "copy_text": "Make me quite forget mine own?",
+   "witness_text": "Make me quite forget my own?",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "23:seem->be",
+   "category": "check-scan",
+   "copy": "seem",
+   "witness_reading": "be",
+   "copy_text": "If she seem not such to me.",
+   "witness_text": "If she be not such to me,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "32:though->how",
+   "category": "check-scan",
+   "copy": "though",
+   "witness_reading": "how",
+   "copy_text": "What care I though great she be?",
+   "witness_text": "What care I how great she be?",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "None:->make pale",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "make pale",
+   "copy_text": "Or my cheeks make pale with care",
+   "witness_text": "Or make pale my cheeks with care",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "3:make pale->",
+   "category": "version",
+   "copy": "make pale",
+   "witness_reading": "",
+   "copy_text": "Or my cheeks make pale with care",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "7:be->think",
+   "category": "version",
+   "copy": "be",
+   "witness_reading": "think",
+   "copy_text": "If she be not so to me",
+   "witness_text": "If she think not well of me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "7:so to->well of",
+   "category": "version",
+   "copy": "so to",
+   "witness_reading": "well of",
+   "copy_text": "If she be not so to me",
+   "witness_text": "If she think not well of me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "9:foolish->silly",
+   "category": "version",
+   "copy": "foolish",
+   "witness_reading": "silly",
+   "copy_text": "Shall my foolish heart be pined",
+   "witness_text": "Shall my silly heart be pined",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "19:merit’s value->well-deservings",
+   "category": "version",
+   "copy": "merit’s value",
+   "witness_reading": "well-deservings",
+   "copy_text": "Or her merit’s value known",
+   "witness_text": "Or her well-deservings known",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "20:mine->my",
+   "category": "version",
+   "copy": "mine",
+   "witness_reading": "my",
+   "copy_text": "Make me quite forget mine own?",
+   "witness_text": "Make me quite forget my own?",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "22:gain her->merit",
+   "category": "version",
+   "copy": "gain her",
+   "witness_reading": "merit",
+   "copy_text": "Which may gain her name of Best;",
+   "witness_text": "Which may merit name of Best,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "23:seem->be",
+   "category": "version",
+   "copy": "seem",
+   "witness_reading": "be",
+   "copy_text": "If she seem not such to me.",
+   "witness_text": "If she be not such to me,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "27:Those->She",
+   "category": "version",
+   "copy": "Those",
+   "witness_reading": "She",
+   "copy_text": "Those that bear a noble mind",
+   "witness_text": "She that bears a noble mind,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "27:bear->bears",
+   "category": "version",
+   "copy": "bear",
+   "witness_reading": "bears",
+   "copy_text": "Those that bear a noble mind",
+   "witness_text": "She that bears a noble mind,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "28:Where they want of riches->If not outward helps she",
+   "category": "version",
+   "copy": "Where they want of riches",
+   "witness_reading": "If not outward helps she",
+   "copy_text": "Where they want of riches find,",
+   "witness_text": "If not outward helps she find,",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "29:Think->Thinks",
+   "category": "version",
+   "copy": "Think",
+   "witness_reading": "Thinks",
+   "copy_text": "Think what with them they would do",
+   "witness_text": "Thinks what with them he would do",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "29:they->he",
+   "category": "version",
+   "copy": "they",
+   "witness_reading": "he",
+   "copy_text": "Think what with them they would do",
+   "witness_text": "Thinks what with them he would do",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "30:Who->That",
+   "category": "version",
+   "copy": "Who",
+   "witness_reading": "That",
+   "copy_text": "Who without them dare to woo;",
+   "witness_text": "That without them dares her woo;",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "30:dare to->dares her",
+   "category": "version",
+   "copy": "dare to",
+   "witness_reading": "dares her",
+   "copy_text": "Who without them dare to woo;",
+   "witness_text": "That without them dares her woo;",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F",
+   "difference": "32:though->how",
+   "category": "version",
+   "copy": "though",
+   "witness_reading": "how",
+   "copy_text": "What care I though great she be?",
+   "witness_text": "What care I how great she be?",
+   "proposal": null,
+   "reason": "this witness differs in 12 of 40 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

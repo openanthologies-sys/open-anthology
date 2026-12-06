@@ -144,7 +144,10 @@ def extract_pg(loc: Locator, fetcher: Fetcher) -> Excerpt:
     ends = _find(lines, p["end"], s)
     if not ends:
         raise ExtractError(f"PG #{loc.source}: end anchor not found after start: {p['end']!r}")
-    e = ends[0]
+    eocc = int(p.get("end_occurrence", "1"))  # a refrain: the end line recurs inside the poem
+    if eocc > len(ends):
+        raise ExtractError(f"PG #{loc.source}: end_occurrence {eocc}, only {len(ends)} found after start")
+    e = ends[eocc - 1]
     if e - s > 3000:
         raise ExtractError(f"PG #{loc.source}: span of {e - s} lines is implausibly long")
     title = ""

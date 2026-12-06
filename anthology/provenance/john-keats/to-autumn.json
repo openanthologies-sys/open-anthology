@@ -68,13 +68,13 @@
      "witness": "sometime",
      "copy_text": "And sometimes like a gleaner thou dost keep",
      "witness_text": "And sometime like a gleaner thou dost keep",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:2621#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=John%20Keats%20%5B1795-1821%5D",
+   "locator": "gutenberg:2621#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=And%20gathering%20swallows%20twitter%20in%20the%20skies.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
    "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
@@ -85,11 +85,11 @@
    "independent": true,
    "lines": [
     33,
-    34
+    33
    ],
-   "identical_lines": 23,
+   "identical_lines": 24,
    "accidental_lines": 8,
-   "stanza_breaks_differ": true,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "28:river-sallows,->river shallows,",
@@ -99,17 +99,7 @@
      "witness": "river shallows,",
      "copy_text": "Among the river-sallows, borne aloft",
      "witness_text": "Among the river shallows, borne aloft",
-     "status": "open"
-    },
-    {
-     "key": "None:->John Keats [1795-1821]",
-     "copy_line": null,
-     "witness_line": 34,
-     "copy": "",
-     "witness": "John Keats [1795-1821]",
-     "copy_text": "And gathering swallows twitter in the skies.",
-     "witness_text": "John Keats [1795-1821]",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -117,7 +107,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=And%20gathering%20swallows%20twitter%20in%20the%20skies.",
+   "difference": "19:sometimes->sometime",
+   "category": "supported",
+   "copy": "sometimes",
+   "witness_reading": "sometime",
+   "copy_text": "And sometimes like a gleaner thou dost keep",
+   "witness_text": "And sometime like a gleaner thou dost keep",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=And%20gathering%20swallows%20twitter%20in%20the%20skies.",
+   "difference": "28:river-sallows,->river shallows,",
+   "category": "supported",
+   "copy": "river-sallows,",
+   "witness_reading": "river shallows,",
+   "copy_text": "Among the river-sallows, borne aloft",
+   "witness_text": "Among the river shallows, borne aloft",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

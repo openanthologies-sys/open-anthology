@@ -53,7 +53,7 @@
      "witness": "",
      "copy_text": "Thy mercy on Thy People, Lord! Amen.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -61,7 +61,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=God%20of%20our%20fathers%2C%20known%20of%20old--&end=Thy%20Mercy%20on%20Thy%20People%2C%20Lord%21",
+   "difference": "30:Amen.->",
+   "category": "variant",
+   "copy": "Amen.",
+   "witness_reading": "",
+   "copy_text": "Thy mercy on Thy People, Lord! Amen.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FRecessional&oldid=14876904",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

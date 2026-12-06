@@ -48,7 +48,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2619#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=George%20Gordon%20Byron%20%5B1788-1824%5D",
+   "locator": "gutenberg:2619#start=She%20walks%20in%20beauty%2C%20like%20the%20night&end=A%20heart%20whose%20love%20is%20innocent%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -59,24 +59,13 @@
    "independent": true,
    "lines": [
     18,
-    19
+    18
    ],
-   "identical_lines": 12,
+   "identical_lines": 13,
    "accidental_lines": 5,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->George Gordon Byron [1788-1824]",
-     "copy_line": null,
-     "witness_line": 19,
-     "copy": "",
-     "witness": "George Gordon Byron [1788-1824]",
-     "copy_text": "A heart whose love is innocent!",
-     "witness_text": "George Gordon Byron [1788-1824]",
-     "status": "open"
-    }
-   ],
-   "agrees": false
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -86,7 +75,7 @@
  "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "level 2: agrees with pg:66619",
+  "level 2: agrees with pg:66619, pg:2619",
   "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }
