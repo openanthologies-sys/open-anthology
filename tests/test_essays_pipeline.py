@@ -54,6 +54,16 @@ class ProseNormalizerTests(unittest.TestCase):
         self.assertFalse(any("\n" in b.text for b in blocks if b.kind == "p"))
         self.assertIn("sweet sounds", body)
 
+    def test_ws_notes_keep_their_numbers(self):
+        # ws-sample.ws.html: Wikisource "The Essays of Francis Bacon/L Of Studies", revision 6092070,
+        # the parse API's HTML as fetched. Note 7 holds a block quotation inside its list item.
+        blocks = prose.parse_body(prose.normalize(fixture("ws-sample.ws.html"), "ws-html"))
+        notes = [b for b in blocks if b.kind == "note"]
+        self.assertEqual([n.label for n in notes], [str(i) for i in range(1, 13)])
+        self.assertIn("Sive abeunt studia", notes[6].text)
+        self.assertEqual(blocks[0].kind, "p")
+        self.assertTrue(blocks[0].text.startswith("L. Of Studies"))
+
     def test_title_line_heading(self):
         blocks = prose.parse_body(prose.normalize(fixture("bacon-of-studies.pg.txt"), "pg-text"))
         self.assertEqual((blocks[0].kind, blocks[0].text), ("h", "Of Studies"))

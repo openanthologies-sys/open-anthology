@@ -471,6 +471,44 @@ _WS_SKIP = ("pagenum", "ws-noexport", "wst-header", "mw-editsection", "noprint",
             "ws-sidenote", "printfooter", "mw-cite-backlink", "licenseContainer")
 
 
+def _ws_skipped(tag: str, a: dict) -> bool:
+    cls = a.get("class") or ""
+    return (tag in ("style", "script", "noscript") or any(c in cls.split() or c in cls for c in _WS_SKIP)
+            or a.get("id") in ("headertemplate", "toc") or "display:none" in (a.get("style") or "").replace(" ", "")
+            or (tag == "sup" and "reference" in cls.split()))
+
+
+class _WSText(HTMLParser):
+    """The text of a Wikisource page outside skipped elements, for the word-count check."""
+    VOID = {"br", "img", "hr", "meta", "link", "input", "wbr", "col", "source"}
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.out: list[str] = []
+        self.stack: list[tuple[str, bool]] = []
+        self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        self.out.append(" ")
+        if tag in self.VOID:
+            return
+        sk = bool(self.skip) or _ws_skipped(tag, dict(attrs))
+        self.skip += sk
+        self.stack.append((tag, sk))
+
+    def handle_endtag(self, tag):
+        self.out.append(" ")
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                self.skip -= sum(1 for _, sk in self.stack[i:] if sk)
+                del self.stack[i:]
+                break
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(data)
+
+
 class _WSProse(HTMLParser):
     BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "dd", "dt", "blockquote", "center",
              "table", "tr", "td", "ul", "ol", "dl", "section", "pre"}
@@ -486,6 +524,7 @@ class _WSProse(HTMLParser):
         self.in_refs = 0
         self.note_label = ""
         self.ref_n = 0
+        self.note_n = 0
         self.qualities: list[int] = []
         self.pages: list[str] = []
 
@@ -506,7 +545,12 @@ class _WSProse(HTMLParser):
             return
         ctx = self._context()
         if ctx == "note":
-            self.blocks.append(Block("note", " ".join(parts), label=self.note_label))
+            last = self.blocks[-1] if self.blocks else None
+            if last is not None and last.kind == "note" and last.label == self.note_label:
+                # a note whose list item holds block elements stays one note
+                self.blocks[-1] = Block("note", last.text + " " + " ".join(parts), label=self.note_label)
+            else:
+                self.blocks.append(Block("note", " ".join(parts), label=self.note_label))
         elif ctx == "verse" or len(parts) > 1:
             self.blocks.append(Block("verse", lines=[(0, t) for t in parts]))
         elif ctx.startswith("h"):
@@ -556,7 +600,8 @@ class _WSProse(HTMLParser):
             kind = "refs"
         elif tag == "li" and self._context() == "refs":
             self.flush()
-            self.note_label = str(sum(1 for b in self.blocks if b.kind == "note") + 1)
+            self.note_n += 1
+            self.note_label = str(self.note_n)
             kind = "note"
         elif tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
             kind = tag
@@ -667,10 +712,12 @@ def source_words(excerpt: str, fmt: str) -> int:
     if fmt == "se-xml":
         text = re.sub(r'<a[^>]*epub:type="[^"]*(?:noteref|backlink)[^"]*"[^>]*>.*?</a>', " ", excerpt, flags=re.S)
     else:
-        text = re.sub(r"<(style|script)\b.*?</\1>", " ", excerpt, flags=re.S)
-        text = re.sub(r'<span[^>]*class="[^"]*pagenum[^"]*".*?</span></span>', " ", text, flags=re.S)
-        text = re.sub(r'<sup[^>]*class="[^"]*reference[^"]*".*?</sup>', " ", text, flags=re.S)
-        text = re.sub(r'<span[^>]*class="[^"]*mw-cite-backlink[^"]*".*?</span>', " ", text, flags=re.S)
+        # Wikisource: all text outside the elements the parser skips (header template, page
+        # numbers, backlinks, reference marks), counted by a separate tag walk
+        t = _WSText()
+        t.feed(excerpt)
+        t.close()
+        return words("".join(t.out).replace("_", " "))
     from html import unescape
 
     text = unescape(re.sub(r"<[^>]+>", " ", text))

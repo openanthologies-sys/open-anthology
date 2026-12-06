@@ -3593,6 +3593,12 @@
   "bytes": 12999,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Essays+of+Francis+Bacon%2FL+Of+Studies&prop=text%7Crevid": {
+  "file": "af1d108a8cadf69441314eb3.php",
+  "sha256": "b148665e3576fbd02a58a27ab8c490548fa27e26dbe387141a05c8f184b30226",
+  "bytes": 16065,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=1911+Encyclop%C3%A6dia+Britannica%2FChestnut": {
   "file": "2f1f59a9639ab204def0f0f9.php",
   "sha256": "9d76422cad1b9d2df90c869c7ef21675bd66da6d770479657ff516970f31ecf5",
@@ -7583,6 +7589,12 @@
   "bytes": 73,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=8&srsearch=%22Of+Studies%22+Bacon+essay": {
+  "file": "97aebb69a077ee84f2faed1a.php",
+  "sha256": "554054840cdb9ad228a455003f15e7034c0d24e456df6c9800ea6078a2bda517",
+  "bytes": 4270,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&pllimit=50&prop=revisions%7Clinks&rvprop=ids%7Ccontent&rvslots=main&titles=The+Tyger": {
   "file": "fb8597ca5815441edfa0f242.php",
   "sha256": "1801bf79dce918105e8f49c443b7eff3693955f5eaaaf60776e0899c4ef96c6f",
@@ -9515,6 +9527,18 @@
   "bytes": 211659,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/2/0/2/12025/": {
+  "file": "e41287a1485ac03d856611a6.bin",
+  "sha256": "a49065f40e92b8d8fb3709ca1ba987a79cff6ee3ccdf1037a3fddd7b80e32a6b",
+  "bytes": 388,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/1/2/0/2/12025/12025-0.txt": {
+  "file": "7e4a72834aa2cb305abf8697.txt",
+  "sha256": "c306f17f8bf38302f7771b883e2ff6555e03ff3494ace92d78d34c09595df277",
+  "bytes": 992391,
+  "fetched": "2026-12-06"
+ },
  "https://gutenberg.pglaf.org/1/2/0/3/12030/": {
   "file": "8651523ca11d32b9652269bc.bin",
   "sha256": "585241557aaad5f8549886beec6474e12998578dfa21452ff8b7ed1ec03367b0",
@@ -10335,6 +10359,18 @@
   "file": "7db6284d3c8e2960261f1f6f.txt",
   "sha256": "3f259d1a78b743e0e5d66fed83e45acf083e492faf4c1560382975f908a9ee7c",
   "bytes": 306578,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/8/7/35875/": {
+  "file": "95288ad83c9c516e91c47b88.bin",
+  "sha256": "daaa6efa0ba89223d05e69c33a48c40b71eb81d9d33751ef44f6978be74fd02c",
+  "bytes": 852,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/5/8/7/35875/35875-8.txt": {
+  "file": "55219843fcce3e352b4ef269.txt",
+  "sha256": "d1cb9832b66b4b002f96ae33fcb37724c98b9c6fa43d954baa13a3c06682b24f",
+  "bytes": 77559,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/3/6/0/3600/": {
@@ -22763,6 +22799,18 @@
   "bytes": 147,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136114476%7CQ136119346%7CQ136134290%7CQ136176254%7CQ136191116&props=labels&languages=mul&format=json": {
+  "file": "0c4b9de8c44fec8b9e8a17be.php",
+  "sha256": "febbbb968add83e5af7d665d0973aed1612dae9e76d05a58cd76a0bc86fcb49a",
+  "bytes": 856,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136115247&props=labels&languages=mul&format=json": {
+  "file": "f721f09cec20893080e845ed.php",
+  "sha256": "06bfd7ebea6b66a3f27fd5bd623766f764c58f46c128aa8fa9bca23c059ff450",
+  "bytes": 132,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136118421&props=labels&languages=mul&format=json": {
   "file": "40fa3f1b9590064d86f2743a.php",
   "sha256": "f5d7881472d542d3f7af1fa95871f1e7bc2f635c7454cd7a9f54cfa116fe89c8",
@@ -22853,6 +22901,12 @@
   "bytes": 162,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136208207&props=labels&languages=mul&format=json": {
+  "file": "1744e3fcf96e3d3a047e3a12.php",
+  "sha256": "6c54f1cca9f0ee03af8a6dae4672d1e2fe7ca771d0a4240d9d00db3fd4111dfb",
+  "bytes": 170,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136210375&props=labels&languages=mul&format=json": {
   "file": "90656cfc1786dcd9239c98be.php",
   "sha256": "afb3b799a26ce11dba90a8ee714738917100314aec7371ea891f603e9aed34b4",
@@ -22886,6 +22940,12 @@
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136270600&props=labels&languages=mul&format=json": {
   "file": "bf786277d2ecbccdcc1a5541.php",
   "sha256": "711e26068ace7a7812051d7701054767ad01eb90aaf4e4f570e62703850e349f",
+  "bytes": 212,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q136282401&props=labels&languages=mul&format=json": {
+  "file": "c3643f75c3aca8c219a2b75a.php",
+  "sha256": "937b34d097f66bece842bdd73ae4624783fe26f432c6536d437a3ae72190e359",
   "bytes": 212,
   "fetched": "2026-12-06"
  },
@@ -23151,6 +23211,12 @@
   "file": "abadb1ec5b4d1a0fb3358e6e.php",
   "sha256": "7ed0d31cc4fa09e588fc1318ca548bad431ad3ca6fafa9988f5f58ef532cc178",
   "bytes": 13012,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q156333%7CQ16909434%7CQ24548068%7CQ48193150%7CQ83882039%7CQ107232038%7CQ108541445&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "35645978ddfd4d56b22f3fde.php",
+  "sha256": "b9c6c0e0ab2095a2e0cecd8b0fb6058cb5e7fcf93d0565e51fd226e1381d0cb1",
+  "bytes": 257654,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q158060%7CQ179126%7CQ315170%7CQ962308&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -23453,6 +23519,12 @@
   "bytes": 235656,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q188093%7CQ6486515%7CQ6486517%7CQ6486519%7CQ14692106%7CQ100806389%7CQ115682972&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "bb5143de7a40aa8d45f7badf.php",
+  "sha256": "75f085c64374075fee539f2d91693b3c6abbb3eb6f80008d775a3e70ff4ace4a",
+  "bytes": 246567,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q188903%7CQ1195444%7CQ21062238%7CQ136284639%7CQ139711729%7CQ139870319%7CQ139893476&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "1fd22fee8a7c1c214fbd6f21.php",
   "sha256": "bf680accbc2dbaa22a24e25d6036fbc2c55568bc0bba1696f89c7a046d2f316d",
@@ -23693,6 +23765,12 @@
   "bytes": 302021,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2120917%7CQ47512475&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "859f83528f0b2c63620dd743.php",
+  "sha256": "008909a01f493e537303f9cf72f1d9212d1ed7cd2b872690ef8d7186dfa14802",
+  "bytes": 96218,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q213355%7CQ17002359%7CQ20565126%7CQ28044801%7CQ28044836%7CQ28044860%7CQ75490481&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "7a7656683114510ba1b4ad0d.php",
   "sha256": "0b57b4e19092864f1cd41c1f832bccf54fdcb25abe4cb610417bdf57d9aa4ceb",
@@ -23745,6 +23823,12 @@
   "file": "508c01bb2483fabc0f347499.php",
   "sha256": "c449ed2576169257ed514aeb3c9f5a8e6ea0a5df38b5a053e83a92fcd02cac18",
   "bytes": 21629,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q220480%7CQ8074301%7CQ17060840%7CQ65011047%7CQ69954488%7CQ111449963%7CQ136208207&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "9b497b317c75dfbcd8257ee0.php",
+  "sha256": "cc72b4ecf4507790e3dd6e542381ca03efa67021ec7fa7868e90514c61a0fcca",
+  "bytes": 206671,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q225904%7CQ11866770%7CQ20831411%7CQ108384510%7CQ108384913%7CQ108385215%7CQ108385291&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -24101,6 +24185,12 @@
   "bytes": 40621,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q287752%7CQ126891643%7CQ136114476%7CQ136119346%7CQ136134290%7CQ136176254%7CQ136191116&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "77e801c9171b72c3b5113ec5.php",
+  "sha256": "7640bc54c168fc38f23f0bc10fe6beec7973f0608c850c5201a425a45370e781",
+  "bytes": 160764,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q289428%7CQ980654%7CQ5986920%7CQ8033201%7CQ21196369%7CQ106851409%7CQ131703585&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "af68371e5054a529c970b451.php",
   "sha256": "2afc3875b18fbb0fdc7a82f0afa1bd616f58d26ef86e580acb29712104202c7e",
@@ -24171,6 +24261,12 @@
   "file": "e0893eb113ebdc47447dba08.php",
   "sha256": "3d4a44f6ae850af5d5067ebaa421eeebbb69edf3d2955446c180776c98a23a72",
   "bytes": 120142,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3032325%7CQ136282401&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "3f28d77462301c541a2db4a9.php",
+  "sha256": "0cf933caf6ca817d44d82f91bfef46102e1bdc559578ad7c50e86b2e866a5713",
+  "bytes": 43991,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3044933%7CQ58496637%7CQ119652225%7CQ139767087&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
@@ -24369,6 +24465,12 @@
   "file": "4006ee7d1b57f6aea9cd8e71.php",
   "sha256": "f9823f64060696eab91e6aa8a20b029c6ce8368bb8efc3557c49cc2322b972a6",
   "bytes": 104471,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q334993%7CQ5407811%7CQ28455675%7CQ43080994%7CQ43080997%7CQ67096665%7CQ114295014&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "37b6dcf79a3383aacd56c428.php",
+  "sha256": "8a27da340050b2e52b07722efe3ca6bbe7c3e7ed8a938aba4462097665681e6f",
+  "bytes": 207799,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q335295%7CQ456361%7CQ7794162%7CQ110182931%7CQ110941128%7CQ122221351%7CQ122311674&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -24683,6 +24785,12 @@
   "bytes": 354393,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q37767%7CQ549732%7CQ7668660%7CQ16981666%7CQ47510424%7CQ76477768%7CQ77214047&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "5373e7f963dd0fd15cedf8e6.php",
+  "sha256": "d99788c3220c5a962ebc9a409190474c8ec7637be7bfa75c5fa504e8bb277b90",
+  "bytes": 370274,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3786741&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "aa549e0acb0dacc9e3fcdf4e.php",
   "sha256": "4aaa64795094d1324057cc5d2e7225adc663de4cd5a4b5fc0048c287e9851083",
@@ -24725,6 +24833,12 @@
   "bytes": 257107,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q38203%7CQ1594974%7CQ5702577%7CQ48809835%7CQ97823882%7CQ113307877%7CQ124822178&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "6ecfefff9ebd884a0b81f0f6.php",
+  "sha256": "340cef4983b851370080bbb37af04046c0967781ab91073ef4c00b2798c3c5d4",
+  "bytes": 325418,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q384004%7CQ1700877%7CQ6245145%7CQ56437549%7CQ80839280%7CQ108853716%7CQ130382751&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "8ed41b67ca9b60f11c3a60eb.php",
   "sha256": "d52588223f0ac5fc30f38cfa30f07a5584c221a94a067cfa8e3f23585369964f",
@@ -24765,6 +24879,12 @@
   "file": "ef21e2c84be67a5444d8fd5d.php",
   "sha256": "20bd4ae2473ed2821f5f397200f012b999707ad3023a5d7aebe1f063736cf9c1",
   "bytes": 213433,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q40909%7CQ15760850%7CQ20191605%7CQ20200792%7CQ28051126%7CQ52235776%7CQ140581798&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "40aac5ff77939bd188fb996e.php",
+  "sha256": "c2e5ccfe63b4f958ffc3e0c88b7c7f75ff464c9c5303823bf46e1180abd3e0f9",
+  "bytes": 333966,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q41166%7CQ28044968%7CQ28045120%7CQ28045261%7CQ59670832%7CQ75582640%7CQ113450041&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
@@ -24843,6 +24963,18 @@
   "file": "70f5e3f863e1729039a879b1.php",
   "sha256": "05cfa4ba1b4981d162890d8d8935239228d75240470ef68ac97c7bb3b0f36b8c",
   "bytes": 216323,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q439204%7CQ5628361%7CQ24603544%7CQ124056813%7CQ124056819%7CQ139937551%7CQ139937552&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "a93b0269783852ebee4b8233.php",
+  "sha256": "c09ed44aa639202a4f8bee21ea035908eda3dc6f9670d7a4d7d2593fa3c75984",
+  "bytes": 211119,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q439204&props=labels&languages=mul&format=json": {
+  "file": "ad6c71157f6e0bc917f771cc.php",
+  "sha256": "8c2cfe3afc30ccaf487394baed4fe17bba1d813dbce4f6c544da7c3beb4b8a67",
+  "bytes": 127,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4402221&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -24935,6 +25067,12 @@
   "bytes": 99861,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q45765%7CQ744313%7CQ1384076%7CQ3213588%7CQ6113731%7CQ83488564%7CQ109982296&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "8deeb6bc144488534fd9a47d.php",
+  "sha256": "86d91fdedf5157bdabc12304f81e363cdaf570fdb838d122583d51f8607cd8e8",
+  "bytes": 378379,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q458372%7CQ6236206%7CQ14715638%7CQ15229664%7CQ88146405%7CQ95627075%7CQ132533663&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "ed1441d2ca4a6b4929efa9eb.php",
   "sha256": "6102475d28baf27d2c514e1bf3202e906f9c1f2e336eb26fe6c1244469c16d80",
@@ -24999,6 +25137,12 @@
   "file": "43ed23821a0199931498490d.php",
   "sha256": "f6cfa47320506a52f9e6d23e722b24560221c8671eb19042fff04866e278c608",
   "bytes": 37861,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q472071%7CQ28538919%7CQ80016380%7CQ119802874%7CQ123141371%7CQ129525082%7CQ129783645&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "e50b95a4e0a27566b7b6a7e9.php",
+  "sha256": "7bb183a676cd802be09051b6af9dfe27f4f18e9bc9a97159de6b60cf502e8d69",
+  "bytes": 267567,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4742281&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -25991,6 +26135,12 @@
   "bytes": 178069,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q744313&props=labels&languages=mul&format=json": {
+  "file": "0be9c2a33e8da057a712f999.php",
+  "sha256": "b89be6e4e6287f0f47e5b860422a71eea3ee85d2fbb9687f9cb0226166cd5050",
+  "bytes": 130,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q744540&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "8c4fbff3790ccc0c038bf42d.php",
   "sha256": "f2b666bdd343b190f2c7a51ed8ed181756da143dfd18ef8c62afb90f1843544f",
@@ -26091,6 +26241,12 @@
   "file": "c9dcec1f832f94a51837e0a4.php",
   "sha256": "0aa67eb468218b850f7187321b822e639f2a836e0b249e3953993000ac803721",
   "bytes": 90522,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q79969%7CQ5372816%7CQ96180089%7CQ96573564%7CQ104672855%7CQ108202217%7CQ136115247&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "3a447c4530d0b57d784b5329.php",
+  "sha256": "aae536c0d9cb88dc667fb0796e8bd950c191b0e41f9104c6a8d627769f999b72",
+  "bytes": 205138,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q79972%7CQ137814%7CQ235234&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
@@ -26387,6 +26543,12 @@
   "bytes": 461579,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q9317%7CQ47510455%7CQ131056784%7CQ139933642%7CQ140151410%7CQ140151510%7CQ140223493&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "ac263b50ef75e4fd16089958.php",
+  "sha256": "2431cc204e7752ed457019950399e8700b341f4cc881b5806531a03cef9c3f1b",
+  "bytes": 264418,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q93343%7CQ28048817%7CQ56184033%7CQ75305807%7CQ96075190%7CQ103886298%7CQ106565220&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "1273f6a948a6bdb68dedab3a.php",
   "sha256": "6c791c39a6541b96fab1ae8a1f4778fe8cc93f0ca55495db52073fb20a7538e1",
@@ -26613,6 +26775,12 @@
   "file": "aa19aeea48cfc1c92a07a8c4.php",
   "sha256": "a86fc9341ebf37d28570ecea3c5c26a7917cb158de43d5776e46f009d75aceb4",
   "bytes": 3315,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alain+LeRoy+Locke&language=en&limit=7&format=json": {
+  "file": "ba8d383b01dc731e29935aca.php",
+  "sha256": "00d7b3dcbf7d6a8f7e431058257f07d2b010bf8260910225e8c8104a2468e6ef",
+  "bytes": 1025,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Alex+Rogers&language=en&limit=7&format=json": {
@@ -27029,6 +27197,12 @@
   "bytes": 74,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Charlotte+Perkins+Gilman&language=en&limit=7&format=json": {
+  "file": "cde377e976da210585709328.php",
+  "sha256": "b06ea8b4ffaf82f84d3541357c70b8562ed5d8cc5c6f1cdb5c0d98bfb4f44c97",
+  "bytes": 4176,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Christina+Georgina+Rossetti&language=en&limit=7&format=json": {
   "file": "b707b713e4b9ff044cf0e5a2.php",
   "sha256": "ed148d8169f5aaf67b61f7fad326444dc52f9b0cf0ddf3b319de1322fe71888a",
@@ -27303,6 +27477,12 @@
   "file": "42a3249cd3e2a2b4ba515df0.php",
   "sha256": "cc51e938575dd5aeba44b9a4d01d95e0027ce1d8d920645a4d42161f2e794afb",
   "bytes": 3279,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Eugene+V.+Debs&language=en&limit=7&format=json": {
+  "file": "7d7c5d134cdd666c9eb89f0d.php",
+  "sha256": "19658534e9eab3d6fbe07b944a1608a048911958f45ee4f9e7f77bb7c82fc26b",
+  "bytes": 4228,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Eunice+Tietjens&language=en&limit=7&format=json": {
@@ -27635,6 +27815,12 @@
   "bytes": 552,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=H.+L.+Mencken&language=en&limit=7&format=json": {
+  "file": "983c3d897d54ac3e29451fa4.php",
+  "sha256": "08e66cb5b7ff1594abf09f012db5bc5d9cb07ec2aded05b6c4aabd3ff635a6f2",
+  "bytes": 3443,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=H.+R.+James+translator+Boethius&language=en&limit=7&format=json": {
   "file": "7ee92afccc9a9e89ece4f84f.php",
   "sha256": "a94be3a6b40d1ccf05d0e66fccfb6e88053bd1814be49ae713f0133603e763c5",
@@ -27663,6 +27849,12 @@
   "file": "e57863ae4014d3a16f171271.php",
   "sha256": "ad1b52e209cd4a9ac962ccfcc29ce52d043739d20ec1cdeca67151b67b573ec2",
   "bytes": 1791,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Helen+Keller&language=en&limit=7&format=json": {
+  "file": "ab641c94a1000ddfe54afc54.php",
+  "sha256": "5a2b1bdbcdb486019571a9cf60c7eedf4f94ac4f628bbbc9b1df62896f8434e6",
+  "bytes": 3302,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Helen+Selina%2C+Lady+Dufferin&language=en&limit=7&format=json": {
@@ -27845,6 +28037,12 @@
   "bytes": 527,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=J.+B.+S.+Haldane&language=en&limit=7&format=json": {
+  "file": "a0656665d6a9c5884cefa667.php",
+  "sha256": "1f0dd9ec4005189668d6e22b180eb984ca7708cc85d97fe92f874cacb0f40006",
+  "bytes": 3806,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=J.+Elliott&language=en&limit=7&format=json": {
   "file": "950174323ce5a7178d3eba41.php",
   "sha256": "2f5f70b5ef010fa0e17c9552a33736b899c9d0758fa7fd8997defaccce46ad2d",
@@ -27855,6 +28053,12 @@
   "file": "82a25fd00677ee483e2fe99f.php",
   "sha256": "e0168a3c245a445d6041282824a760d464d7c9c21f4738c4328f823e3e9794ab",
   "bytes": 60,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Jack+London&language=en&limit=7&format=json": {
+  "file": "bfc0c9e5bf0cc8070b798c32.php",
+  "sha256": "9ba22b2e43df05717af1cb5a1df553d8c4e5d6237a71138c4f18aa32e6dc5de8",
+  "bytes": 3249,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=James+Beattie&language=en&limit=7&format=json": {
@@ -28127,6 +28331,12 @@
   "bytes": 2127,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=John+Maynard+Keynes&language=en&limit=7&format=json": {
+  "file": "9c8f5a3aadd11f27d37bce2b.php",
+  "sha256": "251501879e3bddac8f8866076468dae6415aa049940f3ab574db3be245c360bd",
+  "bytes": 3011,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=John+Milton&language=en&limit=7&format=json": {
   "file": "e0f9a2286984a8c285a28d5d.php",
   "sha256": "373b770d7acde348403afa63972bff67d6314bc4676c311b594fe7feedfc69df",
@@ -28281,6 +28491,12 @@
   "file": "e3364dffd09ec6275460c61f.php",
   "sha256": "7dc18368d4fe8900f37d4a21dbadaa9f26981b3434b73e2f6b856b5602258f06",
   "bytes": 2376,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Langston+Hughes&language=en&limit=7&format=json": {
+  "file": "1e55f74ddfac06823628b65a.php",
+  "sha256": "3ba4a8978565b110bc3742b4a11be0d1506dace14d5476a0533b6065cecd5ef5",
+  "bytes": 3570,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Laurence+Binyon&language=en&limit=7&format=json": {
@@ -28455,6 +28671,12 @@
   "file": "32276d8ca7abf29c0d8fac6a.php",
   "sha256": "46a38a75d6cd267edce08d566f5ae3930790b2b34b9bb05f6cf2793f9b07efa1",
   "bytes": 3293,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Max+Beerbohm&language=en&limit=7&format=json": {
+  "file": "66ab8d7abbeec33e8a18b5f3.php",
+  "sha256": "90787f36223c276da523e02726aa3673615b8435e587421940e866bf1c412dda",
+  "bytes": 3778,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Max+Eastman&language=en&limit=7&format=json": {
@@ -28659,6 +28881,12 @@
   "file": "d853191180b9ad57fdc24593.php",
   "sha256": "b3f600581ee0460420d75313360323e5575e0abaa75e7bf91d1df48e0bafb860",
   "bytes": 3439,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Randolph+Bourne&language=en&limit=7&format=json": {
+  "file": "adb618ea94185e9625caf86f.php",
+  "sha256": "075e41108adb96e00a75b731016ee620a52f77ce54d85052bc9a5c9ce9468b36",
+  "bytes": 1137,
   "fetched": "2026-12-06"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ray+G.+Dandridge&language=en&limit=7&format=json": {
@@ -29453,6 +29681,12 @@
   "bytes": 1637,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Virginia+Woolf&language=en&limit=7&format=json": {
+  "file": "13e02a6ff96749706b6fce3a.php",
+  "sha256": "93f708f01c45937ac46482cc1ce55b4dd983cff13ab1ec58741be891b559a156",
+  "bytes": 3224,
+  "fetched": "2026-12-06"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Voltaire&language=en&limit=7&format=json": {
   "file": "7c5ea408677b856c68f3ed2c.php",
   "sha256": "a390e1888e24c55132cf62fe17d95fda3d9a11cf8afefc174b0e3742dd3fca59",
@@ -29811,6 +30045,12 @@
   "file": "9657fce39a59e392ae674bf2.php",
   "sha256": "e1155f0b3d39be7b1bd7ee27d9ac22d086c68b07954b348127dabb7d7ef98d89",
   "bytes": 2388,
+  "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Zora+Neale+Hurston&language=en&limit=7&format=json": {
+  "file": "9a80a871108aa7c1cd8809aa.php",
+  "sha256": "c45cd8ed409db92c4c526361fdfafd921556194ac3cad373894b5b564c71cc29",
+  "bytes": 3689,
   "fetched": "2026-12-06"
  }
 }

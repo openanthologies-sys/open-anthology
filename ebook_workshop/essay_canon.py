@@ -171,3 +171,219 @@ def is_woman(slug: str) -> bool:
 
 def load_locators(path: Path = CANON / "locators.toml") -> list[dict]:
     return tomllib.loads(path.read_text(encoding="utf-8")).get("work", [])
+
+
+# ---------------------------------------------------------------- signals: anthology contents pages
+
+# Public-domain essay anthologies on Project Gutenberg whose contents pages are indexed as a
+# "Writing" signal (plan §3.1, §3.2). Descriptions are the catalog titles.
+ANTHOLOGIES = {
+    "21962": "Harvard Classics Volume 28: Essays English and American",
+    "40196": "The Oxford Book of American Essays",
+    "32267": "A Century of English Essays",
+    "38280": "Modern Essays, ed. Morley",
+    "12025": "English Prose: A Series of Related Essays",
+}
+SIGNALS = CANON / "signals"
+_DITTO = re.compile(r'^[\s"“”″\']+$')
+
+
+def _contents(lines: list[str]) -> tuple[int, int]:
+    """(first, end) line numbers of the contents page: from the CONTENTS heading to the first run
+    of six consecutive prose lines (long, no page number)."""
+    start = next(i for i, l in enumerate(lines) if l.strip().rstrip(".") in ("CONTENTS", "Contents"))
+    run = 0
+    for i in range(start + 1, len(lines)):
+        s = lines[i].strip()
+        prose_line = len(s) > 50 and not re.search(r"\d+\s*$", s) and not s.isupper()
+        run = run + 1 if prose_line else 0
+        if run == 6:
+            return start, i - 5
+    return start, len(lines)
+
+
+def index_anthology(fetcher: Fetcher, num: str) -> list[dict]:
+    """The contents page of an anthology, one row per nonblank line; ditto marks are replaced by
+    the line they repeat."""
+    from .extract import pg_body
+    from .fetch import pg_text
+
+    url, text = pg_text(fetcher, num)
+    lines = pg_body(text)
+    a, b = _contents(lines)
+    rows, last = [], {}
+    for i in range(a + 1, b):
+        s = lines[i].rstrip()
+        if not s.strip():
+            continue
+        indent = len(s) - len(s.lstrip())
+        if _DITTO.match(s):
+            s = last.get(indent, s)
+        else:
+            last[indent] = s
+        rows.append({"anthology": f"pg{num}", "line": i, "text": re.sub(r"\s{2,}", "  ", s.strip())})
+    return rows
+
+
+def write_anthology_signals(fetcher: Fetcher) -> dict[str, int]:
+    out = {}
+    for num in ANTHOLOGIES:
+        rows = index_anthology(fetcher, num)
+        write_csv(SIGNALS / f"pg{num}-contents.csv", ["anthology", "line", "text"], rows)
+        out[num] = len(rows)
+    return out
+
+
+_STOP = {"of", "on", "the", "a", "an", "and", "in", "to", "its", "for", "i", "ii", "iii", "iv", "v",
+         "chapter", "book", "part", "essay", "letter"}
+
+
+def _key_words(title: str) -> list[str]:
+    from .canon import fold
+
+    return [w for w in re.findall(r"[a-z]+", fold(title)) if w not in _STOP and len(w) > 2]
+
+
+def anthology_hits(work: dict, title: str, surname: str) -> list[str]:
+    """Anthologies whose contents page lists this work: every key word of its title on one line,
+    and the author's surname on that line or within the next four."""
+    from .canon import fold
+
+    keys = _key_words(title)
+    sur = fold(surname)
+    hits = []
+    for num in ANTHOLOGIES:
+        path = SIGNALS / f"pg{num}-contents.csv"
+        if not keys or not path.exists():
+            continue
+        rows = read_csv(path)
+        for j, r in enumerate(rows):
+            t = fold(r["text"])
+            if all(re.search(rf"\b{k}\b", t) for k in keys) and any(sur in fold(x["text"]) for x in rows[j:j + 5]):
+                hits.append(f"pg{num}:{r['line']}")
+                break
+    return hits
+
+
+# ---------------------------------------------------------------- longlist and coverage
+
+LONGLIST = CANON / "longlist.csv"
+TARGETS = CANON / "coverage-targets.toml"
+SELECTION = CANON / "selection.csv"
+CHOICES = CANON / "choices.toml"
+MAX_WORDS = 20_000
+LONGLIST_HEADER = ["id", "status", "reason", "author", "strand", "themes", "form", "language", "region",
+                   "translated", "woman", "published", "period", "words", "level", "translator",
+                   "translation_published", "copy_text", "signals", "lead"]
+
+
+def period(year: int | None) -> str:
+    if year is None:
+        return ""
+    return "before 1600" if year < 1600 else "1600-1799" if year < 1800 else "1800-1899" if year < 1900 else "1900-1930"
+
+
+def longlist_rows(entries: list[dict], results: dict[str, dict], people: dict[str, dict]) -> list[dict]:
+    """One row per lead. A located entry's status comes from its dry run (results, by id)."""
+    names = {r["slug"]: r for r in read_csv(PEOPLE)}
+    rows = []
+    for e in entries:
+        row = {k: e.get(k, "") for k in ("id", "author", "strand", "form", "language", "region", "lead")}
+        row["themes"] = "; ".join(e.get("themes", []))
+        row["translated"] = "yes" if e.get("translator") else ""
+        row["woman"] = "yes" if set(people.get(e["author"], {}).get("gender", "").split(",")) & FEMALE else ""
+        if e.get("status"):
+            row.update(status=e["status"], reason=e.get("reason", ""))
+            rows.append(row)
+            continue
+        r = results.get(e["id"], {})
+        f = r.get("facts", {})
+        row.update(copy_text=locator_text(e["copy_text"]), words=r.get("words", ""), level=r.get("level", ""),
+                   published=f.get("published", ""), period=period(f.get("published")),
+                   translator=f.get("translator", ""), translation_published=f.get("translation_published", ""))
+        if "error" in r:
+            row.update(status="error", reason=r["error"])
+        elif r.get("problems"):
+            row.update(status="error", reason="; ".join(r["problems"]))
+        elif r.get("words", 0) > MAX_WORDS:
+            row.update(status="over-length", reason=f"{r['words']} words, over the {MAX_WORDS} cap (E8)")
+        else:
+            row.update(status="located", reason="")
+        title = r.get("heading") or e.get("title", "")
+        sig = (["se"] if locator_text(e["copy_text"]).startswith("se:") else [])
+        sur = names.get(e["author"], {}).get("name", e["author"]).split()[-1]
+        sig += anthology_hits(e, e.get("title") or title, sur)
+        row["signals"] = " ".join(sig)
+        rows.append(row)
+    return rows
+
+
+def locator_text(spec) -> str:
+    from .essay_import import locator_string
+
+    return locator_string(spec)
+
+
+def write_longlist(rows: list[dict]) -> None:
+    write_csv(LONGLIST, LONGLIST_HEADER, rows)
+
+
+def coverage(rows: list[dict]) -> list[tuple[str, int, int | None, int | None]]:
+    """(axis, count, floor, ceiling) for each target in coverage-targets.toml."""
+    t = tomllib.loads(TARGETS.read_text(encoding="utf-8"))
+    out = []
+    for name, spec in t["target"].items():
+        field_, value = spec["field"], spec.get("value", "yes")
+        if field_ == "themes":
+            n = sum(1 for r in rows if value in [x.strip() for x in r["themes"].split(";")])
+        elif field_ == "region":
+            n = sum(1 for r in rows if r["region"] not in spec["not_in"])
+        else:
+            n = sum(1 for r in rows if r[field_] == value)
+        out.append((name, n, spec.get("min"), spec.get("max")))
+    return out
+
+
+# ---------------------------------------------------------------- selection (EW6)
+
+MAX_PER_AUTHOR = 3   # E9
+MIN_AUTHORS = 70     # E9
+BOOK_WORDS = (450_000, 650_000)  # E8
+SIZE = 100
+
+
+def select(rows: list[dict]) -> tuple[list[dict], list[str]]:
+    """The hundred: every located work at level 1 or better, minus the drops in choices.toml (each
+    with a reason). Returns (selection rows, problems found by the checks)."""
+    choices = tomllib.loads(CHOICES.read_text(encoding="utf-8")) if CHOICES.exists() else {}
+    drops = {d["id"]: d["reason"] for d in choices.get("drop", [])}
+    pool = {r["id"]: r for r in rows if r["status"] == "located" and str(r["level"]) not in ("", "0")}
+    problems = [f"drop {i} is not a located work" for i in drops if i not in pool]
+    sel = [r for i, r in pool.items() if i not in drops]
+    problems += check_selection(sel)
+    return sel, problems
+
+
+def check_selection(sel: list[dict]) -> list[str]:
+    problems = []
+    if len(sel) != SIZE:
+        problems.append(f"{len(sel)} works, not {SIZE}")
+    per = {}
+    for r in sel:
+        per[r["author"]] = per.get(r["author"], 0) + 1
+    problems += [f"{a} has {n} works (cap {MAX_PER_AUTHOR})" for a, n in per.items() if n > MAX_PER_AUTHOR]
+    if len(per) < MIN_AUTHORS:
+        problems.append(f"{len(per)} authors (floor {MIN_AUTHORS})")
+    words = sum(int(r["words"]) for r in sel)
+    if not BOOK_WORDS[0] <= words <= BOOK_WORDS[1]:
+        problems.append(f"{words} words in all (target {BOOK_WORDS[0]}-{BOOK_WORDS[1]})")
+    for name, n, lo, hi in coverage(sel):
+        if lo is not None and n < lo:
+            problems.append(f"{name}: {n} (floor {lo})")
+        if hi is not None and n > hi:
+            problems.append(f"{name}: {n} (ceiling {hi})")
+    return problems
+
+
+def write_selection(sel: list[dict]) -> None:
+    write_csv(SELECTION, LONGLIST_HEADER, sorted(sel, key=lambda r: (int(r["published"]), r["id"])))

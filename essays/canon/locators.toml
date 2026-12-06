@@ -2068,3 +2068,443 @@ language = "en"
 region = "north america"
 copy_text = "se:anna-julia-cooper_a-voice-from-the-south#chapter-1-2"
 published = { year = 1892, source = "se:anna-julia-cooper_a-voice-from-the-south/text/colophon.xhtml", line = "A Voice from the South was published in 1892 by Anna Julia Cooper.", what = "Standard Ebooks colophon" }
+
+# ---------------------------------------------------------------- additions, last pass
+
+[[work]]
+id = "h-l-mencken/professor-veblen"
+lead = "plan §4: Mencken, one from Prejudices (#53538 and following)"
+author = "h-l-mencken"
+strand = "lineage"
+themes = ["art and writing", "economy and work"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Professor Veblen"
+copy_text = { source = "gutenberg:53538", start = "V. PROFESSOR VEBLEN", stop = "VI. THE NEW POETRY MOVEMENT" }
+published = { year = 1919, source = "gutenberg:53538", line = "Published September, 1919", what = "imprint of the copy-text edition (Prejudices: First Series)" }
+
+[[work]]
+id = "margaret-fuller/the-wrongs-of-american-women"
+lead = "plan §4: Margaret Fuller, a section of Woman in the Nineteenth Century (#8642)"
+author = "margaret-fuller"
+strand = "lineage"
+themes = ["justice and equality", "economy and work"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Wrongs of American Women. The Duty of American Women"
+copy_text = { source = "gutenberg:8642", start = "THE WRONGS OF AMERICAN WOMEN. THE DUTY OF AMERICAN WOMEN.", stop = "GEORGE SAND." }
+published = { year = 1850, basis = "author-death" }
+
+# ---------------------------------------------------------------- leads not located (status and reason)
+# A lead whose author already has three located works is "not-pursued": E9 caps an author at three,
+# so a fourth candidate could not be chosen. Leads checked and missing say what was searched.
+
+[[work]]
+id = "plato/republic-vii-the-cave"
+lead = "plan §4: Plato, the cave, Republic VII opening section, tr. Jowett"
+author = "plato"
+strand = "lineage"
+status = "not-standalone"
+reason = "the cave is the opening of a continuous dialogue book with no source division at its end; the Apology (a whole work) stands for Plato"
+
+[[work]]
+id = "gautama-buddha/the-fire-sermon"
+lead = "plan §4: The Buddha, the Fire Sermon, tr. Warren, Buddhism in Translations (1896)"
+author = "gautama-buddha"
+strand = "branch"
+status = "no-source"
+reason = "Buddhism in Translations is not in the PG catalog (searched 'buddhism', 'warren henry clarke') or SE"
+
+[[work]]
+id = "lucretius/de-rerum-natura"
+lead = "plan §4: Lucretius is verse: out"
+author = "lucretius"
+strand = "lineage"
+status = "not-prose"
+reason = "verse; excluded by the plan"
+
+[[work]]
+id = "kamo-no-chomei/hojoki"
+lead = "plan §4: Kamo no Chomei, Hojoki, tr. Dixon (1892) or Sadler (1928)"
+author = "kamo-no-chomei"
+strand = "branch"
+status = "no-source"
+reason = "neither translation is in the PG catalog (searched 'hojoki', 'chomei', 'dixon james') or SE"
+
+[[work]]
+id = "yoshida-kenko/essays-in-idleness"
+lead = "plan §4: Yoshida Kenko, Essays in Idleness, tr. Porter (1914) or Sansom (1911)"
+author = "yoshida-kenko"
+strand = "branch"
+status = "no-source"
+reason = "neither translation is in the PG catalog (searched 'kenko', 'yoshida', 'idleness', 'sansom') or SE"
+
+[[work]]
+id = "maimonides/guide-for-the-perplexed"
+lead = "plan §4: Maimonides, Guide for the Perplexed, a chapter, tr. Friedlander"
+author = "maimonides"
+strand = "branch"
+status = "not-pursued"
+reason = "PG #73584 has the Friedländer translation, but its chapters are short links in a continuous argument; not tried for a standalone unit once the floors were met"
+
+[[work]]
+id = "christine-de-pizan/any"
+lead = "plan §4: Christine de Pizan: no pre-1931 translation known; skip unless found"
+author = "christine-de-pizan"
+strand = "branch"
+status = "no-source"
+reason = "PG has only The Book of the Duke of True Lovers (#36737, verse romance) and the Epistle of Othea (#60567, Middle English); no prose essay in translation"
+
+[[work]]
+id = "erasmus/praise-of-folly-section"
+lead = "plan §4: Erasmus, a section of The Praise of Folly, tr. Wilson (#9371)"
+author = "erasmus"
+strand = "branch"
+status = "not-pursued"
+reason = "the plan's alternative, Dulce bellum inexpertis, is a whole work and was located instead"
+
+[[work]]
+id = "thomas-more/any"
+lead = "plan §4: Thomas More: fiction-adjacent; skip"
+author = "thomas-more"
+strand = "lineage"
+status = "not-pursued"
+reason = "skipped by the plan"
+
+[[work]]
+id = "francis-bacon/the-idols"
+lead = "plan §4: Bacon, the Idols, Novum Organum I aphorisms 38 to 68"
+author = "francis-bacon"
+strand = "lineage"
+status = "not-pursued"
+reason = "Bacon already has four located essays (E9 caps an author at three)"
+
+[[work]]
+id = "philip-sidney/defence-of-poesie"
+lead = "plan §4: Sidney, Defence of Poesie (#1962): over the length cap; skip or note"
+author = "philip-sidney"
+strand = "lineage"
+status = "over-length"
+reason = "the plan notes it is over the 20,000-word cap and has no internal division that stands alone"
+
+[[work]]
+id = "margaret-cavendish/any"
+lead = "plan §4: Margaret Cavendish: check sources"
+author = "margaret-cavendish"
+strand = "branch"
+status = "no-source"
+reason = "PG has Blazing World (#51783, fiction) and Philosophical Letters (#53679) but no standalone essay found; not in SE"
+
+[[work]]
+id = "david-hume/of-the-standard-of-taste"
+lead = "plan §4: Hume, \"Of the Standard of Taste\"; \"Of Suicide\" (#36120, #53791)"
+author = "david-hume"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"Of Miracles\" was located from SE; a second Hume was not needed for the floors"
+
+[[work]]
+id = "immanuel-kant/what-is-enlightenment"
+lead = "plan §4: Kant, \"What Is Enlightenment?\" (find a pre-1931 translation; Wikisource lead)"
+author = "immanuel-kant"
+strand = "lineage"
+status = "not-pursued"
+reason = "no pre-1931 translation found among the Kant titles in the PG catalog; Perpetual Peace (#50922) stands for Kant"
+
+[[work]]
+id = "thomas-jefferson/virginia-statute"
+lead = "plan §4: Jefferson, Virginia Statute for Religious Freedom"
+author = "thomas-jefferson"
+strand = "lineage"
+status = "not-pursued"
+reason = "not a separate PG title (searched 'jefferson thomas'); the Declaration (#1) stands for Jefferson"
+
+[[work]]
+id = "judith-sargent-murray/on-the-equality-of-the-sexes"
+lead = "plan §4: Judith Sargent Murray, \"On the Equality of the Sexes\" (1790)"
+author = "judith-sargent-murray"
+strand = "lineage"
+status = "no-source"
+reason = "not in the PG catalog (searched 'murray judith') or SE; Wikisource not tried"
+
+[[work]]
+id = "olympe-de-gouges/declaration-of-the-rights-of-woman"
+lead = "plan §4: Olympe de Gouges, Declaration of the Rights of Woman: translation lead"
+author = "olympe-de-gouges"
+strand = "lineage"
+status = "no-source"
+reason = "no pre-1931 English translation in PG (searched 'gouges') or SE"
+
+[[work]]
+id = "william-hazlitt/on-the-pleasure-of-hating"
+lead = "plan §4: Hazlitt, \"On the Pleasure of Hating\", \"On the Feeling of Immortality in Youth\""
+author = "william-hazlitt"
+strand = "lineage"
+status = "not-pursued"
+reason = "Hazlitt has three located essays from SE Table-Talk (E9 cap); these two are not in that edition"
+
+[[work]]
+id = "thomas-carlyle/signs-of-the-times"
+lead = "plan §4: Carlyle, \"Signs of the Times\""
+author = "thomas-carlyle"
+strand = "branch"
+status = "no-source"
+reason = "Critical and Miscellaneous Essays is not among the Carlyle titles in the PG catalog (searched 'carlyle'); not in SE"
+
+[[work]]
+id = "alexis-de-tocqueville/unlimited-power-of-the-majority"
+lead = "plan §4: Tocqueville, \"Unlimited Power of the Majority\" (vol. 1 ch. 15), tr. Reeve (#815)"
+author = "alexis-de-tocqueville"
+strand = "lineage"
+status = "not-pursued"
+reason = "the vol. 2 chapter was located; one Tocqueville is enough for the strand and themes"
+
+[[work]]
+id = "ralph-waldo-emerson/the-american-scholar"
+lead = "plan §4: Emerson, \"The American Scholar\" (#16643)"
+author = "ralph-waldo-emerson"
+strand = "lineage"
+status = "not-pursued"
+reason = "Emerson has three located essays (E9 cap)"
+
+[[work]]
+id = "william-apess/an-indians-looking-glass"
+lead = "plan §4: William Apess, \"An Indian's Looking-Glass for the White Man\" (1833)"
+author = "william-apess"
+strand = "branch"
+status = "no-source"
+reason = "PG #12486 does not contain the Looking-Glass; not in SE"
+
+[[work]]
+id = "frederick-douglass/what-to-the-slave-is-the-fourth-of-july"
+lead = "plan §4: Douglass, \"What to the Slave Is the Fourth of July?\" (1852); check #99 and Wikisource"
+author = "frederick-douglass"
+strand = "lineage"
+status = "no-source"
+reason = "PG #99 (Collected Articles) does not contain the speech; not in SE; Wikisource not tried (no fetch of a proofread revision made)"
+
+[[work]]
+id = "elizabeth-cady-stanton/the-solitude-of-self"
+lead = "plan §4: Declaration of Sentiments (1848); Stanton, \"The Solitude of Self\" (1892)"
+author = "elizabeth-cady-stanton"
+strand = "lineage"
+status = "no-source"
+reason = "\"The Solitude of Self\" is not in the PG Stanton titles (searched 'stanton elizabeth') or SE; the Declaration of Sentiments (in History of Woman Suffrage I, #28020) is a collective document with many signers, not pursued"
+
+[[work]]
+id = "sojourner-truth/1851-speech"
+lead = "plan §4: Sojourner Truth's 1851 speech: the Anti-Slavery Bugle report only, if a proofread source exists"
+author = "sojourner-truth"
+strand = "lineage"
+status = "no-source"
+reason = "PG #1674 (Narrative) prints the later rewriting, not the 1851 Bugle report; no proofread source for the Bugle text"
+
+[[work]]
+id = "abraham-lincoln/gettysburg-address"
+lead = "plan §4: Lincoln, Gettysburg Address (#2653 to #2659)"
+author = "abraham-lincoln"
+strand = "lineage"
+status = "not-pursued"
+reason = "under 300 words; the Lyceum Address and Second Inaugural were located"
+
+[[work]]
+id = "frederic-bastiat/that-which-is-seen"
+lead = "plan §4: Bastiat, \"That Which Is Seen, and That Which Is Not Seen\" (#15962)"
+author = "frederic-bastiat"
+strand = "lineage"
+status = "not-pursued"
+reason = "the Candlemakers' Petition (#44145) was located; one Bastiat is enough"
+
+[[work]]
+id = "arthur-schopenhauer/on-noise"
+lead = "plan §4: Schopenhauer, \"On Noise\", \"On Reading and Books\" (#10714)"
+author = "arthur-schopenhauer"
+strand = "branch"
+status = "not-pursued"
+reason = "two Schopenhauer essays were located; more would not add coverage"
+
+[[work]]
+id = "thomas-henry-huxley/evolution-and-ethics"
+lead = "plan §4: T. H. Huxley, \"Evolution and Ethics\" (#2940)"
+author = "thomas-henry-huxley"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"On a Piece of Chalk\" was located; one Huxley is enough"
+
+[[work]]
+id = "john-ruskin/traffic"
+lead = "plan §4: Ruskin, \"Traffic\" (#26716); \"The Nature of Gothic\" (over cap)"
+author = "john-ruskin"
+strand = "branch"
+status = "not-pursued"
+reason = "Unto This Last I (SE, level 1) stands for Ruskin; \"The Nature of Gothic\" is over the cap"
+
+[[work]]
+id = "charles-sanders-peirce/how-to-make-our-ideas-clear"
+lead = "plan §4: Peirce, \"How to Make Our Ideas Clear\" (#65274)"
+author = "charles-sanders-peirce"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"The Fixation of Belief\" was located; one Peirce is enough"
+
+[[work]]
+id = "william-james/the-moral-equivalent-of-war"
+lead = "plan §4: William James, \"What Makes a Life Significant\"; \"The Moral Equivalent of War\" (#20768)"
+author = "william-james"
+strand = "lineage"
+status = "not-pursued"
+reason = "James has three located works (E9 cap)"
+
+[[work]]
+id = "leo-tolstoy/a-confession"
+lead = "plan §4: Tolstoy, A Confession (over cap), \"Patriotism and Government\", tr. Maude"
+author = "leo-tolstoy"
+strand = "branch"
+status = "not-pursued"
+reason = "\"A Letter to a Hindu\" (#7176) was located; A Confession is over the cap"
+
+[[work]]
+id = "fyodor-dostoevsky/pushkin-speech"
+lead = "plan §4: Dostoevsky, Pushkin speech: translation lead"
+author = "fyodor-dostoevsky"
+strand = "branch"
+status = "no-source"
+reason = "no pre-1931 English translation of the speech in PG (searched 'pushkin', 'dostoyevsky') or SE"
+
+[[work]]
+id = "robert-louis-stevenson/aes-triplex"
+lead = "plan §4: Stevenson, \"Aes Triplex\" (#386)"
+author = "robert-louis-stevenson"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"An Apology for Idlers\" was located from the same book"
+
+[[work]]
+id = "peter-kropotkin/law-and-authority"
+lead = "plan §4: Kropotkin, \"Law and Authority\""
+author = "peter-kropotkin"
+strand = "branch"
+status = "not-pursued"
+reason = "the Mutual Aid conclusion (SE, level 1) stands for Kropotkin"
+
+[[work]]
+id = "louis-brandeis/the-right-to-privacy"
+lead = "plan §4: Warren and Brandeis, \"The Right to Privacy\" (1890)"
+author = "louis-brandeis"
+strand = "lineage"
+status = "not-pursued"
+reason = "PG #37368 has it, but it is jointly written by Warren and Brandeis; the book's data model names one author per work, and the floors were met without it"
+
+[[work]]
+id = "mark-twain/fenimore-coopers-literary-offenses"
+lead = "plan §4: Twain, \"Fenimore Cooper's Literary Offenses\""
+author = "mark-twain"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"Corn-pone Opinions\" was located; one Twain is enough"
+
+[[work]]
+id = "w-e-b-du-bois/criteria-of-negro-art"
+lead = "plan §4: Du Bois, \"Criteria of Negro Art\" (1926)"
+author = "w-e-b-du-bois"
+strand = "lineage"
+status = "no-source"
+reason = "a 1926 periodical piece not in PG or SE; two Du Bois chapters were located"
+
+[[work]]
+id = "g-k-chesterton/on-lying-in-bed"
+lead = "plan §4: Chesterton, \"On Lying in Bed\" (#8092)"
+author = "g-k-chesterton"
+strand = "branch"
+status = "fails-rights"
+reason = "same book as \"A Piece of Chalk\" (Tremendous Trifles, #8092): see that entry"
+
+[[work]]
+id = "sigmund-freud/the-disappointments-of-war"
+lead = "plan §4: Freud, a short paper in a pre-1931 translation"
+author = "sigmund-freud"
+strand = "lineage"
+status = "not-pursued"
+reason = "PG #35875 (Reflections on War and Death, 1918) is a joint translation by Brill and Kuttner; the book's data model names one translator per work, and the floors were met without it"
+
+[[work]]
+id = "randolph-bourne/the-state"
+lead = "plan §4: Bourne, \"The Handicapped\" (#67628); \"The State\" (#68626; over cap?)"
+author = "randolph-bourne"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"Trans-National America\" was located; one Bourne is enough"
+
+[[work]]
+id = "eugene-v-debs/statement-to-the-court"
+lead = "plan §4: Eugene Debs, Statement to the Court (1918)"
+author = "eugene-v-debs"
+strand = "branch"
+status = "no-source"
+reason = "the PG Debs collections (#34012; #59110, 1908) predate the 1918 statement or do not contain it (catalog searched 'debs'); not in SE"
+
+[[work]]
+id = "virginia-woolf/a-room-of-ones-own"
+lead = "plan §4: Woolf, \"Mr. Bennett and Mrs. Brown\" (1924); \"On Being Ill\" (1926); A Room of One's Own (1929)"
+author = "virginia-woolf"
+strand = "lineage"
+status = "not-pursued"
+reason = "Woolf has three located essays from The Common Reader (E9 cap)"
+
+[[work]]
+id = "j-b-s-haldane/on-being-the-right-size"
+lead = "plan §4: J. B. S. Haldane, \"On Being the Right Size\" (1926)"
+author = "j-b-s-haldane"
+strand = "lineage"
+status = "no-source"
+reason = "not in PG or SE; Daedalus (#70955) stands for Haldane"
+
+[[work]]
+id = "langston-hughes/the-negro-artist-and-the-racial-mountain"
+lead = "plan §4: Langston Hughes, \"The Negro Artist and the Racial Mountain\" (The Nation, 1926)"
+author = "langston-hughes"
+strand = "lineage"
+status = "no-source"
+reason = "a periodical printing not in PG or SE"
+
+[[work]]
+id = "zora-neale-hurston/how-it-feels-to-be-colored-me"
+lead = "plan §4: Zora Neale Hurston, \"How It Feels to Be Colored Me\" (1928)"
+author = "zora-neale-hurston"
+strand = "lineage"
+status = "no-source"
+reason = "a periodical printing not in PG or SE"
+
+[[work]]
+id = "alain-locke/the-new-negro"
+lead = "plan §4: Alain Locke, \"The New Negro\" (1925)"
+author = "alain-locke"
+strand = "lineage"
+status = "no-source"
+reason = "not in the PG catalog (searched 'new negro') or SE"
+
+[[work]]
+id = "john-maynard-keynes/economic-possibilities-for-our-grandchildren"
+lead = "plan §4: Keynes, \"Economic Possibilities for Our Grandchildren\" (1930 periodical printing)"
+author = "john-maynard-keynes"
+strand = "lineage"
+status = "no-source"
+reason = "the 1930 periodical printing is not in PG or SE; the 1931 book fails the gate"
+
+[[work]]
+id = "ortega-y-gasset/any"
+lead = "plan §4: Ortega y Gasset, Unamuno, Lu Xun, Benjamin, Weber, Simmel: English translations after 1930. Out"
+author = "ortega-y-gasset"
+strand = "branch"
+status = "fails-rights"
+reason = "English translations published after 1930 (the plan's note); not searched further"
+
+[[work]]
+id = "george-orwell/a-hanging"
+lead = "plan §4: Orwell, \"A Hanging\" (1931): eligible from 1 Jan 2027"
+author = "george-orwell"
+strand = "lineage"
+status = "fails-rights"
+reason = "first published 1931; in the US public domain from 1 January 2027, after this build"

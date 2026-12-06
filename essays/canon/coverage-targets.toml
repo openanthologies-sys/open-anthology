@@ -1,0 +1,98 @@
+# Coverage floors for the essays book (docs/essays-plan.md §3.3). They are floors: an unmet floor
+# is reported, not papered over. `ebook essays coverage` counts selection.csv against them.
+# field/value name a column of longlist.csv; a theme counts when it is one of the work's themes.
+
+[target.lineage]
+field = "strand"
+value = "lineage"
+min = 55
+max = 70
+
+[target.branch]
+field = "strand"
+value = "branch"
+min = 30
+max = 45
+
+[target.translated]
+field = "translated"
+min = 25
+
+[target.outside-europe-and-north-america]
+field = "region"
+not_in = ["europe", "north america"]
+min = 12
+
+[target.women]
+field = "woman"
+min = 15
+
+[target.before-1600]
+field = "period"
+value = "before 1600"
+min = 12
+
+[target.1600-1799]
+field = "period"
+value = "1600-1799"
+min = 15
+
+[target.1800-1899]
+field = "period"
+value = "1800-1899"
+min = 25
+
+[target.1900-1930]
+field = "period"
+value = "1900-1930"
+min = 15
+
+[target.theme-self-and-conduct]
+field = "themes"
+value = "self and conduct"
+min = 5
+
+[target.theme-knowledge-and-science]
+field = "themes"
+value = "knowledge and science"
+min = 5
+
+[target.theme-politics-and-liberty]
+field = "themes"
+value = "politics and liberty"
+min = 5
+
+[target.theme-justice-and-equality]
+field = "themes"
+value = "justice and equality"
+min = 5
+
+[target.theme-economy-and-work]
+field = "themes"
+value = "economy and work"
+min = 5
+
+[target.theme-religion-and-doubt]
+field = "themes"
+value = "religion and doubt"
+min = 5
+
+[target.theme-art-and-writing]
+field = "themes"
+value = "art and writing"
+min = 5
+
+[target.theme-nature-and-place]
+field = "themes"
+value = "nature and place"
+min = 5
+
+[target.theme-death-and-time]
+field = "themes"
+value = "death and time"
+min = 5
+
+[target.theme-technology-and-the-future]
+field = "themes"
+value = "technology and the future"
+min = 5

@@ -199,6 +199,34 @@ def cmd_essays(args: argparse.Namespace) -> int:
     if args.action == "people":
         essay_canon.sync_people(f)
         return 0
+    if args.action == "signals":
+        for num, n in essay_canon.write_anthology_signals(f).items():
+            print(f"pg{num}: {n} contents lines")
+        return 0
+    if args.action == "longlist":
+        entries = essay_canon.load_locators()
+        people = essay_import.people_index()
+        results = {e["id"]: essay_import.dry_run(e, f, people) for e in entries if e.get("copy_text")}
+        rows = essay_canon.longlist_rows(entries, results, people)
+        essay_canon.write_longlist(rows)
+        counts = {}
+        for r in rows:
+            counts[r["status"]] = counts.get(r["status"], 0) + 1
+        print(f"{len(rows)} leads: " + ", ".join(f"{n} {s}" for s, n in sorted(counts.items())))
+        for r in rows:
+            if r["status"] == "error":
+                print(f"  {r['id']}: {r['reason']}")
+        return 0
+    if args.action == "select":
+        sel, problems = essay_canon.select(essay_canon.read_csv(essay_canon.LONGLIST))
+        essay_canon.write_selection(sel)
+        print(f"{len(sel)} works, {len({r['author'] for r in sel})} authors, "
+              f"{sum(int(r['words']) for r in sel)} words")
+        for name, n, lo, hi in essay_canon.coverage(sel):
+            print(f"  {name}: {n}" + (f" (floor {lo})" if lo is not None else "") + (f" (ceiling {hi})" if hi is not None else ""))
+        for p in problems:
+            print("  PROBLEM " + p)
+        return 1 if problems else 0
     entries = [e for e in essay_canon.load_locators() if e.get("copy_text")]
     if args.ids:
         entries = [e for e in entries if e["id"] in args.ids or e["id"].split("/")[0] in args.ids]
@@ -312,8 +340,8 @@ def main(argv: list[str] | None = None) -> int:
     ps.add_argument("--write-files", action="store_true", help="also regenerate anthology/poets/*.md")
     ps.set_defaults(func=cmd_poets)
 
-    es = sub.add_parser("essays", help="essays book: people sync, check locators, import")
-    es.add_argument("action", choices=["people", "check", "import"])
+    es = sub.add_parser("essays", help="essays book: people sync, signals, check locators, longlist, select, import")
+    es.add_argument("action", choices=["people", "signals", "check", "longlist", "select", "import"])
     es.add_argument("ids", nargs="*", help="work ids or author slugs (default: all located)")
     es.add_argument("--offline", action="store_true")
     es.add_argument("-v", "--verbose", action="store_true")
