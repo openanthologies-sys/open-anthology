@@ -65,9 +65,9 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("-o", "--out", type=Path, default=Path("build"))
     b.add_argument(
         "--territory",
-        choices=["world", "us"],
-        default="world",
-        help="world = PD in the US and life+70; us = PD in the US only",
+        choices=["life70", "us", "world"],
+        default="life70",
+        help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70",
     )
     b.add_argument("--check", action="store_true", help="run checks after building")
     b.set_defaults(func=cmd_build)

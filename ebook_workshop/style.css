@@ -11,7 +11,7 @@ h1, h2, h3, h4 { font-weight: normal; page-break-after: avoid; }
 .titlepage { text-align: center; margin-top: 25%; }
 h1.book-title { font-size: 1.8em; margin: 0 0 0.5em; }
 p.book-subtitle { font-style: italic; margin: 0 0 2em; text-indent: 0; }
-p.book-editor, p.book-count { margin: 0.5em 0; text-indent: 0; }
+p.book-editor, p.book-count, p.book-edition { margin: 0.5em 0; text-indent: 0; }
 
 /* Parts (periods) */
 .part { text-align: center; margin-top: 30%; }

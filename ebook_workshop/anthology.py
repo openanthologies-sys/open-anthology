@@ -57,9 +57,13 @@ class Anthology:
         return [poem for poet in self.poets for poem in poet.poems]
 
 
-def load(root: Path, territory: str = "world") -> Anthology:
+def load(root: Path, territory: str = "life70") -> Anthology:
+    territory = rights.canonical_territory(territory)
     config = tomllib.loads((root / "book.toml").read_text(encoding="utf-8"))
     as_of = int(config.get("as_of", 2026))
+    traps = rights.load_traps(root / "rights_notes.toml")
+    edition_cfg = config.get("editions", {}).get(territory, {})
+    config = {**config, **edition_cfg, "territory": territory}
 
     poets: dict[str, Poet] = {}
     for f in sorted((root / "poets").glob("*.md")):
@@ -74,7 +78,17 @@ def load(root: Path, territory: str = "world") -> Anthology:
             raise SourceError(d, f"no matching poets/{d.name}.md")
         for f in sorted(d.glob("*.txt")):
             poem = load_poem(f, poet.slug)
-            ok, reason = rights.allowed(territory, poem.published, poet.died, as_of)
+            work = rights.Work(
+                published=poem.published,
+                died=poet.died,
+                anonymous=poet.anonymous,
+                edition=poem.edition,
+                edition_year=poem.edition_year,
+                basis_published=poem.basis_published,
+                basis_editor_died=poem.basis_editor_died,
+                poet=poet.slug,
+            )
+            ok, reason = rights.allowed(territory, poem.published, poet.died, as_of, work=work, traps=traps)
             if ok:
                 poet.poems.append(poem)
             else:
@@ -199,6 +213,7 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         f'<h1 class="book-title">{escape(title)}</h1>\n'
         + (f'<p class="book-subtitle">{escape(subtitle)}</p>\n' if subtitle else "")
         + (f'<p class="book-editor">Edited by {escape(editor)}</p>\n' if editor else "")
+        + (f'<p class="book-edition">{escape(cfg["label"])}</p>\n' if cfg.get("label") else "")
         + f'<p class="book-count">{len(poems)} poems by {len(anth.poets)} poets</p>\n'
         "</section>"
     )
@@ -290,4 +305,5 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         description=cfg.get("description", ""),
         subjects=list(cfg.get("subjects", [])),
     )
-    return write_epub(out_dir / f"{cfg.get('slug', 'anthology')}.epub", meta, items, toc, landmarks)
+    name = f"{cfg.get('slug', 'anthology')}-{cfg['territory']}.epub"
+    return write_epub(out_dir / name, meta, items, toc, landmarks)

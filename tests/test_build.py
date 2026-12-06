@@ -36,8 +36,8 @@ class BuildTests(unittest.TestCase):
         out = Path(tempfile.mkdtemp())
         return anth, anthology.build(anth, out)
 
-    def test_world_build_is_valid_and_excludes_frost(self):
-        anth, epub = self.build("world")
+    def test_life70_build_is_valid_and_excludes_frost(self):
+        anth, epub = self.build("life70")
         self.assertEqual(check.structural_check(epub), [])
         self.assertNotIn("robert-frost", [p.slug for p in anth.poets])
         self.assertIn("robert-frost", [e.poem.poet for e in anth.excluded])
@@ -48,12 +48,12 @@ class BuildTests(unittest.TestCase):
         self.assertIn("robert-frost", [p.slug for p in anth.poets])
 
     def test_chronological_order(self):
-        anth, _ = self.build("world")
+        anth, _ = self.build("life70")
         births = [p.born for p in anth.poets]
         self.assertEqual(births, sorted(births))
 
     def test_mimetype_first(self):
-        _, epub = self.build("world")
+        _, epub = self.build("life70")
         with zipfile.ZipFile(epub) as z:
             self.assertEqual(z.infolist()[0].filename, "mimetype")
 

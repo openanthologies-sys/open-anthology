@@ -2,18 +2,28 @@
 # (birth year, exclusive) is greater than their birth year.
 
 title = "An Open Anthology of Poetry in English"
-subtitle = "Sample Build"
-slug = "open-anthology-of-poetry"
+subtitle = ""
+slug = "open-anthology"
 editor = "The Editors"
 language = "en"
-identifier = "urn:uuid:5b0f6c2e-8f1a-4d3b-9c47-2e6a1d9f7b30"
 date = "2026"
-description = "Poems in English from the Middle Ages to early modernism, all in the public domain, with original headnotes and indexes."
+description = "Poems in English from the Middle Ages to early modernism, each imported from a named public-domain edition and checked against an independent transcription."
 subjects = ["Poetry", "Anthologies", "English poetry", "American poetry"]
-rights = "The poems in this collection are in the public domain in the United States. The selection, headnotes, and arrangement are the editors' own work."
 
 # Public-domain cutoffs are computed from this year (see ebook_workshop/rights.py).
 as_of = 2026
+
+# Each territory is a separate edition with its own identifier (see ebook_workshop/rights.py).
+# `world` is accepted on the command line as a deprecated alias for `life70`.
+[editions.life70]
+label = "Life+70 edition"
+identifier = "urn:uuid:c73eaecb-dca1-4d4d-96df-db2b3b6c76bd"
+rights = "The poems in this edition are believed to be in the public domain in the United States and in countries whose copyright term is the author's life plus 70 years. This is not legal advice. The project's own contribution (selection, arrangement, metadata) is dedicated to the public domain under CC0 1.0."
+
+[editions.us]
+label = "United States edition"
+identifier = "urn:uuid:acedd5ce-3716-476f-8e0a-8a7da8861700"
+rights = "The poems in this edition are believed to be in the public domain in the United States. Some are not in the public domain elsewhere; readers outside the United States should use the Life+70 edition. This is not legal advice. The project's own contribution (selection, arrangement, metadata) is dedicated to the public domain under CC0 1.0."
 
 [[periods]]
 title = "The Middle Ages"

@@ -1,0 +1,56 @@
+# Known rights traps: old poems that reach us through editions that are not public domain.
+# The build rejects any poem by `poet` whose `edition` citation contains one of
+# `reject_editions` (case-insensitive). Seeded from docs/expansion-research.md §2.
+#
+# `confirmed` says whether the facts in `reason` were checked against the `evidence` page on
+# the date given (by finding the edition name and year in its text). Unconfirmed entries are
+# still enforced, because enforcing a trap can only exclude a poem, never admit one.
+
+[[trap]]
+poet = "emily-dickinson"
+reject_editions = ["Johnson", "Franklin", "Bolts of Melody", "Unpublished Poems"]
+reason = "Thomas H. Johnson's edition (1955) and later texts are not public domain; use the 1890, 1891 and 1896 series."
+evidence = ["https://en.wikipedia.org/w/index.php?oldid=1388359139"]
+confirmed = "2026-12-06: Johnson 1955 and Franklin 1998 found in evidence; Bolts of Melody (1945) not found there, unconfirmed"
+
+[[trap]]
+poet = "gerard-manley-hopkins"
+reject_editions = ["Gardner", "third edition", "fourth edition"]
+reason = "W. H. Gardner's enlarged third edition (1948) adds poems and notes still in copyright; use Bridges (1918) or the second edition (1930)."
+evidence = ["https://en.wikipedia.org/w/index.php?oldid=1389791714"]
+confirmed = "2026-12-06: Bridges 1918, second edition 1930, Gardner 1948 found in evidence"
+
+[[trap]]
+poet = "wilfred-owen"
+reject_editions = ["Blunden"]
+reason = "Edmund Blunden's edition (1931) first printed some poems; use Sassoon's edition (1920)."
+evidence = ["https://en.wikipedia.org/w/index.php?oldid=1388572812"]
+confirmed = "2026-12-06: Sassoon 1920 and Blunden 1931 found in evidence"
+
+[[trap]]
+poet = "john-clare"
+reject_editions = ["Tibble"]
+reason = "J. and A. Tibble's edition (1935) and later editions first printed poems from manuscript; use texts printed in Clare's lifetime or Blunden and Porter (1920)."
+evidence = ["https://en.wikipedia.org/w/index.php?oldid=1389239449"]
+confirmed = "2026-12-06: Blunden 1920 and Tibble 1935 found in evidence"
+
+[[trap]]
+poet = "w-b-yeats"
+reject_editions = ["The Winding Stair", "Collected Poems (1933)", "New Poems", "Last Poems"]
+reason = "Collections from The Winding Stair (1933) onward are not US public domain in 2026."
+evidence = ["https://en.wikipedia.org/w/index.php?oldid=1385514719"]
+confirmed = "2026-12-06: The Winding Stair 1933 found in evidence"
+
+[[trap]]
+poet = "edward-taylor"
+reject_editions = ["Poetical Works", "Stanford"]
+reason = "Taylor's poems were first printed in 1939 (lead)."
+evidence = []
+confirmed = "no: the evidence page checked (en.wikipedia Edward Taylor, oldid 1386241698) does not give the year"
+
+[[trap]]
+poet = "emily-bronte"
+reject_editions = ["Hatfield"]
+reason = "Poems first printed in C. W. Hatfield's edition (1941) (lead); use the 1846 and 1850 printings."
+evidence = []
+confirmed = "no: the evidence page checked (en.wikipedia Emily Brontë, oldid 1387082876) does not mention Hatfield"
