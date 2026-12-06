@@ -30,6 +30,48 @@ source = "Project Gutenberg #58992, indexed by ebook_workshop.canon.index_unterm
 fetched = "2026-12-06"
 weight = 1.0
 
+[signal.pg44593-oxford-ballads]
+family = "historical"
+what = "In The Oxford Book of Ballads, ed. Quiller-Couch (1910)"
+source = "Project Gutenberg #44593 (catalog CSV), indexed by ebook_workshop.canon.index_oxford_ballads"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg65807-new-poetry]
+family = "historical"
+what = "In The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1917)"
+source = "Project Gutenberg #65807 (catalog CSV), indexed by ebook_workshop.canon.index_new_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.georgian-poetry]
+family = "historical"
+what = "In Georgian Poetry, ed. Edward Marsh, any of the five volumes (1912-1922)"
+source = "Project Gutenberg #9484, #9506, #9546, #9621, #9640 (catalog CSV), indexed by ebook_workshop.canon._georgian"
+indexes = ["pg9484-georgian-poetry-1911-12", "pg9506-georgian-poetry-1913-15", "pg9546-georgian-poetry-1916-17",
+           "pg9621-georgian-poetry-1918-19", "pg9640-georgian-poetry-1920-22"]
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg8820-war-poetry]
+family = "historical"
+what = "In A Treasury of War Poetry: British and American Poems of the World War 1914-1917, ed. G. H. Clarke (1917)"
+source = "Project Gutenberg #8820 (catalog CSV), indexed by ebook_workshop.canon.index_war_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.home-book-of-verse]
+family = "historical"
+what = "In The Home Book of Verse, ed. Burton E. Stevenson (1912), the four volumes on Project Gutenberg"
+source = "Project Gutenberg #2619-#2622 (catalog CSV), indexed by ebook_workshop.canon._home_book"
+indexes = ["pg2619-home-book-of-verse", "pg2620-home-book-of-verse", "pg2621-home-book-of-verse",
+           "pg2622-home-book-of-verse"]
+fetched = "2026-12-06"
+weight = 0.5   # an omnibus of some 3,000 poems: inclusion says less than in a short anthology
+
+# Not found in the Project Gutenberg catalog (2026-12-06): Stedman's An American Anthology
+# (1900). Searched by title and by editor.
+
 [signal.wikipedia-pageviews-2025]
 family = "present"
 what = "English Wikipedia user pageviews of the poem's own article, January-December 2025"
@@ -55,8 +97,10 @@ weight = 0.5
 log_scale = 0.30103   # membership: log10(1 + 1) scores 1
 
 [tiers]
-# Anthology coverage is uneven (the four indexed books overlap little), so membership in one
-# counts. Present-day attention decides "core".
+# Anthology coverage is uneven (the indexed books overlap little), so membership in one counts.
+# The historical score is the weighted count of books, divided by historical_saturation and
+# capped at 1: a poem in three books scores 1. Present-day attention decides "core".
+historical_saturation = 3.0
 core_historical = 0.25
 core_present = 0.45
 strong_total = 0.5

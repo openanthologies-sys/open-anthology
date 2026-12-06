@@ -3,17 +3,29 @@
 ``ebook canon choose`` writes ``canon/core-selection.csv``: one row per chosen work with the
 signals behind it (scores, pageviews, sitelinks, anthologies) and the reason it was chosen:
 
-- ``floor:<cell>``  picked to meet a coverage floor (voice, region, period), best score in that cell;
+- ``override``      the owner set ``override = include`` on the row;
+- ``floor:<cell>``  picked to meet a coverage floor (voice, region, period): the best-scoring
+                    work of the best-scoring poets in that cell;
 - ``score``         picked by combined score once the floors are met.
 
-At most ``per_poet`` works per poet keeps the selection broad. The owner overrides by setting
-``override`` to ``include`` or ``exclude`` on a row (or adding a row); overrides are kept when
-the file is regenerated. Works whose copy-text cannot reach level 2 are dropped at import, and
-the report says so.
+Rules (owner, 2026-12):
+
+- A work is selectable only with a sourced first-publication year (``first_published`` and
+  ``pub_evidence`` in works.csv), in the public domain in at least one territory, and not a
+  book (a collection or epic, ``book_kind``) unless an excerpt is named in ``excerpt``.
+- No floor pick without a present-day signal (pageviews, sitelinks, a teaching anthology) or an
+  owner ``include``. A floor that cannot be met that way is left unmet and reported.
+- At most ``per_poet`` works per poet, ranked within the poet by score; the cap never excludes
+  a work in the top half of the ranking (``Ode on a Grecian Urn``).
+- Forms are tagged only where checkable: an ode or elegy named in the title (14-line sonnets
+  are tagged at import, from the line count).
+
+Overrides (``include``/``exclude``) are kept when the file is regenerated.
 """
 
 from __future__ import annotations
 
+import re
 import tomllib
 from pathlib import Path
 
@@ -21,19 +33,15 @@ from .canon import CANON, coverage, period_of, read_csv, write_csv
 from .importer import ANTHOLOGY
 
 OUT = CANON / "core-selection.csv"
-HEADER = ["work_id", "title", "first_line", "poet_slug", "chosen_for", "rank", "total", "historical", "present", "pageviews",
-          "sitelinks", "anthologies", "period", "regions", "voices", "territory", "forms", "form_evidence", "override"]
+HEADER = ["work_id", "title", "first_line", "poet_slug", "chosen_for", "rank", "total", "historical", "present",
+          "pageviews", "sitelinks", "anthologies", "first_published", "pub_evidence", "period", "regions",
+          "region_evidence", "voices", "territory", "forms", "form_evidence", "wikidata", "enwiki", "override", "note"]
 
-# A form named in the work's title (the title as the index prints it). Evidence is recorded;
-# line counts (14 lines: sonnet) are added at import, and a person may correct any of it.
-TITLE_FORMS = [("sonnet", r"\bsonnets?\b"), ("ode", r"\bode\b"), ("elegy", r"\belegy\b|\belegiac\b"),
-               ("ballad", r"\bballad\b"), ("song", r"\bsong\b"), ("hymn", r"\bhymn\b"),
-               ("epigram", r"\bepigram\b|\bepitaph\b"), ("dirge", r"\bdirge\b")]
+# Forms checkable from the title alone. A sonnet needs its 14 lines counted (at import).
+TITLE_FORMS = [("ode", r"\bode\b"), ("elegy", r"\belegy\b")]
 
 
 def title_forms(title: str) -> list[str]:
-    import re
-
     return [f for f, rx in TITLE_FORMS if re.search(rx, title, re.I)]
 
 
@@ -49,6 +57,22 @@ def _voices(p: dict) -> list[str]:
     return v
 
 
+def _int(v: str) -> int | None:
+    v = (v or "").strip()
+    return int(v) if v.lstrip("-").isdigit() else None
+
+
+def territory(died: int | None, published: int | None, as_of: int, anonymous: bool = False) -> str:
+    """'both', 'life70-only', 'us-only' or '' (public domain nowhere, or not known).
+
+    life70: the author died more than 70 years before as_of (anonymous: the work is older than
+    that). US: published more than 95 years before as_of (in 2026, 1930 or earlier).
+    """
+    us = published is not None and published <= as_of - 96
+    life = (published is not None and published <= as_of - 71) if anonymous else (died is not None and died + 70 < as_of)
+    return {(True, True): "both", (True, False): "life70-only", (False, True): "us-only"}.get((life, us), "")
+
+
 def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     book = tomllib.loads((ANTHOLOGY / "book.toml").read_text(encoding="utf-8"))
     periods, as_of = book.get("periods", []), int(book["as_of"])
@@ -58,37 +82,49 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     scores = [s for s in read_csv(CANON / "scores.csv") if s["work_id"] in works]
     old = {r["work_id"]: r for r in read_csv(out)} if out.exists() else {}
     excluded = {w for w, r in old.items() if r.get("override") == "exclude"}
+    included = [w for w, r in old.items() if r.get("override") == "include" and w in works]
 
     def info(wid: str) -> dict:
         w = works[wid]
         slug = w["poet_slug"]
         p = poets.get(slug, {})
-        born = int(p["born"]) if p.get("born", "").lstrip("-").isdigit() else None
-        died = int(p["died"]) if p.get("died", "").lstrip("-").isdigit() else None
-        if slug == "anonymous":
-            territory = "both"
-        elif died is None:
-            territory = "unknown"
-        else:
-            territory = "both" if died + 70 < as_of else "us-only"
-        return {"slug": slug, "title": w["title"], "period": "anonymous" if slug == "anonymous" else period_of(born, periods),
-                "regions": ["anonymous and oral"] if slug == "anonymous" else [x for x in p.get("regions", "").split(";") if x],
-                "voices": _voices(p), "territory": territory}
+        anon = slug == "anonymous"
+        pub = _int(w.get("first_published", "")) if w.get("pub_evidence") else None
+        return {"slug": slug, "title": w["title"], "published": pub,
+                "period": "anonymous" if anon else period_of(_int(p.get("born", "")), periods),
+                "regions": ["anonymous and oral"] if anon else [x for x in p.get("regions", "").split(";") if x],
+                "region_evidence": p.get("region_evidence", ""), "voices": _voices(p),
+                "territory": territory(_int(p.get("died", "")), pub, as_of, anon)}
 
-    # ties (many works have no present-day signal) go to the poet indexed most often
-    appearances: dict[str, int] = {}
-    for w in works.values():
-        appearances[w["poet_slug"]] = appearances.get(w["poet_slug"], 0) + len(w.get("anthologies", "").split())
+    by_id = {s["work_id"]: s for s in scores}
+
+    def blocked(wid: str) -> str:
+        """Why a work cannot be selected ('' if it can)."""
+        w, i = works[wid], info(wid)
+        if i["published"] is None:
+            return "no sourced first-publication year"
+        if not i["territory"]:
+            return "not in the public domain in any territory"
+        if w.get("book_kind") and not w.get("excerpt"):
+            return f"a book ({w['book_kind']}); name an excerpt to make it a candidate"
+        return ""
+
+    # a work sharing its Wikipedia article with an earlier one is the same poem
     article: dict[str, str] = {}
     for w in works.values():
         if w.get("enwiki"):
             article.setdefault(w["enwiki"], w["work_id"])
     dupes = {w["work_id"] for w in works.values() if w.get("enwiki") and article[w["enwiki"]] != w["work_id"]}
+    # ties (many works have no present-day signal) go to the poet indexed most often
+    appearances: dict[str, int] = {}
+    for w in works.values():
+        appearances[w["poet_slug"]] = appearances.get(w["poet_slug"], 0) + len(w.get("anthologies", "").split())
     scores.sort(key=lambda s: (-float(s["total"]), -appearances.get(works[s["work_id"]]["poet_slug"], 0),
                                s["work_id"]))
-    ranked = [s for s in scores if s["work_id"] not in excluded | dupes
-              and info(s["work_id"])["territory"] != "unknown"]
-    rank_of = {s["work_id"]: i + 1 for i, s in enumerate(scores)}
+    ranked = [s for s in scores if s["work_id"] not in excluded | dupes and not blocked(s["work_id"])]
+    rank_of = {s["work_id"]: i + 1 for i, s in enumerate(ranked)}
+    exempt = {s["work_id"] for s in ranked[: n // 2]}  # the cap never cuts these
+    present = {s["work_id"] for s in ranked if float(s["present"]) > 0}
     chosen: dict[str, str] = {}
     per: dict[str, int] = {}
 
@@ -96,15 +132,16 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
         if wid in chosen:
             return False
         slug = works[wid]["poet_slug"]
-        if per.get(slug, 0) >= per_poet and why == "score":
+        if per.get(slug, 0) >= per_poet and wid not in exempt and why != "override" and slug != "anonymous":
             return False
         chosen[wid] = why
         per[slug] = per.get(slug, 0) + 1
         return True
 
-    for wid, r in old.items():
-        if r.get("override") == "include" and wid in works:
-            take(wid, "override")
+    for wid in included:
+        take(wid, "override")
+
+    unmet: list[str] = []
 
     def floor(cell: str, test, want_poets: int):
         """Best-scoring work of each of the best-scoring poets in the cell, until the floor is met."""
@@ -113,9 +150,11 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
             if len(have) >= want_poets:
                 return
             i = info(s["work_id"])
-            if test(i) and i["slug"] not in have:
-                take(s["work_id"], f"floor:{cell}")
-                have.add(i["slug"])
+            if s["work_id"] in present and test(i) and i["slug"] not in have:
+                if take(s["work_id"], f"floor:{cell}"):
+                    have.add(i["slug"])
+        if len(have) < want_poets:
+            unmet.append(f"{cell}: {len(have)} of {want_poets} poets")
 
     for v, want in targets["voice"].items():
         floor(f"voice={v}", lambda i, v=v: v in i["voices"], want)
@@ -127,28 +166,32 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
         for s in ranked:
             if have >= want:
                 break
-            if info(s["work_id"])["period"] == p and per.get(works[s["work_id"]]["poet_slug"], 0) < per_poet:
-                if take(s["work_id"], f"floor:period={p}"):
-                    have += 1
+            if s["work_id"] in present and info(s["work_id"])["period"] == p and take(s["work_id"], f"floor:period={p}"):
+                have += 1
+        if have < want:
+            unmet.append(f"period={p}: {have} of {want} works")
     for s in ranked:
         if len(chosen) >= n:
             break
         take(s["work_id"], "score")
 
-    by_id = {s["work_id"]: s for s in scores}
     rows = []
     for wid, why in chosen.items():
-        s, i = by_id.get(wid, {}), info(wid)
-        rows.append({"work_id": wid, "title": i["title"], "first_line": works[wid]["first_line"],
+        s, i, w = by_id.get(wid, {}), info(wid), works[wid]
+        forms = old.get(wid, {}).get("forms") or w.get("forms") or " ".join(title_forms(i["title"]))
+        rows.append({"work_id": wid, "title": i["title"], "first_line": w["first_line"],
                      "poet_slug": i["slug"], "chosen_for": why,
                      "rank": rank_of.get(wid, ""), "total": s.get("total", ""), "historical": s.get("historical", ""),
                      "present": s.get("present", ""), "pageviews": s.get("pageviews", ""),
                      "sitelinks": s.get("sitelinks", ""), "anthologies": s.get("anthologies", ""),
-                     "period": i["period"], "regions": ";".join(i["regions"]), "voices": " ".join(i["voices"]),
-                     "territory": i["territory"],
-                     "forms": old.get(wid, {}).get("forms") or works[wid].get("forms") or " ".join(title_forms(i["title"])),
+                     "first_published": w.get("first_published", ""), "pub_evidence": w.get("pub_evidence", ""),
+                     "period": i["period"], "regions": ";".join(i["regions"]),
+                     "region_evidence": i["region_evidence"], "voices": " ".join(i["voices"]),
+                     "territory": i["territory"], "forms": forms,
                      "form_evidence": old.get(wid, {}).get("form_evidence") or ("title" if title_forms(i["title"]) else ""),
-                     "override": old.get(wid, {}).get("override", "")})
+                     "wikidata": w.get("wikidata", ""), "enwiki": w.get("enwiki", ""),
+                     "override": old.get(wid, {}).get("override", ""),
+                     "note": blocked(wid) if why == "override" else ""})
     for wid in excluded:
         if wid in works and wid not in chosen:
             i = info(wid)
@@ -156,7 +199,15 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                          "override": "exclude"})
     rows.sort(key=lambda r: (r["chosen_for"] == "excluded", int(r["rank"] or 10**6)))
     write_csv(out, HEADER, rows)
+    write_unmet(unmet, out.with_name(out.stem + "-unmet.txt"))
     return rows
+
+
+def write_unmet(unmet: list[str], path: Path) -> None:
+    text = "Coverage floors left unmet by the last `ebook canon choose` (no qualifying work with a\n" \
+           "present-day signal, a sourced first-publication year and a public-domain territory).\n\n"
+    path.write_text(text + "".join(f"- {u}\n" for u in unmet) if unmet else text + "(none)\n", encoding="utf-8",
+                    newline="\n")
 
 
 def summary(path: Path = OUT) -> dict:

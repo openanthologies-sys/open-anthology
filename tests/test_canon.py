@@ -45,11 +45,70 @@ class IndexTests(unittest.TestCase):
     def test_obev_poems_run_past_page_break_blanks(self):
         self.assertTrue(self.rows("pg66619-obev")["121"]["last_line"].startswith("Then live with me"))
 
+    def test_obev_section_headings_are_not_authors(self):
+        obev = self.rows("pg66619-obev")
+        self.assertEqual(obev["550"]["author"], "SAMUEL TAYLOR COLERIDGE")  # Kubla Khan, after "PART VII"
+        self.assertEqual(obev["368"]["author"], "Anonymous")  # Sir Patrick Spens, "BY UNKNOWN AUTHORS"
+        self.assertEqual(obev["218"]["author"], "JOHN WEBSTER")  # dates "?-1630?"
+
+    def test_new_indexes(self):
+        ballads = self.rows("pg44593-oxford-ballads")
+        self.assertEqual(len(ballads), 176)
+        self.assertEqual({r["author"] for r in ballads.values()}, {"Anonymous"})
+        self.assertGreater(len(self.rows("pg65807-new-poetry")), 300)
+        war = [r for r in self.rows("pg8820-war-poetry").values() if r["title"] == "The Soldier"]
+        self.assertEqual(war[0]["author"], "RUPERT BROOKE")  # rank "LIEUTENANT" dropped
+        hbv = [r for r in self.rows("pg2619-home-book-of-verse").values() if r["title"] == "The Tiger"]
+        self.assertEqual((hbv[0]["author"], hbv[0]["author_dates"]), ("William Blake", "1757-1827"))
+        for name in canon.INDEXERS:
+            for r in self.rows(name).values():
+                with self.subTest(index=name, n=r["n"]):
+                    self.assertTrue(r["first_line"].strip())
+        for r in self.rows("pg8820-war-poetry").values():  # `_Alan Seeger_` under each poem is not verse
+            with self.subTest(n=r["n"]):
+                self.assertNotEqual(canon.fold(r["last_line"].strip("_")), canon.fold(r["author"]))
+
+    def test_pg_number(self):
+        self.assertEqual(canon.pg_number("pg9484-georgian-poetry-1911-12"), "9484")
+
     def test_first_lines_skip_subtitles_and_dates(self):
         for name in ("pg19221-golden-treasury", "pg11986-negro-poetry"):
             for r in self.rows(name).values():
                 with self.subTest(index=name, n=r["n"]):
                     self.assertNotRegex(r["first_line"], r"^_[^_]+_\.?$|^\(|^\d{4}\.?$")
+
+
+class ChooseTests(unittest.TestCase):
+    def test_territory(self):
+        from ebook_workshop.choose import territory
+
+        self.assertEqual(territory(1821, 1819, 2026), "both")          # Keats
+        self.assertEqual(territory(1936, 1910, 2026), "both")          # Kipling, If— (died 1936)
+        self.assertEqual(territory(1963, 1916, 2026), "us-only")       # Frost
+        self.assertEqual(territory(1950, 1935, 2026), "life70-only")
+        self.assertEqual(territory(1960, 1935, 2026), "")
+        self.assertEqual(territory(None, 1765, 2026, anonymous=True), "both")
+        self.assertEqual(territory(1821, None, 2026), "life70-only")   # no sourced year: not US
+
+    def test_forms_only_where_checkable(self):
+        from ebook_workshop.choose import title_forms
+
+        self.assertEqual(title_forms("Ode on a Grecian Urn"), ["ode"])
+        self.assertEqual(title_forms("Elegy Written in a Country Churchyard"), ["elegy"])
+        self.assertEqual(title_forms("Sonnet 18"), [])  # a sonnet is counted at import
+        self.assertEqual(title_forms("Song"), [])
+
+
+class NameTests(unittest.TestCase):
+    def test_variants(self):
+        self.assertIn("Walter de la Mare", canon._name_variants("WALTER DE LA MARE"))
+        self.assertEqual(canon._name_variants("SIR HENRY NEWBOLT"), ["Henry Newbolt"])
+
+    def test_mul_label(self):
+        from ebook_workshop import wikidata as W
+
+        self.assertEqual(W.label({"labels": {"mul": {"value": "Rudyard Kipling"}}}), "Rudyard Kipling")
+        self.assertEqual(W.label({"labels": {"en": {"value": "A"}, "mul": {"value": "B"}}}), "A")
 
 
 class CoverageTests(unittest.TestCase):

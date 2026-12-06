@@ -111,8 +111,11 @@ def _next_nonblank(L: list[str], i: int) -> int:
 _PREAMBLE = [
     re.compile(r"^_?\(.*\)_?\.?$"),                       # (_To My Mother_), _(In the Chapel)_
     re.compile(r"^_?(?:Part\s+)?[IVXLC]+\.?_?$"),         # I.   _Part I_
+    re.compile(r"^[IVXLC]+\.\s+_[^_]+_\.?$"),             # I. _The Sailing._
     re.compile(r"^[_A-Za-z.,\s\d]{0,30}\d{4}\.?$"),      # 1687.   _Sept._ 3, 1802.
     re.compile(r"^_[^_]+_\.?$"),                          # _Pindaric Ode._   _Bro. Simmons_
+    re.compile(r"^\[[^\]]*\]$"),                          # [A quay with vessels moored]
+    re.compile(r"^_?From [\"“_]"),                         # From "The Angel in the House"
 ]
 
 
@@ -161,8 +164,13 @@ def index_obev(fetcher: Fetcher) -> list[Entry]:
     start = next(i for i, l in enumerate(L) if l.startswith("_1._ "))
     for i in range(start, len(L)):
         line = L[i]
-        if re.match(r"^[A-ZÀ-ÞÆŒ][A-ZÀ-ÞÆŒ .’'\-,()&]{3,}$", line) and i + 2 < len(L) and re.search(r"\d{3,4}|b\.|d\.", L[i + 2]):
+        # an author heading has a dates line under it ("1628-1688", "b. 1844", "d. 1592");
+        # "PART VII" over "[Sidenote: … Wood.]" is a section of the poem before
+        if re.match(r"^[A-ZÀ-ÞÆŒ][A-ZÀ-ÞÆŒ .’'\-,()&]{3,}$", line) and i + 2 < len(L) \
+                and re.match(r"^\s*(?:b\.|d\.|c\.|fl\.|\?|\d{3,4})", L[i + 2]):
             author, dates = line.strip(), L[i + 2].strip()
+        if re.match(r"^[A-Z ]*(UNKNOWN AUTHORS|ANONYMOUS)[A-Z ]*$", line.strip()):
+            author, dates = "Anonymous", ""  # "BALLADS AND SONGS BY UNKNOWN AUTHORS"
         m = re.match(r"^_(\d+)\._(?:\s+_(.*)_)?\s*$", line)
         if not m:
             continue
@@ -277,12 +285,187 @@ def index_untermeyer(fetcher: Fetcher) -> list[Entry]:
     return out
 
 
+_CAPS = re.compile(r"^[^a-z]*[A-Z][^a-z]*$")
+_ATTRIB = re.compile(r"^_[^_]+_$|^\*|^\[\d+\]|^FOOTNOTES?:|\]$")
+
+
+def _toc_index(L: list[str], anth: str, toc: list[tuple[str, str, str]], start: int, heading=None) -> list[Entry]:
+    """Find a book's contents entries (author, dates, title) in its body, in order.
+
+    A body heading is a line after a blank line that `heading` accepts (default: no lower-case
+    letters) and whose text matches the next contents title (ratio >= 0.8, "from" and
+    "(from 'Book')" dropped). A poem runs to the line before the next heading of any kind; its
+    last line skips italic attributions, rules and footnotes.
+    """
+    heading = heading or (lambda line: bool(_CAPS.match(line.strip())))
+    heads = [i for i in range(start, len(L) - 1)
+             if L[i].strip() and not L[i - 1].strip() and heading(L[i]) and not re.fullmatch(r"[IVXLC]+\.?", L[i].strip())]
+
+    def key(t: str) -> str:
+        t = re.sub(r"\s*\(from .*\)$|\s+\"\s.*$|^(from|From|FROM) ", "", t.strip())
+        return fold(re.sub(r"[_\"“”‘’'.,!?:;—\-]", "", t))
+
+    names = {fold(a) for a, _, _ in toc}
+    out, ptr = [], 0
+    for author, dates, title in toc:
+        k = key(title)
+        for h in range(ptr, min(len(heads), ptr + (400 if not out else 40))):
+            if difflib.SequenceMatcher(None, k, key(L[heads[h]])).ratio() >= 0.8:
+                i = heads[h]
+                j = _skip_preamble(L, _next_nonblank(L, i + 1), italic_blocks=True)
+                nxt = heads[h + 1] if h + 1 < len(heads) else len(L)
+                last = ""
+                for m in range(nxt - 1, j - 1, -1):
+                    t = L[m].strip()
+                    if t and not _ATTRIB.match(t) and not re.fullmatch(r"[IVXLC]+\.?", t) and fold(t.strip("_ ")) not in names:
+                        last = t
+                        break
+                if j < nxt:
+                    out.append(Entry(anth, len(out) + 1, author, clean_title(title), L[j].strip(), j, last, dates))
+                ptr = h + 1
+                break
+    return out
+
+
+def index_oxford_ballads(fetcher: Fetcher) -> list[Entry]:
+    """PG #44593, The Oxford Book of Ballads, ed. Quiller-Couch (1910): `_N. Title_` headings, all anonymous."""
+    _, text = pg_text(fetcher, 44593)
+    L = pg_body(text)
+    out = []
+    heads = [(i, m) for i, l in enumerate(L) if (m := re.match(r"^_(\d+)\.\s+(.*?)_\s*$", l))]
+    for h, (i, m) in enumerate(heads):
+        j = _skip_preamble(L, _next_nonblank(L, i + 1))
+        nxt = heads[h + 1][0] if h + 1 < len(heads) else len(L)
+        # verse is indented; the poem ends at the first unindented line (FOOTNOTES:, BOOK II)
+        stop = next((k for k in range(j, nxt) if L[k].strip() and not L[k].startswith(" ")), nxt)
+        last = next((L[k].strip() for k in range(stop - 1, j - 1, -1)
+                     if L[k].strip() and not re.fullmatch(r"[IVXLC]+\.?", L[k].strip())), "")
+        out.append(Entry("pg44593-oxford-ballads", int(m.group(1)), "Anonymous", clean_title(m.group(2)),
+                         L[j].strip(), j, last))
+    return out
+
+
+def index_new_poetry(fetcher: Fetcher) -> list[Entry]:
+    """PG #65807, The New Poetry, ed. Monroe and Henderson (1917): contents `NAME:` then titles."""
+    _, text = pg_text(fetcher, 65807)
+    L = pg_body(text)
+    c0 = next(i for i, l in enumerate(L) if l.strip() == "TABLE OF CONTENTS")
+    toc, author, end = [], "", c0
+    for i in range(c0 + 1, len(L)):
+        line = L[i]
+        m = re.match(r"^ ([A-ZÀ-ÞŒ][^a-z]+?):\s*(PAGE)?\s*$", line)
+        if m:
+            author, end = m.group(1).strip(), i
+            continue
+        m = re.match(r"^ {5,}(\S.*?)\s{2,}\d+\s*$", line)
+        if m and author:
+            toc.append((author, "", m.group(1)))
+            end = i
+        elif line.strip() and not line.startswith(" "):  # unindented text: the contents are over
+            break
+    return _toc_index(L, "pg65807-new-poetry", toc, end + 1)
+
+
+def _georgian(fetcher: Fetcher, n: int, vol: str) -> list[Entry]:
+    _, text = pg_text(fetcher, n)
+    L = pg_body(text)
+    c0 = next(i for i, l in enumerate(L) if l.strip() == "CONTENTS")
+    toc, author, end = [], "", c0
+    for i in range(c0 + 1, len(L)):
+        line = L[i]
+        if line.strip() == "BIBLIOGRAPHY" or line.strip().startswith("*"):
+            end = i
+            break
+        if re.match(r"^[A-Z][A-Z .'’\-]+$", line):
+            author = line.strip()
+        elif line.strip() and author:
+            title = re.split(r"\s{2,}", line.strip())[0]
+            toc.append((author, "", title))
+    return _toc_index(L, f"pg{n}-georgian-poetry-{vol}", toc, end + 1)
+
+
+def index_georgian_1(fetcher):  return _georgian(fetcher, 9484, "1911-12")  # noqa: E704
+def index_georgian_2(fetcher):  return _georgian(fetcher, 9506, "1913-15")  # noqa: E704
+def index_georgian_3(fetcher):  return _georgian(fetcher, 9546, "1916-17")  # noqa: E704
+def index_georgian_4(fetcher):  return _georgian(fetcher, 9621, "1918-19")  # noqa: E704
+def index_georgian_5(fetcher):  return _georgian(fetcher, 9640, "1920-22")  # noqa: E704
+
+
+_RANK = re.compile(r"^(?:(?:LIEUTENANT-COLONEL|LIEUTENANT|CAPTAIN|SERGEANT|PRIVATE|MAJOR|CORPORAL|"
+                   r"SECOND LIEUTENANT|COLONEL|GENERAL)\s+)+")
+
+
+def index_war_poetry(fetcher: Fetcher) -> list[Entry]:
+    """PG #8820, A Treasury of War Poetry, ed. G. H. Clarke (1917): contents `AUTHOR:  Title`."""
+    _, text = pg_text(fetcher, 8820)
+    L = pg_body(text)
+    c0 = next(i for i, l in enumerate(L) if l.strip() == "CONTENTS")
+    toc, author = [], ""
+    end = next(i for i in range(c0, len(L)) if L[i].strip() == "INDEXES")
+    for line in L[c0 + 1: end]:
+        m = re.match(r"^([A-ZÀ-ÞŒ][A-ZÀ-ÞŒ .'’\-]+):\s+(\S.*)$", line)
+        if m:
+            author = _RANK.sub("", m.group(1).strip())
+            toc.append((author, "", m.group(2).strip()))
+        elif re.match(r"^ {4}\S", line) and author:
+            toc.append((author, "", line.strip()))
+    return _toc_index(L, "pg8820-war-poetry", toc, end + 1)
+
+
+def _home_book(fetcher: Fetcher, n: int) -> list[Entry]:
+    """The Home Book of Verse, ed. B. E. Stevenson (1912), PG #2619-2622: a CAPS title after
+    blank lines, the verse, then `Author [dates]` (or `Unknown`) after the poem."""
+    _, text = pg_text(fetcher, n)
+    L = pg_body(text)
+    out, head = [], None
+    attrib = re.compile(r"^([A-Z][^\[\]]{1,70}?)\s+\[([\d?c. \-]*)\]?\s*$|^(Unknown|Anonymous)\s*$")
+    for i, line in enumerate(L):
+        s_ = line.strip()
+        if s_ and _CAPS.match(s_) and i > 1 and not L[i - 1].strip() and not L[i - 2].strip() \
+                and not re.fullmatch(r"[IVXLC]+\.?", s_):
+            head = i
+            continue
+        m = attrib.match(line)
+        if m and head is not None and not L[i - 1].strip():
+            j = _skip_preamble(L, _next_nonblank(L, head + 1), italic_blocks=True)
+            last = next((L[k].strip() for k in range(i - 1, j - 1, -1) if L[k].strip()), "")
+            if j < i:
+                author = m.group(1) or m.group(3)
+                out.append(Entry(f"pg{n}-home-book-of-verse", len(out) + 1, author.strip(), clean_title(L[head].strip()),
+                                 L[j].strip(), j, last, m.group(2) or ""))
+            head = None
+    return out
+
+
+def index_home_book_1(fetcher):  return _home_book(fetcher, 2619)  # noqa: E704
+def index_home_book_2(fetcher):  return _home_book(fetcher, 2620)  # noqa: E704
+def index_home_book_3(fetcher):  return _home_book(fetcher, 2621)  # noqa: E704
+def index_home_book_4(fetcher):  return _home_book(fetcher, 2622)  # noqa: E704
+
+
 INDEXERS = {
     "pg66619-obev": index_obev,
     "pg19221-golden-treasury": index_golden_treasury,
     "pg11986-negro-poetry": index_negro_poetry,
     "pg58992-untermeyer": index_untermeyer,
+    "pg44593-oxford-ballads": index_oxford_ballads,
+    "pg65807-new-poetry": index_new_poetry,
+    "pg9484-georgian-poetry-1911-12": index_georgian_1,
+    "pg9506-georgian-poetry-1913-15": index_georgian_2,
+    "pg9546-georgian-poetry-1916-17": index_georgian_3,
+    "pg9621-georgian-poetry-1918-19": index_georgian_4,
+    "pg9640-georgian-poetry-1920-22": index_georgian_5,
+    "pg8820-war-poetry": index_war_poetry,
+    "pg2619-home-book-of-verse": index_home_book_1,
+    "pg2620-home-book-of-verse": index_home_book_2,
+    "pg2621-home-book-of-verse": index_home_book_3,
+    "pg2622-home-book-of-verse": index_home_book_4,
 }
+
+
+def pg_number(index_name: str) -> str:
+    """'pg9484-georgian-poetry-1911-12' -> '9484'."""
+    return re.match(r"^pg(\d+)-", index_name).group(1)
 
 
 def run_indexers(fetcher: Fetcher, names: list[str] | None = None) -> dict[str, int]:
@@ -298,8 +481,8 @@ def run_indexers(fetcher: Fetcher, names: list[str] | None = None) -> dict[str, 
 
 # ---------------------------------------------------------------- poets
 
-POETS_HEADER = ["poet_slug", "name", "sort_name", "wikidata", "born", "died", "gender", "regions", "tags",
-                "match", "index_names", "anthologies"]
+POETS_HEADER = ["poet_slug", "name", "sort_name", "wikidata", "born", "died", "gender", "regions",
+                "region_evidence", "tags", "match", "index_names", "anthologies"]
 ANON = re.compile(r"^(anon|anonymous|unknown|traditional|old ballad|the epitaph)\b", re.I)
 
 
@@ -320,7 +503,11 @@ def _years(dates: str) -> tuple[int | None, int | None]:
 # The latest birth year a poet in each anthology can have (the book's year less 15). Used to
 # reject a same-name match from the wrong century. Palgrave (1861) printed no living poets.
 LATEST_BORN = {"pg19221-golden-treasury": 1846, "pg66619-obev": 1885, "pg11986-negro-poetry": 1907,
-               "pg58992-untermeyer": 1906}
+               "pg58992-untermeyer": 1906, "pg65807-new-poetry": 1902, "pg8820-war-poetry": 1902,
+               "pg9484-georgian-poetry-1911-12": 1897, "pg9506-georgian-poetry-1913-15": 1900,
+               "pg9546-georgian-poetry-1916-17": 1902, "pg9621-georgian-poetry-1918-19": 1904,
+               "pg9640-georgian-poetry-1920-22": 1907, "pg2619-home-book-of-verse": 1897,
+               "pg2620-home-book-of-verse": 1897, "pg2621-home-book-of-verse": 1897, "pg2622-home-book-of-verse": 1897}
 
 
 def author_keys() -> dict[str, str]:
@@ -385,6 +572,80 @@ def _titlecase_name(n: str) -> str:
     return " ".join(w if re.match(r"^[A-Z]\.$", w) else w.capitalize() for w in n.split())
 
 
+# Indexes searched name by name (four books, ~370 poets). Poets found only in the later, larger
+# indexes are matched by exact label or alias in one SPARQL query per batch (resolve_by_label):
+# the Wikidata API answers about five requests a minute here, too slow for 1,000 more names.
+SEARCHED_INDEXES = {"pg66619-obev", "pg19221-golden-treasury", "pg11986-negro-poetry", "pg58992-untermeyer"}
+PARTICLES = {"de", "la", "van", "von", "der", "of", "the", "du", "le", "da", "di"}
+WRITER_OCCUPATIONS = "wd:Q49757 wd:Q36180 wd:Q482980 wd:Q4853732 wd:Q6625963 wd:Q214917 wd:Q1930187 wd:Q333634 wd:Q15949613 wd:Q18844224 wd:Q250867 wd:Q1234713"
+
+
+def _name_variants(name: str) -> list[str]:
+    """'WALTER DE LA MARE' -> ['Walter de la Mare', 'Walter De La Mare']; titles and ranks dropped."""
+    name = re.sub(r"(?i)^(sir|lord|lady|dame|mrs\.?|mr\.?|rev\.?|dr\.?)\s+", "", name.strip())
+    name = re.sub(r"\s*\(.*?\)", "", name).strip()
+    words = name.split()
+    if not words:
+        return []
+    cap = lambda w: "-".join(x[:1].upper() + x[1:].lower() for x in w.split("-")) if w.isupper() or w.islower() else w  # noqa: E731
+    plain = " ".join(cap(w) for w in words)
+    part = " ".join(w.lower() if i and w.lower() in PARTICLES else cap(w) for i, w in enumerate(words))
+    return sorted({plain, part})
+
+
+def resolve_by_label(fetcher: Fetcher, todo: dict[str, dict]) -> dict[str, tuple[str, str]]:
+    """Group key -> (QID, match) by exact English or multilingual label or alias.
+
+    Accepted when, after dropping people born too late for the group's books, one person is
+    left whose dates agree with the index's (within 3 years), or, with no index dates, one
+    person left who is recorded as a writer or poet.
+    """
+    import urllib.parse
+
+    names: dict[str, set[str]] = {}
+    for key, g in todo.items():
+        full = max(g["names"], key=lambda n: (len(n.replace(".", "")), n))
+        for v in _name_variants(full):
+            names.setdefault(v, set()).add(key)
+    found: dict[str, dict[str, dict]] = {}
+    vs = sorted(names)
+    for i in range(0, len(vs), 40):  # a longer GET is refused (HTTP 431)
+        values = " ".join(f'"{v}"@{lang}' for v in vs[i: i + 40] if '"' not in v for lang in ("en", "mul"))
+        query = ("SELECT ?name ?p ?born ?died ?occ WHERE { VALUES ?name { " + values + " } "
+                 "?p rdfs:label|skos:altLabel ?name . ?p wdt:P31 wd:Q5 . OPTIONAL { ?p wdt:P569 ?born } "
+                 "OPTIONAL { ?p wdt:P570 ?died } OPTIONAL { ?p wdt:P106 ?occ . VALUES ?occ { " + WRITER_OCCUPATIONS + " } } }")
+        url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query, "format": "json"})
+        for b in fetcher.get_json(url)["results"]["bindings"]:
+            q = b["p"]["value"].rsplit("/", 1)[1]
+            for key in names.get(b["name"]["value"], ()):
+                c = found.setdefault(key, {}).setdefault(q, {"born": set(), "died": set(), "writer": False})
+                for k in ("born", "died"):
+                    y = _xsd_year(b.get(k, {}).get("value", ""))
+                    if y:
+                        c[k].add(int(y))
+                c["writer"] = c["writer"] or "occ" in b
+    out = {}
+    for key, cands in found.items():
+        g = todo[key]
+        pairs = {_years(d) for d in g["dates"]} - {(None, None)}
+        latest = min((LATEST_BORN.get(a, 9999) for a in g["anthologies"]), default=9999)
+        ok = {q: c for q, c in cands.items() if not c["born"] or min(c["born"]) <= latest}
+        if pairs:
+            def agrees(c, born, died):
+                hits = [(born, c["born"]), (died, c["died"])]
+                if any(x and ys and min(abs(x - y) for y in ys) > 3 for x, ys in hits):
+                    return False
+                return any(x and ys for x, ys in hits)
+            ok = {q: c for q, c in ok.items() if any(agrees(c, b, d) for b, d in pairs)}
+            match = "label+dates"
+        else:
+            ok = {q: c for q, c in ok.items() if c["writer"]}
+            match = "label+writer"
+        if len(ok) == 1:
+            out[key] = (next(iter(ok)), match)
+    return out
+
+
 def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> list[dict]:
     """Match each poet group to a Wikidata item: search by name, require a human, check years."""
     from . import wikidata as W
@@ -392,17 +653,22 @@ def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> 
     existing = existing or {}
     out = []
     groups = poet_groups()
+    by_label = resolve_by_label(fetcher, {k: g for k, g in groups.items() if not g["anthologies"] & SEARCHED_INDEXES})
     for key in sorted(groups):
         g = groups[key]
         full = max(g["names"], key=lambda n: (len(n.replace(".", "")), n))
         name = _titlecase_name(full)
-        born = died = None
-        for d in sorted(g["dates"]):
-            b, dd = _years(d)
-            born, died = born or b, died or dd
+        # the index dates disagree now and then (the Home Book of Verse prints Wordsworth
+        # "1700-1850"): each recorded pair is tried and the best match kept
+        pairs = sorted({_years(d) for d in g["dates"]}, key=str) or [(None, None)]
         prev = existing.get(key)
         if prev and prev.get("match", "").startswith("manual"):
             out.append(prev)
+            continue
+        if not g["anthologies"] & SEARCHED_INDEXES:
+            qid, match = by_label.get(key, ("", ""))
+            out.append({"key": key, "name": name, "wikidata": qid, "match": match,
+                        "index_names": "; ".join(sorted(g["names"])), "anthologies": " ".join(sorted(g["anthologies"]))})
             continue
         qid, match = "", ""
         try:
@@ -410,13 +676,13 @@ def resolve_poets(fetcher: Fetcher, existing: dict[str, dict] | None = None) -> 
         except Exception:
             hits = []
         ids = [h["id"] for h in hits]
-        best = _best_match(W, fetcher, ids, name, born, died, g)
+        best = max((m for b, d in pairs if (m := _best_match(W, fetcher, ids, name, b, d, g))), default=None)
         if best is None:  # the plain search lists other people first: ask for poets by name
             try:
                 ids = W.search_people(fetcher, re.sub(r"(?i)\b(sir|lord|lady)\b\.?", "", name).strip())
             except Exception:
                 ids = []
-            best = _best_match(W, fetcher, ids, name, born, died, g)
+            best = max((m for b, d in pairs if (m := _best_match(W, fetcher, ids, name, b, d, g))), default=None)
         if best:
             qid = best[1]
             match = "name+dates" if best[0] >= 5 else "name+description"
@@ -467,8 +733,52 @@ REGION_OF_COUNTRY = {
     "Q26": "Ireland", "Q31747": "Ireland", "Q30": "United States", "Q16": "Canada", "Q1033": "Canada",
     "Q408": "Australia and New Zealand", "Q664": "Australia and New Zealand", "Q668": "South Asia",
     "Q129286": "South Asia", "Q766": "Caribbean", "Q244": "Caribbean", "Q258": "Africa", "Q117": "Africa",
-    "Q1028": "Africa", "Q1033": "Canada",
+    "Q1028": "Africa", "Q1033": "Africa", "Q258": "Africa", "Q754": "Caribbean",
+    "Q843": "South Asia", "Q902": "South Asia", "Q854": "South Asia",
 }
+# Constituent countries, looked for first along the birthplace's P131 chain.
+CONSTITUENT = {"Q21": "England", "Q22": "Scotland", "Q25": "Wales", "Q26": "Ireland"}
+
+
+def birth_regions(fetcher: Fetcher, qids: list[str]) -> dict[str, tuple[list[str], str]]:
+    """Poet QID -> (regions, evidence) from place of birth (P19): the constituent country on the
+    place's P131 chain if any, else the place's country (P17). One cached SPARQL query per 200.
+
+    Evidence names the IDs used, e.g. "P19 Q84; P131* Q21".
+    """
+    import urllib.parse
+
+    out: dict[str, tuple[list[str], str]] = {}
+    qids = sorted(set(q for q in qids if q), key=lambda q: int(q[1:]))
+    for i in range(0, len(qids), 200):
+        values = " ".join(f"wd:{q}" for q in qids[i: i + 200])
+        query = ("SELECT ?poet ?pob ?part ?country WHERE { VALUES ?poet { " + values + " } ?poet wdt:P19 ?pob . "
+                 "OPTIONAL { ?pob wdt:P131* ?part . VALUES ?part { wd:Q21 wd:Q22 wd:Q25 wd:Q26 } } "
+                 "OPTIONAL { ?pob wdt:P17 ?country } }")
+        url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query, "format": "json"})
+        found: dict[str, dict[str, dict[str, set]]] = {}  # poet -> place -> part/country
+        for b in fetcher.get_json(url)["results"]["bindings"]:
+            q = lambda k: b[k]["value"].rsplit("/", 1)[1] if k in b else ""  # noqa: E731
+            f = found.setdefault(q("poet"), {}).setdefault(q("pob"), {"part": set(), "country": set()})
+            for k in ("part", "country"):
+                if q(k):
+                    f[k].add(q(k))
+        for poet, places in found.items():
+            per = {}
+            for pob, f in sorted(places.items()):
+                if f["part"]:
+                    per[pob] = (tuple(sorted({CONSTITUENT[x] for x in f["part"]})),
+                                f"P19 {pob}; P131* " + " ".join(sorted(f["part"])))
+                else:
+                    per[pob] = (tuple(sorted({REGION_OF_COUNTRY[c] for c in f["country"] if c in REGION_OF_COUNTRY})),
+                                f"P19 {pob}; P17 " + " ".join(sorted(f["country"])))
+            regs = {r for r, _ in per.values()}
+            evidence = " | ".join(ev for _, ev in per.values())
+            if len(regs) == 1:  # one place, or several (a town and its district) in one region
+                out[poet] = (list(next(iter(regs))), evidence)
+            else:  # places of birth in different regions: leave it for a person
+                out[poet] = ([], evidence + "; conflicting")
+    return out
 FEMALE = "Q6581072"
 AFRICAN_AMERICAN = "Q49085"
 
@@ -487,10 +797,46 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
         for k in (r.get("key") or full_key(r["name"])).split():
             old[k] = r
     resolved = resolve_poets(fetcher, old)
-    for r in extra or []:
-        if r["key"] not in {x["key"] for x in resolved}:
-            resolved.append(r)
+    have = {r["wikidata"] for r in resolved if r["wikidata"]}
+    unmatched = {r["key"]: r for r in resolved if not r["wikidata"] and not r.get("match", "").startswith("manual")}
+    groups = poet_groups()
+    keys = author_keys()
+    index_titles: dict[str, set[str]] = {}
+    for row in _index_rows():
+        k = keys.get(row["author"].strip().rstrip("."))
+        if k and row["title"]:
+            index_titles.setdefault(k, set()).add(_title_key(row["title"]))
+    wd_titles: dict[str, set[str]] = {}
+    wdp = SIGNALS / "wikidata-poems.csv"
+    for row in read_csv(wdp) if wdp.exists() else []:
+        wd_titles.setdefault(row["author"], set()).update(
+            _title_key(t) for t in (row["label"], row["title"], row["enwiki"]) if t)
+    for r in (extra or []) + [a for a in wikidata_poem_authors() if a["wikidata"] not in COLLECTORS]:
+        if r["key"] in {x["key"] for x in resolved} or r["wikidata"] in have:
+            continue
+        # an index poet the name search missed: same full name, and either no index date against
+        # it or a poem of the same title in both (index dates for early poets are often guesses:
+        # OBEV prints Henry Carey "1693?-1743")
+        same = unmatched.get(full_key(clean_name(r["name"])))
+        if same:
+            pairs = {_years(ds) for ds in groups.get(same["key"], {}).get("dates", ())} or {(None, None)}
+            def near(x, y, tol):
+                return not x or not y or abs(x - int(y)) <= tol
+            # same name and a poem-writing author: one date within 3 years, neither off by more than 10
+            dates_ok = any((near(b, r.get("born"), 10) and near(d, r.get("died"), 10))
+                           and ((b and r.get("born") and near(b, r["born"], 3)) or (d and r.get("died") and near(d, r["died"], 3))
+                                or not (b or d))
+                           for b, d in pairs)
+            shared = index_titles.get(same["key"], set()) & wd_titles.get(r["wikidata"], set())
+            if dates_ok or shared:
+                same["wikidata"] = r["wikidata"]
+                same["match"] = "name+wikidata-poem-author" + ("" if dates_ok else "+title")
+                have.add(r["wikidata"])
+                continue
+        resolved.append(r)
+        have.add(r["wikidata"])
     ents = W.entities(fetcher, [r["wikidata"] for r in resolved if r["wikidata"]])
+    births = birth_regions(fetcher, [r["wikidata"] for r in resolved if r["wikidata"]])
     countries: dict[str, dict] = {}
     rows = []
     for r in resolved:
@@ -498,7 +844,8 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
         name = clean_name(W.label(e) or r["name"])
         born, died = W.year(e, "P569"), W.year(e, "P570")
         prev = old.get(r["key"], {})
-        regions = sorted({REGION_OF_COUNTRY[c] for c in W.item_values(e, "P27") if c in REGION_OF_COUNTRY})
+        regions, region_ev = births.get(r["wikidata"], ([], ""))
+        manual = prev.get("match", "").startswith("manual")
         tags = set(t for t in prev.get("tags", "").split() if t)
         if AFRICAN_AMERICAN in W.item_values(e, "P172"):
             tags.add("black:wikidata-P172")
@@ -517,16 +864,41 @@ def sync_poets(fetcher: Fetcher, extra: list[dict] | None = None) -> list[dict]:
             "born": born.value or "",
             "died": died.value or "",
             "gender": "female" if FEMALE in W.item_values(e, "P21") else ("male" if e else ""),
-            "regions": " ".join(prev.get("regions", "").split()) or ";".join(regions),
+            # region by place of birth (owner's rule, 2026-12); a person's entry is kept
+            "regions": prev.get("regions", "") if manual and prev.get("regions") else ";".join(regions),
+            "region_evidence": prev.get("region_evidence", "") if manual and prev.get("regions") else region_ev,
             "tags": " ".join(sorted(tags)),
             "match": r["match"],
             "index_names": r["index_names"],
             "anthologies": r["anthologies"],
         })
+    # a poet found only in the later indexes and not matched is not kept: with no item there is
+    # no present-day signal to choose by (the index rows stay; a person may add the poet)
+    rows = [r for r in rows if r["wikidata"] or r.get("match", "").startswith("manual")
+            or set(r["anthologies"].split()) & SEARCHED_INDEXES]
     rows = _merge_same_item(rows)
+    seen: dict[str, str] = {}
+    for r in sorted(rows, key=lambda r: (r["poet_slug"], not r["index_names"], r["wikidata"])):
+        if r["poet_slug"] in seen:  # another person of the same name: the slug carries the QID
+            r["poet_slug"] = f"{r['poet_slug']}-{(r['wikidata'] or r['key']).lower()}"
+        seen[r["poet_slug"]] = r["key"]
     rows.sort(key=lambda r: r["poet_slug"])
     write_csv(path, ["key", *POETS_HEADER], rows)
     return rows
+
+
+def wikidata_poem_authors() -> list[dict]:
+    """Poet rows for authors of canon/signals/wikidata-poems.csv (keyed by QID; no index name)."""
+    path = SIGNALS / "wikidata-poems.csv"
+    out, seen = [], set()
+    for r in read_csv(path) if path.exists() else []:
+        if r["author"] not in seen:
+            seen.add(r["author"])
+            out.append({"key": r["author"].lower(), "name": r["author_label"] or r["author"], "wikidata": r["author"],
+                        "born": r["born"].lstrip("-") if r["born"].lstrip("-").isdigit() else "",
+                        "died": r["died"].lstrip("-") if r["died"].lstrip("-").isdigit() else "",
+                        "match": "wikidata-poem-author", "index_names": "", "anthologies": ""})
+    return out
 
 
 def clean_name(name: str) -> str:
@@ -558,8 +930,10 @@ def _merge_same_item(rows: list[dict]) -> list[dict]:
 # ---------------------------------------------------------------- works
 
 WORKS_HEADER = ["work_id", "poet_slug", "title", "first_line", "first_published", "pub_evidence", "lines",
-                "forms", "themes", "tier", "status", "note", "anthologies", "wikidata", "enwiki"]
-HUMAN_COLUMNS = ("first_published", "pub_evidence", "forms", "themes", "tier", "status", "note", "wikidata", "enwiki")
+                "forms", "themes", "tier", "status", "note", "anthologies", "wikidata", "enwiki", "enwikisource",
+                "book_kind", "excerpt", "aliases"]
+HUMAN_COLUMNS = ("first_published", "pub_evidence", "forms", "themes", "tier", "status", "note", "wikidata", "enwiki",
+                 "excerpt")
 
 
 def build_works() -> list[dict]:
@@ -583,8 +957,22 @@ def build_works() -> list[dict]:
         if w is None:
             title = r["title"] or typography(r["first_line"].rstrip(",;:"))
             w = works[k] = {"poet_slug": poet, "title": title, "first_line": typography(r["first_line"]),
-                            "anthologies": set()}
+                            "anthologies": set(), "titles": set()}
         w["anthologies"].add(r["anthology"])
+        if r["title"]:
+            w["titles"].add(clean_title(r["title"]))
+    # one poem printed with a different spelling of its first line ("town"/"toun"): same poet,
+    # same title (ten letters or more) and first lines alike
+    for (poet, fk), w in sorted(works.items()):
+        tk = _title_key(w["title"])
+        if len(tk) < 10 or w.get("merged"):
+            continue
+        for (p2, fk2), w2 in sorted(works.items()):
+            if p2 == poet and fk2 != fk and not w2.get("merged") and _title_key(w2["title"]) == tk                     and difflib.SequenceMatcher(None, fk, fk2).ratio() >= 0.75:
+                w["anthologies"] |= w2["anthologies"]
+                w["titles"] |= w2["titles"]
+                w2["merged"] = True
+    works = {k: w for k, w in works.items() if not w.get("merged")}
     rows = []
     used = set()
     for (poet, _), w in sorted(works.items()):
@@ -594,15 +982,105 @@ def build_works() -> list[dict]:
             wid = f"{poet}/{slugify(w['title'])}-{n}"
             n += 1
         used.add(wid)
+        # titles as the anthologies print them, kept for matching; the book's title comes from
+        # the copy-text at import
         row = {"work_id": wid, "poet_slug": poet, "title": w["title"], "first_line": w["first_line"],
-               "anthologies": " ".join(sorted(w["anthologies"])), "status": "candidate"}
+               "anthologies": " ".join(sorted(w["anthologies"])), "status": "candidate",
+               "aliases": "; ".join(sorted(w["titles"] - {w["title"]}))}
         prev = old.get(wid, {})
         for c in HUMAN_COLUMNS:
             if prev.get(c):
                 row[c] = prev[c]
         rows.append(row)
+    _add_wikidata_poems(rows, old, {r["wikidata"]: r["poet_slug"] for r in read_csv(CANON / "poets.csv") if r["wikidata"]},
+                        used)
     write_csv(CANON / "works.csv", WORKS_HEADER, rows)
     return rows
+
+
+def _same_work(row: dict, wd: dict) -> bool:
+    """An index work and a Wikidata poem by the same author: same item, first line or title."""
+    if row.get("wikidata") and row["wikidata"] == wd["work"]:
+        return True
+    fk = first_line_key(row["first_line"])
+    if wd["first_line"] and fk and first_line_key(wd["first_line"])[:25] == fk[:25]:
+        return True
+    tk = _title_key(row["title"])
+    for t in (wd["label"], wd["title"], wd["enwiki"]):
+        k = _title_key(t)
+        if k and (k == tk or k.replace("y", "i") == tk.replace("y", "i") or (len(k) >= 12 and k[:25] == _title_key(fk)[:25])):
+            return True
+    return False
+
+
+COLLECTORS = {"Q2344992": "Francis James Child"}
+
+
+def _add_wikidata_poems(rows: list[dict], old: dict, poet_of: dict, used: set) -> None:
+    """Merge canon/signals/wikidata-poems.csv into works rows (in place).
+
+    A Wikidata poem by an author already in poets.csv joins the index work it matches (author
+    QID plus item, first line or title) or becomes a new candidate work with no anthology. The
+    first-publication year comes only from P577 and names its source.
+    """
+    from .importer import slugify
+
+    path = SIGNALS / "wikidata-poems.csv"
+    if not path.exists():
+        return
+    by_poet: dict[str, list[dict]] = {}
+    for r in rows:
+        by_poet.setdefault(r["poet_slug"], []).append(r)
+    for wd in read_csv(path):
+        # Wikidata gives the collector of the Child Ballads as their author (P50); they are
+        # traditional, and enter as anonymous
+        poet = "anonymous" if wd["author"] in COLLECTORS else poet_of.get(wd["author"])
+        if not poet:
+            continue
+        match = [r for r in by_poet.get(poet, []) if _same_work(r, wd)]
+        if not match:
+            # a traditional ballad whose Wikidata author (P50) is its collector (Francis James
+            # Child): the anonymous work of the same title, if exactly one
+            tk = _title_key(wd["label"] or wd["title"])
+            anon = [r for r in by_poet.get("anonymous", []) if len(tk) >= 10 and _title_key(r["title"]) == tk]
+            if len(anon) == 1:
+                match = anon
+        if len(match) > 1:  # several index works fit: prefer the one already linked, else leave it
+            linked = [r for r in match if r.get("wikidata") == wd["work"]]
+            match = linked if len(linked) == 1 else []
+            if not match:
+                continue
+        if match:
+            row = match[0]
+        else:
+            title = wd["label"] or wd["title"] or wd["enwiki"]
+            wid = f"{poet}/{slugify(title)}"
+            n = 2
+            while wid in used:
+                wid = f"{poet}/{slugify(title)}-{n}"
+                n += 1
+            used.add(wid)
+            row = {"work_id": wid, "poet_slug": poet, "title": title, "first_line": wd["first_line"],
+                   "anthologies": "", "status": "candidate"}
+            for c in HUMAN_COLUMNS:
+                if old.get(wid, {}).get(c):
+                    row[c] = old[wid][c]
+            rows.append(row)
+            by_poet.setdefault(poet, []).append(row)
+        row.setdefault("wikidata", "")
+        if not row["wikidata"]:
+            row["wikidata"], row["enwiki"] = wd["work"], wd["enwiki"]
+        if row["wikidata"] != wd["work"]:
+            continue
+        row["enwikisource"] = wd["enwikisource"]
+        label = wd["label"] or wd["title"]
+        if label and _title_key(label) != _title_key(row["title"]):
+            row["aliases"] = "; ".join(sorted(set(filter(None, row.get("aliases", "").split("; "))) | {label}))
+        row["book_kind"] = "; ".join(BOOK_KINDS[k] for k in wd["kinds"].split() if k in BOOK_KINDS)
+        if wd["published"] and not row.get("first_published"):
+            row["first_published"] = wd["published"]
+            row["pub_evidence"] = f"wikidata:{wd['work']} P577" + (f" ({wd['published_note']}; earliest)"
+                                                                     if wd["published_note"] else "")
 
 
 # ---------------------------------------------------------------- present-day signals
@@ -638,6 +1116,95 @@ def wikidata_works(fetcher: Fetcher, poet_qids: list[str]) -> list[dict]:
     return out
 
 
+# English and its historical forms and Scots; a work in one of these counts as English-language.
+ENGLISH = {"Q1860", "Q36395", "Q14549", "Q42365", "Q1472196"}
+# Citizenships taken as English-speaking when neither the work's nor the author's language is stated.
+ENGLISH_COUNTRIES = {"Q145", "Q161885", "Q179876", "Q215530", "Q27", "Q30", "Q16", "Q408", "Q664", "Q766",
+                     "Q230791", "Q174193", "Q21", "Q25", "Q22", "Q754", "Q258", "Q26", "Q31747", "Q1033", "Q244"}
+# Kinds of item that are books rather than poems a selection can hold whole; an excerpt of one
+# may still be a candidate (works.csv `excerpt` column).
+BOOK_KINDS = {"Q12106333": "poetry collection", "Q37484": "epic poem",
+              "Q571": "book", "Q105420": "anthology", "Q2668072": "collection",
+              "Q1279564": "short story collection"}
+WD_POEMS_HEADER = ["work", "label", "title", "author", "author_label", "born", "died", "enwiki", "enwikisource",
+                   "sitelinks", "published", "published_note", "first_line", "kinds", "language_basis"]
+
+
+def _xsd_year(v: str) -> str:
+    """'1343-01-01T00:00:00Z' -> '1343'; '-0070-…' -> '-70'; '' for none or a blank node."""
+    m = re.match(r"^([+-]?\d+)-", v or "")
+    return str(int(m.group(1))) if m else ""
+
+
+def wikidata_poems(fetcher: Fetcher) -> list[dict]:
+    """canon/signals/wikidata-poems.csv: English-language poems with an English Wikipedia article.
+
+    One SPARQL query (cached): items that are poems (P31 or P7937, with subclasses), with an
+    author born before 1910 and an enwiki article. Language is decided here, in order: the
+    work's P407; else the author's P1412; else the author's citizenship (P27). `published` is
+    the earliest P577 year at year precision or better; `published_note` flags a conflict.
+    """
+    import urllib.parse
+
+    query = """SELECT ?work ?author ?born ?died ?article ?sl ?ws ?date ?prec ?fl ?title ?label ?mlabel ?alabel ?malabel
+ (GROUP_CONCAT(DISTINCT ?wlang; separator=' ') AS ?wlangs) (GROUP_CONCAT(DISTINCT ?alang; separator=' ') AS ?alangs)
+ (GROUP_CONCAT(DISTINCT ?cit; separator=' ') AS ?cits) (GROUP_CONCAT(DISTINCT ?kind; separator=' ') AS ?kinds) WHERE {
+ { ?work wdt:P7937/wdt:P279* wd:Q5185279 } UNION { ?work wdt:P31/wdt:P279* wd:Q5185279 }
+ ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> .
+ ?work wdt:P50 ?author . ?author wdt:P569 ?born . FILTER(YEAR(?born) < 1910)
+ OPTIONAL { ?author wdt:P570 ?died }
+ ?work wikibase:sitelinks ?sl .
+ OPTIONAL { ?wsa schema:about ?work ; schema:isPartOf <https://en.wikisource.org/> . BIND(?wsa AS ?ws) }
+ OPTIONAL { ?work p:P577/psv:P577 [ wikibase:timeValue ?date ; wikibase:timePrecision ?prec ] }
+ OPTIONAL { ?work wdt:P1922 ?fl } OPTIONAL { ?work wdt:P1476 ?title }
+ OPTIONAL { ?work rdfs:label ?label . FILTER(LANG(?label) = 'en') }
+ OPTIONAL { ?work rdfs:label ?mlabel . FILTER(LANG(?mlabel) = 'mul') }
+ OPTIONAL { ?author rdfs:label ?alabel . FILTER(LANG(?alabel) = 'en') }
+ OPTIONAL { ?author rdfs:label ?malabel . FILTER(LANG(?malabel) = 'mul') }
+ OPTIONAL { ?work wdt:P407 ?wlang } OPTIONAL { ?author wdt:P1412 ?alang } OPTIONAL { ?author wdt:P27 ?cit }
+ OPTIONAL { { ?work wdt:P31 ?kind } UNION { ?work wdt:P7937 ?kind } }
+} GROUP BY ?work ?author ?born ?died ?article ?sl ?ws ?date ?prec ?fl ?title ?label ?mlabel ?alabel ?malabel"""
+    url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query, "format": "json"})
+    q = lambda v: v.rsplit("/", 1)[1]  # noqa: E731
+    page = lambda v: urllib.parse.unquote(v.rsplit("/wiki/", 1)[1]).replace("_", " ")  # noqa: E731
+    works: dict[str, dict] = {}
+    for b in fetcher.get_json(url)["results"]["bindings"]:
+        v = {k: x["value"] for k, x in b.items()}
+        wl = {q(x) for x in v.get("wlangs", "").split()}
+        al = {q(x) for x in v.get("alangs", "").split()}
+        ci = {q(x) for x in v.get("cits", "").split()}
+        if wl:
+            basis = "P407" if wl & ENGLISH else ""
+        elif al:
+            basis = "author P1412" if al & ENGLISH else ""
+        else:
+            basis = "author P27" if ci & ENGLISH_COUNTRIES else ""
+        if not basis:
+            continue
+        wid = q(v["work"])
+        w = works.setdefault(wid, {
+            "work": wid, "label": v.get("label") or v.get("mlabel", ""), "title": v.get("title", ""),
+            "author": q(v["author"]), "author_label": v.get("alabel") or v.get("malabel", ""), "born": _xsd_year(v["born"]), "died": _xsd_year(v.get("died", "")),
+            "enwiki": page(v["article"]), "enwikisource": page(v["ws"]) if v.get("ws") else "",
+            "sitelinks": int(v["sl"]), "years": set(), "first_line": v.get("fl", ""),
+            "kinds": " ".join(sorted({q(x) for x in v.get("kinds", "").split()}, key=lambda k: int(k[1:]))),
+            "language_basis": basis, "authors": set()})
+        w["authors"].add(q(v["author"]))
+        if v.get("date") and int(v.get("prec", "0")) >= 9:
+            w["years"].add(int(v["date"][: v["date"].index("-", 1)]))
+    rows = []
+    for w in works.values():
+        if len(w.pop("authors")) > 1:  # joint or disputed authorship: leave for a person
+            continue
+        ys = sorted(w.pop("years"))
+        w["published"] = ys[0] if ys else ""
+        w["published_note"] = f"P577 years {ys}" if len(ys) > 1 else ""
+        rows.append(w)
+    rows.sort(key=lambda r: int(r["work"][1:]))
+    write_csv(SIGNALS / "wikidata-poems.csv", WD_POEMS_HEADER, rows)
+    return rows
+
+
 def _title_key(t: str) -> str:
     t = fold(t)
     t = re.sub(r"\((poem|shelley|keats|blake|.*?)\)", "", t)
@@ -654,8 +1221,18 @@ def match_present(fetcher: Fetcher, with_pageviews: bool = True) -> dict[str, in
     by_author: dict[str, list[dict]] = {}
     for w in wd:
         by_author.setdefault(w["author"], []).append(w)
+    wdp = {r["work"]: r for r in read_csv(SIGNALS / "wikidata-poems.csv")} if (SIGNALS / "wikidata-poems.csv").exists() else {}
     sl_rows, pv_rows = [], []
     for row in works:
+        if row.get("wikidata") in wdp:  # linked by build_works (author QID + item, first line or title)
+            c = wdp[row["wikidata"]]
+            row["enwiki"] = row.get("enwiki") or c["enwiki"]
+            sl_rows.append({"work_id": row["work_id"], "value": c["sitelinks"], "wikidata": c["work"], "match": "item"})
+            if with_pageviews:
+                pv = W.pageviews(fetcher, row["enwiki"])
+                if pv is not None:
+                    pv_rows.append({"work_id": row["work_id"], "value": pv, "enwiki": row["enwiki"]})
+            continue
         p = poets.get(row["poet_slug"])
         if not p or not p["wikidata"]:
             continue
@@ -719,14 +1296,18 @@ def score() -> list[dict]:
     match_lic()
     cfg = load_signal_sources()
     works = read_csv(CANON / "works.csv")
-    hist_total = sum(s["weight"] for s in cfg["signal"].values() if s["family"] == "historical")
+    # a historical signal is membership in any of its indexes (a book in several volumes is one
+    # signal); the sum saturates at `historical_saturation` (three books: full marks)
+    hist_total = cfg["tiers"].get("historical_saturation") or sum(
+        s["weight"] for s in cfg["signal"].values() if s["family"] == "historical")
     sig = {name: {r["work_id"]: float(r["value"]) for r in read_csv(SIGNALS / f"{name}.csv")}
            for name, s in cfg["signal"].items() if s["family"] == "present"}
     out = []
     for w in works:
         anth = set(w.get("anthologies", "").split())
-        hist = sum(s["weight"] for name, s in cfg["signal"].items() if s["family"] == "historical" and name in anth)
-        hist = hist / hist_total if hist_total else 0
+        hist = sum(s["weight"] for name, s in cfg["signal"].items()
+                   if s["family"] == "historical" and anth & set(s.get("indexes", [name])))
+        hist = min(1.0, hist / hist_total) if hist_total else 0
         pres = 0.0
         for name, s in cfg["signal"].items():
             if s["family"] != "present":

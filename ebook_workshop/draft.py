@@ -19,15 +19,14 @@ import re
 import urllib.parse
 from pathlib import Path
 
-from .canon import CANON, INDEXERS, SIGNALS, first_line_key, read_csv
+from .canon import CANON, INDEXERS, SIGNALS, first_line_key, pg_number, read_csv
 from .extract import (ExtractError, extract, se_files, ws_current_revid, ws_lines_with_offsets, ws_pages_url,
                       ws_parse)
 from .fetch import FetchError, Fetcher, Locator, se_raw, wikisource_api
 from .importer import load_editions
 from .normalize import normalize, word_chars
 
-PG_OF = {"pg66619-obev": "66619", "pg19221-golden-treasury": "19221", "pg11986-negro-poetry": "11986",
-         "pg58992-untermeyer": "58992"}
+PG_OF = {name: pg_number(name) for name in INDEXERS}
 SE_ORG = "https://api.github.com/orgs/standardebooks/repos?per_page=100&page={}&sort=full_name"
 # Words in an SE repo name that mark a verse collection (novels are not searched).
 SE_VERSE = ("poetry", "poems", "songs", "sonnets", "ballads", "verse", "lyrics", "odes", "idylls",
@@ -264,7 +263,15 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
                 copy = f"se:{repo}#{hits[0][1]}?file={hits[0][2]}"
                 break
         note = ""
-        if copy is None:
+        if copy is None and not w["first_line"] and w.get("enwikisource"):
+            # a poem known only from Wikidata: its own Wikisource page (the item's sitelink), whole
+            try:
+                t, rev = ws_current_revid(fetcher, w["enwikisource"])
+                copy = f"wikisource:{t}@{rev}"
+                note = f"Wikisource page {t!r} from the Wikidata sitelink; whole page, not checked against a scan"
+            except (ExtractError, FetchError) as e:
+                note = f"Wikisource sitelink failed: {e}"
+        if copy is None and w["first_line"]:
             try:
                 ws = ws_draft(fetcher, w["first_line"], last, 1930, surname)
             except FetchError as e:

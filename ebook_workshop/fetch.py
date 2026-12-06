@@ -200,7 +200,7 @@ class Fetcher:
                 with self.opener(req) as resp:
                     return resp.read()
             except urllib.error.HTTPError as e:
-                if e.code in (429, 503) and attempt < 3:
+                if e.code in (429, 502, 503, 504) and attempt < 3:
                     # back off as the server asks (Retry-After), or 30 s, 60 s, 120 s
                     retry = e.headers.get("Retry-After", "") if e.headers else ""
                     self.sleep(float(retry) if retry.isdigit() else 30.0 * 2**attempt)

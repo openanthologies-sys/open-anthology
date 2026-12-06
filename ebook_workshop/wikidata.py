@@ -17,17 +17,29 @@ API = "https://www.wikidata.org/w/api.php?"
 RANK = {"preferred": 2, "normal": 1, "deprecated": 0}
 
 
-def entities(fetcher: Fetcher, ids: list[str], props: str = "labels|descriptions|claims|sitelinks") -> dict:
-    """Fetch entities in sorted batches of 50 (sorting keeps the cache keys stable)."""
+def entities(fetcher: Fetcher, ids: list[str], props: str = "labels|descriptions|claims|sitelinks",
+             languages: str = "en") -> dict:
+    """Fetch entities in sorted batches of 50 (sorting keeps the cache keys stable).
+
+    Items whose name is kept only as a multilingual ("mul") label, with no English one (Wikidata
+    has moved many people's names there: Longfellow, Kipling), get that label in a second,
+    small request, so :func:`label` finds a name.
+    """
     out: dict = {}
     ids = sorted(set(ids), key=lambda q: int(q[1:]))
     for i in range(0, len(ids), 50):
         batch = ids[i: i + 50]
         url = API + urllib.parse.urlencode({
             "action": "wbgetentities", "ids": "|".join(batch), "props": props,
-            "languages": "en", "format": "json",
+            "languages": languages, "format": "json",
         })
         out.update(fetcher.get_json(url)["entities"])
+    if "labels" in props and languages == "en":
+        bare = [q for q, e in out.items() if "en" not in e.get("labels", {}) and "missing" not in e]
+        if bare:
+            for q, e in entities(fetcher, bare, "labels", "mul").items():
+                if "mul" in e.get("labels", {}) and q in out:
+                    out[q].setdefault("labels", {})["mul"] = e["labels"]["mul"]
     return out
 
 
@@ -94,7 +106,8 @@ def string_values(entity: dict, prop: str) -> list[str]:
 
 
 def label(entity: dict) -> str:
-    return entity.get("labels", {}).get("en", {}).get("value", "")
+    labels = entity.get("labels", {})
+    return (labels.get("en") or labels.get("mul") or {}).get("value", "")
 
 
 def description(entity: dict) -> str:
