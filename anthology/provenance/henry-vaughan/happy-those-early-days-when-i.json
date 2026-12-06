@@ -53,10 +53,10 @@
      "witness": "enlightned",
      "copy_text": "From whence th’ enlighten’d spirit sees",
      "witness_text": "From whence th’ enlightned spirit sees",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Happy%20those%20early%20days%2C%20when%20I&end=In%20that%20state%20I%20came%2C%20return.&occurrence=1",
@@ -115,13 +115,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/80",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221, pg:2619"
+  "level 2: agrees with pg:66619, pg:19221, pg:2619"
  ]
 }

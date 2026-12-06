@@ -53,7 +53,7 @@
      "witness": "at",
      "copy_text": "Look on the rising sun: there God does live",
      "witness_text": "‘Look at the rising sun: there God does live,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:receiv->receive",
@@ -63,7 +63,7 @@
      "witness": "receive",
      "copy_text": "And flowers and trees and beasts and men receiv",
      "witness_text": "And flowers and trees and beasts and men receive",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "16:Is->Are",
@@ -104,7 +104,7 @@
      "witness": "oh,",
      "copy_text": "And I am black, but O! my soul is white",
      "witness_text": "And I am black, but oh, my soul is white!",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:receiv->receive",
@@ -114,7 +114,7 @@
      "witness": "receive",
      "copy_text": "And flowers and trees and beasts and men receiv",
      "witness_text": "And flowers and trees and beasts and men receive",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "16:Is->Are",
@@ -146,7 +146,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
@@ -161,7 +164,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
@@ -191,7 +197,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
@@ -206,7 +215,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",

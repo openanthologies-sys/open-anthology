@@ -93,7 +93,7 @@
      "witness": "peddler",
      "copy_text": "And he look’d like a pedler just opening his pack.",
      "witness_text": "And he looked like a peddler just opening his pack.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "40:on->of",
@@ -155,13 +155,13 @@
   {
    "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",
    "difference": "22:Blixen->Blitzen!",
-   "category": "spelling",
+   "category": "variant",
    "copy": "Blixen",
    "witness_reading": "Blitzen!",
    "copy_text": "On! Comet, on! Cupid, on! Donder and Blixen—",
    "witness_text": "On, Comet! on Cupid! on, Donder and Blitzen!",
    "proposal": "copy",
-   "reason": "spelling only: 'Blixen' in the copy-text edition, 'Blitzen!' in the witness",
+   "reason": "the witness's own reading; the copy-text follows Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)",
    "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -195,7 +195,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22",

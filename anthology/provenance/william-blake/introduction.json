@@ -112,7 +112,7 @@
      "witness": "sang",
      "copy_text": "So I sung the same again",
      "witness_text": "So I sang the same again,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -124,13 +124,13 @@
   {
    "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "difference": "6:chear.->cheer.",
-   "category": "spelling",
+   "category": "check-scan",
    "copy": "chear.",
    "witness_reading": "cheer.",
    "copy_text": "So I piped with merry chear.",
    "witness_text": "So I piped with merry cheer.",
-   "proposal": "copy",
-   "reason": "spelling only: 'chear.' in the copy-text edition, 'cheer.' in the witness",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -139,13 +139,13 @@
   {
    "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "difference": "10:chear->cheer!’",
-   "category": "supported",
+   "category": "variant",
    "copy": "chear",
    "witness_reading": "cheer!’",
    "copy_text": "Sing thy songs of happy chear",
    "witness_text": "Sing thy songs of happy cheer!’",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:2619",
+   "reason": "the witness's own reading; the copy-text follows William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -154,13 +154,13 @@
   {
    "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "difference": "6:chear.->cheer.",
-   "category": "spelling",
+   "category": "check-scan",
    "copy": "chear.",
    "witness_reading": "cheer.",
    "copy_text": "So I piped with merry chear.",
    "witness_text": "So I piped with merry cheer.",
-   "proposal": "copy",
-   "reason": "spelling only: 'chear.' in the copy-text edition, 'cheer.' in the witness",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -169,13 +169,13 @@
   {
    "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
    "difference": "10:chear->cheer!”",
-   "category": "supported",
+   "category": "variant",
    "copy": "chear",
    "witness_reading": "cheer!”",
    "copy_text": "Sing thy songs of happy chear",
    "witness_text": "Sing thy songs of happy cheer!”",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "reason": "the witness's own reading; the copy-text follows William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -194,7 +194,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],

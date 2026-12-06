@@ -71,7 +71,7 @@
      "witness": "lest",
      "copy_text": "My true account, least he returning chide,",
      "witness_text": "My true account, lest He returning chide,—",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "7:deny’d,->denied?",
@@ -81,7 +81,7 @@
      "witness": "denied?",
      "copy_text": "Doth God exact day-labour, light deny’d,",
      "witness_text": "Doth God exact day-labour, light denied?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:milde yoak,->mild yoke,",
@@ -91,7 +91,7 @@
      "witness": "mild yoke,",
      "copy_text": "Bear his milde yoak, they serve him best, his State",
      "witness_text": "Bear His mild yoke, they serve Him best: His state",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "13:o’re->o’er",
@@ -101,7 +101,7 @@
      "witness": "o’er",
      "copy_text": "And post o’re Land and Ocean without rest:",
      "witness_text": "And post o’er land and ocean without rest:—",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "14:waite.->wait.",
@@ -111,10 +111,10 @@
      "witness": "wait.",
      "copy_text": "They also serve who only stand and waite.",
      "witness_text": "They also serve who only stand and wait.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -133,7 +133,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
@@ -148,7 +151,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
@@ -163,7 +169,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
@@ -178,7 +187,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
@@ -193,13 +205,16 @@
    "scan": "https://en.wikisource.org/w/index.php?title=Poems%2C+%26c.+Upon+Several+Occasions%2FSonnets%2FSonnet+16&oldid=15481188",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:66619"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

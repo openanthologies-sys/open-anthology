@@ -68,10 +68,10 @@
      "witness": "sometime",
      "copy_text": "And sometimes like a gleaner thou dost keep",
      "witness_text": "And sometime like a gleaner thou dost keep",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2621#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=And%20gathering%20swallows%20twitter%20in%20the%20skies.",
@@ -99,10 +99,10 @@
      "witness": "river shallows,",
      "copy_text": "Among the river-sallows, borne aloft",
      "witness_text": "Among the river shallows, borne aloft",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -121,7 +121,10 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Season%20of%20mists%20and%20mellow%20fruitfulness%21&end=And%20gathering%20swallows%20twitter%20in%20the%20skies.",
@@ -136,13 +139,16 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Standard Ebooks production (proofread against page scans)",
-  "level 2: agrees with pg:66619"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621"
  ]
 }

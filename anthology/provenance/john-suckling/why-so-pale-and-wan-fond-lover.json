@@ -53,7 +53,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "3:if->when",
@@ -63,7 +63,7 @@
      "witness": "when",
      "copy_text": "Will, if looking well can’t move her,",
      "witness_text": "Will, when looking well can’t move her,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "5:Prythee,->Prithee,",
@@ -73,7 +73,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "7:Prythee,->Prithee,",
@@ -83,7 +83,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:Prythee,->Prithee,",
@@ -93,7 +93,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "15:D l->devil",
@@ -103,10 +103,10 @@
      "witness": "devil",
      "copy_text": "The D—l take her!",
      "witness_text": "The devil take her!",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20D----l%20take%20her%21&occurrence=1",
@@ -154,7 +154,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "3:if->when",
@@ -164,7 +164,7 @@
      "witness": "when",
      "copy_text": "Will, if looking well can’t move her,",
      "witness_text": "Will, when looking well can’t move her,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "5:Prythee,->Prithee,",
@@ -174,7 +174,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so pale?",
      "witness_text": "Prithee, why so pale?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "7:Prythee,->Prithee,",
@@ -184,7 +184,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:Prythee,->Prithee,",
@@ -194,7 +194,7 @@
      "witness": "Prithee,",
      "copy_text": "Prythee, why so mute?",
      "witness_text": "Prithee, why so mute?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "15:D l->devil",
@@ -204,10 +204,10 @@
      "witness": "devil",
      "copy_text": "The D—l take her!",
      "witness_text": "The devil take her!",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -226,7 +226,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -241,7 +244,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -256,7 +262,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -271,7 +280,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -286,7 +298,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -301,7 +316,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -316,7 +334,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -331,7 +352,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -346,7 +370,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -361,7 +388,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -376,7 +406,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20devil%20take%20her%21",
@@ -391,13 +424,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2620"
  ]
 }

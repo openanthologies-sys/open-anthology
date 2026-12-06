@@ -48,10 +48,10 @@
      "witness": "thy",
      "copy_text": "But being too happy in thine happiness,—",
      "witness_text": "But being too happy in thy happiness,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--do%20I%20wake%20or%20sleep%3F&occurrence=1",
@@ -99,7 +99,7 @@
      "witness": "thy",
      "copy_text": "But being too happy in thine happiness,—",
      "witness_text": "But being too happy in thy happiness,—",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "26:spectre-thin,->specter-thin,",
@@ -109,10 +109,10 @@
      "witness": "specter-thin,",
      "copy_text": "Where youth grows pale, and spectre-thin, and dies;",
      "witness_text": "Where youth grows pale, and specter-thin, and dies;",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -131,7 +131,10 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--Do%20I%20wake%20or%20sleep%3F",
@@ -146,7 +149,10 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=My%20heart%20aches%2C%20and%20a%20drowsy%20numbness%20pains&end=Fled%20is%20that%20music%3A--Do%20I%20wake%20or%20sleep%3F",
@@ -161,13 +167,16 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Standard Ebooks production (proofread against page scans)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621"
  ]
 }

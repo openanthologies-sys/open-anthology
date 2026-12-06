@@ -53,7 +53,7 @@
      "witness": "sat",
      "copy_text": "And, last, she sate down by my side",
      "witness_text": "And, last, she sat down by my side",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "30:And->So,",
@@ -104,7 +104,7 @@
      "witness": "sat",
      "copy_text": "And, last, she sate down by my side",
      "witness_text": "And, last, she sat down by my side",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "22:endeavour,->endeavor,",
@@ -114,7 +114,7 @@
      "witness": "endeavor,",
      "copy_text": "Too weak, for all her heart’s endeavour,",
      "witness_text": "Too weak, for all her heart’s endeavor,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "30:And->So,",
@@ -144,7 +144,7 @@
      "witness": "he",
      "copy_text": "Her darling one wish would be heard.",
      "witness_text": "Her darling one wish would he heard.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -166,7 +166,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -211,7 +214,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -226,7 +232,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -271,7 +280,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/196",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],

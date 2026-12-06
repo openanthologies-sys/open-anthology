@@ -81,10 +81,10 @@
      "witness": "rose is",
      "copy_text": "And the musk of the roses blown.",
      "witness_text": "And the musk of the rose is blown.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -103,14 +103,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AMaud%2C_and_other_poems.djvu/87",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "level 2: agrees with pg:66619",
+  "level 2: agrees with pg:66619, pg:2620",
   "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

@@ -53,7 +53,7 @@
      "witness": "clangour",
      "copy_text": "The trumpet’s loud clangor",
      "witness_text": "The trumpet’s loud clangour",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "32:oh!->O,",
@@ -63,7 +63,7 @@
      "witness": "O,",
      "copy_text": "But oh! what art can teach,",
      "witness_text": "But O, what art can teach,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "39:uprooted->unrooted",
@@ -73,7 +73,7 @@
      "witness": "unrooted",
      "copy_text": "And trees uprooted left their place",
      "witness_text": "And trees unrooted left their place,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "45:Grand Chorus As from the power of sacred lays The spheres began to move, And sung the great Creator’s praise To all the blest above; So when the last and dreadful hour This crumbling pageant shall devour, The trumpet shall be heard on high, The dead shall live, the living die, And Music shall untune the sky.->",
@@ -83,10 +83,10 @@
      "witness": "",
      "copy_text": "_Grand Chorus_",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=From%20harmony%2C%20from%20heavenly%20harmony&end=And%20Music%20shall%20untune%20the%20sky.",
@@ -125,7 +125,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/64",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
@@ -140,7 +143,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
@@ -155,7 +161,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=From%20harmony%2C%20from%20heavenly%20harmony%2C&end=Mistaking%20Earth%20for%20Heaven.&occurrence=2",
@@ -170,13 +179,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

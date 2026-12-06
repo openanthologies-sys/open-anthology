@@ -8,15 +8,6 @@ witness, with a drafted ruling. Nothing here is accepted until the owner runs, f
 `version` and `check-scan` rows carry no proposal and cannot be accepted wholesale: a version is a choice of
 copy-text; a copy-text error is fixed by an emendation with scan evidence.
 
-## alfred-tennyson/maud (level 3, tier core)
-
-Copy-text: Alfred Tennyson, Maud, and other poems (London, Edward Moxon, 1855)  
-Drafts: supported 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 4 | roses | rose is | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMaud%2C_and_other_poems.djvu/87) |
-
 ## anne-barnard/auld-robin-gray (level 1, tier core-pending)
 
 Copy-text: The Song Book No. 4 (Glasgow, 1840)  
@@ -168,35 +159,25 @@ Drafts: variant 3
 ## clement-clarke-moore/a-visit-from-st-nicholas (level 1, tier core-pending)
 
 Copy-text: Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)  
-Drafts: spelling 2, variant 5
+Drafts: variant 6
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 6 | through | in | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289) |
 | variant | 21 | now, | and | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289) |
-| spelling | 22 | Blixen | Blitzen! | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289) |
+| variant | 22 | Blixen | Blitzen! | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/289) |
 | variant | None | — | dry | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
-| spelling | 36 | pedler | peddler | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
 | variant | 40 | on | of | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
 | variant | 44 | bowl full | bowlful | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASelections_from_the_American_poets_%28IA_selectamerpoet00bryarich%29.pdf/290) |
-
-## edmund-waller/that-which-her-slender-waist-confined (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 11 | ribband | ribbon | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
 
 ## edna-st-vincent-millay/gods-world (level 2, tier core)
 
 Copy-text: Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)  
-Drafts: supported 1
+Drafts: variant 1
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | None | — | Edna St. Vincent Millay [1892- | gutenberg:2621 | [page](https://en.wikisource.org/w/index.php?title=Poems+%28Millay%29%2FGod%27s+World&oldid=14583883) |
+| variant | None | — | Edna St. Vincent Millay [1892- | gutenberg:2621 | [page](https://en.wikisource.org/w/index.php?title=Poems+%28Millay%29%2FGod%27s+World&oldid=14583883) |
 
 ## george-wither/shall-i-wasting-in-despair (level 1, tier core-pending)
 
@@ -243,195 +224,30 @@ Drafts: check-scan 3, version 34
 | version | 30 | dare to | dares her | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 | version | 32 | though | how | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 
-## henry-vaughan/happy-those-early-days-when-i (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 25 | enlighten’d | enlightned | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/80) |
-
-## john-dryden/from-harmony-from-heavenly-harmony (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 4
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 15 | clangor | clangour | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/64) |
-| supported | 32 | oh! | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65) |
-| supported | 39 | uprooted | unrooted | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65) |
-| supported | 45 | Grand Chorus As from the power of sacred lays The spheres began to move, And sun | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/65) |
-
 ## john-keats/la-belle-dame-sans-merci (level 1, tier core-pending)
 
 Copy-text: John Keats, The Poetical Works of John Keats (Boston, DeWolfe, Fiske & Company, 1884)  
-Drafts: check-scan 3, supported 6
+Drafts: check-scan 3
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | 7 | cheeks | cheek | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256) |
-| supported | 19 | sidelong | sideways | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257) |
-| supported | 19 | bend, | lean, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257) |
-| supported | 35 | They | Who | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 | check-scan | 41 | is | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 | check-scan | 41 | is | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
-| supported | 10 | faery’s | fairy’s | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256) |
-| supported | 20 | faery’s | fairy’s | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257) |
 | check-scan | 41 | is | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
-
-## john-keats/ode-to-a-nightingale (level 2, tier core)
-
-Copy-text: The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition  
-Drafts: supported 3
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 6 | thine | thy | gutenberg:66619 |  |
-| supported | 6 | thine | thy | gutenberg:2621 |  |
-| supported | 26 | spectre-thin, | specter-thin, | gutenberg:2621 |  |
-
-## john-keats/to-autumn (level 2, tier core)
-
-Copy-text: The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition  
-Drafts: supported 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 19 | sometimes | sometime | gutenberg:19221 |  |
-| supported | 28 | river-sallows, | river shallows, | gutenberg:2621 |  |
 
 ## john-milton/lycidas (level 1, tier core-pending)
 
 Copy-text: John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)  
-Drafts: spelling 2, supported 71
+Drafts: check-scan 2, variant 4
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | 36 | Damœtas | Damætas | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 40 | o’ergrown, | o’regrown, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 69 | Næra ‘s | Neæra’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| spelling | 127 | contagian | contagion | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 155 | they | thy | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 2 | never-sear, | never sere, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 3 | com | come | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 12 | flote | float | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 12 | watry bear | watery bier | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 14 | som | some | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 17 | somwhat | somewhat | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 19 | som | some | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 22 | shrowd. | shroud. | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 23 | nurst | nursed | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/63) |
-| supported | 37 | gon, | gone, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 38 | gon, | gone | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 40 | wilde | wild | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 42 | Hazle | hazel | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 44 | layes. | lays: | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 47 | wardrop | wardrobe | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 51 | o’re | o’er | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 53 | ly, | lie, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 55 | wisard | wizard | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 57 | bin | been | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 57 | don? | done? | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 59 | inchanting | enchanting | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 62 | goary | gory | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 64 | uncessant | incessant | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/64) |
-| supported | 66 | thankles | thankless | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 67 | don | done, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 69 | Næra ‘s | Neaera’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 72 | dayes; | days; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 81 | spreds | spreads | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 82 | perfet witnes | perfect witness | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 85 | floud, | flood | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 86 | vocall | vocal | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 88 | Oate | oat | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 91 | Fellon | felon | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 98 | Ayr | air | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 100 | fatall | fatal | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
-| supported | 110 | Keyes | keys | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 112 | Miter’d | mitred | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 114 | Anow | Enow | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 116 | reck’ning | reckoning | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 117 | Then | Than | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 119 | mouthes! | mouths! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 120 | ought els | aught else | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 121 | faithfull | faithful | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| spelling | 127 | contagian | contagion | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 128 | Woolf | wolf | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 129 | sed, | said: | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 135 | Bels, | bells | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 135 | Flourets | flowerets | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 136 | milde | mild | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| supported | 139 | enameled | enamell’d | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 140 | terf | turf | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 140 | honied showres, | honey’d showers | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 141 | flowres. | flowers. | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 143 | Gessamine, | jessamine, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 144 | Pansie freakt | pansy freak’d | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 144 | jeat, | jet, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 147 | hed, | head, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 150 | Daffadillies | daffodillies | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 151 | Laureat Herse | laureate hearse | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 155 | where ere they | where’er thy | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 159 | deny’d, | denied, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 164 | haples | hapless | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 165 | woful | woeful | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 167 | watry floar, | watery floor; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| supported | 176 | nuptiall | nuptial | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/68) |
-| supported | 186 | th’Okes | the oaks | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/68) |
-| supported | 189 | Dorick | Doric | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/68) |
-| supported | 192 | blew: To morrow | blue: To-morrow | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/68) |
-
-## john-milton/sonnet-16 (level 2, tier core)
-
-Copy-text: John Milton, Poems, &c. Upon Several Occasions (London, Thomas Dring, 1673)  
-Drafts: supported 5
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 6 | least | lest | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75) |
-| supported | 7 | deny’d, | denied? | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75) |
-| supported | 11 | milde yoak, | mild yoke, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75) |
-| supported | 13 | o’re | o’er | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75) |
-| supported | 14 | waite. | wait. | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=Poems%2C+%26c.+Upon+Several+Occasions%2FSonnets%2FSonnet+16&oldid=15481188) |
-
-## john-suckling/why-so-pale-and-wan-fond-lover (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 12
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 2 | Prythee, | Prithee, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 3 | if | when | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 5 | Prythee, | Prithee, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 7 | Prythee, | Prithee, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 10 | Prythee, | Prithee, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 15 | D l | devil | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 2 | Prythee, | Prithee, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 3 | if | when | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 5 | Prythee, | Prithee, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 7 | Prythee, | Prithee, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 10 | Prythee, | Prithee, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-| supported | 15 | D l | devil | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/97) |
-
-## percy-bysshe-shelley/to-a-skylark (level 1, tier core-pending)
-
-Copy-text: Percy Bysshe Shelley, Prometheus Unbound; a lyrical drama in four acts with other poems (1820)  
-Drafts: spelling 3, supported 6
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 66 | Hymenæal, | hymeneal, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208) |
-| supported | 67 | chaunt, | chant, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208) |
-| spelling | 77 | Langour | Languor | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209) |
-| supported | 13 | brightning, | brightening, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/206) |
-| supported | 55 | these | those | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208) |
-| supported | 66 | Hymenæal, | hymeneal | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208) |
-| spelling | 77 | Langour | Languor | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209) |
-| supported | 66 | Hymenæal, | hymeneal, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208) |
-| spelling | 77 | Langour | Languor | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209) |
+| variant | 69 | Næra ‘s | Neæra’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
+| check-scan | 127 | contagian | contagion | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
+| variant | 155 | they | thy | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
+| variant | 69 | Næra ‘s | Neaera’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
+| check-scan | 127 | contagian | contagion | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
+| variant | 155 | where ere they | where’er thy | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
 
 ## phillips-brooks/o-little-town-of-bethlehem (level 1, tier core-pending)
 
@@ -446,15 +262,15 @@ Drafts: variant 2
 ## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 1, tier core-pending)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: spelling 3, supported 2
+Drafts: check-scan 3, variant 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| spelling | 10 | shall | shalt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| spelling | 10 | shall | shalt | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| supported | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| spelling | 10 | shall | shalt | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| variant | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| check-scan | 10 | shall | shalt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| check-scan | 10 | shall | shalt | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| check-scan | 10 | shall | shalt | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
 ## robert-browning/home-thoughts-from-abroad (level 1, tier core-pending)
 
@@ -469,65 +285,61 @@ Drafts: variant 2
 ## robert-browning/madhouse-cells (level 1, tier core-pending)
 
 Copy-text: Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)  
-Drafts: check-scan 4, spelling 2, supported 2
+Drafts: check-scan 4
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| spelling | 14 | sate | sat | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
 | check-scan | 30 | And | So, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
 | check-scan | 32 | Proud, very | Happy and | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| spelling | 14 | sate | sat | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| supported | 22 | endeavour, | endeavor, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
 | check-scan | 30 | And | So, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
 | check-scan | 32 | Proud, very | Happy and | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| supported | 57 | be | he | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/196) |
 
 ## robert-burns/highland-mary (level 1, tier core-pending)
 
 Copy-text: Anonymous, Five excellent love songs (Falkirk, T. Johnston, 1811)  
-Drafts: check-scan 15, spelling 15, supported 9
+Drafts: version 39
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| check-scan | 5 | unfaulds ber | unfauld her | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| spelling | 6 | they | the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | of | O’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | dear | sweet | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| spelling | 16 | Higland | Highland | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 17 | mony | monie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 20 | ourselves | oursels | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 22 | flow’r so | flower sae | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 24 | thav | That | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 25 | new, | now, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 27 | ay | aye | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 29 | And mould’ring now in silent dust, that heart that lo’ed me dearly! But still wi | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 5 | unfaulds ber | unfauld her | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| spelling | 6 | they | the | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | of | O’ | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | dear | sweet | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| spelling | 16 | Higland | Highland | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 20 | ourselves | oursels | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 21 | oh! | O! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 22 | flow’r so | flower sae | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 24 | thav | That | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 25 | new, | now, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 27 | ay | aye | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 31 | care. | core | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 5 | unfaulds ber | unfauld her | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| spelling | 6 | they | the | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | of | O’ | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| check-scan | 8 | dear | sweet | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
-| supported | 13 | angel-wings, | angel’s wings | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 16 | Higland | Highland | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 20 | ourselves | oursels | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 21 | oh! | O! | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 22 | nipt | nipped | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 22 | flow’r so | flower sae | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 24 | thav | That | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| check-scan | 25 | new, | now, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| spelling | 27 | ay | aye | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 29 | mould’ring | moldering | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| supported | 31 | care. | core | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 5 | unfaulds ber | unfauld her | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 6 | they | the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | of | O’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | dear | sweet | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 16 | Higland | Highland | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 17 | mony | monie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 20 | ourselves | oursels | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 22 | flow’r so | flower sae | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 24 | thav | That | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 25 | new, | now, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 27 | ay | aye | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 29 | And mould’ring now in silent dust, that heart that lo’ed me dearly! But still wi | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 5 | unfaulds ber | unfauld her | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 6 | they | the | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | of | O’ | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | dear | sweet | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 16 | Higland | Highland | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 20 | ourselves | oursels | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 21 | oh! | O! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 22 | flow’r so | flower sae | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 24 | thav | That | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 25 | new, | now, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 27 | ay | aye | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 31 | care. | core | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 5 | unfaulds ber | unfauld her | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 6 | they | the | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | of | O’ | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 8 | dear | sweet | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
+| version | 13 | angel-wings, | angel’s wings | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 16 | Higland | Highland | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 20 | ourselves | oursels | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 21 | oh! | O! | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 22 | nipt | nipped | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 22 | flow’r so | flower sae | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 24 | thav | That | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 25 | new, | now, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 27 | ay | aye | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 29 | mould’ring | moldering | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 31 | care. | core | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 
 ## robert-frost/my-long-two-pointed-ladders-sticking-through-a (level 1, tier core-pending)
 
@@ -538,26 +350,15 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | 43 | The Code There were three in the meadow by the brook Gathering up windrows, pili | — | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/108) |
 
-## robert-herrick/a-sweet-disorder-in-the-dress (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| supported | 8 | Ribbands | Ribbons | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/92) |
-
 ## robert-herrick/bid-me-to-live-and-i-will-live (level 2, tier core)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: supported 4
+Drafts: variant 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | None | — | will | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
-| supported | 15 | will | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
-| supported | None | — | will | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
-| supported | 15 | will | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
+| variant | None | — | will | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
+| variant | None | — | will | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
 
 ## rudyard-kipling/recessional (level 1, tier core-pending)
 
@@ -580,88 +381,75 @@ Drafts: variant 1
 ## thomas-campbell/battle-of-the-baltic (level 1, tier core-pending)
 
 Copy-text: Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)  
-Drafts: spelling 2, supported 2
+Drafts: check-scan 2, variant 1
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| spelling | 29 | havock | havoc | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
-| supported | 46 | Then Denmark bless’d our chief, That he gave her wounds repose; And the sounds o | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
-| spelling | 29 | havock | havoc | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
-| supported | None | — | Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fa | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331) |
+| check-scan | 29 | havock | havoc | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
+| check-scan | 29 | havock | havoc | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103) |
+| variant | None | — | Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fa | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331) |
 
 ## william-blake/introduction (level 1, tier core-pending)
 
 Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
-Drafts: spelling 2, supported 3
+Drafts: check-scan 2, variant 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| spelling | 6 | chear. | cheer. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| supported | 10 | chear | cheer!’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| spelling | 6 | chear. | cheer. | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| supported | 10 | chear | cheer!” | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| supported | 11 | sung | sang | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
+| check-scan | 6 | chear. | cheer. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
+| variant | 10 | chear | cheer!’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
+| check-scan | 6 | chear. | cheer. | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
+| variant | 10 | chear | cheer!” | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
 
 ## william-blake/the-little-black-boy (level 1, tier core-pending)
 
 Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
-Drafts: check-scan 2, spelling 2, supported 2
+Drafts: check-scan 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| supported | 9 | on | at | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
-| spelling | 11 | receiv | receive | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 | check-scan | 16 | Is | Are | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
-| supported | 2 | O! | oh, | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
-| spelling | 11 | receiv | receive | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 | check-scan | 16 | Is | Are | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 
 ## william-miller/willie-winkie (level 1, tier core-pending)
 
 Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
-Drafts: spelling 1, variant 3
+Drafts: variant 3
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 4 | now | noo | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/51) |
-| spelling | 11 | crowin’ | crawin’ | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
-| variant | 14 | body’s | bodie’s | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
+| variant | 11 | crowin’ | crawin’ | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
 | variant | 17 | Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna r | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
 
 ## william-shakespeare/when-in-disgrace-with-fortune-and-mens-eyes (level 1, tier core-pending)
 
 Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
-Drafts: spelling 2
+Drafts: check-scan 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| spelling | 6 | possess’d, | possest, | gutenberg:66619 |  |
-| spelling | 6 | possess’d, | possest, | gutenberg:19221 |  |
+| check-scan | 6 | possess’d, | possest, | gutenberg:66619 |  |
+| check-scan | 6 | possess’d, | possest, | gutenberg:19221 |  |
 
 ## william-wordsworth/the-solitary-reaper (level 1, tier core-pending)
 
 Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)  
-Drafts: check-scan 6, spelling 3, supported 10
+Drafts: check-scan 9, variant 4
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | check-scan | 10 | So sweetly | More welcome notes | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | check-scan | 10 | reposing | weary | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | 13 | No sweeter | A | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | None | — | so thrilling ne’er | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | 13 | ever | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | 25 | Whate’er | Whatever | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| spelling | 25 | sung | sang | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| supported | 29 | till I had my fill: | motionless and still; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| supported | None | — | 529. Perfect Woman She was a phantom of delight When first she gleam’d upon my s | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2FThe+solitary+Reaper&oldid=14699063) |
+| variant | None | — | so thrilling ne’er | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
+| variant | 25 | Whate’er | Whatever | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
+| check-scan | 25 | sung | sang | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
+| variant | None | — | 529. Perfect Woman She was a phantom of delight When first she gleam’d upon my s | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2FThe+solitary+Reaper&oldid=14699063) |
 | check-scan | 10 | So sweetly | More welcome notes | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | check-scan | 10 | reposing | weary | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| spelling | 25 | sung | sang | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
+| check-scan | 25 | sung | sang | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
 | check-scan | 10 | So sweetly | More welcome notes | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | check-scan | 10 | reposing | weary | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | 13 | No sweeter | A | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | None | — | so thrilling ne’er | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| supported | 13 | ever | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| spelling | 25 | sung | sang | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| supported | 29 | till I had my fill: | motionless and still; | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
+| variant | None | — | so thrilling ne’er | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
+| check-scan | 25 | sung | sang | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
 

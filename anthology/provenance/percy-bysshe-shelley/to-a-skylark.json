@@ -61,7 +61,7 @@
      "witness": "hymeneal,",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "67:chaunt,->chant,",
@@ -71,7 +71,7 @@
      "witness": "chant,",
      "copy_text": "Or triumphal chaunt,",
      "witness_text": "Or triumphal chant,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "77:Langour->Languor",
@@ -81,10 +81,10 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
@@ -112,7 +112,7 @@
      "witness": "brightening,",
      "copy_text": "O’er which clouds are brightning,",
      "witness_text": "O’er which clouds are brightening,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "55:these->those",
@@ -122,7 +122,7 @@
      "witness": "those",
      "copy_text": "Makes faint with too much sweet these heavy-winged thieves:",
      "witness_text": "Makes faint with too much sweet those heavy-wingéd thieves.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "66:Hymenæal,->hymeneal",
@@ -132,7 +132,7 @@
      "witness": "hymeneal",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "77:Langour->Languor",
@@ -142,10 +142,10 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
@@ -173,7 +173,7 @@
      "witness": "hymeneal,",
      "copy_text": "Chorus Hymenæal,",
      "witness_text": "Chorus hymeneal,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "77:Langour->Languor",
@@ -183,10 +183,10 @@
      "witness": "Languor",
      "copy_text": "Langour cannot be:",
      "witness_text": "Languor cannot be:",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -195,17 +195,20 @@
   {
    "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
    "difference": "66:Hymenæal,->hymeneal,",
-   "category": "supported",
+   "category": "spelling",
    "copy": "Hymenæal,",
    "witness_reading": "hymeneal,",
    "copy_text": "Chorus Hymenæal,",
    "witness_text": "Chorus hymeneal,",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "reason": "spelling only: 'Hymenæal,' in the copy-text edition, 'hymeneal,' in the witness",
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
@@ -220,7 +223,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
@@ -235,7 +241,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
@@ -250,7 +259,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/206",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
@@ -265,22 +277,28 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
    "difference": "66:Hymenæal,->hymeneal",
-   "category": "supported",
+   "category": "spelling",
    "copy": "Hymenæal,",
    "witness_reading": "hymeneal",
    "copy_text": "Chorus Hymenæal,",
    "witness_text": "Chorus hymeneal",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "reason": "spelling only: 'Hymenæal,' in the copy-text edition, 'hymeneal' in the witness",
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Hail%20to%20thee%2C%20blithe%20Spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now%21&occurrence=1",
@@ -295,22 +313,28 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
    "difference": "66:Hymenæal,->hymeneal,",
-   "category": "supported",
+   "category": "spelling",
    "copy": "Hymenæal,",
    "witness_reading": "hymeneal,",
    "copy_text": "Chorus Hymenæal,",
    "witness_text": "Chorus hymeneal,",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "reason": "spelling only: 'Hymenæal,' in the copy-text edition, 'hymeneal,' in the witness",
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/208",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Hail%20to%20thee%2C%20blithe%20spirit%21&end=The%20world%20should%20listen%20then%2C%20as%20I%20am%20listening%20now.",
@@ -325,13 +349,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/209",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621"
  ]
 }

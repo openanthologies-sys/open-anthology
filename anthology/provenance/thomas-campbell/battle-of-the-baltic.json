@@ -67,7 +67,7 @@
      "witness": "",
      "copy_text": "Then Denmark bless’d our chief,",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -120,13 +120,13 @@
   {
    "witness": "gutenberg:66619#start=Of%20Nelson%20and%20the%20North&end=Elsinore%21",
    "difference": "29:havock->havoc",
-   "category": "spelling",
+   "category": "check-scan",
    "copy": "havock",
    "witness_reading": "havoc",
    "copy_text": "And the havock did not slack,",
    "witness_text": "And the havoc did not slack,",
-   "proposal": "copy",
-   "reason": "spelling only: 'havock' in the copy-text edition, 'havoc' in the witness",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -145,18 +145,21 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
    "difference": "29:havock->havoc",
-   "category": "spelling",
+   "category": "check-scan",
    "copy": "havock",
    "witness_reading": "havoc",
    "copy_text": "And the havock did not slack,",
    "witness_text": "And the havoc did not slack,",
-   "proposal": "copy",
-   "reason": "spelling only: 'havock' in the copy-text edition, 'havoc' in the witness",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -165,13 +168,13 @@
   {
    "witness": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
    "difference": "None:->Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
-   "category": "supported",
+   "category": "variant",
    "copy": "",
    "witness_reading": "Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
    "copy_text": "Elsinore!",
    "witness_text": "Brave hearts! to Britain’s pride",
    "proposal": "copy",
-   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "reason": "the witness's own reading; the copy-text follows Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)",
    "scan": "https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",

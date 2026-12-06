@@ -8,11 +8,12 @@ offline and recomputes the level (and the core / core-pending tier).
 
 Categories, decided mechanically from the collation results only:
 
-- ``supported``: another independent witness agrees with the copy-text at this point, so the
-  difference is this witness's own reading. Proposed: copy-text stands.
-- ``spelling``: the words differ only in spelling (same word count; letters at least 75%
-  alike, e.g. "som"/"some", "chaunt"/"chant"). Proposed: copy-text stands, as the spelling of
-  its edition. A person should still glance at the scan: "Langour" may be the printer's.
+- ``supported``: another independent witness reads exactly as the copy-text on that line, so
+  the difference is this witness's own reading. Copy-text stands. **Accepted by rule.**
+- ``spelling``: the same word spelled differently: the words agree once vowels, doubled
+  letters, a final "e" and s/z are set aside ("som"/"some", "chaunt"/"chant", "wisard"/
+  "wizard"). A different consonant is a different form, not a spelling: "shall"/"shalt",
+  "hath"/"has" are ``variant``. Copy-text stands. **Accepted by rule.**
 - ``check-scan``: every independent witness reads otherwise at this point. Possibly a
   transcription error in the copy-text, possibly an edition variant. No proposal: a person
   compares the scan page; if it is an error, the fix is an emendation with scan evidence.
@@ -20,6 +21,10 @@ Categories, decided mechanically from the collation results only:
   another version; the choice of version (and so of copy-text) is the owner's.
 - ``variant``: anything else: one witness, one reading. Proposed: copy-text stands, citing
   its edition.
+
+Rule acceptance (owner, 2026-12, through the planning session): ``supported`` and ``spelling``
+drafts are accepted when drafted, recorded as ``accepted_by: "rule"`` with the rule's name and
+the date. ``variant``, ``check-scan`` and ``version`` wait for the owner.
 
 The tool writes no poem text: readings are copied from the collation, scan URLs from the
 copy-text excerpt's own page markers.
@@ -42,6 +47,7 @@ from .importer import ANTHOLOGY, Paths, compute_level, read_front_matter, rederi
 from .normalize import normalize, word_chars
 
 DRAFTER = "Claude (agent draft)"
+RULES = {"supported": "independent-witness-agrees", "spelling": "same-word-spelling"}  # accepted by rule
 REVIEW = REPO / "canon" / "adjudications-review.md"
 
 
@@ -49,12 +55,53 @@ def _letters(s: str) -> str:
     return word_chars(s).casefold().replace(" ", "")
 
 
+# Short grammatical words that differ from each other by a vowel or a final e: "the"/"thy",
+# "his"/"has", "on"/"one" are different words, never spellings of one another.
+FORMS = frozenset("""a an and are art as be been did do does doth dost had has hast hath he her here
+hers his i in is it me mine my no nor not now o of oh on one or our so than that the thee their them
+then there these they thine this those thou thus thy to too two was wast we were where wert ye yet
+you your""".split())
+
+
+def _parts(word: str) -> tuple[str, list[str]]:
+    """(consonants, vowel groups): the consonant skeleton (doubled letters collapsed, z as s, w
+    after a vowel and y after the first letter counted as vowels) and the vowels before, between and
+    after its letters."""
+    w = _letters(word).replace("æ", "ae").replace("œ", "oe").replace("z", "s")
+    w = re.sub(r"(?<=[aeiouy])w", "u", w)
+    w = re.sub(r"(?<=.)y", "i", w)
+    w = re.sub(r"([^aeiou])\1+", r"\1", w)
+    groups = re.split(r"[^aeiou]", w)
+    return re.sub(r"[aeiou]", "", w), groups
+
+
+def _same_vowels(x: str, y: str) -> bool:
+    """One vowel group is a spelling of the other: equal, one adds letters to the other
+    ("chaunt"/"chant", "som"/"some", "lov'd"/"loved"), or the same letters reordered
+    ("Langour"/"Languor"). A different vowel ("sing"/"sang", "the"/"thy") is a different form."""
+    if x == y or not x or not y:
+        return True
+    short, long_ = sorted((x, y), key=len)
+    it = iter(long_)
+    return all(c in it for c in short) or sorted(x) == sorted(y)
+
+
 def _spelling_only(a: str, b: str) -> bool:
+    """Same words, spelled differently ('som'/'some'); not other forms ('shall'/'shalt',
+    'sing'/'sang', 'the'/'thy')."""
     wa, wb = a.split(), b.split()
     if not wa or len(wa) != len(wb):
         return False
-    return all(difflib.SequenceMatcher(None, _letters(x), _letters(y)).ratio() >= 0.75 and _letters(x)[:1] == _letters(y)[:1]
-               for x, y in zip(wa, wb))
+    for x, y in zip(wa, wb):
+        lx, ly = _letters(x), _letters(y)
+        if lx == ly:
+            continue
+        if not lx or not ly or lx[0] != ly[0] or (lx in FORMS and ly in FORMS):
+            return False
+        (cx, gx), (cy, gy) = _parts(x), _parts(y)
+        if not cx or cx != cy or not all(_same_vowels(p, q) for p, q in zip(gx, gy)):
+            return False
+    return True
 
 
 def scan_page(prov: dict, copy_text_line: str) -> str:
@@ -90,6 +137,9 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
     have = {(a["witness"], a["difference"]) for a in prov["adjudications"]}
     indep = [w for w in prov["witnesses"] if w.get("independent")]
     keys_by_witness = {w["locator"]: {d["key"] for d in w["substantive"]} for w in indep}
+    # copy-text lines on which a witness differs at all (a witness agrees on a line only if it
+    # has no difference there)
+    lines_by_witness = {w["locator"]: {d["copy_line"] for d in w["substantive"]} for w in indep}
     n_lines = max(1, prov["witnesses"][0]["lines"][0] if prov["witnesses"] else 1)
     ct = prov["copy_text"]
     new = []
@@ -105,7 +155,8 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
             if (w["locator"], d["key"]) in have:
                 continue
             others = [loc for loc in keys_by_witness if loc != w["locator"]]
-            agreeing = [loc for loc in others if d["key"] not in keys_by_witness[loc]]
+            agreeing = [loc for loc in others if d["key"] not in keys_by_witness[loc]
+                        and d["copy_line"] is not None and d["copy_line"] not in lines_by_witness[loc]]
             if version:
                 cat, proposal = "version", None
                 why = (f"this witness differs in {len(lines_hit)} of {n_lines} lines: another version of the poem. "
@@ -128,15 +179,16 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
                    "copy_text": d["copy_text"], "witness_text": d["witness_text"],
                    "proposal": proposal, "reason": why, "scan": scan_page(prov, d["copy_text"]),
                    "drafted_by": DRAFTER, "drafted": today, "accepted": False}
+            if cat in RULES:
+                rec.update(accepted=True, accepted_by="rule", rule=RULES[cat], accepted_on=today)
             new.append(rec)
-    if True:
-        prov["adjudications"].extend(new)
-        for w in prov["witnesses"]:
-            drafted = {a["difference"] for a in prov["adjudications"] if a["witness"] == w["locator"]}
-            for d in w["substantive"]:
-                if d["status"] == "open" and d["key"] in drafted:
-                    d["status"] = "drafted"
-        paths.provenance.write_bytes((json.dumps(prov, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
+    prov["adjudications"].extend(new)
+    for w in prov["witnesses"]:
+        drafted = {a["difference"] for a in prov["adjudications"] if a["witness"] == w["locator"]}
+        for d in w["substantive"]:
+            if d["status"] == "open" and d["key"] in drafted:
+                d["status"] = "drafted"
+    _relevel(poem_path, prov)
     return new
 
 
@@ -162,6 +214,12 @@ def accept(poem_path: Path, by: str, categories: list[str] | None = None, keys: 
             continue
         a.update(accepted=True, accepted_by=by, accepted_on=today)
         n += 1
+    return n, _relevel(poem_path, prov)
+
+
+def _relevel(poem_path: Path, prov: dict) -> int:
+    """Re-collate offline with the accepted adjudications; write provenance, level and tier."""
+    paths = Paths(poem_path.parent.name, poem_path.stem)
     _, body = rederive(poem_path)
     accepted = {(a["witness"], a["difference"]) for a in prov["adjudications"] if a.get("accepted")}
     for w in prov["witnesses"]:
@@ -179,7 +237,7 @@ def accept(poem_path: Path, by: str, categories: list[str] | None = None, keys: 
     if re.search(r"(?m)^tier: core(-pending)?$", text):
         text = re.sub(r"(?m)^tier: core(-pending)?$", "tier: " + ("core" if level >= 2 else "core-pending"), text, count=1)
     poem_path.write_bytes(text.encode("utf-8"))
-    return n, level
+    return level
 
 
 def review_sheet(out: Path = REVIEW) -> int:

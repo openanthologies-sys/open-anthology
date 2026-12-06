@@ -55,7 +55,7 @@
      "witness": "cheek",
      "copy_text": "And on thy cheeks a fading rose",
      "witness_text": "And on thy cheek a fading rose",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "19:sidelong->sideways",
@@ -65,7 +65,7 @@
      "witness": "sideways",
      "copy_text": "For sidelong would she bend, and sing",
      "witness_text": "For sideways would she lean, and sing",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "19:bend,->lean,",
@@ -75,7 +75,7 @@
      "witness": "lean,",
      "copy_text": "For sidelong would she bend, and sing",
      "witness_text": "For sideways would she lean, and sing",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "35:They->Who",
@@ -85,7 +85,7 @@
      "witness": "Who",
      "copy_text": "They cried—“La Belle Dame sans Merci",
      "witness_text": "Who cried—“La belle Dame sans Merci",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "41:is->",
@@ -157,7 +157,7 @@
      "witness": "fairy’s",
      "copy_text": "Full beautiful—a faery’s child,",
      "witness_text": "Full beautiful - a fairy’s child,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "20:faery’s->fairy’s",
@@ -167,7 +167,7 @@
      "witness": "fairy’s",
      "copy_text": "A faery’s song.",
      "witness_text": "A fairy’s song.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "41:is->",
@@ -199,7 +199,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
@@ -214,7 +217,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
@@ -229,7 +235,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
@@ -244,7 +253,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
@@ -289,7 +301,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
@@ -304,7 +319,10 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
