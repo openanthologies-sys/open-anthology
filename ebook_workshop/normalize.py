@@ -1,0 +1,449 @@
+"""Deterministic normalization of raw excerpts into the project's poem-text format.
+
+The published text of every poem is exactly ``normalize(excerpt)`` with its listed emendations
+applied (expansion plan §3.3). Normalization may only:
+
+- remove source markup and turn italics into ``_text_``;
+- convert straight quotes to curly ones, ``--`` to an em dash and spaced periods to an ellipsis;
+- turn the source's indentation into indent units (one unit = one leading space in the poem
+  file, rendered as 0.5em) relative to the poem's left edge;
+- drop line numbers and page furniture.
+
+It never changes a letter or digit: :func:`word_chars` of the input and output are equal, and
+the tests check this for every poem.
+
+Excerpt formats:
+
+``pg-text``       plain text from a Project Gutenberg file (``_italics_``, space indentation)
+``ws-text``       not used; Wikisource excerpts are HTML (``ws-html``)
+``ws-html``       a fragment of Wikisource's rendered HTML
+``se-xml``        one ``<article>`` (or ``<section>``) from a Standard Ebooks XHTML file
+``poetrydb-json`` a PoetryDB record (witness only)
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import unicodedata
+from dataclasses import dataclass, field
+from html.parser import HTMLParser
+from xml.etree import ElementTree as ET
+
+VERSION = "1"
+
+XHTML_NS = "http://www.w3.org/1999/xhtml"
+EPUB_NS = "http://www.idpf.org/2007/ops"
+
+# Words that begin with an elided letter; a leading straight apostrophe before them is an
+# apostrophe (’), not an opening quotation mark (‘).
+ELISIONS = {
+    "tis", "twas", "twere", "twill", "twould", "twixt", "tween", "em", "gainst", "neath", "mid",
+    "midst", "mongst", "scape", "til", "cause", "bout", "pon", "nough",
+}
+
+
+@dataclass
+class VLine:
+    text: str
+    indent: int = 0  # in units of 0.5em
+
+
+@dataclass
+class Parsed:
+    """A poem as stanzas of lines, before typography."""
+
+    stanzas: list[list[VLine]] = field(default_factory=list)
+    meta: dict = field(default_factory=dict)  # e.g. page qualities found in a Wikisource excerpt
+
+
+def word_chars(text: str) -> str:
+    """The letters and digits of a text, in order. Normalization must preserve this exactly."""
+    return "".join(c for c in unicodedata.normalize("NFC", text) if c.isalnum())
+
+
+# ---------------------------------------------------------------- typography
+
+_DQ_OPEN_AFTER = set(" \t([{—–-‘\n") | {""}
+_LETTER = re.compile(r"\w", re.UNICODE)
+
+
+def _curl_line(s: str) -> str:
+    out: list[str] = []
+    n = len(s)
+    for i, c in enumerate(s):
+        prev = s[i - 1] if i else ""
+        nxt = s[i + 1] if i + 1 < n else ""
+        if c == '"':
+            out.append("“" if prev in _DQ_OPEN_AFTER or prev == "“" else "”")
+        elif c == "'":
+            if prev and (prev.isalnum()) and nxt and nxt.isalnum():
+                out.append("’")  # inside a word: o'er, e'en, water'd
+            elif prev and not prev.isspace() and prev not in "([{—“‘_":
+                out.append("’")  # after a word or closing punctuation: closing quote or elision
+            else:
+                word = re.match(r"[A-Za-z]+", s[i + 1:])
+                if word and word.group().lower() in ELISIONS:
+                    out.append("’")
+                elif nxt.isdigit():
+                    out.append("’")  # '45
+                else:
+                    out.append("‘")
+        else:
+            out.append(c)
+    return "".join(out)
+
+
+def typography(text: str) -> str:
+    text = re.sub(r"[⁠﻿​]", "", text)  # invisible formatting characters
+    text = text.replace("--", "—")
+    text = re.sub(r"\.(?: \.){2,}", "…", text)
+    text = re.sub(r"\.\.\.", "…", text)
+    return _curl_line(text)
+
+
+# ---------------------------------------------------------------- formats
+
+_LINE_NUMBER = re.compile(r"\s{4,}\d{1,4}\s*$")
+_PG_PAGE = re.compile(r"^\s*\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?\s*$", re.I)
+
+
+def parse_pg_text(excerpt: str) -> Parsed:
+    stanzas: list[list[VLine]] = []
+    cur: list[VLine] = []
+    raw_lines = []
+    for raw in excerpt.replace("\r\n", "\n").split("\n"):
+        raw = raw.expandtabs(8).rstrip()
+        if _PG_PAGE.match(raw):
+            continue  # page furniture
+        raw = _LINE_NUMBER.sub("", raw)
+        raw_lines.append(raw)
+    nonblank = [l for l in raw_lines if l.strip()]
+    base = min((len(l) - len(l.lstrip(" ")) for l in nonblank), default=0)
+    for raw in raw_lines:
+        if not raw.strip():
+            if cur:
+                stanzas.append(cur)
+                cur = []
+            continue
+        ind = len(raw) - len(raw.lstrip(" ")) - base
+        cur.append(VLine(" ".join(raw.split()), ind))
+    if cur:
+        stanzas.append(cur)
+    return Parsed(stanzas)
+
+
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
+def _epub_type(el: ET.Element) -> str:
+    return el.get(f"{{{EPUB_NS}}}type", "")
+
+
+def parse_se_xml(excerpt: str) -> Parsed:
+    root = ET.fromstring(
+        f'<root xmlns="{XHTML_NS}" xmlns:epub="{EPUB_NS}">{excerpt}</root>'
+    )
+    stanzas: list[list[VLine]] = []
+
+    def text_of(el: ET.Element, top: bool = True) -> str:
+        parts = []
+        if el.text:
+            parts.append(el.text)
+        for ch in el:
+            tag = _local(ch.tag)
+            et = _epub_type(ch)
+            if "noteref" in et:
+                pass  # footnote reference: page furniture
+            elif tag in ("i", "em"):
+                inner = text_of(ch, False)
+                parts.append(f"_{inner}_" if inner.strip() else inner)
+            elif tag == "br":
+                parts.append("\n")
+            else:
+                parts.append(text_of(ch, False))
+            if ch.tail:
+                parts.append(ch.tail)
+        return "".join(parts)
+
+    def walk(el: ET.Element) -> None:
+        for ch in el:
+            tag = _local(ch.tag)
+            et = _epub_type(ch)
+            if tag in ("header", "hgroup", "h1", "h2", "h3", "h4", "h5", "h6") or "title" in et.split():
+                continue
+            if tag in ("footer",) or "z3998:signature" in et or "bridgehead" in et:
+                continue
+            if tag == "p":
+                lines: list[VLine] = []
+                spans = [c for c in ch if _local(c.tag) == "span"]
+                if spans:
+                    for sp in spans:
+                        cls = sp.get("class", "")
+                        m = re.search(r"\bi(\d+)\b", cls)
+                        text = " ".join(text_of(sp).split())
+                        if text:
+                            lines.append(VLine(text, 2 * int(m.group(1)) if m else 0))
+                else:
+                    for part in text_of(ch).split("\n"):
+                        if part.strip():
+                            lines.append(VLine(" ".join(part.split()), 0))
+                if lines:
+                    stanzas.append(lines)
+            else:
+                walk(ch)
+
+    articles = list(root)
+    walk(root if len(articles) != 1 else articles[0])
+    return Parsed(stanzas)
+
+
+_SKIP_CLASSES = (
+    "pagenum", "ws-noexport", "wst-header", "licenseContainer", "mw-references-wrap",
+    "reference", "mw-editsection", "noprint", "wst-sidenote", "ws-sidenote", "printfooter",
+)
+_BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "dd", "dt", "blockquote",
+          "center", "tr", "table", "ul", "ol", "dl", "section", "pre"}
+_VOID = {"br", "img", "hr", "meta", "link", "input", "wbr", "col", "source"}
+
+
+class _WSParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.stanzas: list[list[VLine]] = []
+        self.cur: list[VLine] = []
+        self.buf = ""
+        self.pending_indent = 0.0
+        self.skip_depth = 0
+        self.stack: list[tuple[str, bool]] = []
+        self.qualities: list[int] = []
+        self.pages: list[str] = []
+        self.blank_run = 0
+
+    # line and stanza management
+    def end_line(self, hard_break: bool) -> None:
+        text = self.buf
+        if text.strip():
+            leading = text[: len(text) - len(text.lstrip("     "))]
+            # ordinary spaces collapse in HTML; only non-breaking and fixed-width spaces indent
+            lead = sum({" ": 2, " ": 1}.get(c, 1) for c in leading if c != " ")
+            indent = round(self.pending_indent * 2) + lead
+            self.cur.append(VLine(" ".join(text.replace(" ", " ").split()), indent))
+            self.blank_run = 0
+        elif hard_break:
+            self.blank_run += 1
+            if self.blank_run >= 1 and self.cur:
+                self.end_stanza()
+        self.buf = ""
+        self.pending_indent = 0.0
+
+    def end_stanza(self) -> None:
+        if self.buf.strip():
+            self.end_line(False)
+        if self.cur:
+            self.stanzas.append(self.cur)
+            self.cur = []
+        self.buf = ""
+        self.pending_indent = 0.0
+
+    @staticmethod
+    def _em(style: str) -> float:
+        total = 0.0
+        for prop in ("margin-left", "padding-left", "margin-inline-start"):
+            m = re.search(prop + r"\s*:\s*([\d.]+)\s*em", style)
+            if m:
+                total += float(m.group(1))
+        return total
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "data-page-quality" in a:
+            try:
+                self.qualities.append(int(a["data-page-quality"]))
+            except ValueError:
+                pass
+            if a.get("data-page-name"):
+                self.pages.append(a["data-page-name"])
+        cls = a.get("class") or ""
+        skip = (
+            tag in ("style", "script", "figure", "sup", "noscript")
+            or any(c in cls for c in _SKIP_CLASSES)
+            or a.get("id") in ("headertemplate", "toc")
+            or "display:none" in (a.get("style") or "").replace(" ", "")
+        )
+        if tag in _VOID:
+            if tag == "br" and not self.skip_depth:
+                self.end_line(True)
+            return
+        if self.skip_depth or skip:
+            self.skip_depth += 1
+            self.stack.append((tag, True))
+            return
+        self.stack.append((tag, False))
+        if tag in _BLOCK:
+            self.end_stanza()
+        if tag in ("i", "em"):
+            self.buf += "_"
+        if tag == "span" and not self.buf.strip():
+            self.pending_indent += self._em(a.get("style") or "")
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in _VOID:
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag):
+        if tag in _VOID:
+            return
+        # pop to the matching tag (tolerate unbalanced fragments)
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] == tag:
+                _, skipped = self.stack[i]
+                del self.stack[i:]
+                break
+        else:
+            return
+        if skipped:
+            self.skip_depth = max(0, self.skip_depth - 1)
+            return
+        if tag in ("i", "em"):
+            if self.buf.endswith("_"):
+                self.buf = self.buf[:-1]  # empty italics
+            else:
+                # move trailing spaces outside the closing marker
+                stripped = self.buf.rstrip(" ")
+                self.buf = stripped + "_" + self.buf[len(stripped):]
+        if tag in _BLOCK:
+            self.end_stanza()
+
+    def handle_data(self, data):
+        if self.skip_depth:
+            return
+        data = data.replace("\n", " ").replace("​", "")
+        self.buf += data
+
+    def close(self):
+        super().close()
+        self.end_stanza()
+
+
+def parse_ws_html(excerpt: str) -> Parsed:
+    p = _WSParser()
+    p.feed(excerpt)
+    p.close()
+    stanzas = []
+    for st in p.stanzas:
+        lines = []
+        for l in st:
+            t = re.sub(r"(?<=\w)__(?=\w)", "", l.text)  # adjacent italic runs
+            t = re.sub(r"(^|\s)_\s+", r"_", t)  # opening marker before a space
+            lines.append(VLine(t.strip(), l.indent))
+        stanzas.append([l for l in lines if l.text])
+    stanzas = [s for s in stanzas if s]
+    base = min((l.indent for s in stanzas for l in s), default=0)
+    for s in stanzas:
+        for l in s:
+            l.indent -= base
+    return Parsed(stanzas, {"qualities": p.qualities, "pages": p.pages})
+
+
+def parse_poetrydb(excerpt: str) -> Parsed:
+    rec = json.loads(excerpt)
+    stanzas: list[list[VLine]] = []
+    cur: list[VLine] = []
+    for raw in rec["lines"]:
+        if not raw.strip():
+            if cur:
+                stanzas.append(cur)
+                cur = []
+            continue
+        cur.append(VLine(" ".join(raw.split()), len(raw) - len(raw.lstrip(" "))))
+    if cur:
+        stanzas.append(cur)
+    return Parsed(stanzas)
+
+
+PARSERS = {
+    "pg-text": parse_pg_text,
+    "se-xml": parse_se_xml,
+    "ws-html": parse_ws_html,
+    "poetrydb-json": parse_poetrydb,
+}
+
+
+def parse(excerpt: str, fmt: str) -> Parsed:
+    try:
+        parser = PARSERS[fmt]
+    except KeyError:
+        raise ValueError(f"unknown excerpt format {fmt!r}") from None
+    return _drop_section_numbers(parser(excerpt))
+
+
+_SECTION_NUMBER = re.compile(r"^_?(?:[IVXLC]+|\d{1,3})\.?_?$")
+
+
+def _drop_section_numbers(p: Parsed) -> Parsed:
+    """Section numbers on a line of their own ("II.", "3") are headings, not verse."""
+    st = [[l for l in s if not _SECTION_NUMBER.match(l.text)] for s in p.stanzas]
+    p.stanzas = [s for s in st if s]
+    return p
+
+
+def render(stanzas: list[list[VLine]]) -> str:
+    return "\n\n".join("\n".join(" " * l.indent + l.text for l in s) for s in stanzas) + "\n"
+
+
+def normalize(excerpt: str, fmt: str) -> str:
+    """Raw excerpt -> poem body text (without front matter)."""
+    parsed = parse(excerpt, fmt)
+    stanzas = [[VLine(typography(l.text), l.indent) for l in s] for s in parsed.stanzas]
+    return render(stanzas)
+
+
+# ---------------------------------------------------------------- emendations
+
+
+class EmendationError(ValueError):
+    pass
+
+
+def apply_emendations(body: str, emendations: list[dict]) -> str:
+    """Apply listed changes. Each: line (1-based, counting verse lines only), before, after."""
+    lines = body.split("\n")
+    verse_idx = [i for i, l in enumerate(lines) if l.strip()]
+    for em in emendations:
+        n = int(em["line"])
+        if not 1 <= n <= len(verse_idx):
+            raise EmendationError(f"emendation line {n} out of range")
+        i = verse_idx[n - 1]
+        if lines[i].count(em["before"]) != 1:
+            raise EmendationError(f"line {n}: {em['before']!r} must occur exactly once in {lines[i]!r}")
+        if not em.get("reason") or not em.get("evidence"):
+            raise EmendationError(f"line {n}: an emendation needs a reason and evidence")
+        lines[i] = lines[i].replace(em["before"], em["after"])
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- titles
+
+_SMALL = {"a", "an", "and", "as", "at", "but", "by", "for", "from", "in", "into", "nor", "o", "of",
+          "on", "or", "the", "to", "upon", "with", "o'er", "’er"}
+_ROMAN = re.compile(r"^(?=[MDCLXVI])M*(C[MD]|D?C{0,3})(X[CL]|L?X{0,3})(I[XV]|V?I{0,3})\.?$")
+
+
+def clean_title(raw: str) -> str:
+    """Turn a source heading into a title: drop markup and numbering, fix all-caps headings."""
+    t = raw.replace("_", " ").strip()
+    t = re.sub(r"^\d+\.\s*", "", t)  # "1. Cuckoo Song" (anthology numbering)
+    t = " ".join(t.split()).rstrip(".").strip()
+    if t.isupper() and not _ROMAN.match(t):
+        words = t.lower().split(" ")
+        out = []
+        for i, w in enumerate(words):
+            if i and w in _SMALL:
+                out.append(w)
+            else:
+                out.append(re.sub(r"^([^\w]*)(\w)", lambda m: m.group(1) + m.group(2).upper(), w))
+        t = " ".join(out)
+    return typography(t)

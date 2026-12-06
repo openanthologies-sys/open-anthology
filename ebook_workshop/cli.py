@@ -54,6 +54,39 @@ def cmd_kindle(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_import(args: argparse.Namespace) -> int:
+    from . import importer
+    from .fetch import Fetcher
+
+    f = Fetcher(offline=args.offline)
+    if args.batch:
+        return importer.import_batch(args.batch, f, only=args.only)
+    if not args.locator or not args.poet:
+        print("give a locator and --poet, or --batch FILE")
+        return 2
+    meta = {k: v for k, v in (kv.split("=", 1) for kv in args.meta)}
+    paths = importer.import_poem(
+        args.locator, args.poet, f, witnesses=args.witness, slug=args.slug, title=args.title,
+        title_from=args.title_from, extra_meta=meta,
+    )
+    print(f"wrote {paths.poem}")
+    return 0
+
+
+def cmd_verify(args: argparse.Namespace) -> int:
+    from . import report
+    from .fetch import Fetcher
+
+    return report.verify_all(Fetcher(offline=args.offline), args.poems, args.out)
+
+
+def cmd_find(args: argparse.Namespace) -> int:
+    from . import discover
+    from .fetch import Fetcher
+
+    return discover.find(Fetcher(), args.source, args.text, args.context)
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -79,6 +112,31 @@ def main(argv: list[str] | None = None) -> int:
     k = sub.add_parser("kindle", help="convert an EPUB to AZW3 with Calibre")
     k.add_argument("epub", type=Path)
     k.set_defaults(func=cmd_kindle)
+
+    i = sub.add_parser("import", help="import a poem from a locator (or a batch file of them)")
+    i.add_argument("locator", nargs="?")
+    i.add_argument("--poet")
+    i.add_argument("--witness", action="append", default=[])
+    i.add_argument("--slug")
+    i.add_argument("--title", help="editorial title, recorded as such (default: the source's heading)")
+    i.add_argument("--title-from", default="source", choices=["source", "first-line"])
+    i.add_argument("--meta", action="append", default=[], help="extra front matter key=value")
+    i.add_argument("--batch", type=Path, help="TOML file of [[poem]] entries")
+    i.add_argument("--only", action="append", default=[], help="with --batch: only these poet/slug ids")
+    i.add_argument("--offline", action="store_true")
+    i.set_defaults(func=cmd_import)
+
+    v = sub.add_parser("verify", help="re-extract, collate against witnesses, set levels, write report")
+    v.add_argument("poems", nargs="*", help="poet/slug ids (default: all)")
+    v.add_argument("-o", "--out", type=Path, default=Path("build"))
+    v.add_argument("--offline", action="store_true", help="use only cached sources")
+    v.set_defaults(func=cmd_verify)
+
+    fd = sub.add_parser("find", help="discovery: show where a line occurs in a source (for writing locators)")
+    fd.add_argument("source", help="pg:<n>, se:<repo>, or ws:<page title>")
+    fd.add_argument("text")
+    fd.add_argument("--context", type=int, default=12)
+    fd.set_defaults(func=cmd_find)
 
     args = ap.parse_args(argv)
     return args.func(args)

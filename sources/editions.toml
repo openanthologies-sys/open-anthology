@@ -1,0 +1,27 @@
+# Print editions behind each source used in the anthology, keyed as importer.source_key()
+# makes them: se:<repo>, pg:<ebook>, ws:<scan index file>, ws-page:<work>, lic:<file>.
+#
+# edition       citation of the print edition the transcription follows
+# edition_year  its year; `evidence` must show it (a title-page scan or catalog record)
+# family        transcription lineage; two sources of the same family are not independent
+# proofread     (PG only) why the transcription counts as proofread, with evidence
+#
+# Entries are written by people or agents after reading the title page; they are facts with
+# a source, not guesses. Leave a field out rather than guess it.
+
+[source."ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf"]
+edition = "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)"
+edition_year = 1826
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)"
+family = "ws:Blake Songs copy Z"
+
+[source."pg:66619"]
+edition = "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)"
+edition_year = 1931
+evidence = "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'"
+family = "pg:66619 (OBEV, Clarendon impression)"
+note = "Witness only: the impression transcribed is dated 1931."
+
+[source."pg:19221"]
+edition = "The Golden Treasury, ed. Francis Turner Palgrave"
+family = "pg:19221 (Golden Treasury)"

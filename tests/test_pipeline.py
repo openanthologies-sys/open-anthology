@@ -1,0 +1,267 @@
+"""Tests for the text pipeline: fetch, extract, normalize, import, collate (WP2-WP5)."""
+
+import hashlib
+import io
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from ebook_workshop import collate, extract, fetch, importer, normalize
+
+FIX = Path(__file__).resolve().parent / "fixtures"
+
+
+class FakeResponse(io.BytesIO):
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        self.close()
+
+
+def fixture_urls() -> dict[str, Path]:
+    keats = "https://raw.githubusercontent.com/standardebooks/john-keats_poetry/master/src/epub/"
+    return {
+        keats + "toc.xhtml": FIX / "se-toc.xhtml",
+        keats + "content.opf": FIX / "se-content.opf",
+        keats + "text/poetry.xhtml": FIX / "se-poetry.xhtml",
+        fetch.pg_dir(66619): FIX / "pg-listing.html",
+        fetch.pg_dir(66619) + "66619-0.txt": FIX / "pg-66619-0.txt",
+        fetch.wikisource_api({"action": "parse", "oldid": "16427527", "prop": "text|revid|displaytitle|templates"}):
+            FIX / "ws-tyger-parse.json",
+        "https://poetrydb.org/author/William%20Blake/title,author,lines.json": FIX / "poetrydb-blake.json",
+    }
+
+
+def fake_fetcher(tmp: Path, calls: list | None = None) -> fetch.Fetcher:
+    urls = fixture_urls()
+
+    def opener(req):
+        if calls is not None:
+            calls.append(req.full_url)
+        path = urls.get(req.full_url)
+        if path is None:
+            raise AssertionError(f"unexpected request {req.full_url}")
+        return FakeResponse(path.read_bytes())
+
+    return fetch.Fetcher(tmp / "cache", tmp / "manifest.json", opener=opener, delay=0)
+
+
+TYGER = ("wikisource:Songs of Innocence and of Experience (1826)/Songs of Experience/The Tyger@16427527"
+         "#start=Tyger%20Tyger%2C%20burning%20bright%2C&end=Dare%20frame%20thy%20fearful%20symmetry%3F")
+OBEV_TIGER = ("gutenberg:66619#start=Tiger%2C%20tiger%2C%20burning%20bright"
+              "&end=Dare%20frame%20thy%20fearful%20symmetry%3F&occurrence=1")
+
+
+class FetchTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def test_second_fetch_makes_no_request(self):
+        calls = []
+        f = fake_fetcher(self.tmp, calls)
+        url = fetch.pg_dir(66619)
+        a = f.get(url)
+        b = f.get(url)
+        self.assertEqual(a, b)
+        self.assertEqual(len(calls), 1)
+        # a new Fetcher on the same cache also makes no request
+        f2 = fake_fetcher(self.tmp, calls)
+        f2.get(url)
+        self.assertEqual(len(calls), 1)
+        manifest = json.loads((self.tmp / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest[url]["sha256"], hashlib.sha256(a).hexdigest())
+
+    def test_polite_delay_per_host(self):
+        now = [0.0]
+        slept = []
+        urls = list(fixture_urls())[:2]  # same host
+        f = fake_fetcher(self.tmp)
+        f.delay, f.clock = 2.0, (lambda: now[0])
+        f.sleep = lambda s: (slept.append(s), now.__setitem__(0, now[0] + s))
+        f.get(urls[0])
+        now[0] += 0.5
+        f.get(urls[1])
+        self.assertEqual(slept, [1.5])
+
+    def test_offline_refuses_network(self):
+        f = fetch.Fetcher(self.tmp / "c", self.tmp / "m.json", offline=True)
+        with self.assertRaises(fetch.FetchError):
+            f.get("https://example.org/x")
+
+    def test_user_agent_has_no_personal_details(self):
+        self.assertNotIn("@", fetch.USER_AGENT)
+
+    def test_locator_round_trip(self):
+        for s in (TYGER, OBEV_TIGER, "se:john-keats_poetry#to-autumn", "poetrydb:William Blake|Tyger Tyger"):
+            self.assertEqual(str(fetch.parse_locator(s)), s)
+        with self.assertRaises(fetch.LocatorError):
+            fetch.parse_locator("gutenberg:66619#start=x")  # no end anchor
+
+
+class ExtractTests(unittest.TestCase):
+    def setUp(self):
+        self.f = fake_fetcher(Path(tempfile.mkdtemp()))
+
+    def test_se(self):
+        ex = extract.extract("se:john-keats_poetry#to-autumn", self.f)
+        self.assertEqual(ex.title, "To Autumn")
+        body = normalize.normalize(ex.text, ex.fmt)
+        lines, starts = collate.verse_lines(body)
+        self.assertEqual((len(lines), starts), (33, [0, 11, 22]))
+        self.assertTrue(body.startswith("Season of mists and mellow fruitfulness,\n  Close bosom-friend"))
+
+    def test_pg_anchors(self):
+        ex = extract.extract(OBEV_TIGER, self.f)
+        self.assertEqual(len(collate.verse_lines(normalize.normalize(ex.text, ex.fmt))[0]), 24)
+
+    def test_pg_anchor_missing_or_ambiguous(self):
+        with self.assertRaises(extract.ExtractError):
+            extract.extract("gutenberg:66619#start=No%20such%20line&end=x", self.f)
+        # the refrain repeats the first line: without occurrence the anchor is ambiguous
+        with self.assertRaises(extract.ExtractError):
+            extract.extract("gutenberg:66619#start=Tiger%2C%20tiger%2C%20burning%20bright&end=x", self.f)
+
+    def test_wikisource_quality(self):
+        ex = extract.extract(TYGER, self.f)
+        self.assertEqual(ex.meta["page_qualities"], [3])
+        self.assertTrue(ex.meta["scan_pages"][0].startswith("Page:Songs of Innocence"))
+        body = normalize.normalize(ex.text, ex.fmt)
+        self.assertIn("What the hand dare sieze the fire?", body)  # the source's own spelling
+
+    def test_poetrydb_by_first_line_not_title(self):
+        ex = extract.extract("poetrydb:William Blake|Tyger Tyger, burning bright,", self.f)
+        self.assertEqual(ex.title, "The Tyger")
+        with self.assertRaises(extract.ExtractError):
+            extract.extract("poetrydb:William Blake|The Tyger", self.f)  # a title is not a first line
+
+
+class NormalizeTests(unittest.TestCase):
+    def test_quotes(self):
+        t = normalize.typography
+        self.assertEqual(t('"Alas!" quoth He'), "“Alas!” quoth He")
+        self.assertEqual(t("water'd heaven"), "water’d heaven")
+        self.assertEqual(t("'Tis the voice"), "’Tis the voice")
+        self.assertEqual(t("'twas brillig"), "’twas brillig")
+        self.assertEqual(t("o'er the hill"), "o’er the hill")
+        self.assertEqual(t("she said 'go'"), "she said ‘go’")
+        self.assertEqual(t("the lovers' vows"), "the lovers’ vows")
+
+    def test_dashes_and_ellipses(self):
+        self.assertEqual(normalize.typography("joy--impatient"), "joy—impatient")
+        self.assertEqual(normalize.typography("and so . . . on"), "and so … on")
+
+    def test_indentation_relative_to_left_edge(self):
+        body = normalize.normalize("    One\n      two\n\n    Three\n", "pg-text")
+        self.assertEqual(body, "One\n  two\n\nThree\n")
+
+    def test_line_numbers_and_section_numbers_dropped(self):
+        body = normalize.normalize("    I.\n    A line of verse here          10\n", "pg-text")
+        self.assertEqual(body, "A line of verse here\n")
+
+    def test_never_changes_a_letter(self):
+        samples = [
+            ("    'Tis --- o'er \"the\" . . . _hill_ 1066\n", "pg-text"),
+            ((FIX / "pg-66619-0.txt").read_text(encoding="utf-8").split("***")[2], "pg-text"),
+        ]
+        for text, fmt in samples:
+            out = normalize.normalize(text, fmt)
+            src = normalize.word_chars(text.replace("I.\n", ""))
+            self.assertEqual(normalize.word_chars(out), normalize.word_chars(normalize.render(normalize.parse(text, fmt).stanzas)))
+            self.assertTrue(set(normalize.word_chars(out)) <= set(src))
+
+    def test_emendation_needs_evidence(self):
+        with self.assertRaises(normalize.EmendationError):
+            normalize.apply_emendations("a b\n", [{"line": 1, "before": "a", "after": "x"}])
+        out = normalize.apply_emendations("a b\n", [{"line": 1, "before": "a", "after": "x", "reason": "r", "evidence": "u"}])
+        self.assertEqual(out, "x b\n")
+
+    def test_clean_title(self):
+        self.assertEqual(normalize.clean_title("_489._ _The Tiger_"), "The Tiger")
+        self.assertEqual(normalize.clean_title("ODE ON A GRECIAN URN."), "Ode on a Grecian Urn")
+
+
+class CollateTests(unittest.TestCase):
+    """Regression tests for the findings of research §1.7, plus planted changes."""
+
+    POEM = "Tyger Tyger, burning bright,\nIn the forests of the night;\n\nAnd water'd heaven with their tears:\nWhat dread hand? & what dread feet?\n"
+
+    def test_punctuation_and_capitals_are_accidental(self):
+        w = "Tyger! tyger burning bright\nIn the Forests of the Night,\n\nAnd water'd heaven with their tears.\nWhat dread hand, & what dread feet!\n"
+        c = collate.collate(self.POEM, w)
+        self.assertEqual(c.substantive, [])
+        self.assertEqual(c.accidental, 4)
+
+    def test_ampersand_elision_dash_and_quotes_are_accidental(self):
+        w = "Tyger Tyger, burning bright,\nIn the forests of the night;\n\nAnd watered heaven with their tears:\nWhat dread hand?—and what “dread” feet?\n"
+        self.assertEqual(collate.collate(self.POEM, w).substantive, [])
+
+    def test_planted_word_change_is_substantive(self):
+        w = self.POEM.replace("forests", "forest")
+        c = collate.collate(self.POEM, w)
+        self.assertEqual(len(c.substantive), 1)
+        self.assertEqual((c.substantive[0].copy_line, c.substantive[0].copy_words, c.substantive[0].witness_words),
+                         (2, "forests", "forest"))
+
+    def test_missing_line_is_substantive(self):
+        w = "\n".join(l for l in self.POEM.split("\n") if "forests" not in l)
+        self.assertEqual(len(collate.collate(self.POEM, w).substantive), 1)
+
+    def test_stanza_spacing_is_accidental(self):
+        c = collate.collate(self.POEM, self.POEM.replace("\n\n", "\n"))
+        self.assertEqual(c.substantive, [])
+        self.assertTrue(c.stanza_breaks_differ)
+
+    def test_hyphenation_is_accidental(self):
+        self.assertEqual(collate.collate("Close bosom-friend of the sun\n", "Close bosom friend of the sun\n").substantive, [])
+
+
+class ImportTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.f = fake_fetcher(self.tmp)
+        self.patches = [
+            mock.patch.object(importer, "ANTHOLOGY", self.tmp / "anthology"),
+            mock.patch.object(importer, "EXCERPTS", self.tmp / "sources" / "excerpts"),
+            mock.patch.object(importer, "REPO", self.tmp),
+        ]
+        for p in self.patches:
+            p.start()
+        self.editions = {
+            "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf":
+                {"edition": "Songs (1826)", "edition_year": 1826, "family": "ws:blake"},
+            "pg:66619": {"edition": "OBEV", "family": "pg:66619"},
+        }
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+
+    def run_import(self, witnesses):
+        return importer.import_poem(TYGER, "william-blake", self.f, witnesses=witnesses, slug="the-tyger",
+                                    editions=self.editions)
+
+    def test_import_is_byte_identical_and_levels(self):
+        paths = self.run_import(["gutenberg:66619", "poetrydb:William Blake|Tyger Tyger, burning bright,"])
+        first = {p: p.read_bytes() for p in self.tmp.rglob("*") if p.is_file() and "cache" not in p.parts}
+        self.run_import(["gutenberg:66619", "poetrydb:William Blake|Tyger Tyger, burning bright,"])
+        second = {p: p.read_bytes() for p in self.tmp.rglob("*") if p.is_file() and "cache" not in p.parts}
+        first.pop(self.tmp / "manifest.json", None), second.pop(self.tmp / "manifest.json", None)
+        self.assertEqual(first, second)
+        prov = json.loads(paths.provenance.read_text(encoding="utf-8"))
+        self.assertEqual(prov["level"], 2)
+        self.assertEqual(prov["witnesses"][0]["locator"], OBEV_TIGER)
+        self.assertFalse(prov["witnesses"][1]["independent"])  # PoetryDB never counts
+        body, derived = importer.rederive(paths.poem)
+        self.assertEqual(body, derived)
+
+    def test_same_family_witness_does_not_give_level_2(self):
+        self.editions["pg:66619"]["family"] = "ws:blake"
+        paths = self.run_import(["gutenberg:66619"])
+        self.assertEqual(json.loads(paths.provenance.read_text(encoding="utf-8"))["level"], 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
