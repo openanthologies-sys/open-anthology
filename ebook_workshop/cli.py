@@ -141,7 +141,8 @@ def cmd_canon(args: argparse.Namespace) -> int:
     elif args.action == "choose":
         from . import choose
 
-        rows = choose.choose(args.n, args.per_poet)
+        rows = choose.choose(args.n, args.per_poet, present_reserve=args.present_reserve,
+                             require_located=args.require_located)
         print(f"{len(rows)} rows in {choose.OUT.relative_to(choose.CANON.parent)}")
         return canon.coverage_report(str(choose.OUT))
     return 0
@@ -229,6 +230,8 @@ def main(argv: list[str] | None = None) -> int:
     cn.add_argument("-n", type=int, default=100, help="choose: how many works")
     cn.add_argument("--per-poet", type=int, default=3, help="choose: at most this many works per poet")
     cn.add_argument("--offline", action="store_true")
+    cn.add_argument("--present-reserve", type=int, default=40, help="choose: places for the best present-day works")
+    cn.add_argument("--require-located", action="store_true", help="choose: only works with a located copy-text")
     cn.add_argument("--no-pageviews", action="store_true")
     cn.add_argument("--selection", default="anthology", help="coverage of: 'anthology' (imported poems), 'core', or a CSV of work_ids")
     cn.set_defaults(func=cmd_canon)

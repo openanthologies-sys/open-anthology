@@ -1121,7 +1121,8 @@ def wikidata_works(fetcher: Fetcher, poet_qids: list[str]) -> list[dict]:
 
 
 # English and its historical forms and Scots; a work in one of these counts as English-language.
-ENGLISH = {"Q1860", "Q36395", "Q14549", "Q42365", "Q1472196"}
+ENGLISH = {"Q1860", "Q36395", "Q14549", "Q42365", "Q1472196",
+           "Q7976", "Q7979"}  # American and British English (Song of Myself is P407 Q7976)
 # Citizenships taken as English-speaking when neither the work's nor the author's language is stated.
 ENGLISH_COUNTRIES = {"Q145", "Q161885", "Q179876", "Q215530", "Q27", "Q30", "Q16", "Q408", "Q664", "Q766",
                      "Q230791", "Q174193", "Q21", "Q25", "Q22", "Q754", "Q258", "Q26", "Q31747", "Q1033", "Q244"}
@@ -1144,7 +1145,8 @@ def _xsd_year(v: str) -> str:
 def wikidata_poems(fetcher: Fetcher) -> list[dict]:
     """canon/signals/wikidata-poems.csv: English-language poems with an English Wikipedia article.
 
-    One SPARQL query (cached): items that are poems (P31 or P7937, with subclasses), with an
+    One SPARQL query (cached): items that are poems (P31 or P7937, with subclasses; or P31 "poetry",
+    Q474090, as Dulce et Decorum Est is), with an
     author born before 1910 and an enwiki article. Language is decided here, in order: the
     work's P407; else the author's P1412; else the author's citizenship (P27). `published` is
     the earliest P577 year at year precision or better; `published_note` flags a conflict.
@@ -1155,6 +1157,7 @@ def wikidata_poems(fetcher: Fetcher) -> list[dict]:
  (GROUP_CONCAT(DISTINCT ?wlang; separator=' ') AS ?wlangs) (GROUP_CONCAT(DISTINCT ?alang; separator=' ') AS ?alangs)
  (GROUP_CONCAT(DISTINCT ?cit; separator=' ') AS ?cits) (GROUP_CONCAT(DISTINCT ?kind; separator=' ') AS ?kinds) WHERE {
  { ?work wdt:P7937/wdt:P279* wd:Q5185279 } UNION { ?work wdt:P31/wdt:P279* wd:Q5185279 }
+ UNION { ?work wdt:P31 wd:Q474090 }
  ?article schema:about ?work ; schema:isPartOf <https://en.wikipedia.org/> .
  ?work wdt:P50 ?author . ?author wdt:P569 ?born . FILTER(YEAR(?born) < 1910)
  OPTIONAL { ?author wdt:P570 ?died }

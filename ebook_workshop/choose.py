@@ -28,6 +28,19 @@ Rules (owner, 2026-12):
 - Forms are tagged only where checkable: an ode or elegy named in the title (14-line sonnets
   are tagged at import, from the line count).
 
+- Places for present-day readership (planning session, 2026-12): after the floors, the
+  ``present_reserve`` best works by present-day score alone (pageviews, sitelinks, teaching)
+  are taken, so a poem no period anthology printed (The Raven, The Road Not Taken) can be
+  chosen; the rest of the places go by combined score.
+- Poems of one sequence (Wikidata P361: Shakespeare's sonnets) count against a cap of
+  ``per_sequence``, with no exemption.
+- A work known only from Wikidata (no indexed anthology prints it) needs a located copy-text
+  (a ``[[poem]]`` with ``work_id`` and ``copy`` in canon/imports/*.toml) of at most
+  ``MAX_WHOLE_LINES`` lines, or an ``excerpt``. Its year may come from that entry
+  (``published`` with ``pub_evidence``: the copy-text edition's title page).
+- ``require_located``: choose only located works (the final run), so nothing is chosen that
+  cannot be imported.
+
 Overrides (``include``/``exclude``) are kept when the file is regenerated.
 """
 
@@ -41,6 +54,24 @@ from .canon import CANON, coverage, period_of, read_csv, write_csv
 from .importer import ANTHOLOGY
 
 OUT = CANON / "core-selection.csv"
+IMPORTS = CANON / "imports"
+MAX_WHOLE_LINES = 300  # longer, and a work known only from Wikidata needs a named excerpt
+
+
+def located() -> dict[str, dict]:
+    """work_id -> drafted or hand-pointed import entry with a copy-text locator."""
+    out: dict[str, dict] = {}
+    for f in sorted(IMPORTS.glob("*.toml")):
+        for e in tomllib.loads(f.read_text(encoding="utf-8")).get("poem", []):
+            if e.get("work_id") and e.get("copy"):
+                out.setdefault(e["work_id"], e)
+    return out
+
+
+def _sequence(w: dict) -> str:
+    """The Wikidata item of the book a poem is part of (from pub_evidence), or ''."""
+    m = re.match(r"wikidata:(Q\d+) P577 \(P361 of", w.get("pub_evidence", ""))
+    return m.group(1) if m else ""
 HEADER = ["work_id", "title", "first_line", "poet_slug", "chosen_for", "rank", "total", "historical", "present",
           "pageviews", "sitelinks", "anthologies", "first_published", "pub_evidence", "period", "regions",
           "region_evidence", "voices", "territory", "forms", "form_evidence", "wikidata", "enwiki", "override", "note"]
@@ -81,7 +112,8 @@ def territory(died: int | None, published: int | None, as_of: int, anonymous: bo
     return {(True, True): "both", (True, False): "life70-only", (False, True): "us-only"}.get((life, us), "")
 
 
-def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
+def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: int = 40, per_sequence: int = 2,
+           require_located: bool = False) -> list[dict]:
     book = tomllib.loads((ANTHOLOGY / "book.toml").read_text(encoding="utf-8"))
     periods, as_of = book.get("periods", []), int(book["as_of"])
     targets = tomllib.loads((CANON / "coverage-targets.toml").read_text(encoding="utf-8"))
@@ -91,6 +123,16 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     old = {r["work_id"]: r for r in read_csv(out)} if out.exists() else {}
     excluded = {w for w, r in old.items() if r.get("override") == "exclude"}
     included = [w for w, r in old.items() if r.get("override") == "include" and w in works]
+    loc = located()
+    # imported poems are located too (their batch entry may predate work_id)
+    from .importer import read_front_matter
+    by_qid = {w["wikidata"]: k for k, w in works.items() if w.get("wikidata")}
+    for f in (ANTHOLOGY / "poems").glob("*/*.txt"):
+        m = read_front_matter(f)
+        k = m.get("work_id") or by_qid.get(m.get("wikidata", ""))
+        if k:
+            loc.setdefault(k, {"copy": m.get("copy_text", ""), "published": m.get("published", ""),
+                               "pub_evidence": m.get("pub_evidence", ""), "imported": f"{f.parent.name}/{f.stem}"})
 
     def info(wid: str) -> dict:
         w = works[wid]
@@ -98,6 +140,9 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
         p = poets.get(slug, {})
         anon = slug == "anonymous"
         pub = _int(w.get("first_published", "")) if w.get("pub_evidence") else None
+        e = loc.get(wid, {})
+        if pub is None and e.get("pub_evidence") and str(e.get("published", "")).isdigit():
+            pub = int(e["published"])  # from the located copy-text's edition (an upper bound)
         bound = None if pub is not None else printed_by(wid)
         return {"slug": slug, "title": w["title"], "published": pub, "bound": bound,
                 "period": "anonymous" if anon else period_of(_int(p.get("born", "")), periods),
@@ -118,16 +163,26 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     def blocked(wid: str) -> str:
         """Why a work cannot be selected ('' if it can)."""
         w, i = works[wid], info(wid)
-        if i["published"] is None and not w.get("anthologies", "").strip():
+        if require_located and wid not in loc:
+            return "no copy-text located"
+        # a candidate run lets a work in whose year (and so territory) is to come from the
+        # copy-text it is located in; the final run (require_located) does not
+        open_year = i["published"] is None and not require_located
+        if i["published"] is None and not w.get("anthologies", "").strip() and not open_year:
             return "no sourced first-publication year"
-        if not i["territory"]:
+        if not i["territory"] and not open_year:
             return "not in the public domain in any territory"
         if w.get("book_kind") and not w.get("excerpt"):
             return f"a book ({w['book_kind']}); name an excerpt to make it a candidate"
         if not w.get("anthologies", "").strip() and not w.get("excerpt"):
-            # known only from Wikidata: nothing shows the poem is short enough to print whole
-            # (Paradise Lost, Confessio Amantis), and authorship is unchecked against a book
-            return "printed whole in no indexed anthology; name an excerpt, or override after checking its length"
+            # known only from Wikidata: the located copy-text shows whether it is short enough to
+            # print whole (Paradise Lost and Confessio Amantis are not), and who wrote it
+            e = loc.get(wid)
+            if not e and require_located:
+                return "known only from Wikidata: locate a copy-text to show its length"
+            e = e or {}
+            if e.get("lines") and int(e["lines"]) > MAX_WHOLE_LINES:
+                return f"{e['lines']} lines: name an excerpt"
         return ""
 
     # a work sharing its Wikipedia article with an earlier one is the same poem
@@ -148,16 +203,30 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
     present = {s["work_id"] for s in ranked if float(s["present"]) > 0}
     chosen: dict[str, str] = {}
     per: dict[str, int] = {}
+    per_seq: dict[str, int] = {}
 
     def take(wid: str, why: str) -> bool:
         if wid in chosen:
             return False
         slug = works[wid]["poet_slug"]
-        if per.get(slug, 0) >= per_poet and wid not in exempt and why != "override" and slug != "anonymous":
-            return False
+        seq = _sequence(works[wid])
+        if why != "override":
+            if per.get(slug, 0) >= per_poet and wid not in exempt and slug != "anonymous":
+                return False
+            if seq and per_seq.get(seq, 0) >= per_sequence:
+                return False
         chosen[wid] = why
         per[slug] = per.get(slug, 0) + 1
+        if seq:
+            per_seq[seq] = per_seq.get(seq, 0) + 1
         return True
+
+    def locate_note(wid: str) -> str:
+        e = loc.get(wid)
+        if not e:
+            return "no copy-text located yet" + ("" if works[wid].get("anthologies", "").strip()
+                                                 else " (known only from Wikidata: length unchecked)")
+        return "imported as " + e["imported"] if e.get("imported") else ""
 
     def pending(wid: str) -> str:
         i = info(wid)
@@ -198,6 +267,12 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                 have += 1
         if have < want:
             unmet.append(f"period={p}: {have} of {want} works")
+    reserved = 0
+    for s in sorted((s for s in ranked if s["work_id"] in present), key=lambda s: -float(s["present"])):
+        if reserved >= present_reserve or len(chosen) >= n:
+            break
+        if take(s["work_id"], "present"):
+            reserved += 1
     for s in ranked:
         if len(chosen) >= n:
             break
@@ -219,7 +294,7 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT) -> list[dict]:
                      "form_evidence": old.get(wid, {}).get("form_evidence") or ("title" if title_forms(i["title"]) else ""),
                      "wikidata": w.get("wikidata", ""), "enwiki": w.get("enwiki", ""),
                      "override": old.get(wid, {}).get("override", ""),
-                     "note": blocked(wid) if why == "override" else pending(wid)})
+                     "note": blocked(wid) if why == "override" else (pending(wid) or locate_note(wid))})
     for wid in excluded:
         if wid in works and wid not in chosen:
             i = info(wid)

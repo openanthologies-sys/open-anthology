@@ -28,11 +28,11 @@ claude-mckay/if-we-must-die,1,Q39045609,item
 claude-mckay/to-the-white-fiends,1,Q109561709,1.00
 clement-clarke-moore/a-vtstt-from-st-nicholas,23,Q1704645,item
 dante-gabriel-rossetti/the-blessed-damozel,3,Q124743823,item
-edgar-allan-poe/to-helen,8,Q7810956,1.00
+edgar-allan-poe/to-helen,8,Q7810956,item
 edgar-allan-poe/annabel-lee,38,Q564072,item
 edmund-sears/christmas-carols,11,Q1094974,item
 edwin-arlington-robinson/miniver-cheevy,2,Q6867730,item
-edwin-arlington-robinson/richard-cory,3,Q7324910,1.00
+edwin-arlington-robinson/richard-cory,3,Q7324910,item
 emily-dickinson/the-railway-train,2,Q5980190,item
 epes-sargent/a-life-on-the-ocean-wave,2,Q4657737,item
 eugene-field/wynken-blynken-and-nod,4,Q2870460,item
@@ -46,7 +46,7 @@ george-sterling/the-black-vulture-2,1,Q122828240,item
 h-d/oread,1,Q7100987,item
 henry-wadsworth-longfellow/the-childrens-hour,3,Q9357886,item
 james-whitcomb-riley/little-orphant-annie,4,Q6651249,item
-james-whitcomb-riley/the-raggedy-man,2,Q7759275,1.00
+james-whitcomb-riley/the-raggedy-man,2,Q7759275,item
 john-donne/the-dream,1,Q7730908,item
 john-donne/death,6,Q2088281,item
 john-donne/song,1,Q124338480,item
@@ -128,7 +128,7 @@ rudyard-kipling/recessional,4,Q7302393,item
 rudyard-kipling/the-betrothed,1,Q7717395,item
 rupert-brooke/the-old-vicarage-grantchester,2,Q18162794,item
 samuel-taylor-coleridge/kubla-khan,31,Q1089037,item
-samuel-taylor-coleridge/the-rime-of-the-ancient-mariner,39,Q708177,1.00
+samuel-taylor-coleridge/the-rime-of-the-ancient-mariner,39,Q708177,item
 samuel-taylor-coleridge/time-real-and-imaginary,2,Q111956707,item
 sarah-josepha-hale/marys-lamb,19,Q1360987,item
 siegfried-sassoon/they,1,Q7783636,item
@@ -209,11 +209,13 @@ j-r-r-tolkien/the-sea-bell,2,Q263171,item
 henry-wadsworth-longfellow/the-song-of-hiawatha,26,Q279486,item
 william-shakespeare/sonnet-105,11,Q303219,item
 john-dryden/absalom-and-achitophel,8,Q331718,item
+j-r-r-tolkien/errantry,3,Q331898,item
 j-r-r-tolkien/the-man-in-the-moon-stayed-up-too,2,Q331937,item
 j-r-r-tolkien/the-mewlips,2,Q331976,item
 j-r-r-tolkien/fastitocalon,3,Q332027,item
 j-r-r-tolkien/bilbos-last-song,18,Q334475,item
 alexander-pope/an-essay-on-criticism,9,Q482427,item
+j-r-r-tolkien/the-lay-of-leithian,7,Q501792,item
 j-r-r-tolkien/the-lay-of-aotrou-and-itroun,12,Q504502,item
 j-r-r-tolkien/a-walking-song,3,Q504965,item
 j-r-r-tolkien/all-that-is-gold-does-not-glitter,2,Q516094,item
@@ -239,6 +241,7 @@ kurt-schwitters/ursonate,3,Q735269,item
 william-shakespeare/sonnet-93,12,Q742433,item
 william-shakespeare/sonnet-49,13,Q745646,item
 william-shakespeare/sonnet-25,13,Q763277,item
+wilfred-owen/dulce-et-decorum-est,12,Q766381,item
 william-shakespeare/sonnet-16,15,Q776950,item
 rudyard-kipling/the-white-mans-burden,28,Q908734,item
 walter-scott/marmion,8,Q919929,item
@@ -256,6 +259,7 @@ geoffrey-chaucer/the-pardoners-tale,9,Q1116798,item
 george-meredith/the-lark-ascending,1,Q1128601,item
 timothy-daniel-sullivan/god-save-ireland,11,Q1188152,item
 william-shakespeare/a-lovers-complaint,14,Q1195233,item
+edgar-allan-poe/eldorado,12,Q1230994,item
 lord-byron/don-juan,30,Q1245187,item
 rudyard-kipling/mandalay,13,Q1247778,item
 lewis-carroll/the-walrus-and-the-carpenter,13,Q1290846,item
@@ -290,6 +294,7 @@ edmund-spenser/amoretti,5,Q2036107,item
 lord-byron/the-curse-of-minerva,4,Q2037310,item
 william-shakespeare/sonnet-20,15,Q2067597,item
 john-keats/endymion,10,Q2083848,item
+edgar-allan-poe/the-bells,8,Q2087131,item
 alfred-tennyson/the-lady-of-shalott,25,Q2091538,item
 geoffrey-chaucer/the-legend-of-good-women,9,Q2125810,item
 william-shakespeare/sonnet-89,13,Q2129330,item
@@ -317,6 +322,7 @@ william-shakespeare/sonnet-153,12,Q2538872,item
 william-shakespeare/sonnet-2,15,Q2542577,item
 william-shakespeare/sonnet-17,18,Q2542610,item
 geoffrey-chaucer/the-canons-yeomans-tale,7,Q2542635,item
+edgar-allan-poe/al-aaraaf,8,Q2568463,item
 william-blake/the-chimney-sweeper,4,Q2587725,item
 cynewulf/christ-ii,5,Q2622656,item
 henry-wadsworth-longfellow/evangeline,14,Q2625102,item
@@ -387,6 +393,7 @@ walter-scott/the-lay-of-the-last-minstrel,6,Q3223881,item
 john-henry-newman/the-dream-of-gerontius,4,Q3227304,item
 john-henry-newman/lead-kindly-light,9,Q3228615,item
 walter-scott/the-bridal-of-triermain,4,Q3232602,item
+edgar-allan-poe/a-dream-within-a-dream,16,Q3232663,item
 robert-frost/stopping-by-woods-on-a-snowy-evening,14,Q3278047,item
 alexander-pope/ode-on-solitude,2,Q3349118,item
 joseph-m-scriven/what-a-friend-we-have-in-jesus,15,Q3364742,item
@@ -397,6 +404,7 @@ geoffrey-chaucer/the-clerks-tale,7,Q3408374,item
 percy-bysshe-shelley/queen-mab,7,Q3414011,item
 elizabeth-i-of-england/on-monsieurs-departure,3,Q3435136,item
 robert-browning/soliloquy-of-the-spanish-cloister,2,Q3489486,item
+walt-whitman/song-of-myself,11,Q3490350,item
 william-shakespeare/sonnet-101,11,Q3490502,item
 william-shakespeare/sonnet-102,11,Q3490503,item
 william-shakespeare/sonnet-103,11,Q3490504,item
@@ -459,7 +467,9 @@ william-shakespeare/to-the-queen,5,Q3612304,item
 geoffrey-chaucer/anelida-and-arcite,5,Q3616595,item
 elizabeth-barrett-browning/aurora-leigh,6,Q3629872,item
 t-s-eliot/burnt-norton,7,Q3647427,item
+sara-teasdale/there-will-come-soft-rains,7,Q3647792,item
 edgar-allan-poe/tamerlane,8,Q3656381,item
+edgar-allan-poe/the-city-in-the-sea,11,Q3657057,item
 elizabeth-barrett-browning/casa-guidi-windows,2,Q3661113,item
 t-s-eliot/east-coker,5,Q3717657,item
 william-blake/the-book-of-thel,7,Q3794461,item
@@ -485,6 +495,7 @@ william-blake/to-tirzah,3,Q4206201,item
 thomas-moore/the-last-rose-of-summer,10,Q4373876,item
 oscar-wilde/the-harlots-house,3,Q4537680,item
 emily-dickinson/a-bird-came-down-the-walk,3,Q4655478,item
+emily-bronte/a-death-scene,2,Q4656355,item
 jonathan-swift/a-description-of-a-city-shower,3,Q4656399,item
 percy-bysshe-shelley/a-dirge,2,Q4656480,item
 william-blake/a-divine-image,1,Q4656520,item
@@ -495,6 +506,7 @@ william-cullen-bryant/a-forest-hymn,3,Q4656836,item
 wallace-stevens/a-high-toned-old-christian-woman,1,Q4657298,item
 william-blake/a-little-girl-lost,2,Q4657810,item
 wilfred-owen/a-new-heaven,2,Q4658510,item
+walt-whitman/a-noiseless-patient-spider,2,Q4658656,item
 william-blake/a-poison-tree,3,Q4658939,item
 robert-frost/a-question,1,Q4659085,item
 john-wilmot-2nd-earl-of-rochester/a-satyr-against-reason-and-mankind,1,Q4659341,item
@@ -564,6 +576,7 @@ algernon-charles-swinburne/dolores,3,Q5289498,item
 wallace-stevens/domination-of-black,1,Q5290323,item
 matthew-arnold/dover-beach,3,Q5302469,item
 samuel-taylor-coleridge/dura-navis,2,Q5316110,item
+c-s-lewis/dymer,2,Q5318841,item
 samuel-taylor-coleridge/easter-holidays,2,Q5329888,item
 eliza-s-craven-green/ellan-vannin,2,Q5364626,item
 alexander-pope/eloisa-to-abelard,8,Q5367068,item
@@ -572,6 +585,7 @@ lord-byron/english-bards-and-scotch-reviewers,2,Q5378179,item
 alexander-pope/epistle-to-dr-arbuthnot,3,Q5383617,item
 robert-burns/epitaph-for-james-smith,1,Q5383670,item
 lord-byron/epitaph-to-a-dog,2,Q5383673,item
+edgar-allan-poe/eulalie,7,Q5408733,item
 henry-wadsworth-longfellow/excelsior,5,Q5419457,item
 wallace-stevens/explanation,1,Q5421244,item
 wallace-stevens/fabliau-of-florida,1,Q5427948,item
@@ -609,6 +623,7 @@ emily-dickinson/i-heard-a-fly-buzz-when-i-died,3,Q5980172,item
 emily-dickinson/i-taste-a-liquor-never-brewed,3,Q5980230,item
 gertrude-stein/if-i-told-him-a-completed-portrait-of,2,Q5990527,item
 william-butler-yeats/in-memory-of-eva-gore-booth-and-con,1,Q6010004,item
+alfred-tennyson/in-memoriam-a-h-h,11,Q6010009,item
 david-jones/in-parenthesis,5,Q6010393,item
 henry-romaine-pattengill/in-the-sweet-by-and-by,5,Q6012994,item
 george-robert-sims/in-the-workhouse-christmas-day,2,Q6013098,item
@@ -640,6 +655,7 @@ william-blake/london,5,Q6669771,item
 wallace-stevens/lunar-paraphrase,1,Q6703684,item
 edwin-arlington-robinson/merlin,3,Q6819755,item
 wallace-stevens/metaphors-of-a-magnifico,1,Q6823120,item
+william-wordsworth/michael,2,Q6828035,item
 william-blake/milton,6,Q6861538,item
 wilfred-owen/miners,1,Q6864439,item
 samuel-taylor-coleridge/monody-on-the-death-of-chatterton,2,Q6901561,item
@@ -670,6 +686,8 @@ oliver-wendell-holmes/old-ironsides,2,Q7084278,item
 william-blake/on-anothers-sorrow,2,Q7090893,item
 william-butler-yeats/on-being-asked-for-a-war-poem,1,Q7091263,item
 wallace-stevens/on-the-manner-of-addressing-clouds,1,Q7091413,item
+walt-whitman/ones-self-i-sing,1,Q7092269,item
+walt-whitman/one-hour-to-madness-and-joy,1,Q7092734,item
 james-southall-wilson/our-alma-mater,1,Q7110550,item
 robert-frost/out-out,2,Q7111378,item
 walt-whitman/out-of-the-cradle-endlessly-rocking,1,Q7111731,item
@@ -680,10 +698,12 @@ henry-wadsworth-longfellow/paul-reveres-ride,7,Q7153196,item
 william-wordsworth/peter-bell,2,Q7172759,item
 lewis-carroll/phantasmagoria,2,Q7180521,item
 gerard-manley-hopkins/pied-beauty,1,Q7191467,item
+walt-whitman/pioneers-o-pioneers,1,Q7196850,item
 wallace-stevens/ploughing-on-sunday,1,Q7205149,item
 william-butler-yeats/politics,2,Q7225172,item
 william-shakespeare/procreation-sonnets,4,Q7247484,item
 e-e-cummings/puella-mea,4,Q7258491,item
+william-carlos-williams/raleigh-was-right,2,Q7286962,item
 william-wordsworth/resolution-and-independence,1,Q7315692,item
 alfred-tennyson/ring-out-wild-bells,5,Q7334729,item
 patrick-joseph-hartigan/said-hanrahan,1,Q7399898,item
@@ -703,6 +723,8 @@ john-betjeman/slough,2,Q7541463,item
 john-greenleaf-whittier/snow-bound-a-winter-idyl,1,Q7548132,item
 matthew-arnold/sohrab-and-rustum,5,Q7554817,item
 charles-wesley/soldiers-of-christ-arise,7,Q7557424,item
+walt-whitman/song-of-the-open-road,2,Q7561170,item
+edgar-allan-poe/sonnet-to-science,4,Q7561961,item
 rudyard-kipling/the-sons-of-martha,3,Q7562325,item
 w-h-auden/spain,3,Q7572848,item
 alfred-tennyson/st-simeon-stylites,2,Q7591679,item
@@ -766,9 +788,11 @@ robert-frost/the-gift-outright,1,Q7736406,item
 rudyard-kipling/the-gods-of-the-copybook-headings,3,Q7736942,item
 qu-yuan/the-great-summons,4,Q7737959,item
 william-ross-wallace/the-hand-that-rocks-the-cradle,4,Q7738713,item
+edgar-allan-poe/the-haunted-palace,6,Q7739028,item
 bret-harte/the-heathen-chinee,3,Q7739250,item
 francis-thompson/the-hound-of-heaven,2,Q7740462,item
 wallace-stevens/the-idea-of-order-at-key-west,1,Q7741332,item
+william-wordsworth/the-idiot-boy,2,Q7741358,item
 wallace-stevens/the-jack-rabbit,1,Q7742808,item
 richard-francis-burton/the-kasidah,2,Q7744002,item
 anonymous/the-knight-and-the-shepherds-daughter,4,Q7744841,item
@@ -845,6 +869,7 @@ wallace-stevens/theory,1,Q7782407,item
 william-cowper/there-is-a-fountain-filled-with-blood,6,Q7782752,item
 emily-dickinson/there-is-a-pain-so-utter,1,Q7782821,item
 wallace-stevens/thirteen-ways-of-looking-at-a-blackbird,1,Q7785177,item
+walt-whitman/this-dust-was-once-the-man,6,Q7785687,item
 matthew-arnold/thyrsis,2,Q7799784,item
 alfred-tennyson/tithonus,4,Q7809961,item
 alfred-edward-housman/to-an-athlete-dying-young,1,Q7810827,item
@@ -862,6 +887,7 @@ henry-lawson/up-the-country,1,Q7898100,item
 wallace-stevens/valley-candle,1,Q7911985,item
 hart-crane/voyages,1,Q7942475,item
 isaac-watts/shall-wisdom-cry-aloud,2,Q7973167,item
+walt-whitman/when-lilacs-last-in-the-dooryard-bloomd,4,Q7992653,item
 richard-garnett/where-corals-lie,2,Q7993193,item
 lewis-carroll/you-are-old-father-william,6,Q8056885,item
 t-s-eliot/gerontion,5,Q10289249,item
@@ -883,6 +909,7 @@ mikhail-lermontov/the-fugitive,4,Q16385766,item
 w-h-auden/horae-canonicae,2,Q16386090,item
 william-blake/the-human-abstract,3,Q16386150,item
 percy-bysshe-shelley/hymn-to-intellectual-beauty,2,Q16386171,item
+walt-whitman/i-sing-the-body-electric,1,Q16386202,item
 andrew-barton-paterson/in-defence-of-the-bush,1,Q16386282,item
 wallace-stevens/invective-against-swans,1,Q16386385,item
 william-blake/laughing-song,2,Q16386627,item
@@ -892,6 +919,7 @@ naomi-w-randall/i-am-a-child-of-god,1,Q16846057,item
 william-butler-yeats/swifts-epitaph,2,Q16937320,item
 john-cowper-powys/over-the-hill,1,Q16947502,item
 muhammad-iqbal/lab-pe-aati-hai-dua,4,Q16956992,item
+walt-whitman/prayer-of-columbus,1,Q16965571,item
 william-morris/the-earthly-paradise,2,Q16976022,item
 theodore-roethke/the-waking,1,Q16976630,item
 aleister-crowley/white-stains,1,Q17016526,item
@@ -1017,6 +1045,7 @@ james-hogg/lock-the-door-lariston,1,Q89591583,item
 john-audelay/the-three-dead-kings,1,Q94072246,item
 robert-burns/the-holy-tulzie,1,Q94581265,item
 robert-louis-stevenson/from-a-railway-carriage,1,Q96378770,item
+edwin-arlington-robinson/reuben-bright,2,Q96401664,item
 vita-sackville-west/the-land,1,Q96409415,item
 francis-brett-young/the-island,1,Q98078436,item
 robert-burns/o-that-i-had-neer-been-married,1,Q104810846,item

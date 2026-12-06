@@ -9845,6 +9845,42 @@
   "bytes": 46319,
   "fetched": "2026-12-06"
  },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fp+%3Fv+WHERE+%7B+VALUES+%3Fw+%7B+wd%3AQ3490350+wd%3AQ5156720+wd%3AQ766381+%7D+%3Fw+%3Fp+%3Fv+.+FILTER%28%3Fp+IN+%28wdt%3AP407%2C+wdt%3AP50%2C+wdt%3AP31%2C+wdt%3AP7937%2C+wdt%3AP361%2C+wdt%3AP577%29%29+%7D&format=json": {
+  "file": "bf51adfa03f71f6d68558efd.bin",
+  "sha256": "7087df01f496da991efd8103d37450622a455cb7b8b3bf841496aacf0dc79879",
+  "bytes": 3807,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fwl+%3Fp31+%3Fp31l+%3Fform+%3Fa+%3Fal+%3Fpub+WHERE+%7B+%3Fart+schema%3Aabout+%3Fw+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+%3B+schema%3Aname+%22Composed+upon+Westminster+Bridge%2C+September+3%2C+1802%22%40en+.%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP31+%3Fp31+.+%3Fp31+rdfs%3Alabel+%3Fp31l+FILTER%28lang%28%3Fp31l%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP7937+%3Fform+%7D%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP50+%3Fa+.+%3Fa+rdfs%3Alabel+%3Fal+FILTER%28lang%28%3Fal%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP577+%3Fpub+%7D+%7D&format=json": {
+  "file": "87cdbe17508fa3b276849e45.bin",
+  "sha256": "0d6bcf9aba7d814e805c944ae699504a1e868418778341eb4f3cd0ab79007ae9",
+  "bytes": 578,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fwl+%3Fp31+%3Fp31l+%3Fform+%3Fa+%3Fal+%3Fpub+WHERE+%7B+%3Fart+schema%3Aabout+%3Fw+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+%3B+schema%3Aname+%22Dulce+et+Decorum+est%22%40en+.%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP31+%3Fp31+.+%3Fp31+rdfs%3Alabel+%3Fp31l+FILTER%28lang%28%3Fp31l%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP7937+%3Fform+%7D%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP50+%3Fa+.+%3Fa+rdfs%3Alabel+%3Fal+FILTER%28lang%28%3Fal%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP577+%3Fpub+%7D+%7D&format=json": {
+  "file": "029237ecdbd421d4c93b37c3.bin",
+  "sha256": "38344d1bd53b14435aef2dc7d206f6bb92758befe475cba00c38e79ad566cf6f",
+  "bytes": 847,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fwl+%3Fp31+%3Fp31l+%3Fform+%3Fa+%3Fal+%3Fpub+WHERE+%7B+%3Fart+schema%3Aabout+%3Fw+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+%3B+schema%3Aname+%22Song+of+Myself%22%40en+.%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP31+%3Fp31+.+%3Fp31+rdfs%3Alabel+%3Fp31l+FILTER%28lang%28%3Fp31l%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP7937+%3Fform+%7D%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP50+%3Fa+.+%3Fa+rdfs%3Alabel+%3Fal+FILTER%28lang%28%3Fal%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP577+%3Fpub+%7D+%7D&format=json": {
+  "file": "7dde497c187aae6ab92214a3.bin",
+  "sha256": "57155f529d255714371ef9933be30564a24b33cab3b091e6d8a6785d1df8c5f6",
+  "bytes": 955,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fwl+%3Fp31+%3Fp31l+%3Fform+%3Fa+%3Fal+%3Fpub+WHERE+%7B+%3Fart+schema%3Aabout+%3Fw+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+%3B+schema%3Aname+%22The+Love+Song+of+J.+Alfred+Prufrock%22%40en+.%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP31+%3Fp31+.+%3Fp31+rdfs%3Alabel+%3Fp31l+FILTER%28lang%28%3Fp31l%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP7937+%3Fform+%7D%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP50+%3Fa+.+%3Fa+rdfs%3Alabel+%3Fal+FILTER%28lang%28%3Fal%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP577+%3Fpub+%7D+%7D&format=json": {
+  "file": "4f624c57ed9f6dcbfec566e7.bin",
+  "sha256": "28cd2e9cca302962fd5e24b20b8ecb95897b6163a49c5f039afeb2f05cc3f41b",
+  "bytes": 794,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fw+%3Fwl+%3Fp31+%3Fp31l+%3Fform+%3Fa+%3Fal+%3Fpub+WHERE+%7B+%3Fart+schema%3Aabout+%3Fw+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+%3B+schema%3Aname+%22We+Wear+the+Mask%22%40en+.%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP31+%3Fp31+.+%3Fp31+rdfs%3Alabel+%3Fp31l+FILTER%28lang%28%3Fp31l%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP7937+%3Fform+%7D%0A++++++OPTIONAL+%7B+%3Fw+wdt%3AP50+%3Fa+.+%3Fa+rdfs%3Alabel+%3Fal+FILTER%28lang%28%3Fal%29%3D%27en%27%29+%7D+OPTIONAL+%7B+%3Fw+wdt%3AP577+%3Fpub+%7D+%7D&format=json": {
+  "file": "baf4ae5b0dcd1ce4023e06c2.bin",
+  "sha256": "df7d21f5d6af808eb8d13736299115f6717a7bc66c10fc5898263a5288fa1845",
+  "bytes": 805,
+  "fetched": "2026-12-06"
+ },
  "https://query.wikidata.org/sparql?query=SELECT+%3Fwork+%3Fauthor+%3Fborn+%3Fdied+%3Farticle+%3Fsl+%3Fws+%3Fdate+%3Fprec+%3Ffl+%3Ftitle+%3Flabel%0A+%28GROUP_CONCAT%28DISTINCT+%3Fwlang%3B+separator%3D%27+%27%29+AS+%3Fwlangs%29+%28GROUP_CONCAT%28DISTINCT+%3Falang%3B+separator%3D%27+%27%29+AS+%3Falangs%29%0A+%28GROUP_CONCAT%28DISTINCT+%3Fcit%3B+separator%3D%27+%27%29+AS+%3Fcits%29+WHERE+%7B%0A+%7B+%3Fwork+wdt%3AP7937%2Fwdt%3AP279%2A+wd%3AQ5185279+%7D+UNION+%7B+%3Fwork+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ5185279+%7D%0A+%3Farticle+schema%3Aabout+%3Fwork+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.%0A+%3Fwork+wdt%3AP50+%3Fauthor+.+%3Fauthor+wdt%3AP569+%3Fborn+.+FILTER%28YEAR%28%3Fborn%29+%3C+1910%29%0A+OPTIONAL+%7B+%3Fauthor+wdt%3AP570+%3Fdied+%7D%0A+%3Fwork+wikibase%3Asitelinks+%3Fsl+.%0A+OPTIONAL+%7B+%3Fwsa+schema%3Aabout+%3Fwork+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikisource.org%2F%3E+.+BIND%28%3Fwsa+AS+%3Fws%29+%7D%0A+OPTIONAL+%7B+%3Fwork+p%3AP577%2Fpsv%3AP577+%5B+wikibase%3AtimeValue+%3Fdate+%3B+wikibase%3AtimePrecision+%3Fprec+%5D+%7D%0A+OPTIONAL+%7B+%3Fwork+wdt%3AP1922+%3Ffl+%7D+OPTIONAL+%7B+%3Fwork+wdt%3AP1476+%3Ftitle+%7D%0A+OPTIONAL+%7B+%3Fwork+rdfs%3Alabel+%3Flabel+.+FILTER%28LANG%28%3Flabel%29+%3D+%27en%27%29+%7D%0A+OPTIONAL+%7B+%3Fwork+wdt%3AP407+%3Fwlang+%7D+OPTIONAL+%7B+%3Fauthor+wdt%3AP1412+%3Falang+%7D+OPTIONAL+%7B+%3Fauthor+wdt%3AP27+%3Fcit+%7D%0A%7D+GROUP+BY+%3Fwork+%3Fauthor+%3Fborn+%3Fdied+%3Farticle+%3Fsl+%3Fws+%3Fdate+%3Fprec+%3Ffl+%3Ftitle+%3Flabel&format=json": {
   "file": "42695a98bc377a021b829e30.bin",
   "sha256": "c18bda1c90409bcef8ece725c31e5f0412570f08381b39031b80beffb5fb47f5",
@@ -9861,6 +9897,12 @@
   "file": "e5ba40def366891f584abee9.bin",
   "sha256": "e7671c238ae27c66309e330ef357328471f757644e806ec0188e103f5d2219dd",
   "bytes": 4203986,
+  "fetched": "2026-12-06"
+ },
+ "https://query.wikidata.org/sparql?query=SELECT+%3Fwork+%3Fauthor+%3Fborn+%3Fdied+%3Farticle+%3Fsl+%3Fws+%3Fdate+%3Fprec+%3Ffl+%3Ftitle+%3Flabel+%3Fmlabel+%3Falabel+%3Fmalabel%0A+%28GROUP_CONCAT%28DISTINCT+%3Fwlang%3B+separator%3D%27+%27%29+AS+%3Fwlangs%29+%28GROUP_CONCAT%28DISTINCT+%3Falang%3B+separator%3D%27+%27%29+AS+%3Falangs%29%0A+%28GROUP_CONCAT%28DISTINCT+%3Fcit%3B+separator%3D%27+%27%29+AS+%3Fcits%29+%28GROUP_CONCAT%28DISTINCT+%3Fkind%3B+separator%3D%27+%27%29+AS+%3Fkinds%29+WHERE+%7B%0A+%7B+%3Fwork+wdt%3AP7937%2Fwdt%3AP279%2A+wd%3AQ5185279+%7D+UNION+%7B+%3Fwork+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ5185279+%7D%0A+UNION+%7B+%3Fwork+wdt%3AP31+wd%3AQ474090+%7D%0A+%3Farticle+schema%3Aabout+%3Fwork+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.%0A+%3Fwork+wdt%3AP50+%3Fauthor+.+%3Fauthor+wdt%3AP569+%3Fborn+.+FILTER%28YEAR%28%3Fborn%29+%3C+1910%29%0A+OPTIONAL+%7B+%3Fauthor+wdt%3AP570+%3Fdied+%7D%0A+%3Fwork+wikibase%3Asitelinks+%3Fsl+.%0A+OPTIONAL+%7B+%3Fwsa+schema%3Aabout+%3Fwork+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikisource.org%2F%3E+.+BIND%28%3Fwsa+AS+%3Fws%29+%7D%0A+OPTIONAL+%7B+%3Fwork+p%3AP577%2Fpsv%3AP577+%5B+wikibase%3AtimeValue+%3Fdate+%3B+wikibase%3AtimePrecision+%3Fprec+%5D+%7D%0A+OPTIONAL+%7B+%3Fwork+wdt%3AP1922+%3Ffl+%7D+OPTIONAL+%7B+%3Fwork+wdt%3AP1476+%3Ftitle+%7D%0A+OPTIONAL+%7B+%3Fwork+rdfs%3Alabel+%3Flabel+.+FILTER%28LANG%28%3Flabel%29+%3D+%27en%27%29+%7D%0A+OPTIONAL+%7B+%3Fwork+rdfs%3Alabel+%3Fmlabel+.+FILTER%28LANG%28%3Fmlabel%29+%3D+%27mul%27%29+%7D%0A+OPTIONAL+%7B+%3Fauthor+rdfs%3Alabel+%3Falabel+.+FILTER%28LANG%28%3Falabel%29+%3D+%27en%27%29+%7D%0A+OPTIONAL+%7B+%3Fauthor+rdfs%3Alabel+%3Fmalabel+.+FILTER%28LANG%28%3Fmalabel%29+%3D+%27mul%27%29+%7D%0A+OPTIONAL+%7B+%3Fwork+wdt%3AP407+%3Fwlang+%7D+OPTIONAL+%7B+%3Fauthor+wdt%3AP1412+%3Falang+%7D+OPTIONAL+%7B+%3Fauthor+wdt%3AP27+%3Fcit+%7D%0A+OPTIONAL+%7B+%7B+%3Fwork+wdt%3AP31+%3Fkind+%7D+UNION+%7B+%3Fwork+wdt%3AP7937+%3Fkind+%7D+%7D%0A%7D+GROUP+BY+%3Fwork+%3Fauthor+%3Fborn+%3Fdied+%3Farticle+%3Fsl+%3Fws+%3Fdate+%3Fprec+%3Ffl+%3Ftitle+%3Flabel+%3Fmlabel+%3Falabel+%3Fmalabel&format=json": {
+  "file": "5f8a98a9547971aafe60375f.bin",
+  "sha256": "ed08da765e8dc2f44766fcc8197cfe912cbc6b46ab1686a604a2c6047ee3017a",
+  "bytes": 4259532,
   "fetched": "2026-12-06"
  },
  "https://query.wikidata.org/sparql?query=SELECT+%3Fwork+%3Flabel+%3Fauthor+%3Farticle+%3Fsl+%3Fdate+%3Ffl+WHERE+%7B+VALUES+%3Fauthor+%7B+wd%3AQ108676641+wd%3AQ108676865+wd%3AQ109456945+wd%3AQ109500717+wd%3AQ109695110+wd%3AQ109725444+wd%3AQ109854506+wd%3AQ109854790+wd%3AQ109854943+wd%3AQ109855358+wd%3AQ109859825+wd%3AQ109888313+wd%3AQ110873448+wd%3AQ110907605+wd%3AQ110981496+wd%3AQ110981523+wd%3AQ112122630+wd%3AQ112175968+wd%3AQ112177372+wd%3AQ113467647+wd%3AQ113512432+wd%3AQ113512466+wd%3AQ113519282+wd%3AQ120381491+wd%3AQ123851028+wd%3AQ129749636+wd%3AQ131757397+wd%3AQ133752813+wd%3AQ138003673+wd%3AQ140473939+wd%3AQ141112741+%7D+%3Fwork+wdt%3AP50+%3Fauthor+.+%3Farticle+schema%3Aabout+%3Fwork+%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E+.+%3Fwork+wikibase%3Asitelinks+%3Fsl+.+OPTIONAL+%7B+%3Fwork+wdt%3AP577+%3Fdate+%7D+OPTIONAL+%7B+%3Fwork+wdt%3AP1922+%3Ffl+%7D+%3Fwork+rdfs%3Alabel+%3Flabel+.+FILTER%28LANG%28%3Flabel%29+%3D+%27en%27%29+%7D&format=json": {
@@ -12347,6 +12389,12 @@
   "bytes": 2039,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Death-Scene/monthly/2025010100/2025123100": {
+  "file": "41be9cb534b542a9d550667c.bin",
+  "sha256": "cf2ad53c588541ce1a9e5658372d8348f056a848f291ea75cb0f2448838f93e9",
+  "bytes": 1823,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Death_in_the_Bush/monthly/2025010100/2025123100": {
   "file": "e3783da1fb85295adb781750.bin",
   "sha256": "63ae974761c0247285ca10826dda7a7c6d14288f0ba607fdf7d9cbb6fa889b54",
@@ -12369,6 +12417,12 @@
   "file": "6621acc80b7e53fde68de3d8.bin",
   "sha256": "b479b91c1d9da41cc0a03941996ff3265eece15409b00e22e87a95506ef59a12",
   "bytes": 1835,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Dream_Within_a_Dream/monthly/2025010100/2025123100": {
+  "file": "867d215a2a1c0bca88acc31c.bin",
+  "sha256": "d05d4fbbe9da14c2b66f10150056d29323129f3c29ea25ff765e5387229b3508",
+  "bytes": 1943,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Dream_of_Fair_Women/monthly/2025010100/2025123100": {
@@ -12453,6 +12507,12 @@
   "file": "2fe98ad3c2398bb04f06421d.bin",
   "sha256": "74cfab6534fcca14c2964e431124ab54bd0c1e47e5dfbd56cc526aa523d74542",
   "bytes": 312,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Noiseless_Patient_Spider/monthly/2025010100/2025123100": {
+  "file": "67adb9a3750a4d7486f3a6c8.bin",
+  "sha256": "f630acd641e39ab65face4259bf112088df3065f1b17507aa8f04a961458b4cb",
+  "bytes": 1979,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/A_Poem_Upon_the_Late_Glorious_Successes/monthly/2025010100/2025123100": {
@@ -12627,6 +12687,12 @@
   "file": "3d00b7406d67f87b8a1542fe.bin",
   "sha256": "3f80e833ad82ec51f5cd94bb72b182bada02421db51c17b3edb5ccd59ee44c61",
   "bytes": 1835,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Al_Aaraaf/monthly/2025010100/2025123100": {
+  "file": "b1bdcc1db48caf94591b78ec.bin",
+  "sha256": "0747b26334dcbf0835d43cbc7c2ced00c4608339887f1c440e782f0e3d95286d",
+  "bytes": 1787,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Alastor%2C_or_The_Spirit_of_Solitude/monthly/2025010100/2025123100": {
@@ -13307,10 +13373,22 @@
   "bytes": 1991,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dulce_et_Decorum_est/monthly/2025010100/2025123100": {
+  "file": "6e29a0f109df560c60ff385b.bin",
+  "sha256": "cfad4e8a0bc97bc588b014001986f890775fed266d1341b2a30937618d7be091",
+  "bytes": 1929,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dura_Navis/monthly/2025010100/2025123100": {
   "file": "48caa03279a0509ebfef52ab.bin",
   "sha256": "ded5bd752d95c012f908f4825d7a8c5d7f0c221f05031342258fcd44638289b1",
   "bytes": 1775,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Dymer_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "6aa905fd0eee2e054a33429e.bin",
+  "sha256": "f5f982fa6391d27a7e4171661d03d83193891c5bd06e508b63bab3035e90510d",
+  "bytes": 1811,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Earthy_Anecdote/monthly/2025010100/2025123100": {
@@ -13341,6 +13419,12 @@
   "file": "966741d871af42975f24ce4c.bin",
   "sha256": "c2530f998be790f57fdd1718e1b145550e32de899720eda99f9b391076a10648",
   "bytes": 2086,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Eldorado_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "0a35cfbbefafffb2454da989.bin",
+  "sha256": "e0333a480003d4e239ca5764efe07afcc451d0bf14e321a9139b80336b69e800",
+  "bytes": 1859,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Elegy_Written_in_a_Country_Churchyard/monthly/2025010100/2025123100": {
@@ -13419,6 +13503,18 @@
   "file": "9df8b3e330df07d2cd6d0b4b.bin",
   "sha256": "0bc3555e223421e3fade02202c8baaa5b153a32a424a56da409542cb960f7106",
   "bytes": 1871,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Errantry/monthly/2025010100/2025123100": {
+  "file": "d61ef551cd1264af6bcfaf7a.bin",
+  "sha256": "7bcd69f8acf0629f318ad4a5c9771b05533c843d18afbb074b9cd04eebd4c984",
+  "bytes": 1769,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Eulalie/monthly/2025010100/2025123100": {
+  "file": "a2f785b87a4b3e8cb4801fd8.bin",
+  "sha256": "92bec645feb45c3983e106332c114641b84966c687124bfc06a5d429b78cda33",
+  "bytes": 1751,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Evangeline/monthly/2025010100/2025123100": {
@@ -13883,6 +13979,12 @@
   "bytes": 1895,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/I_Sing_the_Body_Electric/monthly/2025010100/2025123100": {
+  "file": "e7514dc408c337fabb5f999c.bin",
+  "sha256": "ada98ee38f7cbb43e434838b6a9bc98c964511659ad40df425fa643bfd87de8b",
+  "bytes": 1967,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/I_Wandered_Lonely_as_a_Cloud/monthly/2025010100/2025123100": {
   "file": "4b990e9e944d65e282975f6b.bin",
   "sha256": "4b52018007b0073866b5b6c3c87614f8c3434441b9041eff7baa98917c1317f8",
@@ -13965,6 +14067,12 @@
   "file": "5d4fb7ac2ad228dd988804f8.bin",
   "sha256": "85aa48b842170e598dd9524265ffd1d10c3a2de8c489869fc7bb9bab2ad423fa",
   "bytes": 1907,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/In_Memoriam_A.H.H./monthly/2025010100/2025123100": {
+  "file": "73c91f1c1a767e886e934326.bin",
+  "sha256": "373d035b75dce24730cc6376f2c101f29e2b8dc9be685a4d0b3a77af402dcebb",
+  "bytes": 1895,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/In_Memory_of_Eva_Gore-Booth_and_Con_Markiewicz/monthly/2025010100/2025123100": {
@@ -14471,6 +14579,12 @@
   "bytes": 1943,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Michael_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "3001dfbe1fa2cd80838fa500.bin",
+  "sha256": "c06af1364ca744eeb02b9ebf0f726b737e917c9643e16b9c378a3c048a5eecf0",
+  "bytes": 1836,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Middleton%27s_Rouseabout/monthly/2025010100/2025123100": {
   "file": "d7c3ae61102ee8a67181113d.bin",
   "sha256": "30dc6f62079b683b3a8fc3cf20c1f3b920f5e236cc104fecd5a71632072432d2",
@@ -14849,6 +14963,18 @@
   "bytes": 2088,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/One%27s_Self_I_Sing/monthly/2025010100/2025123100": {
+  "file": "5d7c68a847ffb215bc78f223.bin",
+  "sha256": "54657b1d6ccaae81065a1b10d366dd986339faf022798af238d63b128ee3238b",
+  "bytes": 1870,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/One_Hour_to_Madness_and_Joy/monthly/2025010100/2025123100": {
+  "file": "7bedaee05ee5cb539d688953.bin",
+  "sha256": "2bbf0e87cb9aa618c4871b67eaffee256f5d80314a3f92829863202727e1fcb9",
+  "bytes": 1979,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/One_Word_is_Too_Often_Profaned/monthly/2025010100/2025123100": {
   "file": "9be138023c5504a2fa48f7b6.bin",
   "sha256": "8342f3d2fa3bc47fb2b875b3ba546fde95ddea7138d2731dde5f2adf9c0342ea",
@@ -15011,6 +15137,12 @@
   "bytes": 1835,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pioneers%21_O_Pioneers%21/monthly/2025010100/2025123100": {
+  "file": "1126ca2a5b1e7b88187475a2.bin",
+  "sha256": "9cb902a091bd68c5a7869df7baec7d332b10aee2496e5e0567fd9be387cbdd38",
+  "bytes": 1919,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Pity_this_busy_monster%2C_manunkind/monthly/2025010100/2025123100": {
   "file": "adfa6de3d1c8a01bb9d2527a.bin",
   "sha256": "70780fc0541437fdbeb268f466abbff665cb4fa17c3fcda63b169638442ee8a1",
@@ -15053,6 +15185,12 @@
   "bytes": 1969,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Prayer_of_Columbus/monthly/2025010100/2025123100": {
+  "file": "6cf99adeb0a39a37e2532f84.bin",
+  "sha256": "fc66087248d927aa5b26d33d88fcacc24035ca63a0ba6071a70124869b4ea3e3",
+  "bytes": 1873,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Procreation_sonnets/monthly/2025010100/2025123100": {
   "file": "8ed1dfabccb1a991c4f41107.bin",
   "sha256": "1ce25c14e0510cb13ba26e064bbeb3e0d7ed4d0676e5d1e308d791d909e7015b",
@@ -15083,6 +15221,12 @@
   "bytes": 1835,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Raleigh_Was_Right/monthly/2025010100/2025123100": {
+  "file": "8a614c6c1a2d27625a825bfb.bin",
+  "sha256": "acf82d832b95e72eb6e7ae4018c7acd481452b1c786f9004e736cba4e021997d",
+  "bytes": 1870,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Recessional_%28poem%29/monthly/2025010100/2025123100": {
   "file": "b50d32fe8f554b2ea5a8a217.bin",
   "sha256": "7a90d2bf7b5a869585a0873bcf5bc6e7aa210e20e3cfdabe4ed9e0bed06f82c1",
@@ -15105,6 +15249,12 @@
   "file": "2e6ac3b4ffdfe2f620c712e0.bin",
   "sha256": "5c64bef76d68fcfd840f79d277766c4b0d8db31e744be2ef55fed70f59484108",
   "bytes": 1992,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Reuben_Bright/monthly/2025010100/2025123100": {
+  "file": "ee729ddcbf478f5aecf3b14a.bin",
+  "sha256": "e483842b9a3032466d1210b5617faf9da4e8aeaae0b226640ce432c3c2766ab2",
+  "bytes": 1823,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Richard_Cory/monthly/2025010100/2025123100": {
@@ -15375,6 +15525,18 @@
   "file": "f1f46df3872006f210a0b09f.bin",
   "sha256": "e99eeed06df0ed591817941bcf3bdb70414c34524e5a15e1105715d5d87cb133",
   "bytes": 317,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Song_of_Myself/monthly/2025010100/2025123100": {
+  "file": "0b98e204200101be42df680c.bin",
+  "sha256": "211660897efbe1381d00e39171469f5e4559d09de17a24c324859a523786ff71",
+  "bytes": 1850,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Song_of_the_Open_Road_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "b2d0b443e4e4371ac470c6e7.bin",
+  "sha256": "b89a5d3c6c21b20bc1e63bc4f4ed532db0fb5c24ebe70cbaaa7e45461ecfeb44",
+  "bytes": 2004,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Song_of_the_Shingle_Splitters/monthly/2025010100/2025123100": {
@@ -16277,6 +16439,12 @@
   "bytes": 1775,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sonnet_to_Science/monthly/2025010100/2025123100": {
+  "file": "d3d6a79502e5d0f976b65d5b.bin",
+  "sha256": "7c7b1203f580cc60f935c8fefa34409af54b239bb404b3eaced56d17b03b518f",
+  "bytes": 1871,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Spain_%28poem%29/monthly/2025010100/2025123100": {
   "file": "f939f78a97f63fc5ec573a60.bin",
   "sha256": "244847e29fec01dd6510281939083d34788cd8d9de0da8365a0ae865d8e76c8a",
@@ -16529,6 +16697,12 @@
   "bytes": 1813,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Bells_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "5737aef3ad3cadca7f0746b2.bin",
+  "sha256": "a396a0286953ffe650d7fa15f628c965140392d0a2b7b908e2d7f080c2d30a16",
+  "bytes": 1871,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Betrothed_%28poem%29/monthly/2025010100/2025123100": {
   "file": "0d65a2f0040f0676fb18bad5.bin",
   "sha256": "5a6da3d1727e3494d4f100ddcaed039cbb5f98097eabd31f5f09ab99dd11adc5",
@@ -16695,6 +16869,12 @@
   "file": "7088bf469619eb396c36b90b.bin",
   "sha256": "332249a8828a77d26242bc41516a53a65436a977e005ced6d73818e085321596",
   "bytes": 1847,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_City_in_the_Sea/monthly/2025010100/2025123100": {
+  "file": "f2b9ddbd554b9a6624892251.bin",
+  "sha256": "a05de76d6c49d74bf80c43dec3640e1914b7a9f2c4b5076be6af963e421bbe96",
+  "bytes": 1905,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_City_of_Dreadful_Night/monthly/2025010100/2025123100": {
@@ -17183,6 +17363,12 @@
   "bytes": 1883,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Haunted_Palace_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "48e453cf026038eee7f381a2.bin",
+  "sha256": "bb43437583921eacdc91a0ab1d622379d3e7892c4551950c4077a1fcbaba5644",
+  "bytes": 1977,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Heathen_Chinee/monthly/2025010100/2025123100": {
   "file": "34eaf086f165553b1d1810f0.bin",
   "sha256": "f63444ef17b0f199b58c86fb7970445bf0d360b744ac538e726f0083f522d94f",
@@ -17229,6 +17415,12 @@
   "file": "54bdb2bf637d43f6a5fa9247.bin",
   "sha256": "a7f970263898dce9dee0ece27615602adda598e1c0ac615eb7435b9dc2667961",
   "bytes": 2015,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Idiot_Boy/monthly/2025010100/2025123100": {
+  "file": "65d9d307920716546985497d.bin",
+  "sha256": "b5572e2faa7e2b5f0f94697f535187e3a04f9a5ff1ec4a96ce34e5c3866a360a",
+  "bytes": 1823,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Inchcape_Rock/monthly/2025010100/2025123100": {
@@ -17349,6 +17541,12 @@
   "file": "e739ae851cc0e9ffbee93cc6.bin",
   "sha256": "31b7119cac2f9e8b329947db91c664445081199fa88df09ef8d65ab7a6b4b563",
   "bytes": 2003,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Lay_of_Leithian/monthly/2025010100/2025123100": {
+  "file": "98199c0b688b09cf4e32efd3.bin",
+  "sha256": "37695c579eba31272b7c2fd66ae133d0bf5b6c4f90736ef801f8736d7e1a611b",
+  "bytes": 1895,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/The_Lay_of_the_Last_Minstrel/monthly/2025010100/2025123100": {
@@ -18371,6 +18569,12 @@
   "bytes": 2003,
   "fetched": "2026-12-06"
  },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/There_Will_Come_Soft_Rains_%28poem%29/monthly/2025010100/2025123100": {
+  "file": "10fbfe0e85fc42226ab2f307.bin",
+  "sha256": "bfce318619f305fa6f1d50b8b49e31e0559e0506929119d621f53ef2ef7c3248",
+  "bytes": 2075,
+  "fetched": "2026-12-06"
+ },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/There_is_a_fountain_filled_with_blood/monthly/2025010100/2025123100": {
   "file": "69e932194792b80f7704c0b8.bin",
   "sha256": "10b234d770a174aae6ca6e8e05f8fe67f07719db3b3607332055742ca216c3d5",
@@ -18393,6 +18597,12 @@
   "file": "bde4d18ef1467259e9e0e379.bin",
   "sha256": "bfab56c2a480bac6855c8f7588a7627785f7dc967e156a6cafc7061a8be0c687",
   "bytes": 2138,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/This_Dust_Was_Once_the_Man/monthly/2025010100/2025123100": {
+  "file": "d1bdfa97185699347d186a68.bin",
+  "sha256": "cc45cc31a73fd2a384d2a65bf485bf6e13d850db3da0b1af900d224924c25d53",
+  "bytes": 1979,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/This_Is_Just_to_Say/monthly/2025010100/2025123100": {
@@ -18705,6 +18915,12 @@
   "file": "f5a2314d8786ce9b400527fb.bin",
   "sha256": "cb9c78e883b67817bace15d3f6aa9fe92eaf05ecddc7bd19a2b517640f3fa08f",
   "bytes": 2062,
+  "fetched": "2026-12-06"
+ },
+ "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/When_Lilacs_Last_in_the_Dooryard_Bloom%27d/monthly/2025010100/2025123100": {
+  "file": "da9160b5eb942eebac9e8d7d.bin",
+  "sha256": "7f59a61a90a6aa29ba4c125d414fc27229ce6f6a0dd4e559175989433d6190cc",
+  "bytes": 2159,
   "fetched": "2026-12-06"
  },
  "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/When_Your_Pants_Begin_to_Go/monthly/2025010100/2025123100": {
