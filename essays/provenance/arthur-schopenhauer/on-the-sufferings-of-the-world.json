@@ -1,0 +1,31 @@
+{
+ "work": "arthur-schopenhauer/on-the-sufferings-of-the-world",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:10732#start=ON%20THE%20SUFFERINGS%20OF%20THE%20WORLD.&stop=THE%20VANITY%20OF%20EXISTENCE.",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/0/7/3/10732/10732-0.txt",
+  "sha256": "937c829ed8c5439af8a0e86e9b89ef00c39ad129946a5ae7bb1dee51121d2047",
+  "excerpt": "sources/excerpts/essays/arthur-schopenhauer/on-the-sufferings-of-the-world.1.pg.txt",
+  "source_heading": "ON THE SUFFERINGS OF THE WORLD.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "10732",
+  "lines": [
+   57,
+   594
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5614,
+  "words": 5614,
+  "first_sentence": "Unless _suffering_ is the direct and immediate object of life, our existence must entirely fail of its aim.",
+  "last_sentence": "… nd strange, but it is in keeping with the facts; it puts others in a right light; and it reminds us of that which is after all the most necessary thing in life—the tolerance, patience, regard, and love of neighbor, of which everyone stands in need, and which, therefore, every man owes to his fellow."
+ },
+ "witnesses": [],
+ "level": 1
+}

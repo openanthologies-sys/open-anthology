@@ -276,7 +276,7 @@ TARGETS = CANON / "coverage-targets.toml"
 SELECTION = CANON / "selection.csv"
 CHOICES = CANON / "choices.toml"
 MAX_WORDS = 20_000
-LONGLIST_HEADER = ["id", "status", "reason", "author", "coauthors", "strand", "themes", "form", "language", "region",
+LONGLIST_HEADER = ["id", "status", "reason", "author", "coauthors", "strand", "lineage_of", "themes", "form", "language", "region",
                    "translated", "woman", "published", "period", "words", "level", "translator",
                    "translation_published", "copy_text", "signals", "lead"]
 
@@ -302,6 +302,7 @@ def longlist_rows(entries: list[dict], results: dict[str, dict], people: dict[st
     for e in entries:
         row = {k: e.get(k, "") for k in ("id", "author", "strand", "form", "language", "region", "lead")}
         row["themes"] = "; ".join(e.get("themes", []))
+        row["lineage_of"] = ", ".join(e.get("lineage_of", []))
         row["translated"] = "yes" if e.get("translator") else ""
         authors = row_authors({"author": e.get("author", ""), "coauthors": e.get("coauthors", "")})
         row["coauthors"] = ", ".join(authors[1:])

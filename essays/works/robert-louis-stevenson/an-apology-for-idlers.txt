@@ -10,7 +10,8 @@ source: Project Gutenberg ebook #386
 source_url: https://gutenberg.pglaf.org/3/8/386/386-0.txt
 copy_text: gutenberg:386#start=AN%20APOLOGY%20FOR%20IDLERS&stop=ORDERED%20SOUTH
 verified: 1
-strand: lineage
+strand: branch
+lineage_of: english-letters
 themes: self and conduct, economy and work
 form: essay
 lead: plan §4: Stevenson, "An Apology for Idlers" (#386)

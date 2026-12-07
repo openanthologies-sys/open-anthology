@@ -7,6 +7,9 @@
 # Asian, African, Caribbean, Latin American and Muslim-world finds come in; Europe and North America
 # give way. The women floor (15) kept Fuller, Keller, Woolf's second essay and Cooper's second essay,
 # which H listed among the first trims.
+# Strand re-tag (planning session, 2026-12-07): strand now records a work's standing in its own
+# tradition (lineage_of), not distance from the West. Lineage rose above its ceiling of 70, so ten
+# lineage works from well-represented traditions gave way to ten located branch works (`strand:` reasons).
 # `unmet` lists the checks the selection fails, for the report; it is empty when all are met.
 
 unmet = []
@@ -121,9 +124,6 @@ reason = "balance: Lamb kept at one (Dream-Children)"
 id = "charles-lamb/a-dissertation-upon-roast-pig"
 reason = "balance: Lamb kept at one"
 
-[[drop]]
-id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
-reason = "balance: De Quincey kept at one (the Knocking at the Gate)"
 
 [[drop]]
 id = "abraham-lincoln/the-lyceum-address"
@@ -181,17 +181,11 @@ reason = "balance: Wilde kept at one (The Soul of Man)"
 id = "arthur-schopenhauer/on-thinking-for-oneself"
 reason = "balance: words and the branch count; Schopenhauer was the most expendable of the branch authors with two works"
 
-[[drop]]
-id = "arthur-schopenhauer/on-the-sufferings-of-the-world"
-reason = "balance: as above; the book reached 100 with Schopenhauer out"
 
 [[drop]]
 id = "john-henry-newman/knowledge-its-own-end"
 reason = "balance: a lecture from a course (Idea of a University); the branch count stays above 30 without it"
 
-[[drop]]
-id = "jack-london/what-life-means-to-me"
-reason = "balance: the last cut to reach 100; branch stays above 30"
 
 [[drop]]
 id = "okakura-kakuzo/art-appreciation"
@@ -266,9 +260,6 @@ reason = "H: second works trimmed first (Thucydides kept at Pericles' Funeral Or
 id = "mary-astell/a-serious-proposal-to-the-ladies"
 reason = "H: the long Astell trimmed (18,535 words)"
 
-[[drop]]
-id = "erasmus/dulce-bellum-inexpertis"
-reason = "H: the long Erasmus trimmed (16,312 words)"
 
 [[drop]]
 id = "g-k-chesterton/on-lying-in-bed"
@@ -292,9 +283,6 @@ reason = "balance: lineage over its ceiling"
 id = "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth"
 reason = "balance: lineage over its ceiling"
 
-[[drop]]
-id = "max-beerbohm/going-out-for-a-walk"
-reason = "balance: lineage over its ceiling"
 
 [[drop]]
 id = "randolph-bourne/trans-national-america"
@@ -308,13 +296,7 @@ reason = "balance: lineage over its ceiling"
 id = "charles-sanders-peirce/the-fixation-of-belief"
 reason = "balance: lineage over its ceiling; the belief question is carried by William James"
 
-[[drop]]
-id = "ibn-tufayl/the-improvement-of-human-reason"
-reason = "balance: the Arabic classical tradition is carried by Averroes and al-Ghazali; 13,954 words"
 
-[[drop]]
-id = "thomas-browne/hydriotaphia-chapter-v"
-reason = "balance: branch over its ceiling"
 
 [[drop]]
 id = "samuel-d-warren/the-right-to-privacy"
@@ -325,13 +307,7 @@ reason = "balance: lineage over its ceiling"
 id = "charles-lamb/dream-children"
 reason = "balance: lineage over its ceiling"
 
-[[drop]]
-id = "peter-kropotkin/mutual-aid-conclusion"
-reason = "balance: branch over its ceiling"
 
-[[drop]]
-id = "lucian/the-way-to-write-history"
-reason = "balance: branch over its ceiling"
 
 [[drop]]
 id = "john-maynard-keynes/europe-before-the-war"
@@ -349,9 +325,6 @@ reason = "weak short piece (planning session): replaced by a whole essay by a wo
 id = "anna-julia-cooper/the-higher-education-of-women"
 reason = "second Cooper essay (planning session): replaced by a whole essay by a woman; Cooper kept at one"
 
-[[drop]]
-id = "leo-tolstoy/a-letter-to-a-hindu"
-reason = "balance: 103 essays after the restorations and the Muslim-world additions; overlaps Gandhi's Civilization, which answers it"
 
 [[drop]]
 id = "thomas-henry-huxley/on-a-piece-of-chalk"
@@ -360,3 +333,117 @@ reason = "balance: 103 essays; science is carried by Darwin, Poincaré and Halda
 [[drop]]
 id = "soren-kierkegaard/a-panegyric-on-abraham"
 reason = "balance: 103 essays; an excerpt from Fear and Trembling rather than a whole essay"
+
+[[drop]]
+id = "plutarch/consolatory-letter-to-his-wife"
+reason = "strand: classical works well represented (Plato, Thucydides, Aristotle)"
+
+[[drop]]
+id = "petrarch/the-ascent-of-mount-ventoux"
+reason = "strand: humanist tradition carried by Montaigne's two essays"
+
+[[drop]]
+id = "matthew-arnold/sweetness-and-light"
+reason = "strand: English letters well represented"
+
+[[drop]]
+id = "edgar-allan-poe/the-philosophy-of-composition"
+reason = "strand: English letters well represented"
+
+[[drop]]
+id = "joseph-addison/spectator-26"
+reason = "strand: English letters well represented"
+
+[[drop]]
+id = "alexis-de-tocqueville/what-sort-of-despotism-democratic-nations-have-to-fear"
+reason = "strand: liberal tradition carried by Milton, Locke, Smith, Kant, Mill"
+
+[[drop]]
+id = "g-k-chesterton/the-ethics-of-elfland"
+reason = "strand: Christian tradition carried by Augustine, Boethius, Pascal"
+
+[[drop]]
+id = "bertrand-russell/a-free-mans-worship"
+reason = "strand: secular and scientific outlook carried by Hume, Darwin, Clifford, Haldane"
+
+[[drop]]
+id = "percy-bysshe-shelley/a-defence-of-poetry"
+reason = "strand: lineage over its ceiling; 12,462 words"
+
+[[drop]]
+id = "thomas-paine/the-crisis-i"
+reason = "strand: American founding carried by Jefferson and Madison"
+
+# Close strand calls (planning session, 2026-12-07): strand is judged in the work's own tradition
+# (locators.toml lineage_of). These calls were close; the report lists them for review.
+[[strand_call]]
+id = "zhuangzi/autumn-floods"
+reason = "Daoism is a living strand of Chinese thought and the Zhuangzi one of its two founding books"
+
+[[strand_call]]
+id = "okakura-kakuzo/the-cup-of-humanity"
+reason = "written in English for Western readers; judged in the Japanese aesthetic tradition, which it states for the modern period"
+
+[[strand_call]]
+id = "nitobe-inazo/the-future-of-bushido"
+reason = "the militarist use of bushido was defeated in the war, but the book's picture of Japanese character stayed mainstream"
+
+[[strand_call]]
+id = "rabindranath-tagore/nationalism-in-the-west"
+reason = "India took the nation-state path the lectures argue against"
+
+[[strand_call]]
+id = "liang-qichao/liberty"
+reason = "Liang's nationalism is mainstream in China; his liberalism lost on the mainland"
+
+[[strand_call]]
+id = "averroes/the-decisive-treatise"
+reason = "branch in the Islamic world, where philosophy lost to theology; his main effect was on Latin Europe (both recorded)"
+
+[[strand_call]]
+id = "al-biruni/on-the-hindus-in-general"
+reason = "his study of India was not built on in the Islamic world; it is known mainly through European Indology"
+
+[[strand_call]]
+id = "syed-ameer-ali/islam-its-meaning-and-ethical-code"
+reason = "liberal Islamic modernism lost ground in South Asia; compare Iqbal, lineage as a founding thinker of Pakistan"
+
+[[strand_call]]
+id = "babur/description-of-hindustan"
+reason = "the Baburnama is a classic of Chagatai Turkic prose, claimed by Uzbekistan and read in India and Pakistan"
+
+[[strand_call]]
+id = "j-j-thomas/froudacity-negro-felicity-in-the-west-indies"
+reason = "an early text of Caribbean anti-colonial writing, which the independent Caribbean states built on"
+
+[[strand_call]]
+id = "friedrich-nietzsche/on-truth-and-falsity-in-their-ultramoral-sense"
+reason = "unpublished in his life; its perspectivism was taken up by twentieth-century continental thought"
+
+[[strand_call]]
+id = "giacomo-leopardi/dialogue-between-nature-and-an-icelander"
+reason = "Leopardi is a school author in Italy, but his pessimism stayed a minority position"
+
+[[strand_call]]
+id = "booker-t-washington/the-atlanta-exposition-address"
+reason = "a famous speech whose accommodation lost the argument to Du Bois's line"
+
+[[strand_call]]
+id = "robert-louis-stevenson/an-apology-for-idlers"
+reason = "a classic of the English essay that argues against the work ethic its society kept"
+
+[[strand_call]]
+id = "mark-twain/corn-pone-opinions"
+reason = "published after his death and little taken up"
+
+[[strand_call]]
+id = "alice-meynell/the-rhythm-of-life"
+reason = "fell out of use with its author's reputation"
+
+[[strand_call]]
+id = "condorcet/on-the-admission-of-women-to-the-rights-of-citizenship"
+reason = "lost in its day, won later: judged by the tradition's present course"
+
+[[strand_call]]
+id = "karl-marx/bourgeois-and-proletarians"
+reason = "branch in the West, lineage in China and Vietnam, where it is official doctrine"

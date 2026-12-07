@@ -1,0 +1,31 @@
+{
+ "work": "ibn-tufayl/the-improvement-of-human-reason",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:16831#start=%C2%A7%2052b.%20When%20by%20the%20singular%20strength%20of%20his%20Genius%2C%20%28which%20he%20exerted%20in&stop=%5BIllustration%207%5D",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/6/8/3/16831/16831-8.txt",
+  "sha256": "4f000f43d1fabb044d3d17a87e4fe41249dcf20630f0d33312463c74863438fe",
+  "excerpt": "sources/excerpts/essays/ibn-tufayl/the-improvement-of-human-reason.1.pg.txt",
+  "source_heading": "§ 52b. When by the singular strength of his Genius, (which he exerted in",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "16831",
+  "lines": [
+   1923,
+   3120
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 13954,
+  "words": 13954,
+  "first_sentence": "§ 52b.",
+  "last_sentence": "… eiv’d _Asâl_ make so much haste, he retir’d a little and hid himself from him; so that _Asâl_ thought he had been quite gone off, and then he fell to his Prayers, and Reading, and Invocation, and Weeping; and Supplication, and Complaining, till he was altogether taken up, so as to mind nothing else."
+ },
+ "witnesses": [],
+ "level": 1
+}

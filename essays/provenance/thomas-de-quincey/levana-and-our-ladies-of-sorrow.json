@@ -1,0 +1,36 @@
+{
+ "work": "thomas-de-quincey/levana-and-our-ladies-of-sorrow",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:thomas-de-quincey_suspiria-de-profundis#levana-and-our-ladies-of-sorrow",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/thomas-de-quincey_suspiria-de-profundis/master/src/epub/text/levana-and-our-ladies-of-sorrow.xhtml",
+  "sha256": "1557cb9b5d97312ea2efa15105de2192a51eb5aee58330cb5a8cdb550c556426",
+  "excerpt": "sources/excerpts/essays/thomas-de-quincey/levana-and-our-ladies-of-sorrow.1.se.xml",
+  "source_heading": "Levana and Our Ladies of Sorrow",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "thomas-de-quincey_suspiria-de-profundis",
+  "file": "text/levana-and-our-ladies-of-sorrow.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/23788",
+   "https://catalog.hathitrust.org/Record/000539859",
+   "https://archive.org/details/collectedwritin02massgoog",
+   "https://archive.org/details/collectedwritin07quingoog",
+   "https://books.google.com/books?id=e4BKAAAAYAAJ",
+   "https://www.gutenberg.org/ebooks/6359"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/thomas-de-quincey_suspiria-de-profundis/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "c3cf9d02c86a6db4ac53764206cb7d413d4e014b65501b29fd9bd0fede56f3cd"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2869,
+  "words": 2869,
+  "first_sentence": "Oftentimes at Oxford I saw Levana in my dreams.",
+  "last_sentence": "And so shall our commission be accomplished which from God we had—to plague his heart until we had unfolded the capacities of his spirit.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

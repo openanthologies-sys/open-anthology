@@ -246,7 +246,7 @@ def paths(work_id: str) -> dict[str, Path]:
 FRONT_KEYS = ["title", "title_source", "coauthors", "published", "published_exact", "pub_evidence", "original_title",
               "language", "language_name", "region", "translator", "translation_published", "translation_exact", "translation_evidence",
               "edition", "edition_year", "excerpt_of", "source", "source_url", "copy_text", "verified",
-              "strand", "themes", "form", "wikidata", "lead", "words"]
+              "strand", "lineage_of", "themes", "form", "wikidata", "lead", "words"]
 
 
 def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
@@ -303,7 +303,7 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
         "words": str(check.words),
         "themes": ", ".join(entry.get("themes", [])),
     })
-    for k in ("translator", "coauthors"):
+    for k in ("translator", "coauthors", "lineage_of"):
         if isinstance(meta.get(k), list):
             meta[k] = ", ".join(meta[k])
     meta = {k: str(v) for k, v in meta.items() if v not in ("", None, [])}

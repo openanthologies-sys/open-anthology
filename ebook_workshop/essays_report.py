@@ -20,6 +20,13 @@ from .fetch import REPO
 REPORT = REPO / "docs" / "essays-report.md"
 
 INTERPRETATIONS = [
+    ("Strand", "Strand records a work's standing in its own tradition, named in `lineage_of`, and not its "
+     "distance from the West; region records where it comes from, and the region floor does the promoting. "
+     "Lineage: the work is a foundation of a tradition that is mainstream in a major present-day society. "
+     "Branch: the work was set aside, defeated or never taken up in its own tradition, or argues against "
+     "the path it took. The work is tagged, not the author; a work central in one tradition and marginal in "
+     "another is tagged where it had its main effect, with both traditions recorded. Close calls are listed "
+     "under Strand by region (planning session, 2026-12-07)."),
     ("Level 1 sources", "Project Gutenberg texts count as level 1 (proofread by Distributed Proofreaders "
      "or a named producer); Standard Ebooks counts as level 1; a Wikisource page counts only when it is transcluded from a "
      "scan and its pages are proofread or validated (quality 3 or 4), which the importer checks; "
@@ -204,10 +211,28 @@ def build_report() -> str:
                  for reg, rs in sorted(by_region.items(), key=lambda kv: (-len(kv[1]), kv[0]))])
     L += [""]
 
+    L += ["### Strand by region", ""]
+    regions = sorted({r["region"] for r in sel}, key=lambda g: (g not in ("europe", "north america"), g))
+    w = lambda r: C.SHORT_WEIGHT if r["id"] in short else 1
+    num = lambda x: int(x) if x == int(x) else x
+    cells = {(g, st): num(sum(w(r) for r in sel if r["region"] == g and r["strand"] == st))
+             for g in regions for st in ("lineage", "branch")}
+    L += _table(["Region", "Lineage", "Branch", "Traditions (lineage_of)"],
+                [[g, cells[g, "lineage"], cells[g, "branch"],
+                  ", ".join(sorted({t.strip() for r in sel if r["region"] == g for t in r["lineage_of"].split(",") if t.strip()}))]
+                 for g in regions])
+    L += ["", "Counts are weighted (a short piece counts half). Close calls, decided by the test and open to review:", ""]
+    calls = {c["id"]: c["reason"] for c in choices.get("strand_call", [])}
+    by_id = {r["id"]: r for r in rows}
+    L += _table(["Work", "In book", "Strand", "lineage_of", "Call"],
+                [[titles.get(i, i), "yes" if i in {r["id"] for r in sel} else "", by_id.get(i, {}).get("strand", ""),
+                  by_id.get(i, {}).get("lineage_of", ""), why] for i, why in calls.items()])
+    L += [""]
+
     L += ["## What shipped", ""]
-    L += _table(["#", "Work", "Author", "Year", "Year basis", "Strand", "Words", "Level", "Witness", "Translator", "Signals"],
+    L += _table(["#", "Work", "Author", "Year", "Year basis", "Strand", "lineage_of", "Words", "Level", "Witness", "Translator", "Signals"],
                 [[i, titles.get(r["id"], r["id"]) + (" *" if r["id"] in short else ""), _people(", ".join(C.row_authors(r)), names), r["published"],
-                  basis.get(r["id"], ""), r["strand"], r["words"], levels.get(r["id"], ""), witness.get(r["id"], ""),
+                  basis.get(r["id"], ""), r["strand"], r["lineage_of"], r["words"], levels.get(r["id"], ""), witness.get(r["id"], ""),
                   _people(r["translator"], names), r["signals"]]
                  for i, r in enumerate(sel, 1)])
     L += [""]
