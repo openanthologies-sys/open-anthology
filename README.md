@@ -10,6 +10,15 @@ which every poem is in the public domain.
 - [docs/expansion-plan.md](docs/expansion-plan.md): **current plan** — selection, source-based text pipeline, verification, public release, work packages
 - [docs/expansion-research.md](docs/expansion-research.md): what was tested (source APIs, rights, selection signals) and what is still a lead
 
+## Download the current edition
+
+**[Core edition, US (EPUB)](dist/open-anthology-core-us.epub)**: the poems in the core tier (57 of the 100 selected
+works so far), each checked against an independent witness (level 2) or a quality-4 scan (level 3).
+[docs/core-100-report.md](docs/core-100-report.md) shows where each of the 100 works stands.
+[Life+70 variant](dist/open-anthology-core-life70.epub): only the poems that are also public domain under life+70.
+
+This is a private working edition, not a release. Send the `.epub` to a Kindle with Send to Kindle.
+
 The sample poems and headnotes under `anthology/` were typed from memory to exercise the builder.
 They will be replaced by texts imported from named sources; don't treat them as checked.
 
