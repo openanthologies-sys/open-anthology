@@ -24,7 +24,7 @@ Drafts: variant 5
 ## anne-barnard/auld-robin-gray (level 1, tier core-pending)
 
 Copy-text: The Song Book No. 4 (Glasgow, 1840)  
-Drafts: version 129
+Drafts: version 128
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
@@ -54,7 +54,6 @@ Drafts: version 129
 | version | 21 | mither | mother | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | None | — | But | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 23 | So | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
-| version | 23 | thoʻ | tho’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 23 | at | in | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | Now | Sae | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | is | he was | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
@@ -97,7 +96,7 @@ Drafts: version 129
 | version | 21 | mither | mother | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | None | — | But | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 23 | So | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
-| version | 23 | thoʻ | but | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
+| version | 23 | tho’ | but | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | Now | Sae | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | is | he was | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 26 | sitting sae mournfully ae night | mournfu’ as I sat on the stane | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
@@ -140,7 +139,7 @@ Drafts: version 129
 | version | 21 | mither | mother | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | None | — | But | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 23 | So | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
-| version | 23 | thoʻ | though | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
+| version | 23 | tho’ | though | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 23 | at | in | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | Now | Sae | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
 | version | 24 | is | he was | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/21) |
@@ -157,15 +156,6 @@ Drafts: version 129
 | version | None | — | he | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 | version | 36 | to | unto | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 | version | 37 | ‘Nae langer she wept her tears were a spent Despair it was come, and she thought | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
-
-## anonymous/i-wish-i-were-where-helen-lies (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | None | — | Unknown | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/103) |
 
 ## claude-mckay/if-we-must-die (level 1, tier core-pending)
 
@@ -204,7 +194,7 @@ Drafts: variant 6
 ## edgar-allan-poe/the-raven (level 1, tier core-pending)
 
 Copy-text: THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884  
-Drafts: check-scan 2, variant 5
+Drafts: check-scan 2, variant 4
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
@@ -214,26 +204,19 @@ Drafts: check-scan 2, variant 5
 | variant | None | — | again | gutenberg:25525 |  |
 | check-scan | 57 | further | farther | gutenberg:25525 |  |
 | variant | None | — | faint | gutenberg:25525 |  |
-| variant | None | — | Published 1845. | gutenberg:25525 |  |
 
 ## edmund-spenser/calm-was-the-day-and-through-the-trembling (level 1, tier core-pending)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: variant 2
+Drafts: check-scan 2, variant 3
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| variant | None | — | There in a meadow by the river’s side, A flock of nymphs I chancéd to espy, All  | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/47) |
-| variant | None | — | There, in a Meadow, by the Rivers side, A Flocke of Nymphes I chauncèd to espy,  | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/47) |
-
-## edna-st-vincent-millay/gods-world (level 2, tier core)
-
-Copy-text: Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | None | — | Edna St. Vincent Millay [1892- | gutenberg:2621 | [page](https://en.wikisource.org/w/index.php?title=Poems+%28Millay%29%2FGod%27s+World&oldid=14583883) |
+| check-scan | 27 | crept | cropt | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/48) |
+| variant | 80 | flowere, | flowers, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/49) |
+| check-scan | 27 | crept | cropt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/48) |
+| variant | 80 | flowere, | Flowres, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/49) |
+| variant | 80 | stream. | streeme, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/49) |
 
 ## eugene-field/little-boy-blue (level 1, tier core-pending)
 
@@ -343,14 +326,12 @@ Drafts: variant 2
 ## john-milton/lycidas (level 1, tier core-pending)
 
 Copy-text: John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)  
-Drafts: check-scan 2, variant 4
+Drafts: check-scan 2, variant 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| variant | 69 | Næra ‘s | Neæra’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
 | check-scan | 127 | contagian | contagion | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
 | variant | 155 | they | thy | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
-| variant | 69 | Næra ‘s | Neaera’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65) |
 | check-scan | 127 | contagian | contagion | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
 | variant | 155 | where ere they | where’er thy | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67) |
 
@@ -449,7 +430,7 @@ Drafts: version 39
 | version | 24 | thav | That | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 | version | 25 | new, | now, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 | version | 27 | ay | aye | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
-| version | 29 | And mould’ring now in silent dust, that heart that lo’ed me dearly! But still wi | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
+| version | 31 | care. | core | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8) |
 | version | 5 | unfaulds ber | unfauld her | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
 | version | 6 | they | the | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
 | version | 8 | of | O’ | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/7) |
@@ -481,7 +462,7 @@ Drafts: version 39
 ## robert-burns/tam-o-shanter (level 1, tier core-pending)
 
 Copy-text: THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855  
-Drafts: check-scan 34, variant 16
+Drafts: check-scan 30, variant 15
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
@@ -491,12 +472,10 @@ Drafts: check-scan 34, variant 16
 | check-scan | 28 | Kirton | Kirkton | gutenberg:1279 |  |
 | check-scan | 43 | vera | very | gutenberg:1279 |  |
 | check-scan | 46 | ay | aye | gutenberg:1279 |  |
-| check-scan | 50 | chorus:[105] | chorus: | gutenberg:1279 |  |
 | check-scan | 54 | himself | himsel | gutenberg:1279 |  |
 | check-scan | 67 | or | nor | gutenberg:1279 |  |
 | check-scan | 89 | foord, Whare | ford, Where | gutenberg:1279 |  |
 | check-scan | None | — | near | gutenberg:1279 |  |
-| check-scan | 140 | heft:[106] | heft; | gutenberg:1279 |  |
 | check-scan | 141 | o’ | of | gutenberg:1279 |  |
 | check-scan | 142 | would | wad | gutenberg:1279 |  |
 | check-scan | 150 | linket | linkit | gutenberg:1279 |  |
@@ -506,8 +485,7 @@ Drafts: check-scan 34, variant 16
 | variant | 175 | kenn’d the | ken’d thy | gutenberg:1279 |  |
 | variant | 182 | strung,) | strang), | gutenberg:1279 |  |
 | variant | 200 | screech | skreich | gutenberg:1279 |  |
-| variant | 206 | key-stane[107] of | key-stone o’ | gutenberg:1279 |  |
-| variant | 206 | brig; | brig;^1 | gutenberg:1279 |  |
+| variant | 206 | key-stane of | key-stone o’ | gutenberg:1279 |  |
 | check-scan | 222 | run | rin | gutenberg:1279 |  |
 | variant | 2 | neebors neebors | neibors neibors | gutenberg:75462 |  |
 | check-scan | 6 | gettin’ | getting | gutenberg:75462 |  |
@@ -515,13 +493,11 @@ Drafts: check-scan 34, variant 16
 | check-scan | 28 | Kirton | Kirkton | gutenberg:75462 |  |
 | check-scan | 43 | vera | very | gutenberg:75462 |  |
 | check-scan | 46 | ay | aye | gutenberg:75462 |  |
-| check-scan | 50 | chorus:[105] | chorus: | gutenberg:75462 |  |
 | check-scan | 54 | himself | himsel | gutenberg:75462 |  |
 | check-scan | 67 | or | nor | gutenberg:75462 |  |
 | check-scan | 89 | foord, Whare | ford, Where | gutenberg:75462 |  |
 | check-scan | None | — | near | gutenberg:75462 |  |
 | variant | 135 | bluid red-rusted; | blude red rusted; | gutenberg:75462 |  |
-| check-scan | 140 | heft:[106] | heft; | gutenberg:75462 |  |
 | check-scan | 141 | o’ | of | gutenberg:75462 |  |
 | check-scan | 142 | would | wad | gutenberg:75462 |  |
 | check-scan | 150 | linket | linkit | gutenberg:75462 |  |
@@ -533,7 +509,7 @@ Drafts: check-scan 34, variant 16
 | variant | 175 | kenn’d the | kent thy | gutenberg:75462 |  |
 | variant | 182 | strung,) | strang); | gutenberg:75462 |  |
 | variant | 200 | screech | skriech | gutenberg:75462 |  |
-| variant | 206 | key-stane[107] of | key-stane o’ | gutenberg:75462 |  |
+| variant | 206 | of | o’ | gutenberg:75462 |  |
 | check-scan | 222 | run | rin | gutenberg:75462 |  |
 
 ## robert-burns/to-a-mouse (level 1, tier core-pending)
@@ -550,15 +526,6 @@ Drafts: variant 7
 | variant | 41 | nought | naught | gutenberg:2621 |  |
 | variant | 41 | and | an’ | gutenberg:2621 |  |
 | variant | 47 | tho’ | though | gutenberg:2621 |  |
-
-## robert-frost/my-long-two-pointed-ladders-sticking-through-a (level 1, tier standard)
-
-Copy-text: Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 43 | The Code There were three in the meadow by the brook Gathering up windrows, pili | — | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/108) |
 
 ## robert-herrick/bid-me-to-live-and-i-will-live (level 2, tier core)
 
@@ -586,7 +553,7 @@ Drafts: variant 1
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| variant | 34 | εἴθε γενοίμην would I were In Grantchester, in Grantchester! Some, it may be, ca | — | gutenberg:9484 | [page](https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66) |
+| variant | 34 | εἴθε γενοίμην | [Greek: eithe genoímaen] | gutenberg:9484 | [page](https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66) |
 
 ## samuel-taylor-coleridge/kubla-khan (level 1, tier core-pending)
 
@@ -629,15 +596,6 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | None | — | No tears, Celia, now shall win My resolved heart to return; I have searched thy  | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90) |
 
-## thomas-dekker/art-thou-poor-yet-hast-thou-golden-slumbers (level 1, tier core-pending)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | None | — | Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in  | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/52) |
-
 ## thomas-hardy/woman-much-missed-how-you-call-to-me (level 1, tier core-pending)
 
 Copy-text: Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)  
@@ -666,15 +624,6 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | 10 | sonic | some | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113) |
 
-## wallace-stevens/peter-quince-at-the-clavier (level 3, tier core)
-
-Copy-text: Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | None | — | In the green water, clear and warm, Susanna lay. She searched The touch of sprin | gutenberg:65807 | [page](https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FPeter+Quince+at+the+Clavier&oldid=13726154) |
-
 ## william-blake/introduction (level 1, tier standard)
 
 Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
@@ -700,58 +649,13 @@ Drafts: check-scan 2
 ## william-collins/to-evening (level 1, tier core-pending)
 
 Copy-text: William Collins, The Poetical Works of William Collins (London, William Pickering, 1830)  
-Drafts: check-scan 11, variant 1, version 36
+Drafts: check-scan 3
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
-| version | 3 | brawling | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 4 | 4 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 10 | 10 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 15 | 15 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 20 | 20 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 25 | 25 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 29 | let me rove | lead, calm votaress, where | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 29 | wild and heathy scene; | sheety lake Cheers the lone heath, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | find | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | ruin, ’midst | time-hallow’d pile, Or upland fallows grey Reflect | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | dreary dells, 30 Whose walls more awful nod By thy religious gleams. | last cool gleam. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 35 | 35 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 40 | 40 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 45 | 45 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 49 | 49 | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 50 | smiling Peace, | rose-lipp’d Health | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 52 | love | hymn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 53 | Variations. | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| check-scan | 3 | brawling | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
 | check-scan | 3 | brawling | solemn | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| check-scan | 4 | 4 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| check-scan | 10 | 10 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| check-scan | 15 | 15 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| check-scan | 20 | 20 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| check-scan | 25 | 25 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| variant | 30 | 30 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| check-scan | 35 | 35 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| check-scan | 40 | 40 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| check-scan | 45 | 45 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| check-scan | 49 | 49 | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| check-scan | 53 | Variations. | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 3 | brawling | solemn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 4 | 4 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 10 | 10 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-| version | 15 | 15 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 20 | 20 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 25 | 25 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 29 | let me rove | lead, calm votaress, where | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 29 | wild and heathy scene; | sheety lake Cheers the lone heath, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | find | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | ruin, ’midst | time-hallowed pile, Or upland fallows gray Reflect | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 30 | dreary dells, 30 Whose walls more awful nod By thy religious gleams. | last cool gleam. | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/133) |
-| version | 35 | 35 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 40 | 40 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 45 | 45 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/134) |
-| version | 49 | 49 | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 52 | love | hymn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 52 | favourite | favorite | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
-| version | 53 | Variations. | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/135) |
+| check-scan | 3 | brawling | solemn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
 
 ## william-miller/willie-winkie (level 1, tier core-pending)
 
@@ -792,7 +696,7 @@ Drafts: variant 7
 ## william-wordsworth/the-solitary-reaper (level 1, tier core-pending)
 
 Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)  
-Drafts: check-scan 9, variant 4
+Drafts: check-scan 9, variant 3
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
@@ -801,7 +705,6 @@ Drafts: check-scan 9, variant 4
 | variant | None | — | so thrilling ne’er | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | variant | 25 | Whate’er | Whatever | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
 | check-scan | 25 | sung | sang | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| variant | None | — | 529. Perfect Woman She was a phantom of delight When first she gleam’d upon my s | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2FThe+solitary+Reaper&oldid=14699063) |
 | check-scan | 10 | So sweetly | More welcome notes | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | check-scan | 10 | reposing | weary | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
 | check-scan | 25 | sung | sang | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |

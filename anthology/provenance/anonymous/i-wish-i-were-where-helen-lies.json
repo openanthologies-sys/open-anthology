@@ -119,7 +119,7 @@
    "independent": true,
    "lines": [
     4,
-    5
+    4
    ],
    "identical_lines": 2,
    "accidental_lines": 1,
@@ -134,19 +134,9 @@
      "copy_text": "Since my Love died for me.",
      "witness_text": "For her sake that died for me.",
      "status": "accepted"
-    },
-    {
-     "key": "None:->Unknown",
-     "copy_line": null,
-     "witness_line": 5,
-     "copy": "",
-     "witness": "Unknown",
-     "copy_text": "Since my Love died for me.",
-     "witness_text": "Unknown",
-     "status": "drafted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -205,27 +195,12 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
-  },
-  {
-   "witness": "gutenberg:2620#start=I%20wish%20I%20were%20where%20Helen%20lies%21&end=Unknown",
-   "difference": "None:->Unknown",
-   "category": "variant",
-   "copy": "",
-   "witness_reading": "Unknown",
-   "copy_text": "Since my Love died for me.",
-   "witness_text": "Unknown",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/103",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:66619, pg:19221, pg:44593"
+  "level 2: agrees with pg:66619, pg:19221, pg:44593, pg:2620"
  ]
 }

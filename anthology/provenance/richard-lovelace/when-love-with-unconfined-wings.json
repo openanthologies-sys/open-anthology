@@ -112,36 +112,6 @@
  "emendations": [],
  "adjudications": [
   {
-   "witness": "gutenberg:19221#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty.",
-   "difference": "5:he->lie",
-   "category": "check-scan",
-   "copy": "he",
-   "witness_reading": "lie",
-   "copy_text": "When I he tangled in her hair",
-   "witness_text": "When I lie tangled in her hair",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
-   "difference": "5:he->lie",
-   "category": "check-scan",
-   "copy": "he",
-   "witness_reading": "lie",
-   "copy_text": "When I he tangled in her hair",
-   "witness_text": "When I lie tangled in her hair",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
    "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
    "difference": "11:crown’d,->bound,",
    "category": "supported",
@@ -176,6 +146,36 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "5:he->lie",
+   "category": "check-scan",
+   "copy": "he",
+   "witness_reading": "lie",
+   "copy_text": "When I he tangled in her hair",
+   "witness_text": "When I lie tangled in her hair",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
+   "difference": "5:he->lie",
+   "category": "check-scan",
+   "copy": "he",
+   "witness_reading": "lie",
+   "copy_text": "When I he tangled in her hair",
+   "witness_text": "When I lie tangled in her hair",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": false
   }
  ],
  "scan_checks": [],

@@ -77,49 +77,22 @@
    "independent": true,
    "lines": [
     14,
-    15
+    14
    ],
    "identical_lines": 5,
-   "accidental_lines": 8,
+   "accidental_lines": 9,
    "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->Edna St. Vincent Millay [1892-",
-     "copy_line": null,
-     "witness_line": 15,
-     "copy": "",
-     "witness": "Edna St. Vincent Millay [1892-",
-     "copy_text": "No burning leaf; prithee, let no bird call",
-     "witness_text": "Edna St. Vincent Millay [1892-",
-     "status": "drafted"
-    }
-   ],
-   "agrees": false
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [
-  {
-   "witness": "gutenberg:2621#start=O%20world%2C%20I%20cannot%20hold%20thee%20close%20enough%21&end=Edna%20St.%20Vincent%20Millay%20%5B1892-",
-   "difference": "None:->Edna St. Vincent Millay [1892-",
-   "category": "variant",
-   "copy": "",
-   "witness_reading": "Edna St. Vincent Millay [1892-",
-   "copy_text": "No burning leaf; prithee, let no bird call",
-   "witness_text": "Edna St. Vincent Millay [1892-",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)",
-   "scan": "https://en.wikisource.org/w/index.php?title=Poems+%28Millay%29%2FGod%27s+World&oldid=14583883",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  }
- ],
+ "adjudications": [],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:58992, pg:65807"
+  "level 2: agrees with pg:58992, pg:65807, pg:2621"
  ]
 }

@@ -25,16 +25,7 @@
   "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FAe+fond+kiss&oldid=14637912"
  },
  "witnesses": [],
- "failed_witnesses": [
-  {
-   "locator": "gutenberg:66619#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B",
-   "error": "PG #66619: 2 places start like 'Ae fond kiss, and then we sever;' (lines [21853, 21828]); give occurrence"
-  },
-  {
-   "locator": "gutenberg:2620#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B",
-   "error": "PG #2620: 2 places start like 'Ae fond kiss, and then we sever;' (lines [20241, 20216]); give occurrence"
-  }
- ],
+ "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],

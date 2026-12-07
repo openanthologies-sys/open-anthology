@@ -87,7 +87,7 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 [[poem]]
 poet = "william-collins"
 work_id = "william-collins/ode-to-evening"
-copy = "wikisource:The Poetical Works of William Collins/To Evening@14532026#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C&end=And%20hymn%20thy%20favourite%20name%21"
+copy = "wikisource:The Poetical Works of William Collins/To Evening@14532026#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C&end=And%20love%20thy%20favourite%20name%21"
 witnesses = ["gutenberg:66619#first=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C", "gutenberg:19221#first=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song", "gutenberg:2621#first=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C"]
 tier = "core"
 published = 1830
@@ -136,7 +136,7 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "rupert-brooke"
 work_id = "rupert-brooke/the-old-vicarage-grantchester"
 copy = "wikisource:1914 and other poems/The Old Vicarage, Grantchester@15560252#start=Just%20now%20the%20lilac%20is%20in%20bloom%2C&end=And%20is%20there%20honey%20still%20for%20tea%3F"
-witnesses = ["gutenberg:9484#first=Just%20now%20the%20lilac%20is%20in%20bloom%2C"]
+witnesses = ["gutenberg:9484#start=Just%20now%20the%20lilac%20is%20in%20bloom%2C&end=And%20is%20there%20honey%20still%20for%20tea%3F"]
 wikidata = "Q18162794"
 tier = "core"
 published = 1915
@@ -220,8 +220,8 @@ pub_evidence = "wikidata:Q6651249 P577"
 [[poem]]
 poet = "wallace-stevens"
 work_id = "wallace-stevens/peter-quince-at-the-clavier-i-iv"
-copy = "wikisource:Harmonium (Stevens)/Peter Quince at the Clavier@13726154#start=Just%20as%20my%20fingers%20on%20these%20keys&end=Pulse%20pizzicati%20of%20Hosanna."
-witnesses = ["gutenberg:58992#first=Just%20as%20my%20fingers%20on%20these%20keys", "gutenberg:65807#first=Just%20as%20my%20fingers%20on%20these%20keys"]
+copy = "wikisource:Harmonium (Stevens)/Peter Quince at the Clavier@13726154#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise."
+witnesses = ["gutenberg:58992#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise.", "gutenberg:65807#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise."]
 wikidata = "Q7176488"
 tier = "core"
 published = 1923
@@ -305,8 +305,8 @@ pub_evidence = "wikidata:Q7772986 P577"
 [[poem]]
 poet = "william-butler-yeats"
 work_id = "william-butler-yeats/sailing-to-byzantium"
-copy = "wikisource:The Tower (Yeats)/Sailing to Byzantium@14042768"
-witnesses = []
+copy = "wikisource:The Tower (Yeats)/Sailing to Byzantium@14042768#start=That%20is%20no%20country%20for%20old%20men.%20The%20young&end=1927"
+witnesses = ["gutenberg:72985#start=That%20is%20no%20country%20for%20old%20men.%20The%20young&end=1927"]
 wikidata = "Q7400396"
 tier = "core"
 published = 1928
@@ -366,8 +366,8 @@ tier = "core"
 [[poem]]
 poet = "epes-sargent"
 work_id = "epes-sargent/a-life-on-the-ocean-wave"
-copy = "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%21&end=A%20life%20on%20the%20ocean%20wave%21"
-witnesses = ["gutenberg:2621#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21", "gutenberg:16436#first=A%20life%20on%20the%20ocean%20wave%2C"]
+copy = "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21"
+witnesses = ["gutenberg:2621#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21", "gutenberg:16436#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21"]
 wikidata = "Q4657737"
 tier = "core"
 published = 1904

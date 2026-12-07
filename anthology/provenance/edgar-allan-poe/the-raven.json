@@ -151,9 +151,9 @@
    "independent": true,
    "lines": [
     108,
-    110
+    109
    ],
-   "identical_lines": 72,
+   "identical_lines": 73,
    "accidental_lines": 27,
    "stanza_breaks_differ": true,
    "substantive": [
@@ -255,16 +255,6 @@
      "witness": "faint",
      "copy_text": "Swung by seraphim whose foot-falls tinkled on the tufted floor.",
      "witness_text": "Swung by Angels whose faint foot-falls tinkled on the tufted floor.",
-     "status": "drafted"
-    },
-    {
-     "key": "None:->Published 1845.",
-     "copy_line": null,
-     "witness_line": 110,
-     "copy": "",
-     "witness": "Published 1845.",
-     "copy_text": "Shall be lifted—nevermore!",
-     "witness_text": "Published 1845.",
      "status": "drafted"
     }
    ],
@@ -609,21 +599,6 @@
    "witness_reading": "faint",
    "copy_text": "Swung by seraphim whose foot-falls tinkled on the tufted floor.",
    "witness_text": "Swung by Angels whose faint foot-falls tinkled on the tufted floor.",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:25525#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Published%201845.",
-   "difference": "None:->Published 1845.",
-   "category": "variant",
-   "copy": "",
-   "witness_reading": "Published 1845.",
-   "copy_text": "Shall be lifted—nevermore!",
-   "witness_text": "Published 1845.",
    "proposal": "copy",
    "reason": "the witness's own reading; the copy-text follows THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884",
    "scan": "",

@@ -2,7 +2,7 @@
  "poem": "epes-sargent/a-life-on-the-ocean-wave",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%21&end=A%20life%20on%20the%20ocean%20wave%21",
+  "locator": "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13095738&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "f8f50f6e692ffcb88a64e1fda9acc42b3eb44ed05ae0b34e1db7d7d2aa2fe3fb",
@@ -17,9 +17,11 @@
   "title": "A Life on the Ocean Wave",
   "title_source": "source heading",
   "page_qualities": [
+   4,
    4
   ],
   "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/123",
    "Page:Poems that every child should know (ed. Burt, 1904).djvu/124"
   ],
   "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FA+Life+on+the+Ocean+Wave&oldid=13095738"
@@ -36,39 +38,44 @@
    "family": "pg:2619-2622 (Home Book of Verse)",
    "independent": true,
    "lines": [
-    1,
+    24,
     24
    ],
-   "identical_lines": 0,
+   "identical_lines": 24,
    "accidental_lines": 0,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->A home on the rolling deep, Where the scattered waters rave, And the winds their revels keep! Like an eagle caged, I pine On this dull, unchanging shore: Oh! give me the flashing brine, The spray and the tempest’s roar! Once more on the deck I stand Of my own swift-gliding craft: Set sail! farewell to the land! The gale follows fair abaft. We shoot through the sparkling foam Like an ocean-bird set free; Like the ocean-bird, our home We’ll find far out on the sea. The land is no longer in view, The clouds have begun to frown; But with a stout vessel and crew, We’ll say, Let the storm come down! And the song of our hearts shall be, While the winds and the waters rave, A home on the rolling sea! A life on the ocean wave!",
-     "copy_line": null,
-     "witness_line": 2,
-     "copy": "",
-     "witness": "A home on the rolling deep, Where the scattered waters rave, And the winds their revels keep! Like an eagle caged, I pine On this dull, unchanging shore: Oh! give me the flashing brine, The spray and the tempest’s roar! Once more on the deck I stand Of my own swift-gliding craft: Set sail! farewell to the land! The gale follows fair abaft. We shoot through the sparkling foam Like an ocean-bird set free; Like the ocean-bird, our home We’ll find far out on the sea. The land is no longer in view, The clouds have begun to frown; But with a stout vessel and crew, We’ll say, Let the storm come down! And the song of our hearts shall be, While the winds and the waters rave, A home on the rolling sea! A life on the ocean wave!",
-     "copy_text": "A life on the ocean wave!",
-     "witness_text": "A home on the rolling deep,",
-     "status": "open"
-    }
-   ],
-   "agrees": false
-  }
- ],
- "failed_witnesses": [
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
   {
-   "locator": "gutenberg:16436#first=A%20life%20on%20the%20ocean%20wave%2C",
-   "error": "PG #16436: 6 places start like 'A life on the ocean wave,' (lines [3835, 3810, 3804, 12057, 1025, 393]); give occurrence"
+   "locator": "gutenberg:16436#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/6/4/3/16436/16436-0.txt",
+   "sha256": "2042a8a1180141ab6025e97b75b02417273e14d1f7518abd1a1530b81d60687a",
+   "excerpt": "sources/excerpts/epes-sargent/a-life-on-the-ocean-wave.3.pg.txt",
+   "source": "pg:16436",
+   "edition": "",
+   "family": "pg:16436",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 24,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
+ "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2621, pg:16436",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

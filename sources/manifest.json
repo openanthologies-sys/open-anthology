@@ -1577,6 +1577,12 @@
   "bytes": 58141,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12202869&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "d89aa2759427e0e95772a59b.php",
+  "sha256": "8527d08fa7e3d5070d1230c6ef2a482dd9a9090a3b0a2b0251aae1b288af74be",
+  "bytes": 12554,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12213305&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "b05ea6604a9a329dc60e03a1.php",
   "sha256": "8f02e45a5ca7ad0099cefeebb57a90e87671154cddaf44b48bf7a4829e08cd96",
@@ -8645,6 +8651,42 @@
   "bytes": 6140,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22I+love+a+sunburnt+country%22": {
+  "file": "a220b045252615621b94c537.php",
+  "sha256": "c6f3cfa1b792bf2059c9d3414bf659ef4c6b271c089dcb99eae5f0e7f6e10ff9",
+  "bytes": 1027,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22That+is+no+country+for+old+men%22": {
+  "file": "592d27515dca5dbe83357eef.php",
+  "sha256": "381610b6fc835e65a4d591b214dd9ffefa96976f010375d83cbfffe74e1558ca",
+  "bytes": 1208,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22The+love+of+field+and+coppice%22": {
+  "file": "bfa663770bcfc6b8581170fe.php",
+  "sha256": "e894bbaa3cf67e6796dde0b909a3fdb3d3e0f7327d0b2e1dfb221b3e3701059b",
+  "bytes": 1589,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22I+love+a+sunburnt+country%22": {
+  "file": "0fcdd088872973bd8c392d07.php",
+  "sha256": "5bc801c75532f509e91a17c703debeff98d6c4af058b122bca0a1d7783f1c609",
+  "bytes": 567,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22That+is+no+country+for+old+men%22": {
+  "file": "9801dfe2465d42a5ac0fa7a6.php",
+  "sha256": "f13efd9143ecdc195e247f402b10df8be55465d167e7da60b28c51c920ff81a8",
+  "bytes": 1199,
+  "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22The+love+of+field+and+coppice%22": {
+  "file": "875fb9e6f155717180fe2b00.php",
+  "sha256": "e066dc8618ad29d804324836d17ac2c9c1c17256ecf9922d4742da09985b1f84",
+  "bytes": 614,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=4&srnamespace=0&srprop=&srsearch=%22Aloof+upon+the+day%E2%80%99s+immeasured+dome%22": {
   "file": "9ee60b5d3a414c0356f6b3f5.php",
   "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
@@ -11075,6 +11117,12 @@
   "bytes": 171,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=The+Witch-Maid%2C+and+Other+Verses%2FMy+Country": {
+  "file": "360dcd236340a56a79ee45c3.php",
+  "sha256": "c80d6ce7f1e0a48c40dd6eeda59fb67b0bff5c81952afbe4785dfa23fe72e267",
+  "bytes": 174,
+  "fetched": "2026-12-06"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=transcludedin%7Cproofread&tilimit=50&tinamespace=0&titles=Page%3AOxford+Book+of+English+Verse+1250-1900.djvu%2F86%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F30%7CPage%3AOxford+Book+of+English+Verse+1250-1900.djvu%2F1093%7CPage%3ACassell%27s+Illustrated+History+of+England+vol+2.djvu%2F606": {
   "file": "8797b63e99aadddb7d76603d.php",
   "sha256": "9983914c02610adab2d1014e806c5c29d2b18fe47218029ff97117aa5c27387d",
@@ -13299,6 +13347,18 @@
   "file": "77ce88e406a7df687ca863c7.txt",
   "sha256": "622537123a10b365e13bd046579eff136646ee6eed081e9feaf36c80f10f80d6",
   "bytes": 65073,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/9/8/72985/": {
+  "file": "3619954fbda80e9ae6f0c629.bin",
+  "sha256": "fc0e73501558ce26900b104de84b56f513f54bf8967e34186fe6194f58afc886",
+  "bytes": 392,
+  "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/9/8/72985/72985-0.txt": {
+  "file": "e28d45164ab1d127a709cf17.txt",
+  "sha256": "626e12b1aacce5d0ad2c1d5bf2d181ea14ed6825b9db027b72d6df32a59d5819",
+  "bytes": 61291,
   "fetched": "2026-12-06"
  },
  "https://gutenberg.pglaf.org/7/4/0/7409/": {

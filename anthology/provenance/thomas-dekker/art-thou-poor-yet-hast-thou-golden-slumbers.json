@@ -2,7 +2,7 @@
  "poem": "thomas-dekker/art-thou-poor-yet-hast-thou-golden-slumbers",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@52#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21",
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@52#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21&end_occurrence=2",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D52+to%3D52+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
   "sha256": "ed41a59232217a74f8366b18a7710dabe55e38b9fa0ca34aaa791d3ad05bd3da",
@@ -36,50 +36,23 @@
    "family": "pg:19221 (Golden Treasury)",
    "independent": true,
    "lines": [
-    10,
+    20,
     20
    ],
-   "identical_lines": 8,
-   "accidental_lines": 1,
-   "stanza_breaks_differ": true,
-   "substantive": [
-    {
-     "key": "None:->Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in wealth, yet sink’st in thine own tears? O punishment! Then he that patiently want’s burden bears, No burden bears, but is a king, a king! O sweet content! O sweet, O sweet content! Work apace, apace, apace, apace; Honest labour bears a lovely face; Then hey nonny nonny, hey nonny nonny!",
-     "copy_line": null,
-     "witness_line": 11,
-     "copy": "",
-     "witness": "Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in wealth, yet sink’st in thine own tears? O punishment! Then he that patiently want’s burden bears, No burden bears, but is a king, a king! O sweet content! O sweet, O sweet content! Work apace, apace, apace, apace; Honest labour bears a lovely face; Then hey nonny nonny, hey nonny nonny!",
-     "copy_text": "Then hey nonny nonny, hey nonny nonny!",
-     "witness_text": "Canst drink the waters of the crispéd spring?",
-     "status": "drafted"
-    }
-   ],
-   "agrees": false
+   "identical_lines": 17,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [
-  {
-   "witness": "gutenberg:19221#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21&occurrence=1&end_occurrence=2",
-   "difference": "None:->Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in wealth, yet sink’st in thine own tears? O punishment! Then he that patiently want’s burden bears, No burden bears, but is a king, a king! O sweet content! O sweet, O sweet content! Work apace, apace, apace, apace; Honest labour bears a lovely face; Then hey nonny nonny, hey nonny nonny!",
-   "category": "variant",
-   "copy": "",
-   "witness_reading": "Canst drink the waters of the crispéd spring? O sweet content! Swimm’st thou in wealth, yet sink’st in thine own tears? O punishment! Then he that patiently want’s burden bears, No burden bears, but is a king, a king! O sweet content! O sweet, O sweet content! Work apace, apace, apace, apace; Honest labour bears a lovely face; Then hey nonny nonny, hey nonny nonny!",
-   "copy_text": "Then hey nonny nonny, hey nonny nonny!",
-   "witness_text": "Canst drink the waters of the crispéd spring?",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
-   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/52",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  }
- ],
+ "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:19221"
  ]
 }

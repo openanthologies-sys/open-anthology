@@ -25,7 +25,7 @@ tier = "core"
 [[poem]]
 poet = "edmund-spenser"
 work_id = "edmund-spenser/prothalamion"
-copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@47-51#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song."
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@47-51#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&end_occurrence=9"
 title_from = "first-line"
 witnesses = ["gutenberg:19221#first=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air", "gutenberg:66619#first=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air"]
 tier = "core"
@@ -49,7 +49,7 @@ tier = "core"
 [[poem]]
 poet = "thomas-dekker"
 work_id = "thomas-dekker/sweet-content"
-copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@52#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@52#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21&end_occurrence=2"
 title_from = "first-line"
 witnesses = ["gutenberg:19221#first=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F"]
 tier = "core"

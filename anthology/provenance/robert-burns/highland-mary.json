@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "locator": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -39,11 +39,11 @@
    "independent": true,
    "lines": [
     32,
-    28
+    32
    ],
    "identical_lines": 3,
-   "accidental_lines": 15,
-   "stanza_breaks_differ": false,
+   "accidental_lines": 18,
+   "stanza_breaks_differ": true,
    "substantive": [
     {
      "key": "5:unfaulds ber->unfauld her",
@@ -156,13 +156,13 @@
      "status": "drafted"
     },
     {
-     "key": "29:And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary->",
-     "copy_line": 29,
-     "witness_line": null,
-     "copy": "And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary",
-     "witness": "",
-     "copy_text": "And mould’ring now in silent dust,",
-     "witness_text": "",
+     "key": "31:care.->core",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "care.",
+     "witness": "core",
+     "copy_text": "But still within my bosom’s care.",
+     "witness_text": "But still within my bosom’s core",
      "status": "drafted"
     }
    ],
@@ -485,7 +485,7 @@
  "emendations": [],
  "adjudications": [
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "5:unfaulds ber->unfauld her",
    "category": "version",
    "copy": "unfaulds ber",
@@ -500,7 +500,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "6:they->the",
    "category": "version",
    "copy": "they",
@@ -515,7 +515,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "8:of->O’",
    "category": "version",
    "copy": "of",
@@ -530,7 +530,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "8:dear->sweet",
    "category": "version",
    "copy": "dear",
@@ -545,7 +545,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "16:Higland->Highland",
    "category": "version",
    "copy": "Higland",
@@ -560,7 +560,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "17:mony->monie",
    "category": "version",
    "copy": "mony",
@@ -575,7 +575,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "20:ourselves->oursels",
    "category": "version",
    "copy": "ourselves",
@@ -590,7 +590,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "22:flow’r so->flower sae",
    "category": "version",
    "copy": "flow’r so",
@@ -605,7 +605,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "24:thav->That",
    "category": "version",
    "copy": "thav",
@@ -620,7 +620,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "25:new,->now,",
    "category": "version",
    "copy": "new,",
@@ -635,7 +635,7 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
    "difference": "27:ay->aye",
    "category": "version",
    "copy": "ay",
@@ -650,13 +650,13 @@
    "accepted": false
   },
   {
-   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=That%20dwelt%20on%20me%20sae%20kindly%21",
-   "difference": "29:And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary->",
+   "witness": "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.",
+   "difference": "31:care.->core",
    "category": "version",
-   "copy": "And mould’ring now in silent dust, that heart that lo’ed me dearly! But still within my bosom’s care. shall live my Highland Mary",
-   "witness_reading": "",
-   "copy_text": "And mould’ring now in silent dust,",
-   "witness_text": "",
+   "copy": "care.",
+   "witness_reading": "core",
+   "copy_text": "But still within my bosom’s care.",
+   "witness_text": "But still within my bosom’s core",
    "proposal": null,
    "reason": "this witness differs in 10 of 32 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
    "scan": "https://en.wikisource.org/wiki/Page%3AFive_excellent_love_songs.pdf/8",

@@ -33,7 +33,7 @@
     224
    ],
    "identical_lines": 95,
-   "accidental_lines": 81,
+   "accidental_lines": 83,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -167,16 +167,6 @@
      "status": "drafted"
     },
     {
-     "key": "50:chorus:[105]->chorus:",
-     "copy_line": 50,
-     "witness_line": 50,
-     "copy": "chorus:[105]",
-     "witness": "chorus:",
-     "copy_text": "The landlord’s laugh was ready chorus:[105]",
-     "witness_text": "The Landlord’s laugh was ready chorus:",
-     "status": "drafted"
-    },
-    {
      "key": "54:himself->himsel",
      "copy_line": 54,
      "witness_line": 54,
@@ -305,16 +295,6 @@
      "copy_text": "Whom his ain son o’ life bereft,",
      "witness_text": "Whom his ain son of life bereft,",
      "status": "accepted"
-    },
-    {
-     "key": "140:heft:[106]->heft;",
-     "copy_line": 140,
-     "witness_line": 140,
-     "copy": "heft:[106]",
-     "witness": "heft;",
-     "copy_text": "The gray hairs yet stack to the heft:[106]",
-     "witness_text": "The grey-hairs yet stack to the heft;",
-     "status": "drafted"
     },
     {
      "key": "141:o’->of",
@@ -507,23 +487,13 @@
      "status": "drafted"
     },
     {
-     "key": "206:key-stane[107] of->key-stone o’",
+     "key": "206:key-stane of->key-stone o’",
      "copy_line": 206,
      "witness_line": 206,
-     "copy": "key-stane[107] of",
+     "copy": "key-stane of",
      "witness": "key-stone o’",
-     "copy_text": "And win the key-stane[107] of the brig;",
-     "witness_text": "And win the key-stone o’ the brig;^1",
-     "status": "drafted"
-    },
-    {
-     "key": "206:brig;->brig;^1",
-     "copy_line": 206,
-     "witness_line": 206,
-     "copy": "brig;",
-     "witness": "brig;^1",
-     "copy_text": "And win the key-stane[107] of the brig;",
-     "witness_text": "And win the key-stone o’ the brig;^1",
+     "copy_text": "And win the key-stane of the brig;",
+     "witness_text": "And win the key-stone o’ the brig;",
      "status": "drafted"
     },
     {
@@ -553,8 +523,8 @@
     224,
     224
    ],
-   "identical_lines": 112,
-   "accidental_lines": 69,
+   "identical_lines": 113,
+   "accidental_lines": 70,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -665,16 +635,6 @@
      "witness": "aye",
      "copy_text": "And ay the ale was growing better:",
      "witness_text": "And aye the ale was growing better:",
-     "status": "drafted"
-    },
-    {
-     "key": "50:chorus:[105]->chorus:",
-     "copy_line": 50,
-     "witness_line": 50,
-     "copy": "chorus:[105]",
-     "witness": "chorus:",
-     "copy_text": "The landlord’s laugh was ready chorus:[105]",
-     "witness_text": "The landlord’s laugh was ready chorus:",
      "status": "drafted"
     },
     {
@@ -818,16 +778,6 @@
      "status": "accepted"
     },
     {
-     "key": "140:heft:[106]->heft;",
-     "copy_line": 140,
-     "witness_line": 140,
-     "copy": "heft:[106]",
-     "witness": "heft;",
-     "copy_text": "The gray hairs yet stack to the heft:[106]",
-     "witness_text": "The gray hairs yet stack to the heft;",
-     "status": "drafted"
-    },
-    {
      "key": "141:o’->of",
      "copy_line": 141,
      "witness_line": 141,
@@ -958,12 +908,12 @@
      "status": "drafted"
     },
     {
-     "key": "206:key-stane[107] of->key-stane o’",
+     "key": "206:of->o’",
      "copy_line": 206,
      "witness_line": 206,
-     "copy": "key-stane[107] of",
-     "witness": "key-stane o’",
-     "copy_text": "And win the key-stane[107] of the brig;",
+     "copy": "of",
+     "witness": "o’",
+     "copy_text": "And win the key-stane of the brig;",
      "witness_text": "And win the key-stane o’ the brig:",
      "status": "drafted"
     },
@@ -1888,21 +1838,6 @@
   },
   {
    "witness": "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "50:chorus:[105]->chorus:",
-   "category": "check-scan",
-   "copy": "chorus:[105]",
-   "witness_reading": "chorus:",
-   "copy_text": "The landlord’s laugh was ready chorus:[105]",
-   "witness_text": "The Landlord’s laugh was ready chorus:",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
    "difference": "54:himself->himsel",
    "category": "check-scan",
    "copy": "himself",
@@ -1954,21 +1889,6 @@
    "witness_reading": "near",
    "copy_text": "Near and more the thunders roll;",
    "witness_text": "Near and more near the thunders roll,",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "140:heft:[106]->heft;",
-   "category": "check-scan",
-   "copy": "heft:[106]",
-   "witness_reading": "heft;",
-   "copy_text": "The gray hairs yet stack to the heft:[106]",
-   "witness_text": "The grey-hairs yet stack to the heft;",
    "proposal": null,
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "",
@@ -2113,27 +2033,12 @@
   },
   {
    "witness": "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "206:key-stane[107] of->key-stone o’",
+   "difference": "206:key-stane of->key-stone o’",
    "category": "variant",
-   "copy": "key-stane[107] of",
+   "copy": "key-stane of",
    "witness_reading": "key-stone o’",
-   "copy_text": "And win the key-stane[107] of the brig;",
-   "witness_text": "And win the key-stone o’ the brig;^1",
-   "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "206:brig;->brig;^1",
-   "category": "variant",
-   "copy": "brig;",
-   "witness_reading": "brig;^1",
-   "copy_text": "And win the key-stane[107] of the brig;",
-   "witness_text": "And win the key-stone o’ the brig;^1",
+   "copy_text": "And win the key-stane of the brig;",
+   "witness_text": "And win the key-stone o’ the brig;",
    "proposal": "copy",
    "reason": "the witness's own reading; the copy-text follows THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855",
    "scan": "",
@@ -2248,21 +2153,6 @@
   },
   {
    "witness": "gutenberg:75462#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tom%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "50:chorus:[105]->chorus:",
-   "category": "check-scan",
-   "copy": "chorus:[105]",
-   "witness_reading": "chorus:",
-   "copy_text": "The landlord’s laugh was ready chorus:[105]",
-   "witness_text": "The landlord’s laugh was ready chorus:",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:75462#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tom%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
    "difference": "54:himself->himsel",
    "category": "check-scan",
    "copy": "himself",
@@ -2331,21 +2221,6 @@
    "witness_text": "Five tomahawks, wi’ blude red rusted;",
    "proposal": "copy",
    "reason": "the witness's own reading; the copy-text follows THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855",
-   "scan": "",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:75462#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tom%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "140:heft:[106]->heft;",
-   "category": "check-scan",
-   "copy": "heft:[106]",
-   "witness_reading": "heft;",
-   "copy_text": "The gray hairs yet stack to the heft:[106]",
-   "witness_text": "The gray hairs yet stack to the heft;",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
@@ -2518,11 +2393,11 @@
   },
   {
    "witness": "gutenberg:75462#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tom%20o%E2%80%99%20Shanter%E2%80%99s%20mare.",
-   "difference": "206:key-stane[107] of->key-stane o’",
+   "difference": "206:of->o’",
    "category": "variant",
-   "copy": "key-stane[107] of",
-   "witness_reading": "key-stane o’",
-   "copy_text": "And win the key-stane[107] of the brig;",
+   "copy": "of",
+   "witness_reading": "o’",
+   "copy_text": "And win the key-stane of the brig;",
    "witness_text": "And win the key-stane o’ the brig:",
    "proposal": "copy",
    "reason": "the witness's own reading; the copy-text follows THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855",

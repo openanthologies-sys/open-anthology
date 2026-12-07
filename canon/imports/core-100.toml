@@ -57,7 +57,7 @@ pub_evidence = "wikidata:Q2075298 P577"
 poet = "william-wordsworth"
 work_id = "william-wordsworth/the-solitary-reaper"
 copy = "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 2/The solitary Reaper@14699063#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more."
-witnesses = ["gutenberg:66619#first=Behold%20her%2C%20single%20in%20the%20field%2C", "gutenberg:19221#first=Behold%20her%2C%20single%20in%20the%20field%2C", "gutenberg:2619#first=Behold%20her%2C%20single%20in%20the%20field%2C"]
+witnesses = ["gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.", "gutenberg:19221#first=Behold%20her%2C%20single%20in%20the%20field%2C", "gutenberg:2619#first=Behold%20her%2C%20single%20in%20the%20field%2C"]
 wikidata = "Q2101872"
 tier = "core"
 published = 1807
@@ -206,7 +206,7 @@ pub_evidence = "by 1912: title page of the copy-text edition, https://en.wikisou
 poet = "robert-burns"
 work_id = "robert-burns/highland-mary"
 copy = "wikisource:Five excellent love songs/Highland Mary@14778421#start=Ye%20banks%20and%20braes%2C%20and%20streams%20around&end=shall%20live%20my%20Highland%20Mary"
-witnesses = ["gutenberg:66619#first=Ye%20banks%20and%20braes%20and%20streams%20around", "gutenberg:19221#first=Ye%20banks%20and%20braes%20and%20streams%20around", "gutenberg:2620#first=Ye%20banks%20and%20braes%20and%20streams%20around"]
+witnesses = ["gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.", "gutenberg:19221#first=Ye%20banks%20and%20braes%20and%20streams%20around", "gutenberg:2620#first=Ye%20banks%20and%20braes%20and%20streams%20around"]
 wikidata = "Q5758894"
 tier = "core"
 published = 1811
@@ -647,8 +647,7 @@ pub_evidence = "wikidata:Q7762509 P577"
 [[poem]]
 poet = "robert-frost"
 work_id = "robert-frost/after-apple-picking"
-copy = "wspages:Robert Frost - Collected Poems (1930).pdf@106-108#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=%E2%80%98Don%E2%80%99t%20let%20it%20bother%20you.%20You%E2%80%99ve%20found%20out%20something"
-title_from = "first-line"  # the copy-text gives no heading
+copy = "wspages:Robert Frost - Collected Poems (1930).pdf@106-108#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=Or%20just%20some%20human%20sleep.&title=After%20Apple-Picking"
 witnesses = ["gutenberg:65807#first=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree"]
 wikidata = "Q18353205"
 tier = "core"

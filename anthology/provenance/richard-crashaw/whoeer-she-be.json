@@ -34,7 +34,7 @@
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
    "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
-   "excerpt": "sources/excerpts/richard-crashaw/whoeer-she-be.3.pg.txt",
+   "excerpt": "sources/excerpts/richard-crashaw/whoeer-she-be.2.pg.txt",
    "source": "pg:19221",
    "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
    "family": "pg:19221 (Golden Treasury)",
@@ -50,16 +50,7 @@
    "agrees": true
   }
  ],
- "failed_witnesses": [
-  {
-   "locator": "gutenberg:66619#first=Whoe%E2%80%99er%20she%20be--",
-   "error": "PG #66619: best match for 'Whoe’er she be--' is weak (0.58)"
-  },
-  {
-   "locator": "gutenberg:2620#first=Whoe%27er%20she%20be%2C",
-   "error": "PG #2620: best match for \"Whoe'er she be,\" is weak (0.56)"
-  }
- ],
+ "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],

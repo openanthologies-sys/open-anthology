@@ -2,7 +2,7 @@
  "poem": "william-butler-yeats/sailing-to-byzantium",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wikisource:The Tower (Yeats)/Sailing to Byzantium@14042768",
+  "locator": "wikisource:The Tower (Yeats)/Sailing to Byzantium@14042768#start=That%20is%20no%20country%20for%20old%20men.%20The%20young&end=1927",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14042768&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "24e2b280a78b0079097508a3bd8b3a1da02b096f2d0a8eb298026d07f605b091",
@@ -28,14 +28,36 @@
   ],
   "page_url": "https://en.wikisource.org/w/index.php?title=The+Tower+%28Yeats%29%2FSailing+to+Byzantium&oldid=14042768"
  },
- "witnesses": [],
+ "witnesses": [
+  {
+   "locator": "gutenberg:72985#start=That%20is%20no%20country%20for%20old%20men.%20The%20young&end=1927",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/2/9/8/72985/72985-0.txt",
+   "sha256": "626e12b1aacce5d0ad2c1d5bf2d181ea14ed6825b9db027b72d6df32a59d5819",
+   "excerpt": "sources/excerpts/william-butler-yeats/sailing-to-byzantium.2.pg.txt",
+   "source": "pg:72985",
+   "edition": "",
+   "family": "pg:72985",
+   "independent": true,
+   "lines": [
+    33,
+    33
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
  "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: no independent witness"
+  "level 2: agrees with pg:72985",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

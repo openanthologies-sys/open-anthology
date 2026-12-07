@@ -74,14 +74,14 @@
      "status": "accepted"
     },
     {
-     "key": "69:Næra ‘s->Neæra’s",
+     "key": "69:Næra’s->Neæra’s",
      "copy_line": 69,
      "witness_line": 69,
-     "copy": "Næra ‘s",
+     "copy": "Næra’s",
      "witness": "Neæra’s",
-     "copy_text": "Or with the tangles of _Næra_‘s hair?",
+     "copy_text": "Or with the tangles of _Næra_’s hair?",
      "witness_text": "Or with the tangles of Neæra’s hair?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "127:contagian->contagion",
@@ -375,14 +375,14 @@
      "status": "accepted"
     },
     {
-     "key": "69:Næra ‘s->Neaera’s",
+     "key": "69:Næra’s->Neaera’s",
      "copy_line": 69,
      "witness_line": 69,
-     "copy": "Næra ‘s",
+     "copy": "Næra’s",
      "witness": "Neaera’s",
-     "copy_text": "Or with the tangles of _Næra_‘s hair?",
+     "copy_text": "Or with the tangles of _Næra_’s hair?",
      "witness_text": "Or with the tangles of Neaera’s hair?",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "72:dayes;->days;",
@@ -2019,18 +2019,21 @@
   },
   {
    "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
-   "difference": "69:Næra ‘s->Neæra’s",
-   "category": "variant",
-   "copy": "Næra ‘s",
+   "difference": "69:Næra’s->Neæra’s",
+   "category": "spelling",
+   "copy": "Næra’s",
    "witness_reading": "Neæra’s",
-   "copy_text": "Or with the tangles of _Næra_‘s hair?",
+   "copy_text": "Or with the tangles of _Næra_’s hair?",
    "witness_text": "Or with the tangles of Neæra’s hair?",
    "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)",
+   "reason": "spelling only: 'Næra’s' in the copy-text edition, 'Neæra’s' in the witness",
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
@@ -2064,18 +2067,21 @@
   },
   {
    "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
-   "difference": "69:Næra ‘s->Neaera’s",
-   "category": "variant",
-   "copy": "Næra ‘s",
+   "difference": "69:Næra’s->Neaera’s",
+   "category": "spelling",
+   "copy": "Næra’s",
    "witness_reading": "Neaera’s",
-   "copy_text": "Or with the tangles of _Næra_‘s hair?",
+   "copy_text": "Or with the tangles of _Næra_’s hair?",
    "witness_text": "Or with the tangles of Neaera’s hair?",
    "proposal": "copy",
-   "reason": "the witness's own reading; the copy-text follows John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)",
+   "reason": "spelling only: 'Næra’s' in the copy-text edition, 'Neaera’s' in the witness",
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
