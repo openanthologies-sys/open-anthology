@@ -168,7 +168,54 @@ All tested against `en.wikisource.org/w/api.php`.
 - Not tested today: the per-item OCR text (`_djvu.txt`) and the search-inside API. Both are leads
   for an OCR witness and for deep links to a page image.
 
-### 1.7 Collation experiment
+### 1.7 Literature in Context (UVA) — examined 6 December 2026, second pass
+
+Read in a browser at `anthology.lib.virginia.edu/browse.html`; the site answers command-line
+clients with an empty HTTP 202, so fetch its data from GitHub instead.
+
+- **Size and scope.** 203 works listed (204 rows, one duplicate). It is an all-genre teaching
+  anthology: novels, plays, essays, stories and verse. About 85 of the entries are poems or verse
+  collections by my reading of the titles. Coverage is deep in a few places and absent in most:
+  about ten poems each by Katherine Philips and Phillis Wheatley, six each by Donne and Bradstreet,
+  then one to three by Chaucer, Marlowe, Herrick, Marvell, Rochester, Behn, Finch, Chudleigh,
+  Montagu, Pope, Swift, Gray, Johnson, Goldsmith, Blake (*Songs* complete), Wordsworth, Coleridge,
+  Keats, P. B. Shelley, the Brownings, Arnold, C. Rossetti, Whitman, Kipling, Yeats, Owen, Brooke,
+  McKay, Eliot and W. C. Williams. No Shakespeare sonnets, Milton, Burns, Tennyson, Dickinson,
+  Hopkins, Hardy, Dunbar or Frost.
+- **Text basis is the first printing, stated per work.** "Ozymandias" follows *The Examiner*,
+  11 January 1818 ("desart", "Traveller", signed "Glirastes"); "The Rime of the Ancyent Marinere"
+  follows *Lyrical Ballads* 1798; Donne follows *Poems* 1633; Owen follows the 1920 Sassoon edition.
+  The source note also declares emendations (a missing closing quotation mark was added to
+  "Ozymandias").
+- **Format.** Each work has TEI/XML, PDF and EPUB downloads, and many have page images of the
+  source. The TEI is clean for verse: `<div type="poem">`, `<lg met="sonnet">`, `<l n="1">…</l>`,
+  `<pb facs="pageImages/1.png"/>`, and a `<sourceDesc>` with place, publisher and date. `xml.etree`
+  can read it.
+- **On GitHub.** Organisation `LiteratureInContext`; TEI files are in the `LiC-data` repo under
+  `data/<Author>/<file>.xml` (branch `main`, pushed November 2026; the app repo was pushed
+  1 December 2026). The project is active.
+- **Licence statements disagree.** Site footer: original content CC BY 4.0. TEI header of the file
+  examined: CC BY-SA 4.0. Badge on the work page: CC BY-NC-SA 4.0. The `LICENSE` file in `LiC-data`
+  is GPL-3 and concerns the application code. The poem texts are public domain whatever the
+  licence says; the headnotes, annotations and audio are theirs.
+- **Data quality.** The TEI for "Ozymandias" names the poem "Ode to the West Wind" in its
+  `<sourceDesc>` title. Trust the text and the page image, check the metadata.
+
+What it is good for here:
+
+1. **An independent witness family.** These are fresh transcriptions from first printings, not
+   descended from Project Gutenberg, so agreement with a PG-family text satisfies the plan's
+   independence rule for verification level 2. Where a page image is attached it also supplies the
+   scan link for level 3.
+2. **A copy-text option** when the first printing is the edition wanted. It will differ in
+   spelling and punctuation from later collected editions, so expect many accidentals in collation.
+3. **A selection signal** for present-day teaching (one file in `canon/signals/`).
+
+What not to take: headnotes and annotations (licensed, and the licence is unclear), and their
+EPUBs as building blocks. Credit the project wherever its transcription is used. Add a locator
+form `lic:<Author>/<file>` to the plan's table.
+
+### 1.8 Collation experiment
 
 A 40-line stdlib script compared the repo's seven hand-typed sample poems with PoetryDB.
 
@@ -336,7 +383,7 @@ They should appear as dated, attributed quotations, and be left out where they m
 | Project | What it does | What to take from it |
 |---|---|---|
 | **Standard Ebooks** | One GitHub repo per book, CC0, strict style manual, volunteers; readers can either open a pull request or use a simple error-report form | CC0 for the editorial layer; two contribution paths (technical and non-technical); a written style manual |
-| **Literature in Context: An Open Anthology of Literature in English** (`anthology.lib.virginia.edu`; UVA and Marymount; NEH-funded) | Classroom anthology. Each text has first-edition page images, a TEI file and annotations; code and data on GitHub; original content CC BY 4.0 | The closest existing project in spirit, and missing from `prior-art.md` until now. It is web-first and course-driven, not a Kindle anthology of poetry. Its pairing of every text with page images is the right standard. Not examined in depth today (the site did not load from the command line). |
+| **Literature in Context: An Open Anthology of Literature in English** (`anthology.lib.virginia.edu`; UVA and Marymount; NEH-funded) | Classroom anthology of 203 works in all genres, about 85 of them verse. Each text is transcribed from a named first printing, with TEI, PDF and EPUB downloads and often page images; data on GitHub; active in late 2026 | The closest existing project in spirit, and missing from `prior-art.md` until now. It does not fill the gap (it is a per-work teaching site with large holes in poetry coverage), but it is a usable source: see §1.7. Its pairing of every text with its first printing and page images is the standard to match. |
 | **GITenberg** | Put PG books on GitHub for corrections by pull request | Showed that a mirror alone attracts few contributors; a project needs a reason to exist beyond hosting |
 | **Project Gutenberg / Distributed Proofreaders** | Page-by-page proofreading by many people | Upstream; report errors found by collation back to them |
 

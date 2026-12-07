@@ -27,7 +27,7 @@ Each has a default the implementing agents should assume until told otherwise.
 
 | # | Question | Default |
 |---|---|---|
-| D1 | Repository name, GitHub account, and when to make it public | Keep one repo (builder and anthology together). Publish at the "Core 100" release (Phase B). **No agent creates a remote, pushes, or publishes anything without the owner saying so.** |
+| D1 | Repository name, GitHub account, and when to make it public | Keep one repo (builder and anthology together). **Owner's decision, 6 December 2026: when the repo is pushed it stays private until the anthology's scale matches its title**; the title promises a broad anthology, and a 100-poem book under that name would overclaim. The owner decides when that point is reached. **No agent creates a remote, pushes, or publishes anything without the owner saying so.** |
 | D2 | Licence for the project's own contribution (selection, metadata, generated notes) | CC0 1.0, as Standard Ebooks and Wikidata use. The poems themselves are public domain and carry no licence. |
 | D3 | Licence for the code | MIT |
 | D4 | Poet notes | Wikidata fact line for everyone; a short attributed quotation from a PD reference work where a good one exists; no free-written headnotes. Existing headnotes are deleted. |
@@ -36,7 +36,7 @@ Each has a default the implementing agents should assume until told otherwise.
 | D7 | Translations | At most about 5% of poems, each a landmark English poem in its own right, pre-1931 translators only. |
 | D8 | King James Bible extracts | US edition only until the owner decides; the UK Crown prerogative makes the other edition's "free in the UK" claim doubtful for these. |
 | D9 | Amazon KDP | Out of scope. Without substantial original annotation the book does not meet KDP's rule for public-domain titles, and the project is free anyway. Kindle readers use Send to Kindle or the AZW3 file. |
-| D10 | Size | Keep the 1,200–1,800 target, reached through three public releases: Core 100, then about 500, then full. |
+| D10 | Size | Keep the 1,200–1,800 target, reached in three stages: Core 100, then about 500, then full. The early stages are builds for the owner and invited readers in a private repo, not public releases (see D1). |
 
 ---
 
@@ -158,6 +158,7 @@ A locator names a source and a place in it. Proposed forms:
 | `se:<repo>#<article-id>` | Standard Ebooks repo and the poem's element ID | copy-text or witness |
 | `wikisource:<page title>@<revid>` | A Wikisource page at a fixed revision | copy-text if scan-backed with quality 3 or 4; otherwise witness |
 | `gutenberg:<id>` plus `start`/`end` anchor lines (and `occurrence` if the anchor repeats) | A span in a PG text | copy-text or witness |
+| `lic:<Author>/<file>` | A TEI file in the Literature in Context `LiC-data` repo on GitHub | witness independent of the PG family; copy-text when the first printing is the edition wanted (research §1.7) |
 | `poetrydb:<first line>` | PoetryDB lookup | witness only (no edition information) |
 | `ia:<identifier>#<leaf>` | A page image at the Internet Archive | scan evidence for a human check; OCR witness later |
 
@@ -214,7 +215,7 @@ by title; research §1.4), aligns lines with `difflib`, and classifies every dif
 | substantive | a different, missing or extra word; a missing or extra line; lines in another order | must be adjudicated |
 
 Tokenize before comparing (split on dashes and ellipses, detach quotation marks) and keep the
-equivalence table for accidentals in one data file. The experiment in research §1.7 shows what
+equivalence table for accidentals in one data file. The experiment in research §1.8 shows what
 goes wrong otherwise.
 
 An **adjudication** records, for a substantive difference, which reading stands and why ("copy-text
@@ -236,7 +237,7 @@ human: unresolved substantive differences, poems with one source, failed locator
 
 Independence matters. Standard Ebooks, PoetryDB and the Gutenberg Poetry Corpus mostly descend
 from PG transcriptions, so they are one family. Count as independent: a scan-backed Wikisource
-text against a PG-family text; two PG ebooks transcribed from different print editions; later, IA
+text against a PG-family text; a Literature in Context transcription against either; two PG ebooks transcribed from different print editions; later, IA
 OCR against either. The provenance file states the family of every witness.
 
 Release gates: nothing at level 0; core tier at level 2 or better; the Sources page prints each
@@ -360,6 +361,10 @@ Versioning: `YYYY.N` tags; the January release each year is the one that moves t
 
 ### 2.5 Before going public (owner present)
 
+The repo may be pushed to a private GitHub repository earlier, for backup and CI. Everything in
+this section applies to the later step of making it public, which waits until the scale matches
+the title (D1). Sections 2.1 and 2.2 describe the public state, not the private one.
+
 1. Sample poems and headnotes replaced (WP10); no level-0 text.
 2. Licence and rights files in place; decisions D1–D5 confirmed.
 3. Check what the Git history exposes (commit author name and email become public).
@@ -383,7 +388,7 @@ All code stays standard-library Python 3.11+ (`urllib`, `json`, `csv`, `html.par
 | **2 Fetch and cache** | `ebook_workshop/fetch.py`: locator parsing, polite fetching, cache, `sources/manifest.json` | Unit tests with a fake opener; a second fetch makes no request | — |
 | **3 Extractors** | Standard Ebooks, PG text (anchor-based), Wikisource (rendered HTML with page quality), PoetryDB | Fixture tests from small saved samples of each source; anchor not found or found twice is an error | 2 |
 | **4 Normalize and import** | `normalize.py`; emendations; `ebook import <locator> --poet … [--witness …]` writing poem, excerpt and provenance files | Golden tests per rule; property test that normalization changes no word characters; importing the same locator twice is byte-identical | 3 |
-| **5 Collate and verify** | `collate.py`; `ebook verify`; levels; HTML and terminal report; offline provenance test in the unit suite | The four findings of research §1.7 are regression tests; a planted one-word change is reported as substantive; a punctuation change is not | 4 |
+| **5 Collate and verify** | `collate.py`; `ebook verify`; levels; HTML and terminal report; offline provenance test in the unit suite | The four findings of research §1.8 are regression tests; a planted one-word change is reported as substantive; a punctuation change is not | 4 |
 | **6 Canon data** | `canon/` layout; `ebook poets sync` (Wikidata); TOC indexers for at least PG #66619, #19221, #11986, #58992; pageview and sitelink signal; `ebook canon score` and `coverage` | Each signal file regenerates identically from cache; coverage report runs on the sample | 2 |
 | **7 Poet notes** | Fact line from Wikidata; period-note extractor (Cousin, PG #13240, first); poet page rendering; delete hand-written headnotes | No poet file contains free prose; every note has a locator; build passes EPUBCheck | 4, 6 |
 | **8 Builder features** | Selection files; "By form" and "By theme" indexes; glosses; excerpts with line numbers; "Not yet in the public domain" page; verification level on the Sources page; reproducible zip | Two builds give the same hash; a selection file builds a valid subset; EPUBCheck clean | 1 |
@@ -392,8 +397,8 @@ All code stays standard-library Python 3.11+ (`urllib`, `json`, `csv`, `html.par
 | **11 Core 100** | `tier = core` chosen from scores and reviewed by the owner; imported and verified; first release candidate | Release gates in §3.5 met; coverage report attached | 6, 7, 10 |
 | **12 Scale** | Batches of about 100 poems by period, each a pull request with its verification report | Gates met per batch | 11 |
 
-Order: **Phase A** (prove the pipeline) is WP1–5 and WP10. **Phase B** (go public small) is WP6–9
-and WP11, then the owner publishes. **Phase C** is WP12 in batches. WP1, WP2 and WP6's layout can
+Order: **Phase A** (prove the pipeline) is WP1–5 and WP10. **Phase B** (first complete edition, kept private) is WP6–9
+and WP11; the owner may then push it to a private repository. **Phase C** is WP12 in batches. WP1, WP2 and WP6's layout can
 start in parallel; WP6 and WP9 touch different files from WP3–5.
 
 Check before bulk import (part of WP8): how Kindle renders a pattern poem ("Easter Wings") and

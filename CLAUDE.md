@@ -11,4 +11,5 @@ Read `docs/expansion-plan.md` before starting work; it has the work packages and
 - Run: `python -m ebook_workshop build --check`; tests: `python -m unittest`.
 - Output target is EPUB 3 + NCX. Kindle conversion happens downstream (Send to Kindle or Calibre AZW3).
 - Fetch politely: serial, cached, at least 2 s apart per host; Project Gutenberg from a mirror and the catalog CSV, never by crawling gutenberg.org.
-- Don't create a remote, push, publish a release or open an account. Those are the owner's decisions.
+- Don't create a remote, push, publish a release or open an account. Those are the owner's decisions. When the repo is pushed it stays private until the owner judges the anthology's scale matches its title; never make it public or publish a release on your own.
+- The cover is `anthology/cover.jpg`, exported from `covers/cover-d-ring.svg` by `covers/export_cover.ps1` (regenerate the SVGs with `python covers/make_covers.py`).
