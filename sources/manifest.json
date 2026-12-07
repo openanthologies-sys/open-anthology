@@ -935,6 +935,12 @@
   "bytes": 3691,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "a06d5c9cfe01b5283f294874.php",
+  "sha256": "c25b850db78aa19ca7a93284f35d7f00eec8eb0bef8438b64c6582737f411a0a",
+  "bytes": 415,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10071547&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "7e10b6b261ad70483eb7b172.php",
   "sha256": "7b0373913d3efcd2660f4d55d99975969e6c959692f5ada6733e79a36416d56c",
@@ -1415,6 +1421,12 @@
   "bytes": 174617,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11363513&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "1d59baa181cbd0a88a41b1e9.php",
+  "sha256": "196890aa3bf51ee91b61dfcec14c6715111b51894157b9fa0d1bb1f3f4419485",
+  "bytes": 44381,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11439816&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "44ad8a4367fc0448b5e02166.php",
   "sha256": "75c44df87ba2c16cf52fb659eaf989fd8b7b35bf9139e6f5549b170aa03a16f4",
@@ -1547,6 +1559,12 @@
   "bytes": 50701,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11762466&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "bac4247cc09ff34740fc328b.php",
+  "sha256": "67c54d73642a9efa89b2c4b3fb55d8084dc5c22421cb830cc7abb07b194e0a16",
+  "bytes": 43039,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11771165&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "03b7fc9a3268534d666181cd.php",
   "sha256": "aa473e2d2be5a4079c1e15f112c87998321c532148ef950347e8b4c55780dec2",
@@ -1642,6 +1660,12 @@
   "sha256": "6aa2445d665506f0ea83999cdab25532dbec83fc665c6aa13ac223cf1d5e63a6",
   "bytes": 49016,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12095094&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "0c4fab3b130786c8c6efebd5.php",
+  "sha256": "f714b9845229c9640d0ca3d22b10ee69cc52daca698af357b826740a3b884a07",
+  "bytes": 94284,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12097201&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "4d17f71956c2912e54590aa0.php",
@@ -1822,6 +1846,18 @@
   "sha256": "f94fa03c6c7bb31c0c6eb7877ecbbc5564fea59e7aa0b5bf39c69ab1fbe16b13",
   "bytes": 16642,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12988658&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "1332549393545155c604120c.php",
+  "sha256": "9e8065b3d001c67dbeb58e6547572f796751b9d372ffa5ae665d21e497831225",
+  "bytes": 35799,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13023923&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "07f924755e56f94350325120.php",
+  "sha256": "7c77ed44475a9f39cc202905f37d70557ad10eb08588205e433caebbd7f0b36b",
+  "bytes": 23066,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13066309&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "5b16ff2c1710848b63f0464e.php",
@@ -2111,6 +2147,12 @@
   "bytes": 19610,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13763086&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "4d94a5e163065691c06c5e4d.php",
+  "sha256": "209a8b047be4d93d916c8c39c46da87fcdcb3bb594b2264f54bd0d4c8de12548",
+  "bytes": 46397,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13763117&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "a98c248dea33af932da15a40.php",
   "sha256": "834908a212cbce9f87258fba7d050d81fb22c6bc8638a2fc0e345bbca29795ca",
@@ -2122,6 +2164,12 @@
   "sha256": "01acb3411a62989a08ef33b28d1b687c9b6b6e18104b0b94b9787234c4f2c1db",
   "bytes": 38313,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13787303&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "849e924e89d23956a08aa872.php",
+  "sha256": "6686e4c7847c363d6fc2bde420f327658b958da97139c9b3588fc0869c86e05e",
+  "bytes": 145352,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13794681&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "22ca229e224d7f0e9dceb7c8.php",
@@ -2681,6 +2729,12 @@
   "bytes": 42614,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14760270&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "79e43514b2d7430bad4eb6d2.php",
+  "sha256": "8ff411d53166fa7e62e33b98118f932fc7924958e23690114864098db592d08a",
+  "bytes": 34957,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14769191&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "646b10d58e239b4b94d83df1.php",
   "sha256": "7f8e859c18032e63a6130f587fc3bf733d6ca51cb71178248ae637d03e9c540c",
@@ -2759,10 +2813,58 @@
   "bytes": 22805,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14907454&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "f351e5b4c938136494222746.php",
+  "sha256": "a642c7a765042ee1cc47c92c00059be5adc1a14f65f3ebfbaa1624ec9e630f19",
+  "bytes": 80250,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14909051&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "8f6bc405e37b049db3dd5977.php",
+  "sha256": "695c882327f320ec410e123f04b009cfa0492603b897fceb9439273783e7c06f",
+  "bytes": 62085,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14909251&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "211609be82765147fa087ee3.php",
+  "sha256": "3273ed7ea31a87f4e51886c6e91239cde1cf01efc629658be799f7de06d39868",
+  "bytes": 68197,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14911138&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "bbdd0ebd752850f91bca29cc.php",
+  "sha256": "126074c5b213cd00cdd159186074a76c657bf7c2232bf850a0a204bb669f61dc",
+  "bytes": 34765,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14911155&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "1b0594bb742a64bbe78b186d.php",
+  "sha256": "871e52532bcd242aabb9d36ad6ec02583bb6bd133334c9a9b4f117aae1afec18",
+  "bytes": 76824,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14911171&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "ef062993c94fa9dc2d62501b.php",
+  "sha256": "696936bd2cd82e5b167eab2d05c4126cacf76fc4ea6eb569ba0c5c7cdd124f44",
+  "bytes": 61967,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14911181&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "fff7b5c243c63609dde5a658.php",
+  "sha256": "fb52bd7f6b04f493f1d78e598f4af9a55f5764c98197bca0aae5ff9a3a23ba7f",
+  "bytes": 66438,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14927122&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "d3a9a2daca9df86cbf9d51c1.php",
   "sha256": "7c007eb13c2e136cbff1c8d31db2e5e0d8991190d3a3ecf5ab4dfd1f42ee7ab6",
   "bytes": 25611,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14932851&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "f32f552f92273dd1e2130c84.php",
+  "sha256": "77e3c3a554db968dfc12b50eab3e90775170420695664f03345f3133263ebee9",
+  "bytes": 17239,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14954977&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
@@ -3076,6 +3178,12 @@
   "sha256": "09c68e0461cc678c0f797e09fa592e946d44df235bcf70e0a0b0d2c19dbb19cd",
   "bytes": 24999,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15661430&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "3c42a2bf73cf5136331135b6.php",
+  "sha256": "85f9a41825cb13b779d712d6650b6a3b37d60d9a556a21ae5f768f8dccaa837c",
+  "bytes": 27470,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15663657&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "d393d0681fb1fcdd0827626f.php",
@@ -3448,6 +3556,12 @@
   "sha256": "8d08598483673b8851ceaac957f92186ed00fe95e661ce9f33d0a35bd2411038",
   "bytes": 13077,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16366213&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "c2eb72868e05c681342e7539.php",
+  "sha256": "83440ab96bd149e3e227f80df9f4ff43988b7b0af64317b23fd44acee9a61c07",
+  "bytes": 62870,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427216&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "b121ad9a4d13b3fe002888d8.php",
@@ -4175,6 +4289,18 @@
   "bytes": 36994,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9551051&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "e392d1a0bb02de3a778bc54d.php",
+  "sha256": "11fdd8b0c6740851d6fee1bf8a41f324375965452d245136c033cc3c9a6b06d6",
+  "bytes": 7890,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9551066&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "a13f06198e4ff7fecd66b589.php",
+  "sha256": "72be949c3e1d5f21bd8f8cb856eb6bf9a097f38b134b74167e9e2a95fe7b5232",
+  "bytes": 42007,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9597343&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "ed496027d332ba3bd5ec444d.php",
   "sha256": "36eb1f01735a1c1a652a5cb8c978e08be8403cbad85a855a6dc5877dbc9c8db8",
@@ -4235,6 +4361,12 @@
   "bytes": 8531,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Index%3AThe+Chinese+Classics+-+Legge+-+2nd+ed+-+1893+-+Vol+2.djvu&prop=text": {
+  "file": "e0277b4bae69b9e43f843c68.php",
+  "sha256": "9c2014d1643c45c287cb256fc31399012fb1a33ddf9dc3046baac6e2db9f8e89",
+  "bytes": 174891,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Tyger&prop=text%7Crevid%7Cdisplaytitle": {
   "file": "eb9ecb15b7095d9c85cca1c3.php",
   "sha256": "a79a7d2d5e44b6adddaba442eeaf3afc43c228d186508e4328e4f032c33b739a",
@@ -4247,10 +4379,70 @@
   "bytes": 16065,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=A+Room+of+One%27s+Own+%28Hogarth&format=json&formatversion=2&list=allpages": {
+  "file": "c5825097b834cf88052ce766.php",
+  "sha256": "f3338e3ff464b9f73b6f60b39e1b05a7cabaa30b05bc0b5a964bb10e45469aae",
+  "bytes": 602,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=A+Room+of+One&format=json&formatversion=2&list=allpages": {
+  "file": "58ada05334aa60fe250e25e3.php",
+  "sha256": "874e10827bda914f469f7ec5fee50f1e2f440e9b25430f413f3b3f8688679099",
+  "bytes": 1222,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Author%3AMencius&format=json&formatversion=2&list=allpages": {
+  "file": "f64a483648cee5edb7a1e17e.php",
+  "sha256": "bc6425650f855291dc2700086aa6cb975468e44faff2bb1e39c4874ea914e295",
+  "bytes": 395,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Author%3ARam&format=json&formatversion=2&list=allpages": {
+  "file": "00979c57709f4c0e95e84e6e.php",
+  "sha256": "99a0dcf0aac36363adcfa341e0557dc5c5834bb39b0f4b58da09e296e301b81d",
+  "bytes": 391,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Author%3ARammohun&format=json&formatversion=2&list=allpages": {
+  "file": "ad4e9eb2341283a0ae688799.php",
+  "sha256": "32f828d8ad5b592615585494bc8ab7a987b7e1931e2f5585d69e67ac249373b9",
+  "bytes": 396,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Civilization+and+Barbarism%2F&format=json&formatversion=2&list=allpages": {
   "file": "2a69403e4ded750541ac993f.php",
   "sha256": "b0fe42edf717556c68d0032f222e417ce1611a315999e0b67205de39186dd832",
   "bytes": 1368,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Mencius&format=json&formatversion=2&list=allpages": {
+  "file": "654b7ba4ef48b0a2d2440252.php",
+  "sha256": "d8d611771dad6ae6521b69633eb88596243f611bb44abb93776ff93339a47b99",
+  "bytes": 519,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=The+Chinese+Classical+work&format=json&formatversion=2&list=allpages": {
+  "file": "988102bc0ed5a173c90ee898.php",
+  "sha256": "26fc55a4a86e8d210a0bdbddb35c658350a86e5acfa65fb3230eba7d55aad98c",
+  "bytes": 8685,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=The+Chinese+Classical+work+commonly+called+the+Four+Books%2F&format=json&formatversion=2&list=allpages": {
+  "file": "25a1b89a14131c985eac5b10.php",
+  "sha256": "3e44c600b739df163cc3be6b145eb0393bc49fbecf14280ffbb1d445329a2581",
+  "bytes": 8591,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=The+Chinese+Classical+work+commonly+called+the+Four+Books%2FMeng&format=json&formatversion=2&list=allpages": {
+  "file": "20bbb94b6903d81bd7f4d139.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=The+Chinese+Classics%2FVolume+2&format=json&formatversion=2&list=allpages": {
+  "file": "73b0ce48f20ab0f29ec02cc2.php",
+  "sha256": "aa74dc9e5f884a2c76559e6d79da111a64f8bcdf182d66e612287d24cbb6e39d",
+  "bytes": 2111,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=The+Evolution+Of+Brazil+Compared+With+That+Of+Spanish+And+Anglo-saxon+America%2F&format=json&formatversion=2&list=allpages": {
@@ -4263,6 +4455,36 @@
   "file": "9a20b81d0fe2468d7077aa34.php",
   "sha256": "cf5d77695979c6babe4d15fc6be88b402d663076c9a2678a2f2cace8ddfd15fc",
   "bytes": 771,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=0&apprefix=Works+of+Mencius&format=json&formatversion=2&list=allpages": {
+  "file": "7d63fac0d7edc2ae23d2b7f1.php",
+  "sha256": "99691d544c4cc031d36d3f2780a613e8f9af0ab9db69deaf3f7a4df992d5a232",
+  "bytes": 98,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=252&apprefix=Chinese+Classics&format=json&formatversion=2&list=allpages": {
+  "file": "2036e08100851585457c8ba1.php",
+  "sha256": "345faa8c80a169a3c5492605137240d72155e8a1ff5c1387213ca9885f361156",
+  "bytes": 420,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=252&apprefix=Mencius&format=json&formatversion=2&list=allpages": {
+  "file": "f2d395c871999ae6025737f3.php",
+  "sha256": "e1c697f14131a46d0f3d7ffc2ee91f1ed983074c6dab5f23aa7585ebb32393b3",
+  "bytes": 416,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=252&apprefix=The+Chinese+Classics&format=json&formatversion=2&list=allpages": {
+  "file": "82a5c066f6493dd6cf3fb964.php",
+  "sha256": "b28f22889bb853459b57834c5147dce09407053d3c7ac7919055713f46d658ee",
+  "bytes": 416,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apnamespace=252&apprefix=The+Four+Books&format=json&formatversion=2&list=allpages": {
+  "file": "60b48c47ecfba5f00acc55f5.php",
+  "sha256": "4293f04798a3e7c4ee6501fc8b205ba44d8825b01eb4b1e00def4f3225d64ab1",
+  "bytes": 420,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&aplimit=100&apprefix=Contemporary+Review&format=json&formatversion=2&list=allpages": {
@@ -4361,10 +4583,52 @@
   "bytes": 771,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=50&apnamespace=106&apprefix=Mencius&format=json&formatversion=2&list=allpages": {
+  "file": "9048e418d3e866f6ac872fd9.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=50&apnamespace=106&apprefix=The+Chinese+Classical&format=json&formatversion=2&list=allpages": {
+  "file": "c0ddb5a5f146c3eae4a0c0b1.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=50&apnamespace=106&apprefix=The+Chinese+Classics&format=json&formatversion=2&list=allpages": {
+  "file": "c395506c79ef0b901b72e859.php",
+  "sha256": "c3a2d68118cac41a621d2ca2d9b75edc9a0fe9c792ed7ff714180761e09bb085",
+  "bytes": 1021,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=50&apnamespace=106&apprefix=The+Four+Books&format=json&formatversion=2&list=allpages": {
+  "file": "571408fa1114932f8963c719.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=50&apnamespace=106&apprefix=The+Works+of+Mencius&format=json&formatversion=2&list=allpages": {
+  "file": "c204b8dc3ebeceea62b6815f.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&aplimit=60&apnamespace=0&apprefix=The+Diary+of+a+Japanese+Convert&format=json&formatversion=2&list=allpages": {
   "file": "f319f2eb028a6a45371f9598.php",
   "sha256": "9b79aee75caa006a9a0d1254d86b6e9e6a400ebff1e37576d1d7644c1ae064b3",
   "bytes": 112,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=60&apprefix=The+English+Works+of+Raja+Rammohun+Roy&format=json&formatversion=2&list=allpages": {
+  "file": "9d47bc869ecefc10fa596faf.php",
+  "sha256": "51fcfb4b1b36c8a6fbf005130cf668cb804a2d66512b5e7f70fb6141a2117e92",
+  "bytes": 565,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&aplimit=60&apprefix=The+Life+and+Letters+of+Raja+Rammohun+Roy&format=json&formatversion=2&list=allpages": {
+  "file": "30756dcf9464dd11c962c11f.php",
+  "sha256": "8c35d9caf8f06911945ff3337a6f10d07e276947ace63e2a24b5452a29d3c9cb",
+  "bytes": 46,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=1911+Encyclop%C3%A6dia+Britannica%2FChestnut": {
@@ -4481,6 +4745,72 @@
   "bytes": 197,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own": {
+  "file": "14af129a074c7bc843b83d40.php",
+  "sha256": "3ff6b157573f7f910dc9301f0fd9ebd790f8dfc8b52b966b4f4019b6f639a6ee",
+  "bytes": 189,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Harcourt+1929%29%2FChapter+1": {
+  "file": "0e93f460abe91d8c76ce87bf.php",
+  "sha256": "9a4453830519f470f99f8f8292b26945b349642c8c850442fc047b580031e474",
+  "bytes": 208,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Harcourt+1929%29%2FChapter+3": {
+  "file": "8800d8d1e1220ac1bef3cc96.php",
+  "sha256": "ca17c5774f514ff71c5a25742bc89701768e3ae8509007023f660629b5f995ad",
+  "bytes": 208,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Harcourt+1929%29%2FChapter+6": {
+  "file": "e179c329ba6191d55d319685.php",
+  "sha256": "8f04f4022b666fd850047b56c55389364a0bb20856dd4b5a56c6b68882c5428e",
+  "bytes": 208,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29": {
+  "file": "4a5bcd0571bc8fff5ca77cdd.php",
+  "sha256": "149dd1dddbf25c6991964ded2549eca1e3cdd0415cbac3de53a14d67747d167e",
+  "bytes": 204,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+1": {
+  "file": "4139ea15129c041ced54198e.php",
+  "sha256": "eac545eed8b488f6274f96026bbac2f4ae6f0bbc287ef4d26973895073afcb10",
+  "bytes": 214,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+2": {
+  "file": "31c910f00671869bd86cf00f.php",
+  "sha256": "3f57e1852e51047f9b287b4e45f1ab1ce9ca5985535ba4f96cd0c08a3109db7d",
+  "bytes": 207,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+3": {
+  "file": "cc3c39cc3b02795208d8ea52.php",
+  "sha256": "57b33b85f676bfd56bf876ac2bae84b29d47ecc3848a910aea263232532b7dae",
+  "bytes": 214,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+4": {
+  "file": "52dd3c58589c12b06d36d01d.php",
+  "sha256": "0e6530ee1052b8664e488cc261e5ebbd1e7fff4a789c7fbb45bc5036afa80910",
+  "bytes": 214,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+5": {
+  "file": "a5a32a902ab69acd6162d8c7.php",
+  "sha256": "d45582965c8b16ba0a9d9946b7899ae643b595da6da7a94dedae91295a1e2132",
+  "bytes": 207,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Room+of+One%27s+Own+%28Hogarth+1929%29%2FChapter+6": {
+  "file": "8c71ea313d4a054d4eec2c66.php",
+  "sha256": "d2c838a48ba25db2a4cc3ff87780a510ac34692720546884c5d2a1830de5c7a3",
+  "bytes": 207,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=A+Short+Biographical+Dictionary+of+English+Literature%2FCapgrave%2C+John": {
   "file": "905eef46c52a157363a9138b.php",
   "sha256": "95f697faa53a91255dd6b6f5a0eb6209d81c461cdc2e46541e5ff60590c27741",
@@ -4588,6 +4918,24 @@
   "sha256": "cd5cc269bce452e21be05a17486f70021f9e9c95e5effd7f29952593a7065fe2",
   "bytes": 216,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Author%3AGeorge+Eliot": {
+  "file": "c02f2b214510dc4fa3775ac9.php",
+  "sha256": "19a0f4a4a13915d53bc119491acf5c9f6ac74a98458e6394ffc0d003208fb07d",
+  "bytes": 188,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Author%3ARam+Mohan+Roy": {
+  "file": "0e1880216fcd2d9174d655a3.php",
+  "sha256": "7ea437b21ab88230dca2c3543e8024cbfff83350e4c76878f86e97e0760943a4",
+  "bytes": 264,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Author%3AVoltairine+de+Cleyre": {
+  "file": "9c55e54156165630af3f0983.php",
+  "sha256": "be7938f8ba863f2ec1e788dfe8eeea0526a29391af393a9b01e8968990ded108",
+  "bytes": 198,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Bells+and+Pomegranates%2C+First+Series%2FMadhouse+Cells": {
   "file": "3a95a6f15a99fced5ad50306.php",
@@ -4853,6 +5201,12 @@
   "bytes": 240,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Essays+of+George+Eliot": {
+  "file": "74673e6313ce80f14b5675c3.php",
+  "sha256": "2fad0052efbe09bb73097914a5697fd40035218d06ddb431f1445ba32674c877",
+  "bytes": 192,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Essays+of+George+Eliot%2FSilly+Novels+by+Lady+Novelists": {
   "file": "4a6d04d0a7393a30925f3dcf.php",
   "sha256": "a6fc84c6d4e741461b4a0e39d2fa4aa9ded522db78dcbc642b4eeee8d438b991",
@@ -4972,6 +5326,12 @@
   "sha256": "c2ac1ab318cc1e0ad069707f5f0966a5957d374e7bbf53f301553cdebcfddf22",
   "bytes": 219,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Henry+Derozio%2C+the+Eurasian%2C+poet%2C+teacher%2C+and+journalist%2FChapter+4": {
+  "file": "5819a053e2a0c61e6d2b0a13.php",
+  "sha256": "3c19ff002fa36fba07273b77830b85beff16183ab5e48b4167ff3006e81cdb6d",
+  "bytes": 231,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Hermione+and+Her+Little+Group+of+Serious+Thinkers%2FHow+the+Swami+Happened+to+Have+Seven+Wives": {
   "file": "5e5d5d675c76adb215316a50.php",
@@ -5201,6 +5561,12 @@
   "bytes": 217,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Mencius+%28Legge%29": {
+  "file": "59e350c714f1c453501634f4.php",
+  "sha256": "fb7dfde4bc003c2d83fca99b4ddb96b2694fe8dcc063a24ab053b20a01bfbd03",
+  "bytes": 317,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Middlemarch+%281874%29%2FChapter+55": {
   "file": "c2ce98deefbe6e6446e9bb4a.php",
   "sha256": "97e81d646f6130d5caafa06caebbb9c33c413ffd53a3c4a4f2d96ac4ec9c6fa6",
@@ -5338,6 +5704,12 @@
   "sha256": "82a476e080e5059295cc0b63f57be5aa71f0fa130341272e0cfd95254dda274d",
   "bytes": 219,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=On+the+Education+of+the+People+of+India%2FChapter+3": {
+  "file": "4d1d4d502f3fb4735a066bc0.php",
+  "sha256": "44d1d252e2b4fa792b88edbb41220b46e861ff55d1e1ce650b3ff76089d9b2da",
+  "bytes": 219,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=On+the+Pleasure+of+Hating": {
   "file": "3cfea3f82d82b49e57032ddd.php",
@@ -5788,6 +6160,12 @@
   "sha256": "6935eff79a86f4913b6a9e0a5fc0158eba2533bde12968e6326b82cbc0b6dcc6",
   "bytes": 195,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Sex+Slavery": {
+  "file": "f27377e99b6f14d56e97f37c.php",
+  "sha256": "4ace96a30b78e31afa101b716d091317b1ec3072a7d7c5a2affc84ceda3a8b79",
+  "bytes": 179,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Shakespeare%27s+Songs": {
   "file": "3eb17b7e5c100a2980b1eae9.php",
@@ -6364,6 +6742,30 @@
   "sha256": "324ca4fcfb9454a57cd46de54f62be2a59f2b5aa029c410ae56e7d5a682e8d08",
   "bytes": 212,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Chinese+Classics%2FVolume+2%2FThe+Works+of+Mencius": {
+  "file": "7fa3ca647299e5674a5104ea.php",
+  "sha256": "6c4ae96bf69aa409720b7c2c80fd0427bbed0b2d5a1e13b56bce5b7ed08d92d5",
+  "bytes": 218,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Chinese+Classics%2FVolume+2%2FThe+Works+of+Mencius%2F6": {
+  "file": "504100b7ccc710ba39caff54.php",
+  "sha256": "aa62de0af13f92db4363a5c81f08578492b22738bb5ea71532a7631c520d1fc7",
+  "bytes": 220,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Chinese+Classics%2FVolume+2%2FThe+Works+of+Mencius%2Fchapter01": {
+  "file": "c5a6e749b3f7730c9bced79a.php",
+  "sha256": "08146c969dd98d84b8fb31274af2bea247dfc6ced038bc4269c2ab803ec67438",
+  "bytes": 229,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Chinese+Classics%2FVolume+2%2FThe+Works+of+Mencius%2Fchapter14": {
+  "file": "41585135c1e70e7dc078ce83.php",
+  "sha256": "c049f44e6455c420ea79f9d08a4e2a795a2194b7f4d1dba53a8cbe23f8a6e0cc",
+  "bytes": 228,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Cocoanuts+%28film%29%2FHour+1": {
   "file": "dcde5111be26e5066a99feee.php",
@@ -7205,6 +7607,12 @@
   "bytes": 193,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+Writing+of+Fiction": {
+  "file": "a65d2bc0b1ba85835dcc2949.php",
+  "sha256": "85ca7086a787ca14cc618593c55818faf62d88f63753b51bdd5b4bc3e36fa846",
+  "bytes": 137,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=The+fireside+sphinx%2FThe+Cat+in+Art": {
   "file": "1ffcd736c9024f57e559a17c.php",
   "sha256": "8cc7b09ca1a6f91d675e9e3135637d60820865066897609656fe05b803fd1ea0",
@@ -7331,6 +7739,18 @@
   "bytes": 226,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Works+of+Mencius": {
+  "file": "b3ed42e7ee7d4e0c0b550497.php",
+  "sha256": "22d9c2334a0ccd3c3fb92bb7ad6c6e7b432b9e74f25542ebc26a724a8dd09fa3",
+  "bytes": 318,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=%22Ram+Mohun+Roy%22+Amherst+1823+English+education+letter": {
+  "file": "9ef072e2352efa08c117989a.php",
+  "sha256": "febfa9ac6f793d0dd882a3c67c5f607a5915a08594365d19adb65e86ab934669",
+  "bytes": 968,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Anarchism+and+American+Traditions": {
   "file": "6363a54ec9db50204a8e7073.php",
   "sha256": "182007fd769ac85423619d241d51f977300940a23153cde393c410deed4c65c0",
@@ -7343,16 +7763,208 @@
   "bytes": 4221,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Dictionary+of+National+Biography+Rammohun+Roy": {
+  "file": "68516cbc291ac90892e8f9a7.php",
+  "sha256": "4cb848c69b1a0fbca653fb9615f8e7a46a563039afdde9f7aa36b84a1755ea84",
+  "bytes": 2624,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Edith+Wharton+Writing+of+Fiction": {
+  "file": "576b511dbd6ed6000897d435.php",
+  "sha256": "2a52f2bb1760e542bf59b4398e66e2cb1980569892761e691e7f89883acd6162",
+  "bytes": 4939,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Ellen+Key+Morality+of+Woman": {
+  "file": "fbb9b0bd3f228f21f60b3bd1.php",
+  "sha256": "5b6933054c95a773ccd3066314a6124d32e9d618efdc9db7939f828f2235e5a8",
+  "bytes": 4377,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Encyclopaedia+Britannica+Rammohun+Roy+1911": {
+  "file": "9d52408807198d79b6214719.php",
+  "sha256": "0b94c824a460855d5e1dcc974144053d6865774dd7cc28da0d807731c3ae138c",
+  "bytes": 708,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Frances+Power+Cobbe+Wife+torture": {
+  "file": "9f62ce6de45aa970e26ae766.php",
+  "sha256": "9a4fbe6eea9bf6239b3cf7acb3116af53fbc1bced6d1c44e03a93c48ecab5c61",
+  "bytes": 4518,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Freedom+or+Death+Pankhurst": {
   "file": "5e9343f5c98e6f1fde8c3133.php",
   "sha256": "5666b95d704b6c0427f041c721a0fe2f7e94f50ea1680901d9edd3f91d786b99",
   "bytes": 3928,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Gertrude+Stein+Composition+as+Explanation": {
+  "file": "75979d3aeb57569cc8efa8cb.php",
+  "sha256": "3ba7e947a6fd184f94c755e746603841884ed062222e4450cbed2dd74add2b46",
+  "bytes": 1709,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Humbly+reluctant+as+the+natives+of+India+are+to+obtrude+upon+the+notice+of+government": {
+  "file": "e1e414fb4117a9132b9b5ca8.php",
+  "sha256": "5f7fb860f3d1dd94d85d5c08c9f10461803fb3503d27e64734f79738e33b0211",
+  "bytes": 6525,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Kaou+Tsze+said+man%27s+nature+is+like+the+ke+willow": {
+  "file": "3cc46a0e123cd9592ed1afd3.php",
+  "sha256": "4834c32b19fa283c25bc51692210d9c0d22766ab0add53f39855eea789bac0f5",
+  "bytes": 873,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Life+and+Letters+of+Raja+Rammohun+Roy": {
+  "file": "3064dfafca817c77728d79fb.php",
+  "sha256": "99dc1ecdf7d19e90ab140d1671c5dd68b3557746ef39bfa099090e1f3c474098",
+  "bytes": 1581,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Maria+W.+Stewart+Religion+and+the+Pure+Principles+of+Morality": {
+  "file": "46c8bd7b31cbfd3f8f57e261.php",
+  "sha256": "ded0b73280cdd300d8351adf51d5921c720573803ec82005cde21807536ec242",
+  "bytes": 5975,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Mencius+Kaou+Tsze": {
+  "file": "24c2adfbb1b40f13f1228b0d.php",
+  "sha256": "9e517262f03fbb06d602b85b1c318a8ec7fe88340a431eac036d0524d794371a",
+  "bytes": 3514,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Mencius+Works+Legge+Kaou+Tsze": {
+  "file": "73ef89614791ed15e0e56725.php",
+  "sha256": "11357711a8923fe554c9e10975404da1fd3593ced845b6c37bceb06ed1334d44",
+  "bytes": 1371,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Mencius+book+VI+human+nature": {
+  "file": "dc16f4fd84e77d56204dfdc9.php",
+  "sha256": "52d47f688172be16862dd0f968c8627d636e3b69508e7f24df9aa548c397425f",
+  "bytes": 4227,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Mencius+translated+Jennings": {
+  "file": "4ca918af9dbfffa741d998c5.php",
+  "sha256": "f56f815bc4fb09250d16b481b96e08d4d3d4e4e465b97b5ad7bd7017be4e8407",
+  "bytes": 1238,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Pankhurst+Freedom+or+Death+Hartford+1913+speech": {
+  "file": "a41769c2115831e54b70783a.php",
+  "sha256": "b0397aeaaec64fab04ce69d00c92db4701494cd0bf0dc8bdf84c5e12c6accbb9",
+  "bytes": 603,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Raja+Rammohun+Roy+Amherst+1823+Sanskrit+college+education": {
+  "file": "3236d46cd475ece48d9b5165.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Ram+Mohan+Roy+Sanskrit+college+Amherst+letter+1823": {
+  "file": "187f25ba61fd7ae3f4bc4bde.php",
+  "sha256": "ee5f7aed6ccb84dc7df328bfb1fd4506392b2179c16b1fe910171770c0953b58",
+  "bytes": 943,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Ram+Mohun+Roy+Sanscrit+College+memorial+Lord+Amherst+1823": {
+  "file": "ec7b0ddd5634b8a3b1fb4d71.php",
+  "sha256": "1f4c8e81f27082a77139e6db96334ab0a27338e6772838d52d147edc19d5a27f",
+  "bytes": 619,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Rammohun+Roy+Amherst+Sanskrit+School+Calcutta+letter": {
+  "file": "f5629984e466d292199b27be.php",
+  "sha256": "03eb195ea712a8e1a5f3a79c6c76f0e9437bdc685e314902577c7f33baaf9908",
+  "bytes": 662,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Rammohun+Roy+Letter+to+Lord+Amherst": {
+  "file": "df5aa2ed23da6d879fe6ef18.php",
+  "sha256": "7c212398129ee113c1a2063bb6318c4576ac57ec7bf2a4636a8801ede33489ce",
+  "bytes": 1258,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Rammohun+Roy+Sanskrit+college+1823+protest+Amherst+Macaulay+minute": {
+  "file": "b0a540671f2a11fa290832c1.php",
+  "sha256": "57b4a78366d3ac1465b8ad5e1d1574552403f457d2de345475d3aea866f9fd0c",
+  "bytes": 260,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Rammohun+Roy+letter+English+education+Lord+Amherst": {
+  "file": "c3e13074d66d3e35bb319e07.php",
+  "sha256": "0ff07306de23675a4a99aa143d8eee7c5a8f1599a757351f8d428e75df4b8d57",
+  "bytes": 1367,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Sanscrit+College+Calcutta+Rammohun+Roy+Amherst+December+1823": {
+  "file": "0dc3c65f339867826449341b.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Sarojini+Naidu+address": {
+  "file": "9df8aa99d451de6deaf14538.php",
+  "sha256": "4910baad37961784e4ab6aa2e7a7086b328a6ed85fcbe77ed806ca9cfcaf1a97",
+  "bytes": 4007,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Sex+Slavery+de+Cleyre": {
+  "file": "700887721787dfeecb7645e4.php",
+  "sha256": "f07faa8cd528f92ff911be88c25ac3c0803594dbee2608922e44e3c2f8acd76f",
+  "bytes": 2113,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Silly+Novels+by+Lady+Novelists": {
   "file": "0d4cbc6f2c71a1c9a50aa98c.php",
   "sha256": "1b2f0fa0c360c4ca32eefaf55ad76a241ce61f808fcce67406ecb59ee69a7ce5",
   "bytes": 4979,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Sister+Nivedita": {
+  "file": "92e03c71ffbe2cabd63dcae7.php",
+  "sha256": "5eaf6afdb02e15c48a32a3a2b6135523d1ea8eb740cd7faa0d79c5448cff5d06",
+  "bytes": 4865,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=The+Chinese+Classics+Mencius": {
+  "file": "6c20ccc1ba052486eee6f307.php",
+  "sha256": "822858cf487cfb257adf9bff4a865eb5a09f33e20e0beb79230b1ca09f0b5331",
+  "bytes": 6144,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=The+Dominant+Idea+de+Cleyre": {
+  "file": "93aac91c316af726c53527b3.php",
+  "sha256": "0ee5205833034078033293aeedcea31eaff33bba95a34276b17ff73a2375a9dd",
+  "bytes": 2567,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=The+Works+of+Mencius+Book+VI+Kao+Tzu": {
+  "file": "0e0ec246117afddfc3f72805.php",
+  "sha256": "94703377db3ed65911c3721276c8e26b3aec2525cbe7d8d7225da4f2f97713e0",
+  "bytes": 4582,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=The+Works+of+Mencius+Legge": {
+  "file": "ac7825dc74cf55260cc398b3.php",
+  "sha256": "0e09b3348346e4cd51b979c41808a76fc641b5bab0abb00538b3d922134e3ba1",
+  "bytes": 6828,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Vernon+Lee+essay": {
+  "file": "e5d2055258db9ed3811119d5.php",
+  "sha256": "33e8e46e2a04b7f29439dea35bb5c4f9d545cf7ed9ce361487a30aaa9c3de734",
+  "bytes": 434,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Voltairine+de+Cleyre": {
+  "file": "a8bbe5ea21b64a428965faa8.php",
+  "sha256": "0c5ae1b581ae0bb4a5ba6acd25470d4b74e11a18f27eacd1acffcd4feae9da4e",
+  "bytes": 4633,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Wife-Torture+in+England": {
@@ -8225,6 +8837,48 @@
   "bytes": 2289,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=Mencius": {
+  "file": "ea4d9a1f5558c34413efdb28.php",
+  "sha256": "8fd1ea76a3c6fd4a20136d101a96a506096c09d26e539a552f3884431cb2a2c3",
+  "bytes": 434,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=Ram+Mohan+Roy+Sanskrit+College+1823": {
+  "file": "f39d6df0676610e38c50a394.php",
+  "sha256": "da6c093c413c50b491830e70fc6fd795367a3d10da491c296aeb81d481732125",
+  "bytes": 200,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=Rammohun+Roy+1823+Amherst": {
+  "file": "0b917794a350ca64f66f29b4.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=The+Chinese+Classical": {
+  "file": "2c521960cca6bd3e23177d3f.php",
+  "sha256": "b418ab5acf3e2b3c22148f8ec59e293cfea48d8af74377bbb0a688bc831a1e24",
+  "bytes": 3518,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=The+Chinese+Classics": {
+  "file": "d5abbc3072e6eeb6be426c18.php",
+  "sha256": "727cc66d3f8cd0ead885f9cae4e015434b73cc8cb4035402edddb7432d095226",
+  "bytes": 5111,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=The+Four+Books": {
+  "file": "36150264dfd372fdaa2c8c30.php",
+  "sha256": "5df5bbe842db82b808474b53f59542e442868b13d3b34de2c903cc7aa296a5b4",
+  "bytes": 5709,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=106&srsearch=The+Works+of+Mencius": {
+  "file": "8f613177a99e331d142a0e2d.php",
+  "sha256": "8a5bf91838b4081c8fd24ad91bdff9f5c678b47ab3b6c9be6bf0fed236537423",
+  "bytes": 1214,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srprop=snippet&srsearch=Abdu%27l-Baha": {
   "file": "68ca923a4f1cad437c5a1031.php",
   "sha256": "96ba870a3f79c2604cbdaa129e3a2fd91b4fec2d822d6ec17a8112ad65815649",
@@ -8464,6 +9118,36 @@
   "sha256": "927f5b9d31455d2de46ef8908e4f882d43f7092663d0c8f38f95846b087e76c7",
   "bytes": 1192,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=12&srnamespace=0&srsearch=Mencius+Faber": {
+  "file": "c09c610e8cd4df27efa65978.php",
+  "sha256": "1fdfaa3df54761094629b9a461b07189a6ccdbf6b394e4c7ba168d96e787bb83",
+  "bytes": 4846,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=12&srnamespace=0&srsearch=Mencius+Gaozi+human+nature+good+Legge": {
+  "file": "68ce28f753fa9331b2d45090.php",
+  "sha256": "a0c3c56a80a8d3b637ec85a12323560b017b8d750464ee0fd77a0cd2d2d0db50",
+  "bytes": 204,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=12&srnamespace=0&srsearch=Mind+of+Mencius": {
+  "file": "e4f4e890facbf5819c09bec4.php",
+  "sha256": "9cd00ff06b34f947b6aa3c8ffce52e63366ca99e75c74bc5af7cf1a3baba7674",
+  "bytes": 6511,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=12&srnamespace=106&srsearch=Mencius": {
+  "file": "63a83b7f0df08501759ec5cf.php",
+  "sha256": "b51c6747112ec3772768e1699a341b8227979cf1902aded4c634165326f749e7",
+  "bytes": 1206,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=12&srnamespace=106&srsearch=Meng+Tseu+Mencius+translation": {
+  "file": "164fd815ae09b943d749c965.php",
+  "sha256": "0fd1a1ad4c10d426f4ccec7323dbf58c110edb79607b0236753b9b7c76295d35",
+  "bytes": 179,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srsearch=Tyger+Tyger+burning+bright": {
   "file": "95faeac16aefb69f0a9152a1.php",
@@ -12389,6 +13073,18 @@
   "bytes": 255847,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/4/4/1440/": {
+  "file": "084d733ee76dcb6e4685b2ac.bin",
+  "sha256": "20cbdac563edc48b8971f6c894047b3ffe0b57902fb7de1833a455e17450e67a",
+  "bytes": 493,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/1/4/4/1440/1440-0.txt": {
+  "file": "195f6d36fe7517fec64250a9.txt",
+  "sha256": "33f8978d75e8cbc2fe75b86fe7c59d984e17a0538c5125033b300f59a048a825",
+  "bytes": 335189,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/1/4/5/1452/": {
   "file": "588c35149c7ffcde969de95b.bin",
   "sha256": "f89a0e543c1e19312896477bcaa4858c21676a0f06163e6f182c51c65577a65b",
@@ -12545,6 +13241,18 @@
   "bytes": 283195,
   "fetched": "2026-12-07"
  },
+ "https://gutenberg.pglaf.org/1/7/5/2/17520/": {
+  "file": "c2e78f5cc5524bf77ab98862.bin",
+  "sha256": "e28894c4aa0d975667f1a05f38191a42d02800f7930174322afb0b684b034e2d",
+  "bytes": 391,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/1/7/5/2/17520/17520.txt": {
+  "file": "009fef5d1dc8602a0fe0d360.txt",
+  "sha256": "73c4801b233bc533d4ed5ba95f0aab420fdd3ec5fa5014b46bcc1520097bcd75",
+  "bytes": 458132,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/1/7/9/5/17957/": {
   "file": "60869fd13816b4f7df875b1c.bin",
   "sha256": "4672816bcdd939d59084b901a890f784b34789fa86b0d149416c8bc6f1608d75",
@@ -12640,6 +13348,18 @@
   "sha256": "6b6689497d5c6f0e3c2052c6a2d2e27ce88ae948c2f0af1ebaf163e14bb54b98",
   "bytes": 572288,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/0/7/2076/": {
+  "file": "df1eb80c1c4389cdbc3e12b8.bin",
+  "sha256": "8cc3aeb68a4fc70988ae199456ace02c78534ac21eda50020aaf8014d6010ea5",
+  "bytes": 719,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/2/0/7/2076/2076.txt": {
+  "file": "bea45833082f00029b023cc5.txt",
+  "sha256": "ced894d3f17d8acb14efdacd7e7182c4601b682c48d11fb299d8ab7b94550c5a",
+  "bytes": 319918,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/2/0/7/6/20768/": {
   "file": "7182b2bf61326636554a52d2.bin",
@@ -12983,6 +13703,18 @@
   "bytes": 352675,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/2/9/8/7/29870/": {
+  "file": "a4959c6ef57ece8de853b174.bin",
+  "sha256": "5bc6548d7c5cce47015d8c1a4d067f32583ed74f1b933732dc6a84415f8d77d4",
+  "bytes": 852,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/2/9/8/7/29870/29870-8.txt": {
+  "file": "ddcae8a11d8617cb23ea3dac.txt",
+  "sha256": "1cb6b16f84451fe245276b9b27623b169cbfa517a091ceac7984be6d284f64d3",
+  "bytes": 3221142,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/3/0/2/3/30235/": {
   "file": "b914bc39afae9355bed745e3.bin",
   "sha256": "bbcb29698b29090bd7cb3788ac70a5016f3992f7fbaa304b19f930514df9f4d8",
@@ -13018,6 +13750,18 @@
   "sha256": "eac9f4b5aef1d8da5fc9766b8e1882752c0949cbd030233ab5be03dab01302ea",
   "bytes": 313449,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/1/0/3100/": {
+  "file": "c4d894ece29b9e97fc24012c.bin",
+  "sha256": "31155ac7b78ff6619ecd357b9fd26c17569cf6e00f2bb8411844dfa73d210a1c",
+  "bytes": 723,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/3/1/0/3100/3100-0.txt": {
+  "file": "ae841463bb3f9dc16728d4ac.txt",
+  "sha256": "1ca8a2d1e6625b1f29a578c45e3cf86370da29b83e6d0418cc12ef5018981599",
+  "bytes": 349667,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/3/1/5/5/31550/": {
   "file": "f891fff20ce369bdd712ac48.bin",
@@ -13091,6 +13835,18 @@
   "bytes": 2449096,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/3/3/8/1/33815/": {
+  "file": "51bb8d26492c9a45848e7671.bin",
+  "sha256": "e1493747cf78f1e004bb90bbf4f4ed36f7a3a4fd2d9830738a66954d6877babc",
+  "bytes": 1084,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/3/3/8/1/33815/33815-0.txt": {
+  "file": "7949d2bb1daba22ca915e8e7.txt",
+  "sha256": "9608adaa77febe90a41cd19639b720e1b99d132752162cca0a023d7a2386de28",
+  "bytes": 356549,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/3/4/2/3420/": {
   "file": "d24977f77377e6c2bc0adbb2.bin",
   "sha256": "5c5ef3d338c756f206893853039f2c4529ce862948a4c245b6990bbc187c01c1",
@@ -13103,6 +13859,18 @@
   "bytes": 533085,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/3/4/2/6/34267/": {
+  "file": "793c0b854faf1249882a4d96.bin",
+  "sha256": "54f8c2381a68198ae84b48242af19878fecd2038c5082c839969396e0970c5cc",
+  "bytes": 620,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/3/4/2/6/34267/34267.txt": {
+  "file": "6a51a4ca8cecf0f9c5835ddc.txt",
+  "sha256": "6cf73abf5f237e06ece0c357c908932ab97fb0fc73e83ad063630959b8e54617",
+  "bytes": 90956,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/3/4/6/4/34647/": {
   "file": "fd0e8241bf4dff89bf19d99e.bin",
   "sha256": "9d7c59e3c976d4ce8176f986e951eec357356cc9967b2a37a18d931fc9bf470a",
@@ -13113,6 +13881,18 @@
   "file": "b6c4b60145a69c4c90c0c33b.txt",
   "sha256": "cbd9a398cb1e9015fd23a9abc33a3760c29b7518559b7f615d3b47d004ca4380",
   "bytes": 510716,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/3/4/8/5/34856/": {
+  "file": "5d703aac3f132e65a8c9c031.bin",
+  "sha256": "7550c42641d3b4113bb58faf6f23bed9f72145a45df38102c805de99670380a9",
+  "bytes": 970,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/3/4/8/5/34856/34856-8.txt": {
+  "file": "d30521dfb11a1a32f56777c4.txt",
+  "sha256": "81c95fa1a6830707b02dfd946c66724a5c86ba569ed771bee76d5756e6d50f35",
+  "bytes": 581983,
   "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/3/4/9/0/34901/": {
@@ -13343,6 +14123,42 @@
   "bytes": 344434,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/4/3/0/4/43043/": {
+  "file": "70f23b13008b94b70c780df4.bin",
+  "sha256": "8e7e4c66b1e56ed81633ed774b99973b262fde0b25c87b92fd3895b56474c1fc",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/4/43043/43043-0.txt": {
+  "file": "92c6550f7009cdf320863e2d.txt",
+  "sha256": "f1c88746cb040db7c6aec33ac93f3e94d19f77f39ce94f90d19dffddbdd59e50",
+  "bytes": 672923,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/4/43044/": {
+  "file": "802a61f088d57dbf970ff9d9.bin",
+  "sha256": "9478bb6b448f2e1995e906102ed4fd4bac4efa0d629c8e04e3dbdeaabf7a2759",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/4/43044/43044-0.txt": {
+  "file": "0c50fcbc57a0c530260af130.txt",
+  "sha256": "b2c173f54f69981899a0f2647a1d4876cd8a900aeabe3f425f054186e6cfcc0c",
+  "bytes": 582811,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/9/43098/": {
+  "file": "0ab4c5a4345883ec38b9904c.bin",
+  "sha256": "2f16c160d1175f609fe9ed243085794276b27499d4528af4c25bbd722bddf31b",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/9/43098/43098-0.txt": {
+  "file": "0625f43cfb23a9c8e8319b97.txt",
+  "sha256": "57e3db063d9688e599c49c90e385e914d6b2327dd2f43a813b106a59ce051f78",
+  "bytes": 810902,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/4/3/4/4341/": {
   "file": "73776652d442ff0811f7e50a.bin",
   "sha256": "0cde79dec0d709c9c8fa5d94372ecfbc3fa3794588470d1785721240de1acb66",
@@ -13366,6 +14182,18 @@
   "sha256": "0904f3f57204d1468f738b95ba78521a7cd37482ab835d50db039786a3143728",
   "bytes": 1051173,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/4/3/7/1/43711/": {
+  "file": "17762c206c36e0d4b9151598.bin",
+  "sha256": "14d27b39e9db226db57022db54ffd49e47336d4ddba5de309e6204fec3b9ae3c",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/4/3/7/1/43711/43711-0.txt": {
+  "file": "d61adf9a9eb5a6ff52f1e293.txt",
+  "sha256": "ee0c8d967a8aa12d790da8ed5a863c8eb2bf88e793e4bc87a14eb1c41fbadc13",
+  "bytes": 712914,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/4/4/1/4/44145/": {
   "file": "26efa75c99b4ddc4e9ac73a9.bin",
@@ -13510,6 +14338,18 @@
   "sha256": "e34f2eff7473572fa7673b3a1c660a42f672ea3e14b4bda947fe41b79a72c809",
   "bytes": 445209,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/5/2/6/8/52685/": {
+  "file": "3d56b8a83e5646f4bd82aee2.bin",
+  "sha256": "99ed5cf796da221876f28ed6035ae23d88360a45e691d86d38ca7f882879b541",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/5/2/6/8/52685/52685-0.txt": {
+  "file": "f5573604d3c632988afc6a73.txt",
+  "sha256": "52c715281f6cd666dbf166d4e5c1d8096734c50db4713ecab274ab33d33066fe",
+  "bytes": 770602,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/5/3/5/3/53538/": {
   "file": "b63ddea641ab22452be3badf.bin",
@@ -13763,6 +14603,18 @@
   "bytes": 518016,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/6/4/0/2/64021/": {
+  "file": "7cd5c472f61e44417c001012.bin",
+  "sha256": "08089ed5138b8db9ad8c0bd78514d4535fb1e13cc4ae4c5491b02cb67f8d1adf",
+  "bytes": 501,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/6/4/0/2/64021/64021-0.txt": {
+  "file": "8dd81c718324c324dcff073b.txt",
+  "sha256": "7455d3dada2c15c1deccbd1c18da0bd3c3956d5ffc455b4d4ce016cca634f6a3",
+  "bytes": 300212,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/6/4/4/5/64457/": {
   "file": "dc723326f526bea96080c0e0.bin",
   "sha256": "5d21e667283d2c6ffe72e8b25d1573ba6d66cc0f12a3a51c5898e8124c11506d",
@@ -13990,6 +14842,18 @@
   "sha256": "4c7e1686e75878dbcc9c1fe86ca0db1c13a4deb496c324bba5d39d8bd73f98a6",
   "bytes": 184240,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/4/4/72446/": {
+  "file": "805c8883522b94d9a05fb11a.bin",
+  "sha256": "0408fdf78c5804c9f5311df11419c234491df071f83e6dbc0a930d97bd42d363",
+  "bytes": 392,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/7/2/4/4/72446/72446-0.txt": {
+  "file": "87270ed7ea694b13bc696c3f.txt",
+  "sha256": "8990fd20cee752e20adaf540cd475d12f0948aab68cf7e2752c7930b5664ac3b",
+  "bytes": 169543,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/7/3/4/0/73404/": {
   "file": "b7052d5977c73a83943621e0.bin",
@@ -25889,6 +26753,12 @@
   "bytes": 223067,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q131333&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "d6c2c2e55ca85da8e78937f1.php",
+  "sha256": "49d0f0107db702510600f914f92ba163700467f89ecfb523440a233d19f747b5",
+  "bytes": 246480,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q131611357&props=labels&languages=mul&format=json": {
   "file": "0265957ce5281253bfccedce.php",
   "sha256": "01d5eefd48d34d55d0b9624cf58b780a62f8062aebb57cd63b69bb2dff4b65d4",
@@ -26386,6 +27256,12 @@
   "sha256": "b4fefbf36ae92271ed8a8d2ede7296b69a30eb7ff6ded26a135ead9a5bb4d6e1",
   "bytes": 99532,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q151180&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "81821ae8c80198047f5cce30.php",
+  "sha256": "b7520d07423519c58b283918fed8da97cbed4e7c52eb984898f092637da1d657",
+  "bytes": 93672,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1512%7CQ7341102%7CQ7350054%7CQ18684753%7CQ20007356%7CQ28050474%7CQ83559851&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "63f4393e801da7826ff8bfed.php",
@@ -27509,11 +28385,29 @@
   "bytes": 127284,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q234570&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "e52e2fb64c4881f9e88d5085.php",
+  "sha256": "0fd6b8aff442f10605e35fd3bc823607233dc935713d45e0111197cd283fc23a",
+  "bytes": 138007,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q23505%7CQ158765%7CQ295978%7CQ317887%7CQ4111755%7CQ5540511%7CQ102985774&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "9a6fbba08261507573d0e24b.php",
   "sha256": "b25f250dcc9887819554937af84afbc2f1f3e82a2f3274b514c44224db80287e",
   "bytes": 653303,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2351927&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "f8ae4399ce8f26a36796259d.php",
+  "sha256": "5376a63fe922455e54b3d872223070c36948628244f2b35a8f659e152acf9abf",
+  "bytes": 27270,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q235361&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "4a7b26975a1b803cf9bd2aad.php",
+  "sha256": "02845ba9ac4220943cc24c194795af77a4b2d1e8bd7a8ae445f37126205020e2",
+  "bytes": 77682,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q235505%7CQ236236%7CQ236469%7CQ236596%7CQ237951%7CQ240959%7CQ258766%7CQ261007%7CQ261627%7CQ262755%7CQ265841%7CQ268305%7CQ271032%7CQ272537%7CQ273969%7CQ276013%7CQ276032%7CQ276126%7CQ278495%7CQ283094%7CQ288369%7CQ298703%7CQ301983%7CQ302880%7CQ309759%7CQ312444%7CQ312562%7CQ313330%7CQ313693%7CQ313932%7CQ314325%7CQ315158%7CQ315346%7CQ315509%7CQ315511%7CQ315516%7CQ315537%7CQ315989%7CQ317887%7CQ319829%7CQ321378%7CQ321660%7CQ325890%7CQ329896%7CQ330323%7CQ332770%7CQ332981%7CQ333528%7CQ334215%7CQ334614&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "3bd2ba31b397c7d8ac0f3d6a.php",
@@ -27568,6 +28462,12 @@
   "sha256": "059fa6a2ad5d45aaa7ec01aa152910fc1add0a5f1ba8fe9462d6bd001d19c781",
   "bytes": 157963,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q238443&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "7b934937723eacfbbcc65210.php",
+  "sha256": "3dcab401834a38a401864c2ad138fad4f0a6b95c31af65b7ff8a5af6ec1a32a0",
+  "bytes": 180639,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2401430&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "c5bb7134e485716cab26b407.php",
@@ -29441,6 +30341,12 @@
   "bytes": 2004448,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4883&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "007722a50bb8482833db4257.php",
+  "sha256": "a5e0f83f1c3a59ddaca0c9cc124eec3b3626426b66a749f1584e03f79a807d95",
+  "bytes": 25903,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4888733&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "8ecbb97addaac9babc3030db.php",
   "sha256": "74991fe06d1ae07557aa9f96440a5e8181e7df61710248e5092991bd2e8027e3",
@@ -30545,6 +31451,12 @@
   "bytes": 60361,
   "fetched": "2026-12-07"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q7211&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "9b9c46b12b67d53bad2a2160.php",
+  "sha256": "c1599ab05b5153d0764c883537a7a49d952722349c37c27c37f2d8a89ee8af00",
+  "bytes": 25306,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q722533%7CQ1270673%7CQ7790787%7CQ15451894%7CQ28049151%7CQ30603191%7CQ62130659&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "9976fcf547148e31e20b81e9.php",
   "sha256": "7ccdf4c79dc35b4b98e61150110f1509ac5109755e9622fefe75b45f5dd08870",
@@ -30999,6 +31911,12 @@
   "file": "3b48c28bdc742798e7491594.php",
   "sha256": "a47afaf9ca891df660861d4deb13c298053e61c0bf98fe7386762fbbcd527791",
   "bytes": 19197,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q80621&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "eb749fbf6da9ed25c2ee631e.php",
+  "sha256": "f6bb22c065a0f397d485fabe23e0661b3de52d574b1c5989dbd576b526163dc0",
+  "bytes": 217583,
   "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q807736&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
@@ -31683,6 +32601,12 @@
   "file": "7e67b23f4768ab5aa9e322f7.php",
   "sha256": "f6c4a43fc4d9749deda0514df18d0df461ea88bfd79448047c32ee551ddd1926",
   "bytes": 543,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Agnes+Repplier&language=en&limit=8&format=json": {
+  "file": "2f53b947dbbe91279269fd86.php",
+  "sha256": "1c0ab1ef4d01ccf3699c1f891eb5eb08a9d40cbf07780e1b6777c5c9e356e4cd",
+  "bytes": 988,
   "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Al-Biruni&language=en&limit=5&format=json": {
@@ -32591,6 +33515,12 @@
   "bytes": 3444,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Edith+Wharton&language=en&limit=8&format=json": {
+  "file": "832930ee0d7446707fa16d7a.php",
+  "sha256": "d7b88517ea6d7152a3499bbe1dec2f75d653a61367ac55f5699ba4c7241290d9",
+  "bytes": 3860,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Edmund+Burke&language=en&limit=7&format=json": {
   "file": "8af095a5d9536245b0759ae1.php",
   "sha256": "f3f23d496e4c1091fe9aad229ef9911f04ebd3ce70223bde37068fd9e0bb9434",
@@ -32711,6 +33641,12 @@
   "bytes": 3516,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ellen+Key&language=en&limit=8&format=json": {
+  "file": "c850efbe323a1f358fdb2c9d.php",
+  "sha256": "f03e246b03ee4fd3bddddee4c6b074b3db9ef6daa7dfdfe2dc6959452cde2efd",
+  "bytes": 3861,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Emily+Bront%C3%AB&language=en&limit=7&format=json": {
   "file": "f54d34b3aec762cad79ad991.php",
   "sha256": "eb309ee6f13d8be98b74178ec83be7b0699b3c6e6af4b2e44f607de4895aa4a6",
@@ -32734,6 +33670,12 @@
   "sha256": "83ac186a82c44d537d03d53fcaa1ad9edd639e5d74b7090ea4f33c666786cd81",
   "bytes": 3390,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Emmeline+Pankhurst&language=en&limit=8&format=json": {
+  "file": "f039e4b85b3282748aac1565.php",
+  "sha256": "c05a289eab26a1cd8c0ac660d72f2a09ac3d2e0ca8274df39854353cfef58ede",
+  "bytes": 1840,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Enchiridion+Epictetus&language=en&limit=8&format=json": {
   "file": "c008c0a391b3fa2bbc16a825.php",
@@ -32854,6 +33796,12 @@
   "sha256": "0c9f714fc3142b10addfb062da32deb23051d4ee5f49ff7bbe6bff3d38d890c4",
   "bytes": 2296,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Frances+Power+Cobbe&language=en&limit=8&format=json": {
+  "file": "e18d90696bc926ba35fdbf94.php",
+  "sha256": "d916042d657235a0680493889eb2a599fd2733ea74709a1922dc9ed54e87b83a",
+  "bytes": 3791,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Francis+Bacon&language=en&limit=7&format=json": {
   "file": "8dcf5ace4d20f8e52ff27bde.php",
@@ -33047,6 +33995,12 @@
   "bytes": 578,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=George+Eliot&language=en&limit=8&format=json": {
+  "file": "4fc60e926dd55f9b2def9a08.php",
+  "sha256": "393f1ae2fcfd8aefcacff49625a8467838395c63f6f19a392a733f41eb18bc8f",
+  "bytes": 3877,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=George+Fox&language=en&limit=7&format=json": {
   "file": "4ea28d5e7232a92a77f83bac.php",
   "sha256": "878b2bacba45d9bfda058dafbc5030556e9638dcd64e174a28d6e2e5fca6ef79",
@@ -33143,6 +34097,12 @@
   "bytes": 3403,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Gertrude+Stein&language=en&limit=8&format=json": {
+  "file": "4afafb4630070ccaded2f25d.php",
+  "sha256": "7417d0df43deb96e0eabf3e437e0462119f2384d1a23bee85be09eba7b22a983",
+  "bytes": 3953,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Giacomo+Leopardi&language=en&limit=7&format=json": {
   "file": "3b0a755f032e559452375bc1.php",
   "sha256": "1cab87c161ad13ca91eb69f3af7116dc62806727f151d3fa62903527f6065183",
@@ -33214,6 +34174,12 @@
   "sha256": "9b43b5ff1e0b0c93efba4d6a36a6d69bcc02ac343b44f1e9d85a3b47e1f08973",
   "bytes": 546,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Harriet+Martineau&language=en&limit=8&format=json": {
+  "file": "6492f11f1c2c71b9b746b78d.php",
+  "sha256": "25e76bae13609946470abba2ba31c716f5126d1ef2e0bcfc65feb809f4c4ea35",
+  "bytes": 4295,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Harriet+Taylor+Mill&language=en&limit=7&format=json": {
   "file": "35f3ac71c94b18d1e0954fb3.php",
@@ -34091,6 +35057,18 @@
   "bytes": 1422,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Letter+to+Lord+Amherst&language=en&limit=8&format=json": {
+  "file": "440a7724c3e9043eb1513bec.php",
+  "sha256": "a581085f2f507f53f6d323081d8e9d211ca01f751422c2614abd4b7934877858",
+  "bytes": 74,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Letter+to+Lord+Amherst+Rammohun&language=en&limit=8&format=json": {
+  "file": "2227ba2c56774d93c8ba350a.php",
+  "sha256": "2801811cf0c705fad1ca27939e8b3d7fe904e921559379517bebfb18351bee58",
+  "bytes": 83,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Letter+to+Menoeceus&language=en&limit=8&format=json": {
   "file": "8c904f6eef37873d1de40ad4.php",
   "sha256": "bf256bf38fb790f07efe36b39c7861755c74eff741d5a70d41a4f4b7a5b11c95",
@@ -34168,6 +35146,12 @@
   "sha256": "708523e928347b84ad6522f3a8807a913386181673a9d91f9f89f613e3156535",
   "bytes": 3579,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mamah+Borthwick&language=en&limit=8&format=json": {
+  "file": "723118c899b4e96a73b9b82a.php",
+  "sha256": "b1b4859e5a0283515ed27732b81d13b2b6008b383553d61e5ce2222ba9b4e8ab",
+  "bytes": 528,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Marcus+Aurelius&language=en&limit=7&format=json": {
   "file": "9c25b69f6415c835e72ca008.php",
@@ -34487,6 +35471,12 @@
   "bytes": 1712,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Olive+Schreiner&language=en&limit=8&format=json": {
+  "file": "01deacf6e4c87cd14f5f3d0a.php",
+  "sha256": "967045757ebc13be933a21d9934e62350b37bb375c05720907081383d8d8cad5",
+  "bytes": 2905,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Oliveira+Lima&language=en&limit=6&format=json": {
   "file": "6737c1d5ad8d457e139df02c.php",
   "sha256": "cb089bded377bb600ada58754659bf09652082de184a0cd71f8ac1620a80ef6b",
@@ -34751,6 +35741,12 @@
   "bytes": 3439,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rammohun+Roy+letter+on+English+education&language=en&limit=8&format=json": {
+  "file": "b5d17d465830f62c08265853.php",
+  "sha256": "c503ba7acf6e5954c9b8ee59394431f742f24eabd85ca8f4671422f41de039fb",
+  "bytes": 92,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Randolph+Bourne&language=en&limit=7&format=json": {
   "file": "adb618ea94185e9625caf86f.php",
   "sha256": "075e41108adb96e00a75b731016ee620a52f77ce54d85052bc9a5c9ce9468b36",
@@ -34973,6 +35969,12 @@
   "bytes": 582,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rosa+Luxemburg&language=en&limit=8&format=json": {
+  "file": "0d5ed646fd1dc2d9174233af.php",
+  "sha256": "8dc75f1d1823460e147d17bf6c313ad18bf8f0a3824bcf7eaf7c17565e1b5fa2",
+  "bytes": 4004,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Roy+Helton&language=en&limit=7&format=json": {
   "file": "7f839a43db7da35234fca83e.php",
   "sha256": "66ac2e2df9980aad02de0d82c9704576fc7684b2446bb126c3fb124986d8a36c",
@@ -35116,6 +36118,12 @@
   "sha256": "01e9b79d6b6ed908d1930f8cab0efcab021674f1afbd0a1e89aacc804b3624b8",
   "bytes": 564,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Sarojini+Naidu&language=en&limit=8&format=json": {
+  "file": "6bb82012ee98f239217b8857.php",
+  "sha256": "93bec7030e2b8144099af425216ab9b8fc442ce997644819e7777e14599f3143",
+  "bytes": 4006,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Science+et+M%C3%A9thode&language=en&limit=8&format=json": {
   "file": "393b33f456a8bf61cb20896f.php",
@@ -35831,6 +36839,12 @@
   "bytes": 1637,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Vernon+Lee&language=en&limit=8&format=json": {
+  "file": "6485e65ecbf56a23bc80595b.php",
+  "sha256": "c249189a03b3b2333f3f1776fb93571c532d156715d708707fab49bda5882f92",
+  "bytes": 3746,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Virginia+Woolf&language=en&limit=7&format=json": {
   "file": "13e02a6ff96749706b6fce3a.php",
   "sha256": "93f708f01c45937ac46482cc1ce55b4dd983cff13ab1ec58741be891b559a156",
@@ -35848,6 +36862,12 @@
   "sha256": "a390e1888e24c55132cf62fe17d95fda3d9a11cf8afefc174b0e3742dd3fca59",
   "bytes": 3161,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Voltairine+de+Cleyre&language=en&limit=8&format=json": {
+  "file": "d984412b545bf7d2c393b36f.php",
+  "sha256": "e48fdcb2e0b9ffe0cdbb2416f547ba1a66620e6524ff4e761d12c079fb0c7bfd",
+  "bytes": 2112,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=W.+Drummond&language=en&limit=7&format=json": {
   "file": "7ebaa3a686583d2b6762ced0.php",
@@ -36261,6 +37281,12 @@
   "file": "46ed08052a197df26681103e.php",
   "sha256": "a0aa400838255100b782adf43cabe714609b0f8854f1b149365960984e6c841d",
   "bytes": 1917,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=letter+on+English+education&language=en&limit=8&format=json": {
+  "file": "c6d7d109ded08d06d4b140d0.php",
+  "sha256": "8ddf2b18a43443f471b1cc80556a71f46a5583170251492ca2c9f2afa69ef2e0",
+  "bytes": 79,
   "fetched": "2026-12-07"
  }
 }

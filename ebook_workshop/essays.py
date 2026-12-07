@@ -307,15 +307,51 @@ def fact_line(w: Work, people: dict[str, Person]) -> str:
     return ". ".join(b.rstrip(".") for b in bits) + "."
 
 
+_DIV_PREFIX = re.compile(r"^(?:§\s*\d+\.?\s+|(?:chapter|chap|book|lecture|section|part|letter|essay|sermon|"
+                         r"discourse|article|no)\.?\s+(?:[IVXLCDM]+|\d+)\s*[.:—-]?\s+)(?=\S)", re.I)
+
+
+def _division_word(text: str) -> str:
+    """The label of a division heading ("chapter" for "CHAPTER XV."), or "" for a bare numeral."""
+    m = re.match(r"\s*([A-Za-z]+)\.?\s+(?:[IVXLCDM]+|\d+)\b", text)
+    return m.group(1).lower() if m else ""
+
+
+def _repeats_title(text: str, title: str) -> bool:
+    """A heading that is the title, part of it, or the title and more ("On the Hindus in General, as an
+    Introduction..."), once a leading division label ("Chapter 11.") is set aside."""
+    got, want = _letters(display_title(_DIV_PREFIX.sub("", text.strip()))), _letters(title)
+    return bool(got) and (got == want or (len(got) >= 4 and len(want) >= 4 and (got in want or want in got)))
+
+
 def _title_headings(body: list[Block], w: Work) -> int:
-    """How many leading headings only repeat the title (they are not printed twice): one, or a bare
-    division heading ("CHAPTER XVII.") and the heading the title was taken from."""
-    if len(body) > 1 and body[0].kind == "h" and is_division(body[0].text) and body[1].kind == "h" \
-            and _letters(display_title(body[1].text)) == _letters(w.title):
-        return 2
-    if body and body[0].kind == "h" and _letters(display_title(body[0].text)) == _letters(w.title):
-        return 1
-    return 0
+    """How many leading blocks only repeat the title, which is printed above them (they are not printed
+    twice): at most two of a bare division heading ("CHAPTER I.", "BOOK VIII", also as a lone short
+    paragraph) and a heading that repeats the title. A division is kept when later headings carry the
+    same label (The Prince's chapters), so the sequence stays whole."""
+    def head(x: Block) -> bool:  # a heading, or a short line in capitals (or a division) set as a paragraph
+        if x.kind == "h":
+            return True
+        return x.kind == "p" and len(x.text) <= 120 and (
+            not any(c.islower() for c in _REF.sub("", x.text).replace("_", ""))
+            or (len(x.text) <= 20 and is_division(x.text)))
+
+    n = 0
+    while n < min(2, len(body)):
+        b = body[n]
+        if not head(b):
+            break
+        later = [x for x in body[n + 1:] if head(x)]
+        if is_division(b.text):
+            word = _division_word(b.text)
+            if any(is_division(x.text) and _division_word(x.text) == word for x in later):
+                break
+            n += 1
+            continue
+        if _repeats_title(b.text, w.title) and not any(_repeats_title(x.text, w.title) for x in later):
+            n += 1
+        break
+    return n
 
 
 def title_refs(w: Work) -> str:

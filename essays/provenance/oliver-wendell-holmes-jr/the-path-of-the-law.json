@@ -1,0 +1,29 @@
+{
+ "work": "oliver-wendell-holmes-jr/the-path-of-the-law",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:2373#start=THE%20PATH%20OF%20THE%20LAW&end=unfathomable%20process%2C%20a%20hint%20of%20the%20universal%20law.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/2/3/7/2373/2373.txt",
+  "sha256": "ca3fe866cc9ad9592226ea924e559b7b00427dab0b4877897efd49f45d6cdbb0",
+  "excerpt": "sources/excerpts/essays/oliver-wendell-holmes-jr/the-path-of-the-law.1.pg.txt",
+  "source_heading": "THE PATH OF THE LAW",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "2373",
+  "lines": [
+   11,
+   841
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9890,
+  "words": 9890,
+  "first_sentence": "by Oliver Wendell Holmes, Jr.",
+  "last_sentence": "It is through them that you not only become a great master in your calling, but connect your subject with the universe and catch an echo of the infinite, a glimpse of its unfathomable process, a hint of the universal law."
+ },
+ "witnesses": [],
+ "level": 1
+}

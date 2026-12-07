@@ -44,6 +44,20 @@ class DisplayTitleTests(unittest.TestCase):
         self.assertEqual(resolve_title("CHAPTER I.", prose.parse_body(long)), "Chapter I")
         self.assertEqual(resolve_title("OF CANNIBALS", prose.parse_body("# OF CANNIBALS\n\n# Other\n")), "Of Cannibals")
 
+    def test_headings_that_repeat_the_title_are_not_printed(self):
+        def dropped(src, title):
+            blocks = prose.parse_body(src)
+            w = essays.Work(Path("w/x.txt"), "w", "x", title, 1900, {}, blocks)
+            return essays._title_headings([b for b in blocks if b.kind != "note"], w)
+        self.assertEqual(dropped("# Chapter 11.  American versus Chinese Civilization\n\nText.\n",
+                                 "American versus Chinese Civilization"), 1)
+        self.assertEqual(dropped("# CHAPTER I.\n\n# ON THE HINDUS IN GENERAL, AS AN INTRODUCTION.\n\nText.\n",
+                                 "On the Hindus in General"), 2)
+        self.assertEqual(dropped("I\n\nTHE PATH OF VISION\n\nWEAK and oppressed nations are spiritual.\n",
+                                 "The Path of Vision"), 2)
+        self.assertEqual(dropped("# CHAPTER XV.\n\nText.\n\n# CHAPTER XVI.\n\nMore.\n", "The Prince, Chapters XV–XVIII"), 0)
+        self.assertEqual(dropped("LOVE ONE ANOTHER.―I.\n\nText.\n\nLOVE ONE ANOTHER.―II.\n\nMore.\n", "Love One Another"), 0)
+
     def test_note_reference_on_a_repeated_heading_moves_to_the_title(self):
         blocks = prose.parse_body("# THE WILL TO BELIEVE.[^1]\n\nText.\n\n[^1]: An address.\n")
         w = essays.Work(Path("w/x.txt"), "w", "x", "The Will to Believe", 1896, {}, blocks)
@@ -144,6 +158,13 @@ class CoverageAuthorsTests(unittest.TestCase):
         self.assertFalse(any("a has" in p for p in probs))
         probs = essay_canon.check_selection(rows + [self.row("a")])
         self.assertTrue(any("outside-europe-and-north-america: a has 3 works (cap 2 per author)" in p for p in probs), probs)
+
+    def test_short_pieces_count_half(self):
+        rows = [self.row("a"), self.row("b"), dict(self.row("c"), id="c/short"), dict(self.row("a"), id="a/short")]
+        cov = {n: c for n, c, lo, hi in essay_canon.coverage(rows, {"c/short", "a/short"})}
+        self.assertEqual(cov["outside-europe-and-north-america"], 2.5)  # a and b whole, c only short
+        probs = essay_canon.check_selection(rows, {"c/short", "a/short"})
+        self.assertTrue(any(p.startswith("2 essays (and 2 short pieces)") for p in probs), probs)
 
     def test_per_author_cap_counts_joint_works_for_each_author(self):
         rows = [self.row("a", "europe"), self.row("b", "europe", "a"), self.row("c", "europe", "a"), self.row("d", "europe", "a")]

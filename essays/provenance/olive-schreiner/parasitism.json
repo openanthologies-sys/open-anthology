@@ -1,0 +1,29 @@
+{
+ "work": "olive-schreiner/parasitism",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1440#start=Chapter%20I.%20Parasitism.&stop=Chapter%20II.%20Parasitism%20%28continued%29.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/4/4/1440/1440-0.txt",
+  "sha256": "33f8978d75e8cbc2fe75b86fe7c59d984e17a0538c5125033b300f59a048a825",
+  "excerpt": "sources/excerpts/essays/olive-schreiner/parasitism.1.pg.txt",
+  "source_heading": "Chapter I. Parasitism.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1440",
+  "lines": [
+   425,
+   1141
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7951,
+  "words": 7951,
+  "first_sentence": "In that clamour which has arisen in the modern world, where now this, and then that, is demanded for and by large bodies of modern women, he who listens carefully may detect as a keynote, beneath all the clamour, a demand which may be embodied in such a cry as this: Give us labour and the training w …",
+  "last_sentence": "This is our “WOMAN’S RIGHT!”"
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -126,7 +126,8 @@ def check_evidence(ev: dict, fetcher: Fetcher) -> dict:
     """A year read from a line of a cached source: the line must exist and contain the year.
 
     ``ev`` = {source = "gutenberg:1080", line = "1729", year = 1729, what = "date printed under the title"}.
-    The line is matched by containment after whitespace folding; the first match is recorded.
+    The line is matched by containment after whitespace folding; the first match is recorded, or the
+    ``occurrence``-th (1-based) where the same text recurs on the page.
     """
     url, lines = source_lines(ev["source"], fetcher)
     want = _norm(ev["line"])
@@ -136,7 +137,10 @@ def check_evidence(ev: dict, fetcher: Fetcher) -> dict:
     y = str(abs(int(ev["year"])))
     if y not in want:
         raise ExtractError(f"evidence line {ev['line']!r} does not contain the year {ev['year']}")
-    return {"source": ev["source"], "url": url, "line_number": hits[0], "line": ev["line"], "year": int(ev["year"]),
+    occ = int(ev.get("occurrence", 1))
+    if not 1 <= occ <= len(hits):
+        raise ExtractError(f"evidence line {ev['line']!r} occurs {len(hits)} times in {ev['source']}, not {occ}")
+    return {"source": ev["source"], "url": url, "line_number": hits[occ - 1], "line": ev["line"], "year": int(ev["year"]),
             "what": ev.get("what", "")}
 
 

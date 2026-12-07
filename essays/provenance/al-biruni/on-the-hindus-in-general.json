@@ -1,0 +1,32 @@
+{
+ "work": "al-biruni/on-the-hindus-in-general",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:79672#start=CHAPTER%20I.&occurrence=2&stop=CHAPTER%20II.",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true,
+   "drop_summaries": true
+  },
+  "url": "https://gutenberg.pglaf.org/7/9/6/7/79672/79672-0.txt",
+  "sha256": "10309aba147a3b000a8cf016529d19371f1bc668f1fc8aad386c1704c9f97928",
+  "excerpt": "sources/excerpts/essays/al-biruni/on-the-hindus-in-general.1.pg.txt",
+  "source_heading": "CHAPTER I.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "79672",
+  "lines": [
+   2166,
+   2479
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2976,
+  "words": 2976,
+  "first_sentence": "Before entering on our exposition, we must form an adequate idea of that which renders it so particularly difficult to penetrate to the essential nature of any Indian subject.",
+  "last_sentence": "… we cannot always in our discussions strictly adhere to the geometrical method, only referring to that which precedes and never to that which follows, as we must sometimes introduce in a chapter an unknown factor, the explanation of which can only be given in a later part of the book, God helping us!"
+ },
+ "witnesses": [],
+ "level": 1
+}

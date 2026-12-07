@@ -1814,7 +1814,7 @@ form = "lecture"
 language = "en"
 region = "europe"
 title = "Daedalus, or Science and the Future"
-copy_text = { source = "gutenberg:70955", start = "DAEDALUS", occurrence = 2, end = "could be secularized.]" }
+copy_text = { source = "gutenberg:70955", start = "INTRODUCTION", end = "could be secularized.]" }
 published = { year = 1924, source = "gutenberg:70955", line = "Copyright, 1924", what = "copyright notice of the copy-text" }
 
 [[work]]
@@ -2817,7 +2817,7 @@ form = "letter"
 language = "en"
 region = "south asia"
 copy_text = "wikisource:The English Works of Raja Rammohun Roy/Volume II/A Letter on English Education@13886229"
-published = { year = 1901, exact = false, source = "wikisource:The English Works of Raja Rammohun Roy/Volume II@13763117", line = "1901", what = "year of the collected edition; the transcription has no dated line, so this is an upper bound" }
+published = { year = 1823, exact = false, source = "wikisource:Henry Derozio, the Eurasian, poet, teacher, and journalist/Chapter 4@12988658", line = "in 1823, he declared, that the teaching of Sanscrit would completely defeat the object of the Government", what = "Edwards, Henry Derozio (1884): Roy's letter to Lord Amherst in 1823; the text is the same as Trevelyan's 1838 printing" }
 
 [[work]]
 id = "kartini/letter-to-stella-zeehandelaar-1899"
@@ -3011,3 +3011,58 @@ lead = "addition: owner list: Usama ibn Munqidh (tr. Hitti 1929); Ibn Battuta (t
 strand = "branch"
 status = "no-source"
 reason = "no text in PG, SE or Wikisource scans (searched 2026-12-07); Internet Archive records show some of these books exist, but the archive is not a level 1 source; Iqbal's Wikisource lectures are marked no-scan; Ibn Khaldun had no English translation by 1930; PG 19237 (Abdu'l-Baha) is a later translation"
+
+# ---- Women: stronger whole essays and chapters to replace short pieces (planning session, 2026-12-07)
+
+[[work]]
+id = "george-eliot/silly-novels-by-lady-novelists"
+lead = "addition: women: George Eliot, Silly Novels by Lady Novelists (Westminster Review, 1856), from Essays of George Eliot (1883)"
+author = "george-eliot"
+strand = "branch"
+themes = ["art and writing", "justice and equality"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "wikisource:Essays of George Eliot/Silly Novels by Lady Novelists@11503641"
+published = { year = 1856, source = "wikisource:Author:George Eliot@16366213", line = ", 1856", occurrence = 3, what = "Wikisource author page, list of works: the year printed after 'Silly Novels by Lady Novelists'" }
+
+[[work]]
+id = "olive-schreiner/parasitism"
+lead = "addition: women: Olive Schreiner, Woman and Labour (1911), ch. I"
+author = "olive-schreiner"
+strand = "branch"
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+title = "Woman and Labour, Chapter I: Parasitism"
+copy_text = { source = "gutenberg:1440", start = "Chapter I. Parasitism.", stop = "Chapter II. Parasitism (continued)." }
+published = { year = 1911, source = "gutenberg:1440", line = "De Aar, Cape of Good Hope, South Africa. 1911.", what = "author's dated preface" }
+
+[[work]]
+id = "harriet-martineau/woman"
+lead = "addition: women: Harriet Martineau, Society in America (1837), part III ch. II, Woman"
+author = "harriet-martineau"
+strand = "lineage"
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Society in America: Woman"
+copy_text = { source = "gutenberg:52685", start = "WOMAN.", stop = "CHAPTER III." }
+published = { year = 1837, source = "gutenberg:52685", line = "Ann Street, June, 1837.", what = "publisher's list bound in the copy-text (Saunders and Otley, London, 1837)" }
+
+[[work]]
+id = "women/other-leads"
+lead = "addition: women: Woolf, A Room of One's Own (1929, scan-backed Wikisource, located); Voltairine de Cleyre (PG 43098, located); Edith Wharton, The Writing of Fiction (PG 72446, located); Ellen Key, The Morality of Woman (PG 34267, located; original year unsourced); Stanton, The Solitude of Self; Pankhurst, Freedom or Death; Cobbe, Wife-Torture in England; Stein, Composition as Explanation; Naidu; Maria W. Stewart; Sister Nivedita; Lady Mary Wortley Montagu; Frances E. W. Harper; Rosa Luxemburg"
+strand = "branch"
+status = "not-pursued"
+reason = "Eliot, Schreiner and Martineau were taken (new authors, whole essays or chapters); Woolf already has two works, and de Cleyre, Wharton and Key are reserves. Stanton's text is an abridged convention report (PG 29870); Pankhurst's speech is not scan-backed on Wikisource; Cobbe, Stein, Stewart and Nivedita have no PG, SE or scan-backed text; Naidu and Harper are verse in PG; Montagu's letter is about 1,300 words; Luxemburg's English is 1951 (searched 2026-12-07)"
+
+[[work]]
+id = "mencius/gaozi"
+lead = "plan §4 lead and planning session F: Mencius Book VI Part I (Kaou Tsze, on human nature), Legge"
+author = "mencius"
+strand = "branch"
+status = "no-source"
+reason = "Legge's Book VI is on Wikisource only as unscanned mainspace pages (The Chinese Classics/Volume 2/The Works of Mencius/chapter11, level 0); the scan index has 590 of about 604 pages uncreated; no PG or SE text (PG 10056 has Book I only, 33815 Book V); Book I stays (searched 2026-12-07)"

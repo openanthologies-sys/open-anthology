@@ -1,0 +1,29 @@
+{
+ "work": "william-kingdon-clifford/the-ethics-of-belief",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:50189#start=III.%20THE%20ETHICS%20OF%20BELIEF.&stop=IV.%20THE%20ETHICS%20OF%20RELIGION.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/0/1/8/50189/50189-0.txt",
+  "sha256": "51d8ed12b98d33d8965baf89c73759c864ebf946cf4487d6244d96e4606616b7",
+  "excerpt": "sources/excerpts/essays/william-kingdon-clifford/the-ethics-of-belief.1.pg.txt",
+  "source_heading": "III. THE ETHICS OF BELIEF.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "50189",
+  "lines": [
+   1868,
+   2788
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 10127,
+  "words": 10127,
+  "first_sentence": "I.",
+  "last_sentence": "It is wrong in all cases to believe on insufficient evidence; and where it is presumption to doubt and to investigate, there it is worse than presumption to believe."
+ },
+ "witnesses": [],
+ "level": 1
+}

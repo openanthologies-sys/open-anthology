@@ -11,6 +11,24 @@
 
 unmet = []
 
+# Short pieces (under 1,000 words): kept in the book, but not counted toward the hundred; each counts
+# as half a work toward the coverage floors and ceilings (owner, 2026-12-07).
+[[short]]
+id = "mozi/universal-love"
+reason = "470 words (Love One Another I-II, the whole of Giles's Mozi selection); kept as the only Mozi text found"
+
+[[short]]
+id = "gautama-buddha/the-fire-sermon"
+reason = "540 words; a whole sermon"
+
+[[short]]
+id = "liang-qichao/liberty"
+reason = "682 words; Giles's longest Liang piece; nothing longer by Liang in English by 1930 was found"
+
+[[short]]
+id = "joaquim-nabuco/lincolns-world-influence"
+reason = "979 words; a whole address; Nabuco's 1908-09 lectures have no source"
+
 [[drop]]
 id = "michel-de-montaigne/of-solitude"
 reason = "E9 cap: Montaigne has five located essays within the cap; kept Of Cannibals and That to Study Philosophy Is to Learn to Die"
@@ -239,9 +257,6 @@ reason = "one work per author (kept the title essay)"
 id = "jane-addams/charitable-effort"
 reason = "H: second works trimmed first (Addams kept at one)"
 
-[[drop]]
-id = "henry-david-thoreau/walking"
-reason = "H: second works trimmed first (Thoreau kept at Civil Disobedience)"
 
 [[drop]]
 id = "thucydides/the-melian-dialogue"
@@ -267,13 +282,7 @@ reason = "balance: Chesterton kept at one"
 id = "francis-bacon/of-truth"
 reason = "balance: Bacon kept at Of Studies"
 
-[[drop]]
-id = "william-kingdon-clifford/the-ethics-of-belief"
-reason = "balance: lineage over its ceiling; the belief question is carried by William James"
 
-[[drop]]
-id = "oliver-wendell-holmes-jr/the-path-of-the-law"
-reason = "balance: lineage over its ceiling"
 
 [[drop]]
 id = "walter-pater/conclusion-to-the-renaissance"
@@ -311,9 +320,6 @@ reason = "balance: branch over its ceiling"
 id = "samuel-d-warren/the-right-to-privacy"
 reason = "balance: lineage over its ceiling"
 
-[[drop]]
-id = "henri-poincare/mathematical-creation"
-reason = "balance: lineage over its ceiling"
 
 [[drop]]
 id = "charles-lamb/dream-children"
@@ -330,3 +336,27 @@ reason = "balance: branch over its ceiling"
 [[drop]]
 id = "john-maynard-keynes/europe-before-the-war"
 reason = "H: weak single piece (Economic Possibilities for our Grandchildren has no source)"
+
+[[drop]]
+id = "helen-keller/before-the-soul-dawn"
+reason = "weak piece (planning session): replaced by a whole essay by a woman (Eliot, Schreiner, Martineau)"
+
+[[drop]]
+id = "margaret-fuller/the-wrongs-of-american-women"
+reason = "weak short piece (planning session): replaced by a whole essay by a woman"
+
+[[drop]]
+id = "anna-julia-cooper/the-higher-education-of-women"
+reason = "second Cooper essay (planning session): replaced by a whole essay by a woman; Cooper kept at one"
+
+[[drop]]
+id = "leo-tolstoy/a-letter-to-a-hindu"
+reason = "balance: 103 essays after the restorations and the Muslim-world additions; overlaps Gandhi's Civilization, which answers it"
+
+[[drop]]
+id = "thomas-henry-huxley/on-a-piece-of-chalk"
+reason = "balance: 103 essays; science is carried by Darwin, Poincaré and Haldane"
+
+[[drop]]
+id = "soren-kierkegaard/a-panegyric-on-abraham"
+reason = "balance: 103 essays; an excerpt from Fear and Trembling rather than a whole essay"

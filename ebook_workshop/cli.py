@@ -225,9 +225,11 @@ def cmd_essays(args: argparse.Namespace) -> int:
     if args.action == "select":
         sel, problems = essay_canon.select(essay_canon.read_csv(essay_canon.LONGLIST))
         essay_canon.write_selection(sel)
-        print(f"{len(sel)} works, {len({r['author'] for r in sel})} authors, "
+        short = set(essay_canon.short_pieces())
+        print(f"{len(sel)} works ({len(sel) - len(short)} essays, {len(short)} short pieces counted as "
+              f"{essay_canon.SHORT_WEIGHT}), {len({r['author'] for r in sel})} authors, "
               f"{sum(int(r['words']) for r in sel)} words")
-        for name, n, lo, hi in essay_canon.coverage(sel):
+        for name, n, lo, hi in essay_canon.coverage(sel, short):
             print(f"  {name}: {n}" + (f" (floor {lo})" if lo is not None else "") + (f" (ceiling {hi})" if hi is not None else ""))
         for p in problems:
             print("  PROBLEM " + p)

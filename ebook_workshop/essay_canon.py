@@ -355,14 +355,31 @@ def _matches(spec: dict, r: dict) -> bool:
     return r[field_] == value
 
 
-def coverage(rows: list[dict]) -> list[tuple[str, int, int | None, int | None]]:
-    """(axis, count, floor, ceiling) for each target in coverage-targets.toml. A target with
-    ``count = "authors"`` counts the distinct authors of the matching works, not the works."""
+SHORT_WEIGHT = 0.5  # a short piece counts as half an essay toward the floors and ceilings
+
+
+def _num(x: float) -> int | float:
+    return int(x) if x == int(x) else x
+
+
+def coverage(rows: list[dict], short: set[str] = frozenset()) -> list[tuple[str, int | float, int | None, int | None]]:
+    """(axis, count, floor, ceiling) for each target in coverage-targets.toml. A short piece (``short``,
+    by id) counts as SHORT_WEIGHT of a work. A target with ``count = "authors"`` counts the distinct
+    authors of the matching works, not the works; an author with only short pieces there counts as
+    SHORT_WEIGHT."""
     out = []
     for name, spec in _targets().items():
         hits = [r for r in rows if _matches(spec, r)]
-        n = len({a for r in hits for a in row_authors(r)}) if spec.get("count") == "authors" else len(hits)
-        out.append((name, n, spec.get("min"), spec.get("max")))
+        weight = lambda r: SHORT_WEIGHT if r["id"] in short else 1
+        if spec.get("count") == "authors":
+            best: dict[str, float] = {}
+            for r in hits:
+                for a in row_authors(r):
+                    best[a] = max(best.get(a, 0), weight(r))
+            n = sum(best.values())
+        else:
+            n = sum(weight(r) for r in hits)
+        out.append((name, _num(n), spec.get("min"), spec.get("max")))
     return out
 
 
@@ -410,7 +427,7 @@ def check_selection(sel: list[dict], short: set[str] | None = None) -> list[str]
     words = sum(int(r["words"]) for r in sel)
     if not BOOK_WORDS[0] <= words <= BOOK_WORDS[1]:
         problems.append(f"{words} words in all (target {BOOK_WORDS[0]}-{BOOK_WORDS[1]})")
-    for name, n, lo, hi in coverage(full):
+    for name, n, lo, hi in coverage(sel, short):
         if lo is not None and n < lo:
             problems.append(f"{name}: {n} (floor {lo})")
         if hi is not None and n > hi:
@@ -420,7 +437,7 @@ def check_selection(sel: list[dict], short: set[str] | None = None) -> list[str]
         if cap is None:
             continue
         works = {}
-        for r in full:
+        for r in sel:
             if _matches(spec, r):
                 for a in row_authors(r):
                     works[a] = works.get(a, 0) + 1

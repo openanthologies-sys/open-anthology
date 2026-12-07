@@ -16,7 +16,7 @@ SMALL = {"a", "an", "and", "as", "at", "but", "by", "for", "from", "in", "into",
 _ROMAN = re.compile(r"^(?=[IVX])X{0,3}(?:IX|IV|V?I{0,3})$")
 _WORD = re.compile(r"[^\W\d_]+(?:['’\-][^\W\d_]+)*")
 _MARK = re.compile(r"\.?\s*\[\^?[0-9A-Za-z]{1,4}\]")
-_DIVISION = re.compile(r"^(?:(?:chapter|book|lecture|section|part|letter|canto|essay|sermon|dialogue|"
+_DIVISION = re.compile(r"^(?:(?:chapter|chap|book|lecture|section|part|letter|canto|essay|sermon|dialogue|"
                        r"discourse|article|paper|number|no)\.?\s+)?(?:[IVXLCDM]+|\d+)$", re.I)
 
 
