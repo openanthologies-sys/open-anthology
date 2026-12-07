@@ -26,7 +26,7 @@ from pathlib import Path
 
 from . import adjudicate as A
 from .fetch import REPO, Fetcher, wikisource_api
-from .importer import ANTHOLOGY, Paths, rederive
+from .importer import ANTHOLOGY, Paths, read_front_matter, rederive
 from .normalize import apply_emendations, word_occurrences
 
 FIRSTPASS = REPO / "build" / "adjudications-firstpass.json"
@@ -50,6 +50,9 @@ def _label(w: dict) -> str:
     return re.sub(r"\s+", " ", ed)[:90]
 
 
+TIERS = ("core", "core-pending")
+
+
 def items() -> list[dict]:
     """Open difference groups, in poem and line order."""
     fp: dict[tuple, dict] = {}
@@ -58,6 +61,8 @@ def items() -> list[dict]:
             fp[(r["poem"], r["witness"], r["difference"])] = r
     out: dict[str, dict] = {}
     for f in sorted((ANTHOLOGY / "poems").glob("*/*.txt")):
+        if read_front_matter(f).get("tier") not in TIERS:
+            continue  # standard-tier poems (swapped out of the core) wait; the edition does not use them
         poem = f"{f.parent.name}/{f.stem}"
         prov = json.loads(Paths(f.parent.name, f.stem).provenance.read_text(encoding="utf-8"))
         wits = {w["locator"]: w for w in prov["witnesses"]}

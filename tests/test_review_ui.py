@@ -86,6 +86,12 @@ class ReviewUITests(unittest.TestCase):
         em = {"line": 1, "before": "he", "after": "lie", "reason": "r", "evidence": "e"}
         self.assertEqual(apply_emendations(line, [em]), "When I lie tangled in her hair")
 
+    def test_standard_tier_poems_are_not_offered(self):
+        path = importer.ANTHOLOGY / "poems" / "john-milton" / "lycidas.txt"
+        path.write_text(path.read_text(encoding="utf-8").replace("tier: core-pending", "tier: standard"),
+                        encoding="utf-8", newline="\n")
+        self.assertEqual(review_ui.items(), [])
+
     def test_reading_must_be_a_witness_reading_and_name_needed(self):
         g = self.group("contagian")
         with self.assertRaises(review_ui.DecisionError):
