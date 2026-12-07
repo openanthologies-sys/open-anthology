@@ -168,7 +168,8 @@ _SIDENOTE_SPAN = re.compile(r"\s*\[Sidenote:[^\[\]]*\]")
 _BOLD = re.compile(r"(?<![\w=])=([A-Z‘“(][^=\n]{0,100}?)=(?![\w=])")  # PG plain text marks bold as =text=
 _SUMMARY_LEAD = re.compile(r"^\[(?!Footnote|Illustration|Sidenote|Transcriber)[^\[\]]+\]\s*")
 _FURNITURE = re.compile(r"^\[(?:Illustration|Transcriber|Transcriber’s|Transcriber's|Note of transcriber|Sidenote|Blank Page)\b", re.I)
-_FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)\s+([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
+# "[Footnote: 4: text]", a PG slip for "[Footnote 4: text]", is read as note 4 (digits only).
+_FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)(?:\s+|:\s*(?=[0-9]{1,3}\s*:))([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
 _NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]\s+(?=\S)")
 _THOUGHT_BREAK = re.compile(r"^[\s*.·]+$")
 
@@ -777,7 +778,7 @@ def source_words(excerpt: str, fmt: str, drop_summaries: bool = False, drop_refs
             kept.append(_strip_page_inline(l))
         text = "\n".join(kept)
         text = re.sub(r"\[(?:Illustration|Transcriber|Sidenote)[^\]]*\]", " ", text, flags=re.I)
-        text = re.sub(r"\[Footnote\s+[^:\]]+:", " ", text)
+        text = re.sub(r"\[Footnote(?:\s+[^:\]]+|:\s*[0-9]{1,3}\s*):", " ", text)
         text = re.sub(r"\[(?:[0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", " ", text)
         if drop_refs:  # an edition's apparatus may number its notes into the thousands
             text = re.sub(r"\[[0-9]{4}\]", " ", text)

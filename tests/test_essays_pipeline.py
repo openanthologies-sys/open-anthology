@@ -114,6 +114,14 @@ class ProseNormalizerTests(unittest.TestCase):
                          "_Foreword._—Text with a mark and a long ref. Then a split sidenote and one more.")
         self.assertFalse(prose.sanity(ex, "pg-text", body, drop_refs=True).problems)
 
+    def test_pg_footnote_with_stray_colon_keeps_its_number(self):
+        # PG #10732 (Schopenhauer) prints "[Footnote: 4: ...]" for "[Footnote 4: ...]".
+        ex = "TITLE\n\nText.[4]\n\n[Footnote: 4: _De admirandis_; dial L.]\n\nMore.\n"
+        body = prose.normalize(ex, "pg-text")
+        notes = [b for b in prose.parse_body(body) if b.kind == "note"]
+        self.assertEqual([(n.label, n.text) for n in notes], [("4", "_De admirandis_; dial L.")])
+        self.assertFalse(prose.sanity(ex, "pg-text", body).problems)
+
     def test_pg_translator_summaries_dropped_on_request(self):
         ex = ("TITLE\n\n[First reason: the language and its\nparticular nature.]\n\nFirst, they differ.\n\n"
               "[Personal relations of the author.] Now such is the\nstate of things.\n")
