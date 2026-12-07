@@ -7565,6 +7565,12 @@
   "bytes": 226,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page20-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3ASong+book+%283%29.pdf": {
+  "file": "3d3b329df165bf9c178afd04.php",
+  "sha256": "a438b05bdec1089f3d30ba49cb6d7daadbbcaf80f86e3bceb3c306dcbae78b8b",
+  "bytes": 993,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=104&srprop=&srsearch=%22%E2%80%98O+what+can+ail+thee%2C+knight-at-arms%22": {
   "file": "b37dd6e7b05bbecabfedc534.php",
   "sha256": "49e109063f867a74fdd6c7d256655fa6b626fae3093713a61f5ea7d89cfc208a",

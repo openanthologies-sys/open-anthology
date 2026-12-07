@@ -100,6 +100,10 @@ def cmd_adjudicate(args: argparse.Namespace) -> int:
                 print(f"{p.parent.name}/{p.stem}: {len(got)} drafted ({', '.join(f'{k} {v}' for k, v in sorted(cats.items()))})")
             n += len(got)
         print(f"{n} drafted; {A.review_sheet()} awaiting review in {A.REVIEW.relative_to(A.REPO)}")
+    elif args.action == "ui":
+        from . import review_ui
+
+        review_ui.serve(args.by or review_ui.default_by())
     elif args.action == "accept":
         if not args.by or not args.poems:
             print("accept needs poem ids and --by NAME (the person accepting)")
@@ -245,7 +249,7 @@ def main(argv: list[str] | None = None) -> int:
     dr.set_defaults(func=cmd_draft)
 
     ad = sub.add_parser("adjudicate", help="draft adjudications for witness differences; a person accepts them")
-    ad.add_argument("action", choices=["draft", "accept", "review"])
+    ad.add_argument("action", choices=["draft", "accept", "review", "ui"])
     ad.add_argument("poems", nargs="*", help="poet/slug ids (default: every poem)")
     ad.add_argument("--by", help="accept: the person accepting (recorded)")
     ad.add_argument("--category", action="append", default=[], help="accept: only these categories")

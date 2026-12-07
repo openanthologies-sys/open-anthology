@@ -31,6 +31,7 @@ python -m ebook_workshop build --check              # world edition: PD in US an
 python -m ebook_workshop build --territory us       # US edition: adds e.g. Frost, Eliot (pre-1931)
 python -m ebook_workshop kindle build\open-anthology-of-poetry.epub   # AZW3 via Calibre
 python -m unittest                                  # tests
+python -m ebook_workshop adjudicate ui             # adjudicate witness differences beside the scan page
 ```
 
 With uv you can also use `uv run ebook build`.
