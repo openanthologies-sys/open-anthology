@@ -2735,3 +2735,120 @@ lead = "addition G, Latin America: Rodó, Ariel (tr. Stimson 1922) and Motives o
 strand = "branch"
 status = "no-source"
 reason = "no English text in PG, SE or Wikisource (searched 2026-12-07); PG has Rodó, Oliveira Lima, Ingenieros and Blanco-Fombona only in Spanish, Portuguese or French; Martí 'Our America' and Oliveira Lima's Evolution of Brazil are red links on their Wikisource Author pages"
+
+# ---- Owner list: Africa, the Caribbean, South and Southeast Asia, Japan (searched 2026-12-07: PG catalog, SE repos, Wikisource)
+
+[[work]]
+id = "sol-plaatje/native-life-in-south-africa-chapter-1"
+lead = "addition, owner list (Africa): Plaatje, Native Life in South Africa (1916), ch. I"
+author = "sol-plaatje"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+title = "A Retrospect"
+copy_text = { source = "gutenberg:1452", start = "Chapter I       A Retrospect", occurrence = 2, stop = "Chapter II      The Grim Struggle between Right and Wrong," }
+published = { year = 1916, source = "gutenberg:1452", line = "The book was published in 1916 by P. S. King in London.", what = "introduction in the PG edition" }
+
+[[work]]
+id = "sol-plaatje/the-natives-land-act"
+lead = "addition, owner list (Africa): Plaatje, Native Life in South Africa (1916), ch. III"
+author = "sol-plaatje"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+copy_text = { source = "gutenberg:1452", start = "Chapter III     The Natives' Land Act", occurrence = 2, stop = "Chapter IV      One Night with the Fugitives" }
+published = { year = 1916, source = "gutenberg:1452", line = "The book was published in 1916 by P. S. King in London.", what = "introduction in the PG edition" }
+
+[[work]]
+id = "j-j-thomas/froudacity-negro-felicity-in-the-west-indies"
+lead = "addition, owner list (Caribbean): J. J. Thomas, Froudacity (1889), Book II"
+author = "j-j-thomas"
+strand = "branch"
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "caribbean"
+title = "Negro Felicity in the West Indies"
+copy_text = { source = "gutenberg:4068", start = "BOOK II: NEGRO FELICITY IN THE WEST INDIES", stop = "BOOK III: SOCIAL REVOLUTION" }
+normalize = { drop_refs = true }
+published = { year = 1889, wikidata = "Q5506247" }
+
+[[work]]
+id = "j-j-thomas/froudacity-the-negro-as-worker"
+lead = "addition, owner list (Caribbean): J. J. Thomas, Froudacity (1889), The Negro as Worker"
+author = "j-j-thomas"
+strand = "branch"
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "caribbean"
+title = "The Negro as Worker"
+copy_text = { source = "gutenberg:4068", start = "BOOK III: THE NEGRO AS WORKER", stop = "BOOK III: RELIGION FOR NEGROES" }
+normalize = { drop_refs = true }
+published = { year = 1889, wikidata = "Q5506247" }
+
+[[work]]
+id = "b-r-ambedkar/castes-in-india"
+lead = "addition, owner list (South Asia): Ambedkar, Castes in India (read 1916; Indian Antiquary 1917)"
+author = "b-r-ambedkar"
+strand = "branch"
+themes = ["justice and equality", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "south asia"
+title = "Castes in India: Their Mechanism, Genesis and Development"
+copy_text = { source = "gutenberg:63231", start = "Many of us, I dare say, have witnessed local, national, or international", end = "be untenable I shall be equally willing to give it up." }
+published = { year = 1917, source = "gutenberg:63231", line = "VOL. XLVI.—1917.", what = "volume title page of The Indian Antiquary, vol. 46, transcribed in the PG text" }
+
+[[work]]
+id = "rammohun-roy/a-letter-on-english-education"
+lead = "addition, owner list (South Asia): Rammohun Roy, letter to Lord Amherst on English education"
+author = "rammohun-roy"
+strand = "branch"
+themes = ["knowledge and science", "politics and liberty"]
+form = "letter"
+language = "en"
+region = "south asia"
+copy_text = "wikisource:The English Works of Raja Rammohun Roy/Volume II/A Letter on English Education@13886229"
+published = { year = 1901, exact = false, source = "wikisource:The English Works of Raja Rammohun Roy/Volume II@13763117", line = "1901", what = "year of the collected edition; the transcription has no dated line, so this is an upper bound" }
+
+[[work]]
+id = "kartini/letter-to-stella-zeehandelaar-1899"
+lead = "addition, owner list (Southeast Asia): Kartini, Letters of a Javanese Princess, tr. Symmers (1921), letter I"
+author = "kartini"
+strand = "branch"
+themes = ["justice and equality", "self and conduct"]
+form = "letter"
+language = "nl"
+region = "southeast asia"
+title = "Letter to Stella Zeehandelaar, 25 May 1899"
+translator = "agnes-louise-symmers"
+copy_text = { source = "gutenberg:34647", start = "_Japara, 25 May, 1899._[1]", end = "country and my people." }
+normalize = { drop_refs = true }
+published = { year = 1911, source = "gutenberg:34647", line = "in 1911 under the title, \"Door Duisternis tot Licht,\"", what = "translator's note: the letters first published at The Hague in 1911" }
+translation = { year = 1921, exact = false, source = "gutenberg:34647", line = "_First published in 1921_", what = "title page of the copy-text (Duckworth, London)" }
+
+[[work]]
+id = "nitobe-inazo/the-future-of-bushido"
+lead = "addition, owner list (Japan): Nitobe, Bushido, the Soul of Japan (written in English), last chapter"
+author = "nitobe-inazo"
+strand = "branch"
+themes = ["self and conduct", "religion and doubt"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "The Future of Bushido"
+copy_text = { source = "gutenberg:12096", start = "THE FUTURE OF BUSHIDO,", end = "The benediction of the air.”" }
+normalize = { drop_refs = true }
+published = { year = 1899, wikidata = "Q2928718" }
+
+[[work]]
+id = "africa-asia/other-leads"
+lead = "addition, owner list: Blyden, Mohammedanism and the Negro Race; Casely Hayford, Ethiopia Unbound; Seme, The Regeneration of Africa; Pandita Ramabai, The High-Caste Hindu Woman; Coomaraswamy, The Dance of Siva; Uchimura, How I Became a Christian"
+strand = "branch"
+status = "no-source"
+reason = "none in PG or SE; Wikisource author pages for Blyden (rev 12383948) and Ramabai (rev 12920009) list the works without pages; Uchimura's 'The Diary of a Japanese Convert' (rev 15326731) is not transcribed from scans and about 57,000 words (searched 2026-12-07)"
