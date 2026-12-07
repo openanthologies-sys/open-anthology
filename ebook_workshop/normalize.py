@@ -59,7 +59,8 @@ class Parsed:
 
 def word_chars(text: str) -> str:
     """The letters and digits of a text, in order. Normalization must preserve this exactly."""
-    return "".join(c for c in unicodedata.normalize("NFC", text) if c.isalnum())
+    # ʻ ʼ are modifier letters to Unicode but apostrophes in these texts (typography maps them to ')
+    return "".join(c for c in unicodedata.normalize("NFC", text) if c.isalnum() and c not in "ʻʼ")
 
 
 # ---------------------------------------------------------------- typography
@@ -79,6 +80,8 @@ def _curl_line(s: str) -> str:
         elif c == "'":
             if prev and (prev.isalnum()) and nxt and nxt.isalnum():
                 out.append("’")  # inside a word: o'er, e'en, water'd
+            elif prev == "_" and i > 1 and s[i - 2].isalnum():
+                out.append("’")  # after closing italics: _Næra_'s
             elif prev and not prev.isspace() and prev not in "([{—“‘_":
                 out.append("’")  # after a word or closing punctuation: closing quote or elision
             else:
@@ -96,6 +99,7 @@ def _curl_line(s: str) -> str:
 
 def typography(text: str) -> str:
     text = re.sub(r"[⁠﻿​]", "", text)  # invisible formatting characters
+    text = re.sub(r"[ʻʼ]", "'", text)  # modifier-letter apostrophes typed for an apostrophe: thoʻ
     text = text.replace("--", "—")
     text = re.sub(r"\.(?: \.){2,}", "…", text)
     text = re.sub(r"\.\.\.", "…", text)
@@ -106,6 +110,8 @@ def typography(text: str) -> str:
 
 _LINE_NUMBER = re.compile(r"\s{4,}\d{1,4}\s*$")
 _PG_PAGE = re.compile(r"^\s*\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?\s*$", re.I)
+_PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
+_PG_NOTE_MARK = re.compile(r"\[\d{1,4}\]|\^\d{1,3}(?!\d)")  # footnote anchors: key-stane[107], brig;^1
 
 
 def parse_pg_text(excerpt: str) -> Parsed:
@@ -114,9 +120,9 @@ def parse_pg_text(excerpt: str) -> Parsed:
     raw_lines = []
     for raw in excerpt.replace("\r\n", "\n").split("\n"):
         raw = raw.expandtabs(8).rstrip()
-        if _PG_PAGE.match(raw):
-            continue  # page furniture
-        raw = _LINE_NUMBER.sub("", raw)
+        if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw):
+            continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry.")
+        raw = _PG_NOTE_MARK.sub("", _LINE_NUMBER.sub("", raw)).rstrip()
         raw_lines.append(raw)
     nonblank = [l for l in raw_lines if l.strip()]
     base = min((len(l) - len(l.lstrip(" ")) for l in nonblank), default=0)
@@ -338,7 +344,7 @@ def parse_ws_html(excerpt: str) -> Parsed:
         lines = []
         for l in st:
             t = re.sub(r"(?<=\w)__(?=\w)", "", l.text)  # adjacent italic runs
-            t = re.sub(r"(^|\s)_\s+", r"_", t)  # opening marker before a space
+            t = re.sub(r"(^|\s)_\s+", r"\1_", t)  # opening marker before a space
             lines.append(VLine(t.strip(), l.indent))
         stanzas.append([l for l in lines if l.text])
     stanzas = [s for s in stanzas if s]

@@ -161,6 +161,16 @@ class NormalizeTests(unittest.TestCase):
         body = normalize.normalize("    I.\n    A line of verse here          10\n", "pg-text")
         self.assertEqual(body, "A line of verse here\n")
 
+    def test_footnote_anchors_and_glosses_dropped(self):
+        body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
+                                   "     drumlie] miry.\n", "pg-text")
+        self.assertEqual(body, "And win the key-stane of the brig;\n  That nipt my flower sae early!\n")
+
+    def test_modifier_apostrophe_and_apostrophe_after_italics(self):
+        self.assertEqual(normalize.typography("thoʻ my heart"), "tho’ my heart")
+        self.assertEqual(normalize.typography("the tangles of _Næra_'s hair"), "the tangles of _Næra_’s hair")
+        self.assertEqual(normalize.typography("she said '_go_'"), "she said ‘_go_’")
+
     def test_never_changes_a_letter(self):
         samples = [
             ("    'Tis --- o'er \"the\" . . . _hill_ 1066\n", "pg-text"),
@@ -213,6 +223,10 @@ class CollateTests(unittest.TestCase):
         c = collate.collate(self.POEM, self.POEM.replace("\n\n", "\n"))
         self.assertEqual(c.substantive, [])
         self.assertTrue(c.stanza_breaks_differ)
+
+    def test_attribution_and_trailer_lines_are_not_verse(self):
+        for tail in ("Unknown", "Edna St. Vincent Millay [1892-", "Published 1845."):
+            self.assertEqual(collate.collate(self.POEM, self.POEM + tail + "\n").substantive, [], tail)
 
     def test_hyphenation_is_accidental(self):
         self.assertEqual(collate.collate("Close bosom-friend of the sun\n", "Close bosom friend of the sun\n").substantive, [])

@@ -67,6 +67,7 @@ def elided_e(raw: str, other_key: str) -> bool:
 
 
 def tokens(line: str) -> list[str]:
+    line = re.sub(r"(?<=\w)_(?=[’'])", "", line)  # _Næra_’s: closing italics inside a word
     line = line.replace("_", " ")
     out = []
     for raw in _SPLIT.split(line):
@@ -121,7 +122,8 @@ def verse_lines(body: str) -> tuple[list[str], list[int]]:
     return lines, starts
 
 
-_ATTRIBUTION = re.compile(r"_[^_]{2,60}_[.,]?|[A-Z][\w .,'’\-]{2,60} \[[^\]]*\d{3,4}[^\]]*\]")
+_ATTRIBUTION = re.compile(r"_[^_]{2,60}_[.,]?|[A-Z][\w .,'’\-]{2,60} \[[^\]]*\d{3,4}[^\]]*\]?"
+                          r"|_?(?:Unknown|Anonymous|Anon\.)_?\.?|Published \d{4}\.")
 
 
 def _fold(s: str) -> str:

@@ -259,9 +259,10 @@ def _ws_excerpt(loc: Locator, html: str, url: str, fetcher: Fetcher, default_tit
             raise ExtractError(f"{loc}: start anchor found {len(st)} times")
         s = st[occ - 1]
         en = [c for c in en if c[1] >= s[1]]
-        if not en:
-            raise ExtractError(f"{loc}: end anchor not found after start")
-        a, b = s[1], en[0][2]
+        eocc = int(p.get("end_occurrence", "1"))  # a refrain: the end line recurs inside the poem
+        if len(en) < eocc:
+            raise ExtractError(f"{loc}: end anchor occurrence {eocc} not found after start ({len(en)} found)")
+        a, b = s[1], en[eocc - 1][2]
     else:
         # whole page body (the page is the poem): skip the header template
         a, b = 0, len(html)
