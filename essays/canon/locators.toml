@@ -393,15 +393,18 @@ translation = { year = 1889, source = "gutenberg:59709", line = "1889", what = "
 
 [[work]]
 id = "mozi/universal-love"
-lead = "plan §4: Mozi, \"Universal Love\", tr. Legge, Chinese Classics vol. 2 prolegomena"
+lead = "plan §4: Mozi, \"Universal Love\"; not in Legge (PG/SE), found in Giles, Gems of Chinese Literature (1922), Mo Ti, Love One Another I-II"
 author = "mozi"
 strand = "branch"
 themes = ["justice and equality", "politics and liberty"]
 form = "essay"
 language = "zh"
 region = "east asia"
-status = "no-source"
-reason = "PG #2941 is the Chinese Classics vol. 1 prolegomena and has no Mozi (searched 'universal love', 'Mo'); the vol. 2 prolegomena with Legge's Mozi chapters is not in PG or SE; no Wikisource hit (searched 2026-12-07)"
+translator = "herbert-giles"
+title = "Love One Another"
+copy_text = { source = "wikisource:Gems of Chinese Literature/Chou and Ch'in Dynasties@5505346", start = "LOVE ONE ANOTHER.―I.", end = "Now, to achieve fame by scanty food, or coarse clothes, or loss of life, is repugnant to the feelings of people in general; but if they are ready to face such trials merely to gratify their sovereign, how much more could they not achieve if stimulated by mutual love and by mutual interests?", title = "LOVE ONE ANOTHER.―I." }
+published = { year = -391, basis = "author-death" }
+translation = { year = 1922, source = "wikisource:Gems of Chinese Literature@13723047", line = "1922", what = "title page of the second edition (Shanghai, Kelly and Walsh, Limited, 1922)" }
 
 [[work]]
 id = "cicero/on-old-age"
@@ -2462,8 +2465,6 @@ title = "The Disappointments of War"
 copy_text = { source = "gutenberg:35875", start = "THE DISAPPOINTMENTS OF WAR", stop = "II" }
 published = { year = 1915, wikidata = "Q7797009" }
 translation = { year = 1918, source = "gutenberg:35875", line = "Copyright, 1918, by", what = "copyright line of the copy-text (Moffat, Yard and Company, New York)" }
-status = "not-pursued"
-reason = "joint translators A. A. Brill (Q78992) and Alfred B. Kuttner, but Kuttner has no Wikidata item (searched 2026-12-07: wbsearchentities and full-text search), and the facts line requires a QID for every translator; the located fields are kept, so removing this status restores the entry once Kuttner has an item or the rule is relaxed"
 
 [[work]]
 id = "randolph-bourne/the-state"
@@ -2548,3 +2549,189 @@ author = "george-orwell"
 strand = "lineage"
 status = "fails-rights"
 reason = "first published 1931; in the US public domain from 1 January 2027, after this build"
+
+# ---- G: 20th-century China and Latin America (searched 2026-12-07: PG catalog, SE repos, Wikisource search and Author: pages)
+
+[[work]]
+id = "gu-hongming/the-chinese-woman"
+lead = "addition G, China: Ku Hung-ming, The Spirit of the Chinese People (Peking, 1915), The Chinese Woman (written in English)"
+author = "gu-hongming"
+strand = "branch"
+themes = ["self and conduct", "justice and equality"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Chinese Woman"
+copy_text = "wikisource:The Spirit of the Chinese People/2@4474311"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-war-and-the-way-out"
+lead = "addition G, China: Ku Hung-ming, The Spirit of the Chinese People (1915), appendix essay"
+author = "gu-hongming"
+strand = "branch"
+themes = ["politics and liberty", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Religion of Mob-Worship; or, The War and the Way Out"
+copy_text = "wikisource:The Spirit of the Chinese People/8@6061042"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-chinese-language"
+lead = "addition G, China: Ku Hung-ming, The Spirit of the Chinese People (1915), The Chinese Language"
+author = "gu-hongming"
+strand = "branch"
+themes = ["art and writing", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Chinese Language"
+copy_text = "wikisource:The Spirit of the Chinese People/3@4616423"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-spirit-of-the-chinese-people"
+lead = "addition G, China: Ku Hung-ming, title essay of The Spirit of the Chinese People (1915)"
+author = "gu-hongming"
+strand = "branch"
+status = "over-length"
+reason = "Wikisource The Spirit of the Chinese People/1 is about 19,900 words after normalizing (22,239 raw), at the 20,000-word cap; the shorter essays from the same book stand in"
+
+[[work]]
+id = "sun-yat-sen/the-international-development-of-china"
+lead = "addition G, China: Sun Yat-sen, The International Development of China (written in English), opening section"
+author = "sun-yat-sen"
+strand = "branch"
+themes = ["economy and work", "politics and liberty", "technology and the future"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "The International Development of China"
+copy_text = { source = "gutenberg:45188", start = "THE INTERNATIONAL DEVELOPMENT OF CHINA", stop = "PART I", title = "The International Development of China" }
+published = { year = 1922, source = "gutenberg:45188", line = "1922", exact = false, what = "title page of the Putnam edition (New York, 1922); preface dated April 1921" }
+
+[[work]]
+id = "sun-yat-sen/san-min-chu-i"
+lead = "addition G, China: Sun Yat-sen, San Min Chu I, tr. Price (1927)"
+author = "sun-yat-sen"
+strand = "branch"
+status = "no-source"
+reason = "Price 1927 not in PG, SE or Wikisource; PG has only Linebarger's 1937 book (#39356, after 1930); Wikisource 'Fundamentals of National Reconstruction' (rev 15684164) and 'Manifesto to Foreign Powers' are not transcribed from scans"
+
+[[work]]
+id = "wu-tingfang/american-versus-chinese-civilization"
+lead = "addition G, China: Wu Ting-fang, America, Through the Spectacles of an Oriental Diplomat (1914, written in English), ch. 11"
+author = "wu-tingfang"
+strand = "branch"
+themes = ["self and conduct", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "east asia"
+copy_text = { source = "gutenberg:609", start = "Chapter 11.  American versus Chinese Civilization", stop = "Chapter 12.  American versus Chinese Civilization (Continued)", occurrence = 2 }
+published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
+
+[[work]]
+id = "wu-tingfang/american-freedom-and-equality"
+lead = "addition G, China: Wu Ting-fang, America, Through the Spectacles of an Oriental Diplomat (1914), ch. 7"
+author = "wu-tingfang"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "east asia"
+copy_text = { source = "gutenberg:609", start = "Chapter 7.  American Freedom and Equality", stop = "Chapter 8.  American Manners", occurrence = 2 }
+published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
+
+[[work]]
+id = "liang-qichao/liberty"
+lead = "addition G, China: Liang Ch'i-ch'ao, Liberty, tr. H. A. Giles in Gems of Chinese Literature (1922); History of Chinese Political Thought (tr. Chen, 1930) not in PG or Wikisource"
+author = "liang-qichao"
+strand = "branch"
+themes = ["politics and liberty"]
+form = "essay"
+language = "zh"
+region = "east asia"
+title = "Liberty"
+translator = "herbert-giles"
+copy_text = "wikisource:Gems of Chinese Literature/Liang Ch‘i-ch‘ao-Liberty@6559035"
+published = { year = 1929, basis = "author-death" }
+translation = { year = 1922, source = "wikisource:Gems of Chinese Literature@13723047", line = "1922", what = "title page of the second edition (Shanghai, Kelly and Walsh, Limited, 1922)" }
+
+[[work]]
+id = "hu-shih/has-china-remained-stationary"
+lead = "addition G, China: Hu Shih, essays in English 1919-1930 (Whither Mankind, Chinese Students' Monthly, The Chinese Renaissance)"
+author = "hu-shih"
+strand = "branch"
+status = "no-source"
+reason = "Wikisource 'Has China Remained Stationary During the Last Thousand Years?' (rev 15776797, 1926) is not transcribed from scans (not level 1); no other Hu Shih English text in PG, SE or Wikisource; 'The Chinese Renaissance' is a red link and the Chicago book is 1934"
+
+[[work]]
+id = "china-20c/other-leads"
+lead = "addition G, China: Fung Yu-lan 'Why China Has No Science' (1922); Chiang Monlin (1918); Lin Yutang (China Critic 1930); Lu Xun, Chen Duxiu, Cai Yuanpei, Qiu Jin, He-Yin Zhen in English by 1930; Ku Hung-ming, Papers from a Viceroy's Yamen (1901)"
+strand = "branch"
+status = "no-source"
+reason = "no PG entry, no SE repo, and no Wikisource page or Author page with these works (searched 2026-12-07); Lu Xun on Wikisource is fiction; Ku's Story of a Chinese Oxford Movement is about 48,000 words and not scan-backed"
+
+[[work]]
+id = "joaquim-nabuco/lincolns-world-influence"
+lead = "addition G, Latin America: Nabuco, English-language address Lincoln's World Influence (1906); the 1908-09 lectures are not in PG or Wikisource"
+author = "joaquim-nabuco"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "speech"
+language = "en"
+region = "latin america"
+copy_text = "wikisource:Lincoln's World Influence@14927122"
+published = { year = 1906, source = "wikisource:Lincoln's World Influence@14927122", line = "1906", what = "date in the Wikisource page header" }
+
+[[work]]
+id = "francisco-garcia-calderon/the-north-american-peril"
+lead = "addition G, Latin America: García Calderón, Latin America: Its Rise and Progress, tr. Miall, Book VI ch. III"
+author = "francisco-garcia-calderon"
+strand = "branch"
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "fr"
+region = "latin america"
+translator = "bernard-miall"
+copy_text = { source = "gutenberg:62541", start = "THE NORTH AMERICAN PERIL", stop = "CHAPTER IV", occurrence = 2 }
+published = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the copy-text edition (the French original, dedication dated 1911, is earlier)" }
+translation = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the Scribner edition (New York)" }
+
+[[work]]
+id = "francisco-garcia-calderon/the-problem-of-race"
+lead = "addition G, Latin America: García Calderón, Latin America: Its Rise and Progress, tr. Miall, Book VII ch. II"
+author = "francisco-garcia-calderon"
+strand = "branch"
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "fr"
+region = "latin america"
+translator = "bernard-miall"
+copy_text = { source = "gutenberg:62541", start = "THE PROBLEM OF RACE", stop = "CHAPTER III", occurrence = 2 }
+published = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the copy-text edition (the French original, dedication dated 1911, is earlier)" }
+translation = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the Scribner edition (New York)" }
+
+[[work]]
+id = "domingo-faustino-sarmiento/physical-aspect-of-the-argentine-republic"
+lead = "addition G, Latin America: Sarmiento, Facundo (Civilization and Barbarism), tr. Mary Mann (1868), ch. 1"
+author = "domingo-faustino-sarmiento"
+strand = "branch"
+themes = ["nature and place", "politics and liberty"]
+form = "chapter"
+language = "es"
+region = "latin america"
+title = "Physical Aspect of the Argentine Republic, and the Forms of Character, Habits, and Ideas Induced by It"
+translator = "mary-mann"
+copy_text = "wikisource:Civilization and Barbarism/Chapter 1@15677480"
+published = { year = 1888, basis = "author-death" }
+translation = { year = 1868, source = "wikisource:Civilization and Barbarism@5330482", line = "1868", what = "date in the Wikisource page header of Mary Mann's translation" }
+
+[[work]]
+id = "latin-america-20c/other-leads"
+lead = "addition G, Latin America: Rodó, Ariel (tr. Stimson 1922) and Motives of Proteus; García Calderón in Foreign Affairs (1925); Vasconcelos and Gamio (1926); Ugarte (1925); Oliveira Lima, Evolution of Brazil (1914); Haya de la Torre; Flores Magón; Sáenz; Martí, Our America; Bolívar, Jamaica Letter; Inter-America; Mariátegui, González Prada, Reyes, Henríquez Ureña, da Cunha"
+strand = "branch"
+status = "no-source"
+reason = "no English text in PG, SE or Wikisource (searched 2026-12-07); PG has Rodó, Oliveira Lima, Ingenieros and Blanco-Fombona only in Spanish, Portuguese or French; Martí 'Our America' and Oliveira Lima's Evolution of Brazil are red links on their Wikisource Author pages"

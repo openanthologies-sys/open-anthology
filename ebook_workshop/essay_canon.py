@@ -148,6 +148,10 @@ def write_person_files(rows: list[dict], people: dict[str, dict]) -> None:
     AUTHORS.mkdir(parents=True, exist_ok=True)
     for r in rows:
         if not r.get("qid"):
+            # no Wikidata item: the name as the source prints it, and no other facts
+            name = people[r["slug"]]["name"]
+            (AUTHORS / f"{r['slug']}.md").write_text(front_matter({"name": name, "facts": "name only (no Wikidata item)"}),
+                                                     encoding="utf-8", newline="\n")
             continue
         name = people[r["slug"]]["name"]
         parts = name.split()

@@ -9,7 +9,7 @@ diogenes-laertius,Q59138,Diogenes Laërtius,,,,,3rd-century Roman biographer of 
 charles-duke-yonge,Q4205941,Charles Duke Yonge,1812,,1891,,"English historian, classicist, and cricketer (1812-1891)",Q6581097,Q174193,3,Charles Duke Yonge,
 zhuangzi,Q47739,Zhuang Zhou,-369,yes,-288,yes,Chinese Taoist philosopher (c. 369–286 BC),Q6581097,Q1065073,72,Zhuang Zhou,
 herbert-giles,Q713705,Herbert Giles,1845,,1935,,British sinologist and diplomat (1845-1935),Q6581097,Q145,21,Herbert Giles,
-mozi,,,,,,,,,,,,"no human among ['Q698', 'Q308915', 'Q61752245', 'Q55672', 'Q169925'] matches the catalog dates "
+mozi,Q272411,Mozi,-470,,-391,,5th-century BC Chinese philosopher and founder of Mohism,Q6581097,Q35216,58,Mozi,
 mencius,Q188903,Mencius,-372,yes,-289,yes,Chinese Confucian philosopher (372–289 BC),Q6581097,Q227007,77,Mencius,
 james-legge,Q1287990,James Legge,1815,yes,1897,,Scottish missionary and translator (1815–1897),Q6581097,Q174193,21,James Legge,
 gautama-buddha,Q9441,The Buddha,-500,yes,-500,yes,Indian philosopher and the founder of Buddhism (623 or 563 BCE – 543 or 483 BCE),Q6581097,,220,The Buddha,
@@ -171,3 +171,12 @@ patrick-james-stirling,Q18910599,Patrick James Stirling,1809,,1891,,Scottish law
 drummond-percy-chase,Q5309232,Drummond Percy Chase,1820,,1902,,British writer (1820-1902),Q6581097,Q174193,1,Drummond Percy Chase,
 a-a-brill,Q78992,Abraham Brill,1874,,1948,,American psychiatrist & psychoanalyst (1874–1948),Q6581097,"Q30,Q40",18,Abraham Brill,
 alfred-b-kuttner,,,,,,,,,,,,no Wikidata search result
+gu-hongming,Q5613126,Gu Hongming,1857,,1928,,Chinese writer (1857–1928),Q6581097,"Q833,Q8733",7,Gu Hongming,
+sun-yat-sen,Q8573,Sun Yat-sen,1866,,1925,,"Chinese politician, physician, and revolutionary (1866–1925)",Q6581097,"Q13426199,Q8733",138,Sun Yat-sen,
+wu-tingfang,Q696704,Wu Ting-fang,1842,,1922,,Premier of the Republic of China (1842-1922),Q6581097,"Q8733,Q174193,Q13426199",15,Wu Ting-fang,
+liang-qichao,Q379836,Liang Chi-chao,1873,,1929,,"Chinese politician, activist and journalist (1873–1929)",Q6581097,"Q13426199,Q8733",30,Liang Qichao,
+joaquim-nabuco,Q10307334,Joaquim Nabuco,1849,,1910,,Brazilian writer and statesman,Q6581097,Q155,17,Joaquim Nabuco,
+domingo-faustino-sarmiento,Q254041,Domingo Faustino Sarmiento,1811,,1888,,Argentinian politician and writer (1811-1888),Q6581097,Q414,48,Domingo Faustino Sarmiento,
+mary-mann,Q6780869,Mary Tyler Mann,1806,,1887,,"American teacher, author, education reformer and politician (1806-1887)",Q6581072,Q30,4,Mary Tyler Peabody Mann,
+francisco-garcia-calderon,Q2787340,Francisco García Calderón Rey,1883,,1953,,Peruvian writer and diplomat (1883-1953),Q6581097,Q419,5,Francisco García Calderón Rey,
+bernard-miall,Q16943961,Bernard Miall,1876,,1953,,translator (1876–1953),Q6581097,,1,Bernard Miall,

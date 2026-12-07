@@ -413,14 +413,21 @@ def resolve_facts(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dic
         anon = translators == ["anonymous"]  # an early printing that names no translator
         if "anonymous" in translators and not anon:
             raise ExtractError("anonymous cannot be one of several translators")
+        death_basis = entry.get("translation", {}).get("basis") == "translator-death"
         for t in translators:
-            if not anon and (t not in people or not people[t].get("qid")):
-                raise ExtractError(f"translator {t} has no Wikidata item")
+            if anon:
+                continue
+            if t not in people:
+                raise ExtractError(f"translator {t} is not in the people list")
+            # a Wikidata item is needed when the translator's death year bounds the translation; a
+            # translation dated by its own printing needs only the name the printing gives
+            if death_basis and not people[t].get("qid"):
+                raise ExtractError(f"translator {t} has no Wikidata item (needed for a translator-death bound)")
         if not entry.get("translation"):
             raise ExtractError("translation has no year")
         if anon and entry["translation"].get("basis"):
             raise ExtractError("an anonymous translation needs a dated source line")
-        tr = check_year(entry["translation"], fetcher, "" if anon else [people[t]["qid"] for t in translators])
+        tr = check_year(entry["translation"], fetcher, "" if anon else [people[t]["qid"] for t in translators if people[t].get("qid")])
         facts["translator"] = ", ".join(translators)
         facts["translation_published"] = tr["year"]
         facts["translation_evidence"] = tr["evidence"]
