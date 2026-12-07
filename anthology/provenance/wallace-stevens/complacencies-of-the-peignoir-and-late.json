@@ -239,7 +239,7 @@
      "witness": "morn",
      "copy_text": "Shall chant in orgy on a summer mom",
      "witness_text": "Shall chant in orgy on a summer morn",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "100:serafin,->seraphim,",
@@ -259,7 +259,7 @@
      "witness": "morn",
      "copy_text": "Of men that perish and of summer mom.",
      "witness_text": "Of men that perish and of summer morn—",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "106:She hears, upon that water without sound, A voice that cries, “The tomb in Palestine Is not the porch of spirits lingering. It is the grave of Jesus, where he lay.” We live in an old chaos of the sun, Or old dependency of day and night, Or island solitude, unsponsored, free, Of that wide water, inescapable. Deer walk upon our mountains, and the quail Whistle about us their spontaneous cries; Sweet berries ripen in the wilderness; And, in the isolation of the sky, At evening, casual flocks of pigeons make Ambiguous undulations as they sink, Downward to darkness, on extended wings.->",
@@ -272,7 +272,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
@@ -470,7 +470,7 @@
      "witness": "morn",
      "copy_text": "Shall chant in orgy on a summer mom",
      "witness_text": "Shall chant in orgy on a summer morn",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "100:serafin,->seraphim,",
@@ -490,7 +490,7 @@
      "witness": "morn",
      "copy_text": "Of men that perish and of summer mom.",
      "witness_text": "Of men that perish and of summer morn—",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "106:She hears, upon that water without sound, A voice that cries, “The tomb in Palestine Is not the porch of spirits lingering. It is the grave of Jesus, where he lay.” We live in an old chaos of the sun, Or old dependency of day and night, Or island solitude, unsponsored, free, Of that wide water, inescapable. Deer walk upon our mountains, and the quail Whistle about us their spontaneous cries; Sweet berries ripen in the wilderness; And, in the isolation of the sky, At evening, casual flocks of pigeons make Ambiguous undulations as they sink, Downward to darkness, on extended wings.->",
@@ -503,11 +503,30 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
- "emendations": [],
+ "emendations": [
+  {
+   "line": 92,
+   "before": "mom",
+   "after": "morn",
+   "reason": "the copy-text transcription differs from the printed page; the owner read the page and adopted the reading of Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chica (ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu); pg:65807 (pg:65807)",
+   "evidence": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
+   "by": "owner",
+   "on": "2026-12-07"
+  },
+  {
+   "line": 103,
+   "before": "mom",
+   "after": "morn",
+   "reason": "the copy-text transcription differs from the printed page; the owner read the page and adopted the reading of Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chica (ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu); pg:65807 (pg:65807)",
+   "evidence": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
+   "by": "owner",
+   "on": "2026-12-07"
+  }
+ ],
  "adjudications": [
   {
    "witness": "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@113-115#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
@@ -1298,36 +1317,18 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
     "matches": "morn",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
-  },
-  {
-   "witness": "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@113-115#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
-   "difference": "103:mom.->morn",
-   "category": "check-scan",
-   "copy": "mom.",
-   "witness_reading": "morn",
-   "copy_text": "Of men that perish and of summer mom.",
-   "witness_text": "Of men that perish and of summer morn—",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-07",
-   "accepted": false,
-   "scan_check": {
-    "verdict": "disagrees",
-    "page": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
-    "matches": "morn",
-    "checked_by": "Claude (agent)",
-    "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'mom' -> 'morn'"
   },
   {
    "witness": "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
@@ -1342,14 +1343,44 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
     "matches": "morn",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'mom' -> 'morn'"
+  },
+  {
+   "witness": "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@113-115#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
+   "difference": "103:mom.->morn",
+   "category": "check-scan",
+   "copy": "mom.",
+   "witness_reading": "morn",
+   "copy_text": "Of men that perish and of summer mom.",
+   "witness_text": "Of men that perish and of summer morn—",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "scan_check": {
+    "verdict": "disagrees",
+    "page": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
+    "matches": "morn",
+    "checked_by": "Claude (agent)",
+    "checked": "2026-12-07"
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 2: 'mom' -> 'morn'"
   },
   {
    "witness": "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.",
@@ -1364,20 +1395,25 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101",
     "matches": "morn",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 2: 'mom' -> 'morn'"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu, pg:65807",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

@@ -154,7 +154,7 @@ Drafts: variant 2
 | variant | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 | variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
-## thomas-carew/he-that-loves-a-rosy-cheek (level 2, tier core)
+## thomas-carew/he-that-loves-a-rosy-cheek (level 2, tier standard)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
 Drafts: variant 1
@@ -162,16 +162,4 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | None | — | No tears, Celia, now shall win My resolved heart to return; I have searched thy  | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90) |
-
-## wallace-stevens/complacencies-of-the-peignoir-and-late (level 1, tier core-pending)
-
-Copy-text: Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)  
-Drafts: check-scan 4
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 92 | mom | morn | wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu | [page](https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101) |
-| check-scan | 103 | mom. | morn | wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu | [page](https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101) |
-| check-scan | 92 | mom | morn | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101) |
-| check-scan | 103 | mom. | morn | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101) |
 

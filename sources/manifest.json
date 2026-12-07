@@ -7757,6 +7757,12 @@
   "bytes": 1123,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page101-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "be8483d326bfa45995a5397e.php",
+  "sha256": "d1e44af97c55b01ae63140096b3873a0f26cff84e5e8b8000d53700636a57ba5",
+  "bytes": 1123,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page101-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
   "file": "15cc5b08f03b32072f94b62b.php",
   "sha256": "7ae0a5e7476864174f4737c1e4c6ff6c1390cdf0727df25312fc88acdbfdcf12",
