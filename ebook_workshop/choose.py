@@ -41,7 +41,19 @@ Rules (owner, 2026-12):
 - ``require_located``: choose only located works (the final run), so nothing is chosen that
   cannot be imported.
 
-Overrides (``include``/``exclude``) are kept when the file is regenerated.
+Overrides (``include``/``exclude``) are kept when the file is regenerated. They live in a TOML
+file beside the selection (``canon/core-overrides.toml`` for the core; ``--overrides`` for
+others), so a regeneration that leaves a work out cannot lose them::
+
+    extends = "canon/core-selection.csv"   # every work chosen there is included (the 500 extends the core)
+    [[include]]
+    work = "gerard-manley-hopkins/pied-beauty"
+    why = "..."
+    [[exclude]]
+    work = "robert-frost/fire-and-ice"
+    why = "..."
+
+An ``override`` column set in the CSV itself still counts too.
 """
 
 from __future__ import annotations
@@ -54,6 +66,7 @@ from .canon import CANON, coverage, period_of, read_csv, write_csv
 from .importer import ANTHOLOGY
 
 OUT = CANON / "core-selection.csv"
+OVERRIDES = CANON / "core-overrides.toml"
 IMPORTS = CANON / "imports"
 MAX_WHOLE_LINES = 300  # longer, and a work known only from Wikidata needs a named excerpt
 
@@ -120,7 +133,7 @@ def territory(died: int | None, published: int | None, as_of: int, anonymous: bo
 
 
 def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: int = 40, per_sequence: int = 2,
-           require_located: bool = False) -> list[dict]:
+           require_located: bool = False, overrides: Path | None = None) -> list[dict]:
     book = tomllib.loads((ANTHOLOGY / "book.toml").read_text(encoding="utf-8"))
     periods, as_of = book.get("periods", []), int(book["as_of"])
     targets = tomllib.loads((CANON / "coverage-targets.toml").read_text(encoding="utf-8"))
@@ -130,6 +143,10 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
     old = {r["work_id"]: r for r in read_csv(out)} if out.exists() else {}
     excluded = {w for w, r in old.items() if r.get("override") == "exclude"}
     included = [w for w, r in old.items() if r.get("override") == "include" and w in works]
+    ov = read_overrides(overrides if overrides is not None else (OVERRIDES if out == OUT else None))
+    excluded |= ov["exclude"]
+    included += [w for w in ov["include"] if w in works and w not in included and w not in excluded]
+    marks = {**{w: "include" for w in ov["include"]}, **{w: "exclude" for w in ov["exclude"]}}
     loc = located()
     # imported poems are located too (their batch entry may predate work_id)
     from .importer import read_front_matter
@@ -303,9 +320,9 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
                      "territory": i["territory"], "forms": forms,
                      "form_evidence": old.get(wid, {}).get("form_evidence") or ("title" if title_forms(i["title"]) else ""),
                      "wikidata": w.get("wikidata", ""), "enwiki": w.get("enwiki", ""),
-                     "override": old.get(wid, {}).get("override", ""),
+                     "override": marks.get(wid) or old.get(wid, {}).get("override", ""),
                      "note": blocked(wid) if why == "override" else (pending(wid) or locate_note(wid))})
-    for wid in excluded:
+    for wid in sorted(excluded):
         if wid in works and wid not in chosen:
             i = info(wid)
             rows.append({"work_id": wid, "title": i["title"], "poet_slug": i["slug"], "chosen_for": "excluded",
@@ -314,6 +331,20 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
     write_csv(out, HEADER, rows)
     write_unmet(unmet, out.with_name(out.stem + "-unmet.txt"))
     return rows
+
+
+def read_overrides(path: Path | None) -> dict:
+    """include (ordered list) and exclude (set) from an overrides TOML; ``extends`` names a selection
+    CSV whose chosen works are all included, before the file's own includes."""
+    if path is None or not path.exists():
+        return {"include": [], "exclude": set()}
+    data = tomllib.loads(path.read_text(encoding="utf-8"))
+    include: list[str] = []
+    if data.get("extends"):
+        base = Path(data["extends"]) if Path(data["extends"]).is_absolute() else CANON.parent / data["extends"]
+        include += [r["work_id"] for r in read_csv(base) if r.get("chosen_for") != "excluded"]
+    include += [x["work"] for x in data.get("include", []) if x["work"] not in include]
+    return {"include": include, "exclude": {x["work"] for x in data.get("exclude", [])}}
 
 
 def write_unmet(unmet: list[str], path: Path) -> None:

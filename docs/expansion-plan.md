@@ -291,6 +291,11 @@ OCR against either. The provenance file states the family of every witness.
 Release gates: nothing at level 0; core tier at level 2 or better; the Sources page prints each
 poem's level and its copy-text edition.
 
+**First release of about 500** (owner decision, 2026-12-07): the poems outside the core tier ship
+at level 1 or better (a proofread copy-text from a named edition, with a sourced year); the core
+tier stays at level 2 or better. Selection: `canon/first-500-selection.csv`, built from the core
+by `canon/first-500-overrides.toml`; edition: `selections/first-500.toml`.
+
 **Named edition and year** (owner decision, December 2026). A poem ships only with a named
 copy-text edition (`edition`, `edition_year`) and a sourced first-publication year (`published`,
 `pub_evidence`). Either of these counts as the named edition:

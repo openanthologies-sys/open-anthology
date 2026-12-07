@@ -26135,6 +26135,12 @@
   "bytes": 81632,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1509327%7CQ130694996&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "5f5d51eaf46ad138430ea4b6.php",
+  "sha256": "5806916ff00bf42a5164e180c8a13b4032e158fa33c285404b26b204e690d7b8",
+  "bytes": 6073,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1509898%7CQ13157038%7CQ55393647%7CQ67413953%7CQ75744227%7CQ92397389%7CQ123875810&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "c7fc986ee58a653d3101fbc6.php",
   "sha256": "b4fefbf36ae92271ed8a8d2ede7296b69a30eb7ff6ded26a135ead9a5bb4d6e1",
@@ -29729,6 +29735,24 @@
   "bytes": 544,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Georgian+Poetry&language=en&limit=7&format=json": {
+  "file": "03484b78c8e857428ac2fa8a.php",
+  "sha256": "e444f0e533be6fdd1541690bf29247ad0a3f6f8d88b34762aff026625f1f3895",
+  "bytes": 828,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Georgian+Poetry+1911-1912&language=en&limit=7&format=json": {
+  "file": "9945d2839b0defe59d8d443e.php",
+  "sha256": "2c0755e66fcc53b7f22cb015109cd844cb35ff742d80045c8b3b32051bb83e36",
+  "bytes": 77,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Georgian+Poetry+1913-1915&language=en&limit=7&format=json": {
+  "file": "414b53b32828d4d7acca9d2f.php",
+  "sha256": "7d7ac04f989b438f9a9d8a1908ba30b4634a626c053c14c0cd957dc3a72bd4db",
+  "bytes": 77,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Gerald+Griffin&language=en&limit=7&format=json": {
   "file": "7cf0d7aa5fd73e0f50f27758.php",
   "sha256": "3d561896310e0857b88266c4fddde99d44403b287d5e2ab0bd092cc371da7b79",
@@ -29746,6 +29770,12 @@
   "sha256": "73ff1757916006b2c10cae0ad9057943df81bab07bfda5c487f634d64902009e",
   "bytes": 2283,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Golden+Treasury+Palgrave&language=en&limit=7&format=json": {
+  "file": "386c563b4985ea2ece00853b.php",
+  "sha256": "27a4e5fd28b5c314c735b262c11b570ea1743057fbd2c232fb12a01b28d82dd4",
+  "bytes": 76,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Grace+Hazard+Conkling&language=en&limit=7&format=json": {
   "file": "228ba0a81b1caba4d1231d19.php",
@@ -29896,6 +29926,12 @@
   "sha256": "99a0ad43c0fa5483bfe2f25e231f2f66472bea85d5c1f45c9a6867e621fe2850",
   "bytes": 478,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Home+Book+of+Verse&language=en&limit=7&format=json": {
+  "file": "b4981a834e82a615f54a9365.php",
+  "sha256": "be14cb283e27aa62de15783e5675ab3028464a2cbc699b4687fb9b95eb4b2cd5",
+  "bytes": 70,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Horace+Traubel&language=en&limit=7&format=json": {
   "file": "38a650003c091e6911fcd06a.php",
@@ -30418,6 +30454,12 @@
   "sha256": "33b354e3b9c7747c257ead0d56ddf9d8bf610b6633d197cfdcd2e64b080140b8",
   "bytes": 568,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Oxford+Book+of+Ballads&language=en&limit=7&format=json": {
+  "file": "91514eaffa39896769a0092a.php",
+  "sha256": "e6cb157660989b81191d0613b588e187c8310276b4a898462aecb80a654c78b5",
+  "bytes": 74,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ozymandias&language=en&limit=5&format=json": {
   "file": "17bff62671d5477ae75146b4.php",
@@ -31108,6 +31150,12 @@
   "sha256": "327563b1297bff8428f9194f8fc97fe4cd7d88a57159e5564183777e0939d14c",
   "bytes": 2745,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Treasury+of+War+Poetry&language=en&limit=7&format=json": {
+  "file": "b84fe79ebd759253a8df5423.php",
+  "sha256": "2caf6a5360df598354d3f59eb4c44be1e5c68940cbaa1275626021e36cac0b41",
+  "bytes": 74,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Vachel+Lindsay&language=en&limit=7&format=json": {
   "file": "e4e359c0e1f33c2a8ffe769b.php",

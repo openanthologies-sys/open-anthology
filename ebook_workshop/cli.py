@@ -145,10 +145,12 @@ def cmd_canon(args: argparse.Namespace) -> int:
     elif args.action == "choose":
         from . import choose
 
-        rows = choose.choose(args.n, args.per_poet, present_reserve=args.present_reserve,
-                             require_located=args.require_located)
-        print(f"{len(rows)} rows in {choose.OUT.relative_to(choose.CANON.parent)}")
-        return canon.coverage_report(str(choose.OUT))
+        out = Path(args.out) if args.out else choose.OUT
+        rows = choose.choose(args.n, args.per_poet, out=out, present_reserve=args.present_reserve,
+                             require_located=args.require_located,
+                             overrides=Path(args.overrides) if args.overrides else None)
+        print(f"{len(rows)} rows in {out}")
+        return canon.coverage_report(str(out))
     return 0
 
 
@@ -161,6 +163,18 @@ def cmd_draft(args: argparse.Namespace) -> int:
     if args.from_csv:
         ids += [r["work_id"] for r in read_csv(args.from_csv)]
     draft.draft(Fetcher(offline=args.offline), ids, args.out, tier=args.tier)
+    return 0
+
+
+def cmd_locate(args: argparse.Namespace) -> int:
+    from . import locate
+    from .canon import read_csv
+    from .fetch import Fetcher
+
+    ids = list(args.works)
+    if args.from_csv:
+        ids += [r["work_id"] for r in read_csv(args.from_csv) if r.get("chosen_for") != "excluded"]
+    print(locate.write_batch(Fetcher(offline=args.offline), ids, args.out, tier=args.tier))
     return 0
 
 
@@ -237,6 +251,8 @@ def main(argv: list[str] | None = None) -> int:
     cn.add_argument("--present-reserve", type=int, default=40, help="choose: places for the best present-day works")
     cn.add_argument("--require-located", action="store_true", help="choose: only works with a located copy-text")
     cn.add_argument("--no-pageviews", action="store_true")
+    cn.add_argument("--out", default="", help="choose: selection CSV to write (default canon/core-selection.csv)")
+    cn.add_argument("--overrides", default="", help="choose: overrides TOML (default canon/core-overrides.toml for the core)")
     cn.add_argument("--selection", default="anthology", help="coverage of: 'anthology' (imported poems), 'core', or a CSV of work_ids")
     cn.set_defaults(func=cmd_canon)
 
@@ -247,6 +263,14 @@ def main(argv: list[str] | None = None) -> int:
     dr.add_argument("--offline", action="store_true")
     dr.add_argument("--tier", default="", help="tier to write on every entry (core, standard)")
     dr.set_defaults(func=cmd_draft)
+
+    lo = sub.add_parser("locate", help="discovery: point copy-texts in poets' Project Gutenberg books (review before import)")
+    lo.add_argument("works", nargs="*", help="work ids from canon/works.csv")
+    lo.add_argument("--from", dest="from_csv", type=Path, help="a CSV with a work_id column (a selection)")
+    lo.add_argument("-o", "--out", type=Path, required=True, help="batch TOML to write (editions and review files beside it)")
+    lo.add_argument("--offline", action="store_true")
+    lo.add_argument("--tier", default="", help="tier to write on every entry")
+    lo.set_defaults(func=cmd_locate)
 
     ad = sub.add_parser("adjudicate", help="draft adjudications for witness differences; a person accepts them")
     ad.add_argument("action", choices=["draft", "accept", "review", "ui"])

@@ -181,6 +181,10 @@ class NormalizeTests(unittest.TestCase):
                 'style="display:inline-block; inline-size:4em"></span>F. H.</p>')
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nLast test line!\n")
 
+    def test_italic_margin_line_numbers_dropped(self):
+        text = "First test line,\nLast test line?                           _70\n"
+        self.assertEqual(normalize.normalize(text, "pg-text"), "First test line,\nLast test line?\n")
+
     def test_note_marks_dropped_from_titles(self):
         self.assertEqual(normalize.clean_title("CASABIANCA.*[1]"), "Casabianca")
 

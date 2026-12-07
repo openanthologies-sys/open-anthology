@@ -1,0 +1,4 @@
+# Overrides for the first release of about 500 (`ebook canon choose -n 500 --out
+# canon/first-500-selection.csv --overrides canon/first-500-overrides.toml`).
+# Every work of the Core 100 is in it; the chooser fills the rest from scores and floors.
+extends = "canon/core-selection.csv"

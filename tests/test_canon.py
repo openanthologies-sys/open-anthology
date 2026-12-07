@@ -120,3 +120,57 @@ class CoverageTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OverridesTests(unittest.TestCase):
+    def test_overrides_file_and_extends(self):
+        import tempfile
+        from pathlib import Path
+
+        from ebook_workshop.choose import read_overrides
+
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d) / "base.csv"
+            base.write_text("work_id,chosen_for\na/one,score\na/two,excluded\n", encoding="utf-8")
+            ov = Path(d) / "ov.toml"
+            ov.write_text(f'extends = "{base.as_posix()}"\n[[include]]\nwork = "a/three"\nwhy = "x"\n'
+                          '[[exclude]]\nwork = "a/four"\nwhy = "y"\n', encoding="utf-8")
+            got = read_overrides(ov)
+        self.assertEqual(got["include"], ["a/one", "a/three"])  # the base's excluded row is not included
+        self.assertEqual(got["exclude"], {"a/four"})
+        self.assertEqual(read_overrides(None), {"include": [], "exclude": set()})
+
+    def test_core_overrides_hold_every_csv_override(self):
+        import csv
+
+        from ebook_workshop.choose import OUT, OVERRIDES, read_overrides
+
+        ov = read_overrides(OVERRIDES)
+        for r in csv.DictReader(open(OUT, encoding="utf-8")):
+            if r["override"] == "include":
+                self.assertIn(r["work_id"], ov["include"])
+            elif r["override"] == "exclude":
+                self.assertIn(r["work_id"], ov["exclude"])
+
+
+class LocateTests(unittest.TestCase):
+    def test_title_proposal(self):
+        from ebook_workshop.locate import _numeral_heading, title_proposal
+
+        obev = {canon.first_line_key("O wild West Wind, thou breath")[:30]: {"title": "Ode to the West Wind", "n": "610"}}
+        t, ev = title_proposal({"first_line": "O wild West Wind, thou breath"}, obev, {})
+        self.assertEqual(t, "Ode to the West Wind")
+        self.assertIn("no. 610", ev)
+        self.assertEqual(title_proposal({"first_line": "x", "wikidata": "Q1"}, {}, {"Q1": "A Label"}),
+                         ("A Label", "Wikidata Q1 label"))
+        self.assertIsNone(title_proposal({"first_line": "x"}, {}, {}))
+        for h in ("I.", "XVIII", "Sonnet XVIII.", "1.", "_II._"):
+            self.assertTrue(_numeral_heading(h), h)
+        for h in ("ODE TO THE WEST WIND", "Mid-Day"):
+            self.assertFalse(_numeral_heading(h), h)
+
+    def test_span_stops_at_asterisks(self):
+        from ebook_workshop.locate import _span
+
+        L = ["Test line one,", "Test line two.", "", "***", "", "NEXT POEM", "", "Other line."]
+        self.assertEqual(_span(L, 0), (1, False))

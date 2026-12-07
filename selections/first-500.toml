@@ -1,0 +1,11 @@
+# The first release of about 500 poems (expansion plan D10): the Core 100 and the poems chosen
+# with it in canon/first-500-selection.csv (tier "first-500").
+title = "An Open Anthology of Poetry in English"
+subtitle = "Five Hundred Poems"
+slug = "open-anthology-500"
+description = "About five hundred poems in English, chosen from period anthologies and present-day readership, each imported from a named public-domain edition."
+
+include.tier = ["core", "first-500"]
+# Owner decision, 2026-12-07: level 1 (a proofread copy-text) is enough outside the core for
+# this release; core poems are all at level 2 or 3 already.
+include.min_level = 1

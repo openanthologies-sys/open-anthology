@@ -56,9 +56,17 @@ def slugify(text: str) -> str:
 
 
 def load_editions(path: Path = EDITIONS) -> dict[str, dict]:
-    if not path.exists():
-        return {}
-    return tomllib.loads(path.read_text(encoding="utf-8")).get("source", {})
+    """Edition records: sources/editions.toml, plus the editions files written beside import
+    batches (canon/imports/*-editions.toml), so batches worked in parallel never edit one shared
+    file. A record in sources/editions.toml wins over a batch's record for the same source."""
+    out: dict[str, dict] = {}
+    if path == EDITIONS:
+        for f in sorted((REPO / "canon" / "imports").glob("*-editions.toml")):
+            for k, v in tomllib.loads(f.read_text(encoding="utf-8")).get("source", {}).items():
+                out.setdefault(k, v)
+    if path.exists():
+        out.update(tomllib.loads(path.read_text(encoding="utf-8")).get("source", {}))
+    return out
 
 
 def source_key(ex: Excerpt) -> str:
