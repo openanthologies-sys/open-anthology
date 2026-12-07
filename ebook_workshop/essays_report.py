@@ -21,8 +21,9 @@ REPORT = REPO / "docs" / "essays-report.md"
 
 INTERPRETATIONS = [
     ("Level 1 sources", "Project Gutenberg texts count as level 1 (proofread by Distributed Proofreaders "
-     "or a named producer); Standard Ebooks counts as level 1; Wikisource would need page quality 3 or 4 "
-     "(no Wikisource text was needed in the end). Plan E4."),
+     "or a named producer); Standard Ebooks counts as level 1; a Wikisource page counts only when it is transcluded from a "
+     "scan and its pages are proofread or validated (quality 3 or 4), which the importer checks; "
+     "Wikisource pages without scans were treated as no source. Plan E4."),
     ("US clearance of English originals", "A work first published before 1931 is taken to be US public "
      "domain; the year is machine-checked against a line of the source (title page, imprint, copyright "
      "line, colophon or dateline) or a Wikidata item."),
@@ -81,9 +82,24 @@ INTERPRETATIONS = [
      "unchanged. Excerpts with unique note labels are untouched."),
     ("Headings without a title element", "A Standard Ebooks heading made only of a label and an ordinal "
      "(\"The Crisis I\") is taken as the source heading."),
-    ("Pinned Wikidata items", "Fifteen people the name search could not match (mostly translators) were "
-     "pinned to Wikidata items chosen by description and dates from Wikidata search results "
-     "(essays/canon/people.csv, qid column)."),
+    ("Pinned Wikidata items", "People the name search could not match reliably were pinned to Wikidata "
+     "items chosen by description and dates from Wikidata search results (essays/canon/people.csv, qid "
+     "column; the count is in the summary)."),
+    ("People with no Wikidata item", "A translator with no Wikidata item (Alfred B. Kuttner, Mohammad "
+     "Jamil-ur-Rehman) is allowed when the translation is dated by its own printing rather than by the "
+     "translator's death; their authors/ file carries the name as printed and no other facts."),
+    ("Identity of a later printing", "Where a catalogue record dates an earlier printing of the same "
+     "translation than the copy-text (Pascal, Trotter), the two were taken to be one text only after "
+     "the record's own scan matched the copy-text's opening; the record is evidence for the year only."),
+    ("Writers in English from outside Europe and North America", "Ku Hung-ming, Wu Ting-fang, Sun Yat-sen, "
+     "Nitobe, Okakura, Iqbal, Rihani, Ambedkar, Roy, Plaatje, J. J. Thomas and Nabuco wrote these works in "
+     "English; they are recorded with language en and no translator, and count as not translated."),
+    ("Owner's region list", "Searches for the owner's list (the Arabic and Persian classical tradition, "
+     "the modern Muslim world, Africa, South Asia beyond Gandhi and Tagore, 20th-century China and Latin "
+     "America, at most three 20th-century works from each of the last two) are recorded as additions; "
+     "leads with no level 1 text are grouped in one no-source entry per region with what was searched. "
+     "Al-Biruni, Babur and Syed Ameer Ali were located but need normalizer changes first, so they are "
+     "recorded as not pursued."),
     ("EPUBCheck","Run with EPUBCHECK_JAR set to the installed jar (registry path "
      "C:\\Users\\owner\\AppData\\Local\\Programs\\epubcheck\\epubcheck-5.4.0\\epubcheck.jar)."),
 ]
@@ -148,7 +164,8 @@ def build_report() -> str:
           f"(target {C.BOOK_WORDS[0]:,} to {C.BOOK_WORDS[1]:,}).",
           f"- Levels: " + ", ".join(f"level {k}: {v}" for k, v in sorted(Counter(levels.values()).items())) + ".",
           f"- Longlist: {len(rows)} leads and additions: " + ", ".join(f"{n} {s}" for s, n in sorted(status.items())) + ".",
-          f"- Located but not chosen: {len(drops)} (reasons below).", ""]
+          f"- Located but not chosen: {len(drops)} (reasons below).",
+          f"- People pinned to a Wikidata item by hand: {sum(1 for r in C.read_csv(C.PEOPLE) if r.get('qid'))}.", ""]
 
     L += ["## Coverage against the floors", ""]
     cov = C.coverage(sel)
@@ -163,6 +180,17 @@ def build_report() -> str:
     unmet = C.check_selection(sel) if sel else []
     if unmet:
         L += ["Unmet:", ""] + [f"- {p}" for p in unmet] + [""]
+
+    L += ["### Outside Europe and North America, by region", ""]
+    outside = [r for r in sel if r["region"] not in ("europe", "north america")]
+    by_region = {}
+    for r in outside:
+        by_region.setdefault(r["region"], []).append(r)
+    L += _table(["Region", "Authors", "Works", "Who"],
+                [[reg, len({r["author"] for r in rs}), len(rs),
+                  ", ".join(sorted({names.get(r["author"], r["author"]) for r in rs}))]
+                 for reg, rs in sorted(by_region.items(), key=lambda kv: (-len(kv[1]), kv[0]))])
+    L += [""]
 
     L += ["## What shipped", ""]
     L += _table(["#", "Work", "Author", "Year", "Year basis", "Strand", "Words", "Level", "Witness", "Translator", "Signals"],

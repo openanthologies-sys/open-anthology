@@ -1,0 +1,36 @@
+{
+ "work": "gautama-buddha/the-fire-sermon",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:Buddhism in Translations/Chapter 4@12898770",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=Buddhism+in+Translations%2FChapter+4&oldid=12898770",
+  "sha256": "663e8a070fe0f9dbf056012a63daa651d4d2daf04174b97aaec358d9a3c89ce1",
+  "excerpt": "sources/excerpts/essays/gautama-buddha/the-fire-sermon.1.ws.html",
+  "source_heading": "Chapter 4",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "12898770",
+  "page": "Buddhism in Translations/Chapter 4",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Buddhism in Translations (1896).djvu/381",
+   "Page:Buddhism in Translations (1896).djvu/382",
+   "Page:Buddhism in Translations (1896).djvu/383"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 541,
+  "words": 540,
+  "first_sentence": "§ 73.",
+  "last_sentence": "Here Endeth the Fire-Sermon."
+ },
+ "witnesses": [],
+ "level": 1
+}

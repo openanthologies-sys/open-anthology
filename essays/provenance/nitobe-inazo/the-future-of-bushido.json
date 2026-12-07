@@ -1,0 +1,31 @@
+{
+ "work": "nitobe-inazo/the-future-of-bushido",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:12096#start=THE%20FUTURE%20OF%20BUSHIDO%2C&end=The%20benediction%20of%20the%20air.%E2%80%9D",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/2/0/9/12096/12096-0.txt",
+  "sha256": "01623364c289d92b58afe5a60a0635f64efb3a252c074e43c937c5df76896ac6",
+  "excerpt": "sources/excerpts/essays/nitobe-inazo/the-future-of-bushido.1.pg.txt",
+  "source_heading": "THE FUTURE OF BUSHIDO,",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "12096",
+  "lines": [
+   3177,
+   3361
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1927,
+  "words": 1927,
+  "first_sentence": "whose days seem to be already numbered.",
+  "last_sentence": "Ages after, when its customaries shall have been buried and its very name forgotten, its odors will come floating in the air as from a far-off unseen hill, “the wayside gaze beyond;”—then in the beautiful language of the Quaker poet,"
+ },
+ "witnesses": [],
+ "level": 1
+}

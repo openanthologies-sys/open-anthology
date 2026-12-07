@@ -1,0 +1,62 @@
+{
+ "work": "alain-locke/the-new-negro",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:The New Negro/The New Negro@12340349",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=The+New+Negro%2FThe+New+Negro&oldid=12340349",
+  "sha256": "1fc301e59f67a2a55d57b479ea2a62c17ded24f564fe49e99e837d6627063b8c",
+  "excerpt": "sources/excerpts/essays/alain-locke/the-new-negro.1.ws.html",
+  "source_heading": "The New Negro",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "revid": "12340349",
+  "page": "The New Negro/The New Negro",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The New Negro.pdf/25",
+   "Page:The New Negro.pdf/27",
+   "Page:The New Negro.pdf/28",
+   "Page:The New Negro.pdf/29",
+   "Page:The New Negro.pdf/30",
+   "Page:The New Negro.pdf/31",
+   "Page:The New Negro.pdf/33",
+   "Page:The New Negro.pdf/34",
+   "Page:The New Negro.pdf/35",
+   "Page:The New Negro.pdf/36",
+   "Page:The New Negro.pdf/37",
+   "Page:The New Negro.pdf/38",
+   "Page:The New Negro.pdf/39",
+   "Page:The New Negro.pdf/40",
+   "Page:The New Negro.pdf/41",
+   "Page:The New Negro.pdf/42"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4679,
+  "words": 4678,
+  "first_sentence": "Part I",
+  "last_sentence": "And certainly, if in our lifetime the Negro should not be able to celebrate his full initiation into American democracy, he can at least, on the warrant of these things, celebrate the attainment of a significant and satisfying new phase of group development, and with it a spiritual Coming of Age."
+ },
+ "witnesses": [],
+ "level": 1
+}

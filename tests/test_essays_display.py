@@ -44,6 +44,13 @@ class DisplayTitleTests(unittest.TestCase):
         self.assertEqual(resolve_title("CHAPTER I.", prose.parse_body(long)), "Chapter I")
         self.assertEqual(resolve_title("OF CANNIBALS", prose.parse_body("# OF CANNIBALS\n\n# Other\n")), "Of Cannibals")
 
+    def test_note_reference_on_a_repeated_heading_moves_to_the_title(self):
+        blocks = prose.parse_body("# THE WILL TO BELIEVE.[^1]\n\nText.\n\n[^1]: An address.\n")
+        w = essays.Work(Path("w/x.txt"), "w", "x", "The Will to Believe", 1896, {}, blocks)
+        self.assertEqual(essays.title_refs(w), "[^1]")
+        self.assertIn(f'id="r-{w.anchor}-1"', essays.inline(essays.title_refs(w), w))
+        self.assertNotIn("section-head", essays.render_blocks(w.blocks, w))
+
 
 class JointFixtureTests(unittest.TestCase):
     def setUp(self):

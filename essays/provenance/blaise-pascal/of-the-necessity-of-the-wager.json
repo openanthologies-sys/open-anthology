@@ -1,0 +1,31 @@
+{
+ "work": "blaise-pascal/of-the-necessity-of-the-wager",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:18269#start=SECTION%20III&stop=SECTION%20IV",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/1/8/2/6/18269/18269-0.txt",
+  "sha256": "7b001db8412ca99145475db4f3dca199bc90a0356dc42f5ddc95bffdccf790f5",
+  "excerpt": "sources/excerpts/essays/blaise-pascal/of-the-necessity-of-the-wager.1.pg.txt",
+  "source_heading": "SECTION III",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "18269",
+  "lines": [
+   3016,
+   3918
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7323,
+  "words": 7323,
+  "first_sentence": "184",
+  "last_sentence": "_Order._—I would have far more fear of being mistaken, and of finding that the Christian religion was true, than of not being mistaken in believing it true."
+ },
+ "witnesses": [],
+ "level": 1
+}

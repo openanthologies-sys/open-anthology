@@ -1,0 +1,29 @@
+{
+ "work": "francisco-garcia-calderon/the-north-american-peril",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:62541#start=THE%20NORTH%20AMERICAN%20PERIL&stop=CHAPTER%20IV&occurrence=2",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/2/5/4/62541/62541-0.txt",
+  "sha256": "605057751f5777c0b5004e866fa36371ecd1b6dfd7385dca6669379b4a23b72e",
+  "excerpt": "sources/excerpts/essays/francisco-garcia-calderon/the-north-american-peril.1.pg.txt",
+  "source_heading": "THE NORTH AMERICAN PERIL",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "62541",
+  "lines": [
+   9063,
+   9552
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4265,
+  "words": 4265,
+  "first_sentence": "The policy of the United States—The Monroe doctrine: its various aspects—Greatness and decadence of the United States—The two Americas, Latin and Anglo-Saxon.",
+  "last_sentence": "The development of the European influences which enrich and improve them, the purging of the nation from the stain of miscegenation, and immigration of a kind calculated to form centres of resistance against any possibilities of conquest, are the various aspects of this Latin Americanism.[^3]"
+ },
+ "witnesses": [],
+ "level": 1
+}

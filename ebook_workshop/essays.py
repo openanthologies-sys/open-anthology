@@ -307,17 +307,28 @@ def fact_line(w: Work, people: dict[str, Person]) -> str:
     return ". ".join(b.rstrip(".") for b in bits) + "."
 
 
+def _title_headings(body: list[Block], w: Work) -> int:
+    """How many leading headings only repeat the title (they are not printed twice): one, or a bare
+    division heading ("CHAPTER XVII.") and the heading the title was taken from."""
+    if len(body) > 1 and body[0].kind == "h" and is_division(body[0].text) and body[1].kind == "h" \
+            and _letters(display_title(body[1].text)) == _letters(w.title):
+        return 2
+    if body and body[0].kind == "h" and _letters(display_title(body[0].text)) == _letters(w.title):
+        return 1
+    return 0
+
+
+def title_refs(w: Work) -> str:
+    """The note references of the headings left out as repeats of the title, moved onto the title."""
+    body = [b for b in w.blocks if b.kind != "note"]
+    return "".join(m.group(0) for b in body[:_title_headings(body, w)] for m in _REF.finditer(b.text))
+
+
 def render_blocks(blocks: list[Block], w: Work) -> str:
     out = []
     body = [b for b in blocks if b.kind != "note"]
     notes = [b for b in blocks if b.kind == "note"]
-    # a leading heading that only repeats the title is not printed twice
-    # (nor a bare division heading, "CHAPTER XVII.", that the title was taken from the next heading of)
-    if len(body) > 1 and body[0].kind == "h" and is_division(body[0].text) and body[1].kind == "h" \
-            and _letters(display_title(body[1].text)) == _letters(w.title):
-        body = body[2:]
-    elif body and body[0].kind == "h" and _letters(display_title(body[0].text)) == _letters(w.title):
-        body = body[1:]
+    body = body[_title_headings(body, w):]
     i = 0
     while i < len(body):
         b = body[i]
@@ -365,7 +376,7 @@ _letters = _title_letters
 def render_work(w: Work, people: dict[str, Person]) -> str:
     return (
         f'<section class="essay" id="{w.anchor}" epub:type="chapter">{NL}'
-        f'<h2 class="essay-title">{inline(w.title)}</h2>{NL}'
+        f'<h2 class="essay-title">{inline(w.title)}{inline(title_refs(w), w)}</h2>{NL}'
         f'<p class="essay-author">{escape(author_names(w, people))}</p>{NL}'
         f'<p class="fact-line">{inline(fact_line(w, people))}</p>{NL}'
         f'<div class="essay-text">{NL}{render_blocks(w.blocks, w)}{NL}</div>{NL}</section>'

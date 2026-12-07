@@ -1,0 +1,29 @@
+{
+ "work": "sigmund-freud/the-disappointments-of-war",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:35875#start=THE%20DISAPPOINTMENTS%20OF%20WAR&stop=II",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/5/8/7/35875/35875-8.txt",
+  "sha256": "d1cb9832b66b4b002f96ae33fcb37724c98b9c6fa43d954baa13a3c06682b24f",
+  "excerpt": "sources/excerpts/essays/sigmund-freud/the-disappointments-of-war.1.pg.txt",
+  "source_heading": "THE DISAPPOINTMENTS OF WAR",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "35875",
+  "lines": [
+   62,
+   560
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5015,
+  "words": 5015,
+  "first_sentence": "Caught in the whirlwind of these war times, without any real information or any perspective upon the great changes that have already occurred or are about to be enacted, lacking all premonition of the future, it is small wonder that we ourselves become confused as to the meaning of impressions which …",
+  "last_sentence": "But a little more truthfulness and straightforward dealing on all sides, both in the relation of people towards each other and between themselves and those who govern them, might smooth the way for such a change."
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -2,6 +2,11 @@
 # `ebook essays select` applies them and checks the caps and floors; reasons are curatorial calls.
 # "balance" means: lineage was over its ceiling of 70 and the book over 100, so an author with
 # several located works keeps fewer, to keep more authors (E9 asks for 70 or more).
+# Re-selection (planning session H, 2026-12-07): the outside-Europe-and-North-America floor counts distinct
+# authors (12 or more, at most two works each), so each such author keeps one work and the new
+# Asian, African, Caribbean, Latin American and Muslim-world finds come in; Europe and North America
+# give way. The women floor (15) kept Fuller, Keller, Woolf's second essay and Cooper's second essay,
+# which H listed among the first trims.
 # `unmet` lists the checks the selection fails, for the report; it is empty when all are met.
 
 unmet = []
@@ -139,10 +144,6 @@ id = "w-e-b-du-bois/the-souls-of-white-folk"
 reason = "balance: Du Bois kept at one (Of Our Spiritual Strivings)"
 
 [[drop]]
-id = "anna-julia-cooper/the-higher-education-of-women"
-reason = "balance: Cooper kept at one"
-
-[[drop]]
 id = "bertrand-russell/the-value-of-philosophy"
 reason = "balance: Russell kept at one (A Free Man's Worship)"
 
@@ -173,3 +174,159 @@ reason = "balance: a lecture from a course (Idea of a University); the branch co
 [[drop]]
 id = "jack-london/what-life-means-to-me"
 reason = "balance: the last cut to reach 100; branch stays above 30"
+
+[[drop]]
+id = "okakura-kakuzo/art-appreciation"
+reason = "H: second works trimmed first (Okakura kept at The Cup of Humanity)"
+
+[[drop]]
+id = "zhuangzi/the-identity-of-contraries"
+reason = "region spread: one work per author outside Europe and North America; kept Autumn Floods"
+
+[[drop]]
+id = "mahatma-gandhi/passive-resistance"
+reason = "H: second and third works trimmed (Gandhi kept at Civilization, which also carries the technology theme)"
+
+[[drop]]
+id = "mahatma-gandhi/what-is-true-civilization"
+reason = "H: second and third works trimmed (Gandhi kept at one)"
+
+[[drop]]
+id = "rabindranath-tagore/nationalism-in-india"
+reason = "H: second works trimmed (Tagore kept at Nationalism in the West)"
+
+[[drop]]
+id = "swami-vivekananda/the-free-soul"
+reason = "H: weak single piece; South Asia is now carried by Roy, Ambedkar and Iqbal"
+
+[[drop]]
+id = "gu-hongming/the-war-and-the-way-out"
+reason = "owner: at most three 20th-century works from China; one per author (Ku kept at The Chinese Woman)"
+
+[[drop]]
+id = "gu-hongming/the-chinese-language"
+reason = "owner: at most three 20th-century works from China; one per author"
+
+[[drop]]
+id = "wu-tingfang/american-freedom-and-equality"
+reason = "one work per author outside Europe and North America (Wu kept at ch. 11)"
+
+[[drop]]
+id = "sun-yat-sen/the-international-development-of-china"
+reason = "owner: at most three 20th-century works from China (kept Ku, Wu, Liang); a development plan more than an essay"
+
+[[drop]]
+id = "francisco-garcia-calderon/the-problem-of-race"
+reason = "one work per author (kept The North American Peril)"
+
+[[drop]]
+id = "sol-plaatje/the-natives-land-act"
+reason = "one work per author (kept ch. I)"
+
+[[drop]]
+id = "j-j-thomas/froudacity-the-negro-as-worker"
+reason = "one work per author (kept Negro Felicity in the West Indies)"
+
+[[drop]]
+id = "saadi/the-preciousness-of-contentment"
+reason = "one work per author (kept On the Benefit of Being Silent)"
+
+[[drop]]
+id = "ameen-rihani/the-oriental-heritage"
+reason = "one work per author (kept the title essay)"
+
+[[drop]]
+id = "jane-addams/charitable-effort"
+reason = "H: second works trimmed first (Addams kept at one)"
+
+[[drop]]
+id = "henry-david-thoreau/walking"
+reason = "H: second works trimmed first (Thoreau kept at Civil Disobedience)"
+
+[[drop]]
+id = "thucydides/the-melian-dialogue"
+reason = "H: second works trimmed first (Thucydides kept at Pericles' Funeral Oration)"
+
+[[drop]]
+id = "mary-astell/a-serious-proposal-to-the-ladies"
+reason = "H: the long Astell trimmed (18,535 words)"
+
+[[drop]]
+id = "erasmus/dulce-bellum-inexpertis"
+reason = "H: the long Erasmus trimmed (16,312 words)"
+
+[[drop]]
+id = "g-k-chesterton/on-lying-in-bed"
+reason = "balance: Chesterton kept at The Ethics of Elfland"
+
+[[drop]]
+id = "g-k-chesterton/a-piece-of-chalk"
+reason = "balance: Chesterton kept at one"
+
+[[drop]]
+id = "francis-bacon/of-truth"
+reason = "balance: Bacon kept at Of Studies"
+
+[[drop]]
+id = "william-kingdon-clifford/the-ethics-of-belief"
+reason = "balance: lineage over its ceiling; the belief question is carried by William James"
+
+[[drop]]
+id = "oliver-wendell-holmes-jr/the-path-of-the-law"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "walter-pater/conclusion-to-the-renaissance"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "max-beerbohm/going-out-for-a-walk"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "randolph-bourne/trans-national-america"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "frederic-bastiat/petition-of-the-candlemakers"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "charles-sanders-peirce/the-fixation-of-belief"
+reason = "balance: lineage over its ceiling; the belief question is carried by William James"
+
+[[drop]]
+id = "ibn-tufayl/the-improvement-of-human-reason"
+reason = "balance: the Arabic classical tradition is carried by Averroes and al-Ghazali; 13,954 words"
+
+[[drop]]
+id = "thomas-browne/hydriotaphia-chapter-v"
+reason = "balance: branch over its ceiling"
+
+[[drop]]
+id = "samuel-d-warren/the-right-to-privacy"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "henri-poincare/mathematical-creation"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "charles-lamb/dream-children"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "peter-kropotkin/mutual-aid-conclusion"
+reason = "balance: branch over its ceiling"
+
+[[drop]]
+id = "lucian/the-way-to-write-history"
+reason = "balance: branch over its ceiling"
+
+[[drop]]
+id = "john-maynard-keynes/europe-before-the-war"
+reason = "H: weak single piece (Economic Possibilities for our Grandchildren has no source)"

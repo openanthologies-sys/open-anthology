@@ -1,0 +1,40 @@
+{
+ "work": "joaquim-nabuco/lincolns-world-influence",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:Lincoln's World Influence@14927122",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=Lincoln%27s+World+Influence&oldid=14927122",
+  "sha256": "7c007eb13c2e136cbff1c8d31db2e5e0d8991190d3a3ecf5ab4dfd1f42ee7ab6",
+  "excerpt": "sources/excerpts/essays/joaquim-nabuco/lincolns-world-influence.1.ws.html",
+  "source_heading": "Lincoln's World Influence",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "14927122",
+  "page": "Lincoln's World Influence",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Lincoln's world influence.pdf/2",
+   "Page:Lincoln's world influence.pdf/3",
+   "Page:Lincoln's world influence.pdf/4",
+   "Page:Lincoln's world influence.pdf/5",
+   "Page:Lincoln's world influence.pdf/6"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 979,
+  "words": 979,
+  "first_sentence": "REMARKS OF THE BRAZILIAN AMBASSADOR, MR.",
+  "last_sentence": "I am sorry to disappoint you, yet I feel sure you will not complain of myself, but of your distinguished Representative who brought me here from so far, as for all failures in your expectations he is your natural, your elected scapegoat."
+ },
+ "witnesses": [],
+ "level": 1
+}
