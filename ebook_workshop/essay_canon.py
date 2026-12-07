@@ -303,7 +303,7 @@ def longlist_rows(entries: list[dict], results: dict[str, dict], people: dict[st
         row = {k: e.get(k, "") for k in ("id", "author", "strand", "form", "language", "region", "lead")}
         row["themes"] = "; ".join(e.get("themes", []))
         row["translated"] = "yes" if e.get("translator") else ""
-        authors = row_authors({"author": e["author"], "coauthors": e.get("coauthors", "")})
+        authors = row_authors({"author": e.get("author", ""), "coauthors": e.get("coauthors", "")})
         row["coauthors"] = ", ".join(authors[1:])
         row["woman"] = "yes" if any(set(people.get(a, {}).get("gender", "").split(",")) & FEMALE for a in authors) else ""
         if e.get("status"):

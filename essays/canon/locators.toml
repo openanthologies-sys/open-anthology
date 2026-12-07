@@ -2852,3 +2852,137 @@ lead = "addition, owner list: Blyden, Mohammedanism and the Negro Race; Casely H
 strand = "branch"
 status = "no-source"
 reason = "none in PG or SE; Wikisource author pages for Blyden (rev 12383948) and Ramabai (rev 12920009) list the works without pages; Uchimura's 'The Diary of a Japanese Convert' (rev 15326731) is not transcribed from scans and about 57,000 words (searched 2026-12-07)"
+
+# ---- Owner list: the Arabic and Persian classical tradition, the modern Muslim world (searched 2026-12-07: PG catalog, SE repos, Wikisource; Internet Archive records for years only)
+
+[[work]]
+id = "ibn-tufayl/the-improvement-of-human-reason"
+lead = "addition, owner list (Arabic classical): Ibn Tufayl, Hayy ibn Yaqzan, tr. Simon Ockley (1708), §52b to §103"
+author = "ibn-tufayl"
+strand = "lineage"
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "ar"
+region = "middle east"
+title = "The Improvement of Human Reason"
+translator = "simon-ockley"
+copy_text = { source = "gutenberg:16831", start = "§ 52b. When by the singular strength of his Genius, (which he exerted in", stop = "[Illustration 7]" }
+normalize = { drop_refs = true }
+published = { year = 1185, basis = "author-death" }
+translation = { year = 1708, source = "gutenberg:16831", line = "(1708)", what = "date of Ockley's translation as given in the PG header" }
+
+[[work]]
+id = "saadi/the-benefit-of-being-silent"
+lead = "addition, owner list (Persian classical): Saadi, Gulistan, tr. James Ross, in Persian Literature (rev. ed. 1900), ch. IV; Eastwick 1880 not in PG or Wikisource"
+author = "saadi"
+strand = "branch"
+themes = ["self and conduct"]
+form = "chapter"
+language = "fa"
+region = "middle east"
+title = "On the Benefit of Being Silent"
+translator = "james-ross"
+copy_text = { source = "gutenberg:13060", start = "CHAPTER IV", stop = "CHAPTER V" }
+published = { year = 1292, basis = "author-death" }
+translation = { year = 1900, source = "gutenberg:13060", line = "1900", exact = false, what = "title page of the copy-text edition (Persian Literature, rev. ed.)" }
+
+[[work]]
+id = "saadi/the-preciousness-of-contentment"
+lead = "addition, owner list (Persian classical): Saadi, Gulistan, tr. James Ross, ch. III"
+author = "saadi"
+strand = "branch"
+themes = ["self and conduct"]
+form = "chapter"
+language = "fa"
+region = "middle east"
+title = "On the Preciousness of Contentment"
+translator = "james-ross"
+copy_text = { source = "gutenberg:13060", start = "CHAPTER III", stop = "CHAPTER IV" }
+published = { year = 1292, basis = "author-death" }
+translation = { year = 1900, source = "gutenberg:13060", line = "1900", exact = false, what = "title page of the copy-text edition (Persian Literature, rev. ed.)" }
+
+[[work]]
+id = "averroes/the-decisive-treatise"
+lead = "addition, owner list (Arabic classical): Averroes, Decisive Treatise, tr. Mohammad Jamil-ur-Rehman (Baroda, 1921)"
+author = "averroes"
+strand = "lineage"
+themes = ["religion and doubt", "knowledge and science"]
+form = "essay"
+language = "ar"
+region = "middle east"
+title = "The Decisive Treatise: On the Relation between Religion and Philosophy"
+translator = "mohammad-jamil-ur-rehman"
+copy_text = { source = "gutenberg:65708", start = "A DECISIVE DISCOURSE ON THE DELINEATION", occurrence = 2, stop = "FOOTNOTES" }
+normalize = { drop_refs = true }
+published = { year = 1198, basis = "author-death" }
+translation = { year = 1921, source = "gutenberg:65708", line = "1-1-1921", exact = false, what = "imprint date of the Gaekwad Studies edition, Baroda" }
+
+[[work]]
+id = "ameen-rihani/the-path-of-vision"
+lead = "addition, owner list (modern Arab world): Rihani, The Path of Vision: Pocket Essays of East and West (1921, written in English), title essay"
+author = "ameen-rihani"
+strand = "branch"
+themes = ["self and conduct", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "middle east"
+title = "The Path of Vision"
+copy_text = "wikisource:Path of Vision; pocket essays of East and West/Part First, 1@3059517"
+published = { year = 1921, source = "wikisource:Path of Vision; pocket essays of East and West@10808669", line = "1921", what = "the book's page header" }
+
+[[work]]
+id = "ameen-rihani/the-oriental-heritage"
+lead = "addition, owner list (modern Arab world): Rihani, The Path of Vision (1921), The Oriental Heritage"
+author = "ameen-rihani"
+strand = "branch"
+themes = ["knowledge and science"]
+form = "essay"
+language = "en"
+region = "middle east"
+title = "The Oriental Heritage"
+copy_text = "wikisource:Path of Vision; pocket essays of East and West/Part Second, 6@3068144"
+published = { year = 1921, source = "wikisource:Path of Vision; pocket essays of East and West@10808669", line = "1921", what = "the book's page header" }
+
+[[work]]
+id = "muhammad-iqbal/the-rise-and-fall-of-rationalism-in-islam"
+lead = "addition, owner list (modern Muslim world): Iqbal, The Development of Metaphysics in Persia (1908, written in English), ch. III; stands in for the Reconstruction (Lahore 1930), which has no text source"
+author = "muhammad-iqbal"
+strand = "branch"
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "en"
+region = "south asia"
+title = "The Rise and Fall of Rationalism in Islām"
+copy_text = { source = "gutenberg:41707", start = "CHAP. III.", stop = "CHAP. IV." }
+published = { year = 1908, source = "gutenberg:41707", line = "1908", what = "title page of the Luzac edition, London" }
+
+[[work]]
+id = "al-biruni/on-the-hindus-in-general"
+lead = "addition, owner list (Arabic classical): Al-Biruni, India, tr. Sachau (1888), ch. I (gutenberg:79672)"
+author = "al-biruni"
+strand = "lineage"
+status = "not-pursued"
+reason = "located (PG 79672, ch. I, 3,116 words), but the normalizer leaves '[Page 2.]' markers (a period after the number) and the translator's bracketed marginal summaries; needs a normalizer change first"
+
+[[work]]
+id = "babur/defects-and-advantages-of-hindustan"
+lead = "addition, owner list (Persianate/Turkic): Babur, Memoirs, tr. Annette Beveridge (1922), Hindustan passages (gutenberg:44608)"
+author = "babur"
+strand = "branch"
+status = "not-pursued"
+reason = "located (677 and 2,275 words), but four-digit note references ('[1912]') and inline '[Sidenote: Fol. 291.]' survive the normalizer; needs a normalizer change first"
+
+[[work]]
+id = "syed-ameer-ali/islam-its-meaning-and-ethical-code"
+lead = "addition, owner list (modern Muslim world): Syed Ameer Ali, Islâm (1906), ch. I (gutenberg:70136); The Spirit of Islam is not in PG, SE or Wikisource"
+author = "syed-ameer-ali"
+strand = "branch"
+status = "not-pursued"
+reason = "located (6,742 words), but PG bold run-in headings ('=Foreword.=') survive as literal '=' marks; needs a normalizer change first"
+
+[[work]]
+id = "muslim-world/other-leads"
+lead = "addition, owner list: Usama ibn Munqidh (tr. Hitti 1929); Ibn Battuta (tr. Gibb 1929); Halide Edib, Turkey Faces West (1930); al-Afghani's reply to Renan; Ibn Khaldun, Muqaddimah; Iqbal, Reconstruction (1930) and 'Islam as an Ethical and Political Ideal'; Malkum Khan; Abdu'l-Baha, Mysterious Forces of Civilization (1910/1918); Khuda Bukhsh, Essays Indian and Islamic (1912); Sayyid Ahmad Khan, Causes of the Indian Revolt; Nizami Aruzi, Chahar Maqala (tr. Browne)"
+strand = "branch"
+status = "no-source"
+reason = "no text in PG, SE or Wikisource scans (searched 2026-12-07); Internet Archive records show some of these books exist, but the archive is not a level 1 source; Iqbal's Wikisource lectures are marked no-scan; Ibn Khaldun had no English translation by 1930; PG 19237 (Abdu'l-Baha) is a later translation"
