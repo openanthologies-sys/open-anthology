@@ -34,7 +34,7 @@ region = "europe"
 translator = "charles-cotton"
 copy_text = { source = "gutenberg:3600", start = "OF CANNIBALS", stop = "CHAPTER XXXI" }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition (Cotton's translation, ed. W. C. Hazlitt)" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
 
 [[work]]
 id = "michel-de-montaigne/that-to-study-philosophy-is-to-learn-to-die"
@@ -49,7 +49,7 @@ translator = "charles-cotton"
 title = "That to Study Philosophy Is to Learn to Die"
 copy_text = { source = "gutenberg:3600", start = "THAT TO STUDY PHILOSOPY IS TO LEARN TO DIE", stop = "CHAPTER XX", end_occurrence = 1 }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
 
 [[work]]
 id = "michel-de-montaigne/of-the-education-of-children"
@@ -63,7 +63,7 @@ region = "europe"
 translator = "charles-cotton"
 copy_text = { source = "gutenberg:3600", start = "OF THE EDUCATION OF CHILDREN", stop = "CHAPTER XXVI" }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
 
 [[work]]
 id = "michel-de-montaigne/of-friendship"
@@ -77,7 +77,7 @@ region = "europe"
 translator = "charles-cotton"
 copy_text = { source = "gutenberg:3600", start = "OF FRIENDSHIP", stop = "CHAPTER XXVIII." }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
 
 [[work]]
 id = "michel-de-montaigne/of-solitude"
@@ -91,7 +91,7 @@ region = "europe"
 translator = "charles-cotton"
 copy_text = { source = "gutenberg:3600", start = "OF SOLITUDE", stop = "ETEXT EDITOR’S BOOKMARKS:" }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
 
 [[work]]
 id = "michel-de-montaigne/of-experience"
@@ -105,7 +105,7 @@ region = "europe"
 translator = "charles-cotton"
 copy_text = { source = "gutenberg:3600", start = "OF EXPERIENCE", stop = "ETEXT EDITOR’S BOOKMARKS:" }
 translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
-published = { year = 1592, basis = "author-death" }
+published = { year = 1588, source = "gutenberg:3600", line = "1588 was the result.", what = "Hazlitt's introduction: the enlarged edition with the Third Book, 1588" }
 
 [[work]]
 id = "francis-bacon/of-truth"
@@ -167,7 +167,7 @@ form = "pamphlet"
 language = "en"
 region = "europe"
 copy_text = { source = "gutenberg:608", start = "AREOPAGITICA", end = "wisest men." }
-published = { year = 1674, basis = "author-death" }
+published = { year = 1644, wikidata = "Q642635" }
 
 [[work]]
 id = "thomas-browne/hydriotaphia-chapter-v"
@@ -181,7 +181,7 @@ region = "europe"
 title = "Hydriotaphia, Urn-Burial: Chapter V"
 copy_text = { source = "gutenberg:586", start = "CHAPTER V.", stop = "A LETTER TO A FRIEND," }
 normalize = { drop_refs = true }
-published = { year = 1682, basis = "author-death" }
+published = { year = 1658, wikidata = "Q5954572" }
 
 [[work]]
 id = "jonathan-swift/a-modest-proposal"
@@ -342,8 +342,10 @@ themes = ["self and conduct"]
 form = "chapter"
 language = "grc"
 region = "europe"
-status = "no-source"
-reason = "PG #8438 (Everyman, intro. J. A. Smith) names no translator, so the translation's date and rights cannot be sourced; no other pre-1931 translation of Book VIII located in PG or SE"
+translator = "drummond-percy-chase"
+copy_text = "wikisource:Nicomachean Ethics (Chase)/Book Eight@11905575"
+published = { year = -322, basis = "author-death" }
+translation = { year = 1911, source = "wikisource:Nicomachean Ethics (Chase)@15993953", line = "First Published in this Edition 1911", exact = false, what = "Everyman's Library edition; front matter also says translated by Chase in 1847, revised 1861" }
 
 [[work]]
 id = "epicurus/letter-to-menoeceus"
@@ -399,7 +401,7 @@ form = "essay"
 language = "zh"
 region = "east asia"
 status = "no-source"
-reason = "PG #2941 is the Chinese Classics vol. 1 prolegomena and has no Mozi (searched 'universal love', 'Mo'); the vol. 2 prolegomena with Legge's Mozi chapters is not in PG or SE"
+reason = "PG #2941 is the Chinese Classics vol. 1 prolegomena and has no Mozi (searched 'universal love', 'Mo'); the vol. 2 prolegomena with Legge's Mozi chapters is not in PG or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "cicero/on-old-age"
@@ -537,11 +539,10 @@ themes = ["art and writing", "knowledge and science"]
 form = "essay"
 language = "grc"
 region = "europe"
-translator = "francis-george-fowler"
-copy_text = { source = "gutenberg:6585", start = "THE WAY TO WRITE HISTORY", occurrence = 2, stop = "SOSTRATUS SON OF DEXIPHANES OF CNIDUS" }
+translator = ["henry-watson-fowler", "francis-george-fowler"]
+copy_text = { source = "gutenberg:6585", start = "THE WAY TO WRITE HISTORY", occurrence = 2, stop = "THE TRUE HISTORY" }
 published = { year = 180, basis = "author-death", exact = false }
-status = "fails-rights"
-reason = "no sourced year for the Fowlers' translation: the PG title pages (#6327, #6585) carry no date, and H. W. Fowler died in 1933, so a translator-death bound does not clear the US gate"
+translation = { year = 1905, exact = false, source = "url:https://archive.org/metadata/worksluciansamo13fowlgoog", line = "\"date\":\"1905\"", what = "Internet Archive record of the Clarendon Press (Oxford) four-volume Works of Lucian, tr. H. W. and F. G. Fowler" }
 
 [[work]]
 id = "longinus/on-the-sublime"
@@ -1049,7 +1050,7 @@ region = "europe"
 translator = "john-veitch"
 title = "Discourse on Method, Parts I–IV"
 copy_text = { source = "gutenberg:59", start = "PART I", occurrence = 2, stop = "PART V" }
-published = { year = 1650, basis = "author-death" }
+published = { year = 1637, wikidata = "Q731224" }
 translation = { year = 1853, exact = false, source = "se:rene-descartes_philosophical-works_john-veitch/text/colophon.xhtml", line = "They were translated from Latin and French between 1850 and 1853 by John Veitch.", what = "Standard Ebooks colophon for Veitch's translations" }
 
 [[work]]
@@ -1065,9 +1066,8 @@ translator = "william-finlayson-trotter"
 title = "Of the Necessity of the Wager"
 copy_text = { source = "gutenberg:18269", start = "SECTION III", stop = "SECTION IV" }
 normalize = { drop_refs = true }
-published = { year = 1662, basis = "author-death" }
-status = "fails-rights"
-reason = "PG #18269 is the 1958 Dutton reprint and prints no earlier date for Trotter's translation; Trotter died 1945 (wikidata:Q18911421 P570), so no sourced year puts the translation before 1931"
+published = { year = 1670, wikidata = "Q17360856" }
+translation = { year = 1910, exact = false, source = "url:https://archive.org/metadata/thoughtstrbywftr00pascuoft", line = "\"date\":\"[c1910]\"", what = "Internet Archive record: Thoughts, tr. by W.F. Trotter (Harvard Classics, New York: P. F. Collier & Son); PG #18269's Section III matches it (5894 of 6000 words compared)" }
 
 [[work]]
 id = "mary-astell/a-serious-proposal-to-the-ladies"
@@ -1120,7 +1120,7 @@ region = "europe"
 translator = "mary-campbell-smith"
 title = "Perpetual Peace: The Preliminary and Definitive Articles"
 copy_text = { source = "gutenberg:50922", start = "_FIRST SECTION_", stop = "FIRST SUPPLEMENT" }
-published = { year = 1804, basis = "author-death" }
+published = { year = 1795, wikidata = "Q229583" }
 translation = { year = 1903, source = "gutenberg:50922", line = "_First Edition, 1903_", what = "edition statement of the copy-text" }
 
 [[work]]
@@ -1186,7 +1186,7 @@ form = "letter"
 language = "it"
 region = "europe"
 status = "no-source"
-reason = "no pre-1931 English translation in PG, SE or Wikisource search; PG has only the Discourse on Floating Bodies (#37729) and Sidereal Messenger (#46036)"
+reason = "no pre-1931 English translation in PG, SE or Wikisource search; PG has only the Discourse on Floating Bodies (#37729) and Sidereal Messenger (#46036); no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "john-locke/a-letter-concerning-toleration"
@@ -1198,7 +1198,7 @@ form = "letter"
 language = "la"
 region = "europe"
 status = "no-source"
-reason = "not in PG or SE (catalog searched 'locke toleration'); the Second Treatise ch. 5 stands in"
+reason = "not in PG or SE (catalog searched 'locke toleration'); the Second Treatise ch. 5 stands in; on Wikisource (page rev 16236123) but not transcribed from scans: not level 1"
 
 [[work]]
 id = "edmund-burke/reflections-section"
@@ -1237,7 +1237,7 @@ translator = "w-k-marriott"
 title = "The Prince, Chapters XV–XVIII"
 copy_text = { source = "gutenberg:1232", start = "CHAPTER XV.", stop = "CHAPTER XIX." }
 normalize = { drop_refs = true }
-published = { year = 1527, basis = "author-death" }
+published = { year = 1532, wikidata = "Q131719" }
 translation = { year = 1908, source = "se:niccolo-machiavelli_the-prince_w-k-marriott/text/colophon.xhtml", line = "It was translated from Italian in 1908 by W. K. Marriott.", what = "Standard Ebooks colophon for the same translation" }
 
 [[work]]
@@ -1287,7 +1287,7 @@ language = "en"
 region = "europe"
 title = "On the Knocking at the Gate in Macbeth"
 copy_text = { source = "gutenberg:10708", start = "THE KNOCKING AT THE GATE,", stop = "ON MURDER," }
-published = { year = 1859, basis = "author-death" }
+published = { year = 1823, wikidata = "Q7091410" }
 
 [[work]]
 id = "percy-bysshe-shelley/a-defence-of-poetry"
@@ -1312,7 +1312,7 @@ language = "it"
 region = "europe"
 translator = "charles-edwardes"
 copy_text = { source = "gutenberg:52356", start = "_DIALOGUE BETWEEN NATURE AND AN ICELANDER._", stop = "_PARINI ON GLORY._" }
-published = { year = 1837, basis = "author-death" }
+published = { year = 1826, wikidata = "Q3884099", exact = false }
 translation = { year = 1882, source = "gutenberg:52356", line = "1882.", what = "title page of the copy-text edition" }
 
 [[work]]
@@ -1327,7 +1327,7 @@ region = "europe"
 translator = "henry-reeve"
 title = "What Sort of Despotism Democratic Nations Have to Fear"
 copy_text = { source = "gutenberg:816", start = "Chapter VI: What Sort Of Despotism Democratic Nations Have To Fear", stop = "Chapter VII: Continuation Of The Preceding Chapters" }
-published = { year = 1859, basis = "author-death" }
+published = { year = 1840, exact = false, source = "gutenberg:816", line = "March, 1840", what = "date of the author's preface to the second part (Vol. II)" }
 translation = { year = 1895, basis = "translator-death" }
 
 [[work]]
@@ -1342,7 +1342,7 @@ region = "north america"
 title = "The Philosophy of Composition"
 copy_text = { source = "gutenberg:55749", start = "The Philosophy of Composition.", end = "Shall be lifted—nevermore!" }
 allow = ["upper- instead"]
-published = { year = 1849, basis = "author-death" }
+published = { year = 1846, wikidata = "Q942049" }
 
 [[work]]
 id = "abraham-lincoln/the-lyceum-address"
@@ -1382,7 +1382,7 @@ region = "europe"
 translator = "patrick-james-stirling"
 title = "Petition of the Manufacturers of Candles"
 copy_text = { source = "gutenberg:44145", start = "VII. OF THE MANUFACTURERS", stop = "VIII. DIFFERENTIAL DUTIES." }
-published = { year = 1850, basis = "author-death" }
+published = { year = 1845, wikidata = "Q2528274", property = "P571" }
 translation = { year = 1873, source = "gutenberg:44145", line = "1873", what = "title page of the copy-text edition (Edinburgh: Oliver and Boyd)" }
 
 [[work]]
@@ -1489,7 +1489,7 @@ region = "europe"
 translator = "maximilian-mugge"
 title = "On Truth and Falsity in Their Ultramoral Sense"
 copy_text = { source = "gutenberg:51548", start = "ON TRUTH AND FALSITY IN THEIR ULTRAMORAL SENSE", stop = "THE END." }
-published = { year = 1900, basis = "author-death" }
+published = { year = 1898, wikidata = "Q2776897", exact = false }
 translation = { year = 1911, exact = false, source = "gutenberg:51548", line = "LONDON, _July_ 1911.", what = "the translator's preface date in the copy-text" }
 
 [[work]]
@@ -1503,7 +1503,7 @@ language = "en"
 region = "europe"
 title = "An Apology for Idlers"
 copy_text = { source = "gutenberg:386", start = "AN APOLOGY FOR IDLERS", stop = "ORDERED SOUTH" }
-published = { year = 1894, basis = "author-death" }
+published = { year = 1897, exact = false, source = "gutenberg:386", line = "Transcribed from the 1897 Chatto & Windus edition", what = "PG header naming the print edition (Virginibus Puerisque)" }
 
 [[work]]
 id = "william-morris/useful-work-versus-useless-toil"
@@ -1516,7 +1516,7 @@ language = "en"
 region = "europe"
 title = "Useful Work versus Useless Toil"
 copy_text = { source = "gutenberg:3053", start = "USEFUL WORK _VERSUS_ USELESS TOIL.", stop = "DAWN OF A NEW EPOCH." }
-published = { year = 1896, basis = "author-death" }
+published = { year = 1896, exact = false, source = "gutenberg:3053", line = "1896", what = "title page of the copy-text (Signs of Change, Longmans)" }
 
 [[work]]
 id = "oscar-wilde/the-soul-of-man"
@@ -1541,7 +1541,7 @@ language = "en"
 region = "europe"
 title = "The Decay of Lying"
 copy_text = { source = "gutenberg:887", start = "THE DECAY OF LYING:", stop = "PEN, PENCIL AND POISON" }
-published = { year = 1900, basis = "author-death" }
+published = { year = 1889, wikidata = "Q7729495" }
 
 [[work]]
 id = "oliver-wendell-holmes-jr/the-path-of-the-law"
@@ -1578,8 +1578,12 @@ themes = ["justice and equality", "economy and work"]
 form = "essay"
 language = "es"
 region = "southeast asia"
-status = "fails-rights"
-reason = "PG #6885 prints no date for Derbyshire's translation, and Derbyshire died in 1933, so no sourced year shows the translation was published before 1931"
+title = "The Indolence of the Filipino"
+copy_text = { source = "gutenberg:6885", start = "I", occurrence = 1, stop = "1. Sancianco y Goson, Gregorio: El progreso de Filipinas. Estudios" }
+normalize = { drop_refs = true }
+translator = "charles-derbyshire"
+published = { year = 1890, source = "gutenberg:6885", line = "from July 15 to September 15, 1890.", what = "the editor's explanation: first appeared in La Solidaridad in five instalments" }
+translation = { year = 1913, exact = false, source = "gutenberg:6885", line = "Manila, December 20th, 1913.", what = "date of the editor's explanation (Austin Craig) in the copy-text, which says Derbyshire has rendered the essay into English" }
 
 [[work]]
 id = "alice-meynell/the-rhythm-of-life"
@@ -1834,8 +1838,7 @@ language = "en"
 region = "europe"
 title = "A Piece of Chalk"
 copy_text = { source = "gutenberg:8092", start = "II. A Piece of Chalk", stop = "III. The Secret of a Train" }
-status = "fails-rights"
-reason = "PG #8092 (Tremendous Trifles) prints no date, and Chesterton died in 1936, so no sourced year shows publication before 1931"
+published = { year = 1909, wikidata = "Q17151530", exact = false }
 
 [[work]]
 id = "henri-poincare/mathematical-creation"
@@ -1849,7 +1852,7 @@ region = "europe"
 translator = "george-bruce-halsted"
 title = "Mathematical Creation"
 copy_text = { source = "gutenberg:39713", start = "MATHEMATICAL CREATION", occurrence = 1, stop = "CHAPTER IV" }
-published = { year = 1912, basis = "author-death" }
+published = { year = 1908, wikidata = "Q3475746" }
 translation = { year = 1913, source = "gutenberg:39713", line = "Copyright, 1913", what = "copyright notice of the copy-text (The Foundations of Science)" }
 
 [[work]]
@@ -1878,7 +1881,7 @@ translator = "thomas-bailey-saunders"
 title = "On the Sufferings of the World"
 copy_text = { source = "gutenberg:10732", start = "ON THE SUFFERINGS OF THE WORLD.", stop = "THE VANITY OF EXISTENCE." }
 normalize = { drop_refs = true }
-published = { year = 1860, basis = "author-death" }
+published = { year = 1851, wikidata = "Q929229" }
 translation = { year = 1928, basis = "translator-death" }
 
 [[work]]
@@ -1893,7 +1896,7 @@ region = "europe"
 translator = "thomas-bailey-saunders"
 title = "On Thinking for Oneself"
 copy_text = { source = "gutenberg:10714", start = "ON THINKING FOR ONESELF.", stop = "ON CRITICISM." }
-published = { year = 1860, basis = "author-death" }
+published = { year = 1851, wikidata = "Q929229" }
 translation = { year = 1928, basis = "translator-death" }
 
 [[work]]
@@ -1907,7 +1910,7 @@ language = "en"
 region = "europe"
 title = "Knowledge Its Own End"
 copy_text = { source = "gutenberg:24526", start = "Knowledge Its Own End.", occurrence = 2, stop = "Discourse VI." }
-published = { year = 1890, basis = "author-death" }
+published = { year = 1852, exact = false, source = "gutenberg:24526", line = "NOV. 21, 1852", what = "date of the dedication of the Discourses (first edition, Dublin 1852)" }
 
 [[work]]
 id = "erasmus/dulce-bellum-inexpertis"
@@ -1921,7 +1924,7 @@ region = "europe"
 translator = "anonymous"
 title = "Dulce Bellum Inexpertis"
 copy_text = { source = "gutenberg:39487", start = "DULCE BELLUM INEXPERTIS", stop = "FINIS" }
-published = { year = 1536, basis = "author-death" }
+published = { year = 1515, exact = false, source = "gutenberg:39487", line = "internal evidence, between the years 1513 and 1515", what = "introduction (Updike 1907): composed 1513-15 and printed in the 1515 Froben Adagia" }
 translation = { year = 1533, source = "gutenberg:39487", line = "1533-4.", what = "Mackail's introduction to the copy-text: the English translation reprinted there was printed in 1533-4" }
 
 [[work]]
@@ -1937,7 +1940,7 @@ translator = "lee-m-hollander"
 title = "A Panegyric on Abraham"
 copy_text = { source = "gutenberg:60333", start = "A PANEGYRIC ON ABRAHAM", stop = "PRELIMINARY EXPECTORATION" }
 normalize = { drop_refs = true }
-published = { year = 1855, basis = "author-death" }
+published = { year = 1843, wikidata = "Q1193229" }
 translation = { year = 1923, source = "gutenberg:60333", line = "NO. 2326: JULY 8, 1923", what = "University of Texas Bulletin number and date on the copy-text title page" }
 
 [[work]]
@@ -2115,8 +2118,15 @@ id = "gautama-buddha/the-fire-sermon"
 lead = "plan §4: The Buddha, the Fire Sermon, tr. Warren, Buddhism in Translations (1896)"
 author = "gautama-buddha"
 strand = "branch"
-status = "no-source"
-reason = "Buddhism in Translations is not in the PG catalog (searched 'buddhism', 'warren henry clarke') or SE"
+themes = ["religion and doubt", "self and conduct"]
+form = "speech"
+language = "pi"
+region = "south asia"
+translator = "henry-clarke-warren"
+title = "The Fire-Sermon"
+copy_text = "wikisource:Buddhism in Translations/Chapter 4@12898770"
+published = { year = -500, basis = "author-death" }
+translation = { year = 1896, source = "wikisource:Buddhism in Translations@12898765", line = "Copyright, 1896,", what = "copyright line of the copy-text edition (Harvard Oriental Series)" }
 
 [[work]]
 id = "lucretius/de-rerum-natura"
@@ -2132,7 +2142,7 @@ lead = "plan §4: Kamo no Chomei, Hojoki, tr. Dixon (1892) or Sadler (1928)"
 author = "kamo-no-chomei"
 strand = "branch"
 status = "no-source"
-reason = "neither translation is in the PG catalog (searched 'hojoki', 'chomei', 'dixon james') or SE"
+reason = "neither translation is in the PG catalog (searched 'hojoki', 'chomei', 'dixon james') or SE; Wikisource (searched 2026-12-07) has them only in Keene's 1955 anthology, which fails the gate"
 
 [[work]]
 id = "yoshida-kenko/essays-in-idleness"
@@ -2140,7 +2150,7 @@ lead = "plan §4: Yoshida Kenko, Essays in Idleness, tr. Porter (1914) or Sansom
 author = "yoshida-kenko"
 strand = "branch"
 status = "no-source"
-reason = "neither translation is in the PG catalog (searched 'kenko', 'yoshida', 'idleness', 'sansom') or SE"
+reason = "neither translation is in the PG catalog (searched 'kenko', 'yoshida', 'idleness', 'sansom') or SE; Wikisource (searched 2026-12-07) has them only in Keene's 1955 anthology, which fails the gate"
 
 [[work]]
 id = "maimonides/guide-for-the-perplexed"
@@ -2156,7 +2166,7 @@ lead = "plan §4: Christine de Pizan: no pre-1931 translation known; skip unless
 author = "christine-de-pizan"
 strand = "branch"
 status = "no-source"
-reason = "PG has only The Book of the Duke of True Lovers (#36737, verse romance) and the Epistle of Othea (#60567, Middle English); no prose essay in translation"
+reason = "PG has only The Book of the Duke of True Lovers (#36737, verse romance) and the Epistle of Othea (#60567, Middle English); no prose essay in translation; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "erasmus/praise-of-folly-section"
@@ -2196,7 +2206,7 @@ lead = "plan §4: Margaret Cavendish: check sources"
 author = "margaret-cavendish"
 strand = "branch"
 status = "no-source"
-reason = "PG has Blazing World (#51783, fiction) and Philosophical Letters (#53679) but no standalone essay found; not in SE"
+reason = "PG has Blazing World (#51783, fiction) and Philosophical Letters (#53679) but no standalone essay found; not in SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "david-hume/of-the-standard-of-taste"
@@ -2211,8 +2221,8 @@ id = "immanuel-kant/what-is-enlightenment"
 lead = "plan §4: Kant, \"What Is Enlightenment?\" (find a pre-1931 translation; Wikisource lead)"
 author = "immanuel-kant"
 strand = "lineage"
-status = "not-pursued"
-reason = "no pre-1931 translation found among the Kant titles in the PG catalog; Perpetual Peace (#50922) stands for Kant"
+status = "fails-rights"
+reason = "Wikisource has only the 1963 Beck translation (fails the gate); no pre-1931 translation found among the Kant titles in the PG catalog; Perpetual Peace (#50922) stands for Kant"
 
 [[work]]
 id = "thomas-jefferson/virginia-statute"
@@ -2228,7 +2238,7 @@ lead = "plan §4: Judith Sargent Murray, \"On the Equality of the Sexes\" (1790)
 author = "judith-sargent-murray"
 strand = "lineage"
 status = "no-source"
-reason = "not in the PG catalog (searched 'murray judith') or SE; Wikisource not tried"
+reason = "not in the PG catalog (searched 'murray judith') or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "olympe-de-gouges/declaration-of-the-rights-of-woman"
@@ -2236,7 +2246,7 @@ lead = "plan §4: Olympe de Gouges, Declaration of the Rights of Woman: translat
 author = "olympe-de-gouges"
 strand = "lineage"
 status = "no-source"
-reason = "no pre-1931 English translation in PG (searched 'gouges') or SE"
+reason = "no pre-1931 English translation in PG (searched 'gouges') or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "william-hazlitt/on-the-pleasure-of-hating"
@@ -2244,7 +2254,7 @@ lead = "plan §4: Hazlitt, \"On the Pleasure of Hating\", \"On the Feeling of Im
 author = "william-hazlitt"
 strand = "lineage"
 status = "not-pursued"
-reason = "Hazlitt has three located essays from SE Table-Talk (E9 cap); these two are not in that edition"
+reason = "Hazlitt has three located essays from SE Table-Talk (E9 cap); these two are not in that edition; \"On the Pleasure of Hating\" is on Wikisource (page rev 15808019) but not transcribed from scans: not level 1"
 
 [[work]]
 id = "thomas-carlyle/signs-of-the-times"
@@ -2252,7 +2262,7 @@ lead = "plan §4: Carlyle, \"Signs of the Times\""
 author = "thomas-carlyle"
 strand = "branch"
 status = "no-source"
-reason = "Critical and Miscellaneous Essays is not among the Carlyle titles in the PG catalog (searched 'carlyle'); not in SE"
+reason = "Critical and Miscellaneous Essays is not among the Carlyle titles in the PG catalog (searched 'carlyle'); not in SE; Wikisource (searched 2026-12-07) has no transcription of the Works volume that contains it"
 
 [[work]]
 id = "alexis-de-tocqueville/unlimited-power-of-the-majority"
@@ -2276,15 +2286,19 @@ lead = "plan §4: William Apess, \"An Indian's Looking-Glass for the White Man\"
 author = "william-apess"
 strand = "branch"
 status = "no-source"
-reason = "PG #12486 does not contain the Looking-Glass; not in SE"
+reason = "PG #12486 does not contain the Looking-Glass; not in SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "frederick-douglass/what-to-the-slave-is-the-fourth-of-july"
 lead = "plan §4: Douglass, \"What to the Slave Is the Fourth of July?\" (1852); check #99 and Wikisource"
 author = "frederick-douglass"
 strand = "lineage"
-status = "no-source"
-reason = "PG #99 (Collected Articles) does not contain the speech; not in SE; Wikisource not tried (no fetch of a proofread revision made)"
+themes = ["justice and equality", "politics and liberty"]
+form = "speech"
+language = "en"
+region = "north america"
+copy_text = "wikisource:What to the Slave Is the Fourth of July?@16296474"
+published = { year = 1852, source = "wikisource:What to the Slave Is the Fourth of July?@16296474", line = "Corinthian Hall, Rochester by Frederick Douglass, July 5th, 1852", what = "header note: published as this pamphlet the same year; Index year 1852, Lee, Mann & Co." }
 
 [[work]]
 id = "elizabeth-cady-stanton/the-solitude-of-self"
@@ -2292,7 +2306,7 @@ lead = "plan §4: Declaration of Sentiments (1848); Stanton, \"The Solitude of S
 author = "elizabeth-cady-stanton"
 strand = "lineage"
 status = "no-source"
-reason = "\"The Solitude of Self\" is not in the PG Stanton titles (searched 'stanton elizabeth') or SE; the Declaration of Sentiments (in History of Woman Suffrage I, #28020) is a collective document with many signers, not pursued"
+reason = "\"The Solitude of Self\" is not in the PG Stanton titles (searched 'stanton elizabeth') or SE; the Declaration of Sentiments (in History of Woman Suffrage I, #28020) is a collective document with many signers, not pursued; on Wikisource (page rev 9515334) but not transcribed from scans: not level 1"
 
 [[work]]
 id = "sojourner-truth/1851-speech"
@@ -2372,7 +2386,7 @@ lead = "plan §4: Dostoevsky, Pushkin speech: translation lead"
 author = "fyodor-dostoevsky"
 strand = "branch"
 status = "no-source"
-reason = "no pre-1931 English translation of the speech in PG (searched 'pushkin', 'dostoyevsky') or SE"
+reason = "no pre-1931 English translation of the speech in PG (searched 'pushkin', 'dostoyevsky') or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "robert-louis-stevenson/aes-triplex"
@@ -2391,12 +2405,19 @@ status = "not-pursued"
 reason = "the Mutual Aid conclusion (SE, level 1) stands for Kropotkin"
 
 [[work]]
-id = "louis-brandeis/the-right-to-privacy"
+id = "samuel-d-warren/the-right-to-privacy"
 lead = "plan §4: Warren and Brandeis, \"The Right to Privacy\" (1890)"
-author = "louis-brandeis"
+author = "samuel-d-warren"
+coauthors = ["louis-brandeis"]
 strand = "lineage"
-status = "not-pursued"
-reason = "PG #37368 has it, but it is jointly written by Warren and Brandeis; the book's data model names one author per work, and the floors were met without it"
+themes = ["politics and liberty", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Right to Privacy"
+copy_text = { source = "gutenberg:37368", start = "THE RIGHT TO PRIVACY.", stop = "FOOTNOTES:" }
+normalize = { drop_refs = true }
+published = { year = 1890, source = "gutenberg:37368", line = "VOL. IV. DECEMBER 15, 1890. NO. 5.", what = "Harvard Law Review volume and issue line above the article in the copy-text" }
 
 [[work]]
 id = "mark-twain/fenimore-coopers-literary-offenses"
@@ -2412,23 +2433,37 @@ lead = "plan §4: Du Bois, \"Criteria of Negro Art\" (1926)"
 author = "w-e-b-du-bois"
 strand = "lineage"
 status = "no-source"
-reason = "a 1926 periodical piece not in PG or SE; two Du Bois chapters were located"
+reason = "a 1926 periodical piece not in PG or SE; two Du Bois chapters were located; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "g-k-chesterton/on-lying-in-bed"
 lead = "plan §4: Chesterton, \"On Lying in Bed\" (#8092)"
 author = "g-k-chesterton"
 strand = "branch"
-status = "fails-rights"
-reason = "same book as \"A Piece of Chalk\" (Tremendous Trifles, #8092): see that entry"
+themes = ["self and conduct", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "On Lying in Bed"
+copy_text = { source = "gutenberg:8092", start = "X. On Lying in Bed", stop = "XI. The Twelve Men" }
+published = { year = 1909, wikidata = "Q17151530", exact = false }
 
 [[work]]
 id = "sigmund-freud/the-disappointments-of-war"
 lead = "plan §4: Freud, a short paper in a pre-1931 translation"
 author = "sigmund-freud"
 strand = "lineage"
+themes = ["politics and liberty", "death and time"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = ["a-a-brill", "alfred-b-kuttner"]
+title = "The Disappointments of War"
+copy_text = { source = "gutenberg:35875", start = "THE DISAPPOINTMENTS OF WAR", stop = "II" }
+published = { year = 1915, wikidata = "Q7797009" }
+translation = { year = 1918, source = "gutenberg:35875", line = "Copyright, 1918, by", what = "copyright line of the copy-text (Moffat, Yard and Company, New York)" }
 status = "not-pursued"
-reason = "PG #35875 (Reflections on War and Death, 1918) is a joint translation by Brill and Kuttner; the book's data model names one translator per work, and the floors were met without it"
+reason = "joint translators A. A. Brill (Q78992) and Alfred B. Kuttner, but Kuttner has no Wikidata item (searched 2026-12-07: wbsearchentities and full-text search), and the facts line requires a QID for every translator; the located fields are kept, so removing this status restores the entry once Kuttner has an item or the rule is relaxed"
 
 [[work]]
 id = "randolph-bourne/the-state"
@@ -2444,7 +2479,7 @@ lead = "plan §4: Eugene Debs, Statement to the Court (1918)"
 author = "eugene-v-debs"
 strand = "branch"
 status = "no-source"
-reason = "the PG Debs collections (#34012; #59110, 1908) predate the 1918 statement or do not contain it (catalog searched 'debs'); not in SE"
+reason = "the PG Debs collections (#34012; #59110, 1908) predate the 1918 statement or do not contain it (catalog searched 'debs'); not in SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "virginia-woolf/a-room-of-ones-own"
@@ -2460,7 +2495,7 @@ lead = "plan §4: J. B. S. Haldane, \"On Being the Right Size\" (1926)"
 author = "j-b-s-haldane"
 strand = "lineage"
 status = "no-source"
-reason = "not in PG or SE; Daedalus (#70955) stands for Haldane"
+reason = "not in PG or SE; Daedalus (#70955) stands for Haldane; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "langston-hughes/the-negro-artist-and-the-racial-mountain"
@@ -2468,7 +2503,7 @@ lead = "plan §4: Langston Hughes, \"The Negro Artist and the Racial Mountain\" 
 author = "langston-hughes"
 strand = "lineage"
 status = "no-source"
-reason = "a periodical printing not in PG or SE"
+reason = "a periodical printing not in PG or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "zora-neale-hurston/how-it-feels-to-be-colored-me"
@@ -2476,15 +2511,19 @@ lead = "plan §4: Zora Neale Hurston, \"How It Feels to Be Colored Me\" (1928)"
 author = "zora-neale-hurston"
 strand = "lineage"
 status = "no-source"
-reason = "a periodical printing not in PG or SE"
+reason = "a periodical printing not in PG or SE; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "alain-locke/the-new-negro"
 lead = "plan §4: Alain Locke, \"The New Negro\" (1925)"
 author = "alain-locke"
 strand = "lineage"
-status = "no-source"
-reason = "not in the PG catalog (searched 'new negro') or SE"
+themes = ["justice and equality", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "wikisource:The New Negro/The New Negro@12340349"
+published = { year = 1925, source = "wikisource:The New Negro@15194131", line = "1925", what = "title page of the Boni anthology (also 'Published, December, 1925')" }
 
 [[work]]
 id = "john-maynard-keynes/economic-possibilities-for-our-grandchildren"
@@ -2492,7 +2531,7 @@ lead = "plan §4: Keynes, \"Economic Possibilities for Our Grandchildren\" (1930
 author = "john-maynard-keynes"
 strand = "lineage"
 status = "no-source"
-reason = "the 1930 periodical printing is not in PG or SE; the 1931 book fails the gate"
+reason = "the 1930 periodical printing is not in PG or SE; the 1931 book fails the gate; no Wikisource hit (searched 2026-12-07)"
 
 [[work]]
 id = "ortega-y-gasset/any"

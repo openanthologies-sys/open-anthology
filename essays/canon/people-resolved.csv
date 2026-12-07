@@ -26,7 +26,7 @@ plutarch,Q41523,Plutarch,40,yes,120,yes,Greek philosopher and historian (c. AD 4
 arthur-richard-shilleto,Q16943884,Arthur Richard Shilleto,1848,,1894,,English clergyman and schoolmaster,Q6581097,Q174193,1,Arthur Richard Shilleto,
 marcus-aurelius,Q1430,Marcus Aurelius,121,,180,,16th Roman Emperor from 161 to 180 and Stoic philosopher,Q6581097,Q1747689,116,Marcus Aurelius,
 lucian,Q177847,Lucian of Samosata,120,yes,180,yes,2nd-century Syrian satirist and rhetorician,Q6581097,,75,Lucian,
-henry-watson-fowler,,,,,,,,,,,,no human among ['Q530335'] matches the catalog dates 1858-1933
+henry-watson-fowler,Q640096,Henry Watson Fowler,1858,,1933,,British lexicographer and linguist (1858–1933),Q6581097,Q145,21,H. W. Fowler,
 francis-george-fowler,Q5481054,Francis George Fowler,1871,yes,1918,,British writer and grammarian (1871–1918),Q6581097,,3,Francis George Fowler,
 longinus,Q744540,Pseudo-Longinus,100,yes,100,yes,,Q6581097,,17,,
 augustine,Q8018,Augustine of Hippo,354,,430,,"Christian theologian, philosopher, and saint (354–430)",Q6581097,Q1747689,166,Augustine of Hippo,
@@ -129,13 +129,13 @@ oscar-wilde,Q30875,Oscar Wilde,1854,,1900,,"Irish poet, playwright, and aesthete
 peter-kropotkin,Q5752,Peter Kropotkin,1842,,1921,,Russian revolutionary socialist and philosopher (1842–1921),Q6581097,"Q34266,Q2184,Q2305208",83,Peter Kropotkin,
 oliver-wendell-holmes-jr,Q360574,Oliver Wendell Holmes,1841,,1935,,American jurist (1841–1935); US Supreme Court justice from 1902 to 1932,Q6581097,Q30,29,Oliver Wendell Holmes Jr.,
 louis-brandeis,Q520840,Louis Brandeis,1856,,1941,,American Supreme Court Justice (1856-1941),Q6581097,Q30,29,Louis Brandeis,
-samuel-d-warren,,,,,,,,,,,,no Wikidata search result
+samuel-d-warren,Q1800438,Samuel D. Warren,1852,,1910,,American lawyer and businessman (1852–1910),Q6581097,Q30,8,Samuel D. Warren II,
 anna-julia-cooper,Q977118,Anna J. Cooper,1858,,1964,,"African-American author, educator, speaker and scholar (1858–1964)",Q6581072,Q30,23,Anna J. Cooper,
 ida-b-wells,Q289428,Ida B. Wells,1862,,1931,,American journalist and civil rights activist (1862–1931),Q6581072,Q30,44,Ida B. Wells,
 booker-t-washington,Q319871,Booker T. Washington,1856,,1915,,"African-American educator, author, orator, and advisor (1856-1915)",Q6581097,Q30,44,Booker T. Washington,
 swami-vivekananda,Q47478,Swami Vivekananda,1863,,1902,,Indian Hindu monk and philosopher (1863–1902),Q6581097,Q129286,94,Swami Vivekananda,
 jose-rizal,Q1500,José Rizal,1861,,1896,,"Filipino nationalist, writer and polymath (1861–1896)",Q6581097,"Q2721139,Q928",77,José Rizal,
-charles-derbyshire,,,,,,,,,,,,no Wikidata search result
+charles-derbyshire,Q5076838,Charles Derbyshire,1880,,1933,,American translator,Q6581097,Q30,1,Charles Derbyshire,
 alice-meynell,Q3611689,Alice Meynell,1847,,1922,,"English publisher, editor, writer, poet, activist (1847–1922)",Q6581072,Q174193,12,Alice Meynell,
 thorstein-veblen,Q73646,Thorstein Veblen,1857,,1929,,American economist and sociologist (1857–1929),Q6581097,"Q30,Q20",51,Thorstein Veblen,
 jane-addams,Q180989,Jane Addams,1860,,1935,,"American feminist social activist, reformer, social worker, sociologist, philosopher, and writer (1860–1935)",Q6581072,Q30,85,Jane Addams,
@@ -168,3 +168,6 @@ john-maynard-keynes,Q9317,John Maynard Keynes,1883,,1946,,British economist (188
 james-harvey-robinson,Q1680536,James Harvey Robinson,1863,,1936,,American historian (1863–1936),Q6581097,Q30,7,James Harvey Robinson,
 alice-drysdale-vickery,Q16030213,Alice Vickery,1844,,1929,,physician,Q6581072,"Q145,Q174193",10,Alice Vickery,
 patrick-james-stirling,Q18910599,Patrick James Stirling,1809,,1891,,Scottish lawyer,Q6581097,Q174193,2,Patrick James Stirling,
+drummond-percy-chase,Q5309232,Drummond Percy Chase,1820,,1902,,British writer (1820-1902),Q6581097,Q174193,1,Drummond Percy Chase,
+a-a-brill,Q78992,Abraham Brill,1874,,1948,,American psychiatrist & psychoanalyst (1874–1948),Q6581097,"Q30,Q40",18,Abraham Brill,
+alfred-b-kuttner,,,,,,,,,,,,no Wikidata search result
