@@ -310,7 +310,7 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
             i = info(wid)
             rows.append({"work_id": wid, "title": i["title"], "poet_slug": i["slug"], "chosen_for": "excluded",
                          "override": "exclude"})
-    rows.sort(key=lambda r: (r["chosen_for"] == "excluded", int(r["rank"] or 10**6)))
+    rows.sort(key=lambda r: (r["chosen_for"] == "excluded", int(r.get("rank") or 10**6)))
     write_csv(out, HEADER, rows)
     write_unmet(unmet, out.with_name(out.stem + "-unmet.txt"))
     return rows

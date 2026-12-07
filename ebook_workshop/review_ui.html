@@ -98,6 +98,7 @@ function render() {
   let h = `<h2>${esc(it.title)}</h2>
     <div class="meta">${esc(it.poem)} · line ${esc(it.line)} · level ${it.level} ${cats.map(c => `<span class="cat">${esc(c)}</span>`).join("")}</div>
     <div class="hint">Which reading does the page print?</div>
+    ${it.scan_check ? `<div class="fp"><strong>Agent's reading of the scan:</strong> the page appears to print <mark>${esc(it.scan_check.matches)}</mark>, not the transcription's <mark>${esc(it.copy)}</mark>. Is that right? Pick the witness reading for yes, the copy-text for no.</div>` : ""}
     <button class="opt" data-choice="copy"><span class="key">1</span>
       <div class="who">Copy-text: ${esc(it.edition)}</div>
       <div class="verse">${markIn(it.copy_text, it.copy) || "<em>(line absent)</em>"}</div></button>`;

@@ -2,36 +2,116 @@
  "poem": "robert-burns/ae-fond-kiss",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+  "locator": "wikisource:The Poetical Works of Robert Burns/Farewell to Nancy@14637908#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%21&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&end_occurrence=2",
   "format": "ws-html",
-  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14637912&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
-  "sha256": "9a7462343e3ffa9fe578d50657424ec78470d499a2adfb8593f91fbeea5f958f",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14637908&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cc0e41ebd857f8578eeb148310e0eff115bf24e5a88e9673294ca3fba6d93396",
   "retrieved": "2026-12-06",
   "excerpt": "sources/excerpts/robert-burns/ae-fond-kiss.1.ws.html",
-  "source": "ws:The Book of Scottish Song.djvu",
-  "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
-  "edition_year": 1843,
-  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)",
-  "family": "ws:The Book of Scottish Song.djvu",
-  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
-  "title": "Ae fond kiss",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Farewell to Nancy",
   "title_source": "source heading",
   "page_qualities": [
-   4
+   3
   ],
   "scan_pages": [
-   "Page:The Book of Scottish Song.djvu/446"
+   "Page:The poetical works of Robert Burns.djvu/294"
   ],
-  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FAe+fond+kiss&oldid=14637912"
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FFarewell+to+Nancy&oldid=14637908"
  },
- "witnesses": [],
+ "witnesses": [
+  {
+   "locator": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "format": "ws-html",
+   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14637912&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+   "sha256": "9a7462343e3ffa9fe578d50657424ec78470d499a2adfb8593f91fbeea5f958f",
+   "excerpt": "sources/excerpts/robert-burns/ae-fond-kiss.2.ws.html",
+   "source": "ws:The Book of Scottish Song.djvu",
+   "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
+   "family": "ws:The Book of Scottish Song.djvu",
+   "independent": true,
+   "lines": [
+    24,
+    4
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:fareweel,->farewell,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "fareweel,",
+     "witness": "farewell,",
+     "copy_text": "Ae fareweel, alas, for ever!",
+     "witness_text": "Ae farewell, alas! for ever!",
+     "status": "accepted"
+    },
+    {
+     "key": "5:Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.",
+     "witness": "",
+     "copy_text": "Who shall say that fortune grieves him",
+     "witness_text": "",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "difference": "2:fareweel,->farewell,",
+   "category": "spelling",
+   "copy": "fareweel,",
+   "witness_reading": "farewell,",
+   "copy_text": "Ae fareweel, alas, for ever!",
+   "witness_text": "Ae farewell, alas! for ever!",
+   "proposal": "copy",
+   "reason": "spelling only: 'fareweel,' in the copy-text edition, 'farewell,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/294",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-07"
+  },
+  {
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "difference": "5:Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.->",
+   "category": "variant",
+   "copy": "Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.",
+   "witness_reading": "",
+   "copy_text": "Who shall say that fortune grieves him",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows ",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/294",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
-  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: no independent witness"
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with ws:The Book of Scottish Song.djvu"
  ]
 }

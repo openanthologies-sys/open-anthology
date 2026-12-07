@@ -347,7 +347,9 @@ def parse_ws_html(excerpt: str) -> Parsed:
             t = re.sub(r"(^|\s)_\s+", r"\1_", t)  # opening marker before a space
             lines.append(VLine(t.strip(), l.indent))
         stanzas.append([l for l in lines if l.text])
-    stanzas = [s for s in stanzas if s]
+    # An illustration plate's caption quotes the poem and points back to its page
+    # ("…and hollow."—Page 99.): it is not part of the text.
+    stanzas = [s for s in stanzas if s and not re.search(r"[—–-]\s*Page\s+\d+\.?$", s[-1].text)]
     base = min((l.indent for s in stanzas for l in s), default=0)
     for s in stanzas:
         for l in s:

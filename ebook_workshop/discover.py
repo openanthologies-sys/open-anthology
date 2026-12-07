@@ -59,6 +59,8 @@ def ws_index_entry(fetcher: Fetcher, index: str) -> str:
         v = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", v)
         v = re.sub(r"''+", "", v)
         fields[k] = re.sub(r"\{\{[^}]*\}\}", "", v).strip()
+        fields[k] = " ".join(fields[k].split())
+    fields["Volume"] = re.sub(r"(?i)^(vol(ume)?\.?\s*)+", "", fields["Volume"])
     bits = [fields["Author"], fields["Title"]]
     if fields["Volume"]:
         bits.append(f"vol. {fields['Volume']}")

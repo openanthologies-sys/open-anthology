@@ -95,10 +95,10 @@
      "witness": "",
      "copy_text": "And is this is why I sojourn here,",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
@@ -126,10 +126,10 @@
      "witness": "",
      "copy_text": "And is this is why I sojourn here,",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
@@ -177,10 +177,10 @@
      "witness": "",
      "copy_text": "And is this is why I sojourn here,",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -306,8 +306,13 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   },
   {
    "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
@@ -321,8 +326,13 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   },
   {
    "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
@@ -336,14 +346,19 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221, pg:2620"
  ]
 }

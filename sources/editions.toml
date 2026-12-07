@@ -512,3 +512,65 @@ edition = "William Butler Yeats, The Tower (London, Macmillan and Co., 1928)"
 edition_year = 1928
 evidence = "https://en.wikisource.org/w/index.php?title=Index:Yeats_The_tower.pdf&oldid=14135664 (Index page fields; scan of the title page linked there)"
 family = "ws:Yeats The tower.pdf"
+
+# ---- Copy-texts re-pointed under §3.4 rules 1 and 3 (2026-12-07), and their new witnesses
+[source."ws:Breton Wither Browne.djvu"]
+edition = "Pastoral Poems (Breton); Selected Poetry (Wither); Pastoral Poetry (Browne) (Hull, J. R. Tutin, 1906)"
+edition_year = 1906
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Breton_Wither_Browne.djvu&oldid=15887195 (Index page fields; scan of the title page linked there)"
+family = "ws:Breton Wither Browne.djvu"
+
+[source."ws:Caroling Dusk.pdf"]
+edition = "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)"
+edition_year = 1927
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)"
+family = "ws:Caroling Dusk.pdf"
+
+[source."ws:Emily Dickinson Poems (1890).djvu"]
+edition = "Emily Dickinson, Poems, ed. Mabel Loomis Todd and T. W. Higginson (Boston, Roberts Brothers, 1890)"
+edition_year = 1890
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+family = "ws:Emily Dickinson Poems (1890).djvu"
+
+[source."ws:Michael Robartes and the Dancer (1920).djvu"]
+edition = "William Butler Yeats, Michael Robartes and the Dancer (Churchtown, Dundrum, The Cuala Press, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Michael_Robartes_and_the_Dancer_(1920).djvu&oldid=14361898 (Index page fields; scan of the title page linked there)"
+family = "ws:Michael Robartes and the Dancer (1920).djvu"
+
+[source."ws:Poems (Clement C. Moore).djvu"]
+edition = "Clement Clarke Moore, Poems (Bartlett & Welford, 1844)"
+edition_year = 1844
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_(Clement_C._Moore).djvu&oldid=12914394 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems (Clement C. Moore).djvu"
+
+[source."ws:The Dial (Volume 69).djvu"]
+edition = "The Dial, vol. 69 (Chicago, The Dial Publishing Company, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Dial_(Volume_69).djvu&oldid=14542128 (Index page fields; scan of the title page linked there)"
+family = "ws:The Dial (Volume 69).djvu"
+
+[source."ws:The Works of the Late Edgar Allan Poe (Volume II).djvu"]
+edition = "Edgar Allan Poe, The Works of the Late Edgar Allan Poe, vol. 2, ed. Rufus Wilmot Griswold, Nathaniel Parker Willis, James Russell Lowell (New York, Blakeman & Mason, 1859)"
+edition_year = 1859
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Works_of_the_Late_Edgar_Allan_Poe_(Volume_II).djvu&oldid=14834166 (Index page fields; scan of the title page linked there)"
+family = "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu"
+
+[source."ws:The poetical works of Matthew Arnold, 1897.djvu"]
+edition = "Matthew Arnold, The Poetical Works of Matthew Arnold (Boston and New York, Thomas Y. Crowell & Company, 1897)"
+edition_year = 1897
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Matthew_Arnold,_1897.djvu&oldid=14750603 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Matthew Arnold, 1897.djvu"
+
+[source."ws:The poetical works of Robert Burns.djvu"]
+edition = "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)"
+edition_year = 1887
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Robert Burns.djvu"
+
+[source."ws:Works of Edmund Spenser - 1857.djvu"]
+edition = "Edmund Spenser, The Works of Edmund Spenser (Philadelphia, W. P. Hazard, 1857)"
+edition_year = 1857
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Works_of_Edmund_Spenser_-_1857.djvu&oldid=15544027 (Index page fields; scan of the title page linked there)"
+family = "ws:Works of Edmund Spenser - 1857.djvu"
+

@@ -36,6 +36,7 @@ import datetime as dt
 import difflib
 import json
 import re
+import tomllib
 import urllib.parse
 from html import unescape
 from pathlib import Path
@@ -49,6 +50,29 @@ from .normalize import normalize, word_chars
 DRAFTER = "Claude (agent draft)"
 RULES = {"supported": "independent-witness-agrees", "spelling": "same-word-spelling"}  # accepted by rule
 REVIEW = REPO / "canon" / "adjudications-review.md"
+RUNGS = REPO / "canon" / "copy-text-rungs.toml"  # plan §3.4 rule 1: each poem's copy-text rung
+SCAN_CHECKS = REPO / "canon" / "scan-checks.toml"  # plan §3.4 rule 4: check-scan rows sorted against the scan
+COPY_STANDS = "copy-text-stands"  # plan §3.4 rule 2
+RUNG_ORDER = "abcde"
+
+
+def rung_entry(poem: str, prov: dict) -> dict | None:
+    """The poem's recorded rung if it is for the current copy-text and the highest rung was searched
+    (rule 2 applies only then)."""
+    if not RUNGS.exists():
+        return None
+    e = tomllib.loads(RUNGS.read_text(encoding="utf-8")).get("poem", {}).get(poem)
+    if not e or e.get("source") != prov["copy_text"].get("source") or e.get("rung") not in RUNG_ORDER:
+        return None
+    return e if e.get("highest_available") else None
+
+
+def scan_checks(poem: str) -> dict[str, dict]:
+    """Sorted check-scan rows for a poem, keyed by "<copy line>:<copy words>"."""
+    if not SCAN_CHECKS.exists():
+        return {}
+    rows = tomllib.loads(SCAN_CHECKS.read_text(encoding="utf-8")).get("check", [])
+    return {f"{r['line']}:{r['copy']}": r for r in rows if r["poem"] == poem}
 
 
 def _letters(s: str) -> str:
@@ -142,6 +166,9 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
     lines_by_witness = {w["locator"]: {d["copy_line"] for d in w["substantive"]} for w in indep}
     n_lines = max(1, prov["witnesses"][0]["lines"][0] if prov["witnesses"] else 1)
     ct = prov["copy_text"]
+    poem = f"{poem_path.parent.name}/{poem_path.stem}"
+    rung = rung_entry(poem, prov)
+    checks = scan_checks(poem)
     new = []
     for w in prov["witnesses"]:
         open_diffs = [d for d in w["substantive"] if d["status"] == "open"]
@@ -181,6 +208,16 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
                    "drafted_by": DRAFTER, "drafted": today, "accepted": False}
             if cat in RULES:
                 rec.update(accepted=True, accepted_by="rule", rule=RULES[cat], accepted_on=today)
+            elif cat == "check-scan" and (sc := checks.get(f"{d['copy_line']}:{d['copy']}")):
+                if sc["verdict"] == "agrees" and rung:
+                    rec.update(accepted=True, accepted_by="rule", rule=COPY_STANDS, accepted_on=today,
+                               rung=rung["rung"], scan_checked=sc["page"])
+                elif sc["verdict"] == "disagrees":
+                    rec["scan_check"] = {k: sc[k] for k in ("verdict", "page", "matches", "checked_by", "checked")
+                                         if k in sc}
+            elif cat in ("variant", "version") and rung:
+                rec.update(accepted=True, accepted_by="rule", rule=COPY_STANDS, accepted_on=today,
+                           rung=rung["rung"])
             new.append(rec)
     prov["adjudications"].extend(new)
     for w in prov["witnesses"]:

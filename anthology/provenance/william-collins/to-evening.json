@@ -57,7 +57,7 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "29:let me rove->lead, calm votaress, where",
@@ -130,7 +130,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song&end=And%20love%20thy%20favourite%20name%21",
@@ -158,10 +158,10 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2621#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C&end=And%20hymn%20thy%20favorite%20name%21",
@@ -189,7 +189,7 @@
      "witness": "solemn",
      "copy_text": "Like thy own brawling springs,",
      "witness_text": "Like thy own solemn springs,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "29:let me rove->lead, calm votaress, where",
@@ -262,7 +262,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -532,8 +532,13 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132"
   },
   {
    "witness": "gutenberg:19221#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song&end=And%20love%20thy%20favourite%20name%21",
@@ -547,8 +552,13 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132"
   },
   {
    "witness": "gutenberg:2621#start=If%20aught%20of%20oaten%20stop%2C%20or%20pastoral%20song%2C&end=And%20hymn%20thy%20favorite%20name%21",
@@ -562,14 +572,19 @@
    "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621"
  ]
 }

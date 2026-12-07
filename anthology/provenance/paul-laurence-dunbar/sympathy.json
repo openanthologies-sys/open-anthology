@@ -17,14 +17,35 @@
   "title": "Sympathy",
   "title_source": "source heading"
  },
- "witnesses": [],
+ "witnesses": [
+  {
+   "locator": "wikisource:Caroling Dusk/Sympathy@14859297#start=I%20know%20what%20the%20caged%20bird%20feels%2C%20alas%21&end=I%20know%20why%20the%20caged%20bird%20sings%21",
+   "format": "ws-html",
+   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14859297&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+   "sha256": "e34a819bf6289c05373bfcb57bb97980f066b71f5236f7faa92cff111e6a39b9",
+   "excerpt": "sources/excerpts/paul-laurence-dunbar/sympathy.2.ws.html",
+   "source": "ws:Caroling Dusk.pdf",
+   "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+   "family": "ws:Caroling Dusk.pdf",
+   "independent": true,
+   "lines": [
+    21,
+    21
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
  "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
-  "not level 2: no independent witness"
+  "level 2: agrees with ws:Caroling Dusk.pdf"
  ]
 }

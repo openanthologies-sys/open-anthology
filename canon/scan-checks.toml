@@ -1,0 +1,326 @@
+# Check-scan rows sorted by the agent against the printed page (docs/expansion-plan.md §3.4 rule 4).
+# verdict agrees: the page prints the copy-text's words; rule 2 (copy-text-stands) settles the row.
+# verdict disagrees: the page prints `matches` (a witness reading, copied by code); the owner confirms in `adjudicate ui`.
+
+[[check]]
+poem = "edmund-spenser/calm-was-the-day-and-through-the-trembling"
+line = "44"
+copy = "(the"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/452"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "edmund-spenser/calm-was-the-day-and-through-the-trembling"
+line = "152"
+copy = "Ioy"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "edmund-spenser/calm-was-the-day-and-through-the-trembling"
+line = "173"
+copy = "love"
+verdict = "disagrees"
+matches = "Jove"
+page = "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453"
+note = "the page prints “Iove” (I for J, as elsewhere in this edition); the transcription has “love”"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "john-keats/la-belle-dame-sans-merci"
+line = "41"
+copy = "is"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
+note = "the page prints “And is this is why” (a misprint in this edition; a reader has marked it by hand); the transcription follows the page"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "john-milton/lycidas"
+line = "127"
+copy = "contagian"
+verdict = "disagrees"
+matches = "contagion"
+page = "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "matthew-arnold/the-scholar-gipsy"
+line = "34"
+copy = "shining"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/420"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "matthew-arnold/the-scholar-gipsy"
+line = "150"
+copy = "well-worn"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/424"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "matthew-arnold/the-scholar-gipsy"
+line = "201"
+copy = "Oh,"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/426"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "robert-burns/tam-o-shanter"
+line = "10"
+copy = "Whare"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/147"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "robert-burns/tam-o-shanter"
+line = "19"
+copy = "wast"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/147"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "robert-burns/tam-o-shanter"
+line = "92"
+copy = "Whare"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/149"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "robert-burns/tam-o-shanter"
+line = "94"
+copy = "Whare"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/149"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "robert-burns/tam-o-shanter"
+line = "96"
+copy = "Whare"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/149"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "thomas-campbell/battle-of-the-baltic"
+line = "29"
+copy = "havock"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "16"
+copy = "Why should"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "16"
+copy = "dead? What"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "17"
+copy = "divinity if"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "17"
+copy = "can come Only"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "18"
+copy = "silent shadows and in dreams? Shall she not find in comforts"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "20"
+copy = "pungent fruit"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "20"
+copy = "bright, green wings, or else"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "21"
+copy = "any balm or beauty"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "21"
+copy = "earth, Things"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "22"
+copy = "be cherished like the thought of heaven? Divinity must live within herself: Passions of rain, or moods in falling snow; Grievings in loneliness, or unsubdued Elations when the forest blooms; gusty Emotions"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "27"
+copy = "wet roads on autumn nights; All pleasures and all pains, remembering The bough of summer and the winter branch. These are the measures destined for her soul. Jove in the clouds had his inhuman birth. No mother suckled him, no sweet land gave Large-mannered motions to his mythy mind. He moved among us, as a muttering king, Magnificent, would move among his hinds, Until our blood, commingling, virginal, With heaven, brought such requital to desire The very hinds discerned it, in a star. Shall our blood fail? Or shall it come to be The blood of paradise? And shall the earth Seem all of paradise that we shall know? The sky will be much friendlier then than now, A part of labor and a part of pain, And next in glory to enduring love, Not this dividing and indifferent blue."
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/99"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "51"
+copy = "prophesy,"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/100"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "73"
+copy = "pile new"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/100"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "73"
+copy = "and pears On disregarded plate."
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/100"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "76"
+copy = "Is there no change of death in paradise? Does ripe fruit never fall? Or do the boughs Hang always heavy in that perfect sky, Unchanging, yet so like our perishing earth, With rivers like our own that seek for seas They never find, the same receding shores That never touch with inarticulate pang? Why set the pear upon those river-banks Or spice the shores with odors of the plum? Alas, that they should wear our colors there, The silken weavings of our afternoons, And pick the strings of our insipid lutes! Death is the mother of beauty, mystical, Within whose burning bosom we devise Our earthly mothers waiting, sleeplessly."
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/100"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "92"
+copy = "mom"
+verdict = "disagrees"
+matches = "morn"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "100"
+copy = "serafin,"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "103"
+copy = "mom."
+verdict = "disagrees"
+matches = "morn"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101"
+note = "the page prints “morn.”; the full stop is the copy-text's and stays"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "106"
+copy = "She hears, upon that water without sound, A voice that cries, “The tomb in Palestine Is not the porch of spirits lingering. It is the grave of Jesus, where he lay.” We live in an old chaos of the sun, Or old dependency of day and night, Or island solitude, unsponsored, free, Of that wide water, inescapable. Deer walk upon our mountains, and the quail Whistle about us their spontaneous cries; Sweet berries ripen in the wilderness; And, in the isolation of the sky, At evening, casual flocks of pigeons make Ambiguous undulations as they sink, Downward to darkness, on extended wings."
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/101"
+note = "the copy-text's section VIII runs on to page 102 (/102), which prints it as transcribed"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "wallace-stevens/complacencies-of-the-peignoir-and-late"
+line = "None"
+copy = ""
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/98"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "william-collins/to-evening"
+line = "3"
+copy = "brawling"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"

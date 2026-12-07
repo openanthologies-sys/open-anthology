@@ -173,6 +173,12 @@
   "bytes": 5207,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Breton+Wither+Browne.djvu%22+from%3D42+to%3D43+%2F%3E&title=Breton+Wither+Browne.djvu": {
+  "file": "b31c446d48481f2df460fc0d.php",
+  "sha256": "11016c9009e61fac5327e9b0e5c7a8c83d9a193c228807c5689f68fd6281ea59",
+  "bytes": 7116,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Collected+poems+Robinson%2C+Edwin+Arlington.djvu%22+from%3D99+to%3D101+%2F%3E&title=Collected+poems+Robinson%2C+Edwin+Arlington.djvu": {
   "file": "b62b846f9a6c11df352b85fc.php",
   "sha256": "7014169e9b890572a8b4c2356ef8534a3de58885a47f8e0a80eb2bfbcfc90b47",
@@ -581,11 +587,23 @@
   "bytes": 8695,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Michael+Robartes+and+the+Dancer+%281920%29.djvu%22+from%3D22+to%3D24+%2F%3E&title=Michael+Robartes+and+the+Dancer+%281920%29.djvu": {
+  "file": "4a4bd76a38a45d2953eb3864.php",
+  "sha256": "0b3c7faccc2deb29b250a2c72c169857a992a05625c891c2a5fffd74a40e948a",
+  "bytes": 15428,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Minority+of+One%2C+January+1960.pdf%22+from%3D3+to%3D5+%2F%3E&title=Minority+of+One%2C+January+1960.pdf": {
   "file": "237eaf93c4596a3b1e80e9b8.php",
   "sha256": "e588510d0d188597fad33f5f87496fd85c3de0046eb8ad34be197056fa097f50",
   "bytes": 31546,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22New+Colossus+manuscript+Lazarus.jpg%22+from%3D1+to%3D1+%2F%3E&title=New+Colossus+manuscript+Lazarus.jpg": {
+  "file": "c5a39ef8c3132c605028b869.php",
+  "sha256": "377cb1d2d8e501c57c321de9118dc372ba72297c004865bd08883bf9004c3c55",
+  "bytes": 195,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Notes+and+Queries+-+Series+12+-+Volume+2.djvu%22+from%3D159+to%3D161+%2F%3E&title=Notes+and+Queries+-+Series+12+-+Volume+2.djvu": {
   "file": "78c5bf85591e9780e771326f.php",
@@ -713,11 +731,23 @@
   "bytes": 9736,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Complete+Poetical+Works+of+John+Milton.djvu%22+from%3D99+to%3D102+%2F%3E&title=The+Complete+Poetical+Works+of+John+Milton.djvu": {
+  "file": "40f9b95fbbb6152abfc4a8f9.php",
+  "sha256": "569a5a3b4711aa926777cb3d00e483cdf694a4d961d4ccbbd6c95a7754be0b7c",
+  "bytes": 18013,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Dial+%28Volume+68%29.djvu%22+from%3D630+to%3D632+%2F%3E&title=The+Dial+%28Volume+68%29.djvu": {
   "file": "04f4a150c3a3c6ce9cbf1e1b.php",
   "sha256": "3ba59fe9dfe9285c399ee7e3ee430bf48ce59bd2d286e6d08af68854ad3eb9f8",
   "bytes": 26239,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Dial+%28Volume+69%29.djvu%22+from%3D546+to%3D546+%2F%3E&title=The+Dial+%28Volume+69%29.djvu": {
+  "file": "27e23b5bf65d58086eff2ad0.php",
+  "sha256": "e08fe1959d8fa6a2648fccf9e816ab08b5e97f6a2e5858f35cf7a58683c6bc38",
+  "bytes": 2111,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+English+hymnal+%281906%29.djvu%22+from%3D54+to%3D56+%2F%3E&title=The+English+hymnal+%281906%29.djvu": {
   "file": "48ea11100aa032867d0c48a3.php",
@@ -809,6 +839,18 @@
   "bytes": 10941,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poems+of+Emma+Lazarus+volume+1.djvu%22+from%3D216+to%3D216+%2F%3E&title=The+poems+of+Emma+Lazarus+volume+1.djvu": {
+  "file": "a1e11bd0a9773751ad6950ef.php",
+  "sha256": "aa5fd985a86ee00fad6471418218314240297467e6cd71fd3b3df72631752133",
+  "bytes": 3142,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poetical+works+of+Matthew+Arnold%2C+1897.djvu%22+from%3D250+to%3D252+%2F%3E&title=The+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "f70ea57e54cd5b202fde26a3.php",
+  "sha256": "4bdf76fb2e4e5effdadbdc379b0d8327586b304867c8725030e91f05be00eb95",
+  "bytes": 7158,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poetical+works+of+William+Blake%2C+1906+-+Volume+1.djvu%22+from%3D101+to%3D103+%2F%3E&title=The+poetical+works+of+William+Blake%2C+1906+-+Volume+1.djvu": {
   "file": "3415397b31f706882b35418e.php",
   "sha256": "274fedccd971e14ecc106c0d4765f508c65f95c43656592b90f4306f83f5d3f4",
@@ -838,6 +880,18 @@
   "sha256": "973626d34999b04e6e2a6824513404d09155cc99c55d06997659313a0c87a549",
   "bytes": 3691,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Works+of+Edmund+Spenser+-+1857.djvu%22+from%3D452+to%3D454+%2F%3E&title=Works+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "4f0a5fc5f9b830d7f50f7679.php",
+  "sha256": "c43e379f3efb4cb799865bbcdc8447482a875cee04682f0886b013664d59587c",
+  "bytes": 53791,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Works+of+Edmund+Spenser+-+1857.djvu%22+from%3D452+to%3D456+%2F%3E&title=Works+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "e6c06081bab410cd217c2eef.php",
+  "sha256": "25726df7ef8e82cedff7bc762eb8bfe03ca5d939598793e89a900d0de9d45f5f",
+  "bytes": 87108,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10071547&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "7e10b6b261ad70483eb7b172.php",
@@ -2051,6 +2105,12 @@
   "bytes": 101230,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13702094&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "e6a6f14a447bc84a68b1f70d.php",
+  "sha256": "aa93c07f2df7b4fa8159e7c3bf1c332e647afb743c396666e84403ee1c6f4431",
+  "bytes": 48046,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13715438&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "ad9a49600ef57f581533a10b.php",
   "sha256": "688100fb394b33dd32a1b18c438fc2da034e2d88111c30a0385077e0f8fe13fa",
@@ -2146,6 +2206,12 @@
   "sha256": "ebed4cef5e0003526c53b80f1d7009ee0825d1ce5f3bfa44c8079d9baf718347",
   "bytes": 207976,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13820384&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "113adf545da6594d2f58da4c.php",
+  "sha256": "b8446e74003e457ab88662cd1f6b0d44ca028be625e460f3e3d8cecaa97f99b0",
+  "bytes": 11542,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13830130&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "4113a2043533a801872c6fa8.php",
@@ -2663,6 +2729,12 @@
   "bytes": 16371,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14692777&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "4129e654f8797c94171d0590.php",
+  "sha256": "c0e5c619881cfa220359ef4a90f8071f114973933e09bb26924f088c067342b4",
+  "bytes": 20054,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14699063&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "ee36442356236d290ae4e5b7.php",
   "sha256": "abb4ce5130f8d58350ce7c6343119a24aea33cbafd39f63681ca332d42a2ccc2",
@@ -2801,6 +2873,12 @@
   "bytes": 12476,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14833620&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "e5ccb73ea1006c0116259d88.php",
+  "sha256": "ee20f97c14eb0ac30281355741f4ceb821dc25093436e79c44134e6acf302222",
+  "bytes": 25874,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14837413&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "29ff07394414e263bfc0432b.php",
   "sha256": "049bf848a388ce13ed45ce68785ab6ed0942e7b6fc99fdc7cc0043071516777e",
@@ -2812,6 +2890,12 @@
   "sha256": "7e8edadb9ab23dcce94c82d3cb34916645bf167c5b8c06a7ac436a603ff7f92c",
   "bytes": 16579,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14859297&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "0aededa06a95fda2f9b6938d.php",
+  "sha256": "e34a819bf6289c05373bfcb57bb97980f066b71f5236f7faa92cff111e6a39b9",
+  "bytes": 18523,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14867177&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "6b1afb6a35506e90349c321a.php",
@@ -3287,6 +3371,12 @@
   "bytes": 16736,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15825730&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "671a2b20793a6f493fbedf8b.php",
+  "sha256": "6e22feb5464d926ed5744f8bc126e6ca6e1e8d448484113553d77ac3a99245d8",
+  "bytes": 33168,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15852608&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "1f8c2e6bf8a540546f019ec5.php",
   "sha256": "a1b5387fafe390ddf776f333d41548180a204bdeda458878fcfeac66ac829beb",
@@ -3508,6 +3598,12 @@
   "sha256": "5d9cb1b64f10fbea12cab2c52499f60602cea805b40557814b3335edc0788c86",
   "bytes": 117095,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16360959&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "f2857ded2e94855eb9dd8d16.php",
+  "sha256": "9f9593aedcd6ec5fa668a7caed4fbfd5f869f73ab037b4e90dea3395c439084a",
+  "bytes": 53162,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16360989&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "7d5d5b726e1da15ea7167ae6.php",
@@ -4187,11 +4283,77 @@
   "bytes": 25908,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Harmonium+%28Stevens%29%2FSunday+Morning&prop=text%7Crevid&redirects=1": {
+  "file": "beacc2f7bde100a031307163.php",
+  "sha256": "bf27fd4d65fb235d2d54c5f5bfe8b47530438f0ffa4b22ba4453167f60e7f81c",
+  "bytes": 30399,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Poems+%28Dickinson%29%2FThe+Chariot&prop=text%7Crevid&redirects=1": {
+  "file": "41d1ed317fdc50b4e56e2b8c.php",
+  "sha256": "30f3e2247b134277d74dddfb2bd70d907edc7e811bb4863070455928d703afce",
+  "bytes": 8913,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Poems+%28Moore%29%2FA+visit+from+St.+Nicholas&prop=text%7Crevid&redirects=1": {
+  "file": "57956753334a52e6bcf0201f.php",
+  "sha256": "ebece7e37830cc5a72a98010f8723e4e7181ddd25644b091d38311ce786f9408",
+  "bytes": 16923,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Tyger&prop=text%7Crevid%7Cdisplaytitle": {
   "file": "eb9ecb15b7095d9c85cca1c3.php",
   "sha256": "a79a7d2d5e44b6adddaba442eeaf3afc43c228d186508e4328e4f032c33b739a",
   "bytes": 12999,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Complete+Poems+of+Paul+Laurence+Dunbar%2FSympathy&prop=text%7Crevid&redirects=1": {
+  "file": "7b6d18ee36f6845972557246.php",
+  "sha256": "4e8367ffcc64766fcc3d7da9856d60b4d91a38a0f74a3e6f9b8ad0328fcf0f9f",
+  "bytes": 11561,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Poetical+Works+of+Robert+Burns%2FFarewell+to+Nancy&prop=text%7Crevid&redirects=1": {
+  "file": "2a7c29701d4331df7ea9508f.php",
+  "sha256": "04ef56f2c2e7d1803535d79c568e6cafcd1d60e8aa91b373ff118003a45926ff",
+  "bytes": 17267,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Poetical+Works+of+Robert+Burns%2FHighland+Mary&prop=text%7Crevid&redirects=1": {
+  "file": "35701611054abf522197585a.php",
+  "sha256": "2b132e94e290f9b8c59811e9d9088d6bca4c831e3ce4060400494cbf52c3a503",
+  "bytes": 17200,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Poetical+Works+of+Robert+Burns%2FTam+O%27Shanter&prop=text%7Crevid&redirects=1": {
+  "file": "e40633fa2565b51969edd1f1.php",
+  "sha256": "67a7cbdf762f77751090250c8e44eaa5fc9778b6190f64c88e9fc31a630e71ea",
+  "bytes": 44116,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Raven+and+Other+Poems%2FThe+Raven&prop=text%7Crevid": {
+  "file": "bb7793e3cf4371e37d7b129f.php",
+  "sha256": "f7552aaeb07354b1e5cae9a9952f292ece137ab5593819e26ca3ebec252c08da",
+  "bytes": 14481,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+Works+of+the+Late+Edgar+Allan+Poe+%281859%29%2FVolume+2%2FThe+Raven&prop=text%7Crevid&redirects=1": {
+  "file": "686f317d4cd2ac6b73500f33.php",
+  "sha256": "6bac21ce6f1ea1cc34abc0ac9dfe6b2e6a404a09c9132e52daeab5921b061af7",
+  "bytes": 22490,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+poetical+works+of+Matthew+Arnold%2FThe+Scholar-Gypsy&prop=text%7Crevid&redirects=1": {
+  "file": "1ca766d6a9dceb8d78ecf40f.php",
+  "sha256": "ddb6b47210d1216ff822ecf56935938bd9bab89f3275b4fff8e876b455c9202c",
+  "bytes": 49542,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&page=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&prop=text%7Crevid&redirects=1": {
+  "file": "052db84d330f32129ec47a5c.php",
+  "sha256": "c074a7aac0d4ef8e39d1a4a198c8c5f7c4ce3c88b2a9af5f5a33dac97c087296",
+  "bytes": 26890,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=1911+Encyclop%C3%A6dia+Britannica%2FChestnut": {
   "file": "2f1f59a9639ab204def0f0f9.php",
@@ -7565,10 +7727,118 @@
   "bytes": 226,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page100-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "264cbd6e7685f804d63e7aea.php",
+  "sha256": "e0ac82f2c089228e55e4c36d8cc407816035fb486d56e33a746a650be7648012",
+  "bytes": 1123,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page101-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "15cc5b08f03b32072f94b62b.php",
+  "sha256": "7ae0a5e7476864174f4737c1e4c6ff6c1390cdf0727df25312fc88acdbfdcf12",
+  "bytes": 1123,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page102-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "c90d6b9b57477251c0e373a7.php",
+  "sha256": "b026546a8421569a7a157adb458a8665c1c30879e9987df614234f12bca248b7",
+  "bytes": 1123,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page103-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Thomas+Campbell.djvu": {
+  "file": "eabb467dc0995deb22800b38.php",
+  "sha256": "a08ac92dde73813e3cb1f26e420241f16940c415b4f8f050cca337a90fe1a780",
+  "bytes": 1153,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page132-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+Poetical+Works+of+William+Collins+%281830%29.djvu": {
+  "file": "fda08b3133e7a5782c50102e.php",
+  "sha256": "74bfa54f7bc3aa6ca40110866be6ee20b0f5d290758839cbec091b1f069a468b",
+  "bytes": 1261,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page147-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Robert+Burns.djvu": {
+  "file": "aa16e3223113b1a6402ad29e.php",
+  "sha256": "2d232c99aa19fa252564bcd021bccc90cea34a98461cd674d9dd675b9e8b35a2",
+  "bytes": 1131,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page149-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Robert+Burns.djvu": {
+  "file": "a2091550899617d0a5fab4fe.php",
+  "sha256": "dea5963045d8650914a6566ad57a1426a79e210170e29c0d4548426f329b08a6",
+  "bytes": 1131,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page151-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Robert+Burns.djvu": {
+  "file": "e4ac08866c4362b9dcaad872.php",
+  "sha256": "78691e2b6b15b426a83f85cdadcf925de4bf80c4236d530552efb6c9f437aad0",
+  "bytes": 1131,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page20-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3ASong+book+%283%29.pdf": {
   "file": "3d3b329df165bf9c178afd04.php",
   "sha256": "a438b05bdec1089f3d30ba49cb6d7daadbbcaf80f86e3bceb3c306dcbae78b8b",
   "bytes": 993,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page258-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AKeats+-+Poetical+Works%2C+DeWolfe%2C+1884.djvu": {
+  "file": "ddd008618414c0e08037306f.php",
+  "sha256": "b6ea029f15a09cfbf590134e4896298e9446ecf5cbd4a318845ef1d6cdfd6bcc",
+  "bytes": 1171,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page420-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "9ed2e24e7577abe464c3d6fb.php",
+  "sha256": "2fc7be619fb4f4afb0a75dd321969bcf787045ccb8038b723f465b367a175068",
+  "bytes": 1197,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page424-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "5ff552a1a0dd3d15db107fec.php",
+  "sha256": "309a87d170ec4003bbf0db0cfe45dab2c5e5659eebc0fcb528aa45600971b91e",
+  "bytes": 1197,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page425-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "31a505cb20c7301454f9812e.php",
+  "sha256": "bbba94c492934e73974eb83fc00483e6e8c47647e5c36f73581d2a9e7cd82da6",
+  "bytes": 1197,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page426-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "4851fd4583bb77c87581c87a.php",
+  "sha256": "2a8cb68e3585dcb1d0aafe09158f96b457bc9b5f4ee05cd5e21b51a8778d2246",
+  "bytes": 1197,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page452-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AWorks+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "ad0d3b394521cdc099640926.php",
+  "sha256": "2b2b7f9762e590eb46eea5961361dae019f5d5912725297a7e685af5bb9505c3",
+  "bytes": 1103,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page453-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AWorks+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "4d7b19b2f4234cf2463feb47.php",
+  "sha256": "36aec534fd7235ff6827c15a8d44dce4c8c491da6eb61abc01f7e3b63c93479c",
+  "bytes": 1103,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page66-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AComus+and+other+poems+-+Milton+%281906%29.djvu": {
+  "file": "53fb087bf88cf60ef281a07f.php",
+  "sha256": "d5413a1c05022ddf311065133673084bf1a789abe251352667c5be202d52944b",
+  "bytes": 1170,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page98-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "957a342875c929f428d5e8f6.php",
+  "sha256": "d16ebfce584dedb784995d82acc4ae28d5ac4042598a4bf36ba3838a40328835",
+  "bytes": 1121,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page99-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
+  "file": "eee73d47acfdb9a24407c67d.php",
+  "sha256": "df2fdd212f29372bf82725077adaf60a2e6a8829d4b8f7b9270c2652b8be0cfe",
+  "bytes": 1121,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=104&srprop=&srsearch=%22%E2%80%98O+what+can+ail+thee%2C+knight-at-arms%22": {
@@ -8651,11 +8921,53 @@
   "bytes": 1192,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=0&srsearch=%22Not+like+the+brazen+giant+of+Greek+fame%22": {
+  "file": "9f5c723fdb37c665862af16a.php",
+  "sha256": "faa68eca0c1e87b5dbe6a31dc4073063a378bc484fcec725b89421e12e17903e",
+  "bytes": 632,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=0&srsearch=%22The+sea+is+calm+to-night%22": {
+  "file": "5378770d76524139f9e0cbfa.php",
+  "sha256": "b482992d42e5a7c77192a3f04c4a3c14eb463868e3f2deb36893cc2e2f40a939",
+  "bytes": 1155,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=0&srsearch=%22Turning+and+turning+in+the+widening+gyre%22": {
+  "file": "61885709a026ae69573977d9.php",
+  "sha256": "c23f86a8f178147fcd88fc8fde7edf1662687141a719bb3a1e4c69a14c86a32a",
+  "bytes": 630,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=104&srsearch=%22Not+like+the+brazen+giant+of+Greek+fame%22": {
+  "file": "89d35db89e57893eaeb50c6e.php",
+  "sha256": "22cdac4da52d9efdf5bf238b1455cf6ca196d8e9658afb2d8626f35ae0d395ce",
+  "bytes": 1908,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=104&srsearch=%22The+sea+is+calm+to-night%22": {
+  "file": "02796284e4bb9106e4763eb8.php",
+  "sha256": "fdc5bc5682019eaca3abc1cd4cc813b1bcebf45ea3940246e7e34a06264fac03",
+  "bytes": 1239,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srnamespace=104&srsearch=%22Turning+and+turning+in+the+widening+gyre%22": {
+  "file": "df93cfb78391f3f13d91dc98.php",
+  "sha256": "1d05e1d74b722385d8a169bf33300476d654c6db7b07e912b47b6c03a936f83e",
+  "bytes": 1216,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=15&srsearch=Tyger+Tyger+burning+bright": {
   "file": "95faeac16aefb69f0a9152a1.php",
   "sha256": "4de2f1d74a1fe5f47216fb8cc60050b298135b9b024918d74f46db7be01d37e7",
   "bytes": 6140,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22Because+I+could+not+stop+for+Death%22": {
+  "file": "4df821ba1d264b6e2713e3bb.php",
+  "sha256": "0704111e46b0ef1125c5eb2a27f10873dc754334f91f07e495eda4b21296bfd5",
+  "bytes": 4192,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22I+love+a+sunburnt+country%22": {
   "file": "a220b045252615621b94c537.php",
@@ -8669,17 +8981,35 @@
   "bytes": 1208,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22The+Raven+and+Other+Poems%22": {
+  "file": "f991dd23e5c9f30c79cdfc89.php",
+  "sha256": "25eda92df5f2a0bf998679df699946f4f47c0d14cf5188b83a4fdf58f4906579",
+  "bytes": 7851,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22The+love+of+field+and+coppice%22": {
   "file": "bfa663770bcfc6b8581170fe.php",
   "sha256": "e894bbaa3cf67e6796dde0b909a3fdb3d3e0f7327d0b2e1dfb221b3e3701059b",
   "bytes": 1589,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Calme+was+the+day%22": {
+  "file": "1e48599de3050231a5dd595e.php",
+  "sha256": "9f25d679c4e1f34c6a0a9182ea35877aaba3b3bc728577e80503820392fc2b3c",
+  "bytes": 2002,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22I+love+a+sunburnt+country%22": {
   "file": "0fcdd088872973bd8c392d07.php",
   "sha256": "5bc801c75532f509e91a17c703debeff98d6c4af058b122bca0a1d7783f1c609",
   "bytes": 567,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Stone+walls+do+not+a+prison+make%22": {
+  "file": "11f9242c7051816031c0f345.php",
+  "sha256": "9121f7170846ef89934a8298f8d5553cf2e2a95228dddc12f74768dc9b165c3c",
+  "bytes": 11541,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22That+is+no+country+for+old+men%22": {
   "file": "9801dfe2465d42a5ac0fa7a6.php",
@@ -8692,6 +9022,276 @@
   "sha256": "e066dc8618ad29d804324836d17ac2c9c1c17256ecf9922d4742da09985b1f84",
   "bytes": 614,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=Lycidas+prefixsearch%3A%22Page%3APoems%2C+etc.+upon+several+occasions%22": {
+  "file": "56ca1fecf37b3be7723324d5.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22%E2%80%99Twas+the+night+before+Christmas%2C+when+all%22": {
+  "file": "e389cd93782650ec59d582a8.php",
+  "sha256": "a149b397b572729be30d73675936803c7dbe52b41db3245c1576932cd2dc6f96",
+  "bytes": 6327,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Ae+fond+kiss%2C+and+then+we%22": {
+  "file": "70a06c8ed58d1cbc67b9e981.php",
+  "sha256": "9e63ad0cc4b46621e9ea08744fe3d3d1610bea3fe0d0e5f3cd524387642ec523",
+  "bytes": 3998,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Calm+was+the+day%2C+and+through+the%22": {
+  "file": "84320f260739b38286c2336c.php",
+  "sha256": "fc4ef97f55581c8d6f7eee219bb38485841749396ae8f7520fff2fdf2fe1671d",
+  "bytes": 73,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Complacencies+of+the+peignoir%2C+and+late%22": {
+  "file": "9883a461efbb710140d3a2cb.php",
+  "sha256": "60b83f30ed7d20b2cf36e4e5db9c9ea4915214ffd7b87bb57b519e95d36b09ab",
+  "bytes": 596,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Go%2C+for+they+call+you%2C+shepherd%22": {
+  "file": "2c8595098cc83b0957c579a4.php",
+  "sha256": "102970c51eb7644cff9bdcb99a9f0409b98d9a525fc7ff48c65a653261a05a89",
+  "bytes": 1678,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22I+know+what+the+caged+bird%22": {
+  "file": "ab52a9e9ff7e0203c859bcb9.php",
+  "sha256": "0569e3b5e8d58c6e9b2175d04126e6f516a7de7b397f9c8c4ea4d975330ff4d0",
+  "bytes": 2130,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22If+aught+of+oaten+stop%2C+or%22": {
+  "file": "56d871590fee96f4fdeceb63.php",
+  "sha256": "0befdf323c184ac1fc195b10181cb45931df464a580848a28da9e1e855ae1034",
+  "bytes": 1133,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22If+we+must+die%2C+let+it+not%22": {
+  "file": "4900c98c81347d5de17fab42.php",
+  "sha256": "14f8aec3629a4e9d9f930d027646e53660bb905f6ab0ff3279454938075829d8",
+  "bytes": 1731,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Just+now+the+lilac+is+in%22": {
+  "file": "aa8539fed88d8d7d2c9fdd2a.php",
+  "sha256": "323bb8cea1ea5a693215e293743a744ff893bac822ffe1ead7faa5300ded22a6",
+  "bytes": 1702,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Maud+Muller+on+a+summer%E2%80%99s+day%22": {
+  "file": "cfca33538fa4004c680be67d.php",
+  "sha256": "63c3e75754bffc1aa0427aa7f926a4d779b29c77ae5ed2d590a85c841dcc961f",
+  "bytes": 613,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22O+what+can+ail+thee%2C+knight%22": {
+  "file": "8458cced980e6233bd9c8317.php",
+  "sha256": "901e61e1a1b6d3e600023ce4c7c38ac553da977a781a9dd7170158109e485c09",
+  "bytes": 1292,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22O+what+can+ail+thee%2C+knight-at-arms%22": {
+  "file": "3e083268a329df2f8ec4b6f4.php",
+  "sha256": "6de41e71b11decece99fe00baaf205d8d8575c27562688ba7fbcd4eedf7879c7",
+  "bytes": 438,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Of+Nelson+and+the+North%22": {
+  "file": "b20c9aa1c0859b429604312c.php",
+  "sha256": "56e8eadbb86ec6cc61fae12265857cec27698be0405d94c0f15c2c1d8d94841e",
+  "bytes": 1048,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Once+upon+a+midnight+dreary%2C+while+I%22": {
+  "file": "4dbff862a2a019c8758ffeee.php",
+  "sha256": "3553dcbec99ae3a3d71e4cb90d221a65111a56f2bf4b8cf65527a31e6885e974",
+  "bytes": 6241,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Shall+I%2C+wasting+in+despair%22": {
+  "file": "89fb9368c943fbb84421c872.php",
+  "sha256": "92eb7eb3388f183df7caac36d1ec1eabf53f7602a97f8f1454ab667435a9b384",
+  "bytes": 8167,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Tell+me+not%2C+Sweet%2C+I+am%22": {
+  "file": "1947b5a8168e5c14ba786f0e.php",
+  "sha256": "076f13f2a20c0d662ff316fff45f4f6db5b60d6cd1ce1260b091b15e503715ae",
+  "bytes": 2719,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22When+Love+with+unconfin%C3%A9d+wings%22": {
+  "file": "9481e412d853ffe286afe213.php",
+  "sha256": "8223a78f63f7132267c79f80b2dafe0622db41420cfc9e8ebea2d2cb7d387448",
+  "bytes": 584,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22When+chapman+billies+leave+the+street%22": {
+  "file": "1955653bf54ea0a423fb2653.php",
+  "sha256": "cf105769c28c32d917eb4f344ddb203e049a910de92583bba17ae42522dad086",
+  "bytes": 2708,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22When+the+sheep+are+in+the+fauld%22": {
+  "file": "5be3536f70157bb6e2f23496.php",
+  "sha256": "a90c7b4e49e139fcd2197cc741367b7c9860262c12c568735741a8d6d693cfba",
+  "bytes": 9573,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Woman+much+missed%2C+how+you+call%22": {
+  "file": "85fb9053596b7adf4d76ce75.php",
+  "sha256": "19ca5721b4e22fc4980c727afd13dd16f1d6b67a249c6f47e868f285f6b3d59e",
+  "bytes": 592,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Ye+banks+and+braes%2C+and+streams%22": {
+  "file": "4bdc359acc331c11ce3551c0.php",
+  "sha256": "0a716374a14e4e65e988e8a5cbcd4a22d9c65281269f44525e7c94eb25bc1f7c",
+  "bytes": 6897,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=0&srsearch=%22Yet+once+more%2C+O+ye+Laurels%22": {
+  "file": "67dc30880e3a1cc6f0bbc538.php",
+  "sha256": "47e7243d869e6e0f5e08cd732228b943449f5acfa1058ac7ff125eeabb9b8d59",
+  "bytes": 438,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22%E2%80%99Twas+the+night+before+Christmas%2C+when+all%22": {
+  "file": "dac602e27f872be41d47f891.php",
+  "sha256": "9024a3e842997ab14448ee41f9a6024dce5e04eadb7318b694ee20da1c4dbe15",
+  "bytes": 5904,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Ae+fond+kiss%2C+and+then+we%22": {
+  "file": "62712fbce18ae51106d15763.php",
+  "sha256": "f071ac721403998ec3a79cc5b913a7a1cf0bd767774aba8d1c10fad5d18c9f4e",
+  "bytes": 6619,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Calm+was+the+day%2C+and+through+the%22": {
+  "file": "026d22c0a9855f4707e2fed4.php",
+  "sha256": "7e5dec7fbf567dbdd9332f4a9cf392a38fff0afc6fae9a2ff87b3f2150fc9f2c",
+  "bytes": 678,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Complacencies+of+the+peignoir%2C+and+late%22": {
+  "file": "a0a8873d06490c6cbfcdcfc5.php",
+  "sha256": "90e52386af45a8b8adfbe2ead0cbffa5691777bca0236bdc3ce63598e8395d71",
+  "bytes": 657,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Go%2C+for+they+call+you%2C+shepherd%22": {
+  "file": "a4cf9f524bf983f265152c17.php",
+  "sha256": "9783c302ccab32f07cd12895580f600814f6925468bb09c38d3db9b7927615ab",
+  "bytes": 2913,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22I+know+what+the+caged+bird%22": {
+  "file": "279c07cfa8bb3d0e6964f1a4.php",
+  "sha256": "72a84c36d87cbab48fa446fb7493351822edab40415ea8e5fa2828c88c55760b",
+  "bytes": 2148,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22If+aught+of+oaten+stop%2C+or%22": {
+  "file": "9dd5f28f943834a17bb741f0.php",
+  "sha256": "2ad3d61ae066d4bb938e3df39cd2d781d2542ecd29362b9124847242acb1661d",
+  "bytes": 2849,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22If+we+must+die%2C+let+it+not%22": {
+  "file": "a1a5c0744df994e92777757f.php",
+  "sha256": "4dd53a3168f48b53ce343ced9872ad1c881670cdc317a38d285321ee9f800751",
+  "bytes": 2368,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Just+now+the+lilac+is+in%22": {
+  "file": "674c9d4b8c1a9b041679ebd3.php",
+  "sha256": "d77f469f636cb4fd15e4f82d10bafd595d66d8398ecedc2ec691e9c43be38c7a",
+  "bytes": 1219,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Maud+Muller+on+a+summer%E2%80%99s+day%22": {
+  "file": "27f11c5f41d2c6d85e5fd951.php",
+  "sha256": "c67896aa8c68d9d53c9907ca189374039a81643ae176ada83b9f1a5c8bc2180c",
+  "bytes": 634,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22O+what+can+ail+thee%2C+knight%22": {
+  "file": "30a2363f3705f0c17edfd0d3.php",
+  "sha256": "bcf8c2483641520181fdb305684085e6547a6138ddfd29baa33d1c3a0c48c10d",
+  "bytes": 3013,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Of+Nelson+and+the+North%22": {
+  "file": "0b2c3a310f7694b1557af2b5.php",
+  "sha256": "5d98977e5c3e6e54f050dcc864a2d3ca544850f812f9347b289e957315c41340",
+  "bytes": 2616,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Once+upon+a+midnight+dreary%2C+while+I%22": {
+  "file": "ae4b694513c8228d0ee8fc0e.php",
+  "sha256": "e7c0513dd3957a1e5cf75b8672f529c71090ba037a3295f6c2c5c7f3a076b88b",
+  "bytes": 7756,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Shall+I%2C+wasting+in+despair%22": {
+  "file": "254894456bfdc2a3e596c50c.php",
+  "sha256": "3643f5935c3aa73614d486041523f48f25d1c818ba19ffceb172ae3d4b96abb8",
+  "bytes": 9119,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Tell+me+not%2C+Sweet%2C+I+am%22": {
+  "file": "b41b8f9ce552e03e664f4a2a.php",
+  "sha256": "723476fb312eaa126d4d4ae0297017453215aee9ebf8c21ca08330dc86e46a85",
+  "bytes": 6629,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22When+Love+with+unconfin%C3%A9d+wings%22": {
+  "file": "9a8b139c1b13256ad8873d0a.php",
+  "sha256": "cbd5e1a8a51d582426219b07834a58563de4da448ae636055f475c43ef378fcf",
+  "bytes": 1157,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22When+chapman+billies+leave+the+street%22": {
+  "file": "36b40f77239314a7e3416013.php",
+  "sha256": "e446cccad641efef285f5f1687a05e1c690b928094b8638ab252eec153cde5fa",
+  "bytes": 1131,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22When+the+sheep+are+in+the+fauld%22": {
+  "file": "ea8c8e287ee255920bc2e727.php",
+  "sha256": "8e04638029f1156f76c5957aaa86e57c612cccc3d74e5bef0bdb5331bcaeb6ff",
+  "bytes": 14392,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Woman+much+missed%2C+how+you+call%22": {
+  "file": "b8a6ef595d6906ad5a6125ff.php",
+  "sha256": "2b5f4bf86ba8e088cd8f4bf20a7e3378bb66cf4c56aed5b30b4a009590ea7b08",
+  "bytes": 1152,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Ye+banks+and+braes%2C+and+streams%22": {
+  "file": "32f81198ea2d0ad52cee280d.php",
+  "sha256": "114174e2e9faa07285b6b3defc847188b2cbdac4a374182c508bbe1f52c64737",
+  "bytes": 12894,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Yet+once+more%22+Laurels": {
+  "file": "26403cd829d37690ae8894d7.php",
+  "sha256": "f52958f638312b2d5762b8cacef6f332f7304ba6a82796b8bd261fd31cf499bb",
+  "bytes": 4288,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=30&srnamespace=104&srsearch=%22Yet+once+more%2C+O+ye+Laurels%22": {
+  "file": "cde14f6e51a0252344e810fb.php",
+  "sha256": "902cca7e817f6a50f4d8792849156a3af5a33274bf962050b5424135f702f2a6",
+  "bytes": 4421,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=4&srnamespace=0&srprop=&srsearch=%22Aloof+upon+the+day%E2%80%99s+immeasured+dome%22": {
   "file": "9ee60b5d3a414c0356f6b3f5.php",
@@ -10619,6 +11219,36 @@
   "bytes": 1119,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F452": {
+  "file": "ac7f2c22efb5c382caff00ec.php",
+  "sha256": "abbbb13ce6e353c9bf7707353a8d530f452f4aa16be906ff3598f200bd4fb7b9",
+  "bytes": 4061,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F453": {
+  "file": "f5b9c522bc2a49f4902e4e77.php",
+  "sha256": "efe6eec127185bb6bb2fbd5db9b057a61778d50806277f298c0a57449f81407d",
+  "bytes": 5420,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F454": {
+  "file": "a1dc95b3abc3f2f9216474a8.php",
+  "sha256": "83a15fea87efd7b189fce4e8c2c080b4282b8c44d904e2e2efce8386ff0afffa",
+  "bytes": 5089,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F455": {
+  "file": "13f607d92c329800226331ca.php",
+  "sha256": "94f4b90fc6ad3ade329f7602d18a7ebef96c565430290975ab283fd8d2eca62a",
+  "bytes": 5837,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F456": {
+  "file": "9ca1c15755342efc2cb5cdcd.php",
+  "sha256": "40bde7165a6c5fcf7850737e5b8111a3f37ec0d28780e642d037e94566eafdde",
+  "bytes": 5923,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3A1914+%26+other+poems+%281915%29.djvu": {
   "file": "53b48882cebc823cb9315d85.php",
   "sha256": "a7131cf8d875959a339b34aa92539c303dd89750045f8da755f801d4adf51df0",
@@ -10643,6 +11273,18 @@
   "bytes": 864,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ABreton+Wither+Browne.djvu": {
+  "file": "c344cd4c5919b7c50187cd13.php",
+  "sha256": "a5390299913d1d9cbe0885402343b0b3c831d1d2ad4cdf2788900a9f8ce90ca6",
+  "bytes": 848,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ACaroling+Dusk.pdf": {
+  "file": "a4ad1c9ff4b26aebe3546bda.php",
+  "sha256": "04ce87340db6125c16db267c04c345904b2bb26e437e47bfd77344d33dd615f5",
+  "bytes": 1392,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AChicago+Poems.djvu": {
   "file": "3f10218edc9b40ec5b8323c0.php",
   "sha256": "4f336c4ff7c819a3b14f0abc16031a56ff33295b9486954ac6cc33e79846a411",
@@ -10666,6 +11308,12 @@
   "sha256": "c2f9b7348ab81e18556e4174480579c015f9fd9fb9a7dfa0c0599ed606c1618a",
   "bytes": 965,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AEmily+Dickinson+Poems+%281890%29.djvu": {
+  "file": "c66619d953c4d0945fef72db.php",
+  "sha256": "c69bd97dd49b139451aebc0d8ff5c279069db8df4b71d6f626d09d8bf96d0c88",
+  "bytes": 1230,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AEmily+Dickinson+Poems+-+second+series+%281891%29.djvu": {
   "file": "bcf6d6eff97a16fc1265b801.php",
@@ -10757,6 +11405,12 @@
   "bytes": 931,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AMichael+Robartes+and+the+Dancer+%281920%29.djvu": {
+  "file": "d3a341331c31f73961d8800d.php",
+  "sha256": "ce7977f258ee1c037a990134f6bd626041eedb5ead2be6e614552c966f634872",
+  "bytes": 2140,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AOxford+Book+of+English+Verse+1250-1900.djvu": {
   "file": "2fbfcef20e2a299d96638ad8.php",
   "sha256": "ff3b266e110dfd778e1752a6e4ee661f70b6818eea958117b58d713aadf03341",
@@ -10792,6 +11446,12 @@
   "sha256": "713fa65dffe280900604ada3b59c961edf8a3b8cd1f9e3b9783dbb94458a7bb1",
   "bytes": 1131,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3APoems+%28Clement+C.+Moore%29.djvu": {
+  "file": "6ec10f88a1413934c4ed023f.php",
+  "sha256": "18d05f70b6551a28d045e10795ba5f5e8f85d8f63791e52cd9d884400bd895a9",
+  "bytes": 1049,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3APoems+For+Our+Children+%281830%29.djvu": {
   "file": "db9e0bca1d9f55765462e38d.php",
@@ -10901,6 +11561,18 @@
   "bytes": 988,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+Complete+Poetical+Works+of+John+Milton.djvu": {
+  "file": "03007b0b0588e2ed5d76d014.php",
+  "sha256": "bd8995a6a07488028d251d903bada45c78cff1cadd397f4eff248592505568e2",
+  "bytes": 1114,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+Dial+%28Volume+69%29.djvu": {
+  "file": "f474fa175fa841a7ee1492dc.php",
+  "sha256": "d61de588a99d52df6623626831a3ffeda80d16375298962843feef8713f902db",
+  "bytes": 2457,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+Hundred+Best+Poems+%28lyrical%29+in+the+English+language+-+second+series.djvu": {
   "file": "b70d83182899537254295424.php",
   "sha256": "8432b94bae6e09c5545ec95601bcf32afb35b537864823a3549c07713d30b4ad",
@@ -10919,6 +11591,12 @@
   "bytes": 1043,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+Works+of+the+Late+Edgar+Allan+Poe+%28Volume+II%29.djvu": {
+  "file": "252215f8ef27cbe68e1b2a17.php",
+  "sha256": "f9fb36b1be7d0d15407871789c5b3c1f516c213ee1b26a38510f6fc7fe171943",
+  "bytes": 1275,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+book+of+American+negro+poetry.djvu": {
   "file": "1f77d35a9d053869b4a5eb07.php",
   "sha256": "d7767f5726b5096cdbbfe506122b87975b5291168f0014286934620150041856",
@@ -10930,6 +11608,24 @@
   "sha256": "91b27230cc96bd0ba4d09ca267a0f62f3c9b244f4f766acb52caf3ab2abe02f5",
   "bytes": 1004,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+complete+poems+of+Paul+Laurence+Dunbar.pdf": {
+  "file": "8fdbfb9f5aed346967ca682a.php",
+  "sha256": "85a509f7a92daf056a4bf984de5a2c7de019bd7ad5c12bb6fe71b52e26ff04b0",
+  "bytes": 1571,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
+  "file": "bc95192b190ef2c24cd5a3b7.php",
+  "sha256": "6c0296bdb09cf87834e4b6b3a677405e836c4699d430b2eb78ac51377e8c0038",
+  "bytes": 1223,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+poetical+works+of+Robert+Burns.djvu": {
+  "file": "48990dfedadc24adb2cdd7c6.php",
+  "sha256": "1a581405a663622eedb7ad38ace7016930475ef9af7d695f6a2199e3e512effa",
+  "bytes": 2372,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+poetical+works+of+Thomas+Campbell.djvu": {
   "file": "2911b59205fae062a44cc34b.php",
@@ -10961,11 +11657,65 @@
   "bytes": 895,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AWorks+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "2c0b8914f626d0ed1872f0be.php",
+  "sha256": "65b152ec9d8d86464c5833eadc211dd950cd1fb479582df69f139a5a9dbe277a",
+  "bytes": 1907,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AYeats+The+tower.pdf": {
   "file": "ea2d6ab5f3ec5841d4067cfd.php",
   "sha256": "379fc35cdad3eb70064876e78715da76009cbb8a31deba307fb07aaef3087a8d",
   "bytes": 951,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3ABreton+Wither+Browne.djvu%2F42": {
+  "file": "aaa2cd6fe9236e5327735f1f.php",
+  "sha256": "490b9809a2f1acff36dbf2ecb70413d119eac9df9c3d86fe5056f430b2005947",
+  "bytes": 1771,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3ABreton+Wither+Browne.djvu%2F43": {
+  "file": "87ef61e9fe219e5bc01d3784.php",
+  "sha256": "75d16fad8f4f57f22cc1d7fdaad3aa6a8847cc315a6b83c837844b062216e124",
+  "bytes": 2279,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3AEmily+Dickinson+Poems+%281890%29.djvu%2F146": {
+  "file": "962fbe9340f43859da515b05.php",
+  "sha256": "6a2e87b248347bfffcbd929650355afc32c4175bce6a676107dbdc4c2e3fc9c1",
+  "bytes": 901,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3AThe+complete+poems+of+Paul+Laurence+Dunbar.pdf%2F30": {
+  "file": "172bc18a20e5282db57232c2.php",
+  "sha256": "ee684d2865ca1ce7517d680c4b81e89ef44c5a6296a1257563d6602cc2edf20a",
+  "bytes": 2786,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F452": {
+  "file": "5dde1748d937248d6cfbb85f.php",
+  "sha256": "1a9b30c101e439f8e624bf21349108c6d3cbc5516716eb40e0f8876717e869eb",
+  "bytes": 4098,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F457": {
+  "file": "4128dfd63a7294801e956c8a.php",
+  "sha256": "be34e5848b6a04659e26afeaa2fef059447a0f7084c002ea06e224009c45ec08",
+  "bytes": 4841,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Caroling+Dusk%2FSympathy": {
+  "file": "6bb1f30f39647d4948a779b2.php",
+  "sha256": "f9dd225e265116f7f7a68598a0e3b9a79f6f6b300ad27cac099110a2810d5cc4",
+  "bytes": 147,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3ABreton+Wither+Browne.djvu%2F42%7CPage%3ABreton+Wither+Browne.djvu%2F43": {
+  "file": "a2a6d719348e1c6bc98afc3e.php",
+  "sha256": "b5a83c74f6911e03942fdef899571a55a0c56d20245220d220d805273196a1af",
+  "bytes": 290,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F103%7CPage%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu%2F104": {
   "file": "823b324d6fae6a3d6c4c871a.php",
@@ -11093,6 +11843,12 @@
   "bytes": 240,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AMichael+Robartes+and+the+Dancer+%281920%29.djvu%2F22%7CPage%3AMichael+Robartes+and+the+Dancer+%281920%29.djvu%2F23%7CPage%3AMichael+Robartes+and+the+Dancer+%281920%29.djvu%2F24": {
+  "file": "e9215abe175863c002e9d07d.php",
+  "sha256": "e8365f782091bac87e3b7bfa46dc4dbe7e57ab90f4de41542a497ba4fd211b63",
+  "bytes": 471,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3APoems+by+William+Wordsworth+%281815%29+Volume+1.djvu%2F388%7CPage%3APoems+by+William+Wordsworth+%281815%29+Volume+1.djvu%2F389": {
   "file": "1772fa69e1f22a4a4817a207.php",
   "sha256": "925d3a69fc5983f0a265840d4a52d8679651c3dd3f78d61a26ac57a93b2d2625",
@@ -11117,11 +11873,29 @@
   "bytes": 177,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AThe+Dial+%28Volume+69%29.djvu%2F546": {
+  "file": "e8f8cc488e08cc62f45636d9.php",
+  "sha256": "4ab8a0fd9433b6ce1487e0fd72011261b00a5059fd27e4a352795fd1b4b4f3de",
+  "bytes": 161,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AThe+University+Hymn+Book.djvu%2F142": {
   "file": "c8127776c637187a3e9063c9.php",
   "sha256": "e2d2bb037fd73eb2c6a7296b16ebed7b683b9c3c383ef5eb356cf0d65f44d753",
   "bytes": 171,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F250%7CPage%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F251%7CPage%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F252": {
+  "file": "20270eb9e5f1aa419808d6d5.php",
+  "sha256": "dbdaf428c3ca540117f44d209e2b215313dfae8b3be921b15f5b7e1fe1b49588",
+  "bytes": 482,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F452%7CPage%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F453%7CPage%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F454": {
+  "file": "67a982987346931343b6f85b.php",
+  "sha256": "d316894b061d0bafee6850f38bf3a8ad36b3de043aec841ea3860588ddaefc3a",
+  "bytes": 450,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=The+Witch-Maid%2C+and+Other+Verses%2FMy+Country": {
   "file": "360dcd236340a56a79ee45c3.php",
@@ -12299,6 +13073,18 @@
   "bytes": 562038,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/2/2/0/0/22001/": {
+  "file": "5101843d0b03b534e4993327.bin",
+  "sha256": "779282fd67a78dcaba0882197c443ae48113b8adebbb749b3ba8fa2f3bf480cd",
+  "bytes": 852,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/2/2/0/0/22001/22001-8.txt": {
+  "file": "73aa6d89cc2bb36b159f17fc.txt",
+  "sha256": "39aa154423437a30c383468d1bfb920a8f1002176134c7809716159c007612a7",
+  "bytes": 101390,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/2/2/4/0/22403/": {
   "file": "6611fe63aef09512533c8fea.bin",
   "sha256": "bf67c02dbf376e802c4ba8d50b5ea7ae7dafc467859e2968881ef783a94f9089",
@@ -12442,6 +13228,18 @@
   "sha256": "e530d2d57838762866e468fa5ae3b6e2767ecb15a248895266ce201f2048da6d",
   "bytes": 715552,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/6/7/2678/": {
+  "file": "7fce5d21578ee4e1ad41c136.bin",
+  "sha256": "21c14e0448dd0526a79cb56124ee552e381fe3bb5e16a1f0133b8fc1e5a8c939",
+  "bytes": 496,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/2/6/7/2678/2678-0.txt": {
+  "file": "8d691b01b33468bb48491b87.txt",
+  "sha256": "69ffa811d8d3c62a9e5b3c9b372042ff3dd438bd374394a0d3738f9d3c953e0b",
+  "bytes": 64822,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/2/7/4/9/27494/": {
   "file": "955c3c06c0b8aa6dca7f538d.bin",
@@ -13343,6 +14141,18 @@
   "bytes": 146343,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/7/0/703/": {
+  "file": "c46b3afdd60222550287ccba.bin",
+  "sha256": "3ca44b450f0986057bc1a8cf80224fda553d88ae04e211078d4845143581c6aa",
+  "bytes": 484,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/7/0/703/703.txt": {
+  "file": "dab1a01b2326d8bdb4378802.txt",
+  "sha256": "e1e49b88c69494c8d50dfa3fa1d795bf30cb07f6133c37c7142c3e4d7aed1496",
+  "bytes": 424112,
+  "fetched": "2026-12-07"
+ },
  "https://gutenberg.pglaf.org/7/2/7/7275/": {
   "file": "16f8c678913fffb7af785de2.bin",
   "sha256": "6d4be7f725fbaaef1f052ab9694d14ee133775fdea9ecc3c895e941f255b2458",
@@ -13366,6 +14176,18 @@
   "sha256": "626e12b1aacce5d0ad2c1d5bf2d181ea14ed6825b9db027b72d6df32a59d5819",
   "bytes": 61291,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/7/2/9/8/72987/": {
+  "file": "e90febce5da0b69351833f7d.bin",
+  "sha256": "c06953ee4ecb1c7a5b0776fe40cd3b05f65141d09bf41a3be19af13c14ee94dd",
+  "bytes": 392,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/7/2/9/8/72987/72987-0.txt": {
+  "file": "ef5bed729336725449b89655.txt",
+  "sha256": "6e0f510485d1d41ed135301f9938eacdd30754089ffaa4529c0a0b137593dc5f",
+  "bytes": 35898,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/7/4/0/7409/": {
   "file": "03659ef93d06fffecb7ccff8.bin",

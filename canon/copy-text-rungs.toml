@@ -1,0 +1,152 @@
+# Copy-text rung for each poem the rules settle (docs/expansion-plan.md §3.4 rule 1).
+# rung: a lifetime edition of the poet's own work; b first collected edition, named editor, after death;
+# c standard edition by 1930; d Oxford Book of English Verse; e other anthology.
+# highest_available = true records that the rungs above were searched (searched = what was found).
+# Rule 2 (copy-text-stands) applies only while `source` is the poem's current copy-text source.
+
+[poem."claude-mckay/if-we-must-die"]
+rung = "a"
+source = "ws:Harlem Shadows (1922).djvu"
+edition = "Harlem Shadows (1922), McKay's own collection, published in his lifetime (died 1948, poet file)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: Harlem Shadows; two anthologies. No later lifetime collection of his own is in the public domain"
+
+[poem."clement-clarke-moore/a-visit-from-st-nicholas"]
+rung = "a"
+source = "ws:Poems (Clement C. Moore).djvu"
+edition = "Poems (1844), Moore's own collection, published in his lifetime (died 1863)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: Poems (1844); anthologies; newspaper and almanac printings"
+
+[poem."edgar-allan-poe/the-raven"]
+rung = "c"
+source = "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu"
+edition = "The Works of the Late Edgar Allan Poe, vol. II (1859 printing of the collected edition)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: rung (a), The Raven and Other Poems (1845), is on Wikisource only as an unscanned transcription; the rule calls for a scan-backed edition for Poe. Other hits: periodical, anthologies, the 1884 illustrated edition"
+
+[poem."edmund-spenser/calm-was-the-day-and-through-the-trembling"]
+rung = "c"
+source = "ws:Works of Edmund Spenser - 1857.djvu"
+edition = "The Works of Edmund Spenser (Philadelphia, W. P. Hazard, 1857)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no 1596 printing on Wikisource; Oxford Book of English Verse scan is the 1931 impression; Golden Treasury is rung (e)"
+
+[poem."emily-dickinson/the-chariot"]
+rung = "b"
+source = "ws:Emily Dickinson Poems (1890).djvu"
+edition = "Poems (1890), ed. T. W. Higginson and Mabel Loomis Todd, the first collected edition, after Dickinson's death (1886)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and the later Complete Poems"
+
+[poem."george-wither/shall-i-wasting-in-despair"]
+rung = "c"
+source = "ws:Breton Wither Browne.djvu"
+edition = "Selected Poetry of George Wither in Pastoral Poems (Breton); Selected Poetry (Wither); Pastoral Poetry (Browne) (Hull, J. R. Tutin, 1906), an edition of the poet's selected poetry"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime printing (Fidelia, Faire Virtue) on Wikisource; Oxford Book scan is the 1931 impression; Golden Treasury is rung (e)"
+
+[poem."john-greenleaf-whittier/maud-muller"]
+rung = "c"
+source = "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu"
+edition = "The Complete Poetical Works (Houghton, Mifflin, 1895), published after Whittier's death (1892)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: only this edition on Wikisource"
+
+[poem."john-keats/la-belle-dame-sans-merci"]
+rung = "c"
+source = "ws:Keats - Poetical Works, DeWolfe, 1884.djvu"
+edition = "The Poetical Works of John Keats (Boston, DeWolfe, Fiske, 1884)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: Keats printed the poem only in a periodical in his lifetime; hits: this edition and the Oxford Book (1931 impression)"
+
+[poem."john-milton/lycidas"]
+rung = "c"
+source = "ws:Comus and other poems - Milton (1906).djvu"
+edition = "Comus and other poems (Cambridge University Press, 1906)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: Poems (1673) is on Wikisource but its Lycidas pages are not transcribed; the Complete Poetical Works (1899) pages are unproofread OCR"
+
+[poem."matthew-arnold/dover-beach"]
+rung = "c"
+source = "ws:The poetical works of Matthew Arnold, 1897.djvu"
+edition = "The Poetical Works of Matthew Arnold (Crowell, 1897), published after Arnold's death (1888)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and a critical study; no lifetime edition (New Poems, 1867) on Wikisource"
+
+[poem."matthew-arnold/the-scholar-gipsy"]
+rung = "c"
+source = "ws:The poetical works of Matthew Arnold, 1897.djvu"
+edition = "The Poetical Works of Matthew Arnold (Crowell, 1897), published after Arnold's death (1888)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime edition on Wikisource; this is the scan-backed edition (the earlier PG copy-text, Macmillan 1890, has no scan)"
+
+[poem."paul-laurence-dunbar/sympathy"]
+rung = "c"
+source = "pg:18338"
+edition = "The Complete Poems of Paul Laurence Dunbar (Dodd, Mead), published after Dunbar's death (1906)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: Lyrics of the Hearthside (1899) is not on Wikisource or Project Gutenberg"
+
+[poem."robert-burns/ae-fond-kiss"]
+rung = "c"
+source = "ws:The poetical works of Robert Burns.djvu"
+edition = "The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: printed in Burns's lifetime only in a song collection; no Currie (1800) on Wikisource; other hits are song books"
+
+[poem."robert-burns/highland-mary"]
+rung = "c"
+source = "ws:The poetical works of Robert Burns.djvu"
+edition = "The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: first printed after Burns's death in a song collection; no Currie (1800) on Wikisource; other hits are song books and chapbooks"
+
+[poem."robert-burns/tam-o-shanter"]
+rung = "c"
+source = "ws:The poetical works of Robert Burns.djvu"
+edition = "The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime edition (Poems 1793) or Currie (1800) on Wikisource; other hits are chapbooks"
+
+[poem."rupert-brooke/the-old-vicarage-grantchester"]
+rung = "c"
+source = "ws:1914 & other poems (1915).djvu"
+edition = "1914 and Other Poems (Sidgwick & Jackson, 1915), published after Brooke's death (1915)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the poem is not in his one lifetime collection (Poems, 1911); hits: this and the Collected Poems"
+
+[poem."thomas-campbell/battle-of-the-baltic"]
+rung = "a"
+source = "ws:The poetical works of Thomas Campbell.djvu"
+edition = "The Poetical Works of Thomas Campbell (London, Edward Moxon, 1837), published in Campbell's lifetime (died 1844)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition, Lyra Heroica, the Oxford Book (1931 impression)"
+
+[poem."thomas-hardy/woman-much-missed-how-you-call-to-me"]
+rung = "a"
+source = "ws:Satires of Circumstance (1915).pdf"
+edition = "Satires of Circumstance (Macmillan, 1914), published in Hardy's lifetime (died 1928)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: his later lifetime Collected Poems are not on Wikisource"
+
+[poem."wallace-stevens/complacencies-of-the-peignoir-and-late"]
+rung = "a"
+source = "ws:Harmonium - Wallace Stevens.djvu"
+edition = "Harmonium (1923), Stevens's own collection, published in his lifetime"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the 1931 Harmonium is not yet in the public domain"
+
+[poem."william-butler-yeats/the-second-coming"]
+rung = "a"
+source = "ws:Michael Robartes and the Dancer (1920).djvu"
+edition = "Michael Robartes and the Dancer (Cuala Press, 1920 [1921]), Yeats's own collection, published in his lifetime"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and The Dial (1920), the periodical printing"
+
+[poem."william-collins/to-evening"]
+rung = "c"
+source = "ws:The Poetical Works of William Collins (1830).djvu"
+edition = "The Poetical Works of William Collins (London, William Pickering, 1830; the Aldine edition)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime printing (Odes, 1747) on Wikisource; Oxford Book scan is the 1931 impression"

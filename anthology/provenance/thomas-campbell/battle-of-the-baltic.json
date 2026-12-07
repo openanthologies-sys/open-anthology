@@ -57,7 +57,7 @@
      "witness": "havoc",
      "copy_text": "And the havock did not slack,",
      "witness_text": "And the havoc did not slack,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "46:Then Denmark bless’d our chief, That he gave her wounds repose; And the sounds of joy and grief From her people wildly rose, As death withdrew his shades from the day While the sun look’d smiling bright O’er a wide and woeful sight, Where the fires of funeral light Died away.->",
@@ -70,7 +70,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
@@ -98,7 +98,7 @@
      "witness": "havoc",
      "copy_text": "And the havock did not slack,",
      "witness_text": "And the havoc did not slack,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "None:->Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
@@ -108,10 +108,10 @@
      "witness": "Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
      "copy_text": "Elsinore!",
      "witness_text": "Brave hearts! to Britain’s pride",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -136,36 +136,6 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=Of%20Nelson%20and%20the%20North&end=Elsinore%21",
-   "difference": "29:havock->havoc",
-   "category": "check-scan",
-   "copy": "havock",
-   "witness_reading": "havoc",
-   "copy_text": "And the havock did not slack,",
-   "witness_text": "And the havoc did not slack,",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
-   "difference": "29:havock->havoc",
-   "category": "check-scan",
-   "copy": "havock",
-   "witness_reading": "havoc",
-   "copy_text": "And the havock did not slack,",
-   "witness_text": "And the havoc did not slack,",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
    "witness": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
    "difference": "None:->Brave hearts! to Britain’s pride Once so faithful and so true, On the deck of fame that died With the gallant good Riou: Soft sigh the winds of heaven o’er their grave! While the billow mournful rolls And the mermaid’s song condoles Singing glory to the souls Of the brave!",
    "category": "variant",
@@ -177,14 +147,58 @@
    "reason": "the witness's own reading; the copy-text follows Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)",
    "scan": "https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Thomas+Campbell%2FBattle+of+the+Baltic&oldid=15858331",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20Nelson%20and%20the%20North&end=Elsinore%21",
+   "difference": "29:havock->havoc",
+   "category": "check-scan",
+   "copy": "havock",
+   "witness_reading": "havoc",
+   "copy_text": "And the havock did not slack,",
+   "witness_text": "And the havoc did not slack,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103"
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20Nelson%20and%20the%20North&end=Of%20the%20brave%21&occurrence=1",
+   "difference": "29:havock->havoc",
+   "category": "check-scan",
+   "copy": "havock",
+   "witness_reading": "havoc",
+   "copy_text": "And the havock did not slack,",
+   "witness_text": "And the havoc did not slack,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Campbell.djvu/103"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

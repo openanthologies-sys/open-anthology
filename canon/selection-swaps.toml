@@ -1,0 +1,26 @@
+# Changes to the Core 100 made by override in canon/core-selection.csv, with the reason for each
+# (docs/expansion-plan.md §3.4 rules 1 and 3: a poem with no source on rungs (a)-(d) is replaced).
+# Read by core_report.py.
+
+[[swap]]
+out = "anne-barnard/auld-robin-gray"
+in = "emily-dickinson/because-i-could-not-stop-for-death"
+date = "2026-12-07"
+why = "Auld Robin Gray is on Wikisource and Project Gutenberg only in song books and anthologies (rung e); the 128 version rows show the witnesses print other versions. Dickinson's poem is in Poems (1890), the first collected edition (rung b). Both are women's voices; Dickinson was already a selected poet, so the women-voices floor falls from 5 poets to 4."
+
+[[swap]]
+out = "richard-lovelace/to-lucasta-going-to-the-wars"
+in = "matthew-arnold/dover-beach"
+date = "2026-12-07"
+why = "Lovelace's Lucasta (1649) is not transcribed from a scan on Wikisource; Hazlitt's edition (PG 703) is unproofread and undated, and the Oxford Book of English Verse scan and PG text are the 1931 impression, so no source above rung (e) is usable. Dover Beach is in The Poetical Works of Matthew Arnold (1897), rung c."
+
+[[swap]]
+out = "richard-lovelace/to-althea-from-prison"
+in = "william-butler-yeats/the-second-coming"
+date = "2026-12-07"
+why = "As for To Lucasta: no source above rung (e). The Second Coming is in Michael Robartes and the Dancer (Cuala, 1920), Yeats's own collection, rung a, with The Dial (1920) as witness."
+
+[[keep]]
+work = "robert-burns/ae-fond-kiss"
+date = "2026-12-07"
+why = "With Auld Robin Gray out, Highland Mary fills the Scotland floor and the per-poet cap of three would drop Ae Fond Kiss, one of the 21 poems the rules settled."

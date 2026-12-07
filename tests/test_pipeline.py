@@ -164,6 +164,14 @@ class NormalizeTests(unittest.TestCase):
     def test_section_number_starts_a_stanza(self):
         self.assertEqual(normalize.normalize("    I\n    One\n    II\n    Two\n", "pg-text"), "One\n\nTwo\n")
 
+    def test_plate_caption_dropped(self):
+        html = ('<p>So Maggie runs,<br />Wi\' monie an eldritch skreech.</p>'
+                '<figure><img src="x.png" /></figure><div><p>"<i>So Maggie runs</i>,<br />'
+                '<i>Wi\' monie an eldritch skreech</i>."—Page 99.</p></div><p>Now, do thy speedy utmost!</p>')
+        body = normalize.normalize(html, "ws-html")
+        self.assertNotIn("Page 99", body)
+        self.assertEqual(body.count("So Maggie runs"), 1)
+
     def test_footnote_anchors_and_glosses_dropped(self):
         body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
                                    "     drumlie] miry.\n", "pg-text")

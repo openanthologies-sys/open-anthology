@@ -71,7 +71,9 @@ def items() -> list[dict]:
                 "id": gid, "poem": poem, "title": ct.get("title", ""), "level": prov["level"], "line": line,
                 "copy": a.get("copy", ""), "copy_text": a.get("copy_text", ""), "scan": a.get("scan", ""),
                 "edition": ct.get("edition", ""), "source_url": ct.get("page_url") or ct.get("url", ""),
-                "readings": []})
+                "scan_check": None, "readings": []})
+            if a.get("scan_check"):
+                g["scan_check"] = a["scan_check"]
             r = next((r for r in g["readings"] if r["reading"] == a.get("witness_reading", "")), None)
             if r is None:
                 r = {"reading": a.get("witness_reading", ""), "witness_text": a.get("witness_text", ""), "rows": []}
@@ -97,6 +99,12 @@ def _group_rows(prov: dict, poem: str, gid: str) -> list[dict]:
     if not rows:
         raise DecisionError("nothing open for this difference (already decided?)")
     return rows
+
+
+def _punct_split(s: str) -> tuple[str, str, str]:
+    """(leading punctuation, words, trailing punctuation) of a reading."""
+    m = re.match(r"^(\W*)(.*?)(\W*)$", s, re.S)
+    return m.group(1), m.group(2), m.group(3)
 
 
 def decide(gid: str, choice: str, by: str, evidence: str = "", today: str | None = None) -> dict:
@@ -139,9 +147,15 @@ def decide(gid: str, choice: str, by: str, evidence: str = "", today: str | None
     n = int(line)
     if not 1 <= n <= len(verse) or verse[n - 1].strip() != a0.get("copy_text", "").strip():
         raise DecisionError(f"copy-text line {n} has changed since the draft; redraft first")
+    # The emendation corrects words; the copy-text's own punctuation stands (rule 2), so
+    # "mom." against the witness's "morn" emends "mom" to "morn" and keeps the full stop.
+    after = choice
+    pb, pc = _punct_split(before), _punct_split(choice)
+    if pb[1] and pc[1] and (pb[0], pb[2]) != (pc[0], pc[2]) and verse[n - 1].count(pb[1]) == 1:
+        before, after = pb[1], pc[1]
     if verse[n - 1].count(before) != 1:
         raise DecisionError(f"{before!r} does not occur exactly once in line {n}; an emendation must be written by hand")
-    em = {"line": n, "before": before, "after": choice,
+    em = {"line": n, "before": before, "after": after,
           "reason": "the copy-text transcription differs from the printed page; the owner read the page and "
                     "adopted the reading of " + "; ".join(_short_label(prov, a["witness"]) for a in picked),
           "evidence": evidence, "by": by, "on": today}
@@ -153,7 +167,7 @@ def decide(gid: str, choice: str, by: str, evidence: str = "", today: str | None
     prov.setdefault("emendations", []).append(em)
     for a in rows:
         a.update(accepted=True, accepted_by=by, accepted_on=today, decision="witness",
-                 decision_basis=f"emendation {len(prov['emendations'])}: {before!r} -> {choice!r}")
+                 decision_basis=f"emendation {len(prov['emendations'])}: {before!r} -> {after!r}")
     path.write_bytes((head + new_body).encode("utf-8"))
     paths.provenance.write_bytes((json.dumps(prov, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
     A.draft_poem(path, today=today)  # re-collates with the emended text; drafts what is new

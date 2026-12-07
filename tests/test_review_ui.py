@@ -74,6 +74,10 @@ class ReviewUITests(unittest.TestCase):
         self.assertIn("foul contagion spread", body)
         self.assertNotIn("contagian", body)
 
+    def test_emendation_keeps_the_copy_texts_punctuation(self):
+        self.assertEqual(review_ui._punct_split("mom."), ("", "mom", "."))
+        self.assertEqual(review_ui._punct_split("(the"), ("(", "the", ""))
+
     def test_reading_must_be_a_witness_reading_and_name_needed(self):
         g = self.group("contagian")
         with self.assertRaises(review_ui.DecisionError):

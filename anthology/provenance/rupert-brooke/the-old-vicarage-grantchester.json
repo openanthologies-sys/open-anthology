@@ -59,10 +59,10 @@
      "witness": "[Greek: eithe genoímaen]",
      "copy_text": "_εἴθε γενοίμην_ … would I were",
      "witness_text": "[Greek: eithe genoímaen] … would I were",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -80,14 +80,19 @@
    "reason": "the witness's own reading; the copy-text follows Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)",
    "scan": "https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:9484",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

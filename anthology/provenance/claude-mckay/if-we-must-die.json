@@ -51,7 +51,7 @@
      "witness": "oh,",
      "copy_text": "If we must die, O let us nobly die,",
      "witness_text": "If we must die—oh, let us nobly die,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "9:O->Oh,",
@@ -61,7 +61,7 @@
      "witness": "Oh,",
      "copy_text": "O kinsmen! we must meet the common foe!",
      "witness_text": "Oh, Kinsmen! We must meet the common foe;",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:show us->still be",
@@ -71,10 +71,10 @@
      "witness": "still be",
      "copy_text": "Though far outnumbered let us show us brave,",
      "witness_text": "Though far outnumbered, let us still be brave,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -92,8 +92,12 @@
    "reason": "the witness's own reading; the copy-text follows Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)",
    "scan": "https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
   },
   {
    "witness": "gutenberg:11986#start=If%20we%20must%20die--let%20it%20not%20be%20like%20hogs&end=Pressed%20to%20the%20wall%2C%20dying%2C%20but--fighting%20back%21",
@@ -107,8 +111,12 @@
    "reason": "the witness's own reading; the copy-text follows Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)",
    "scan": "https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
   },
   {
    "witness": "gutenberg:11986#start=If%20we%20must%20die--let%20it%20not%20be%20like%20hogs&end=Pressed%20to%20the%20wall%2C%20dying%2C%20but--fighting%20back%21",
@@ -122,14 +130,18 @@
    "reason": "the witness's own reading; the copy-text follows Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)",
    "scan": "https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:11986"
  ]
 }

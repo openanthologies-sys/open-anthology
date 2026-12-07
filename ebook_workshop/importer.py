@@ -276,14 +276,20 @@ def compute_level(prov: dict) -> tuple[int, list[str]]:
     level = 1
     why.append("level 1: " + ct["proofread"])
     agreeing = [w for w in prov["witnesses"] if w["independent"] and w["agrees"]]
+    indep = [w for w in prov["witnesses"] if w["independent"]]
+    q = ct.get("page_qualities") or []
+    if not indep and ct["format"] == "ws-html" and q and min(q) == 4:
+        # plan §3.4 rule 5: no independent witness exists; a copy-text validated on every page
+        why.append('level 2: basis = "validated-scan" (no independent witness; every scan page validated, quality 4)')
+        prov["basis"] = "validated-scan"
+        return 2, why
+    prov.pop("basis", None)
     if not agreeing:
-        indep = [w for w in prov["witnesses"] if w["independent"]]
         why.append("not level 2: " + ("independent witness has unresolved substantive differences"
                                       if indep else "no independent witness"))
         return level, why
     level = 2
     why.append("level 2: agrees with " + ", ".join(w["source"] for w in agreeing))
-    q = ct.get("page_qualities") or []
     if ct["format"] == "ws-html" and q and min(q) == 4:
         why.append("level 3: Wikisource scan pages all validated (quality 4)")
         return 3, why

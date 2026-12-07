@@ -1,0 +1,120 @@
+{
+ "poem": "matthew-arnold/dover-beach",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:The poetical works of Matthew Arnold, 1897.djvu@250-252#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night.&title=DOVER%20BEACH.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poetical+works+of+Matthew+Arnold%2C+1897.djvu%22+from%3D250+to%3D252+%2F%3E&title=The+poetical+works+of+Matthew+Arnold%2C+1897.djvu",
+  "sha256": "4bdf76fb2e4e5effdadbdc379b0d8327586b304867c8725030e91f05be00eb95",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/matthew-arnold/dover-beach.1.ws.html",
+  "source": "ws:The poetical works of Matthew Arnold, 1897.djvu",
+  "edition": "Matthew Arnold, The Poetical Works of Matthew Arnold (Boston and New York, Thomas Y. Crowell & Company, 1897)",
+  "edition_year": 1897,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Matthew_Arnold,_1897.djvu&oldid=14750603 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Matthew Arnold, 1897.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Dover Beach",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/251",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/252"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/250"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:27739#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/7/7/3/27739/27739-8.txt",
+   "sha256": "7815bfcf3c6652adcce066415fc2a1b2ca53adce2ab3d840d8632d4a401f236f",
+   "excerpt": "sources/excerpts/matthew-arnold/dover-beach.2.pg.txt",
+   "source": "pg:27739",
+   "edition": "POETICAL WORKS OF MATTHEW ARNOLD First Complete Edition printed September 1890. Reprinted November and December 1890. July 1891. POETICAL WORKS OF MATTHEW ARNOLD London MacMillan And Co. and New York 1891",
+   "family": "pg:27739",
+   "independent": true,
+   "lines": [
+    37,
+    37
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "8:sand,->land,",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "sand,",
+     "witness": "land,",
+     "copy_text": "Where the sea meets the moon-blanched sand,",
+     "witness_text": "Where the sea meets the moon-blanch’d land,",
+     "status": "accepted"
+    },
+    {
+     "key": "16:Ægean,->Ægæan,",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Ægean,",
+     "witness": "Ægæan,",
+     "copy_text": "Heard it on the Ægean, and it brought",
+     "witness_text": "Heard it on the Ægæan, and it brought",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:27739#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night.",
+   "difference": "8:sand,->land,",
+   "category": "variant",
+   "copy": "sand,",
+   "witness_reading": "land,",
+   "copy_text": "Where the sea meets the moon-blanched sand,",
+   "witness_text": "Where the sea meets the moon-blanch’d land,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows ",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/252",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  },
+  {
+   "witness": "gutenberg:27739#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night.",
+   "difference": "16:Ægean,->Ægæan,",
+   "category": "spelling",
+   "copy": "Ægean,",
+   "witness_reading": "Ægæan,",
+   "copy_text": "Heard it on the Ægean, and it brought",
+   "witness_text": "Heard it on the Ægæan, and it brought",
+   "proposal": "copy",
+   "reason": "spelling only: 'Ægean,' in the copy-text edition, 'Ægæan,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Matthew_Arnold%2C_1897.djvu/252",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-07"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:27739",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

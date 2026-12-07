@@ -30,7 +30,13 @@ class AdjudicateTests(unittest.TestCase):
                         self.assertTrue(a.get("accepted_by") and a["accepted_by"] != A.DRAFTER)
                         self.assertTrue(a.get("accepted_on"))
                         if a["accepted_by"] == "rule":
-                            self.assertEqual(a.get("rule"), A.RULES.get(a.get("category")))
+                            if a.get("rule") == A.COPY_STANDS:  # plan §3.4 rules 2 and 4
+                                self.assertIn(a.get("category"), ("variant", "version", "check-scan"))
+                                self.assertIn(a.get("rung"), tuple(A.RUNG_ORDER))
+                                if a["category"] == "check-scan":
+                                    self.assertTrue(a.get("scan_checked"))
+                            else:
+                                self.assertEqual(a.get("rule"), A.RULES.get(a.get("category")))
                     if a.get("category") in ("version", "check-scan"):
                         self.assertIsNone(a.get("proposal"))
 

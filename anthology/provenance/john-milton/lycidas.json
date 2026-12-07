@@ -101,7 +101,7 @@
      "witness": "thy",
      "copy_text": "Wash far away, where ere they bones are hurld,",
      "witness_text": "Wash far away, where ere thy bones are hurld,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -722,7 +722,7 @@
      "witness": "where’er thy",
      "copy_text": "Wash far away, where ere they bones are hurld,",
      "witness_text": "Wash far away,—where’er thy bones are hurl’d;",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "159:deny’d,->denied,",
@@ -2055,21 +2055,6 @@
   },
   {
    "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
-   "difference": "127:contagian->contagion",
-   "category": "check-scan",
-   "copy": "contagian",
-   "witness_reading": "contagion",
-   "copy_text": "Rot inwardly and foul contagian spread:",
-   "witness_text": "Rot inwardly, and foul contagion spread:",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
    "difference": "155:they->thy",
    "category": "variant",
    "copy": "they",
@@ -2080,23 +2065,12 @@
    "reason": "the witness's own reading; the copy-text follows John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)",
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
-  },
-  {
-   "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
-   "difference": "127:contagian->contagion",
-   "category": "check-scan",
-   "copy": "contagian",
-   "witness_reading": "contagion",
-   "copy_text": "Rot inwardly and foul contagian spread:",
-   "witness_text": "Rot inwardly, and foul contagion spread:",
-   "proposal": null,
-   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
-   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
   },
   {
    "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
@@ -2110,8 +2084,56 @@
    "reason": "the witness's own reading; the copy-text follows John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)",
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/67",
    "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": false
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  },
+  {
+   "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
+   "difference": "127:contagian->contagion",
+   "category": "check-scan",
+   "copy": "contagian",
+   "witness_reading": "contagion",
+   "copy_text": "Rot inwardly and foul contagian spread:",
+   "witness_text": "Rot inwardly, and foul contagion spread:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": false,
+   "scan_check": {
+    "verdict": "disagrees",
+    "page": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
+    "matches": "contagion",
+    "checked_by": "Claude (agent)",
+    "checked": "2026-12-07"
+   }
+  },
+  {
+   "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
+   "difference": "127:contagian->contagion",
+   "category": "check-scan",
+   "copy": "contagian",
+   "witness_reading": "contagion",
+   "copy_text": "Rot inwardly and foul contagian spread:",
+   "witness_text": "Rot inwardly, and foul contagion spread:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": false,
+   "scan_check": {
+    "verdict": "disagrees",
+    "page": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
+    "matches": "contagion",
+    "checked_by": "Claude (agent)",
+    "checked": "2026-12-07"
+   }
   }
  ],
  "scan_checks": [],
