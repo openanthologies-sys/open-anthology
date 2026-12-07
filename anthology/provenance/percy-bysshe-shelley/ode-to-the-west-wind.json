@@ -1,0 +1,169 @@
+{
+ "poem": "percy-bysshe-shelley/ode-to-the-west-wind",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Prometheus Unbound; a lyrical drama in four acts with other poems/Ode to the West Wind@11182000#start=O%2C%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11182000&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3d580de58bd6ce0ae44f33aae964c4d0939bc8f04ab3e25b92af8e0612192122",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/percy-bysshe-shelley/ode-to-the-west-wind.1.ws.html",
+  "source": "ws:Prometheus Unbound - Shelley.djvu",
+  "edition": "Percy Bysshe Shelley, Prometheus Unbound; a lyrical drama in four acts with other poems (1820)",
+  "edition_year": 1820,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Prometheus_Unbound_-_Shelley.djvu&oldid=11207851 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Prometheus Unbound - Shelley.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Ode to the West Wind",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Prometheus Unbound - Shelley.djvu/192",
+   "Page:Prometheus Unbound - Shelley.djvu/193",
+   "Page:Prometheus Unbound - Shelley.djvu/194",
+   "Page:Prometheus Unbound - Shelley.djvu/195",
+   "Page:Prometheus Unbound - Shelley.djvu/196"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Prometheus+Unbound%3B+a+lyrical+drama+in+four+acts+with+other+poems%2FOde+to+the+West+Wind&oldid=11182000"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%E2%80%99s%20being&end=Destroyer%20and%20preserver%3B%20hear%2C%20O%20hear%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/percy-bysshe-shelley/ode-to-the-west-wind.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    70,
+    14
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "15:Thou on whose stream, ’mid the steep sky’s commotion, Loose clouds like earth’s decaying leaves are shed, Shook from the tangled boughs of Heaven and Ocean, Angels of rain and lightning: there are spread On the blue surface of thine airy surge, Like the bright hair uplifted from the head Of some fierce Mænad, even from the dim verge Of the horizon to the zenith’s height The locks of the approaching storm. Thou dirge Of the dying year, to which this closing night Will be the dome of a vast sepulchre, Vaulted with all thy congregated might Of vapours, from whose solid atmosphere Black rain, and fire, and hail will burst: O, hear! Thou who didst waken from his summer dreams The blue Mediterranean, where he lay, Lulled by the coil of his crystalline streams, Beside a pumice isle in Baiæ’s bay, And saw in sleep old palaces and towers Quivering within the wave’s intenser day, All overgrown with azure moss and flowers So sweet, the sense faints picturing them! Thou For whose path the Atlantic’s level powers Cleave themselves into chasms, while far below The sea-blooms and the oozy woods which wear The sapless foliage of the ocean, know Thy voice, and suddenly grow grey with fear, And tremble and despoil themselves: O, hear! If I were a dead leaf thou mightest bear; If I were a swift cloud to fly with thee; A wave to pant beneath thy power, and share The impulse of thy strength, only less free Than thou, O, uncontroulable! If even I were as in my boyhood, and could be The comrade of thy wanderings over heaven, As then, when to outstrip thy skiey speed Scarce seemed a vision; I would ne’er have striven As thus with thee in prayer in my sore need. Oh! lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed! A heavy weight of hours has chained and bowed One too like thee: tameless, and swift, and proud. Make me thy lyre, even as the forest is: What if my leaves are falling like its own! The tumult of thy mighty harmonies Will take from both a deep, autumnal tone, Sweet though in sadness. Be thou, spirit fierce, My spirit! Be thou me, impetuous one! Drive my dead thoughts over the universe Like withered leaves to quicken a new birth! And, by the incantation of this verse, Scatter, as from an unextinguished hearth Ashes and sparks, my words among mankind! Be through my lips to unawakened earth The trumpet of a prophecy! O, wind, If Winter comes, can Spring be far behind?->",
+     "copy_line": 15,
+     "witness_line": null,
+     "copy": "Thou on whose stream, ’mid the steep sky’s commotion, Loose clouds like earth’s decaying leaves are shed, Shook from the tangled boughs of Heaven and Ocean, Angels of rain and lightning: there are spread On the blue surface of thine airy surge, Like the bright hair uplifted from the head Of some fierce Mænad, even from the dim verge Of the horizon to the zenith’s height The locks of the approaching storm. Thou dirge Of the dying year, to which this closing night Will be the dome of a vast sepulchre, Vaulted with all thy congregated might Of vapours, from whose solid atmosphere Black rain, and fire, and hail will burst: O, hear! Thou who didst waken from his summer dreams The blue Mediterranean, where he lay, Lulled by the coil of his crystalline streams, Beside a pumice isle in Baiæ’s bay, And saw in sleep old palaces and towers Quivering within the wave’s intenser day, All overgrown with azure moss and flowers So sweet, the sense faints picturing them! Thou For whose path the Atlantic’s level powers Cleave themselves into chasms, while far below The sea-blooms and the oozy woods which wear The sapless foliage of the ocean, know Thy voice, and suddenly grow grey with fear, And tremble and despoil themselves: O, hear! If I were a dead leaf thou mightest bear; If I were a swift cloud to fly with thee; A wave to pant beneath thy power, and share The impulse of thy strength, only less free Than thou, O, uncontroulable! If even I were as in my boyhood, and could be The comrade of thy wanderings over heaven, As then, when to outstrip thy skiey speed Scarce seemed a vision; I would ne’er have striven As thus with thee in prayer in my sore need. Oh! lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed! A heavy weight of hours has chained and bowed One too like thee: tameless, and swift, and proud. Make me thy lyre, even as the forest is: What if my leaves are falling like its own! The tumult of thy mighty harmonies Will take from both a deep, autumnal tone, Sweet though in sadness. Be thou, spirit fierce, My spirit! Be thou me, impetuous one! Drive my dead thoughts over the universe Like withered leaves to quicken a new birth! And, by the incantation of this verse, Scatter, as from an unextinguished hearth Ashes and sparks, my words among mankind! Be through my lips to unawakened earth The trumpet of a prophecy! O, wind, If Winter comes, can Spring be far behind?",
+     "witness": "",
+     "copy_text": "Thou on whose stream, ’mid the steep sky’s commotion,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/percy-bysshe-shelley/ode-to-the-west-wind.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    70,
+    70
+   ],
+   "identical_lines": 42,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "47:uncontroulable!->uncontrollable!",
+     "copy_line": 47,
+     "witness_line": 47,
+     "copy": "uncontroulable!",
+     "witness": "uncontrollable!",
+     "copy_text": "Than thou, O, uncontroulable! If even",
+     "witness_text": "Than Thou, O uncontrollable! If even",
+     "status": "open"
+    },
+    {
+     "key": "50:thy skiey->the skyey",
+     "copy_line": 50,
+     "witness_line": 50,
+     "copy": "thy skiey",
+     "witness": "the skyey",
+     "copy_text": "As then, when to outstrip thy skiey speed",
+     "witness_text": "As then, when to outstrip the skyey speed",
+     "status": "open"
+    },
+    {
+     "key": "53:Oh!->O",
+     "copy_line": 53,
+     "witness_line": 53,
+     "copy": "Oh!",
+     "witness": "O",
+     "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
+     "witness_text": "O lift me as a wave, a leaf, a cloud!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2621#start=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/percy-bysshe-shelley/ode-to-the-west-wind.4.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    70,
+    70
+   ],
+   "identical_lines": 43,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "47:uncontroulable!->uncontrollable!",
+     "copy_line": 47,
+     "witness_line": 47,
+     "copy": "uncontroulable!",
+     "witness": "uncontrollable!",
+     "copy_text": "Than thou, O, uncontroulable! If even",
+     "witness_text": "Than thou, O uncontrollable! If even",
+     "status": "open"
+    },
+    {
+     "key": "53:Oh!->O!",
+     "copy_line": 53,
+     "witness_line": 53,
+     "copy": "Oh!",
+     "witness": "O!",
+     "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
+     "witness_text": "O! lift me as a wave, a leaf, a cloud!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

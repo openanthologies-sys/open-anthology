@@ -1,0 +1,55 @@
+{
+ "poem": "john-keats/the-last-sonnet",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-keats_poetry#the-last-sonnet?file=text%2Fpoetry.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-keats_poetry/master/src/epub/text/poetry.xhtml",
+  "sha256": "705b8d091756a764f75cda52c1c3ce01e9deaf0f49b48b6cc8c26e3ad549c8f9",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-keats/the-last-sonnet.1.se.xml",
+  "source": "se:john-keats_poetry",
+  "edition": "The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+  "edition_year": 1900,
+  "edition_evidence": "https://archive.org/details/completepoetical01keat (title page and copyright page 'Copyright, 1900'; named in the SE content.opf dc:source)",
+  "family": "se:john-keats_poetry",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "The Last Sonnet",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/completepoetical01keat",
+   "https://catalog.hathitrust.org/Record/005261190"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Bright%20Star%2C%20would%20I%20were%20steadfast%20as%20thou%20art--&end=And%20so%20live%20ever--or%20else%20swoon%20to%20death.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-keats/the-last-sonnet.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:66619"
+ ]
+}

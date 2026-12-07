@@ -1,0 +1,44 @@
+{
+ "poem": "william-cullen-bryant/thanatopsis",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Bryant, 1821)/Thanatopsis@12351835#start=To%20him%20who%20in%20the%20love%20of%20Nature%20holds&end=About%20him%2C%20and%20lies%20down%20to%20pleasant%20dreams.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12351835&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "44b8b36ae55d7d1ffdde76045e9e080bf5ec0c1ce44b71399cda41663bf6b6ee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-cullen-bryant/thanatopsis.1.ws.html",
+  "source": "ws:Poems (Bryant, 1821).djvu",
+  "edition": "William Cullen Bryant, Poems, ed. Hilliard and Metcalf (Cambridge, 1821)",
+  "edition_year": 1821,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Bryant,_1821).djvu&oldid=12355767 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Bryant, 1821).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Thanatopsis",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Bryant, 1821).djvu/48",
+   "Page:Poems (Bryant, 1821).djvu/49",
+   "Page:Poems (Bryant, 1821).djvu/50",
+   "Page:Poems (Bryant, 1821).djvu/51"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Bryant%2C+1821%29%2FThanatopsis&oldid=12351835"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

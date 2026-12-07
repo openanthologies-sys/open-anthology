@@ -1,0 +1,132 @@
+{
+ "poem": "thomas-moore/the-light-of-other-days",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems That Every Child Should Know/The Light of Other Days@13155762#start=Oft%20in%20the%20stilly%20night&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13155762&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2c03b605617d4a14172b8c28e7bbfebfd8ae9ca839b504dd88f10e1ec0565587",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-moore/the-light-of-other-days.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Light of Other Days",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/304",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/305"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FThe+Light+of+Other+Days&oldid=13155762"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Oft%2C%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-moore/the-light-of-other-days.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=Oft%2C%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-moore/the-light-of-other-days.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=Oft%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/thomas-moore/the-light-of-other-days.4.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:has->hath",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "has",
+     "witness": "hath",
+     "copy_text": "Ere slumber’s chain has bound me,",
+     "witness_text": "Ere Slumber’s chain hath bound me,",
+     "status": "open"
+    },
+    {
+     "key": "12:has->hath",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "has",
+     "witness": "hath",
+     "copy_text": "Ere slumber’s chain has bound me,",
+     "witness_text": "Ere Slumber’s chain hath bound me,",
+     "status": "open"
+    },
+    {
+     "key": "26:has->hath",
+     "copy_line": 26,
+     "witness_line": 26,
+     "copy": "has",
+     "witness": "hath",
+     "copy_text": "Ere slumber’s chain has bound me,",
+     "witness_text": "Ere Slumber’s chain hath bound me,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619, pg:19221",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

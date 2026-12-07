@@ -1,0 +1,172 @@
+{
+ "poem": "william-blake/night",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/Night@16427239#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%27er%20the%20fold",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427239&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "459d6fe0ec0deb85a0f05c1008a0adc95ae637b91bd8ad0d26f43562fbc318a3",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-blake/night.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Night",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/20",
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/21"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Innocence%2FNight&oldid=16427239"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%E2%80%99er%20the%20fold.%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-blake/night.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    48,
+    48
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 31,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:groves,->grove,",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "groves,",
+     "witness": "grove,",
+     "copy_text": "Farewell green fields and happy groves,",
+     "witness_text": "Farewell, green fields and happy grove,",
+     "status": "open"
+    },
+    {
+     "key": "11:moves->move",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "moves",
+     "witness": "move",
+     "copy_text": "Where lambs have nibbled, silent moves",
+     "witness_text": "Where lambs have nibbled, silent move",
+     "status": "open"
+    },
+    {
+     "key": "16:And->On",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "And",
+     "witness": "On",
+     "copy_text": "And each sleeping bosom.",
+     "witness_text": "On each sleeping bosom.",
+     "status": "open"
+    },
+    {
+     "key": "39:Is->Are",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is driven away,",
+     "witness_text": "Are driven away",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/william-blake/night.3.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    48,
+    48
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 29,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:groves,->grove,",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "groves,",
+     "witness": "grove,",
+     "copy_text": "Farewell green fields and happy groves,",
+     "witness_text": "Farewell, green fields and happy grove,",
+     "status": "open"
+    },
+    {
+     "key": "10:took->ta’en",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "took",
+     "witness": "ta’en",
+     "copy_text": "Where flocks have took delight;",
+     "witness_text": "Where flocks have ta’en delight;",
+     "status": "open"
+    },
+    {
+     "key": "11:moves->move",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "moves",
+     "witness": "move",
+     "copy_text": "Where lambs have nibbled, silent moves",
+     "witness_text": "Where lambs have nibbled, silent move",
+     "status": "open"
+    },
+    {
+     "key": "16:And->On",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "And",
+     "witness": "On",
+     "copy_text": "And each sleeping bosom.",
+     "witness_text": "On each sleeping bosom.",
+     "status": "open"
+    },
+    {
+     "key": "39:Is->Are",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is driven away,",
+     "witness_text": "Are driven away",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

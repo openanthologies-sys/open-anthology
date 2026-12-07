@@ -1,0 +1,37 @@
+{
+ "poem": "charles-wesley/o-for-a-thousand-tongues-to-sing",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 95@10477507#start=O%20for%20a%20thousand%20tongues%20to%20sing&end=Be%20saved%20by%20sov%27reign%20grace.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10477507&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "614f68c4c7cb7566af8cf54771bd78f88d074c10684c3006a8c9ff4b289c21e3",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/charles-wesley/o-for-a-thousand-tongues-to-sing.1.ws.html",
+  "source": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "edition": "A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)",
+  "edition_year": 1863,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Selection_of_Hymns_Used_in_the_Parish_Church,_and_the_Church_of_the_Holy_Trinity,_Ulverston,_Ed._by_R._Daniel.djvu&oldid=16339970 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "O for a thousand tongues to sing",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu/70"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Selection+of+Hymns%2C+Used+in+the+Parish+Church%2C+and+the+Church+of+the+Holy+Trinity%2C+Ulverston%2FHymn+95&oldid=10477507"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

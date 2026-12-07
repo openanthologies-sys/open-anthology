@@ -23,6 +23,18 @@
   "enwiki": "Alfred, Lord Tennyson",
   "wikisource": "Author:Alfred Tennyson"
  },
+ "andrew-marvell": {
+  "name": "Andrew Marvell",
+  "sort_name": "Marvell, Andrew",
+  "born": 1621,
+  "died": 1678,
+  "wikidata": "Q365935",
+  "description": "English poet and politician (1621–1678)",
+  "birthplace": "Winestead",
+  "deathplace": "London",
+  "enwiki": "Andrew Marvell",
+  "wikisource": "Author:Andrew Marvell"
+ },
  "anne-barnard": {
   "name": "Anne Barnard",
   "sort_name": "Barnard, Anne",
@@ -70,6 +82,54 @@
   "deathplace": "Flat Rock",
   "enwiki": "Carl Sandburg",
   "wikisource": "Author:Carl August Sandburg"
+ },
+ "carolina-nairne": {
+  "name": "Carolina Nairne",
+  "sort_name": "Nairne, Carolina",
+  "born": 1766,
+  "died": 1845,
+  "wikidata": "Q5044865",
+  "description": "Scottish songwriter",
+  "birthplace": "",
+  "deathplace": "",
+  "enwiki": "Carolina Nairne",
+  "wikisource": "Author:Carolina Nairne"
+ },
+ "caroline-keppel": {
+  "name": "Caroline Keppel",
+  "sort_name": "Keppel, Caroline",
+  "born": 1737,
+  "died": 1769,
+  "wikidata": "Q42796899",
+  "description": "British aristocrat",
+  "birthplace": "",
+  "deathplace": "",
+  "enwiki": "",
+  "wikisource": "Author:Caroline Keppel"
+ },
+ "charles-wesley": {
+  "name": "Charles Wesley",
+  "sort_name": "Wesley, Charles",
+  "born": 1707,
+  "died": 1788,
+  "wikidata": "Q349070",
+  "description": "English Methodist and hymn writer (1707-1788)",
+  "birthplace": "Epworth",
+  "deathplace": "London",
+  "enwiki": "Charles Wesley",
+  "wikisource": "Author:Charles Wesley"
+ },
+ "charles-wolfe": {
+  "name": "Charles Wolfe",
+  "sort_name": "Wolfe, Charles",
+  "born": 1791,
+  "died": 1823,
+  "wikidata": "Q2381420",
+  "description": "Irish poet (1791-1823)",
+  "birthplace": "Dublin",
+  "deathplace": "Cóbh",
+  "enwiki": "Charles Wolfe",
+  "wikisource": "Author:Charles Wolfe"
  },
  "christina-rossetti": {
   "name": "Christina Rossetti",
@@ -323,6 +383,18 @@
   "enwiki": "Gerard Manley Hopkins",
   "wikisource": "Author:Gerard Manley Hopkins"
  },
+ "henry-carey": {
+  "name": "Henry Carey",
+  "sort_name": "Carey, Henry",
+  "born": 1687,
+  "died": 1743,
+  "wikidata": "Q1606590",
+  "description": "English composer and playwright (1687-1743)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Henry Carey (writer)",
+  "wikisource": "Author:Henry Carey (1687-1743)"
+ },
  "henry-vaughan": {
   "name": "Henry Vaughan",
   "sort_name": "Vaughan, Henry",
@@ -334,6 +406,30 @@
   "deathplace": "Monmouthshire",
   "enwiki": "Henry Vaughan",
   "wikisource": "Author:Henry Vaughan"
+ },
+ "isaac-watts": {
+  "name": "Isaac Watts",
+  "sort_name": "Watts, Isaac",
+  "born": 1674,
+  "died": 1748,
+  "wikidata": "Q537034",
+  "description": "English hymnwriter, theologian and logician (1674-1748)",
+  "birthplace": "Southampton",
+  "deathplace": "London",
+  "enwiki": "Isaac Watts",
+  "wikisource": "Author:Isaac Watts"
+ },
+ "john-bunyan": {
+  "name": "John Bunyan",
+  "sort_name": "Bunyan, John",
+  "born": 1628,
+  "died": 1688,
+  "wikidata": "Q108206",
+  "description": "English writer and preacher (1628–1688)",
+  "birthplace": "Elstow",
+  "deathplace": "London",
+  "enwiki": "John Bunyan",
+  "wikisource": "Author:John Bunyan"
  },
  "john-clare": {
   "name": "John Clare",
@@ -419,6 +515,18 @@
   "enwiki": "John Suckling (poet)",
   "wikisource": "Author:John Suckling"
  },
+ "jonathan-swift": {
+  "name": "Jonathan Swift",
+  "sort_name": "Swift, Jonathan",
+  "born": 1667,
+  "died": 1745,
+  "wikidata": "Q41166",
+  "description": "Anglo-Irish satirist and essayist (1667–1745)",
+  "birthplace": "Dublin",
+  "deathplace": "Dublin",
+  "enwiki": "Jonathan Swift",
+  "wikisource": "Author:Jonathan Swift"
+ },
  "josuah-sylvester": {
   "name": "Josuah Sylvester",
   "sort_name": "Sylvester, Josuah",
@@ -455,6 +563,18 @@
   "enwiki": "Laurence Binyon",
   "wikisource": "Author:Robert Laurence Binyon"
  },
+ "leigh-hunt": {
+  "name": "Leigh Hunt",
+  "sort_name": "Hunt, Leigh",
+  "born": 1784,
+  "died": 1859,
+  "wikidata": "Q655213",
+  "description": "British critic, essayist, poet and writer (1784-1859)",
+  "birthplace": "Southgate",
+  "deathplace": "Putney",
+  "enwiki": "Leigh Hunt",
+  "wikisource": "Author:James Henry Leigh Hunt"
+ },
  "lewis-carroll": {
   "name": "Lewis Carroll",
   "sort_name": "Carroll, Lewis",
@@ -490,6 +610,18 @@
   "deathplace": "Liverpool",
   "enwiki": "Matthew Arnold",
   "wikisource": "Author:Matthew Arnold"
+ },
+ "oliver-goldsmith": {
+  "name": "Oliver Goldsmith",
+  "sort_name": "Goldsmith, Oliver",
+  "born": 1728,
+  "died": 1774,
+  "wikidata": "Q236236",
+  "description": "Anglo-Irish writer, poet, and physician (d. 1774)",
+  "birthplace": "Elphin",
+  "deathplace": "London",
+  "enwiki": "Oliver Goldsmith",
+  "wikisource": "Author:Oliver Goldsmith"
  },
  "paul-laurence-dunbar": {
   "name": "Paul Laurence Dunbar",
@@ -538,6 +670,18 @@
   "deathplace": "Concord",
   "enwiki": "Ralph Waldo Emerson",
   "wikisource": "Author:Ralph Waldo Emerson"
+ },
+ "reginald-heber": {
+  "name": "Reginald Heber",
+  "sort_name": "Heber, Reginald",
+  "born": 1783,
+  "died": 1826,
+  "wikidata": "Q3271284",
+  "description": "English clergyman, Lord Bishop of Calcutta",
+  "birthplace": "Hodnet Hall",
+  "deathplace": "Tiruchirappalli",
+  "enwiki": "Reginald Heber",
+  "wikisource": "Author:Reginald Heber"
  },
  "richard-crashaw": {
   "name": "Richard Crashaw",
@@ -615,6 +759,18 @@
   "enwiki": "Robert Herrick (poet)",
   "wikisource": "Author:Robert Herrick (1591-1674)"
  },
+ "robert-southey": {
+  "name": "Robert Southey",
+  "sort_name": "Southey, Robert",
+  "born": 1774,
+  "died": 1843,
+  "wikidata": "Q216838",
+  "description": "English romantic poet (1774–1843)",
+  "birthplace": "Bristol",
+  "deathplace": "Keswick",
+  "enwiki": "Robert Southey",
+  "wikisource": "Author:Robert Southey"
+ },
  "rudyard-kipling": {
   "name": "Rudyard Kipling",
   "sort_name": "Kipling, Rudyard",
@@ -638,6 +794,18 @@
   "deathplace": "Aegean Sea",
   "enwiki": "Rupert Brooke",
   "wikisource": "Author:Rupert Chawner Brooke"
+ },
+ "samuel-johnson": {
+  "name": "Samuel Johnson",
+  "sort_name": "Johnson, Samuel",
+  "born": 1709,
+  "died": 1784,
+  "wikidata": "Q183266",
+  "description": "English writer and lexicographer (1709–1784)",
+  "birthplace": "Lichfield",
+  "deathplace": "London",
+  "enwiki": "Samuel Johnson",
+  "wikisource": "Author:Samuel Johnson (1709-1784)"
  },
  "samuel-taylor-coleridge": {
   "name": "Samuel Taylor Coleridge",
@@ -725,6 +893,18 @@
   "enwiki": "Thomas Dekker (writer)",
   "wikisource": "Author:Thomas Dekker"
  },
+ "thomas-gray": {
+  "name": "Thomas Gray",
+  "sort_name": "Gray, Thomas",
+  "born": 1716,
+  "died": 1771,
+  "wikidata": "Q315516",
+  "description": "English poet and classical scholar (1716–1771)",
+  "birthplace": "London",
+  "deathplace": "Cambridge",
+  "enwiki": "Thomas Gray",
+  "wikisource": "Author:Thomas Gray (1716-1771)"
+ },
  "thomas-hardy": {
   "name": "Thomas Hardy",
   "sort_name": "Hardy, Thomas",
@@ -748,6 +928,18 @@
   "deathplace": "Madagascar",
   "enwiki": "Thomas Hood",
   "wikisource": "Author:Thomas Hood (1799-1845)"
+ },
+ "thomas-moore": {
+  "name": "Thomas Moore",
+  "sort_name": "Moore, Thomas",
+  "born": 1779,
+  "died": 1852,
+  "wikidata": "Q315346",
+  "description": "Irish poet, singer and songwriter (1779–1852)",
+  "birthplace": "Dublin",
+  "deathplace": "Sloperton Cottage",
+  "enwiki": "Thomas Moore",
+  "wikisource": "Author:Thomas Moore (1779-1852)"
  },
  "thomas-nashe": {
   "name": "Thomas Nashe",
@@ -832,6 +1024,30 @@
   "deathplace": "Chichester",
   "enwiki": "William Collins (poet)",
   "wikisource": "Author:William Collins (1721-1759)"
+ },
+ "william-cowper": {
+  "name": "William Cowper",
+  "sort_name": "Cowper, William",
+  "born": 1731,
+  "died": 1800,
+  "wikidata": "Q315537",
+  "description": "English poet and hymnodist (1731–1800)",
+  "birthplace": "Berkhamsted",
+  "deathplace": "Dereham",
+  "enwiki": "William Cowper",
+  "wikisource": "Author:William Cowper (1731-1800)"
+ },
+ "william-cullen-bryant": {
+  "name": "William Cullen Bryant",
+  "sort_name": "Bryant, William Cullen",
+  "born": 1794,
+  "died": 1878,
+  "wikidata": "Q454840",
+  "description": "American romantic poet and journalist (1794-1878)",
+  "birthplace": "Cummington",
+  "deathplace": "New York City",
+  "enwiki": "William Cullen Bryant",
+  "wikisource": "Author:William Cullen Bryant"
  },
  "william-dunbar": {
   "name": "William Dunbar",

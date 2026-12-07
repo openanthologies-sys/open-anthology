@@ -1,0 +1,37 @@
+{
+ "poem": "john-bunyan/who-would-true-valour-see",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:The Pilgrim's Progress, the Holy War, Grace Abounding Chunk1.djvu@306#start=Who%20would%20true%20valour%20see%2C&end=To%20be%20a%20pilgrim.&end_occurrence=3",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Pilgrim%27s+Progress%2C+the+Holy+War%2C+Grace+Abounding+Chunk1.djvu%22+from%3D306+to%3D306+%2F%3E&title=The+Pilgrim%27s+Progress%2C+the+Holy+War%2C+Grace+Abounding+Chunk1.djvu",
+  "sha256": "1c2739b94c993d6b565d2b490e827c669b6ded27a3108da30c589c5ed3599b59",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/john-bunyan/who-would-true-valour-see.1.ws.html",
+  "source": "ws:The Pilgrim's Progress, the Holy War, Grace Abounding Chunk1.djvu",
+  "edition": "John Bunyan, The Pilgrim's Progress (1902), the Holy War, Grace Abounding (London, Edinburgh, New York, Thomas Nelson & Sons, 1902)",
+  "edition_year": 1902,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Pilgrim's_Progress,_the_Holy_War,_Grace_Abounding_Chunk1.djvu&oldid=16323628 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Pilgrim's Progress, the Holy War, Grace Abounding Chunk1.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Who would true valour see",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Pilgrim's Progress, the Holy War, Grace Abounding Chunk1.djvu/306"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThe_Pilgrim%27s_Progress%2C_the_Holy_War%2C_Grace_Abounding_Chunk1.djvu/306"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

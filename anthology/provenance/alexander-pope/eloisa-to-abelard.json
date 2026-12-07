@@ -1,0 +1,30 @@
+{
+ "poem": "alexander-pope/eloisa-to-abelard",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9413#start=In%20these%20deep%20solitudes%20and%20awful%20cells%2C&end=He%20best%20can%20paint%20them%20who%20shall%20feel%20them%20most.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/4/1/9413/9413-8.txt",
+  "sha256": "103320969e840fcf3212c210c65ba6949a3e46c0c59f462a29ba8789c4b7de57",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/alexander-pope/eloisa-to-abelard.1.pg.txt",
+  "source": "pg:9413",
+  "edition": "THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI.",
+  "edition_year": 1856,
+  "edition_evidence": "PG #9413 transcribed title page (lines copied): THE POETICAL WORKS OF ALEXANDER POPE / VOL. I. / With Memoir, Critical Dissertation, and Explanatory Notes / by THE REV. GEORGE GILFILLAN / M.DCCC.LVI.",
+  "family": "pg:9413",
+  "proofread": "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, David King, and Project Gutenberg Distributed Proofreaders')",
+  "title": "Eloisa to Abelard",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, David King, and Project Gutenberg Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

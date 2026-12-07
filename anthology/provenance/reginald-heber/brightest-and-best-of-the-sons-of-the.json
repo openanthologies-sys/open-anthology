@@ -1,0 +1,81 @@
+{
+ "poem": "reginald-heber/brightest-and-best-of-the-sons-of-the",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 11@10473807#start=Brightest%20and%20best%20of%20the%20sons%20of%20the%20morning%21&end=Dearer%20to%20God%20are%20the%20prayers%20of%20the%20poor.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10473807&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e5cfc93689ad9d2cd7e1d55a51900ec1016c314d1b6c7b35bff3460d21d4a469",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/reginald-heber/brightest-and-best-of-the-sons-of-the.1.ws.html",
+  "source": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "edition": "A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)",
+  "edition_year": 1863,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Selection_of_Hymns_Used_in_the_Parish_Church,_and_the_Church_of_the_Holy_Trinity,_Ulverston,_Ed._by_R._Daniel.djvu&oldid=16339970 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Brightest and best of the sons of the morning",
+  "title_source": "first line",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu/15",
+   "Page:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu/16"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Selection+of+Hymns%2C+Used+in+the+Parish+Church%2C+and+the+Church+of+the+Holy+Trinity%2C+Ulverston%2FHymn+11&oldid=10473807"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=Brightest%20and%20best%20of%20the%20Sons%20of%20the%20morning%21&end=Guide%20where%20our%20Infant%20Redeemer%20is%20laid%21&occurrence=1&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/reginald-heber/brightest-and-best-of-the-sons-of-the.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    20
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "12:and->or",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "and",
+     "witness": "or",
+     "copy_text": "Myrrh from the forest, and gold from the mine?",
+     "witness_text": "Myrrh from the forest, or gold from the mine?",
+     "status": "open"
+    },
+    {
+     "key": "None:->Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
+     "copy_line": null,
+     "witness_line": 17,
+     "copy": "",
+     "witness": "Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
+     "copy_text": "Dearer to God are the prayers of the poor.",
+     "witness_text": "Brightest and best of the Sons of the morning!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "poem": "william-collins/written-in-the-beginning-of-the-year-1746",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of William Collins/Written in the beginning of the Year 1746@14964371#start=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest%2C&end=To%20dwell%20a%20weeping%20hermit%20there%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14964371&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c2a3bc331509a101c1cfa3701914a0ba5645182e295bfa6fd48674c7b798e5ee",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-collins/written-in-the-beginning-of-the-year-1746.1.ws.html",
+  "source": "ws:The Poetical Works of William Collins (1830).djvu",
+  "edition": "William Collins, The Poetical Works of William Collins (London, William Pickering, 1830)",
+  "edition_year": 1830,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Poetical_Works_of_William_Collins_(1830).djvu&oldid=15208564 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Poetical Works of William Collins (1830).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Written in the beginning of the Year 1746",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Poetical Works of William Collins (1830).djvu/118"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+William+Collins%2FWritten+in+the+beginning+of+the+Year+1746&oldid=14964371"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest&end=To%20dwell%2C%20a%20weeping%20hermit%2C%20there%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-collins/written-in-the-beginning-of-the-year-1746.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest&end=To%20dwell%20a%20weeping%20hermit%2C%20there%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-collins/written-in-the-beginning-of-the-year-1746.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:19221"
+ ]
+}

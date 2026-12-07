@@ -1,0 +1,90 @@
+{
+ "poem": "william-wordsworth/she-dwelt-among-th-untrodden-ways",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lyrical Ballads (1800)/Volume 2/Song@13158597#start=She%20dwelt%20among%20th%27%20untrodden%20ways&end=The%20difference%20to%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13158597&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cd9f886e97ac6b3ce741b6560a6a3794183c880918db8c63367edf7aefd21354",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-wordsworth/she-dwelt-among-th-untrodden-ways.1.ws.html",
+  "source": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "edition": "William Wordsworth, Lyrical Ballads, vol. II (London, Biggs and Co. Bristol, 1800)",
+  "edition_year": 1800,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrical_ballads,_Volume_2,_Wordsworth,_1800.djvu&oldid=11249990 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "She dwelt among th’ untrodden ways",
+  "title_source": "first line",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/60"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lyrical+Ballads+%281800%29%2FVolume+2%2FSong&oldid=13158597"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=She%20dwelt%20among%20the%20untrodden%20ways&end=The%20difference%20to%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-wordsworth/she-dwelt-among-th-untrodden-ways.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=She%20dwelt%20among%20the%20untrodden%20ways&end=The%20difference%20to%20me%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-wordsworth/she-dwelt-among-th-untrodden-ways.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 1,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:Oh!->O!",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "Oh!",
+     "witness": "O!",
+     "copy_text": "But she is in her Grave, and Oh!",
+     "witness_text": "But she is in her grave, and O!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

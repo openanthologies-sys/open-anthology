@@ -1,0 +1,43 @@
+{
+ "poem": "william-cowper/the-diverting-history-of-john-gilpin",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of William Cowper (Benham)/The Diverting History of John Gilpin@16459156#start=John%20Gilpin%20was%20a%20citizen&end=May%20I%20be%20there%20to%20see%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16459156&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cb440d0ba01f2d46318b73fded8814580001cbe439fbe9bfc7f874f7f79d4106",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-cowper/the-diverting-history-of-john-gilpin.1.ws.html",
+  "source": "ws:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf",
+  "edition": "William Cowper, The Poetical Works of William Cowper, ed. William Benham (London and New York, MacMillian & Co., 1870)",
+  "edition_year": 1870,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_William_Cowper_(IA_poeticalworksof00cowp).pdf&oldid=16444551 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Diverting History of John Gilpin",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf/390",
+   "Page:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf/391",
+   "Page:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf/392",
+   "Page:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf/393"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+William+Cowper+%28Benham%29%2FThe+Diverting+History+of+John+Gilpin&oldid=16459156"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

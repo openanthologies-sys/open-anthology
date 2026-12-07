@@ -1,0 +1,60 @@
+{
+ "poem": "william-cullen-bryant/to-a-waterfowl",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Bryant, 1821)/To a Waterfowl@12353578#start=Whither%2C%20%E2%80%99midst%20falling%20dew%2C&end=Will%20lead%20my%20steps%20aright.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12353578&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "61b68f13d7f74f4c10693dd69eb75c9b087df33d6808aa263e351c1832c02247",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-cullen-bryant/to-a-waterfowl.1.ws.html",
+  "source": "ws:Poems (Bryant, 1821).djvu",
+  "edition": "William Cullen Bryant, Poems, ed. Hilliard and Metcalf (Cambridge, 1821)",
+  "edition_year": 1821,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Bryant,_1821).djvu&oldid=12355767 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Bryant, 1821).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To a Waterfowl",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems (Bryant, 1821).djvu/34",
+   "Page:Poems (Bryant, 1821).djvu/35"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Bryant%2C+1821%29%2FTo+a+Waterfowl&oldid=12353578"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=Whither%2C%20midst%20falling%20dew%2C&end=Will%20lead%20my%20steps%20aright.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/william-cullen-bryant/to-a-waterfowl.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:2621"
+ ]
+}

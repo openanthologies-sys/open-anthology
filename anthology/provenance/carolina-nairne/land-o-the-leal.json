@@ -1,0 +1,43 @@
+{
+ "poem": "carolina-nairne/land-o-the-leal",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Book of Scottish Song/Land o' the Leal@14272323#start=I%27m%20wearing%20awa%27%2C%20Jean%2C&end=In%20the%20land%20o%27%20the%20leal.&end_occurrence=2&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14272323&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b3946a1bf33efc3be8b58391725b1b50450d428cf1bb6e3fcc403eb4284ccfee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/carolina-nairne/land-o-the-leal.1.ws.html",
+  "source": "ws:The Book of Scottish Song.djvu",
+  "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Book of Scottish Song.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Land o’ the Leal",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The Book of Scottish Song.djvu/109"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FLand+o%27+the+Leal&oldid=14272323"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=I%E2%80%99m%20wearin%E2%80%99%20awa%E2%80%99%2C%20John",
+   "error": "PG #66619: no poem starting like 'I’m wearin’ awa’, John'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

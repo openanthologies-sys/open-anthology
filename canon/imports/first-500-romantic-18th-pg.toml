@@ -1,0 +1,7 @@
+# Copy-texts pointed in poets' Project Gutenberg books by `ebook locate` (50 works searched).
+# Anchors are source lines copied by code. Review table: first-500-romantic-18th-pg-review.md
+
+# The one safe hit written by `ebook locate` (alexander-pope/the-rape-of-the-lock, PG #9413) was removed on review:
+# its span is Canto I only (148 lines) of a five-canto poem. The PG pass ran with the mirror timing out on most
+# large files; the final run was --offline over cached books (see the review table). Copy-texts for this batch
+# are in first-500-romantic-18th-pointed.toml and -ws.toml.

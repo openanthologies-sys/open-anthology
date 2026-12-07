@@ -1,0 +1,100 @@
+{
+ "poem": "william-wordsworth/the-world-is-too-much-with-us-late",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/The world is too much with us; late and soon@14746604#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreathed%20horn.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14746604&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9078a0e49fabb32e812f877e7374c8ba3444f1a6d3bf7f1e6beeda0517822d29",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-wordsworth/the-world-is-too-much-with-us-late.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume01word).pdf&oldid=14757468 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The world is too much with us; late and soon",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume01word).pdf/134"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+1%2FThe+world+is+too+much+with+us%3B+late+and+soon&oldid=14746604"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreath%C3%A8d%20horn.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-wordsworth/the-world-is-too-much-with-us-late.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "13:coming->rising",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "coming",
+     "witness": "rising",
+     "copy_text": "Have sight of Proteus coming from the sea;",
+     "witness_text": "Have sight of Proteus rising from the sea;",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2621#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreathed%20horn.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/william-wordsworth/the-world-is-too-much-with-us-late.3.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "13:coming->rising",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "coming",
+     "witness": "rising",
+     "copy_text": "Have sight of Proteus coming from the sea;",
+     "witness_text": "Have sight of Proteus rising from the sea;",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "poem": "robert-burns/a-red-red-rose",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/A red, red Rose@14217104#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose%2C&end=Tho%27%20it%20were%20ten%20thousand%20mile.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14217104&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "69c219902f2c92f35fdcd4352a9a5e1a4e5bea695b24216e5d9be08ef419cd10",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-burns/a-red-red-rose.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A red, red Rose",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/289"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FA+red%2C+red+Rose&oldid=14217104"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=O%20my%20Luve%E2%80%99s%20like%20a%20red%2C%20red%20rose&end=Tho%E2%80%99%20it%20were%20ten%20thousand%20mile.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-burns/a-red-red-rose.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:bonie->bonnie",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "As fair art thou, my bonie lass,",
+     "witness_text": "As fair art thou, my bonnie lass,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-burns/a-red-red-rose.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->thou",
+     "copy_line": null,
+     "witness_line": 5,
+     "copy": "",
+     "witness": "thou",
+     "copy_text": "As fair art thou, my bonie lass,",
+     "witness_text": "As fair thou art, my bonnie lass,",
+     "status": "open"
+    },
+    {
+     "key": "5:thou,->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "thou,",
+     "witness": "",
+     "copy_text": "As fair art thou, my bonie lass,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "5:bonie->bonnie",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "As fair art thou, my bonie lass,",
+     "witness_text": "As fair thou art, my bonnie lass,",
+     "status": "open"
+    },
+    {
+     "key": "16:Tho’->Though",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Tho’",
+     "witness": "Though",
+     "copy_text": "Tho’ it were ten thousand mile.",
+     "witness_text": "Though it were ten thousand mile.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

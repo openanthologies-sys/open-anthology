@@ -1,0 +1,37 @@
+{
+ "poem": "william-cowper/the-castaway",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of William Cowper (Benham)/The Castaway@13916176#start=Obscurest%20night%20involved%20the%20sky%2C&end=And%20whelmed%20in%20deeper%20gulfs%20than%20he.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13916176&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "21cf2417c03512186d619a18053df627aebaa65ed1dae45eb6805f4058b6d73d",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-cowper/the-castaway.1.ws.html",
+  "source": "ws:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf",
+  "edition": "William Cowper, The Poetical Works of William Cowper, ed. William Benham (London and New York, MacMillian & Co., 1870)",
+  "edition_year": 1870,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_William_Cowper_(IA_poeticalworksof00cowp).pdf&oldid=16444551 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Castaway",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of William Cowper (IA poeticalworksof00cowp).pdf/484"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+William+Cowper+%28Benham%29%2FThe+Castaway&oldid=13916176"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

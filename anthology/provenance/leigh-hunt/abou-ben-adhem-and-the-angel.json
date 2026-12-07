@@ -1,0 +1,37 @@
+{
+ "poem": "leigh-hunt/abou-ben-adhem-and-the-angel",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Leigh Hunt/Abou Ben Adhem and the Angel@14529126#start=Abou%20Ben%20Adhem%20%28may%20his%20tribe%20increase%29&end=And%20lo%21%20Ben%20Adhem%27s%20name%20led%20all%20the%20rest.%5B1%5D",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14529126&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2cd978db93fc3c097a5728d13f456ee86ec954bd3fd453b3674b88109e24ed33",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/leigh-hunt/abou-ben-adhem-and-the-angel.1.ws.html",
+  "source": "ws:The poetical works of Leigh Hunt, containing many pieces now first collected 1849.djvu",
+  "edition": "Leigh Hunt, The Poetical Works of Leigh Hunt (London, Edward Moxon, 1849)",
+  "edition_year": 1849,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Leigh_Hunt,_containing_many_pieces_now_first_collected_1849.djvu&oldid=14766169 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Leigh Hunt, containing many pieces now first collected 1849.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Abou Ben Adhem and the Angel",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Leigh Hunt, containing many pieces now first collected 1849.djvu/92"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Leigh+Hunt%2FAbou+Ben+Adhem+and+the+Angel&oldid=14529126"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

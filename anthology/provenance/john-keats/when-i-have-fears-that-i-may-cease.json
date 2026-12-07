@@ -1,0 +1,107 @@
+{
+ "poem": "john-keats/when-i-have-fears-that-i-may-cease",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-keats_poetry#sonnet-8?file=text%2Fpoetry.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-keats_poetry/master/src/epub/text/poetry.xhtml",
+  "sha256": "705b8d091756a764f75cda52c1c3ce01e9deaf0f49b48b6cc8c26e3ad549c8f9",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-keats/when-i-have-fears-that-i-may-cease.1.se.xml",
+  "source": "se:john-keats_poetry",
+  "edition": "The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+  "edition_year": 1900,
+  "edition_evidence": "https://archive.org/details/completepoetical01keat (title page and copyright page 'Copyright, 1900'; named in the SE content.opf dc:source)",
+  "family": "se:john-keats_poetry",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "When I have fears that I may cease to be",
+  "title_source": "first line",
+  "dc_source": [
+   "https://archive.org/details/completepoetical01keat",
+   "https://catalog.hathitrust.org/Record/005261190"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-keats/when-i-have-fears-that-i-may-cease.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:rich->full",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "rich",
+     "witness": "full",
+     "copy_text": "Hold like rich garners the full-ripen’d grain;",
+     "witness_text": "Hold like full garners the full-ripen’d grain;",
+     "status": "open"
+    },
+    {
+     "key": "7:think->feel",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "think",
+     "witness": "feel",
+     "copy_text": "And think that I may never live to trace",
+     "witness_text": "And feel that I may never live to trace",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/john-keats/when-i-have-fears-that-i-may-cease.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "11:faery->fairy",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "faery",
+     "witness": "fairy",
+     "copy_text": "Never have relish in the faery power",
+     "witness_text": "Never have relish in the fairy power",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}
