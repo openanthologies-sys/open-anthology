@@ -116,13 +116,17 @@ def _span(L: list[str], s: int, max_lines: int = 2500) -> tuple[int, bool]:
     return last, True
 
 
+# index, contents and notes lines, and excerpt headings ("FROM THE MAY QUEEN"), are not the poem's heading
+_NOT_A_HEADING = re.compile(r"(?i)\b(index|contents|notes?)\b|^from\s|^<")
+
+
 def _title_hits(L: list[str], title: str) -> list[int]:
     want = word_chars(title).casefold()
     want = re.sub(r"^(the|a|an) ", "", want)
     out = []
     for i, l in enumerate(L):
         s = l.strip().strip("_").rstrip(".")
-        if not s or len(s) > 90:
+        if not s or len(s) > 90 or _NOT_A_HEADING.search(s):
             continue
         got = re.sub(r"^(the|a|an) ", "", word_chars(s).casefold())
         if got and difflib.SequenceMatcher(None, want, got).ratio() >= 0.9:
@@ -282,6 +286,12 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
     wdp = {r["work"]: r for r in read_csv(SIGNALS / "wikidata-poems.csv")}
     obev = {first_line_key(r["first_line"])[:30]: r for r in read_csv(SIGNALS / f"{OBEV}.csv")}
     labels = {q: r["label"] for q, r in wdp.items() if r.get("label")}
+    from .canon import INDEXERS
+    lasts: dict[str, list[str]] = {}
+    for name in INDEXERS:
+        for r in read_csv(SIGNALS / f"{name}.csv"):
+            if r.get("last_line"):
+                lasts.setdefault(first_line_key(r["first_line"])[:30], []).append(r["last_line"])
     have = set()
     if skip_located:
         from .choose import located
@@ -311,9 +321,15 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
             rows.append(f"| {wid} | none | | | | | | | |")
             continue
         h, tp = hs[0], pages.get(hs[0].ebook, {})
-        ok = not h.loose and h.how.startswith("first line") and h.lines <= 400 and bool(tp.get("years")) and _dp(tp)
+        # where an indexed anthology prints the poem, its last line shows whether the span ran on
+        # into prose or the next poem (or stopped short)
+        want = lasts.get(first_line_key(h.first)[:30], [])
+        fits = not want or any(difflib.SequenceMatcher(None, word_chars(h.last).casefold(),
+                                                       word_chars(x).casefold()).ratio() >= 0.8 for x in want)
+        ok = (not h.loose and h.how.startswith("first line") and h.lines <= 400 and fits and bool(tp.get("years"))
+              and _dp(tp))
         rows.append(f"| {wid} | #{h.ebook} {h.book_title[:40]} | {h.how} | {h.lines} | {tp.get('years', [])[-3:]} | "
-                    f"{h.title_line[:30]!r} | {h.first[:35]!r} .. {h.last[:35]!r} | {'DP' if _dp(tp) else 'no DP credit'} | "
+                    f"{h.title_line[:30]!r}{'' if fits else ' (last line differs from the anthologies)'} | {h.first[:35]!r} .. {h.last[:35]!r} | {'DP' if _dp(tp) else 'no DP credit'} | "
                     f"{'written' if ok else 'review'} |")
         if not ok:
             continue

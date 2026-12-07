@@ -86,6 +86,29 @@ class FetchTests(unittest.TestCase):
         f.get(urls[1])
         self.assertEqual(slept, [1.5])
 
+    def test_cut_off_download_is_retried_then_a_fetch_error(self):
+        import http.client
+
+        tries = []
+
+        def opener(req):
+            tries.append(1)
+            if len(tries) < 3:
+                raise http.client.IncompleteRead(b"part")
+            return FakeResponse(b"whole")
+
+        f = fetch.Fetcher(self.tmp / "c", self.tmp / "m.json", opener=opener, delay=0)
+        f.sleep = lambda s: None
+        self.assertEqual(f.get("https://example.org/a"), b"whole")
+
+        def always(req):
+            raise http.client.IncompleteRead(b"part")
+
+        f = fetch.Fetcher(self.tmp / "c2", self.tmp / "m2.json", opener=always, delay=0)
+        f.sleep = lambda s: None
+        with self.assertRaises(fetch.FetchError):
+            f.get("https://example.org/b")
+
     def test_offline_refuses_network(self):
         f = fetch.Fetcher(self.tmp / "c", self.tmp / "m.json", offline=True)
         with self.assertRaises(fetch.FetchError):

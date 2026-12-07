@@ -169,6 +169,12 @@ class LocateTests(unittest.TestCase):
         for h in ("ODE TO THE WEST WIND", "Mid-Day"):
             self.assertFalse(_numeral_heading(h), h)
 
+    def test_index_and_excerpt_lines_are_not_headings(self):
+        from ebook_workshop.locate import _title_hits
+
+        L = ["GENERAL INDEX OF TITLES", "FROM THE MAY QUEEN", "<Notes>", "MEETING AT NIGHT"]
+        self.assertEqual(_title_hits(L, "Meeting at Night"), [3])
+
     def test_span_stops_at_asterisks(self):
         from ebook_workshop.locate import _span
 

@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import datetime
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -208,6 +209,12 @@ class Fetcher:
                 raise FetchError(f"HTTP {e.code} for {url}") from e
             except urllib.error.URLError as e:
                 raise FetchError(f"{e.reason} for {url}") from e
+            except http.client.HTTPException as e:
+                # a download cut off part way (IncompleteRead): retry after a pause, then give up
+                if attempt < 3:
+                    self.sleep(10.0 * 2**attempt)
+                    continue
+                raise FetchError(f"{type(e).__name__} for {url}") from e
             except (TimeoutError, OSError) as e:
                 raise FetchError(f"{type(e).__name__} for {url}") from e
             finally:
@@ -237,7 +244,14 @@ class Fetcher:
             text = json.dumps(dict(sorted(self.manifest.items())), indent=1, ensure_ascii=False)
             tmp = self.manifest_path.with_suffix(f".{os.getpid()}.tmp")
             tmp.write_text(text + "\n", encoding="utf-8", newline="\n")
-            os.replace(tmp, self.manifest_path)
+            for wait in (0.5,) * 60:  # Windows: a reader may hold the file open for a moment
+                try:
+                    os.replace(tmp, self.manifest_path)
+                    break
+                except PermissionError:
+                    time.sleep(wait)
+            else:
+                os.replace(tmp, self.manifest_path)
 
 
 # ---------------------------------------------------------------- locators
