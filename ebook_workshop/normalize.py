@@ -431,6 +431,16 @@ class EmendationError(ValueError):
     pass
 
 
+def word_occurrences(line: str, words: str) -> list[tuple[int, int]]:
+    """Spans of `words` in `line` as whole words: "he" is not found inside "her" or "the"."""
+    pat = re.escape(words)
+    if words[:1].isalnum():
+        pat = r"(?<!\w)" + pat
+    if words[-1:].isalnum():
+        pat += r"(?!\w)"
+    return [m.span() for m in re.finditer(pat, line)]
+
+
 def apply_emendations(body: str, emendations: list[dict]) -> str:
     """Apply listed changes. Each: line (1-based, counting verse lines only), before, after."""
     lines = body.split("\n")
@@ -440,11 +450,13 @@ def apply_emendations(body: str, emendations: list[dict]) -> str:
         if not 1 <= n <= len(verse_idx):
             raise EmendationError(f"emendation line {n} out of range")
         i = verse_idx[n - 1]
-        if lines[i].count(em["before"]) != 1:
+        found = word_occurrences(lines[i], em["before"])
+        if len(found) != 1:
             raise EmendationError(f"line {n}: {em['before']!r} must occur exactly once in {lines[i]!r}")
         if not em.get("reason") or not em.get("evidence"):
             raise EmendationError(f"line {n}: an emendation needs a reason and evidence")
-        lines[i] = lines[i].replace(em["before"], em["after"])
+        a, b = found[0]
+        lines[i] = lines[i][:a] + em["after"] + lines[i][b:]
     return "\n".join(lines)
 
 

@@ -27,7 +27,7 @@ from pathlib import Path
 from . import adjudicate as A
 from .fetch import REPO, Fetcher, wikisource_api
 from .importer import ANTHOLOGY, Paths, rederive
-from .normalize import apply_emendations
+from .normalize import apply_emendations, word_occurrences
 
 FIRSTPASS = REPO / "build" / "adjudications-firstpass.json"
 
@@ -151,9 +151,9 @@ def decide(gid: str, choice: str, by: str, evidence: str = "", today: str | None
     # "mom." against the witness's "morn" emends "mom" to "morn" and keeps the full stop.
     after = choice
     pb, pc = _punct_split(before), _punct_split(choice)
-    if pb[1] and pc[1] and (pb[0], pb[2]) != (pc[0], pc[2]) and verse[n - 1].count(pb[1]) == 1:
+    if pb[1] and pc[1] and (pb[0], pb[2]) != (pc[0], pc[2]) and len(word_occurrences(verse[n - 1], pb[1])) == 1:
         before, after = pb[1], pc[1]
-    if verse[n - 1].count(before) != 1:
+    if len(word_occurrences(verse[n - 1], before)) != 1:
         raise DecisionError(f"{before!r} does not occur exactly once in line {n}; an emendation must be written by hand")
     em = {"line": n, "before": before, "after": after,
           "reason": "the copy-text transcription differs from the printed page; the owner read the page and "

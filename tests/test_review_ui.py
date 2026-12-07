@@ -79,6 +79,13 @@ class ReviewUITests(unittest.TestCase):
         self.assertEqual(review_ui._punct_split("mom."), ("", "mom", "."))
         self.assertEqual(review_ui._punct_split("(the"), ("(", "the", ""))
 
+    def test_emendation_matches_whole_words(self):
+        from ebook_workshop.normalize import apply_emendations, word_occurrences
+        line = "When I he tangled in her hair"
+        self.assertEqual(len(word_occurrences(line, "he")), 1)  # not the "he" inside "her"
+        em = {"line": 1, "before": "he", "after": "lie", "reason": "r", "evidence": "e"}
+        self.assertEqual(apply_emendations(line, [em]), "When I lie tangled in her hair")
+
     def test_reading_must_be_a_witness_reading_and_name_needed(self):
         g = self.group("contagian")
         with self.assertRaises(review_ui.DecisionError):
