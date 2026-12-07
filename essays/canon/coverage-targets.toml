@@ -21,7 +21,9 @@ min = 25
 [target.outside-europe-and-north-america]
 field = "region"
 not_in = ["europe", "north america"]
+count = "authors"              # distinct authors, not works
 min = 12
+max_works_per_author = 2
 
 [target.women]
 field = "woman"

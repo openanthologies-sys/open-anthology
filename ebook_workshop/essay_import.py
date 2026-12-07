@@ -23,6 +23,7 @@ from pathlib import Path
 from . import prose
 from .extract import Excerpt, ExtractError, extract, extract_se, pg_body, se_raw
 from .fetch import REPO, Fetcher, Locator, parse_locator, pg_text
+from .essay_titles import resolve_title
 from .importer import front_matter
 
 ESSAYS = REPO / "essays"
@@ -87,7 +88,8 @@ def extract_pg_prose(loc: Locator, fetcher: Fetcher) -> Excerpt:
 
 
 def source_lines(spec: str, fetcher: Fetcher) -> tuple[str, list[str]]:
-    """(url, lines) of a source: gutenberg:N, se:<repo>/<file under src/epub/>, wikisource:<title>@<revid>."""
+    """(url, lines) of a source: gutenberg:N, se:<repo>/<file under src/epub/>, wikisource:<title>@<revid>,
+    url:<https://...> (a web page, tags stripped)."""
     from html import unescape
 
     kind, _, rest = spec.partition(":")
@@ -110,6 +112,13 @@ def source_lines(spec: str, fetcher: Fetcher) -> tuple[str, list[str]]:
         text = unescape(re.sub(r"<[^>]+>", "\n", html))
         url = wikisource_api({"action": "parse", "oldid": rev, "prop": "text|revid|displaytitle|templates"})
         return url, [" ".join(l.split()) for l in text.split("\n") if l.strip()]
+    if kind == "url":
+        # a catalogue record or other web page: tags stripped, one "line" per block element or table row
+        html = fetcher.get_text(rest)
+        html = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", html)
+        html = re.sub(r"(?i)</(p|div|li|tr|table|h[1-6]|dt|dd|ul|ol|section|article)>|<br\s*/?>", "\n", html)
+        text = unescape(re.sub(r"<[^>]+>", " ", html))
+        return rest, [" ".join(l.split()) for l in text.split("\n") if l.strip()]
     raise ValueError(f"unknown evidence source {spec!r}")
 
 
@@ -230,7 +239,7 @@ def paths(work_id: str) -> dict[str, Path]:
     }
 
 
-FRONT_KEYS = ["title", "title_source", "published", "published_exact", "pub_evidence", "original_title",
+FRONT_KEYS = ["title", "title_source", "coauthors", "published", "published_exact", "pub_evidence", "original_title",
               "language", "language_name", "region", "translator", "translation_published", "translation_exact", "translation_evidence",
               "edition", "edition_year", "excerpt_of", "source", "source_url", "copy_text", "verified",
               "strand", "themes", "form", "wikidata", "lead", "words"]
@@ -278,7 +287,7 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
         if col["differences"] == 0 and entry.get("witness_independent"):
             level = max(level, 2)
     rec["level"] = level
-    title = entry.get("title") or ex.title
+    title = entry.get("title") or resolve_title(ex.title, prose.parse_body(body))
     meta = {k: entry.get(k, "") for k in FRONT_KEYS}
     meta.update({
         "title": title,
@@ -290,6 +299,9 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
         "words": str(check.words),
         "themes": ", ".join(entry.get("themes", [])),
     })
+    for k in ("translator", "coauthors"):
+        if isinstance(meta.get(k), list):
+            meta[k] = ", ".join(meta[k])
     meta = {k: str(v) for k, v in meta.items() if v not in ("", None, [])}
     if write:
         P["excerpts"].mkdir(parents=True, exist_ok=True)
@@ -303,14 +315,40 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
     return rec
 
 
-def check_year(spec: dict, fetcher: Fetcher, author_qid: str = "") -> dict:
+def as_list(v) -> list[str]:
+    """A slug or a list of slugs (locators ``author``/``translator``/``coauthors``) as a list."""
+    if not v:
+        return []
+    if isinstance(v, str):
+        return [x.strip() for x in v.split(",") if x.strip()]
+    return list(v)
+
+
+def _death_year(e: dict) -> int | None:
+    from . import wikidata as W
+    from .essay_canon import _coarse_year
+
+    val = W.year(e, "P570").value
+    return _coarse_year(e, "P570") if val is None else val
+
+
+def check_year(spec: dict, fetcher: Fetcher, author_qid: str | list[str] = "") -> dict:
     """Confirm a year from its source. Forms (in locators.toml)::
 
         {year = 1841, wikidata = "Q1234"}                 the work's Wikidata item, P577 (or P571)
         {year = 1729, source = "gutenberg:1080", line = "1729", what = "..."}   a line of a source
+        {year = 1841, source = "url:https://...", line = "1841", what = "..."}  a line of a web page
         {year = -348, basis = "author-death"}             written by the author's death (P570)
 
     ``exact = false`` marks an upper bound ("by YEAR"), e.g. a title-page year of a later edition.
+
+    A ``url:`` source is a catalogue record (a library or museum record page); it is fetched through
+    the Fetcher, tags are stripped, and the page is split into lines like any other source. It is
+    evidence for the year only, and the recorded evidence starts "catalogue record <url>" so the
+    report can show it.
+
+    ``author_qid`` (for the death bases) may be a list: a joint work or translation is bounded by
+    the latest death among the people named, and an error names the death year of each.
     """
     from . import wikidata as W
 
@@ -325,46 +363,65 @@ def check_year(spec: dict, fetcher: Fetcher, author_qid: str = "") -> dict:
             raise ExtractError(f"wikidata {q} {prop} gives {got.value} ({got.note}), not {y}")
         out["evidence"] = f"wikidata:{q} {prop}"
     elif spec.get("basis") in ("author-death", "translator-death"):
-        if not author_qid:
+        qids = as_list(author_qid)
+        if not qids:
             raise ExtractError("author-death basis needs the author's QID")
-        e = W.entities(fetcher, [author_qid])[author_qid]
-        got = W.year(e, "P570")
-        val = got.value
-        if val is None:
-            from .essay_canon import _coarse_year
-
-            val = _coarse_year(e, "P570")
+        ents = W.entities(fetcher, qids)
+        deaths = {q: _death_year(ents[q]) for q in qids}
+        missing = [q for q, d in deaths.items() if d is None]
+        if missing:
+            raise ExtractError(f"wikidata {', '.join(missing)} P570 gives no death year")
+        val = max(deaths.values())
         if val != y:
-            raise ExtractError(f"wikidata {author_qid} P570 gives {val}, not {y}")
+            raise ExtractError("; ".join(f"wikidata {q} P570 gives {d}" for q, d in deaths.items())
+                               + ("" if len(qids) == 1 else f" (latest {val})") + f", not {y}")
         out["exact"] = False
         who = "translator" if spec["basis"] == "translator-death" else "author"
-        out["evidence"] = f"wikidata:{author_qid} P570 (made by the {who}'s death)"
+        if len(qids) == 1:
+            out["evidence"] = f"wikidata:{qids[0]} P570 (made by the {who}'s death)"
+        else:
+            out["evidence"] = f"wikidata:{', '.join(qids)} P570 (made by the last {who}'s death)"
         out["basis"] = spec["basis"]
     elif spec.get("source"):
         rec = check_evidence(spec, fetcher)
-        out["evidence"] = f"{spec['source']} line {rec['line_number']}: \"{spec['line']}\"" + (f" ({spec['what']})" if spec.get("what") else "")
+        what = f" ({spec['what']})" if spec.get("what") else ""
+        head = f"catalogue record {spec['source'][4:]}" if spec["source"].startswith("url:") else spec["source"]
+        out["evidence"] = f"{head} line {rec['line_number']}: \"{spec['line']}\"" + what
     else:
         raise ExtractError(f"year {y} has no source")
     return out
 
 
 def resolve_facts(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dict:
-    """Front-matter facts for an entry, each confirmed from its source."""
-    author = people[entry["author"]]
-    pub = check_year(entry["published"], fetcher, author.get("qid", ""))
+    """Front-matter facts for an entry, each confirmed from its source.
+
+    ``author`` is a slug (the folder owner); ``coauthors`` is an optional list of slugs; ``translator``
+    is a slug, ``"anonymous"``, or a list of slugs. Lists are written to the front matter comma-separated."""
+    authors = [entry["author"]] + as_list(entry.get("coauthors"))
+    for a in authors[1:]:
+        if a not in people:
+            raise ExtractError(f"coauthor {a} is not in the people list")
+    pub = check_year(entry["published"], fetcher, [people[a].get("qid", "") for a in authors if people[a].get("qid", "")]
+                     if len(authors) > 1 else people[authors[0]].get("qid", ""))
     facts = {"published": pub["year"], "pub_evidence": pub["evidence"]}
+    if len(authors) > 1:
+        facts["coauthors"] = ", ".join(authors[1:])
     if not pub["exact"]:
         facts["published_exact"] = "no"
-    if entry.get("translator"):
-        anon = entry["translator"] == "anonymous"  # an early printing that names no translator
-        if not anon and (entry["translator"] not in people or not people[entry["translator"]].get("qid")):
-            raise ExtractError(f"translator {entry['translator']} has no Wikidata item")
+    translators = as_list(entry.get("translator"))
+    if translators:
+        anon = translators == ["anonymous"]  # an early printing that names no translator
+        if "anonymous" in translators and not anon:
+            raise ExtractError("anonymous cannot be one of several translators")
+        for t in translators:
+            if not anon and (t not in people or not people[t].get("qid")):
+                raise ExtractError(f"translator {t} has no Wikidata item")
         if not entry.get("translation"):
             raise ExtractError("translation has no year")
         if anon and entry["translation"].get("basis"):
             raise ExtractError("an anonymous translation needs a dated source line")
-        tr = check_year(entry["translation"], fetcher, "" if anon else people[entry["translator"]]["qid"])
-        facts["translator"] = entry["translator"]
+        tr = check_year(entry["translation"], fetcher, "" if anon else [people[t]["qid"] for t in translators])
+        facts["translator"] = ", ".join(translators)
         facts["translation_published"] = tr["year"]
         facts["translation_evidence"] = tr["evidence"]
         if not tr["exact"]:

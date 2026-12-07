@@ -272,7 +272,7 @@ TARGETS = CANON / "coverage-targets.toml"
 SELECTION = CANON / "selection.csv"
 CHOICES = CANON / "choices.toml"
 MAX_WORDS = 20_000
-LONGLIST_HEADER = ["id", "status", "reason", "author", "strand", "themes", "form", "language", "region",
+LONGLIST_HEADER = ["id", "status", "reason", "author", "coauthors", "strand", "themes", "form", "language", "region",
                    "translated", "woman", "published", "period", "words", "level", "translator",
                    "translation_published", "copy_text", "signals", "lead"]
 
@@ -283,6 +283,14 @@ def period(year: int | None) -> str:
     return "before 1600" if year < 1600 else "1600-1799" if year < 1800 else "1800-1899" if year < 1900 else "1900-1930"
 
 
+def row_authors(row: dict) -> list[str]:
+    """The authors of a longlist or selection row: the owner, then the coauthors (list or comma string)."""
+    co = row.get("coauthors") or []
+    if isinstance(co, str):
+        co = [x.strip() for x in co.split(",") if x.strip()]
+    return [row["author"]] + list(co)
+
+
 def longlist_rows(entries: list[dict], results: dict[str, dict], people: dict[str, dict]) -> list[dict]:
     """One row per lead. A located entry's status comes from its dry run (results, by id)."""
     names = {r["slug"]: r for r in read_csv(PEOPLE)}
@@ -291,7 +299,9 @@ def longlist_rows(entries: list[dict], results: dict[str, dict], people: dict[st
         row = {k: e.get(k, "") for k in ("id", "author", "strand", "form", "language", "region", "lead")}
         row["themes"] = "; ".join(e.get("themes", []))
         row["translated"] = "yes" if e.get("translator") else ""
-        row["woman"] = "yes" if set(people.get(e["author"], {}).get("gender", "").split(",")) & FEMALE else ""
+        authors = row_authors({"author": e["author"], "coauthors": e.get("coauthors", "")})
+        row["coauthors"] = ", ".join(authors[1:])
+        row["woman"] = "yes" if any(set(people.get(a, {}).get("gender", "").split(",")) & FEMALE for a in authors) else ""
         if e.get("status"):
             row.update(status=e["status"], reason=e.get("reason", ""))
             rows.append(row)
@@ -328,18 +338,26 @@ def write_longlist(rows: list[dict]) -> None:
     write_csv(LONGLIST, LONGLIST_HEADER, rows)
 
 
+def _targets() -> dict:
+    return tomllib.loads(TARGETS.read_text(encoding="utf-8"))["target"]
+
+
+def _matches(spec: dict, r: dict) -> bool:
+    field_, value = spec["field"], spec.get("value", "yes")
+    if field_ == "themes":
+        return value in [x.strip() for x in r["themes"].split(";")]
+    if field_ == "region":
+        return r["region"] not in spec["not_in"]
+    return r[field_] == value
+
+
 def coverage(rows: list[dict]) -> list[tuple[str, int, int | None, int | None]]:
-    """(axis, count, floor, ceiling) for each target in coverage-targets.toml."""
-    t = tomllib.loads(TARGETS.read_text(encoding="utf-8"))
+    """(axis, count, floor, ceiling) for each target in coverage-targets.toml. A target with
+    ``count = "authors"`` counts the distinct authors of the matching works, not the works."""
     out = []
-    for name, spec in t["target"].items():
-        field_, value = spec["field"], spec.get("value", "yes")
-        if field_ == "themes":
-            n = sum(1 for r in rows if value in [x.strip() for x in r["themes"].split(";")])
-        elif field_ == "region":
-            n = sum(1 for r in rows if r["region"] not in spec["not_in"])
-        else:
-            n = sum(1 for r in rows if r[field_] == value)
+    for name, spec in _targets().items():
+        hits = [r for r in rows if _matches(spec, r)]
+        n = len({a for r in hits for a in row_authors(r)}) if spec.get("count") == "authors" else len(hits)
         out.append((name, n, spec.get("min"), spec.get("max")))
     return out
 
@@ -370,7 +388,8 @@ def check_selection(sel: list[dict]) -> list[str]:
         problems.append(f"{len(sel)} works, not {SIZE}")
     per = {}
     for r in sel:
-        per[r["author"]] = per.get(r["author"], 0) + 1
+        for a in row_authors(r):  # a joint work counts against each of its authors
+            per[a] = per.get(a, 0) + 1
     problems += [f"{a} has {n} works (cap {MAX_PER_AUTHOR})" for a, n in per.items() if n > MAX_PER_AUTHOR]
     if len(per) < MIN_AUTHORS:
         problems.append(f"{len(per)} authors (floor {MIN_AUTHORS})")
@@ -382,6 +401,16 @@ def check_selection(sel: list[dict]) -> list[str]:
             problems.append(f"{name}: {n} (floor {lo})")
         if hi is not None and n > hi:
             problems.append(f"{name}: {n} (ceiling {hi})")
+    for name, spec in _targets().items():
+        cap = spec.get("max_works_per_author")
+        if cap is None:
+            continue
+        works = {}
+        for r in sel:
+            if _matches(spec, r):
+                for a in row_authors(r):
+                    works[a] = works.get(a, 0) + 1
+        problems += [f"{name}: {a} has {n} works (cap {cap} per author)" for a, n in works.items() if n > cap]
     return problems
 
 

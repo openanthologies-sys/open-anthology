@@ -24,6 +24,7 @@ from importlib import resources
 from pathlib import Path
 
 from . import rights
+from .essay_titles import display_title, letters as _title_letters, is_division, resolve_title
 from .epub import BookMeta, Item, Landmark, TocEntry, write_epub, xhtml_page
 from .prose import Block, body_words, parse_body
 from .sources import SourceError, split_front_matter
@@ -116,6 +117,19 @@ class Work:
         return [v.strip() for v in self.meta.get(key, "").split(",") if v.strip()]
 
     @property
+    def coauthors(self) -> list[str]:
+        return self.list("coauthors")
+
+    @property
+    def authors(self) -> list[str]:
+        """Slugs of every author: the folder owner first, then the coauthors."""
+        return [self.author] + self.coauthors
+
+    @property
+    def translators(self) -> list[str]:
+        return self.list("translator")
+
+    @property
     def verified(self) -> int:
         return int(self.meta.get("verified", "0") or 0)
 
@@ -129,7 +143,11 @@ def load_work(path: Path) -> Work:
     for key in ("title", "published", "pub_evidence", "copy_text"):
         if not meta.get(key):
             raise SourceError(path, f"work needs {key}")
-    return Work(path, path.parent.name, path.stem, meta["title"], _int(meta["published"]), meta, parse_body(body))
+    blocks = parse_body(body)
+    title = meta["title"]
+    if meta.get("title_source") == "source heading":
+        title = resolve_title(title, blocks)  # imported before display titles: clean it on load
+    return Work(path, path.parent.name, path.stem, title, _int(meta["published"]), meta, blocks)
 
 
 @dataclass
@@ -155,20 +173,34 @@ class EssayBook:
     def authors(self) -> list[Person]:
         seen = []
         for w in self.works:
-            if w.author not in seen:
-                seen.append(w.author)
+            for a in w.authors:
+                if a not in seen:
+                    seen.append(a)
         return [self.people[s] for s in seen]
 
 
-def rights_work(w: Work, author: Person, translator: Person | None) -> rights.Work:
+def _latest_death(people: "Person | list[Person] | None") -> int | None:
+    """The latest death year among one or several people; None if there are none or any is unknown."""
+    if people is None:
+        return None
+    people = [people] if isinstance(people, Person) else list(people)
+    deaths = [p.died for p in people]
+    return None if not deaths or any(d is None for d in deaths) else max(deaths)
+
+
+def author_names(w: Work, people: dict[str, Person]) -> str:
+    return _join([people[a].name for a in w.authors])
+
+
+def rights_work(w: Work, author: "Person | list[Person]", translator: "Person | list[Person] | None") -> rights.Work:
     return rights.Work(
         published=w.published,
-        died=author.died,
+        died=_latest_death(author),
         edition=w.get("edition"),
         edition_year=_int(w.get("edition_year")),
         poet=w.author,
         translated=bool(w.get("translator")),
-        translator_died=translator.died if translator else None,
+        translator_died=_latest_death(translator),
         translation_published=_int(w.get("translation_published")),
     )
 
@@ -196,12 +228,17 @@ def load(root: Path = ESSAYS, territory: str = "us", selection: Path | None = No
             w = load_work(f)
             if only and f"{w.author}/{w.slug}" not in only:
                 continue
-            tr = w.get("translator")
-            if tr and tr not in people:
-                raise SourceError(f, f"translator {tr!r} has no authors/{tr}.md")
-            ok, why = rights.allowed(territory, w.published, people[w.author].died, as_of,
-                                     work=rights_work(w, people[w.author], people.get(tr)))
-            if ok and tr and not w.get("translation_evidence"):
+            for a in w.coauthors:
+                if a not in people:
+                    raise SourceError(f, f"coauthor {a!r} has no authors/{a}.md")
+            trs = w.translators
+            for t in trs:
+                if t not in people:
+                    raise SourceError(f, f"translator {t!r} has no authors/{t}.md")
+            auth = [people[a] for a in w.authors]
+            ok, why = rights.allowed(territory, w.published, _latest_death(auth), as_of,
+                                     work=rights_work(w, auth, [people[t] for t in trs] if trs else None))
+            if ok and trs and not w.get("translation_evidence"):
                 ok, why = False, "translation year has no translation_evidence"
             if ok and not w.get("pub_evidence"):
                 ok, why = False, "publication year has no pub_evidence"
@@ -238,11 +275,16 @@ def inline(text: str, w: Work | None = None) -> str:
     return out
 
 
+def _join(parts: list[str]) -> str:
+    """"A", "A and B", "A, B and C"."""
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1] if parts else ""
+
+
 def fact_line(w: Work, people: dict[str, Person]) -> str:
-    a = people[w.author]
-    bits = [a.name + (f" ({a.dates})" if a.dates else "")]
-    if a.description:
-        bits[0] += ", " + a.description
+    auth = [people[x] for x in w.authors]
+    bits = [_join([a.name + (f" ({a.dates})" if a.dates else "") for a in auth])]
+    if len(auth) == 1 and auth[0].description:
+        bits[0] += ", " + auth[0].description
     if "author's death" in w.get("pub_evidence", ""):
         pub = f"Written by {year_text(w.published)}"
     elif w.get("published_exact", "yes") != "no":
@@ -252,14 +294,13 @@ def fact_line(w: Work, people: dict[str, Person]) -> str:
     if w.get("original_title"):
         pub += f" as {w.get('original_title')}"
     bits.append(pub)
-    tr = w.get("translator")
-    if tr:
-        t = people[tr]
+    trs = [people[t] for t in w.translators]
+    if trs:
         lang = w.get("language_name")
         when = w.get("translation_published")
         when = f"in print by {when}" if w.get("translation_exact") == "no" else when
-        bits.append(f"Translated{' from the ' + lang if lang else ''} by {t.name}"
-                    + (f" ({t.dates})" if t.dates else "") + f", {when}")
+        bits.append(f"Translated{' from the ' + lang if lang else ''} by "
+                    + _join([t.name + (f" ({t.dates})" if t.dates else "") for t in trs]) + f", {when}")
     if w.get("excerpt_of"):
         bits.append(f"From {w.get('excerpt_of')}")
     bits.append(f"Text: {w.get('source')}")
@@ -271,7 +312,11 @@ def render_blocks(blocks: list[Block], w: Work) -> str:
     body = [b for b in blocks if b.kind != "note"]
     notes = [b for b in blocks if b.kind == "note"]
     # a leading heading that only repeats the title is not printed twice
-    if body and body[0].kind == "h" and _letters(body[0].text) == _letters(w.title):
+    # (nor a bare division heading, "CHAPTER XVII.", that the title was taken from the next heading of)
+    if len(body) > 1 and body[0].kind == "h" and is_division(body[0].text) and body[1].kind == "h" \
+            and _letters(display_title(body[1].text)) == _letters(w.title):
+        body = body[2:]
+    elif body and body[0].kind == "h" and _letters(display_title(body[0].text)) == _letters(w.title):
         body = body[1:]
     i = 0
     while i < len(body):
@@ -314,16 +359,14 @@ def render_blocks(blocks: list[Block], w: Work) -> str:
     return NL.join(out)
 
 
-def _letters(s: str) -> str:
-    return "".join(c for c in s.casefold() if c.isalnum())
+_letters = _title_letters
 
 
 def render_work(w: Work, people: dict[str, Person]) -> str:
-    a = people[w.author]
     return (
         f'<section class="essay" id="{w.anchor}" epub:type="chapter">{NL}'
         f'<h2 class="essay-title">{inline(w.title)}</h2>{NL}'
-        f'<p class="essay-author">{escape(a.name)}</p>{NL}'
+        f'<p class="essay-author">{escape(author_names(w, people))}</p>{NL}'
         f'<p class="fact-line">{inline(fact_line(w, people))}</p>{NL}'
         f'<div class="essay-text">{NL}{render_blocks(w.blocks, w)}{NL}</div>{NL}</section>'
     )
@@ -404,7 +447,7 @@ def build(book: EssayBook, out_dir: Path) -> Path:
         contents.append(f'<p class="toc-period"><a href="part-{n}.xhtml">{escape(part.title)}</a></p>')
         for w in part.works:
             contents.append(f'<p class="toc-poet"><a href="{w.file}">{inline(w.title)}</a> '
-                            f'<span class="toc-dates">({escape(people[w.author].name)}, {w.published if w.published >= 0 else str(-w.published) + " BCE"})</span></p>')
+                            f'<span class="toc-dates">({escape(author_names(w, people))}, {w.published if w.published >= 0 else str(-w.published) + " BCE"})</span></p>')
     for href, label in back:
         contents.append(f'<p class="toc-period"><a href="{href}">{label}</a></p>')
     contents.append("</section>")
@@ -418,12 +461,12 @@ def build(book: EssayBook, out_dir: Path) -> Path:
         entry = TocEntry(part.title, href)
         for w in part.works:
             items.append(Item(_id("w-" + w.anchor), w.file, _page(w.title.replace("_", ""), render_work(w, people), lang)))
-            entry.children.append(TocEntry(f"{w.title.replace('_', '')} ({people[w.author].name})", w.file))
+            entry.children.append(TocEntry(f"{w.title.replace('_', '')} ({author_names(w, people)})", w.file))
         toc.append(entry)
 
     def listing(w: Work) -> str:
         return (f'<p class="index-entry"><a href="{w.file}">{inline(w.title)}</a>'
-                f'<span class="index-detail"> — {escape(people[w.author].name)}, {w.published if w.published >= 0 else str(-w.published) + " BCE"}</span></p>')
+                f'<span class="index-detail"> — {escape(author_names(w, people))}, {w.published if w.published >= 0 else str(-w.published) + " BCE"}</span></p>')
 
     theme_body = ['<section class="index" epub:type="index">', "<h2>Contents by Theme</h2>"]
     for th in THEMES:
@@ -440,11 +483,11 @@ def build(book: EssayBook, out_dir: Path) -> Path:
             strand_body += [listing(w) for w in ws]
     strand_body.append("</section>")
     tr_body = ['<section class="index" epub:type="index">', "<h2>Translators</h2>"]
-    trs = sorted({w.get("translator") for w in works if w.get("translator")}, key=lambda s: people[s].sort_name.casefold())
+    trs = sorted({t for w in works for t in w.translators}, key=lambda s: people[s].sort_name.casefold())
     for t in trs:
         p = people[t]
         tr_body.append(f'<h4 class="index-letter">{escape(p.name)}{" (" + escape(p.dates) + ")" if p.dates else ""}</h4>')
-        tr_body += [listing(w) for w in works if w.get("translator") == t]
+        tr_body += [listing(w) for w in works if t in w.translators]
     tr_body.append("</section>")
 
     src = ['<section class="sources" epub:type="appendix">', "<h2>Sources and Rights</h2>",
@@ -452,10 +495,10 @@ def build(book: EssayBook, out_dir: Path) -> Path:
            "<p>Level 1: the text is taken from a proofread transcription. Level 2: an independent transcription "
            "of the same edition was also compared and agrees word for word, or the differences are counted in the project's records.</p>"]
     for w in works:
-        bits = [f"<i>{inline(w.title)}</i>", escape(people[w.author].name), f"published {year_text(w.published)}"
+        bits = [f"<i>{inline(w.title)}</i>", escape(author_names(w, people)), f"published {year_text(w.published)}"
                 + (f" ({escape(w.get('pub_evidence'))})" if w.get("pub_evidence") else "")]
-        if w.get("translator"):
-            bits.append(f"translation by {escape(people[w.get('translator')].name)}, {w.get('translation_published')} ({escape(w.get('translation_evidence'))})")
+        if w.translators:
+            bits.append(f"translation by {escape(_join([people[t].name for t in w.translators]))}, {w.get('translation_published')} ({escape(w.get('translation_evidence'))})")
         bits.append(f"text: {escape(w.get('source'))}")
         bits.append(f"level {w.verified}")
         src.append(f'<p class="source-entry">{"; ".join(bits)}.</p>')

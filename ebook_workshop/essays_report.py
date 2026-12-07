@@ -48,14 +48,30 @@ INTERPRETATIONS = [
     ("Region", "Region is where the author's tradition originates, read geographically: Augustine "
      "(Roman North Africa, Latin) is tagged europe with the Latin tradition; Zitkala-Ša and the other "
      "Indigenous and African American writers are tagged north america, so they do not count toward the "
-     "outside-Europe-and-North-America floor."),
+     "outside-Europe-and-North-America floor. That floor counts distinct authors, not works, and no "
+     "author in those regions has more than two works (`count = \"authors\"` and "
+     "`max_works_per_author` in coverage-targets.toml)."),
     ("Additions", "Leads with no source were replaced, where possible, by another whole work by the same "
      "author or in the same tradition, recorded as `addition:` in the lead field."),
     ("Not pursued", "A lead whose author already had three located works (E9's cap), or whose sibling "
      "lead was located, was recorded as not-pursued rather than searched further."),
-    ("Joint authorship and joint translation", "The data model names one author and one translator per "
-     "work. Warren and Brandeis's \"The Right to Privacy\" and the Brill-Kuttner Freud were not pursued "
-     "for that reason."),
+    ("Joint authors and translators", "A work has one author who owns its folder and an optional list of "
+     "coauthors (`coauthors = [...]` in the locator, `coauthors:` in the front matter), and one or "
+     "several translators (`translator` as a slug or a list). Each person needs an authors/ file and a "
+     "Wikidata item. The author-death bound uses the latest death among the authors, the translator-death "
+     "bound the latest among the translators; the per-author cap counts a joint work for each author; a "
+     "work is by a woman if any author is; the translators page lists a work under each translator. "
+     "Names are joined \"A and B\" or \"A, B and C\"."),
+    ("Display titles", "A title taken from a source heading is cleaned by a fixed rule: markup, footnote "
+     "marks and trailing full stops are dropped; a heading wholly in capitals is set in title case (small "
+     "words lowercase except first and last, Roman numerals kept, letters after an apostrophe lowercase, "
+     "hyphenated parts capitalised); a mixed-case heading is left as printed. A heading that is only a "
+     "division number (\"CHAPTER XVII.\") takes the short heading that follows it, if any. The raw "
+     "heading stays in the provenance record."),
+    ("Catalogue evidence", "A year may be read from a line of a library or museum catalogue record "
+     "(`source = \"url:https://...\"`); the page is fetched through the cache, tags are stripped, and the "
+     "line must contain the year. Such a record is evidence for the year only; the sources page quotes "
+     "it as \"catalogue record\"."),
     ("Signals", "The \"Writing\" test (§3.1) is checked from data where a signal exists: a Standard Ebooks "
      "edition, or a listing in the contents page of one of five public-domain essay anthologies indexed "
      "under essays/canon/signals/. Wikipedia sitelink counts for works' own articles were not collected "
@@ -79,6 +95,30 @@ def _table(header: list[str], rows: list[list]) -> list[str]:
     return out
 
 
+def year_basis(w: essays.Work) -> str:
+    """"exact", or what the date is a bound on, read from the work's front matter."""
+    if w.get("published_exact", "yes") == "no":
+        return "bound: author death" if "author's death" in w.get("pub_evidence", "") else "bound: edition"
+    if w.get("translation_exact") == "no":
+        return "bound: translator death" if "translator's death" in w.get("translation_evidence", "") else "bound: edition"
+    return "exact"
+
+
+def witness_text(witnesses: list[dict]) -> str:
+    """"none", or how many witnesses were collated and the differences found (provenance record)."""
+    if not witnesses:
+        return "none"
+    done = [x for x in witnesses if "differences" in x]
+    text = f"{len(done)} collated, {sum(x['differences'] for x in done)} differences"
+    failed = sum(1 for x in witnesses if "error" in x)
+    return text + (f"; {failed} failed" if failed else "")
+
+
+def _people(slugs: str, names: dict[str, str]) -> str:
+    parts = [names.get(x.strip(), x.strip()) for x in slugs.split(",") if x.strip()]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1] if parts else ""
+
+
 def build_report() -> str:
     rows = C.read_csv(C.LONGLIST)
     sel = C.read_csv(C.SELECTION) if C.SELECTION.exists() else []
@@ -87,11 +127,16 @@ def build_report() -> str:
     names = {r["slug"]: r["name"] for r in C.read_csv(C.PEOPLE)}
     titles = {}
     levels = {}
+    basis = {}
+    witness = {}
     for p in sorted((essays.ESSAYS / "works").glob("*/*.txt")) if (essays.ESSAYS / "works").exists() else []:
         w = essays.load_work(p)
         titles[f"{w.author}/{w.slug}"] = w.title
         rel = p.relative_to(essays.ESSAYS / "works").with_suffix(".json")
-        levels[f"{w.author}/{w.slug}"] = json.loads((essays.ESSAYS / "provenance" / rel).read_text(encoding="utf-8"))["level"]
+        prov = json.loads((essays.ESSAYS / "provenance" / rel).read_text(encoding="utf-8"))
+        levels[f"{w.author}/{w.slug}"] = prov["level"]
+        basis[f"{w.author}/{w.slug}"] = year_basis(w)
+        witness[f"{w.author}/{w.slug}"] = witness_text(prov.get("witnesses", []))
 
     words = sum(int(r["words"]) for r in sel)
     status = Counter(r["status"] for r in rows)
@@ -107,10 +152,12 @@ def build_report() -> str:
 
     L += ["## Coverage against the floors", ""]
     cov = C.coverage(sel)
+    spec = C._targets()
+    label = lambda n: n + (" (distinct authors)" if spec[n].get("count") == "authors" else "")
     L += _table(["Axis", "Count", "Floor", "Ceiling", "Met"],
-                [[n, c, "" if lo is None else lo, "" if hi is None else hi,
+                [[label(n), c, "" if lo is None else lo, "" if hi is None else hi,
                   "yes" if (lo is None or c >= lo) and (hi is None or c <= hi) else "**no**"] for n, c, lo, hi in cov])
-    per = Counter(r["author"] for r in sel)
+    per = Counter(a for r in sel for a in C.row_authors(r))
     L += ["", f"Authors: {len(per)} (floor {C.MIN_AUTHORS}); most works by one author: {max(per.values()) if per else 0} "
           f"(cap {C.MAX_PER_AUTHOR}).", ""]
     unmet = C.check_selection(sel) if sel else []
@@ -118,9 +165,10 @@ def build_report() -> str:
         L += ["Unmet:", ""] + [f"- {p}" for p in unmet] + [""]
 
     L += ["## What shipped", ""]
-    L += _table(["#", "Work", "Author", "Year", "Strand", "Words", "Level", "Translator", "Signals"],
-                [[i, titles.get(r["id"], r["id"]), names.get(r["author"], r["author"]), r["published"], r["strand"],
-                  r["words"], levels.get(r["id"], ""), names.get(r["translator"], r["translator"]), r["signals"]]
+    L += _table(["#", "Work", "Author", "Year", "Year basis", "Strand", "Words", "Level", "Witness", "Translator", "Signals"],
+                [[i, titles.get(r["id"], r["id"]), _people(", ".join(C.row_authors(r)), names), r["published"],
+                  basis.get(r["id"], ""), r["strand"], r["words"], levels.get(r["id"], ""), witness.get(r["id"], ""),
+                  _people(r["translator"], names), r["signals"]]
                  for i, r in enumerate(sel, 1)])
     L += [""]
 
