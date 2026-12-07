@@ -395,8 +395,18 @@ _SECTION_NUMBER = re.compile(r"^_?(?:[IVXLC]+|\d{1,3})\.?_?$")
 
 
 def _drop_section_numbers(p: Parsed) -> Parsed:
-    """Section numbers on a line of their own ("II.", "3") are headings, not verse."""
-    st = [[l for l in s if not _SECTION_NUMBER.match(l.text)] for s in p.stanzas]
+    """Section numbers on a line of their own ("II.", "3") are headings, not verse; a section
+    begins a new stanza even where the source has no blank line before its number."""
+    st: list[list[VLine]] = []
+    for s in p.stanzas:
+        cur: list[VLine] = []
+        for l in s:
+            if _SECTION_NUMBER.match(l.text):
+                st.append(cur)
+                cur = []
+            else:
+                cur.append(l)
+        st.append(cur)
     p.stanzas = [s for s in st if s]
     return p
 

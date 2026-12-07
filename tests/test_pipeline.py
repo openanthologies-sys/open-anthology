@@ -161,6 +161,9 @@ class NormalizeTests(unittest.TestCase):
         body = normalize.normalize("    I.\n    A line of verse here          10\n", "pg-text")
         self.assertEqual(body, "A line of verse here\n")
 
+    def test_section_number_starts_a_stanza(self):
+        self.assertEqual(normalize.normalize("    I\n    One\n    II\n    Two\n", "pg-text"), "One\n\nTwo\n")
+
     def test_footnote_anchors_and_glosses_dropped(self):
         body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
                                    "     drumlie] miry.\n", "pg-text")

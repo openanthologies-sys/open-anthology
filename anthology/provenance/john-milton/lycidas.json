@@ -2036,6 +2036,24 @@
    "accepted_on": "2026-12-06"
   },
   {
+   "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
+   "difference": "69:Næra’s->Neaera’s",
+   "category": "spelling",
+   "copy": "Næra’s",
+   "witness_reading": "Neaera’s",
+   "copy_text": "Or with the tangles of _Næra_’s hair?",
+   "witness_text": "Or with the tangles of Neaera’s hair?",
+   "proposal": "copy",
+   "reason": "spelling only: 'Næra’s' in the copy-text edition, 'Neaera’s' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
    "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
    "difference": "127:contagian->contagion",
    "category": "check-scan",
@@ -2064,24 +2082,6 @@
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
    "accepted": false
-  },
-  {
-   "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
-   "difference": "69:Næra’s->Neaera’s",
-   "category": "spelling",
-   "copy": "Næra’s",
-   "witness_reading": "Neaera’s",
-   "copy_text": "Or with the tangles of _Næra_’s hair?",
-   "witness_text": "Or with the tangles of Neaera’s hair?",
-   "proposal": "copy",
-   "reason": "spelling only: 'Næra’s' in the copy-text edition, 'Neaera’s' in the witness",
-   "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/65",
-   "drafted_by": "Claude (agent draft)",
-   "drafted": "2026-12-06",
-   "accepted": true,
-   "accepted_by": "rule",
-   "rule": "same-word-spelling",
-   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
