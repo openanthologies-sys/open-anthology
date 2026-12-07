@@ -382,14 +382,24 @@ def select(rows: list[dict]) -> tuple[list[dict], list[str]]:
     pool = {r["id"]: r for r in rows if r["status"] == "located" and str(r["level"]) not in ("", "0")}
     problems = [f"drop {i} is not a located work" for i in drops if i not in pool]
     sel = [r for i, r in pool.items() if i not in drops]
+    problems += [f"short piece {i} is not in the selection" for i in sorted(set(short_pieces()) - {r["id"] for r in sel})]
     problems += check_selection(sel)
     return sel, problems
 
 
-def check_selection(sel: list[dict]) -> list[str]:
+def short_pieces() -> dict[str, str]:
+    """Short pieces kept in the book but not counted as essays (choices.toml ``[[short]]``, id and reason):
+    they do not count toward the hundred or toward any floor."""
+    choices = tomllib.loads(CHOICES.read_text(encoding="utf-8")) if CHOICES.exists() else {}
+    return {s["id"]: s["reason"] for s in choices.get("short", [])}
+
+
+def check_selection(sel: list[dict], short: set[str] | None = None) -> list[str]:
     problems = []
-    if len(sel) != SIZE:
-        problems.append(f"{len(sel)} works, not {SIZE}")
+    short = set(short_pieces()) if short is None else short
+    full = [r for r in sel if r["id"] not in short]
+    if len(full) != SIZE:
+        problems.append(f"{len(full)} essays (and {len(sel) - len(full)} short pieces), not {SIZE} essays")
     per = {}
     for r in sel:
         for a in row_authors(r):  # a joint work counts against each of its authors
@@ -400,7 +410,7 @@ def check_selection(sel: list[dict]) -> list[str]:
     words = sum(int(r["words"]) for r in sel)
     if not BOOK_WORDS[0] <= words <= BOOK_WORDS[1]:
         problems.append(f"{words} words in all (target {BOOK_WORDS[0]}-{BOOK_WORDS[1]})")
-    for name, n, lo, hi in coverage(sel):
+    for name, n, lo, hi in coverage(full):
         if lo is not None and n < lo:
             problems.append(f"{name}: {n} (floor {lo})")
         if hi is not None and n > hi:
@@ -410,7 +420,7 @@ def check_selection(sel: list[dict]) -> list[str]:
         if cap is None:
             continue
         works = {}
-        for r in sel:
+        for r in full:
             if _matches(spec, r):
                 for a in row_authors(r):
                     works[a] = works.get(a, 0) + 1

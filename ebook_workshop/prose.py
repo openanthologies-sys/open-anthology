@@ -161,8 +161,12 @@ def _finish(blocks: list[Block]) -> list[Block]:
 
 # ---------------------------------------------------------------- Project Gutenberg plain text
 
-_PAGE_LINE = re.compile(r"^\s*(?:[\[{]?\s*(?:Pg\.?|Page|p\.)\s*[\divxlc]+\s*[\]}]?|\{\d+\})\s*$", re.I)
-_PAGE_INLINE = re.compile(r"\s*(?:[\[{](?:Pg\.?|Page|p\.)\s*[\divxlc]+[\]}]|\{\d+\})\s*", re.I)  # {12}: page numbers
+_PAGE_LINE = re.compile(r"^\s*(?:[\[{]?\s*(?:Pg\.?|Page|p\.)\s*[\divxlc]+\.?\s*[\]}]?|\{\d+\})\s*$", re.I)
+_PAGE_INLINE = re.compile(r"\s*(?:[\[{](?:Pg\.?|Page|p\.)\s*[\divxlc]+\.?[\]}]|\{\d+\})\s*", re.I)  # {12}: page numbers
+_SIDENOTE_INLINE = re.compile(r"\[Sidenote:[^\[\]]*\]\s*")  # a folio or margin note set inside a line
+_SIDENOTE_SPAN = re.compile(r"\s*\[Sidenote:[^\[\]]*\]")
+_BOLD = re.compile(r"(?<![\w=])=([A-Z‘“(][^=\n]{0,100}?)=(?![\w=])")  # PG plain text marks bold as =text=
+_SUMMARY_LEAD = re.compile(r"^\[(?!Footnote|Illustration|Sidenote|Transcriber)[^\[\]]+\]\s*")
 _FURNITURE = re.compile(r"^\[(?:Illustration|Transcriber|Transcriber’s|Transcriber's|Note of transcriber|Sidenote|Blank Page)\b", re.I)
 _FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)\s+([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
 _NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]\s+(?=\S)")
@@ -202,16 +206,18 @@ def _strip_page_inline(line: str) -> str:
         s = m.group(0)
         return " " if s[:1].isspace() and s[-1:].isspace() else ""
 
-    return _PAGE_INLINE.sub(repl, line)
+    return _SIDENOTE_INLINE.sub("", _PAGE_INLINE.sub(repl, line))
 
 
-def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
+def parse_pg_prose(excerpt: str, drop_refs: bool = False, drop_summaries: bool = False) -> list[Block]:
+    """``drop_summaries``: a translator's bracketed marginal summaries ("[First reason: ...]"), set as
+    paragraphs of their own or run in at a paragraph's start, are left out (opted into per work)."""
     raw = []
     for l in excerpt.replace("\r\n", "\n").split("\n"):
         l = l.expandtabs(8).rstrip()
         if _PAGE_LINE.match(l):
             continue
-        raw.append(_strip_page_inline(l).rstrip())
+        raw.append(_BOLD.sub(r"_\1_", _strip_page_inline(l)).rstrip())
     groups: list[list[str]] = []
     cur: list[str] = []
     depth = 0  # inside a bracketed note or illustration that spans blank lines
@@ -246,6 +252,26 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
             continue
         if _FURNITURE.match(first):
             continue
+        if drop_summaries and not _FOOTNOTE_OPEN.match(first) and _SUMMARY_LEAD.match(text):
+            rest = _SUMMARY_LEAD.sub("", " ".join(x.strip() for x in g), count=1)
+            if not rest.strip():
+                continue  # a summary paragraph
+            lead = _SUMMARY_LEAD.match(" ".join(x.strip() for x in g)).group(0)
+            g = [l for l in g]
+            # the summary run in before the paragraph's first words, possibly over several lines
+            k, left = 0, len(lead)
+            while k < len(g) and left > 0:
+                s = g[k].strip()
+                if len(s) + 1 <= left:
+                    left -= len(s) + 1
+                    g[k] = ""
+                else:
+                    g[k] = " " * (len(g[k]) - len(g[k].lstrip(" "))) + s[left:]
+                    left = 0
+                k += 1
+            g = [l for l in g if l.strip()]
+            text = "\n".join(x.strip() for x in g)
+            first = g[0].strip()
         m = _FOOTNOTE_OPEN.match(first)
         if m and first.startswith("["):
             body = _unwrap([x.strip() for x in g])
@@ -286,6 +312,9 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False) -> list[Block]:
             m = _NOTE_BRACKET.match(text)
             if m and m.group(1) in labels_in_text and _first_ref_before(blocks, i, m.group(1)):
                 blocks[i] = Block("note", text[m.end():], label=m.group(1))
+    # a sidenote broken over two lines is whole only once the paragraph is joined
+    blocks = [Block(b.kind, _SIDENOTE_SPAN.sub("", b.text).strip(), label=b.label)
+              if b.kind in ("p", "quote", "h") and "[Sidenote:" in b.text else b for b in blocks]
     blocks = _renumber_restarting_notes(blocks)
     note_labels = {b.label for b in blocks if b.kind == "note"}
     blocks = [_mark_refs(b, note_labels) for b in blocks]
@@ -355,7 +384,7 @@ def _inline_footnotes(blocks: list[Block]) -> list[Block]:
     return out + found
 
 
-_EDITOR_REF = re.compile(r"\[(?:[0-9]{1,3}|[A-Z]{1,3})\]")
+_EDITOR_REF = re.compile(r"\[(?:[0-9]{1,4}|[A-Z]{1,3})\]")
 
 
 def _drop_refs(b: Block) -> Block:
@@ -735,9 +764,12 @@ def normalize(excerpt: str, fmt: str, **options) -> str:
 # ---------------------------------------------------------------- sanity checks (these gate)
 
 
-def source_words(excerpt: str, fmt: str) -> int:
-    """Words in the raw source span, markup and page furniture aside, for the 2% check."""
+def source_words(excerpt: str, fmt: str, drop_summaries: bool = False, drop_refs: bool = False, **_options) -> int:
+    """Words in the raw source span, markup and page furniture aside, for the 2% check. With
+    ``drop_summaries`` the translator's bracketed summaries are not counted either."""
     if fmt == "pg-text":
+        if drop_summaries:
+            excerpt = re.sub(r"\[(?!Footnote|Illustration|Sidenote|Transcriber|Page|Pg)[^\[\]]{12,}\]", " ", excerpt)
         kept = []
         for l in excerpt.split("\n"):
             if _PAGE_LINE.match(l):
@@ -747,6 +779,8 @@ def source_words(excerpt: str, fmt: str) -> int:
         text = re.sub(r"\[(?:Illustration|Transcriber|Sidenote)[^\]]*\]", " ", text, flags=re.I)
         text = re.sub(r"\[Footnote\s+[^:\]]+:", " ", text)
         text = re.sub(r"\[(?:[0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", " ", text)
+        if drop_refs:  # an edition's apparatus may number its notes into the thousands
+            text = re.sub(r"\[[0-9]{4}\]", " ", text)
         return words(text.replace("_", " ").replace("--", " — "))
     if fmt == "se-xml":
         text = re.sub(r'<a[^>]*epub:type="[^"]*(?:noteref|backlink)[^"]*"[^>]*>.*?</a>', " ", excerpt, flags=re.S)
@@ -764,7 +798,9 @@ def source_words(excerpt: str, fmt: str) -> int:
 
 
 _LEFTOVERS = [
-    (re.compile(r"[\[{](?:Pg|Page)\s*\d+[\]}]", re.I), "page marker"),
+    (re.compile(r"[\[{](?:Pg|Page)\s*\d+\.?[\]}]", re.I), "page marker"),
+    (re.compile(r"\[Sidenote", re.I), "sidenote"),
+    (re.compile(r"(?<![\w=])=[A-Z][^=\n]{0,100}=(?![\w=])"), "bold markup"),
     (re.compile(r"Project Gutenberg|PROJECT GUTENBERG|gutenberg\.org", re.I), "Gutenberg boilerplate"),
     (re.compile(r"\[(?:Illustration|Transcriber|Footnote)", re.I), "furniture or unparsed footnote"),
     (re.compile(r"[a-z]- [a-z]"), "line-wrap hyphen left in a word"),
@@ -800,7 +836,7 @@ def sanity(excerpt: str, fmt: str, body: str, allow: list[str] | None = None, to
     allow = allow or []
     blocks = parse_body(body)
     problems = []
-    sw = source_words(excerpt, fmt)
+    sw = source_words(excerpt, fmt, **options)
     bw = body_words(blocks)
     if sw and abs(sw - bw) > tolerance * sw:
         problems.append(f"word count {bw} differs from the source span ({sw}) by more than {tolerance:.0%}")

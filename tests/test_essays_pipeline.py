@@ -106,6 +106,24 @@ class ProseNormalizerTests(unittest.TestCase):
         self.assertEqual(blocks[1].text, "Some text that wraps here.[^1]")
         self.assertEqual(blocks[2].text, "A note that wraps.")
 
+    def test_pg_page_marks_sidenotes_bold_and_long_refs(self):
+        ex = ("TITLE\n\n[Page 9.]\n\n=Foreword.=—Text with a [Page 10.] mark and a long\nref.[1912] Then"
+              " a [Sidenote: Fol.\n291.] split sidenote and [Sidenote: Fol. 292.] one more.\n")
+        body = prose.normalize(ex, "pg-text", drop_refs=True)
+        self.assertEqual(prose.parse_body(body)[1].text,
+                         "_Foreword._—Text with a mark and a long ref. Then a split sidenote and one more.")
+        self.assertFalse(prose.sanity(ex, "pg-text", body, drop_refs=True).problems)
+
+    def test_pg_translator_summaries_dropped_on_request(self):
+        ex = ("TITLE\n\n[First reason: the language and its\nparticular nature.]\n\nFirst, they differ.\n\n"
+              "[Personal relations of the author.] Now such is the\nstate of things.\n")
+        kept = prose.parse_body(prose.normalize(ex, "pg-text"))
+        self.assertEqual(len([b for b in kept if b.kind == "p"]), 3)
+        body = prose.normalize(ex, "pg-text", drop_summaries=True)
+        self.assertEqual([b.text for b in prose.parse_body(body)[1:]],
+                         ["First, they differ.", "Now such is the state of things."])
+        self.assertFalse(prose.sanity(ex, "pg-text", body, drop_summaries=True).problems)
+
 
 class TranslationRightsTests(unittest.TestCase):
     def test_pd_original_with_post_1930_translation_refused(self):

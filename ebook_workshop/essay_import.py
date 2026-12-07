@@ -253,7 +253,7 @@ def import_work(entry: dict, fetcher: Fetcher, write: bool = True) -> dict:
     ex = extract_prose(loc, fetcher)
     opts = entry.get("normalize", {})
     body = prose.normalize(ex.text, ex.fmt, **opts)
-    check = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []))
+    check = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []), **opts)
     reason = proofread_reason(ex)
     level = 1 if reason else 0
     rec: dict = {
@@ -481,7 +481,7 @@ def dry_run(entry: dict, fetcher: Fetcher, people: dict[str, dict]) -> dict:
         ex = extract_prose(locator_string(entry["copy_text"]), fetcher)
         opts = entry.get("normalize", {})
         body = prose.normalize(ex.text, ex.fmt, **opts)
-        s = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []))
+        s = prose.sanity(ex.text, ex.fmt, body, allow=entry.get("allow", []), **opts)
         out.update(words=s.words, problems=s.problems, first=s.first_sentence, last=s.last_sentence,
                    heading=ex.title, level=1 if proofread_reason(ex) else 0)
     except Exception as e:

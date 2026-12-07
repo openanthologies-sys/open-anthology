@@ -343,6 +343,7 @@ form = "chapter"
 language = "grc"
 region = "europe"
 translator = "drummond-percy-chase"
+title = "Nicomachean Ethics, Book VIII: Friendship"
 copy_text = "wikisource:Nicomachean Ethics (Chase)/Book Eight@11905575"
 published = { year = -322, basis = "author-death" }
 translation = { year = 1911, source = "wikisource:Nicomachean Ethics (Chase)@15993953", line = "First Published in this Edition 1911", exact = false, what = "Everyman's Library edition; front matter also says translated by Chase in 1847, revised 1861" }
@@ -767,7 +768,7 @@ form = "essay"
 language = "en"
 region = "north america"
 copy_text = "se:henry-david-thoreau_essays#on-the-duty-of-civil-disobedience"
-published = { year = 1862, exact = false, source = "se:henry-david-thoreau_essays/text/colophon.xhtml", line = "Essays was compiled from essays published between 1840 and 1862 by Henry David Thoreau.", what = "Standard Ebooks colophon" }
+published = { year = 1849, wikidata = "Q106976799" }
 
 [[work]]
 id = "henry-david-thoreau/walking"
@@ -2629,6 +2630,7 @@ themes = ["self and conduct", "justice and equality"]
 form = "chapter"
 language = "en"
 region = "east asia"
+title = "American versus Chinese Civilization"
 copy_text = { source = "gutenberg:609", start = "Chapter 11.  American versus Chinese Civilization", stop = "Chapter 12.  American versus Chinese Civilization (Continued)", occurrence = 2 }
 published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
 
@@ -2641,6 +2643,7 @@ themes = ["politics and liberty", "justice and equality"]
 form = "chapter"
 language = "en"
 region = "east asia"
+title = "American Freedom and Equality"
 copy_text = { source = "gutenberg:609", start = "Chapter 7.  American Freedom and Equality", stop = "Chapter 8.  American Manners", occurrence = 2 }
 published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
 
@@ -2726,7 +2729,7 @@ region = "latin america"
 title = "Physical Aspect of the Argentine Republic, and the Forms of Character, Habits, and Ideas Induced by It"
 translator = "mary-mann"
 copy_text = "wikisource:Civilization and Barbarism/Chapter 1@15677480"
-published = { year = 1888, basis = "author-death" }
+published = { year = 1845, wikidata = "Q807736" }
 translation = { year = 1868, source = "wikisource:Civilization and Barbarism@5330482", line = "1868", what = "date in the Wikisource page header of Mary Mann's translation" }
 
 [[work]]
@@ -2958,27 +2961,49 @@ published = { year = 1908, source = "gutenberg:41707", line = "1908", what = "ti
 
 [[work]]
 id = "al-biruni/on-the-hindus-in-general"
-lead = "addition: owner list (Arabic classical): Al-Biruni, India, tr. Sachau (1888), ch. I (gutenberg:79672)"
+lead = "addition: owner list (Arabic classical): Al-Biruni, India, tr. Sachau (1888), ch. I"
 author = "al-biruni"
 strand = "lineage"
-status = "not-pursued"
-reason = "located (PG 79672, ch. I, 3,116 words), but the normalizer leaves '[Page 2.]' markers (a period after the number) and the translator's bracketed marginal summaries; needs a normalizer change first"
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "ar"
+region = "middle east"
+title = "On the Hindus in General"
+translator = "eduard-sachau"
+copy_text = { source = "gutenberg:79672", start = "CHAPTER I.", occurrence = 2, stop = "CHAPTER II." }
+normalize = { drop_refs = true, drop_summaries = true }
+published = { year = 1048, basis = "author-death" }
+translation = { year = 1888, source = "gutenberg:79672", line = "Berlin, August 4, 1888.", what = "date of the translator's preface (the copy-text is the 1910 reprint)" }
 
 [[work]]
-id = "babur/defects-and-advantages-of-hindustan"
-lead = "addition: owner list (Persianate/Turkic): Babur, Memoirs, tr. Annette Beveridge (1922), Hindustan passages (gutenberg:44608)"
+id = "babur/description-of-hindustan"
+lead = "addition: owner list (Persianate/Turkic): Babur, Memoirs, tr. Annette Beveridge (1922), Description of Hindustan, sections a-h"
 author = "babur"
 strand = "branch"
-status = "not-pursued"
-reason = "located (677 and 2,275 words), but four-digit note references ('[1912]') and inline '[Sidenote: Fol. 291.]' survive the normalizer; needs a normalizer change first"
+themes = ["nature and place"]
+form = "chapter"
+language = "chg"
+region = "central asia"
+title = "Description of Hindūstān"
+translator = "annette-beveridge"
+copy_text = { source = "gutenberg:44608", start = "DESCRIPTION OF HINDŪSTĀN.", stop = "(_i. Fauna of Hindūstān:—Mammals._)" }
+normalize = { drop_refs = true }
+published = { year = 1530, basis = "author-death" }
+translation = { year = 1922, source = "gutenberg:44608", line = "First Printed   1922", what = "title page of the Beveridge translation" }
 
 [[work]]
 id = "syed-ameer-ali/islam-its-meaning-and-ethical-code"
-lead = "addition: owner list (modern Muslim world): Syed Ameer Ali, Islâm (1906), ch. I (gutenberg:70136); The Spirit of Islam is not in PG, SE or Wikisource"
+lead = "addition: owner list (modern Muslim world): Syed Ameer Ali, Islâm (1906), ch. I; The Spirit of Islam is not in PG, SE or Wikisource"
 author = "syed-ameer-ali"
 strand = "branch"
-status = "not-pursued"
-reason = "located (6,742 words), but PG bold run-in headings ('=Foreword.=') survive as literal '=' marks; needs a normalizer change first"
+themes = ["religion and doubt", "self and conduct"]
+form = "chapter"
+language = "en"
+region = "south asia"
+title = "Islâm: Its Meaning, Its Ethical Code"
+copy_text = { source = "gutenberg:70136", start = "CHAPTER I", stop = "CHAPTER II" }
+normalize = { drop_refs = true }
+published = { year = 1906, source = "gutenberg:70136", line = "_Published 1906_", what = "title page: published 1906, reprinted 1909" }
 
 [[work]]
 id = "muslim-world/other-leads"

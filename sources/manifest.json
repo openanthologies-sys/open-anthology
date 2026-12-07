@@ -107,6 +107,36 @@
   "bytes": 110688,
   "fetched": "2026-12-06"
  },
+ "https://api.github.com/search/repositories?q=org:standardebooks+cleyre&per_page=30": {
+  "file": "ee09e3c1fcef2ac03a61a85f.bin",
+  "sha256": "2559a6145cf6f3c491e44e0a713d0b566b3dd37abd8017c6061a2f8a16cbded1",
+  "bytes": 20912,
+  "fetched": "2026-12-07"
+ },
+ "https://api.github.com/search/repositories?q=org:standardebooks+eliot&per_page=30": {
+  "file": "145bd4004d3c2cadeea66359.bin",
+  "sha256": "65b7afb4c700a9c2c757e11def5ca2a4e94b248cddd74e4e4aa5520bd3ca2ec6",
+  "bytes": 37380,
+  "fetched": "2026-12-07"
+ },
+ "https://api.github.com/search/repositories?q=org:standardebooks+schreiner&per_page=30": {
+  "file": "bc0aafec5716085b6a8ff6b6.bin",
+  "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+  "bytes": 55,
+  "fetched": "2026-12-07"
+ },
+ "https://api.github.com/search/repositories?q=org:standardebooks+wharton&per_page=30": {
+  "file": "cb512b272659dd921f330066.bin",
+  "sha256": "eb452f6c46aefbe2b1a0a0cfd8f478fc73dac7f6dae2dcab25dc6486eb0f2f25",
+  "bytes": 47641,
+  "fetched": "2026-12-07"
+ },
+ "https://api.github.com/search/repositories?q=org:standardebooks+woolf&per_page=30": {
+  "file": "360836fa70ed9725fa70d79e.bin",
+  "sha256": "75d0fdd51ec1db825ec972cd125e70d184998dd243b5a90cdd50899630fba674",
+  "bytes": 45466,
+  "fetched": "2026-12-07"
+ },
  "https://archive.org/advancedsearch.php?q=creator%3A%28halide+edib%29+AND+title%3A%28%22turkey+faces+west%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=date&rows=8&output=json&sort%5B%5D=date+asc": {
   "file": "85b3dfb2554f687897fe56e9.php",
   "sha256": "0fa8dce51b4faac3e0d53138cdccaa7a8d8e716cbfb9f6dca6626ee36b6fab48",
@@ -1439,6 +1469,12 @@
   "bytes": 16890,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11503641&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "e9e33b6052a5429ef9069830.php",
+  "sha256": "f165e0e8c8579bc28ef8e9f6785c20b51b1360cbf83de9d238f183ee6076fd89",
+  "bytes": 82593,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11509700&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "57664d653d380105d94c7b73.php",
   "sha256": "d90ac844838a6d2fc9e960a27614ee1277fb486dd07c98eefe9d2756db93c062",
@@ -1576,6 +1612,12 @@
   "sha256": "e56d0d22ad0d702df61c41cd84951f15852fd83d61eccc78ed1a1330d3ce8785",
   "bytes": 31055,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11972035&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "f6f38d70f551b03a8d63b879.php",
+  "sha256": "64fe003233b58600219d2e84538341ed7c1aa4f4c908e40b44db3cad75022b13",
+  "bytes": 51892,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11980992&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "b05aa66099050744b8abb366.php",
@@ -4505,6 +4547,12 @@
   "bytes": 192,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Anarchism+and+American+Traditions": {
+  "file": "9222e24ade906024e2d30168.php",
+  "sha256": "1c1dbae3800d562b45ffde0e7f3de7c97b3400096c02fa766a1573b4cc8bcc6d",
+  "bytes": 202,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Ante-Nicene+Christian+Library%2FRecognitions+of+Clement%3A+Book+7": {
   "file": "c054b924dfdc8e2afb41b4ad.php",
   "sha256": "5fd3b8846cff90a284380278b8b8aafe442c12032cc82dc402b9687a2ae709fe",
@@ -4805,6 +4853,12 @@
   "bytes": 240,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Essays+of+George+Eliot%2FSilly+Novels+by+Lady+Novelists": {
+  "file": "4a6d04d0a7393a30925f3dcf.php",
+  "sha256": "a6fc84c6d4e741461b4a0e39d2fa4aa9ded522db78dcbc642b4eeee8d438b991",
+  "bytes": 216,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Evolution+of+Life": {
   "file": "d04eb4da0aef4bb32e6e231a.php",
   "sha256": "ae8c490b3d98de517e0fd6ad2875d9796ec105000fbc4495622336478414849e",
@@ -4852,6 +4906,12 @@
   "sha256": "ee294b2d15061f4fd5de01355162e8b2fe9142a281cbeaf8263a4e23c8aa7d62",
   "bytes": 181,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=Freedom+or+death": {
+  "file": "fcc275dc7110d0a5e2871b54.php",
+  "sha256": "4d2e994f0e810fd503f4c95fbff77a1be7b97bd4620ae869564006206771acc3",
+  "bytes": 185,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&curtimestamp=1&format=json&formatversion=2&prop=revisions&redirects=1&rvprop=ids&titles=From+Boundary-Rider+to+Prime+Minister%2FChapter+13": {
   "file": "06535de4b6526ff161f3662f.php",
@@ -7270,6 +7330,42 @@
   "sha256": "0266b68639c9f864a93fd7203f15df040679e3e8fa8dad72bc36aa3fbb2c8f3b",
   "bytes": 226,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Anarchism+and+American+Traditions": {
+  "file": "6363a54ec9db50204a8e7073.php",
+  "sha256": "182007fd769ac85423619d241d51f977300940a23153cde393c410deed4c65c0",
+  "bytes": 4757,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Composition+as+Explanation": {
+  "file": "3f9de54cc50c4544e3da0780.php",
+  "sha256": "98d8ef9c0e600d9458fb330c570bfa4e4da1f6a2fa90a6db41324739856c62f6",
+  "bytes": 4221,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Freedom+or+Death+Pankhurst": {
+  "file": "5e9343f5c98e6f1fde8c3133.php",
+  "sha256": "5666b95d704b6c0427f041c721a0fe2f7e94f50ea1680901d9edd3f91d786b99",
+  "bytes": 3928,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Silly+Novels+by+Lady+Novelists": {
+  "file": "0d4cbc6f2c71a1c9a50aa98c.php",
+  "sha256": "1b2f0fa0c360c4ca32eefaf55ad76a241ce61f808fcce67406ecb59ee69a7ce5",
+  "bytes": 4979,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Wife-Torture+in+England": {
+  "file": "0184be069b7b07e40764bf28.php",
+  "sha256": "c4e1d65ac0aae5523b16a78b83e6cf6d4cec6c3b7f9ea374bbfb4e36c8dc2f89",
+  "bytes": 4276,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=Woman+and+Labour+Schreiner": {
+  "file": "c85ba00dba1730f162503736.php",
+  "sha256": "cf325e58b84f3ac0959a48075706aad4e75c75e6094e6eef6874a32441669c6f",
+  "bytes": 4635,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=104&srprop=&srsearch=%22%E2%80%98O+what+can+ail+thee%2C+knight-at-arms%22": {
   "file": "b37dd6e7b05bbecabfedc534.php",
@@ -12814,6 +12910,18 @@
   "sha256": "40d9ef2d13b8704f3066ab2b7726591f471a1c1aa1f4d25bb231d72b40098488",
   "bytes": 187019,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/8/2/8/28289/": {
+  "file": "778c2db64cf06db5d531a930.bin",
+  "sha256": "c1c99713f331b6337920b128be8bc480ba82f0669ca1c4584ecd708824549fee",
+  "bytes": 961,
+  "fetched": "2026-12-07"
+ },
+ "https://gutenberg.pglaf.org/2/8/2/8/28289/28289-0.txt": {
+  "file": "b46a4102242ce545cea14ff9.txt",
+  "sha256": "2a86620b0e0f6fa29acde4192831c7e1e35a5e733ef9c3711edab8f88c56e0cb",
+  "bytes": 661088,
+  "fetched": "2026-12-07"
  },
  "https://gutenberg.pglaf.org/2/9/3/4/29345/": {
   "file": "7f1fbb91faa11a42ee9597af.bin",
@@ -25307,6 +25415,12 @@
   "bytes": 22559,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q106976799&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "a122b7c4d85cec1326608af0.php",
+  "sha256": "9e6db93c94f97701faa159b88f2a1d622bf88f3426519cb00128ab0fdab0ca11",
+  "bytes": 4521,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q107457390&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "c3272787cda9ce2235dd3261.php",
   "sha256": "0b2c93d1fad115ab4a33448bff223c2b9a3535d3a622cb78844e81223b3d60fd",
@@ -25366,6 +25480,12 @@
   "sha256": "a75f4aca9f2630b9354c7941c6db645b2b8face778681b386139fc2fa2712af8",
   "bytes": 18859,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q110080239&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "d3ecfa2b28d2b2e19719f181.php",
+  "sha256": "29d46f123bec014dc86a189c47295c8e76a5f798b0bab1604c0fe9cb01d2e08d",
+  "bytes": 11928,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q110907605&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "83838588ffda0dcef01b39ce.php",
@@ -26981,6 +27101,12 @@
   "bytes": 285214,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q19041559&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "c83ad44b4d0c6b0d00bf9d7e.php",
+  "sha256": "aa3e5c3ab9046e68e45c4a51d6db15067b4e5cc5872a9a0b8631524439767cd0",
+  "bytes": 953,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q19048962&props=labels%7Cdescriptions%7Cclaims&languages=en&format=json": {
   "file": "fec1f29bdfa795ed30e50397.php",
   "sha256": "795ba0edcd9a5442c9af05917e19ed1f2da3e651e11f3a70d8c3d198316382d7",
@@ -27507,6 +27633,12 @@
   "file": "bbedc68629c7788c91c82465.php",
   "sha256": "1ddec94bd21e96104475f93db021d6e953e54d4d00ddeab538c069f8068de441",
   "bytes": 83983,
+  "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2525731&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "3faa25383709f7a21854cfbd.php",
+  "sha256": "5241037cdb253c123afc6165ac35736421c79ab28b3cde8191fb654a1855b8f7",
+  "bytes": 74575,
   "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2528274%7CQ2776897%7CQ3203988%7CQ3884099%7CQ8030728%7CQ18356278%7CQ19086175%7CQ58335967%7CQ59644156%7CQ140262583&props=labels%7Cdescriptions%7Cclaims&languages=en&format=json": {
@@ -28180,6 +28312,12 @@
   "sha256": "0b7774173b01ecc36f44945ac74a1b411b4afe6c6000ac2d74a2680657d821bf",
   "bytes": 163094,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q331092%7CQ807736%7CQ106976799&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "3c115467a20b8434490e927f.php",
+  "sha256": "dbbb74023211c876c394290eca231d3073d251d1e74fa59462f98619454abe62",
+  "bytes": 50962,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3316148%7CQ111484853%7CQ111485327%7CQ129679446&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "9d554729f8c7ff60eabfb703.php",
@@ -28888,6 +29026,12 @@
   "sha256": "6f35211371c5036c58e43b692b43f25c889af94b2036becbbaf934c03484110a",
   "bytes": 49876,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42197671&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "cc0ee872974412423fca2aad.php",
+  "sha256": "261c860aad0b0fc33a01340f9a6f57a281fb9ec1c8efdd7f1817f453d9fc7845",
+  "bytes": 1295,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q428771%7CQ139931426%7CQ140232923&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "e1a9b75a0637c2b7c604f719.php",
@@ -30857,6 +31001,12 @@
   "bytes": 19197,
   "fetched": "2026-12-07"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q807736&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "b05f7e6add4ff7389f4a0a47.php",
+  "sha256": "74b7eb0d21281c96ef1c9e5686519dcbb7e9a1ad233ed730faf9fec69ff4dfdb",
+  "bytes": 24104,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q80816263&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "ed5275505947c619cad4ec02.php",
   "sha256": "63da7270f6543c8db56924557775bc727d54fa5b80cccea908e0d7eb5a05ddd3",
@@ -31769,6 +31919,12 @@
   "bytes": 561,
   "fetched": "2026-12-07"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Anarchism+and+American+Traditions&language=en&limit=8&format=json": {
+  "file": "dcc83a468f879b5396b8b269.php",
+  "sha256": "60dfb4eee793f42f7e3746425b8f8298b15d0f313d07e884d778e9c6c7ae6f5f",
+  "bytes": 473,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andrew+Lang&language=en&limit=7&format=json": {
   "file": "876e65f8ff9fcba7731d50dc.php",
   "sha256": "181ec9bbb1aa879f0e960ce93f63a607b79b70414c12034f545647444898d297",
@@ -32182,6 +32338,12 @@
   "sha256": "5e10221d2d41ab5d00c63979e85b959062fd437567228bf6f250aaacfc0b8ba3",
   "bytes": 3053,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Civil+Disobedience+Thoreau&language=en&limit=5&format=json": {
+  "file": "89c3198e88fbe7b0a85a0632.php",
+  "sha256": "bae31777fb946722ad82721aa03a8eee284eae691f6075cc104f2a68194e2ded",
+  "bytes": 78,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Claud+Field&language=en&limit=7&format=json": {
   "file": "2d7117b578037911508d07af.php",
@@ -32662,6 +32824,12 @@
   "sha256": "306ed0a09f7adb3c8a17f05a412cfdd4bfeb006619a3f763d2e7f08c8ade11fd",
   "bytes": 3503,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Facundo&language=en&limit=5&format=json": {
+  "file": "7a1e862c3e6d33613461a9a9.php",
+  "sha256": "36b0e18602669ed0536ac217829416aa0e13d42512f9bdc6645b8ac701fb9df3",
+  "bytes": 2147,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Fear+and+Trembling&language=en&limit=8&format=json": {
   "file": "5d59ec06b005f22ce444d8b0.php",
@@ -34247,6 +34415,12 @@
   "bytes": 488,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Nicomachean+Ethics&language=en&limit=5&format=json": {
+  "file": "7699ea31586b464387a07136.php",
+  "sha256": "3c12100b261983425b71ce572fd1e816c35898ea8b60a125e2868db86f9f3887",
+  "bytes": 2345,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Nitobe+Inazo&language=en&limit=5&format=json": {
   "file": "871c90bae5c12e2f005d560f.php",
   "sha256": "58b76af2b047bc49d6c1ac2cfcb336323dcf6ee2bed05cf104bfc554343887a4",
@@ -34600,6 +34774,12 @@
   "sha256": "b40bbc5c5e05bea94a6f46c85762294522987b8d4b0cbe9fb431aa2d57686489",
   "bytes": 3634,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Resistance+to+Civil+Government&language=en&limit=5&format=json": {
+  "file": "8ec0c21f64ac8d8d697feaa3.php",
+  "sha256": "84fae2422b5c563578166bf7cf1c427789102d3b716b8ff155e3ad1ac6e70fe7",
+  "bytes": 1643,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Richard+Barnefield&language=en&limit=7&format=json": {
   "file": "db19c3fb4cb2ddbd09d7f57e.php",
@@ -34979,6 +35159,12 @@
   "bytes": 82,
   "fetched": "2026-12-07"
  },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Silly+Novels+by+Lady+Novelists&language=en&limit=8&format=json": {
+  "file": "8ad0bd95aba39686d3e75cc7.php",
+  "sha256": "7e979dab2bc8357b617743e7fc7779128bd51950af5abbd90f5fdc8c6b4c3944",
+  "bytes": 82,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Simon+Ockley&language=en&limit=5&format=json": {
   "file": "c2a2795afbe3639e7226c19c.php",
   "sha256": "13d786433ea2efc932ef126ca0f35774f732113359da3b5548b2aa6e55a14873",
@@ -35314,6 +35500,12 @@
   "sha256": "f22aed9823dfda7dfc1dfc9d55f181724828abaedda2ebc895c285dcbb43d962",
   "bytes": 70,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=The+Solitude+of+Self&language=en&limit=8&format=json": {
+  "file": "931609057eff06bf05d97eb4.php",
+  "sha256": "0cc5bc3287284850555446a252852d3a9c4906ffd9490c36119ef2ed55f19ddc",
+  "bytes": 72,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=The+Tyger&language=en&limit=5&format=json": {
   "file": "fd08026c23a1721feeef713d.php",
@@ -35992,6 +36184,12 @@
   "sha256": "6e7911aa06b0ac77e5b5a6c3e4ef01cfec20bdda36c64c5f9f2ddc92bfbd1c65",
   "bytes": 1905,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Woman+and+Labour&language=en&limit=8&format=json": {
+  "file": "5cccfa81576d43f23e2e853a.php",
+  "sha256": "997b2019e295f4b73cf788312670a8ed663082b00aeb6fe93b6314d9e0bb3ee4",
+  "bytes": 405,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Woman+in+the+Nineteenth+Century&language=en&limit=8&format=json": {
   "file": "d649b6403d9c082c38287a96.php",
