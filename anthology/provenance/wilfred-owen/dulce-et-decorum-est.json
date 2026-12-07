@@ -1,0 +1,59 @@
+{
+ "poem": "wilfred-owen/dulce-et-decorum-est",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Poems (Owen, 1920).djvu@35-36#start=Bent%20double%2C%20like%20old%20beggars%20under%20sacks%2C&end=Pro%20patria%20mori.&title=DULCE%20ET%20DECORUM%20EST",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Poems+%28Owen%2C+1920%29.djvu%22+from%3D35+to%3D36+%2F%3E&title=Poems+%28Owen%2C+1920%29.djvu",
+  "sha256": "fc1579eb922dfb9561ec855bef9b4adfdda16c2c30fbe3582b61e952a551ce5f",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/wilfred-owen/dulce-et-decorum-est.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Dulce et Decorum est",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/35"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/35"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=Bent%20double%2C%20like%20old%20beggars%20under%20sacks%2C&end=Pro%20patria%20mori.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/dulce-et-decorum-est.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:1034",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

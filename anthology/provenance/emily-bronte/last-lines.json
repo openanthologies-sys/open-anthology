@@ -1,0 +1,149 @@
+{
+ "poem": "emily-bronte/last-lines",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:The complete poems of Emily Bronte.djvu@137-138#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+complete+poems+of+Emily+Bronte.djvu%22+from%3D137+to%3D138+%2F%3E&title=The+complete+poems+of+Emily+Bronte.djvu",
+  "sha256": "b089724b797a63b0aba145cc2fd55a8a3f42deb3d4d4dd63a3c646c6d5fd33de",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/emily-bronte/last-lines.1.ws.html",
+  "source": "ws:The complete poems of Emily Bronte.djvu",
+  "edition": "Emily Brontë, The Complete Poems of Emily Brontë, ed. Clement King Shorter (1857-1926), William Robertson Nicoll (1851-1923) (London, Hodder and Stoughton, 1908)",
+  "edition_year": 1908,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poems_of_Emily_Bronte.djvu&oldid=13204108 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poems of Emily Bronte.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Last Lines",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The complete poems of Emily Bronte.djvu/137",
+   "Page:The complete poems of Emily Bronte.djvu/138"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThe_complete_poems_of_Emily_Bronte.djvu/137"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/emily-bronte/last-lines.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "12:idle->idlest",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "idle",
+     "witness": "idlest",
+     "copy_text": "Or idle froth amid the boundless main,",
+     "witness_text": "Or idlest froth amid the boundless main,",
+     "status": "accepted"
+    },
+    {
+     "key": "16:stedfast->steadfast",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "stedfast",
+     "witness": "steadfast",
+     "copy_text": "The stedfast rock of immortality.",
+     "witness_text": "The steadfast rock of immortality.",
+     "status": "accepted"
+    },
+    {
+     "key": "22:ceased->cease",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "ceased",
+     "witness": "cease",
+     "copy_text": "And suns and universes ceased to be,",
+     "witness_text": "And suns and universes cease to be,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed.",
+   "difference": "16:stedfast->steadfast",
+   "category": "spelling",
+   "copy": "stedfast",
+   "witness_reading": "steadfast",
+   "copy_text": "The stedfast rock of immortality.",
+   "witness_text": "The steadfast rock of immortality.",
+   "proposal": "copy",
+   "reason": "spelling only: 'stedfast' in the copy-text edition, 'steadfast' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poems_of_Emily_Bronte.djvu/137",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-07"
+  },
+  {
+   "witness": "gutenberg:66619#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed.",
+   "difference": "12:idle->idlest",
+   "category": "variant",
+   "copy": "idle",
+   "witness_reading": "idlest",
+   "copy_text": "Or idle froth amid the boundless main,",
+   "witness_text": "Or idlest froth amid the boundless main,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Emily Brontë, The Complete Poems of Emily Brontë, ed. Clement King Shorter (1857-1926), William Robertson Nicoll (1851-1923) (London, Hodder and Stoughton, 1908)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poems_of_Emily_Bronte.djvu/137",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  },
+  {
+   "witness": "gutenberg:66619#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed.",
+   "difference": "22:ceased->cease",
+   "category": "variant",
+   "copy": "ceased",
+   "witness_reading": "cease",
+   "copy_text": "And suns and universes ceased to be,",
+   "witness_text": "And suns and universes cease to be,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Emily Brontë, The Complete Poems of Emily Brontë, ed. Clement King Shorter (1857-1926), William Robertson Nicoll (1851-1923) (London, Hodder and Stoughton, 1908)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poems_of_Emily_Bronte.djvu/138",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

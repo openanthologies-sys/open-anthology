@@ -1,0 +1,58 @@
+{
+ "poem": "paul-laurence-dunbar/we-wear-the-mask",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Lyrics of Lowly Life Dunbar (1896).djvu@193#start=WE%20wear%20the%20mask%20that%20grins%20and%20lies%2C&end=We%20wear%20the%20mask%21&title=WE%20WEAR%20THE%20MASK.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Lyrics+of+Lowly+Life+Dunbar+%281896%29.djvu%22+from%3D193+to%3D193+%2F%3E&title=Lyrics+of+Lowly+Life+Dunbar+%281896%29.djvu",
+  "sha256": "c1d4388a2b7b6e960b0f38454494750cbf2744de0b989ffa03d301e2c7904799",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/paul-laurence-dunbar/we-wear-the-mask.1.ws.html",
+  "source": "ws:Lyrics of Lowly Life Dunbar (1896).djvu",
+  "edition": "Paul Laurence Dunbar, Lyrics of Lowly Life (New York, Dodd, Mead and Company, 1896)",
+  "edition_year": 1896,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrics_of_Lowly_Life_Dunbar_(1896).djvu&oldid=12319652 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrics of Lowly Life Dunbar (1896).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "We Wear the Mask",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Lyrics of Lowly Life Dunbar (1896).djvu/193"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ALyrics_of_Lowly_Life_Dunbar_%281896%29.djvu/193"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:18338#start=We%20wear%20the%20mask%20that%20grins%20and%20lies%2C&end=We%20wear%20the%20mask%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/8/3/3/18338/18338-8.txt",
+   "sha256": "89771d42cd18853c2cba92af47aac394152881d0c5ec500776e5c362122f7327",
+   "excerpt": "sources/excerpts/paul-laurence-dunbar/we-wear-the-mask.2.pg.txt",
+   "source": "pg:18338",
+   "edition": "THE COMPLETE POEMS OF PAUL LAURENCE DUNBAR WITH THE INTRODUCTION TO \"LYRICS OF LOWLY LIFE\" BY W. D. HOWELLS NEW YORK DODD, MEAD AND COMPANY 1922",
+   "family": "pg:18338",
+   "independent": true,
+   "lines": [
+    15,
+    15
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:18338"
+ ]
+}

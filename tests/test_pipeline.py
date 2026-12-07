@@ -176,6 +176,14 @@ class NormalizeTests(unittest.TestCase):
         html = "<p>{{block center|First test line,<br />Sec__ond test line. }}</p>"
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nSecond test line.\n")
 
+    def test_signature_after_gap_dropped(self):
+        html = ('<p>First test line,<br />Last test line!<span class="wst-gap __gap" '
+                'style="display:inline-block; inline-size:4em"></span>F. H.</p>')
+        self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nLast test line!\n")
+
+    def test_note_marks_dropped_from_titles(self):
+        self.assertEqual(normalize.clean_title("CASABIANCA.*[1]"), "Casabianca")
+
     def test_spaced_quotes_close_up(self):
         # a quote set apart by spaces after words closes; one before words opens
         self.assertEqual(normalize.typography('" Keep, he said " and went'), "“Keep, he said” and went")

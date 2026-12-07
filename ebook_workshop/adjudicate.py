@@ -208,13 +208,14 @@ def draft_poem(poem_path: Path, today: str | None = None) -> list[dict]:
                    "drafted_by": DRAFTER, "drafted": today, "accepted": False}
             if cat in RULES:
                 rec.update(accepted=True, accepted_by="rule", rule=RULES[cat], accepted_on=today)
-            elif cat == "check-scan" and (sc := checks.get(f"{d['copy_line']}:{d['copy']}")):
+            elif cat in ("check-scan", "variant") and (sc := checks.get(f"{d['copy_line']}:{d['copy']}")):
+                # rule 4; also a lone witness's "variant" the agent suspected and checked against the page
                 if sc["verdict"] == "agrees" and rung:
                     rec.update(accepted=True, accepted_by="rule", rule=COPY_STANDS, accepted_on=today,
                                rung=rung["rung"], scan_checked=sc["page"])
-                elif sc["verdict"] == "disagrees":
-                    rec["scan_check"] = {k: sc[k] for k in ("verdict", "page", "matches", "checked_by", "checked")
-                                         if k in sc}
+                elif sc["verdict"] in ("disagrees", "unclear"):
+                    rec["scan_check"] = {k: sc[k] for k in ("verdict", "page", "matches", "note", "checked_by",
+                                                            "checked") if k in sc}
             elif cat in ("variant", "version") and rung:
                 rec.update(accepted=True, accepted_by="rule", rule=COPY_STANDS, accepted_on=today,
                            rung=rung["rung"])

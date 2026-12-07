@@ -26,6 +26,76 @@ in = "emma-lazarus/the-new-colossus"
 date = "2026-12-07"
 why = "Owner's decision after adjudication: the Golden Treasury and Oxford Book of English Verse print two of Carew's three stanzas under their own titles, and no Carew edition is on Wikisource or Project Gutenberg, so nothing above rung (e) is usable. The New Colossus is in The Poems of Emma Lazarus (1889), rung c, with the autograph manuscript and PG 3295 as witnesses; it restores the women-voices floor to 5 poets."
 
+[[swap]]
+out = "sarah-josepha-hale/marys-lamb"
+in = "christina-rossetti/goblin-market"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Goblin Market is in the first edition, Goblin Market and Other Poems (1862), rung a, with PG 16950 as witness. Rossetti replaces Hale among the women poets."
+
+[[swap]]
+out = "william-miller/willie-winkie"
+in = "lewis-carroll/jabberwocky"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Jabberwocky is in the first printing of Through the Looking-Glass (1872 [1871]), rung a, with PG 12 as witness. One reading (line 2, a damaged letter in the scan) waits for the owner."
+
+[[swap]]
+out = "eugene-field/little-boy-blue"
+in = "robert-browning/my-last-duchess"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. My Last Duchess is in its first printing, Bells and Pomegranates III (1842), rung a, with PG 16376 and the Home Book of Verse as witnesses."
+
+[[swap]]
+out = "epes-sargent/a-life-on-the-ocean-wave"
+in = "wilfred-owen/dulce-et-decorum-est"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Dulce et Decorum est is in Poems (1920), the first collected edition after Owen's death, rung b, quality 4."
+
+[[swap]]
+out = "phillips-brooks/o-little-town-of-bethlehem"
+in = "paul-laurence-dunbar/we-wear-the-mask"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. We Wear the Mask is in Lyrics of Lowly Life (1896), rung a, with the Complete Poems (PG 18338) as witness."
+
+[[swap]]
+out = "joyce-kilmer/trees"
+in = "t-s-eliot/the-love-song-of-j-alfred-prufrock"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Prufrock is in Prufrock and Other Observations (1917), rung a, with PG 1459 as witness; Eliot died in 1965, so the life+70 builds leave it out. It takes the place first meant for Tennyson's Ulysses, which has no independent witness (only the 1843 Poems on Wikisource, quality 3; not in PG or PoetryDB)."
+
+[[swap]]
+out = "wallace-stevens/peter-quince-at-the-clavier-i-iv"
+in = "sara-teasdale/there-will-come-soft-rains"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. There Will Come Soft Rains is in Flame and Shadow (1920), rung a, quality 4."
+
+[[swap]]
+out = "ralph-waldo-emerson/uriel"
+in = "felicia-hemans/casabianca"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Casabianca is in its first printing, The Monthly Magazine (1826), rung a, quality 4."
+
+[[swap]]
+out = "samuel-taylor-coleridge/love"
+in = "emily-bronte/last-lines"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Last Lines (No coward soul is mine) is in The Complete Poems of Emily Brontë (1908), rung c, quality 4, with the Oxford Book as witness."
+
+[[swap]]
+out = "robert-herrick/to-anthea-who-may-command-him-anything"
+in = "william-dunbar/lament-for-the-makers"
+date = "2026-12-07"
+why = "Planning session, 2026-12-07: work on the medieval floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Lament for the Makaris is in Laing's Poems of William Dunbar (1834), rung c, with the Oxford Book as witness; the first poem in the core from the Middle Ages."
+
+[[keep]]
+work = "gerard-manley-hopkins/pied-beauty"
+date = "2026-12-07"
+why = "One of the three WP10 samples the owner put in the core; with the light pieces out, the chooser would fill the present-day reserve with a fourth Frost poem instead."
+
+[[left_out]]
+work = "robert-frost/fire-and-ice"
+date = "2026-12-07"
+why = "The chooser would add it when the light pieces leave the present-day reserve; it would be a fourth Frost poem (cap three), and US-only. Left out so the swaps stay ten for ten."
+
 [[keep]]
 work = "robert-burns/ae-fond-kiss"
 date = "2026-12-07"

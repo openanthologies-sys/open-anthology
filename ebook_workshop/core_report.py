@@ -136,6 +136,7 @@ def write(out: Path = OUT) -> dict[str, int]:
           "| Out | In | Why |", "|---|---|---|"]
     L += [f"| {x['out']} | {x['in']} | {x['why']} |" for x in swaps.get("swap", [])]
     L += [f"\nKept by override: {x['work']}: {x['why']}" for x in swaps.get("keep", [])]
+    L += [f"\nLeft out by override: {x['work']}: {x['why']}" for x in swaps.get("left_out", [])]
     L += [f"\n## Imported but held back ({len(held)})\n",
           "Taken out of anthology/ because the copy-text has no named edition (a Standard Ebooks collection that "
           "draws on several scans without saying which one this poem follows) or the poem has no sourced year. "

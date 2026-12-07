@@ -369,7 +369,7 @@ work_id = "joyce-kilmer/trees"
 copy = "wikisource:Trees and Other Poems/Trees@7353427#start=I%20THINK%20that%20I%20shall%20never%20see&end=But%20only%20God%20can%20make%20a%20tree."
 witnesses = ["gutenberg:65807#first=I%20think%20that%20I%20shall%20never%20see", "gutenberg:2621#first=I%20think%20that%20I%20shall%20never%20see"]
 wikidata = "Q7837713"
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 published = 1913
 pub_evidence = "wikidata:Q7837713 P577"
 # Wikisource Trees Kilmer.djvu (1914), page quality 4
@@ -546,7 +546,7 @@ work_id = "sarah-josepha-hale/marys-lamb"
 copy = "wikisource:Poems for our Children/Mary's Lamb@14281338#start=Mary%20had%20a%20little%20lamb%2C&end=If%20you%20are%20always%20kind.%27"
 witnesses = ["gutenberg:2619#first=Mary%20had%20a%20little%20lamb%2C"]
 wikidata = "Q1360987"
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 published = 1830
 pub_evidence = "wikidata:Q1360987 P577"
 # Wikisource Poems For Our Children (1830).djvu (1830), page quality 4
@@ -621,7 +621,7 @@ copy = "wspages:The University Hymn Book.djvu@142#start=O%20little%20town%20of%2
 title_from = "first-line"  # the copy-text gives no heading
 witnesses = ["gutenberg:2619#first=O%20little%20town%20of%20Bethlehem%2C"]
 wikidata = "Q1619459"
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 published = 1868
 pub_evidence = "wikidata:Q1619459 P577"
 # Wikisource The University Hymn Book.djvu (1912), page quality 3
@@ -735,7 +735,7 @@ work_id = "william-miller/willie-winkie"
 copy = "wikisource:Poems That Every Child Should Know/Willie Winkie@14269979#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=But%20a%20kiss%20frae%20aff%20his%20rosy%20lips%20gies%20strength%20anew%20to%20me."
 witnesses = ["gutenberg:2619#first=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C"]
 wikidata = "Q4018750"
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 published = 1838
 pub_evidence = "wikidata:Q4018750 P577"
 # Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
@@ -761,7 +761,7 @@ title = "To Anthea, who may command him Anything"
 title_evidence = "the Oxford Book of English Verse (1900), no. 266 (PG #66619; canon/signals/pg66619-obev.csv)"
 slug = "bid-me-to-live-and-i-will-live"
 witnesses = ["gutenberg:66619#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:19221#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:2620#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live"]
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
 # Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
@@ -810,7 +810,7 @@ poet = "samuel-taylor-coleridge"
 work_id = "samuel-taylor-coleridge/love"
 copy = "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#love?file=text/volume-1.xhtml"
 witnesses = ["gutenberg:66619#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:19221#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:2620#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C"]
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 # YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
 
 [[poem]]

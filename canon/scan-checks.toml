@@ -1,6 +1,7 @@
 # Check-scan rows sorted by the agent against the printed page (docs/expansion-plan.md §3.4 rule 4).
 # verdict agrees: the page prints the copy-text's words; rule 2 (copy-text-stands) settles the row.
 # verdict disagrees: the page prints `matches` (a witness reading, copied by code); the owner confirms in `adjudicate ui`.
+# verdict unclear: the agent could not read the words on the page (`note` says why); the owner reads it in `adjudicate ui`.
 
 [[check]]
 poem = "edmund-spenser/calm-was-the-day-and-through-the-trembling"
@@ -322,5 +323,15 @@ line = "3"
 copy = "brawling"
 verdict = "agrees"
 page = "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132"
+checked_by = "Claude (agent)"
+checked = "2026-12-07"
+
+[[check]]
+poem = "lewis-carroll/jabberwocky"
+line = "2"
+copy = "wade;"
+verdict = "unclear"
+page = "https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_What_Alice_Found_There.djvu/41"
+note = "the third letter of the word is damaged in this scan: it can be read as d (the transcription's wade) or as b (wabe, as in the mirror-printed stanza above it and the last stanza). The only witness (PG #12) reads wabe."
 checked_by = "Claude (agent)"
 checked = "2026-12-07"

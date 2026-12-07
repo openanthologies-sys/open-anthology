@@ -1,0 +1,270 @@
+{
+ "poem": "robert-browning/my-last-duchess",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf@154-155#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=Which%20Claus%20of%20Innsbruck%20cast%20in%20bronze%20for%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Bells+and+pomegranates%2C+1st+series+%28IA+bellspomegranate00brow%29.pdf%22+from%3D154+to%3D155+%2F%3E&title=Bells+and+pomegranates%2C+1st+series+%28IA+bellspomegranate00brow%29.pdf",
+  "sha256": "54ae65cbf9aaf06e78e2d2cd0fbf65cec9d7f85e957abd33b53c09dad27c07e7",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-browning/my-last-duchess.1.ws.html",
+  "source": "ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf",
+  "edition": "Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+  "edition_year": 1896,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Bells_and_pomegranates,_1st_series_(IA_bellspomegranate00brow).pdf&oldid=13067109 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "My Last Duchess",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf/154",
+   "Page:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf/155"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/154"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/6/3/7/16376/16376-8.txt",
+   "sha256": "48bf4760cbf53a7ff872167208d7639e709c7e1ad76e0cfff1b0037828bda3a3",
+   "excerpt": "sources/excerpts/robert-browning/my-last-duchess.2.pg.txt",
+   "source": "pg:16376",
+   "edition": "",
+   "family": "pg:16376",
+   "independent": true,
+   "lines": [
+    56,
+    57
+   ],
+   "identical_lines": 37,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->°3",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "°3",
+     "copy_text": "That piece a wonder, now: Frà Pandolf’s hands",
+     "witness_text": "That piece a wonder, now: Frà Pandolf’s° hands °3",
+     "status": "accepted"
+    },
+    {
+     "key": "36:could->to",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "could",
+     "witness": "to",
+     "copy_text": "In speech—(which I have not)—could make your will",
+     "witness_text": "In speech—(which I have not)—to make your will",
+     "status": "accepted"
+    },
+    {
+     "key": "42:that->then",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "that",
+     "witness": "then",
+     "copy_text": "—E’en that would be some stooping, and I chuse",
+     "witness_text": "—E’en then would be some stooping: and I choose",
+     "status": "accepted"
+    },
+    {
+     "key": "42:chuse->choose",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "chuse",
+     "witness": "choose",
+     "copy_text": "—E’en that would be some stooping, and I chuse",
+     "witness_text": "—E’en then would be some stooping: and I choose",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->°46",
+     "copy_line": null,
+     "witness_line": 46,
+     "copy": "",
+     "witness": "°46",
+     "copy_text": "Then all smiles stopped together. There she stands",
+     "witness_text": "Then all smiles stopped together.° There she stands °46",
+     "status": "accepted"
+    },
+    {
+     "key": "54:tho’,->though,",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "tho’,",
+     "witness": "though,",
+     "copy_text": "Together down, Sir! Notice Neptune, tho’,",
+     "witness_text": "Together down, sir. Notice Neptune, though,",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->°56",
+     "copy_line": null,
+     "witness_line": 56,
+     "copy": "",
+     "witness": "°56",
+     "copy_text": "Which Claus of Innsbruck cast in bronze for me.",
+     "witness_text": "Which Claus of Innsbruck° cast in bronze for me! °56",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:2620#first=Ferrara",
+   "error": "PG #2620: no poem starting like 'Ferrara'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "None:->°3",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "°3",
+   "copy_text": "That piece a wonder, now: Frà Pandolf’s hands",
+   "witness_text": "That piece a wonder, now: Frà Pandolf’s° hands °3",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/154",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "36:could->to",
+   "category": "variant",
+   "copy": "could",
+   "witness_reading": "to",
+   "copy_text": "In speech—(which I have not)—could make your will",
+   "witness_text": "In speech—(which I have not)—to make your will",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "42:that->then",
+   "category": "variant",
+   "copy": "that",
+   "witness_reading": "then",
+   "copy_text": "—E’en that would be some stooping, and I chuse",
+   "witness_text": "—E’en then would be some stooping: and I choose",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "42:chuse->choose",
+   "category": "variant",
+   "copy": "chuse",
+   "witness_reading": "choose",
+   "copy_text": "—E’en that would be some stooping, and I chuse",
+   "witness_text": "—E’en then would be some stooping: and I choose",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "None:->°46",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "°46",
+   "copy_text": "Then all smiles stopped together. There she stands",
+   "witness_text": "Then all smiles stopped together.° There she stands °46",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "54:tho’,->though,",
+   "category": "variant",
+   "copy": "tho’,",
+   "witness_reading": "though,",
+   "copy_text": "Together down, Sir! Notice Neptune, tho’,",
+   "witness_text": "Together down, sir. Notice Neptune, though,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  },
+  {
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "difference": "None:->°56",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "°56",
+   "copy_text": "Which Claus of Innsbruck cast in bronze for me.",
+   "witness_text": "Which Claus of Innsbruck° cast in bronze for me! °56",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/154",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:16376"
+ ]
+}

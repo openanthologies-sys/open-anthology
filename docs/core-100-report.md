@@ -40,7 +40,6 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | william-ernest-henley/invictus | william-ernest-henley/out-of-the-night-that-covers-me | 2 |  | 1904 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | samuel-taylor-coleridge/kubla-khan | samuel-taylor-coleridge/kubla-khan | 3 |  | 1816 | Wikidata P577 | Wikisource Index page |
 | walt-whitman/o-captain-my-captain | walt-whitman/o-captain-my-captain | 2 |  | 1865 | Wikidata P577 | Project Gutenberg header / title page |
-| joyce-kilmer/trees | joyce-kilmer/trees | 3 |  | 1913 | Wikidata P577 | Wikisource Index page |
 | rupert-brooke/v-the-soldier | rupert-brooke/the-soldier | 3 |  | 1915 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | john-donne/death | john-donne/holy-sonnet-10 | 2 |  | 1633 | Wikidata P577 | Standard Ebooks dc:source, title page checked (sources/editions.toml) |
 | john-dryden/a-song-for-st-cecilias-day-1687 | john-dryden/from-harmony-from-heavenly-harmony | 2 |  | 1687 | Wikidata P577 | Wikisource Index page |
@@ -55,23 +54,21 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | robert-browning/home-thoughts-from-abroad | robert-browning/home-thoughts-from-abroad | 2 |  | 1897 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | alfred-tennyson/maud | alfred-tennyson/maud | 3 |  | 1855 | Wikidata P577 | Wikisource Index page |
 | william-blake/the-lamb | william-blake/the-lamb | 2 |  | 1789 | Wikidata P577 | Wikisource Index page |
-| sarah-josepha-hale/marys-lamb | sarah-josepha-hale/marys-lamb | 3 |  | 1830 | Wikidata P577 | Wikisource Index page |
 | rudyard-kipling/recessional | rudyard-kipling/recessional | 3 |  | 1897 | Wikidata P577 | Wikisource Index page |
 | edwin-arlington-robinson/richard-cory | edwin-arlington-robinson/richard-cory | 3 |  | 1921 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| phillips-brooks/o-little-town-of-bethlehem | phillips-brooks/o-little-town-of-bethlehem | 2 |  | 1868 | Wikidata P577 | Wikisource Index page |
+| t-s-eliot/the-love-song-of-j-alfred-prufrock | t-s-eliot/the-love-song-of-j-alfred-prufrock | 2 | a | 1917 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | robert-burns/to-a-mouse | robert-burns/to-a-mouse | 2 |  | 1855 | title page of the copy-text edition (upper bound) | Project Gutenberg header / title page |
 | ezra-pound/in-a-station-of-the-metro | ezra-pound/in-a-station-of-the-metro | 2 |  | 1913 | Wikidata P577 | Wikisource Index page |
+| robert-browning/my-last-duchess | robert-browning/my-last-duchess | 2 | a | 1842 | Wikidata P577 | Wikisource Index page |
 | ralph-waldo-emerson/brahma | ralph-waldo-emerson/brahma | 2 |  | 1857 | Wikidata P577 | Wikisource Index page |
 | matthew-arnold/the-scholar-gipsy | matthew-arnold/the-scholar-gipsy | 2 | c | 1853 | Wikidata P577 | Wikisource Index page |
 | edgar-allan-poe/the-raven | edgar-allan-poe/the-raven | 3 | c | 1845 | Wikidata P577 | Wikisource Index page |
+| lewis-carroll/jabberwocky | lewis-carroll/jabberwocky | 3 | a | 1871 | Wikidata P577 | Wikisource Index page |
 | john-clare/written-in-northampton-county-asylum | john-clare/i-am | 2 |  | 1873 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | arthur-hugh-clough/say-not-the-struggle-naught-availeth | arthur-hugh-clough/say-not-the-struggle-naught-availeth | 2 |  | 1878 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | william-wordsworth/lucy-gray | william-wordsworth/lucy-gray | 3 |  | 1815 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| william-miller/willie-winkie | william-miller/willie-winkie | 3 |  | 1838 | Wikidata P577 | Wikisource Index page |
 | robert-herrick/delight-in-disorder | robert-herrick/a-sweet-disorder-in-the-dress | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| robert-herrick/to-anthea-who-may-command-him-anything | robert-herrick/bid-me-to-live-and-i-will-live | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | ben-jonson/hymn-to-diana | ben-jonson/queen-and-huntress-chaste-and-fair | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| samuel-taylor-coleridge/love | samuel-taylor-coleridge/love | 2 |  | 1912 | title page of the copy-text edition (upper bound) | Project Gutenberg header / title page |
 | john-suckling/why-so-pale-and-wan | john-suckling/why-so-pale-and-wan-fond-lover | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | edmund-spenser/prothalamion | edmund-spenser/calm-was-the-day-and-through-the-trembling | 2 | c | 1857 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | edna-st-vincent-millay/gods-world | edna-st-vincent-millay/gods-world | 2 |  | 1926 | title page of the copy-text edition (upper bound) | Wikisource Index page |
@@ -86,7 +83,7 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | claude-mckay/if-we-must-die | claude-mckay/if-we-must-die | 2 | a | 1919 | Wikidata P577 | Wikisource Index page |
 | rupert-brooke/the-old-vicarage-grantchester | rupert-brooke/the-old-vicarage-grantchester | 3 | c | 1915 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | carl-sandburg/fog | carl-sandburg/fog | 3 |  | 1916 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| ralph-waldo-emerson/uriel | ralph-waldo-emerson/uriel | 2 |  | 1847 | title page of the copy-text edition (upper bound) | Wikisource Index page |
+| william-dunbar/lament-for-the-makers | william-dunbar/lament-for-the-makaris | 2 | c | 1834 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | thomas-hood/the-bridge-of-sighs | thomas-hood/the-bridge-of-sighs | 2 |  | 1844 | Wikidata P577 | Wikisource Index page |
 | robert-frost/the-road-not-taken | robert-frost/the-road-not-taken | 3 | a | 1915 | Wikidata P577 | Wikisource Index page |
 | alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady | alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady | 2 |  | 1717 | Wikidata P577 | Project Gutenberg header / title page |
@@ -96,39 +93,46 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | robert-frost/stopping-by-woods-on-a-snowy-evening | robert-frost/stopping-by-woods-on-snowy-evening | 2 |  | 1923 | Wikidata P577 | Project Gutenberg header / title page |
 | william-butler-yeats/the-second-coming | william-butler-yeats/the-second-coming | 3 | a | 1920 | Wikidata P577 | Wikisource Index page |
 | emily-dickinson/the-railway-train | emily-dickinson/the-railway-train | 3 |  | 1891 | Wikidata P577 | Wikisource Index page |
-| wallace-stevens/peter-quince-at-the-clavier-i-iv | wallace-stevens/peter-quince-at-the-clavier | 3 |  | 1923 | title page of the copy-text edition (upper bound) | Wikisource Index page |
+| wilfred-owen/dulce-et-decorum-est | wilfred-owen/dulce-et-decorum-est | 3 | b | 1920 | Wikidata P577 | Wikisource Index page |
 | john-greenleaf-whittier/maud-muller | john-greenleaf-whittier/maud-muller | 2 | c | 1854 | Wikidata P577 | Wikisource Index page |
 | robert-burns/tam-o-shanter | robert-burns/tam-o-shanter | 2 | c | 1791 | Wikidata P577 | Wikisource Index page |
-| eugene-field/little-boy-blue | eugene-field/little-boy-blue | 3 |  | 1888 | Wikidata P577 | Wikisource Index page |
+| christina-rossetti/goblin-market | christina-rossetti/goblin-market | 2 | a | 1862 | Wikidata P577 | Wikisource Index page |
 | thomas-hardy/the-voice | thomas-hardy/woman-much-missed-how-you-call-to-me | 2 | a | 1912 | Wikidata P577 | Wikisource Index page |
 | william-butler-yeats/sailing-to-byzantium | william-butler-yeats/sailing-to-byzantium | 3 |  | 1928 | Wikidata P577 | Wikisource Index page |
 | claude-mckay/to-the-white-fiends | claude-mckay/to-the-white-fiends | 3 |  | 1922 | title page of the copy-text edition (upper bound) | Wikisource Index page |
-| epes-sargent/a-life-on-the-ocean-wave | epes-sargent/a-life-on-the-ocean-wave | 3 |  | 1904 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | thomas-dekker/sweet-content | thomas-dekker/art-thou-poor-yet-hast-thou-golden-slumbers | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
+| sara-teasdale/there-will-come-soft-rains | sara-teasdale/there-will-come-soft-rains | 3 | a | 1920 | title page of the copy-text edition (upper bound) | Wikisource Index page |
+| felicia-hemans/casabianca | felicia-hemans/casabianca | 3 | a | 1826 | Wikidata P577 | Wikisource Index page |
 | emily-dickinson/because-i-could-not-stop-for-death | emily-dickinson/the-chariot | 3 | b | 1890 | Wikidata P577 | Wikisource Index page |
 | matthew-arnold/dover-beach | matthew-arnold/dover-beach | 3 | c | 1867 | Wikidata P577 | Wikisource Index page |
 | dorothea-mackellar/my-country | dorothea-mackellar/my-country | 2 |  | 1908 | Wikidata P577 | Project Gutenberg header / title page |
 | edna-st-vincent-millay/renascence | edna-st-vincent-millay/renascence | 2 |  | 1923 | title page of the copy-text edition (upper bound) | Project Gutenberg header / title page |
 | paul-laurence-dunbar/sympathy | paul-laurence-dunbar/sympathy | 2 | c | 1899 | Wikidata P577 | Project Gutenberg header / title page |
+| paul-laurence-dunbar/we-wear-the-mask | paul-laurence-dunbar/we-wear-the-mask | 2 | a | 1896 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | walt-whitman/a-noiseless-patient-spider | walt-whitman/a-noiseless-patient-spider | 2 | a | 1868 | Wikidata P577 | Wikisource Index page |
 | gerard-manley-hopkins/pied-beauty | gerard-manley-hopkins/pied-beauty | 3 | b | 1918 | not later than the copy-text edition (sources/editions.toml, Poems of Gerard Manley Hopkins, 1918); Wikidata Q7191467 has no P577 | Wikisource Index page |
+| emily-bronte/last-lines | emily-bronte/last-lines | 3 | c | 1908 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 
-## Settled by rule (18 poems)
+## Settled by rule (23 poems)
 
 Plan §3.4 rule 2: on the highest available rung the copy-text stands, so `variant` and `version` rows are accepted by rule `copy-text-stands`. Rule 4: `check-scan` rows whose scan page the agent read as printing the copy-text's words are accepted by the same rule, with the page in `scan_checked` (canon/scan-checks.toml).
 
 | Poem file | Rung | variant / version rows | check-scan rows (scan checked) |
 |---|---|---|---|
+| christina-rossetti/goblin-market | a | 5 | 0 |
 | claude-mckay/if-we-must-die | a | 3 | 0 |
 | clement-clarke-moore/a-visit-from-st-nicholas | a | 4 | 0 |
 | edgar-allan-poe/the-raven | c | 2 | 0 |
 | edmund-spenser/calm-was-the-day-and-through-the-trembling | c | 43 | 6 |
+| emily-bronte/last-lines | c | 2 | 0 |
+| felicia-hemans/casabianca | a | 1 | 0 |
 | george-wither/shall-i-wasting-in-despair | c | 36 | 0 |
 | john-greenleaf-whittier/maud-muller | c | 3 | 0 |
 | john-keats/la-belle-dame-sans-merci | c | 0 | 3 |
 | john-milton/lycidas | c | 2 | 0 |
 | matthew-arnold/dover-beach | c | 1 | 0 |
 | matthew-arnold/the-scholar-gipsy | c | 8 | 9 |
+| robert-browning/my-last-duchess | a | 7 | 0 |
 | robert-burns/ae-fond-kiss | c | 1 | 0 |
 | robert-burns/highland-mary | c | 12 | 0 |
 | robert-burns/tam-o-shanter | c | 15 | 15 |
@@ -137,6 +141,7 @@ Plan §3.4 rule 2: on the highest available rung the copy-text stands, so `varia
 | thomas-hardy/woman-much-missed-how-you-call-to-me | a | 1 | 0 |
 | wallace-stevens/complacencies-of-the-peignoir-and-late | a | 2 | 36 |
 | william-collins/to-evening | c | 0 | 3 |
+| william-dunbar/lament-for-the-makaris | c | 18 | 0 |
 
 ## Imported, waiting for adjudication (0, `tier = core-pending`)
 
@@ -147,7 +152,7 @@ Level 1: a witness differs in wording. What is left is the `check-scan` rows whe
 | Work | Poem file | Waiting for the owner | Year evidence |
 |---|---|---|---|
 
-## Selection changes (4 swaps)
+## Selection changes (14 swaps)
 
 Made by `override` in canon/core-selection.csv; reasons from canon/selection-swaps.toml.
 
@@ -157,8 +162,22 @@ Made by `override` in canon/core-selection.csv; reasons from canon/selection-swa
 | richard-lovelace/to-lucasta-going-to-the-wars | matthew-arnold/dover-beach | Lovelace's Lucasta (1649) is not transcribed from a scan on Wikisource; Hazlitt's edition (PG 703) is unproofread and undated, and the Oxford Book of English Verse scan and PG text are the 1931 impression, so no source above rung (e) is usable. Dover Beach is in The Poetical Works of Matthew Arnold (1897), rung c. |
 | richard-lovelace/to-althea-from-prison | william-butler-yeats/the-second-coming | As for To Lucasta: no source above rung (e). The Second Coming is in Michael Robartes and the Dancer (Cuala, 1920), Yeats's own collection, rung a, with The Dial (1920) as witness. |
 | thomas-carew/the-unfading-beauty | emma-lazarus/the-new-colossus | Owner's decision after adjudication: the Golden Treasury and Oxford Book of English Verse print two of Carew's three stanzas under their own titles, and no Carew edition is on Wikisource or Project Gutenberg, so nothing above rung (e) is usable. The New Colossus is in The Poems of Emma Lazarus (1889), rung c, with the autograph manuscript and PG 3295 as witnesses; it restores the women-voices floor to 5 poets. |
+| sarah-josepha-hale/marys-lamb | christina-rossetti/goblin-market | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Goblin Market is in the first edition, Goblin Market and Other Poems (1862), rung a, with PG 16950 as witness. Rossetti replaces Hale among the women poets. |
+| william-miller/willie-winkie | lewis-carroll/jabberwocky | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Jabberwocky is in the first printing of Through the Looking-Glass (1872 [1871]), rung a, with PG 12 as witness. One reading (line 2, a damaged letter in the scan) waits for the owner. |
+| eugene-field/little-boy-blue | robert-browning/my-last-duchess | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. My Last Duchess is in its first printing, Bells and Pomegranates III (1842), rung a, with PG 16376 and the Home Book of Verse as witnesses. |
+| epes-sargent/a-life-on-the-ocean-wave | wilfred-owen/dulce-et-decorum-est | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Dulce et Decorum est is in Poems (1920), the first collected edition after Owen's death, rung b, quality 4. |
+| phillips-brooks/o-little-town-of-bethlehem | paul-laurence-dunbar/we-wear-the-mask | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. We Wear the Mask is in Lyrics of Lowly Life (1896), rung a, with the Complete Poems (PG 18338) as witness. |
+| joyce-kilmer/trees | t-s-eliot/the-love-song-of-j-alfred-prufrock | Planning session, 2026-12-07: the six light pieces (nursery and song verse) give way to missing poems that can be sourced. Prufrock is in Prufrock and Other Observations (1917), rung a, with PG 1459 as witness; Eliot died in 1965, so the life+70 builds leave it out. It takes the place first meant for Tennyson's Ulysses, which has no independent witness (only the 1843 Poems on Wikisource, quality 3; not in PG or PoetryDB). |
+| wallace-stevens/peter-quince-at-the-clavier-i-iv | sara-teasdale/there-will-come-soft-rains | Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. There Will Come Soft Rains is in Flame and Shadow (1920), rung a, quality 4. |
+| ralph-waldo-emerson/uriel | felicia-hemans/casabianca | Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Casabianca is in its first printing, The Monthly Magazine (1826), rung a, quality 4. |
+| samuel-taylor-coleridge/love | emily-bronte/last-lines | Planning session, 2026-12-07: work on the women's floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Last Lines (No coward soul is mine) is in The Complete Poems of Emily Brontë (1908), rung c, quality 4, with the Oxford Book as witness. |
+| robert-herrick/to-anthea-who-may-command-him-anything | william-dunbar/lament-for-the-makers | Planning session, 2026-12-07: work on the medieval floor. Out: the lowest-scoring core works whose poets keep another poem in the core and that carry no floor. Lament for the Makaris is in Laing's Poems of William Dunbar (1834), rung c, with the Oxford Book as witness; the first poem in the core from the Middle Ages. |
+
+Kept by override: gerard-manley-hopkins/pied-beauty: One of the three WP10 samples the owner put in the core; with the light pieces out, the chooser would fill the present-day reserve with a fourth Frost poem instead.
 
 Kept by override: robert-burns/ae-fond-kiss: With Auld Robin Gray out, Highland Mary fills the Scotland floor and the per-poet cap of three would drop Ae Fond Kiss, one of the 21 poems the rules settled.
+
+Left out by override: robert-frost/fire-and-ice: The chooser would add it when the light pieces leave the present-day reserve; it would be a fourth Frost poem (cap three), and US-only. Left out so the swaps stay ten for ten.
 
 ## Imported but held back (0)
 

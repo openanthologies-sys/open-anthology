@@ -71,6 +71,18 @@
   "enwiki": "Carl Sandburg",
   "wikisource": "Author:Carl August Sandburg"
  },
+ "christina-rossetti": {
+  "name": "Christina Rossetti",
+  "sort_name": "Rossetti, Christina",
+  "born": 1830,
+  "died": 1894,
+  "wikidata": "Q236596",
+  "description": "English poet (1830–1894)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Christina Rossetti",
+  "wikisource": "Author:Christina Georgina Rossetti"
+ },
  "christopher-marlowe": {
   "name": "Christopher Marlowe",
   "sort_name": "Marlowe, Christopher",
@@ -191,6 +203,18 @@
   "enwiki": "Edwin Arlington Robinson",
   "wikisource": "Author:Edwin Arlington Robinson"
  },
+ "emily-bronte": {
+  "name": "Emily Brontë",
+  "sort_name": "Brontë, Emily",
+  "born": 1818,
+  "died": 1848,
+  "wikidata": "Q80137",
+  "description": "English novelist and poet (1818–1848)",
+  "birthplace": "The Brontë Birthplace",
+  "deathplace": "Haworth",
+  "enwiki": "Emily Brontë",
+  "wikisource": "Author:Emily Jane Brontë"
+ },
  "emily-dickinson": {
   "name": "Emily Dickinson",
   "sort_name": "Dickinson, Emily",
@@ -250,6 +274,18 @@
   "deathplace": "Venice",
   "enwiki": "Ezra Pound",
   "wikisource": "Author:Ezra Pound"
+ },
+ "felicia-hemans": {
+  "name": "Felicia Hemans",
+  "sort_name": "Hemans, Felicia",
+  "born": 1793,
+  "died": 1835,
+  "wikidata": "Q272537",
+  "description": "English poet (1793-1835)",
+  "birthplace": "Liverpool",
+  "deathplace": "Dublin",
+  "enwiki": "Felicia Hemans",
+  "wikisource": "Author:Felicia Dorothea Hemans"
  },
  "george-herbert": {
   "name": "George Herbert",
@@ -418,6 +454,18 @@
   "deathplace": "Reading",
   "enwiki": "Laurence Binyon",
   "wikisource": "Author:Robert Laurence Binyon"
+ },
+ "lewis-carroll": {
+  "name": "Lewis Carroll",
+  "sort_name": "Carroll, Lewis",
+  "born": 1832,
+  "died": 1898,
+  "wikidata": "Q38082",
+  "description": "British author and scholar (1832–1898)",
+  "birthplace": "Daresbury",
+  "deathplace": "The Chestnuts",
+  "enwiki": "Lewis Carroll",
+  "wikisource": "Author:Charles Lutwidge Dodgson"
  },
  "lord-byron": {
   "name": "Lord Byron",
@@ -603,6 +651,18 @@
   "enwiki": "Samuel Taylor Coleridge",
   "wikisource": "Author:Samuel Taylor Coleridge"
  },
+ "sara-teasdale": {
+  "name": "Sara Teasdale",
+  "sort_name": "Teasdale, Sara",
+  "born": 1884,
+  "died": 1933,
+  "wikidata": "Q276013",
+  "description": "American writer and poet (1884–1933)",
+  "birthplace": "St. Louis",
+  "deathplace": "New York City",
+  "enwiki": "Sara Teasdale",
+  "wikisource": "Author:Sara Teasdale"
+ },
  "sarah-josepha-hale": {
   "name": "Sarah Josepha Hale",
   "sort_name": "Hale, Sarah Josepha",
@@ -614,6 +674,18 @@
   "deathplace": "Philadelphia",
   "enwiki": "Sarah Josepha Hale",
   "wikisource": "Author:Sarah Josepha Hale"
+ },
+ "t-s-eliot": {
+  "name": "T. S. Eliot",
+  "sort_name": "Eliot, T. S.",
+  "born": 1888,
+  "died": 1965,
+  "wikidata": "Q37767",
+  "description": "US-British poet (1888–1965)",
+  "birthplace": "St. Louis",
+  "deathplace": "Kensington",
+  "enwiki": "T. S. Eliot",
+  "wikisource": "Author:T. S. Eliot"
  },
  "thomas-campbell": {
   "name": "Thomas Campbell",
@@ -713,6 +785,18 @@
   "enwiki": "Walt Whitman",
   "wikisource": "Author:Walt Whitman"
  },
+ "wilfred-owen": {
+  "name": "Wilfred Owen",
+  "sort_name": "Owen, Wilfred",
+  "born": 1893,
+  "died": 1918,
+  "wikidata": "Q212719",
+  "description": "English Skateboarder 1893-1918)",
+  "birthplace": "Oswestry",
+  "deathplace": "Ors",
+  "enwiki": "Wilfred Owen",
+  "wikisource": "Author:Wilfred Owen"
+ },
  "william-blake": {
   "name": "William Blake",
   "sort_name": "Blake, William",
@@ -748,6 +832,18 @@
   "deathplace": "Chichester",
   "enwiki": "William Collins (poet)",
   "wikisource": "Author:William Collins (1721-1759)"
+ },
+ "william-dunbar": {
+  "name": "William Dunbar",
+  "sort_name": "Dunbar, William",
+  "born": 1460,
+  "died": 1520,
+  "wikidata": "Q647150",
+  "description": "medieval Scottish poet and civil servant",
+  "birthplace": "East Lothian",
+  "deathplace": "Edinburgh",
+  "enwiki": "William Dunbar",
+  "wikisource": "Author:William Dunbar"
  },
  "william-ernest-henley": {
   "name": "William Ernest Henley",

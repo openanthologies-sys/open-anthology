@@ -587,3 +587,58 @@ edition = "Emma Lazarus, autograph manuscript of The New Colossus (photograph on
 evidence = "https://en.wikisource.org/wiki/Page:New_Colossus_manuscript_Lazarus.jpg/1 (quality 4, validated against the image)"
 family = "ws:New Colossus manuscript Lazarus.jpg (autograph manuscript)"
 note = "Witness only: a manuscript, not a printed edition."
+
+# ---- 2026-12-07 swaps: six light pieces out; women and medieval floors (canon/imports/core-100-swaps2.toml)
+[source."ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu"]
+edition = "Christina Georgina Rossetti, Goblin Market and Other Poems (London & Cambridge, UK, Macmillan & Co., 1862)"
+edition_year = 1862
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Goblin_Market_and_Other_Poems_-_C_G_Rossetti_(1862,_1st_ed).djvu&oldid=16358882 (Index page fields; scan of the title page linked there)"
+family = "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu"
+
+[source."ws:Through the Looking-Glass, and What Alice Found There.djvu"]
+edition = "Lewis Carroll, Through the Looking-Glass, and What Alice Found There (London, MacMillan & Co., 1872)"
+edition_year = 1872
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Through_the_Looking-Glass,_and_What_Alice_Found_There.djvu&oldid=11209957 (Index page fields; scan of the title page linked there)"
+family = "ws:Through the Looking-Glass, and What Alice Found There.djvu"
+
+[source."ws:Poems (Owen, 1920).djvu"]
+edition = "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems (Owen, 1920).djvu"
+
+[source."ws:Lyrics of Lowly Life Dunbar (1896).djvu"]
+edition = "Paul Laurence Dunbar, Lyrics of Lowly Life (New York, Dodd, Mead and Company, 1896)"
+edition_year = 1896
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Lyrics_of_Lowly_Life_Dunbar_(1896).djvu&oldid=12319652 (Index page fields; scan of the title page linked there)"
+family = "ws:Lyrics of Lowly Life Dunbar (1896).djvu"
+
+[source."ws:Flame and Shadow.djvu"]
+edition = "Sara Teasdale, Flame and Shadow (New York, The Macmillan Company, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Flame_and_Shadow.djvu&oldid=14900823 (Index page fields; scan of the title page linked there)"
+family = "ws:Flame and Shadow.djvu"
+
+[source."ws:The complete poems of Emily Bronte.djvu"]
+edition = "Emily Brontë, The Complete Poems of Emily Brontë, ed. Clement King Shorter (1857-1926), William Robertson Nicoll (1851-1923) (London, Hodder and Stoughton, 1908)"
+edition_year = 1908
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_complete_poems_of_Emily_Bronte.djvu&oldid=13204108 (Index page fields; scan of the title page linked there)"
+family = "ws:The complete poems of Emily Bronte.djvu"
+
+[source."ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf"]
+edition = "The Monthly Magazine, vol. 2 (London, Geo. B. Whittaker, 1826), the pages printing Felicia Hemans's poems"
+edition_year = 1826
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Felicia_Hemans_in_The_Monthly_Magazine_Volume_2_1826.pdf&oldid=11213999 (Index page fields; scan of the title page linked there)"
+family = "ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf"
+
+[source."ws:Poems of William Dunbar (1834) Vol 1.djvu"]
+edition = "William Dunbar, The Poems of William Dunbar, vol. I., ed. David Laing (Edinburgh, 1834)"
+edition_year = 1834
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_of_William_Dunbar_(1834)_Vol_1.djvu&oldid=13318346 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems of William Dunbar (1834) Vol 1.djvu"
+
+[source."ws:Prufrock and Other Observations (1917).djvu"]
+edition = "T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)"
+edition_year = 1917
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+family = "ws:Prufrock and Other Observations (1917).djvu"

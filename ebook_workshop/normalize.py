@@ -345,6 +345,8 @@ class _WSParser(HTMLParser):
 
 
 def parse_ws_html(excerpt: str) -> Parsed:
+    # a signature set off by a gap at the end of the last line ("…faithful heart!{{gap}}F. H.") is not verse
+    excerpt = re.sub(r'<span class="wst-gap[^"]*"[^>]*></span>\s*(?:[A-Z]\.\s*){1,3}(?=\s*(?:<|$))', "", excerpt)
     p = _WSParser()
     p.feed(excerpt)
     p.close()
@@ -485,6 +487,7 @@ def clean_title(raw: str) -> str:
     t = raw.replace("_", " ").strip()
     t = re.sub(r"^\d+\.\s*", "", t)  # "1. Cuckoo Song" (anthology numbering)
     t = re.sub(r"\[\d+(?::\d+)?\]", "", t)  # note references: "LOVE[330:1]", "THE SCHOLAR-GIPSY[16]"
+    t = re.sub(r"[*†‡]+", "", t)  # note marks: "CASABIANCA.*"
     t = " ".join(t.split()).rstrip(".,;:").strip()
     if t.isupper() and not _ROMAN.match(t):
         words = t.lower().split(" ")

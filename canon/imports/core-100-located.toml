@@ -135,7 +135,7 @@ work_id = "samuel-taylor-coleridge/love"
 copy = "gutenberg:29090#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.&occurrence=1&title=LOVE%5B330%3A1%5D"
 witnesses = ["se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#love?file=text/volume-1.xhtml", "gutenberg:19221#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:2620#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C"]
 lines = 96
-tier = "core"
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
 
 [[poem]]
 poet = "walt-whitman"
