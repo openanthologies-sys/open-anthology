@@ -76,7 +76,13 @@ def _curl_line(s: str) -> str:
         prev = s[i - 1] if i else ""
         nxt = s[i + 1] if i + 1 < n else ""
         if c == '"':
-            out.append("“" if prev in _DQ_OPEN_AFTER or prev == "“" else "”")
+            before = s[:i].rstrip()
+            if prev == " " and nxt in (" ", "\n", "") and before and before[-1] not in "([{—–-‘“":
+                # a quote set apart by spaces after words, as some editions print it
+                # ("pomp! " cries she): it closes
+                out.append("”")
+            else:
+                out.append("“" if prev in _DQ_OPEN_AFTER or prev == "“" else "”")
         elif c == "'":
             if prev and (prev.isalnum()) and nxt and nxt.isalnum():
                 out.append("’")  # inside a word: o'er, e'en, water'd
@@ -103,7 +109,10 @@ def typography(text: str) -> str:
     text = text.replace("--", "—")
     text = re.sub(r"\.(?: \.){2,}", "…", text)
     text = re.sub(r"\.\.\.", "…", text)
-    return _curl_line(text)
+    text = _curl_line(text)
+    # quotation marks set apart by a space close up to their words: “ Keep … pomp! ” → “Keep … pomp!”
+    text = re.sub(r"(?m)(^|[\s(\[—])“ +(?=\w)", r"\1“", text)
+    return re.sub(r"(?<=[\w.,;:!?…’])[ \t]+”", "”", text)
 
 
 # ---------------------------------------------------------------- formats
@@ -343,7 +352,11 @@ def parse_ws_html(excerpt: str) -> Parsed:
     for st in p.stanzas:
         lines = []
         for l in st:
-            t = re.sub(r"(?<=\w)__(?=\w)", "", l.text)  # adjacent italic runs
+            # a template split across two scan pages is left unrendered when they are joined:
+            # "{{block center|Not like the brazen giant…" … "}}" is markup, not verse
+            t = re.sub(r"^\{\{[A-Za-z][\w -]*\|", "", l.text)
+            t = re.sub(r"\s*\}\}$", "", t)
+            t = re.sub(r"(?<=\w)__(?=\w)", "", t)  # adjacent italic runs
             t = re.sub(r"(^|\s)_\s+", r"\1_", t)  # opening marker before a space
             lines.append(VLine(t.strip(), l.indent))
         stanzas.append([l for l in lines if l.text])

@@ -79,7 +79,7 @@ work_id = "thomas-carew/the-unfading-beauty"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@90#start=He%20that%20loves%20a%20rosy%20cheek&end=Lovely%20cheeks%20or%20lips%20or%20eyes."
 title_from = "first-line"
 witnesses = ["gutenberg:66619#first=He%20that%20loves%20a%20rosy%20cheek%2C", "gutenberg:19221#first=He%20that%20loves%20a%20rosy%20cheek", "gutenberg:2620#first=He%20that%20loves%20a%20rosy%20cheek%2C"]
-tier = "core"
+tier = "standard"  # swapped out for The New Colossus (canon/selection-swaps.toml)
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
 # Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3

@@ -641,6 +641,12 @@
   "bytes": 7960,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Oxford+Book+of+English+Verse+1250-1900.djvu%22+from%3D325+to%3D325+%2F%3E&title=Oxford+Book+of+English+Verse+1250-1900.djvu": {
+  "file": "3b8a1c431f070af7e4f3a4d2.php",
+  "sha256": "e7a4fb85ec3ef8d00bfcd29411bb8b337c5f628e811ee577f18bdcc25ad16b27",
+  "bytes": 2094,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Oxford+Book+of+English+Verse+1250-1918.djvu%22+from%3D1181+to%3D1183+%2F%3E&title=Oxford+Book+of+English+Verse+1250-1918.djvu": {
   "file": "ff2155872297b649303d9aae.php",
   "sha256": "ce691227897c49dc8e99aa732efd444e1519a6b18eac65315ee6a82433118c7b",
@@ -779,6 +785,12 @@
   "bytes": 4521,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Hundred+Best+Poems+%28lyrical%29+in+the+English+language+-+second+series.djvu%22+from%3D63+to%3D64+%2F%3E&title=The+Hundred+Best+Poems+%28lyrical%29+in+the+English+language+-+second+series.djvu": {
+  "file": "874d97c5cd1f6a5d3c5cbe1b.php",
+  "sha256": "4388b6bd32dc7c83d44e84c8bddffaf8079c86cb19a7ac6e7754b301594dad92",
+  "bytes": 7467,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Naval+Officer+%281829%29%2C+vol.+2.djvu%22+from%3D71+to%3D73+%2F%3E&title=The+Naval+Officer+%281829%29%2C+vol.+2.djvu": {
   "file": "c4432eabb1577a4cf621ef63.php",
   "sha256": "bc7e23c5a51857383ef26c0e1c4d6f501b74b7f640a4d33e540b1b91f5d80a9a",
@@ -843,6 +855,12 @@
   "file": "a1e11bd0a9773751ad6950ef.php",
   "sha256": "aa5fd985a86ee00fad6471418218314240297467e6cd71fd3b3df72631752133",
   "bytes": 3142,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poems+of+Emma+Lazarus+volume+1.djvu%22+from%3D216+to%3D217+%2F%3E&title=The+poems+of+Emma+Lazarus+volume+1.djvu": {
+  "file": "4af3107249cd33ae9b49d6be.php",
+  "sha256": "8b515d34860f60cea8ce2e0f6bde36b00eeb40961e6040b87b78d8e2ef00d87e",
+  "bytes": 5102,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poetical+works+of+Matthew+Arnold%2C+1897.djvu%22+from%3D250+to%3D252+%2F%3E&title=The+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
@@ -3166,6 +3184,12 @@
   "sha256": "1dddbed56a151c8bbbde3913cc6d5c60b3e3f588ec46d5eeffbee4bd482da1d6",
   "bytes": 18850,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15492692&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "4eec4e330174374710b4dac5.php",
+  "sha256": "d3afb3e56f8cf77c0c80d01039a95308d540189f1809ba9e2ac549fb66a97aee",
+  "bytes": 17756,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15518770&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "321fe00072df48a123add618.php",
@@ -7847,6 +7871,18 @@
   "bytes": 1191,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page90-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "9b06764c22f79c041a963ab6.php",
+  "sha256": "db559a0f6006b6d10af007cbb31ec28d4e845c0dd301e4e1e6316db2e1cdd370",
+  "bytes": 1191,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page96-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "c019b17eba0c08dafc95da79.php",
+  "sha256": "4fa8f9ffd7d2b83de9ae7f978dc979994d462a2b13e1bc9f7f84da8bd2f063ca",
+  "bytes": 1191,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page98-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
   "file": "957a342875c929f428d5e8f6.php",
   "sha256": "d16ebfce584dedb784995d82acc4ae28d5ac4042598a4bf36ba3838a40328835",
@@ -8999,11 +9035,23 @@
   "bytes": 627,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22He+that+loves+a+rosy+cheek%22": {
+  "file": "f47a92cb7daf637738bc0972.php",
+  "sha256": "6d0a19f89d8f8acf6ed6627083c4f865db5b1d3fa6ea39a38a0ab6643c48be4a",
+  "bytes": 2227,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22I+love+a+sunburnt+country%22": {
   "file": "a220b045252615621b94c537.php",
   "sha256": "c6f3cfa1b792bf2059c9d3414bf659ef4c6b271c089dcb99eae5f0e7f6e10ff9",
   "bytes": 1027,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22No+tears%2C+Celia%2C+now+shall+win%22": {
+  "file": "fb63c4e38808950cfc3a2d3b.php",
+  "sha256": "72bfb7c609c348eede2c66720deaaeb2f5933404c76267135c5b2e635aef7c75",
+  "bytes": 1174,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22That+is+no+country+for+old+men%22": {
   "file": "592d27515dca5dbe83357eef.php",
@@ -9047,11 +9095,23 @@
   "bytes": 1284,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22He+that+loves+a+rosy+cheek%22": {
+  "file": "280fd95c8436d8fd9de76f56.php",
+  "sha256": "65b4ec6a15c6a6b0e7ca3096c60c63170d82958d16082834cb014ee021a75488",
+  "bytes": 5827,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22I+love+a+sunburnt+country%22": {
   "file": "0fcdd088872973bd8c392d07.php",
   "sha256": "5bc801c75532f509e91a17c703debeff98d6c4af058b122bca0a1d7783f1c609",
   "bytes": 567,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22No+tears%2C+Celia%2C+now+shall+win%22": {
+  "file": "71b43dc36a9b40286f3f9381.php",
+  "sha256": "c095d50d01995d486458add71ee8fc58b765e9117a2f4a2c26806faddc560435",
+  "bytes": 1200,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Stone+walls+do+not+a+prison+make%22": {
   "file": "11f9242c7051816031c0f345.php",
@@ -10535,6 +10595,12 @@
   "bytes": 1990,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions%7Cproofread&rvprop=ids&titles=The+New+Colossus%7CPage%3ANew+Colossus+manuscript+Lazarus.jpg%2F1%7CPage%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F216%7CPage%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F217": {
+  "file": "58947768fa30111f0b9743f5.php",
+  "sha256": "77d27bbbe35fa3f55d4a1ae821403be5871abfbe91fdd3d2ca29093afadf8336",
+  "bytes": 713,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Index%3A1914+%26+other+poems+%281915%29.djvu": {
   "file": "a009e9eddf2297585afa4495.php",
   "sha256": "7c83e242311ff3f08009cb2dc76a6d56b3ea8034da23719800a4ab45c19e8d69",
@@ -11273,6 +11339,12 @@
   "bytes": 1119,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F216%7CPage%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F217%7CThe+New+Colossus": {
+  "file": "cb438141cabc042fb080a6e3.php",
+  "sha256": "704e4fab5ca0da601c5ad774c81540f928911ed127adff234d42460f4496a04e",
+  "bytes": 4096,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Page%3AWorks+of+Edmund+Spenser+-+1857.djvu%2F452": {
   "file": "ac7f2c22efb5c382caff00ec.php",
   "sha256": "abbbb13ce6e353c9bf7707353a8d530f452f4aa16be906ff3598f200bd4fb7b9",
@@ -11669,6 +11741,12 @@
   "bytes": 1571,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+poems+of+Emma+Lazarus+volume+1.djvu": {
+  "file": "f91b6395f4d976dfd27d9f57.php",
+  "sha256": "d852eb803c248e6721291365eb53a2a4bf335f2ce8dd29d16fb4d7f33b1eeff0",
+  "bytes": 1094,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu": {
   "file": "bc95192b190ef2c24cd5a3b7.php",
   "sha256": "6c0296bdb09cf87834e4b6b3a677405e836c4699d430b2eb78ac51377e8c0038",
@@ -11938,6 +12016,12 @@
   "sha256": "e2d2bb037fd73eb2c6a7296b16ebed7b683b9c3c383ef5eb356cf0d65f44d753",
   "bytes": 171,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F216%7CPage%3AThe+poems+of+Emma+Lazarus+volume+1.djvu%2F217": {
+  "file": "314eb3e14534e1948357ec0d.php",
+  "sha256": "788958ae402208ec75f677cfb182374f6caa4f006cc261a65693c72522336278",
+  "bytes": 318,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Page%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F250%7CPage%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F251%7CPage%3AThe+poetical+works+of+Matthew+Arnold%2C+1897.djvu%2F252": {
   "file": "20270eb9e5f1aa419808d6d5.php",
@@ -25553,6 +25637,12 @@
   "bytes": 61199,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q240959&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "9e2bb62ac8f7a05f80cf57d8.php",
+  "sha256": "4f7bff5d5203f85c2f357128849bb7fa56ba873a575fcb2b7c20eab4a2e07098",
+  "bytes": 94547,
+  "fetched": "2026-12-07"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2439545%7CQ7789264%7CQ113397464&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "017243720e982ed99db06d3d.php",
   "sha256": "1a7b3429a2e0a66611de45d5f7d01b2999ad1bcf5b44a553b055f1923e3ef003",
@@ -26896,6 +26986,12 @@
   "sha256": "294e12053e39364213f9f2967352d4e0006ab73be7ac95d9c13cb8d9f662e68c",
   "bytes": 4690,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q60&props=labels&languages=en&format=json": {
+  "file": "f47467c22469aa7b6352fb1b.php",
+  "sha256": "4c7b0edeb9e3f2e5977049e7dcf2ac7a06e7f85695bd1e8f2584bacbe805f274",
+  "bytes": 117,
+  "fetched": "2026-12-07"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6035670&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "b0a94927d0781097b6b59124.php",

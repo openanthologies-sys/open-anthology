@@ -172,6 +172,15 @@ class NormalizeTests(unittest.TestCase):
         self.assertNotIn("Page 99", body)
         self.assertEqual(body.count("So Maggie runs"), 1)
 
+    def test_template_markup_stripped(self):
+        html = "<p>{{block center|First test line,<br />Sec__ond test line. }}</p>"
+        self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nSecond test line.\n")
+
+    def test_spaced_quotes_close_up(self):
+        # a quote set apart by spaces after words closes; one before words opens
+        self.assertEqual(normalize.typography('" Keep, he said " and went'), "“Keep, he said” and went")
+        self.assertEqual(normalize.typography('beside the door! "'), "beside the door!”")
+
     def test_footnote_anchors_and_glosses_dropped(self):
         body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
                                    "     drumlie] miry.\n", "pg-text")

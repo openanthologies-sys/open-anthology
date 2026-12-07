@@ -574,3 +574,16 @@ edition_year = 1857
 evidence = "https://en.wikisource.org/w/index.php?title=Index:Works_of_Edmund_Spenser_-_1857.djvu&oldid=15544027 (Index page fields; scan of the title page linked there)"
 family = "ws:Works of Edmund Spenser - 1857.djvu"
 
+
+# ---- The New Colossus (replaces Carew, plan §3.4 rule 3)
+[source."ws:The poems of Emma Lazarus volume 1.djvu"]
+edition = "Emma Lazarus, The poems of Emma Lazarus, vol. 1 (Boston and New York, Houghton, Mifflin and company, 1889)"
+edition_year = 1889
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poems_of_Emma_Lazarus_volume_1.djvu&oldid=9364731 (Index page fields; scan of the title page linked there)"
+family = "ws:The poems of Emma Lazarus volume 1.djvu"
+
+[source."ws:New Colossus manuscript Lazarus.jpg"]
+edition = "Emma Lazarus, autograph manuscript of The New Colossus (photograph on Wikimedia Commons, File:New Colossus manuscript Lazarus.jpg)"
+evidence = "https://en.wikisource.org/wiki/Page:New_Colossus_manuscript_Lazarus.jpg/1 (quality 4, validated against the image)"
+family = "ws:New Colossus manuscript Lazarus.jpg (autograph manuscript)"
+note = "Witness only: a manuscript, not a printed edition."

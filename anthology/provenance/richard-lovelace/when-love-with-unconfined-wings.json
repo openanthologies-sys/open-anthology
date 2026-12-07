@@ -51,10 +51,10 @@
      "witness": "lie",
      "copy_text": "When I he tangled in her hair",
      "witness_text": "When I lie tangled in her hair",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
@@ -82,7 +82,7 @@
      "witness": "lie",
      "copy_text": "When I he tangled in her hair",
      "witness_text": "When I lie tangled in her hair",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:crown’d,->bound,",
@@ -105,11 +105,21 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
- "emendations": [],
+ "emendations": [
+  {
+   "line": 5,
+   "before": "he",
+   "after": "lie",
+   "reason": "the copy-text transcription differs from the printed page; the owner read the page and adopted the reading of The Golden Treasury, ed. Francis Turner Palgrave (pg:19221); The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; fir (pg:66619)",
+   "evidence": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
+   "by": "owner",
+   "on": "2026-12-07"
+  }
+ ],
  "adjudications": [
   {
    "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
@@ -160,7 +170,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'he' -> 'lie'"
   },
   {
    "witness": "gutenberg:66619#start=When%20Love%20with%20unconfin%C3%A8d%20wings&end=Enjoy%20such%20liberty.",
@@ -175,13 +189,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'he' -> 'lie'"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:19221, pg:66619"
  ]
 }

@@ -154,16 +154,6 @@ Drafts: variant 2
 | variant | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 | variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
-## richard-lovelace/when-love-with-unconfined-wings (level 1, tier standard)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: check-scan 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 5 | he | lie | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
-| check-scan | 5 | he | lie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
-
 ## thomas-carew/he-that-loves-a-rosy-cheek (level 2, tier core)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  

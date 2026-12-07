@@ -142,3 +142,16 @@ wikidata = "Q1754273"
 published = 1920
 pub_evidence = "wikidata:Q1754273 P577"
 tier = "core"
+
+# Selection swap (docs/expansion-plan.md §3.4 rule 3): replaces Carew's "Disdain Returned", which has no
+# source above rung (e); the anthologies print two of its three stanzas under their own titles.
+[[poem]]
+poet = "emma-lazarus"
+work_id = "emma-lazarus/the-new-colossus"
+slug = "the-new-colossus"
+copy = "wspages:The poems of Emma Lazarus volume 1.djvu@216-217#start=%7B%7Bblock%20center%7CNot%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%20%22&title=THE%20NEW%20COLOSSUS.%20%5B1%5D"
+witnesses = ["gutenberg:3295#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22", "wikisource:The New Colossus@15492692#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22"]
+wikidata = "Q1361263"
+published = 1883
+pub_evidence = "wikidata:Q1361263 P577"
+tier = "core"

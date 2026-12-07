@@ -72,7 +72,6 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | robert-herrick/to-anthea-who-may-command-him-anything | robert-herrick/bid-me-to-live-and-i-will-live | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | ben-jonson/hymn-to-diana | ben-jonson/queen-and-huntress-chaste-and-fair | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | samuel-taylor-coleridge/love | samuel-taylor-coleridge/love | 2 |  | 1912 | title page of the copy-text edition (upper bound) | Project Gutenberg header / title page |
-| thomas-carew/the-unfading-beauty | thomas-carew/he-that-loves-a-rosy-cheek | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | john-suckling/why-so-pale-and-wan | john-suckling/why-so-pale-and-wan-fond-lover | 2 |  | 1861 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | edmund-spenser/prothalamion | edmund-spenser/calm-was-the-day-and-through-the-trembling | 2 | c | 1857 | title page of the copy-text edition (upper bound) | Wikisource Index page |
 | edna-st-vincent-millay/gods-world | edna-st-vincent-millay/gods-world | 2 |  | 1926 | title page of the copy-text edition (upper bound) | Wikisource Index page |
@@ -91,6 +90,7 @@ Rung is the copy-text edition's place on the edition ladder (plan §3.4 rule 1: 
 | thomas-hood/the-bridge-of-sighs | thomas-hood/the-bridge-of-sighs | 2 |  | 1844 | Wikidata P577 | Wikisource Index page |
 | robert-frost/the-road-not-taken | robert-frost/the-road-not-taken | 3 | a | 1915 | Wikidata P577 | Wikisource Index page |
 | alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady | alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady | 2 |  | 1717 | Wikidata P577 | Project Gutenberg header / title page |
+| emma-lazarus/the-new-colossus | emma-lazarus/the-new-colossus | 2 | c | 1883 | Wikidata P577 | Wikisource Index page |
 | john-donne/a-hymn-to-god-the-father | john-donne/a-hymn-to-god-the-father | 2 |  | 1912 | title page of the copy-text edition (upper bound) | Standard Ebooks dc:source, title page checked (sources/editions.toml) |
 | robert-frost/stopping-by-woods-on-a-snowy-evening | robert-frost/stopping-by-woods-on-snowy-evening | 2 |  | 1923 | Wikidata P577 | Project Gutenberg header / title page |
 | william-butler-yeats/the-second-coming | william-butler-yeats/the-second-coming | 3 | a | 1920 | Wikidata P577 | Wikisource Index page |
@@ -147,7 +147,7 @@ Level 1: a witness differs in wording. What is left is the `check-scan` rows whe
 |---|---|---|---|
 | wallace-stevens/sunday-morning-i-v | wallace-stevens/complacencies-of-the-peignoir-and-late | check-scan 4 | title page of the copy-text edition (upper bound) |
 
-## Selection changes (3 swaps)
+## Selection changes (4 swaps)
 
 Made by `override` in canon/core-selection.csv; reasons from canon/selection-swaps.toml.
 
@@ -156,6 +156,7 @@ Made by `override` in canon/core-selection.csv; reasons from canon/selection-swa
 | anne-barnard/auld-robin-gray | emily-dickinson/because-i-could-not-stop-for-death | Auld Robin Gray is on Wikisource and Project Gutenberg only in song books and anthologies (rung e); the 128 version rows show the witnesses print other versions. Dickinson's poem is in Poems (1890), the first collected edition (rung b). Both are women's voices; Dickinson was already a selected poet, so the women-voices floor falls from 5 poets to 4. |
 | richard-lovelace/to-lucasta-going-to-the-wars | matthew-arnold/dover-beach | Lovelace's Lucasta (1649) is not transcribed from a scan on Wikisource; Hazlitt's edition (PG 703) is unproofread and undated, and the Oxford Book of English Verse scan and PG text are the 1931 impression, so no source above rung (e) is usable. Dover Beach is in The Poetical Works of Matthew Arnold (1897), rung c. |
 | richard-lovelace/to-althea-from-prison | william-butler-yeats/the-second-coming | As for To Lucasta: no source above rung (e). The Second Coming is in Michael Robartes and the Dancer (Cuala, 1920), Yeats's own collection, rung a, with The Dial (1920) as witness. |
+| thomas-carew/the-unfading-beauty | emma-lazarus/the-new-colossus | Owner's decision after adjudication: the Golden Treasury and Oxford Book of English Verse print two of Carew's three stanzas under their own titles, and no Carew edition is on Wikisource or Project Gutenberg, so nothing above rung (e) is usable. The New Colossus is in The Poems of Emma Lazarus (1889), rung c, with the autograph manuscript and PG 3295 as witnesses; it restores the women-voices floor to 5 poets. |
 
 Kept by override: robert-burns/ae-fond-kiss: With Auld Robin Gray out, Highland Mary fills the Scotland floor and the per-poet cap of three would drop Ae Fond Kiss, one of the 21 poems the rules settled.
 
@@ -171,7 +172,6 @@ No Standard Ebooks article and no scan-backed Wikisource page (quality 3-4, edit
 
 ## Known issues
 
-- Thomas Carew has conflicting birth years on Wikidata and no usable death year, so the life+70 builds leave out his poem; the US build includes it.
 - Poems titled from their first line came from scan pages that print no heading for the transcluded section, or that quote the poem in prose. Clare's I Am is titled from Wikidata Q5975921 and PG #8672.
 - Scan pages transcluded without their heading (Golden Treasury pages, Frost's *Collected Poems*) gave no title, so the first line is the title (`title_from = "first-line"`); a `title=` anchor on the locator would take the printed heading.
 - `robert-browning/madhouse-cells` is Porphyria's Lover under its section heading in *Bells and Pomegranates*; the title anchor should name the poem.

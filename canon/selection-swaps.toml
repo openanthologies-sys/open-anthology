@@ -20,6 +20,12 @@ in = "william-butler-yeats/the-second-coming"
 date = "2026-12-07"
 why = "As for To Lucasta: no source above rung (e). The Second Coming is in Michael Robartes and the Dancer (Cuala, 1920), Yeats's own collection, rung a, with The Dial (1920) as witness."
 
+[[swap]]
+out = "thomas-carew/the-unfading-beauty"
+in = "emma-lazarus/the-new-colossus"
+date = "2026-12-07"
+why = "Owner's decision after adjudication: the Golden Treasury and Oxford Book of English Verse print two of Carew's three stanzas under their own titles, and no Carew edition is on Wikisource or Project Gutenberg, so nothing above rung (e) is usable. The New Colossus is in The Poems of Emma Lazarus (1889), rung c, with the autograph manuscript and PG 3295 as witnesses; it restores the women-voices floor to 5 poets."
+
 [[keep]]
 work = "robert-burns/ae-fond-kiss"
 date = "2026-12-07"

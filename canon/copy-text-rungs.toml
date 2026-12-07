@@ -39,6 +39,13 @@ edition = "Poems (1890), ed. T. W. Higginson and Mabel Loomis Todd, the first co
 highest_available = true
 searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and the later Complete Poems"
 
+[poem."emma-lazarus/the-new-colossus"]
+rung = "c"
+source = "ws:The poems of Emma Lazarus volume 1.djvu"
+edition = "The Poems of Emma Lazarus, vol. 1 (Houghton, Mifflin, 1889), the first collected edition, after Lazarus's death (1887); its title page names no editor, so it is counted as rung (c), not (b)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the poem was printed in her lifetime only in the 1883 Pedestal Fund portfolio, not on Wikisource; hits: this edition, the autograph manuscript (a witness) and a quotation dictionary"
+
 [poem."george-wither/shall-i-wasting-in-despair"]
 rung = "c"
 source = "ws:Breton Wither Browne.djvu"
