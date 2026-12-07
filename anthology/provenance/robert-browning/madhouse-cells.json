@@ -63,7 +63,7 @@
      "witness": "So,",
      "copy_text": "And she was come through wind and rain.",
      "witness_text": "So, she was come through wind and rain.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "32:Proud, very->Happy and",
@@ -73,10 +73,10 @@
      "witness": "Happy and",
      "copy_text": "Proud, very proud; at last I knew",
      "witness_text": "Happy and proud; at last I knew",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -124,7 +124,7 @@
      "witness": "So,",
      "copy_text": "And she was come through wind and rain.",
      "witness_text": "So, she was come through wind and rain.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "32:Proud, very->Happy and",
@@ -134,7 +134,7 @@
      "witness": "Happy and",
      "copy_text": "Proud, very proud; at last I knew",
      "witness_text": "Happy and proud; at last I knew",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "57:be->he",
@@ -147,7 +147,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -238,7 +238,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “And” (“And she was come through wind and rain.”), OBEV reads “So,”: copy page p.195 reads “And she was come” / “Proud, very proud”, the Bells and Pomegranates text; the witnesses print a later revision."
   },
   {
    "witness": "gutenberg:66619#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -253,7 +257,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Proud, very” (“Proud, very proud; at last I knew”), OBEV reads “Happy and”: copy page p.195 reads “And she was come” / “Proud, very proud”, the Bells and Pomegranates text; the witnesses print a later revision."
   },
   {
    "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -268,7 +276,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “And” (“And she was come through wind and rain.”), HBV reads “So,”: copy page p.195 reads “And she was come” / “Proud, very proud”, the Bells and Pomegranates text; the witnesses print a later revision."
   },
   {
    "witness": "gutenberg:2620#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21",
@@ -283,13 +295,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Proud, very” (“Proud, very proud; at last I knew”), HBV reads “Happy and”: copy page p.195 reads “And she was come” / “Proud, very proud”, the Bells and Pomegranates text; the witnesses print a later revision."
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:2620"
  ]
 }

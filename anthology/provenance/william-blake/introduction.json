@@ -51,7 +51,7 @@
      "witness": "cheer.",
      "copy_text": "So I piped with merry chear.",
      "witness_text": "So I piped with merry cheer.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:chear->cheer!’",
@@ -61,10 +61,10 @@
      "witness": "cheer!’",
      "copy_text": "Sing thy songs of happy chear",
      "witness_text": "Sing thy songs of happy cheer!’",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
@@ -92,7 +92,7 @@
      "witness": "cheer.",
      "copy_text": "So I piped with merry chear.",
      "witness_text": "So I piped with merry cheer.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:chear->cheer!”",
@@ -102,7 +102,7 @@
      "witness": "cheer!”",
      "copy_text": "Sing thy songs of happy chear",
      "witness_text": "Sing thy songs of happy cheer!”",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:sung->sang",
@@ -115,7 +115,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -152,7 +152,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “chear.” (“So I piped with merry chear.”), OBEV reads “cheer.”: Blake’s spelling “chear” (copy Z); the witnesses modernise."
   },
   {
    "witness": "gutenberg:66619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
@@ -167,7 +171,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
@@ -182,7 +188,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “chear.” (“So I piped with merry chear.”), HBV reads “cheer.”: Blake’s spelling “chear” (copy Z); the witnesses modernise."
   },
   {
    "witness": "gutenberg:2619#start=Piping%20down%20the%20valleys%20wild%2C&end=Every%20child%20may%20joy%20to%20hear.",
@@ -197,13 +207,15 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:2619"
  ]
 }

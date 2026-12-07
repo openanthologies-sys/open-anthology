@@ -51,10 +51,10 @@
      "witness": "every",
      "copy_text": "And shoot down ten of you for even one",
      "witness_text": "And shoot down ten of you for every one",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -73,13 +73,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_book_of_American_negro_poetry.djvu/187",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:11986",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

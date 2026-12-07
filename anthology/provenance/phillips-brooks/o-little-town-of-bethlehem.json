@@ -51,7 +51,7 @@
      "witness": "Christmas",
      "copy_text": "We hear the heavenly angels",
      "witness_text": "We hear the Christmas angels",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "32:Immanuel.->Emmanuel!",
@@ -61,10 +61,10 @@
      "witness": "Emmanuel!",
      "copy_text": "Our Lord Immanuel.",
      "witness_text": "Our Lord Emmanuel!",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -83,7 +83,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=O%20little%20town%20of%20Bethlehem%2C&end=Our%20Lord%20Emmanuel%21",
@@ -98,13 +100,15 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2619"
  ]
 }

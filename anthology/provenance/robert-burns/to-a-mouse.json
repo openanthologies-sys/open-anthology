@@ -64,7 +64,7 @@
      "witness": "faggage",
      "copy_text": "O’ foggage green!",
      "witness_text": "O’ faggage green!",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "24:and->an’",
@@ -74,7 +74,7 @@
      "witness": "an’",
      "copy_text": "Baith snell and keen!",
      "witness_text": "Baith snell an’ keen!",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "29:past->passed",
@@ -84,7 +84,7 @@
      "witness": "passed",
      "copy_text": "‘Till, crash! the cruel coulter past",
      "witness_text": "Till, crash! the cruel coulter passed",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "30:thro’->through",
@@ -94,7 +94,7 @@
      "witness": "through",
      "copy_text": "Out thro’ thy cell.",
      "witness_text": "Out through thy cell.",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "41:nought->naught",
@@ -104,7 +104,7 @@
      "witness": "naught",
      "copy_text": "An’ lea’e us nought but grief and pain,",
      "witness_text": "An’ lea’e us naught but grief an’ pain,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "41:and->an’",
@@ -114,7 +114,7 @@
      "witness": "an’",
      "copy_text": "An’ lea’e us nought but grief and pain,",
      "witness_text": "An’ lea’e us naught but grief an’ pain,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "47:tho’->though",
@@ -124,10 +124,10 @@
      "witness": "though",
      "copy_text": "An’ forward, tho’ I canna see,",
      "witness_text": "An’ forward, though I canna see,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -182,7 +182,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -197,7 +199,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -212,7 +216,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -227,7 +233,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -242,7 +250,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -257,7 +267,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear%21",
@@ -272,13 +284,15 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'Produced by Marilynda Fraser-Cunliffe, Sankar Viswanathan, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was made using scans o')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2621"
  ]
 }

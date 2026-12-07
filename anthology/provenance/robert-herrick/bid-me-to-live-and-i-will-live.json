@@ -53,7 +53,7 @@
      "witness": "will",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "And, having none, yet will I keep",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "15:will->",
@@ -66,7 +66,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.&occurrence=1",
@@ -114,7 +114,7 @@
      "witness": "will",
      "copy_text": "And having none, yet I will keep",
      "witness_text": "And having none, yet will I keep",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "15:will->",
@@ -127,7 +127,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -182,7 +182,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee.",
@@ -197,13 +199,15 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2620"
  ]
 }

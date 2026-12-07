@@ -48,10 +48,10 @@
      "witness": "possest,",
      "copy_text": "Featured like him, like him with friends possess’d,",
      "witness_text": "Featured like him, like him with friends possest,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=When%20in%20disgrace%20with%20Fortune%20and%20men%27s%20eyes&end=That%20then%20I%20scorn%20to%20change%20my%20state%20with%20kings.",
@@ -79,10 +79,10 @@
      "witness": "possest,",
      "copy_text": "Featured like him, like him with friends possess’d,",
      "witness_text": "Featured like him, like him with friends possest,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -101,7 +101,11 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “possess’d,” (“Featured like him, like him with friends possess’d,”), OBEV reads “possest,”: spelling (possess’d/possest)."
   },
   {
    "witness": "gutenberg:19221#start=When%20in%20disgrace%20with%20Fortune%20and%20men%27s%20eyes&end=That%20then%20I%20scorn%20to%20change%20my%20state%20with%20kings.",
@@ -116,13 +120,17 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “possess’d,” (“Featured like him, like him with friends possess’d,”), PG Golden Treasury reads “possest,”: spelling (possess’d/possest)."
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Standard Ebooks production (proofread against page scans)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

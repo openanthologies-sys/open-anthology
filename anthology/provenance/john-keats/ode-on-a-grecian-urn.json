@@ -44,10 +44,10 @@
      "witness": "its",
      "copy_text": "Is emptied of this folk, this pious morn?",
      "witness_text": "Is emptied of its folk, this pious morn?",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -66,13 +66,15 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, Lisa Reigel, and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619"
  ]
 }

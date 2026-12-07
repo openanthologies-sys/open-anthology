@@ -51,7 +51,7 @@
      "witness": "whoever",
      "copy_text": "And who wakes in England",
      "witness_text": "And whoever wakes in England",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "17:are->look",
@@ -61,10 +61,10 @@
      "witness": "look",
      "copy_text": "And though the fields are rough with hoary dew,",
      "witness_text": "And though the fields look rough with hoary dew,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -83,7 +83,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2621#start=Oh%2C%20to%20be%20in%20England&end=--Far%20brighter%20than%20this%20gaudy%20melon-flower%21",
@@ -98,13 +100,15 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2621"
  ]
 }

@@ -44,7 +44,7 @@
      "witness": "landscape",
      "copy_text": "Whilst the landskip round it measures:",
      "witness_text": "Whilst the landscape round it measures;",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "84:savory->savoury",
@@ -87,7 +87,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:66619#start=Hence%20loath%C3%A8d%20Melancholy&end=Mirth%20with%20thee%2C%20I%20mean%20to%20live.",
@@ -435,7 +435,7 @@
      "witness": "Lantskip",
      "copy_text": "Whilst the landskip round it measures:",
      "witness_text": "Whilst the Lantskip round it measures,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "72:nibbling->nibling",
@@ -868,7 +868,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -2309,7 +2309,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Hence%20loath%C3%A8d%20Melancholy&end=Mirth%20with%20thee%2C%20I%20mean%20to%20live.",
@@ -2324,13 +2326,15 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Hutcheson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:19221, pg:66619"
  ]
 }

@@ -12,7 +12,7 @@ which every poem is in the public domain.
 
 ## Download the current edition
 
-**[Core edition, US (EPUB)](dist/open-anthology-core-us.epub)**: the poems in the core tier (57 of the 100 selected
+**[Core edition, US (EPUB)](dist/open-anthology-core-us.epub)**: the poems in the core tier (76 of the 100 selected
 works so far), each checked against an independent witness (level 2) or a quality-4 scan (level 3).
 [docs/core-100-report.md](docs/core-100-report.md) shows where each of the 100 works stands.
 [Life+70 variant](dist/open-anthology-core-life70.epub): only the poems that are also public domain under life+70.

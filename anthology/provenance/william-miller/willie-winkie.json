@@ -53,7 +53,7 @@
      "witness": "noo",
      "copy_text": "“Are the weans in their bed?—for it’s now ten o’clock.”",
      "witness_text": "“Are the weans in their bed?—for it’s noo ten o’clock.”",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "11:crowin’->crawin’",
@@ -63,7 +63,7 @@
      "witness": "crawin’",
      "copy_text": "Rumblin’ tumblin’ roun’ about, crowin’ like a cock,",
      "witness_text": "Rumblin’, tumblin’ roun’ about, crawin’ like a cock,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "14:body’s->bodie’s",
@@ -83,10 +83,10 @@
      "witness": "",
      "copy_text": "Wearie is the mither that has a storie wean,",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -123,7 +123,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/51",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
@@ -138,7 +140,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
@@ -153,13 +157,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

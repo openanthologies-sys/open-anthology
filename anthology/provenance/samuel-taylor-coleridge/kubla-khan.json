@@ -55,10 +55,10 @@
      "witness": "O,",
      "copy_text": "But oh! that deep romantic chasm which slanted",
      "witness_text": "But O, that deep romantic chasm which slanted",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -77,13 +77,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_Hundred_Best_Poems_%28lyrical%29_in_the_English_language_-_second_series.djvu/67",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

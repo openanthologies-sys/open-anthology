@@ -54,7 +54,7 @@
      "witness": "O,",
      "copy_text": "Oh, ever beauteous, ever friendly! tell,",
      "witness_text": "O, ever beauteous, ever friendly! tell,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "18:prisoners->pris’ners",
@@ -94,7 +94,7 @@
      "witness": "tho’",
      "copy_text": "What, though no friends in sable weeds appear,",
      "witness_text": "What tho’ no friends in sable weeds appear,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "59:though->tho’",
@@ -104,7 +104,7 @@
      "witness": "tho’",
      "copy_text": "What, though no weeping loves thy ashes grace,",
      "witness_text": "What tho’ no weeping Loves thy ashes grace,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "61:though->tho’",
@@ -114,7 +114,7 @@
      "witness": "tho’",
      "copy_text": "What, though no sacred earth allow thee room,",
      "witness_text": "What tho’ no sacred earth allow thee room,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "68:relics->reliques",
@@ -124,10 +124,10 @@
      "witness": "reliques",
      "copy_text": "The ground, now sacred by thy relics made.",
      "witness_text": "The ground now sacred by thy reliques made.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -218,7 +218,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
@@ -233,7 +235,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
@@ -248,7 +252,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
@@ -263,7 +269,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=What%20beck%E2%80%99ning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21",
@@ -278,13 +286,15 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, David King, and Project Gutenberg Distributed Proofreaders')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619"
  ]
 }

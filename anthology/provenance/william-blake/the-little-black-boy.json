@@ -73,10 +73,10 @@
      "witness": "Are",
      "copy_text": "Is but a cloud, and like a shady grove.",
      "witness_text": "Are but a cloud, and like a shady grove.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
@@ -124,10 +124,10 @@
      "witness": "Are",
      "copy_text": "Is but a cloud, and like a shady grove.",
      "witness_text": "Are but a cloud, and like a shady grove.",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -218,7 +218,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Is” (“Is but a cloud, and like a shady grove.”), OBEV reads “Are”: copy page p.9 reads “Is but a cloud”; the witnesses regularise to “Are”, not an OCR-shaped difference."
   },
   {
    "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
@@ -233,13 +237,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Is” (“Is but a cloud, and like a shady grove.”), HBV reads “Are”: copy page p.9 reads “Is but a cloud”; the witnesses regularise to “Are”, not an OCR-shaped difference."
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:2619"
  ]
 }

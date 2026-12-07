@@ -55,7 +55,7 @@
      "witness": "More welcome notes",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:reposing->weary",
@@ -65,7 +65,7 @@
      "witness": "weary",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "13:No sweeter->A",
@@ -85,7 +85,7 @@
      "witness": "so thrilling ne’er",
      "copy_text": "No sweeter voice was ever heard",
      "witness_text": "A voice so thrilling ne’er was heard",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "13:ever->",
@@ -105,7 +105,7 @@
      "witness": "Whatever",
      "copy_text": "Whate’er the theme, the Maiden sung",
      "witness_text": "Whatever the theme, the Maiden sang",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "25:sung->sang",
@@ -115,7 +115,7 @@
      "witness": "sang",
      "copy_text": "Whate’er the theme, the Maiden sung",
      "witness_text": "Whatever the theme, the Maiden sang",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "29:till I had my fill:->motionless and still;",
@@ -128,7 +128,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -156,7 +156,7 @@
      "witness": "More welcome notes",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:reposing->weary",
@@ -166,7 +166,7 @@
      "witness": "weary",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "25:sung->sang",
@@ -176,10 +176,10 @@
      "witness": "sang",
      "copy_text": "Whate’er the theme, the Maiden sung",
      "witness_text": "Whate’er the theme, the maiden sang",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -207,7 +207,7 @@
      "witness": "More welcome notes",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "10:reposing->weary",
@@ -217,7 +217,7 @@
      "witness": "weary",
      "copy_text": "So sweetly to reposing bands",
      "witness_text": "More welcome notes to weary bands",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "13:No sweeter->A",
@@ -237,7 +237,7 @@
      "witness": "so thrilling ne’er",
      "copy_text": "No sweeter voice was ever heard",
      "witness_text": "A voice so thrilling ne’er was heard",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "13:ever->",
@@ -257,7 +257,7 @@
      "witness": "sang",
      "copy_text": "Whate’er the theme, the Maiden sung",
      "witness_text": "Whate’er the theme, the Maiden sang",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "29:till I had my fill:->motionless and still;",
@@ -270,7 +270,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -451,7 +451,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “So sweetly” (“So sweetly to reposing bands”), OBEV reads “More welcome notes”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -466,7 +470,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “reposing” (“So sweetly to reposing bands”), OBEV reads “weary”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -481,7 +489,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -496,7 +506,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:66619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -511,7 +523,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “sung” (“Whate’er the theme, the Maiden sung”), OBEV reads “sang”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:19221#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -526,7 +542,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “So sweetly” (“So sweetly to reposing bands”), PG Golden Treasury reads “More welcome notes”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:19221#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -541,7 +561,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “reposing” (“So sweetly to reposing bands”), PG Golden Treasury reads “weary”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:19221#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -556,7 +580,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “sung” (“Whate’er the theme, the Maiden sung”), PG Golden Treasury reads “sang”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -571,7 +599,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “So sweetly” (“So sweetly to reposing bands”), HBV reads “More welcome notes”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -586,7 +618,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “reposing” (“So sweetly to reposing bands”), HBV reads “weary”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   },
   {
    "witness": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -601,7 +637,9 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2619#start=Behold%20her%2C%20single%20in%20the%20field%2C&end=Long%20after%20it%20was%20heard%20no%20more.",
@@ -616,13 +654,18 @@
    "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “sung” (“Whate’er the theme, the Maiden sung”), HBV reads “sang”: the copy is the 1807 first edition (pages 24-25, quality 4); the witness prints the later revision or its own spelling."
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221, pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

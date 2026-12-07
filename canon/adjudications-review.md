@@ -8,19 +8,6 @@ witness, with a drafted ruling. Nothing here is accepted until the owner runs, f
 `version` and `check-scan` rows carry no proposal and cannot be accepted wholesale: a version is a choice of
 copy-text; a copy-text error is fixed by an emendation with scan evidence.
 
-## alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady (level 1, tier core-pending)
-
-Copy-text: THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI.  
-Drafts: variant 5
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 5 | Oh, | O, | gutenberg:66619 |  |
-| variant | 55 | though | tho’ | gutenberg:66619 |  |
-| variant | 59 | though | tho’ | gutenberg:66619 |  |
-| variant | 61 | though | tho’ | gutenberg:66619 |  |
-| variant | 68 | relics | reliques | gutenberg:66619 |  |
-
 ## anne-barnard/auld-robin-gray (level 1, tier core-pending)
 
 Copy-text: The Song Book No. 4 (Glasgow, 1840)  
@@ -168,15 +155,6 @@ Drafts: variant 3
 | variant | 9 | O | Oh, | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79) |
 | variant | 10 | show us | still be | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AHarlem_Shadows_%281922%29.djvu/79) |
 
-## claude-mckay/to-the-white-fiends (level 1, tier core-pending)
-
-Copy-text: The Book of American Negro Poetry, ed. James Weldon Johnson (New York, Harcourt, Brace and company, 1922)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 3 | even | every | gutenberg:11986 | [page](https://en.wikisource.org/wiki/Page%3AThe_book_of_American_negro_poetry.djvu/187) |
-
 ## clement-clarke-moore/a-visit-from-st-nicholas (level 1, tier core-pending)
 
 Copy-text: Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)  
@@ -217,15 +195,6 @@ Drafts: check-scan 2, variant 3
 | check-scan | 27 | crept | cropt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/48) |
 | variant | 80 | flowere, | Flowres, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/49) |
 | variant | 80 | stream. | streeme, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/49) |
-
-## eugene-field/little-boy-blue (level 1, tier core-pending)
-
-Copy-text: Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 17 | Aye, | Ay, | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AField_Poems_of_Childhood.djvu/92) |
 
 ## george-wither/shall-i-wasting-in-despair (level 1, tier core-pending)
 
@@ -272,16 +241,6 @@ Drafts: check-scan 3, version 34
 | version | 30 | dare to | dares her | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 | version | 32 | though | how | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/99) |
 
-## john-donne/a-hymn-to-god-the-father (level 1, tier core-pending)
-
-Copy-text: The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)  
-Drafts: variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 8 | sin | sins | gutenberg:66619 |  |
-| variant | 13 | I have | I’ve | gutenberg:66619 |  |
-
 ## john-greenleaf-whittier/maud-muller (level 1, tier core-pending)
 
 Copy-text: John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)  
@@ -303,25 +262,6 @@ Drafts: check-scan 3
 | check-scan | 41 | is | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 | check-scan | 41 | is | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
 | check-scan | 41 | is | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258) |
-
-## john-keats/ode-on-a-grecian-urn (level 1, tier core-pending)
-
-Copy-text: KEATS POEMS PUBLISHED IN 1820 Edited with Introduction and Notes by M. ROBERTSON Oxford At the Clarendon Press 1909  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 37 | this | its | gutenberg:66619 |  |
-
-## john-milton/lallegro (level 1, tier core-pending)
-
-Copy-text: The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.  
-Drafts: variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 70 | landskip | landscape | gutenberg:19221 |  |
-| variant | 70 | landskip | Lantskip | gutenberg:66619 |  |
 
 ## john-milton/lycidas (level 1, tier core-pending)
 
@@ -357,16 +297,6 @@ Drafts: check-scan 12, variant 2
 | check-scan | 172 | Light | Vague | gutenberg:66619 |  |
 | check-scan | 175 | vague | weak | gutenberg:66619 |  |
 
-## phillips-brooks/o-little-town-of-bethlehem (level 1, tier core-pending)
-
-Copy-text: The University Hymn Book, ed. W.S. Milner, Rev. Alexander MacMillan &  Ernest MacMillian (music) (Oxford University Press, 1912)  
-Drafts: variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 29 | heavenly | Christmas | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142) |
-| variant | 32 | Immanuel. | Emmanuel! | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_University_Hymn_Book.djvu/142) |
-
 ## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 1, tier core-pending)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
@@ -389,28 +319,6 @@ Drafts: check-scan 2
 |---|---|---|---|---|---|
 | check-scan | 5 | he | lie | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
 | check-scan | 5 | he | lie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/96) |
-
-## robert-browning/home-thoughts-from-abroad (level 1, tier core-pending)
-
-Copy-text: Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)  
-Drafts: variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 3 | who | whoever | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122) |
-| variant | 17 | are | look | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122) |
-
-## robert-browning/madhouse-cells (level 1, tier core-pending)
-
-Copy-text: Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)  
-Drafts: check-scan 4
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 30 | And | So, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| check-scan | 32 | Proud, very | Happy and | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| check-scan | 30 | And | So, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
-| check-scan | 32 | Proud, very | Happy and | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ABells_and_pomegranates%2C_1st_series_%28IA_bellspomegranate00brow%29.pdf/195) |
 
 ## robert-burns/highland-mary (level 1, tier core-pending)
 
@@ -512,40 +420,6 @@ Drafts: check-scan 30, variant 15
 | variant | 206 | of | o’ | gutenberg:75462 |  |
 | check-scan | 222 | run | rin | gutenberg:75462 |  |
 
-## robert-burns/to-a-mouse (level 1, tier core-pending)
-
-Copy-text: THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855  
-Drafts: variant 7
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 22 | foggage | faggage | gutenberg:2621 |  |
-| variant | 24 | and | an’ | gutenberg:2621 |  |
-| variant | 29 | past | passed | gutenberg:2621 |  |
-| variant | 30 | thro’ | through | gutenberg:2621 |  |
-| variant | 41 | nought | naught | gutenberg:2621 |  |
-| variant | 41 | and | an’ | gutenberg:2621 |  |
-| variant | 47 | tho’ | though | gutenberg:2621 |  |
-
-## robert-herrick/bid-me-to-live-and-i-will-live (level 2, tier core)
-
-Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | None | — | will | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
-| variant | None | — | will | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/94) |
-
-## rudyard-kipling/recessional (level 1, tier core-pending)
-
-Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 30 | Amen. | — | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FRecessional&oldid=14876904) |
-
 ## rupert-brooke/the-old-vicarage-grantchester (level 1, tier core-pending)
 
 Copy-text: Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)  
@@ -554,27 +428,6 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 34 | εἴθε γενοίμην | [Greek: eithe genoímaen] | gutenberg:9484 | [page](https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66) |
-
-## samuel-taylor-coleridge/kubla-khan (level 1, tier core-pending)
-
-Copy-text: The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)  
-Drafts: variant 1
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 12 | oh! | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Hundred_Best_Poems_%28lyrical%29_in_the_English_language_-_second_series.djvu/67) |
-
-## samuel-taylor-coleridge/love (level 1, tier core-pending)
-
-Copy-text: THE COMPLETE POETICAL WORKS OF SAMUEL TAYLOR COLERIDGE INCLUDING POEMS AND VERSIONS OF POEMS NOW PUBLISHED FOR THE FIRST TIME EDITED WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES BY ERNEST HARTLEY COLERIDGE M.A., HON. F.R.S.L. IN TWO VOLUMES VOL. I: POEMS [Illustration] OXFORD AT THE CLARENDON PRESS 1912  
-Drafts: variant 4
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 13 | leant | leaned | se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads |  |
-| variant | None | — | low, the | se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads |  |
-| variant | 13 | leant | lean’d | gutenberg:19221 |  |
-| variant | 13 | leant | leaned | gutenberg:2620 |  |
 
 ## thomas-campbell/battle-of-the-baltic (level 1, tier core-pending)
 
@@ -605,16 +458,6 @@ Drafts: variant 1
 |---|---|---|---|---|---|
 | variant | 17 | December 1912. | — | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3ASatires_of_Circumstance_%281915%29.pdf/125) |
 
-## thomas-hood/the-bridge-of-sighs (level 1, tier core-pending)
-
-Copy-text: Thomas Hood, The Poetical Works of Thomas Hood (New York, G. P. Putnam's sons, 1873)  
-Drafts: check-scan 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 91 | Through | Thro’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66) |
-| check-scan | 91 | Through | Thro’ | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66) |
-
 ## wallace-stevens/complacencies-of-the-peignoir-and-late (level 1, tier core-pending)
 
 Copy-text: Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)  
@@ -623,28 +466,6 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 10 | sonic | some | gutenberg:65807 | [page](https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/113) |
-
-## william-blake/introduction (level 1, tier standard)
-
-Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
-Drafts: check-scan 2, variant 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 6 | chear. | cheer. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| variant | 10 | chear | cheer!’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| check-scan | 6 | chear. | cheer. | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-| variant | 10 | chear | cheer!” | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/4) |
-
-## william-blake/the-little-black-boy (level 1, tier core-pending)
-
-Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
-Drafts: check-scan 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 16 | Is | Are | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
-| check-scan | 16 | Is | Are | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9) |
 
 ## william-collins/to-evening (level 1, tier core-pending)
 
@@ -656,60 +477,4 @@ Drafts: check-scan 3
 | check-scan | 3 | brawling | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
 | check-scan | 3 | brawling | solemn | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
 | check-scan | 3 | brawling | solemn | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu/132) |
-
-## william-miller/willie-winkie (level 1, tier core-pending)
-
-Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
-Drafts: variant 3
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 4 | now | noo | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/51) |
-| variant | 11 | crowin’ | crawin’ | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
-| variant | 17 | Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna r | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52) |
-
-## william-shakespeare/when-in-disgrace-with-fortune-and-mens-eyes (level 1, tier core-pending)
-
-Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
-Drafts: check-scan 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 6 | possess’d, | possest, | gutenberg:66619 |  |
-| check-scan | 6 | possess’d, | possest, | gutenberg:19221 |  |
-
-## william-wordsworth/lucy-gray (level 1, tier core-pending)
-
-Copy-text: William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)  
-Drafts: variant 7
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| variant | 23 | faggot-band; | fagot-brand. | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75) |
-| variant | 38 | a | the | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/75) |
-| variant | None | — | They wept, | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
-| variant | 42 | now they | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
-| variant | 46 | downward | downwards | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
-| variant | 49 | long | low | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
-| variant | 55 | The | Those | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/76) |
-
-## william-wordsworth/the-solitary-reaper (level 1, tier core-pending)
-
-Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)  
-Drafts: check-scan 9, variant 3
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 10 | So sweetly | More welcome notes | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| check-scan | 10 | reposing | weary | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| variant | None | — | so thrilling ne’er | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| variant | 25 | Whate’er | Whatever | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| check-scan | 25 | sung | sang | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| check-scan | 10 | So sweetly | More welcome notes | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| check-scan | 10 | reposing | weary | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| check-scan | 25 | sung | sang | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
-| check-scan | 10 | So sweetly | More welcome notes | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| check-scan | 10 | reposing | weary | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| variant | None | — | so thrilling ne’er | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/24) |
-| check-scan | 25 | sung | sang | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/25) |
 

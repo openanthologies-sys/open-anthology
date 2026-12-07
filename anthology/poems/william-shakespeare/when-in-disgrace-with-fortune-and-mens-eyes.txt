@@ -7,10 +7,10 @@ edition_year: 1887
 source: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition
 source_url: https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml
 copy_text: se:william-shakespeare_poetry#sonnet-29?file=text%2Fsonnets.xhtml
-verified: 1
+verified: 2
 wikidata: Q595442
 work_id: william-shakespeare/ii-2
-tier: core-pending
+tier: core
 ---
 When, in disgrace with fortune and men’s eyes,
 I all alone beweep my outcast state

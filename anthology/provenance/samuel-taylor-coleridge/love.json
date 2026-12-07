@@ -44,7 +44,7 @@
      "witness": "leaned",
      "copy_text": "She leant against the arméd man,",
      "witness_text": "She leaned against the Armed Man,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "15:lay,->Harp",
@@ -84,7 +84,7 @@
      "witness": "low, the",
      "copy_text": "The deep, the low, the pleading tone",
      "witness_text": "The low, the deep, the pleading tone,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "34:the low,->",
@@ -147,7 +147,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.",
@@ -175,7 +175,7 @@
      "witness": "lean’d",
      "copy_text": "She leant against the arméd man,",
      "witness_text": "She lean’d against the arméd man,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "67:faultering->faltering",
@@ -198,7 +198,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.",
@@ -226,7 +226,7 @@
      "witness": "leaned",
      "copy_text": "She leant against the arméd man,",
      "witness_text": "She leaned against the armed man,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "67:faultering->faltering",
@@ -239,7 +239,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -474,7 +474,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#love?file=text%2Fvolume-1.xhtml",
@@ -489,7 +491,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:19221#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.",
@@ -504,7 +508,9 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   },
   {
    "witness": "gutenberg:2620#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.",
@@ -519,13 +525,15 @@
    "scan": "",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Michael Zeug, Lisa Reigel, and the Online Distributed Proofreading Team at http://www.pgdp.net')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads, pg:19221, pg:2620"
  ]
 }

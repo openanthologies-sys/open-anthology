@@ -53,10 +53,10 @@
      "witness": "",
      "copy_text": "Thy mercy on Thy People, Lord! Amen.",
      "witness_text": "",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -75,13 +75,16 @@
    "scan": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FRecessional&oldid=14876904",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

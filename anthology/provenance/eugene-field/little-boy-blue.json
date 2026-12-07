@@ -63,10 +63,10 @@
      "witness": "Ay,",
      "copy_text": "Aye, faithful to Little Boy Blue they stand,",
      "witness_text": "Ay, faithful to Little Boy Blue they stand,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -103,13 +103,16 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AField_Poems_of_Childhood.djvu/92",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

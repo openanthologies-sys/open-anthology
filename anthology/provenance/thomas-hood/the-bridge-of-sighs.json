@@ -67,10 +67,10 @@
      "witness": "Thro’",
      "copy_text": "Through muddy impurity,",
      "witness_text": "Thro’ muddy impurity,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
@@ -108,10 +108,10 @@
      "witness": "Thro’",
      "copy_text": "Through muddy impurity,",
      "witness_text": "Thro’ muddy impurity,",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -166,7 +166,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Through” (“Through muddy impurity,”), OBEV reads “Thro’”: elision (Through/Thro’); the copy edition’s form stands."
   },
   {
    "witness": "gutenberg:19221#start=One%20more%20Unfortunate&end=Her%20sins%20to%20her%20Saviour%21&occurrence=1",
@@ -181,13 +185,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_%28IA_poeticalworksoft02hood%29.pdf/66",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-06",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Through” (“Through muddy impurity,”), PG Golden Treasury reads “Thro’”: elision (Through/Thro’); the copy edition’s form stands."
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }
