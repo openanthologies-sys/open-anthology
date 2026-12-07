@@ -472,7 +472,7 @@ def relevel_offline(poem_path: Path) -> tuple[int, int, dict]:
 
 # ---------------------------------------------------------------- batches
 
-META_KEYS = ("published", "pub_evidence", "wikidata", "work_id", "tier", "forms", "themes", "collection",
+META_KEYS = ("published", "pub_evidence", "wikidata", "work_id", "tier", "forms", "themes", "collection", "title_evidence",
              "basis_published", "basis_editor_died", "order")
 
 

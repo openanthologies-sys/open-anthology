@@ -20,7 +20,9 @@ tier = "core"
 poet = "anonymous"
 work_id = "anonymous/helen-of-kirconnell"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@103-104#start=I%20wish%20I%20were%20where%20Helen%20lies&end=Since%20my%20Love%20died%20for%20me."
-title_from = "first-line"
+title = "Helen of Kirconnell"
+title_evidence = "the Oxford Book of English Verse (1900), no. 387 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "i-wish-i-were-where-helen-lies"
 witnesses = ["gutenberg:66619#first=I%20wish%20I%20were%20where%20Helen%20lies%2C", "gutenberg:19221#first=I%20wish%20I%20were%20where%20Helen%20lies%3B", "gutenberg:44593#first=I%20wish%20I%20were%20where%20Helen%20lies%2C", "gutenberg:2620#first=I%20wish%20I%20were%20where%20Helen%20lies%2C"]
 tier = "core"
 published = 1861
@@ -31,7 +33,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "anonymous"
 work_id = "anonymous/the-twa-corbies"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@104#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99"
-title_from = "first-line"
+title = "The Twa Corbies"
+title_evidence = "the Oxford Book of English Verse (1900), no. 380 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "as-i-was-walking-all-alane"
 witnesses = ["gutenberg:66619#first=As%20I%20was%20walking%20all%20alane", "gutenberg:19221#first=As%20I%20was%20walking%20all%20alane", "gutenberg:44593#first=As%20I%20was%20walking%20all%20alane%2C"]
 tier = "core"
 published = 1861

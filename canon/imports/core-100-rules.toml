@@ -48,7 +48,8 @@ poet = "george-wither"
 work_id = "george-wither/the-lovers-resolution"
 slug = "shall-i-wasting-in-despair"
 copy = "wspages:Breton Wither Browne.djvu@42-43#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be."
-title_from = "first-line"  # the edition heads it only "Song"
+title = "The Lover’s Resolution"
+title_evidence = "the Oxford Book of English Verse (1900), no. 237 (PG #66619; canon/signals/pg66619-obev.csv)"
 witnesses = ["gutenberg:22001#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be.", "wspages:Golden Treasury of English Songs and Lyrics.djvu@99-100#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F"]
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"  # printed by 1861 in the Golden Treasury, now a witness
@@ -81,6 +82,8 @@ poet = "robert-burns"
 work_id = "robert-burns/ae-fond-kiss"
 slug = "ae-fond-kiss"
 copy = "wikisource:The Poetical Works of Robert Burns/Farewell to Nancy@14637908#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%21&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&end_occurrence=2"
+title = "Ae Fond Kiss"
+title_evidence = "the Oxford Book of English Verse (1900), no. 499 (PG #66619; canon/signals/pg66619-obev.csv)"
 witnesses = ["wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2"]
 wikidata = "Q15726350"
 published = 1843
@@ -113,6 +116,9 @@ tier = "core"
 poet = "emily-dickinson"
 work_id = "emily-dickinson/because-i-could-not-stop-for-death"
 copy = "wikisource:Poems (Dickinson)/The Chariot@13820384#start=Because%20I%20could%20not%20stop%20for%20Death%2C&end=Were%20toward%20eternity."
+title = "Because I could not stop for Death"
+title_evidence = "Wikidata Q4878480 label"
+slug = "the-chariot"
 witnesses = ["gutenberg:2678#start=Because%20I%20could%20not%20stop%20for%20Death%2C&end=Were%20toward%20eternity."]
 wikidata = "Q4878480"
 published = 1890

@@ -114,7 +114,9 @@ tier = "core"
 poet = "thomas-nashe"
 work_id = "thomas-nashe/spring"
 copy = "wikisource:The Golden Treasury of English Songs and Lyrics/Book 1/Poem 1@11439816#start=Spring%2C%20the%20sweet%20Spring%2C%20is%20the%20year%E2%80%99s%20pleasant%20king%3B&end=Spring%21%20the%20sweet%20Spring"
-title_from = "first-line"
+title = "Spring"
+title_evidence = "the Oxford Book of English Verse (1900), no. 166 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "spring-the-sweet-spring-is-the-years-pleasant"
 witnesses = ["gutenberg:66619#first=Spring%2C%20the%20sweet%20Spring%2C%20is%20the%20year%E2%80%99s%20pleasant%20king%3B", "gutenberg:19221#first=Spring%2C%20the%20sweet%20Spring%2C%20is%20the%20year%27s%20pleasant%20king%3B", "gutenberg:2621#first=Spring%2C%20the%20sweet%20Spring%2C%20is%20the%20year%27s%20pleasant%20king%3B"]
 tier = "core"
 published = 1861
@@ -125,7 +127,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "josuah-sylvester"
 work_id = "josuah-sylvester/ubique"
 copy = "wikisource:The Golden Treasury of English Songs and Lyrics/Book 1/Poem 25@11439819#start=Were%20I%20as%20base%20as%20is%20the%20lowly%20plain.&end=Whereso%E2%80%99er%20you%20are%2C%20my%20heart%20shall%20truly%20love%20you."
-title_from = "first-line"
+title = "Ubique"
+title_evidence = "the Oxford Book of English Verse (1900), no. 115 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "were-i-as-base-as-is-the-lowly"
 witnesses = ["gutenberg:66619#first=Were%20I%20as%20base%20as%20is%20the%20lowly%20plain%2C", "gutenberg:19221#first=Were%20I%20as%20base%20as%20is%20the%20lowly%20plain%2C", "gutenberg:2620#first=Were%20I%20as%20base%20as%20is%20the%20lowly%20plain%2C"]
 tier = "core"
 published = 1861
@@ -294,7 +298,9 @@ pub_evidence = "wikidata:Q6649249 P577"
 poet = "thomas-hardy"
 work_id = "thomas-hardy/the-voice"
 copy = "wspages:Satires of Circumstance (1915).pdf@125#start=Woman%20much%20missed%2C%20how%20you%20call%20to%20me.%20call%20to%20me%2C&end=December%201912."
-title_from = "first-line"
+title = "The Voice"
+title_evidence = "the copy-text's own heading, THE VOICE (Satires of Circumstance, 1914, scan p. 125); Wikidata Q7772986 label"
+slug = "woman-much-missed-how-you-call-to-me"
 witnesses = ["gutenberg:65807#first=Woman%20much%20missed%2C%20how%20you%20call%20to%20me%2C%20call%20to%20me%2C"]
 wikidata = "Q7772986"
 tier = "core"

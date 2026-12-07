@@ -146,13 +146,14 @@ def write(out: Path = OUT) -> dict[str, int]:
           "by first line, or the page found was the wrong text. A locator must be pointed by hand.\n"]
     L += [f"- {w}" + (f": {copy_notes[w]}" if w in copy_notes else "") for w, _ in nocopy]
     L += ["\n## Known issues\n",
-          "- Poems titled from their first line came from scan pages that print no heading for the transcluded "
-          "section, or that quote the poem in prose. Clare's I Am is titled from Wikidata Q5975921 and PG #8672.",
-          "- Scan pages transcluded without their heading (Golden Treasury pages, Frost's *Collected Poems*) "
-          "gave no title, so the first line is the title (`title_from = \"first-line\"`); a `title=` anchor on "
-          "the locator would take the printed heading.",
-          "- `robert-browning/madhouse-cells` is Porphyria's Lover under its section heading in *Bells and "
-          "Pomegranates*; the title anchor should name the poem.",
+          "- Titles: where the copy-text prints no heading, only a section heading, or a later editor's title "
+          "(Palgrave's in the Golden Treasury, the 1890s Dickinson editors'), the poem takes its familiar title "
+          "with the source in `title_evidence`: the Oxford Book of English Verse heading (entry number) or the "
+          "work's Wikidata label. Poem files keep their old slugs. Untitled poems with neither (Wordsworth's "
+          "I wandered lonely as a Cloud, Brooks's O little town of Bethlehem) keep their first line.",
+          "- The Voice: the 1914 Satires of Circumstance prints \"call to me. call to me,\" with a full stop "
+          "(scan p. 125), and the transcription follows it; later editions print a comma. Left as printed until "
+          "the owner sets a rule for misprints.",
           "- Years marked `by YEAR` are upper bounds from the copy-text edition's title page; the book prints "
           "no date for them.",
           "- Coverage floors left unmet: canon/core-selection-unmet.txt."]

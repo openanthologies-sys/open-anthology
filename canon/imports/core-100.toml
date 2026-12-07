@@ -108,7 +108,9 @@ pub_evidence = "wikidata:Q2295398 P577"
 poet = "william-shakespeare"
 work_id = "william-shakespeare/ii-2"
 copy = "se:william-shakespeare_poetry#sonnet-29?file=text/sonnets.xhtml"
-title_from = "first-line"  # the copy-text gives no heading
+title = "Sonnet 29"
+title_evidence = "Wikidata Q595442 label"
+slug = "when-in-disgrace-with-fortune-and-mens-eyes"
 witnesses = ["gutenberg:66619#first=When%2C%20in%20disgrace%20with%20Fortune%20and%20men%E2%80%99s%20eyes%2C", "gutenberg:19221#first=When%20in%20disgrace%20with%20Fortune%20and%20men%27s%20eyes"]
 wikidata = "Q595442"
 tier = "core"
@@ -119,7 +121,9 @@ pub_evidence = "wikidata:Q662550 P577 (P361 of Q595442)"
 poet = "william-shakespeare"
 work_id = "william-shakespeare/xviii"
 copy = "se:william-shakespeare_poetry#sonnet-116?file=text/sonnets.xhtml"
-title_from = "first-line"  # the copy-text gives no heading
+title = "Sonnet 116"
+title_evidence = "Wikidata Q2652605 label"
+slug = "let-me-not-to-the-marriage-of-true"
 witnesses = ["gutenberg:66619#first=Let%20me%20not%20to%20the%20marriage%20of%20true%20minds", "gutenberg:19221#first=Let%20me%20not%20to%20the%20marriage%20of%20true%20minds"]
 wikidata = "Q2652605"
 tier = "core"
@@ -151,7 +155,9 @@ tier = "core"
 poet = "william-shakespeare"
 work_id = "william-shakespeare/iii-2"
 copy = "se:william-shakespeare_poetry#sonnet-30?file=text/sonnets.xhtml"
-title_from = "first-line"  # the copy-text gives no heading
+title = "Sonnet 30"
+title_evidence = "Wikidata Q2609021 label"
+slug = "when-to-the-sessions-of-sweet-silent-thought"
 witnesses = ["gutenberg:66619#first=When%20to%20the%20Sessions%20of%20sweet%20silent%20thought", "gutenberg:19221#first=When%20to%20the%20sessions%20of%20sweet%20silent%20thought"]
 wikidata = "Q2609021"
 tier = "core"
@@ -271,6 +277,9 @@ pub_evidence = "by 1815: title page of the copy-text edition, https://en.wikisou
 poet = "robert-browning"
 work_id = "robert-browning/porphyrias-lover"
 copy = "wikisource:Bells and Pomegranates, First Series/Madhouse Cells@13066309#start=The%20rain%20set%20early%20in%20to-night%2C&end=And%20yet%20God%20has%20not%20said%20a%20word%21"
+title = "Porphyria’s Lover"
+title_evidence = "the Oxford Book of English Verse (1900), no. 720 (PG #66619; canon/signals/pg66619-obev.csv); Wikidata Q3010429 label"
+slug = "madhouse-cells"
 witnesses = ["gutenberg:66619#first=The%20rain%20set%20early%20in%20to-night%2C", "gutenberg:2620#first=The%20rain%20set%20early%20in%20to-night%2C"]
 wikidata = "Q3010429"
 tier = "core"
@@ -312,6 +321,9 @@ tier = "core"
 poet = "william-ernest-henley"
 work_id = "william-ernest-henley/invictus"
 copy = "wikisource:Poems (Henley)/Out of the night that covers me@16165418#start=Out%20of%20the%20night%20that%20covers%20me%2C&end=I%20am%20the%20captain%20of%20my%20soul."
+title = "Invictus"
+title_evidence = "the Oxford Book of English Verse (1900), no. 842 (PG #66619; canon/signals/pg66619-obev.csv); Wikidata Q623508 label"
+slug = "out-of-the-night-that-covers-me"
 witnesses = ["gutenberg:66619#first=Out%20of%20the%20night%20that%20covers%20me%2C"]
 wikidata = "Q623508"
 tier = "core"
@@ -396,7 +408,9 @@ tier = "core"
 poet = "john-dryden"
 work_id = "john-dryden/a-song-for-st-cecilias-day-1687"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@64-65#start=From%20harmony%2C%20from%20heavenly%20harmony&end=And%20Music%20shall%20untune%20the%20sky."
-title_from = "first-line"  # the copy-text gives no heading
+title = "A Song for St. Cecilia’s Day, 1687"
+title_evidence = "the Oxford Book of English Verse (1900), no. 399 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "from-harmony-from-heavenly-harmony"
 witnesses = ["gutenberg:66619#first=From%20harmony%2C%20from%20heavenly%20harmony%2C", "gutenberg:19221#first=From%20Harmony%2C%20from%20heavenly%20Harmony"]
 wikidata = "Q111981807"
 tier = "core"
@@ -730,7 +744,9 @@ pub_evidence = "wikidata:Q4018750 P577"
 poet = "robert-herrick"
 work_id = "robert-herrick/delight-in-disorder"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@92-93#start=A%20sweet%20disorder%20in%20the%20dress&end=Is%20too%20precise%20in%20every%20part."
-title_from = "first-line"  # the copy-text gives no heading
+title = "Delight in Disorder"
+title_evidence = "the Oxford Book of English Verse (1900), no. 258 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "a-sweet-disorder-in-the-dress"
 witnesses = ["gutenberg:66619#first=A%20sweet%20disorder%20in%20the%20dress", "gutenberg:19221#first=A%20sweet%20disorder%20in%20the%20dress", "gutenberg:2619#first=A%20sweet%20disorder%20in%20the%20dress"]
 tier = "core"
 published = 1861
@@ -741,7 +757,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "robert-herrick"
 work_id = "robert-herrick/to-anthea-who-may-command-him-anything"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@94-95#start=Bid%20me%20to%20live%2C%20and%20I%20will%20live&end=To%20live%20and%20die%20for%20thee."
-title_from = "first-line"  # the copy-text gives no heading
+title = "To Anthea, who may command him Anything"
+title_evidence = "the Oxford Book of English Verse (1900), no. 266 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "bid-me-to-live-and-i-will-live"
 witnesses = ["gutenberg:66619#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:19221#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live", "gutenberg:2620#first=Bid%20me%20to%20live%2C%20and%20I%20will%20live"]
 tier = "core"
 published = 1861
@@ -778,7 +796,9 @@ tier = "core"
 poet = "ben-jonson"
 work_id = "ben-jonson/hymn-to-diana"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@81-82#start=Queen%20and%20Huntress%2C%20chaste%20and%20fair%2C&end=Goddess%20excellently%20bright%21"
-title_from = "first-line"  # the copy-text gives no heading
+title = "Hymn to Diana"
+title_evidence = "the copy-text's own heading, HYMN TO DIANA (Golden Treasury, 1861, scan p. 81)"
+slug = "queen-and-huntress-chaste-and-fair"
 witnesses = ["gutenberg:66619#first=Queen%20and%20huntress%2C%20chaste%20and%20fair%2C", "gutenberg:19221#first=Queen%20and%20Huntress%2C%20chaste%20and%20fair%2C", "gutenberg:2621#first=Queen%20and%20huntress%2C%20chaste%20and%20fair%2C"]
 tier = "core"
 published = 1861
@@ -821,7 +841,9 @@ tier = "core"
 poet = "john-suckling"
 work_id = "john-suckling/why-so-pale-and-wan"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@97-98#start=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F&end=The%20D%E2%80%94l%20take%20her%21"
-title_from = "first-line"  # the copy-text gives no heading
+title = "Why so Pale and Wan?"
+title_evidence = "the Oxford Book of English Verse (1900), no. 327 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "why-so-pale-and-wan-fond-lover"
 witnesses = ["gutenberg:66619#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F", "gutenberg:19221#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F", "gutenberg:2620#first=Why%20so%20pale%20and%20wan%2C%20fond%20lover%3F"]
 tier = "core"
 published = 1861
@@ -850,7 +872,9 @@ pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisou
 poet = "richard-crashaw"
 work_id = "richard-crashaw/wishes-to-his-supposed-mistress"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@82-84#start=Whoe%E2%80%99er%20she%20be%2C&end=Be%20ye%20my%20fictions%3A%20%E2%80%94%20but%20her%20story."
-title_from = "first-line"  # the copy-text gives no heading
+title = "Wishes to His Supposed Mistress"
+title_evidence = "the Oxford Book of English Verse (1900), no. 336 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "whoeer-she-be"
 witnesses = ["gutenberg:66619#first=Whoe%E2%80%99er%20she%20be--", "gutenberg:19221#first=Whoe%27er%20she%20be%2C", "gutenberg:2620#first=Whoe%27er%20she%20be%2C"]
 tier = "core"
 published = 1861
@@ -861,7 +885,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "edmund-waller"
 work_id = "edmund-waller/on-a-girdle"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@93-94#start=That%20which%20her%20slender%20waist%20confined&end=Take%20all%20the%20rest%20the%20Sun%20goes%20round."
-title_from = "first-line"  # the copy-text gives no heading
+title = "On a Girdle"
+title_evidence = "the Oxford Book of English Verse (1900), no. 304 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "that-which-her-slender-waist-confined"
 witnesses = ["gutenberg:66619#first=That%20which%20her%20slender%20waist%20confined", "gutenberg:19221#first=That%20which%20her%20slender%20waist%20confined", "gutenberg:2620#first=That%20which%20her%20slender%20waist%20confined"]
 tier = "core"
 published = 1861
@@ -883,7 +909,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "george-herbert"
 work_id = "george-herbert/the-pulley"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@79#start=When%20God%20at%20first%20made%20Man%2C&end=May%20toss%20him%20to%20my%20breast."
-title_from = "first-line"  # the copy-text gives no heading
+title = "The Pulley"
+title_evidence = "the Oxford Book of English Verse (1900), no. 285 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "when-god-at-first-made-man"
 witnesses = ["gutenberg:66619#first=When%20God%20at%20first%20made%20Man%2C", "gutenberg:19221#first=When%20God%20at%20first%20made%20Man%2C", "gutenberg:2619#first=When%20God%20at%20first%20made%20Man%2C"]
 tier = "core"
 published = 1861
@@ -894,7 +922,9 @@ pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisou
 poet = "henry-vaughan"
 work_id = "henry-vaughan/the-retreat"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@79-80#start=Happy%20those%20early%20days%2C%20when%20I&end=In%20that%20state%20I%20came%2C%20return."
-title_from = "first-line"  # the copy-text gives no heading
+title = "The Retreat"
+title_evidence = "the Oxford Book of English Verse (1900), no. 362 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "happy-those-early-days-when-i"
 witnesses = ["gutenberg:66619#first=Happy%20those%20early%20days%2C%20when%20I", "gutenberg:19221#first=Happy%20those%20early%20days%2C%20when%20I", "gutenberg:2619#first=Happy%20those%20early%20days%2C%20when%20I"]
 tier = "core"
 published = 1861
@@ -935,6 +965,9 @@ pub_evidence = "wikidata:Q5358719 P577"
 poet = "emily-dickinson"
 work_id = "emily-dickinson/the-railway-train"
 copy = "wikisource:Poems: Second Series (Dickinson)/The Railway Train@15378342#start=I%20LIKE%20to%20see%20it%20lap%20the%20miles%2C&end=At%20its%20own%20stable%20door."
+title = "I like to see it lap the Miles"
+title_evidence = "Wikidata Q5980190 label"
+slug = "the-railway-train"
 witnesses = ["gutenberg:58992#first=I%20like%20to%20see%20it%20lap%20the%20miles%2C"]
 wikidata = "Q5980190"
 tier = "core"
