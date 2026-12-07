@@ -91,7 +91,7 @@
      "witness": "contagion",
      "copy_text": "Rot inwardly and foul contagian spread:",
      "witness_text": "Rot inwardly, and foul contagion spread:",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "155:they->thy",
@@ -104,7 +104,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
@@ -562,7 +562,7 @@
      "witness": "contagion",
      "copy_text": "Rot inwardly and foul contagian spread:",
      "witness_text": "Rot inwardly, and foul contagion spread:",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "128:Woolf->wolf",
@@ -805,11 +805,21 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
- "emendations": [],
+ "emendations": [
+  {
+   "line": 127,
+   "before": "contagian",
+   "after": "contagion",
+   "reason": "the copy-text transcription differs from the printed page; the owner read the page and adopted the reading of The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; fir (pg:66619); The Golden Treasury, ed. Francis Turner Palgrave (pg:19221)",
+   "evidence": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
+   "by": "owner",
+   "on": "2026-12-07"
+  }
+ ],
  "adjudications": [
   {
    "witness": "gutenberg:66619#start=Yet%20once%20more%2C%20O%20ye%20Laurels%2C%20and%20once%20more&end=To%20morrow%20to%20fresh%20Woods%2C%20and%20Pastures%20new.",
@@ -2104,14 +2114,18 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
     "matches": "contagion",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'contagian' -> 'contagion'"
   },
   {
    "witness": "gutenberg:19221#start=Yet%20once%20more%2C%20O%20ye%20laurels%2C%20and%20once%20more&end=To-morrow%20to%20fresh%20woods%2C%20and%20pastures%20new.&occurrence=1",
@@ -2126,20 +2140,25 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66",
     "matches": "contagion",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "witness",
+   "decision_basis": "emendation 1: 'contagian' -> 'contagion'"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

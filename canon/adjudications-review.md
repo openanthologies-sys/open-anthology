@@ -144,39 +144,15 @@ Drafts: version 128
 | version | 36 | to | unto | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 | version | 37 | ‘Nae langer she wept her tears were a spent Despair it was come, and she thought | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 
-## edmund-spenser/calm-was-the-day-and-through-the-trembling (level 1, tier core-pending)
-
-Copy-text: Edmund Spenser, The Works of Edmund Spenser (Philadelphia, W. P. Hazard, 1857)  
-Drafts: check-scan 3
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 173 | love | Jove | wspages:Golden Treasury of English Songs and Lyrics.djvu | [page](https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453) |
-| check-scan | 173 | love | Jove | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453) |
-| check-scan | 173 | love | Jove | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453) |
-
-## john-milton/lycidas (level 1, tier core-pending)
-
-Copy-text: John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)  
-Drafts: check-scan 2
-
-| Category | Line | Copy-text | Witness | Witness source | Scan |
-|---|---|---|---|---|---|
-| check-scan | 127 | contagian | contagion | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-| check-scan | 127 | contagian | contagion | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/66) |
-
-## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 1, tier standard)
+## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 2, tier standard)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
-Drafts: check-scan 3, variant 2
+Drafts: variant 2
 
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| check-scan | 10 | shall | shalt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| check-scan | 10 | shall | shalt | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 | variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
-| check-scan | 10 | shall | shalt | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
 ## richard-lovelace/when-love-with-unconfined-wings (level 1, tier standard)
 

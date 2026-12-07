@@ -46,6 +46,13 @@ edition = "Selected Poetry of George Wither in Pastoral Poems (Breton); Selected
 highest_available = true
 searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime printing (Fidelia, Faire Virtue) on Wikisource; Oxford Book scan is the 1931 impression; Golden Treasury is rung (e)"
 
+[poem."gerard-manley-hopkins/pied-beauty"]
+rung = "b"
+source = "ws:Poems of Gerard Manley Hopkins, 1918.djvu"
+edition = "Poems of Gerard Manley Hopkins, ed. Robert Bridges (Humphrey Milford, 1918), the first collected edition, after Hopkins's death (1889)"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and the Oxford Book (1918 edition)"
+
 [poem."john-greenleaf-whittier/maud-muller"]
 rung = "c"
 source = "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu"
@@ -109,6 +116,13 @@ edition = "The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F.
 highest_available = true
 searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: no lifetime edition (Poems 1793) or Currie (1800) on Wikisource; other hits are chapbooks"
 
+[poem."robert-frost/the-road-not-taken"]
+rung = "a"
+source = "ws:Robert Frost - Collected Poems (1930).pdf"
+edition = "Collected Poems of Robert Frost (Henry Holt, 1930), published in Frost's lifetime; his later collections are not in the public domain"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: hits: this edition and Mountain Interval (1916; 1921 printing)"
+
 [poem."rupert-brooke/the-old-vicarage-grantchester"]
 rung = "c"
 source = "ws:1914 & other poems (1915).djvu"
@@ -136,6 +150,13 @@ source = "ws:Harmonium - Wallace Stevens.djvu"
 edition = "Harmonium (1923), Stevens's own collection, published in his lifetime"
 highest_available = true
 searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the 1931 Harmonium is not yet in the public domain"
+
+[poem."walt-whitman/a-noiseless-patient-spider"]
+rung = "a"
+source = "ws:Leaves of Grass (1882).djvu"
+edition = "Leaves of Grass (Philadelphia, Rees Welsh, 1882), published in Whitman's lifetime"
+highest_available = true
+searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the 1891-92 edition, his last, is not transcribed on Wikisource; hits: this edition and a literary history"
 
 [poem."william-butler-yeats/the-second-coming"]
 rung = "a"

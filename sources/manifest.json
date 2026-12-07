@@ -7817,16 +7817,34 @@
   "bytes": 1103,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page453-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AWorks+of+Edmund+Spenser+-+1857.djvu": {
+  "file": "0b64b0b0cc45fab2dc81cccf.php",
+  "sha256": "d0f99565538213e77e5ebe8ebf4af21bba0a80c40f8dc860de625fc2bba0dc94",
+  "bytes": 1580,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page453-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AWorks+of+Edmund+Spenser+-+1857.djvu": {
   "file": "4d7b19b2f4234cf2463feb47.php",
   "sha256": "36aec534fd7235ff6827c15a8d44dce4c8c491da6eb61abc01f7e3b63c93479c",
   "bytes": 1103,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page66-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AComus+and+other+poems+-+Milton+%281906%29.djvu": {
+  "file": "992fcbfab3ef933baeb5a78a.php",
+  "sha256": "466df2f6f6d60bf78b5011b193b8eb66491c4b1077f65150bfcc0830addab192",
+  "bytes": 1689,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page66-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AComus+and+other+poems+-+Milton+%281906%29.djvu": {
   "file": "53fb087bf88cf60ef281a07f.php",
   "sha256": "d5413a1c05022ddf311065133673084bf1a789abe251352667c5be202d52944b",
   "bytes": 1170,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page87-1100px&iiurlwidth=1100&prop=imageinfo&titles=File%3AGolden+Treasury+of+English+Songs+and+Lyrics.djvu": {
+  "file": "9829f63fefb3f93a0d3879d8.php",
+  "sha256": "8a3418c284cc749cbf9dd1daac8beb100cb04050c81cbbfa98fc03e47f9c00ed",
+  "bytes": 1191,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&iiprop=url&iiurlparam=page98-1400px&iiurlwidth=1400&prop=imageinfo&titles=File%3AHarmonium+-+Wallace+Stevens.djvu": {
@@ -8963,10 +8981,22 @@
   "bytes": 6140,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22A+noiseless+patient+spider%22": {
+  "file": "841a346a676b7f3dfcc2fbec.php",
+  "sha256": "b91d988c9ff4e3d0cde5ccd48451420ce6ca6f206c37878bfac0ca78830743ec",
+  "bytes": 2405,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22Because+I+could+not+stop+for+Death%22": {
   "file": "4df821ba1d264b6e2713e3bb.php",
   "sha256": "0704111e46b0ef1125c5eb2a27f10873dc754334f91f07e495eda4b21296bfd5",
   "bytes": 4192,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22Glory+be+to+God+for+dappled+things%22": {
+  "file": "f3e5bfe757544373b91852c2.php",
+  "sha256": "2ad4c85b14bbed6a0b65d1d6d639f40cf1e10a4f98f1f9f82a702b6733202ea6",
+  "bytes": 627,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22I+love+a+sunburnt+country%22": {
@@ -8993,10 +9023,28 @@
   "bytes": 1589,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=0&srsearch=%22Two+roads+diverged+in+a+yellow+wood%22": {
+  "file": "a597956829adcf8a1d359a54.php",
+  "sha256": "927f5b9d31455d2de46ef8908e4f882d43f7092663d0c8f38f95846b087e76c7",
+  "bytes": 1192,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22A+noiseless+patient+spider%22": {
+  "file": "2a662605f1a9c005c8877354.php",
+  "sha256": "68492873c4183912dae7c3e981070197d6f438c38c1e870f02e31fb5ea870ebf",
+  "bytes": 1776,
+  "fetched": "2026-12-07"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Calme+was+the+day%22": {
   "file": "1e48599de3050231a5dd595e.php",
   "sha256": "9f25d679c4e1f34c6a0a9182ea35877aaba3b3bc728577e80503820392fc2b3c",
   "bytes": 2002,
+  "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Glory+be+to+God+for+dappled+things%22": {
+  "file": "eaef2634bde7ef6c682fc296.php",
+  "sha256": "f05c8a68c0eb1839faca3dbb582b25242f859f17e15d833be577a1b880509e18",
+  "bytes": 1284,
   "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22I+love+a+sunburnt+country%22": {
@@ -9022,6 +9070,12 @@
   "sha256": "e066dc8618ad29d804324836d17ac2c9c1c17256ecf9922d4742da09985b1f84",
   "bytes": 614,
   "fetched": "2026-12-06"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=%22Two+roads+diverged+in+a+yellow+wood%22": {
+  "file": "b0943282b0ab4ec9c272ce44.php",
+  "sha256": "703c9c5cd4248bd9057d0194273904823e821da3ebf7f7f8ca66deeae35dde24",
+  "bytes": 723,
+  "fetched": "2026-12-07"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=20&srnamespace=104&srsearch=Lycidas+prefixsearch%3A%22Page%3APoems%2C+etc.+upon+several+occasions%22": {
   "file": "56ca1fecf37b3be7723324d5.php",

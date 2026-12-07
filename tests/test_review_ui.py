@@ -9,9 +9,10 @@ from unittest import mock
 
 from ebook_workshop import adjudicate as A
 from ebook_workshop import importer, review_ui
-from ebook_workshop.fetch import REPO
 
 POEM = "john-milton/lycidas"
+# a snapshot of the poem with its "contagian" rows still open (the live files change as the owner decides)
+FIXTURE = Path(__file__).parent / "fixtures" / "review_ui"
 
 
 class ReviewUITests(unittest.TestCase):
@@ -21,7 +22,7 @@ class ReviewUITests(unittest.TestCase):
         for sub, pat in (("anthology/poems", f"{slug}.txt"), ("anthology/provenance", f"{slug}.json"),
                          ("sources/excerpts", f"{slug}.*")):
             (self.tmp / sub / poet).mkdir(parents=True)
-            for f in (REPO / sub / poet).glob(pat):
+            for f in (FIXTURE / sub / poet).glob(pat):
                 shutil.copy(f, self.tmp / sub / poet / f.name)
         anth = self.tmp / "anthology"
         self.patches = [

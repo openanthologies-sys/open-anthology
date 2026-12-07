@@ -1723,7 +1723,7 @@
      "witness": "Jove",
      "copy_text": "That like the twins of love they seem’d in sight,",
      "witness_text": "That like the twins of Jove they seem’d in sight",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "174:decke->deck",
@@ -1796,7 +1796,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&occurrence=1&end_occurrence=8",
@@ -3484,7 +3484,7 @@
      "witness": "Jove",
      "copy_text": "That like the twins of love they seem’d in sight,",
      "witness_text": "That like the twins of Jove they seem’d in sight",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "174:decke->deck",
@@ -3557,7 +3557,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:66619#start=Calme%20was%20the%20day%2C%20and%20through%20the%20trembling%20ayre&end=Sweete%20Themmes%21%20runne%20softly%2C%20till%20I%20end%20my%20Song.&end_occurrence=8",
@@ -3895,7 +3895,7 @@
      "witness": "Jove",
      "copy_text": "That like the twins of love they seem’d in sight,",
      "witness_text": "That like the twins of Jove they seem’d in sight,",
-     "status": "drafted"
+     "status": "accepted"
     },
     {
      "key": "180:Sweet->Sweete",
@@ -3908,7 +3908,7 @@
      "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
@@ -14260,14 +14260,18 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
     "matches": "Jove",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453"
   },
   {
    "witness": "gutenberg:19221#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&occurrence=1&end_occurrence=8",
@@ -14282,14 +14286,18 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
     "matches": "Jove",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453"
   },
   {
    "witness": "gutenberg:66619#start=Calme%20was%20the%20day%2C%20and%20through%20the%20trembling%20ayre&end=Sweete%20Themmes%21%20runne%20softly%2C%20till%20I%20end%20my%20Song.&end_occurrence=8",
@@ -14304,20 +14312,24 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false,
+   "accepted": true,
    "scan_check": {
     "verdict": "disagrees",
     "page": "https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453",
     "matches": "Jove",
     "checked_by": "Claude (agent)",
     "checked": "2026-12-07"
-   }
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AWorks_of_Edmund_Spenser_-_1857.djvu/453"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with ws:Golden Treasury of English Songs and Lyrics.djvu, pg:19221, pg:66619"
  ]
 }

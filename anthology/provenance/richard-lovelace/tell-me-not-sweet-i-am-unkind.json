@@ -61,7 +61,7 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -92,10 +92,10 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As you too shalt adore;",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
@@ -133,7 +133,7 @@
      "witness": "shalt",
      "copy_text": "As you too shall adore;",
      "witness_text": "As thou too shalt adore;",
-     "status": "drafted"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -170,7 +170,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
   },
   {
    "witness": "gutenberg:19221#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more.&occurrence=1",
@@ -185,7 +189,11 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
   },
   {
    "witness": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
@@ -215,13 +223,17 @@
    "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
    "drafted_by": "Claude (agent draft)",
    "drafted": "2026-12-07",
-   "accepted": false
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
   }
  ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:19221"
  ]
 }
