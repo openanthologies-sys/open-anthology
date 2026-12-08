@@ -1,0 +1,171 @@
+{
+ "poem": "samuel-johnson/on-the-death-of-mr-robert-levet",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Samuel Johnson (Meynell & Chesterton)/Chapter 14h@10045617#start=Condemn%27d%20to%20Hope%27s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10045617&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b7979784cc76e468bf4748ae4e0f6340491cc3e621a31ae72709e8bec72a77c7",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/samuel-johnson/on-the-death-of-mr-robert-levet.1.ws.html",
+  "source": "ws:Samuel Johnson (1911).djvu",
+  "edition": "Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+  "edition_year": 1911,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Samuel_Johnson_(1911).djvu&oldid=11207844 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Samuel Johnson (1911).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "On the Death of Mr. Robert Levet, a Practiser in Physic",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Samuel Johnson (1911).djvu/275",
+   "Page:Samuel Johnson (1911).djvu/276"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Samuel+Johnson+%28Meynell+%26+Chesterton%29%2FChapter+14h&oldid=10045617"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/samuel-johnson/on-the-death-of-mr-robert-levet.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    36,
+    36
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:blast->blasts",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "blast",
+     "witness": "blasts",
+     "copy_text": "By sudden blast or slow decline",
+     "witness_text": "By sudden blasts or slow decline",
+     "status": "open"
+    },
+    {
+     "key": "5:try’d->tried",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "try’d",
+     "witness": "tried",
+     "copy_text": "Well try’d through many a varying year,",
+     "witness_text": "Well tried through many a varying year,",
+     "status": "open"
+    },
+    {
+     "key": "6:Levett->Levet",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Levett",
+     "witness": "Levet",
+     "copy_text": "See Levett to the grave descend;",
+     "witness_text": "See Levet to the grave descend,",
+     "status": "open"
+    },
+    {
+     "key": "15:vigorous->vig’rous",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "vigorous",
+     "witness": "vig’rous",
+     "copy_text": "His vigorous remedy display’d",
+     "witness_text": "His vig’rous remedy display’d",
+     "status": "open"
+    },
+    {
+     "key": "17:caverns->cavern",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "caverns",
+     "witness": "cavern",
+     "copy_text": "In Misery’s darkest caverns known,",
+     "witness_text": "In Misery’s darkest cavern known,",
+     "status": "open"
+    },
+    {
+     "key": "18:ready help->useful care",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "ready help",
+     "witness": "useful care",
+     "copy_text": "His ready help was ever nigh,",
+     "witness_text": "His useful care was ever nigh,",
+     "status": "open"
+    },
+    {
+     "key": "22:gains->gain",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "gains",
+     "witness": "gain",
+     "copy_text": "No petty gains disdain’d by pride;",
+     "witness_text": "No petty gain disdain’d by pride;",
+     "status": "open"
+    },
+    {
+     "key": "24:supply’d.->supplied.",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "supply’d.",
+     "witness": "supplied.",
+     "copy_text": "The toil of every day supply’d.",
+     "witness_text": "The toil of every day supplied.",
+     "status": "open"
+    },
+    {
+     "key": "28:His->The",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "His",
+     "witness": "The",
+     "copy_text": "His single talent well employ’d.",
+     "witness_text": "The single talent well employ’d.",
+     "status": "open"
+    },
+    {
+     "key": "33:throbs of->",
+     "copy_line": 33,
+     "witness_line": null,
+     "copy": "throbs of",
+     "witness": "",
+     "copy_text": "Then, with no throbs of fiery pain,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->throbbing",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "throbbing",
+     "copy_text": "Then, with no throbs of fiery pain,",
+     "witness_text": "Then with no fiery throbbing pain,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -35,6 +35,18 @@
   "enwiki": "A. E. Housman",
   "wikisource": "Author:Alfred Edward Housman"
  },
+ "alfred-kreymborg": {
+  "name": "Alfred Kreymborg",
+  "sort_name": "Kreymborg, Alfred",
+  "born": 1883,
+  "died": 1966,
+  "wikidata": "Q1150101",
+  "description": "American poet (1883–1966)",
+  "birthplace": "New York City",
+  "deathplace": "",
+  "enwiki": "Alfred Kreymborg",
+  "wikisource": "Author:Alfred Francis Kreymborg"
+ },
  "alfred-tennyson": {
   "name": "Alfred Tennyson",
   "sort_name": "Tennyson, Alfred",
@@ -94,6 +106,18 @@
   "deathplace": "London",
   "enwiki": "Lady Anne Barnard",
   "wikisource": "Author:Anne Barnard"
+ },
+ "arthur-davison-ficke": {
+  "name": "Arthur Davison Ficke",
+  "sort_name": "Ficke, Arthur Davison",
+  "born": 1883,
+  "died": 1945,
+  "wikidata": "Q4798423",
+  "description": "American writer and poet (1883–1945)",
+  "birthplace": "Davenport",
+  "deathplace": "New York City",
+  "enwiki": "Arthur Davison Ficke",
+  "wikisource": "Author:Arthur Davison Ficke"
  },
  "arthur-hugh-clough": {
   "name": "Arthur Hugh Clough",
@@ -262,6 +286,18 @@
   "deathplace": "New York City",
   "enwiki": "Countee Cullen",
   "wikisource": "Author:Countee Cullen"
+ },
+ "d-h-lawrence": {
+  "name": "D. H. Lawrence",
+  "sort_name": "Lawrence, D. H.",
+  "born": 1885,
+  "died": 1930,
+  "wikidata": "Q34970",
+  "description": "English writer and poet (1885–1930)",
+  "birthplace": "Eastwood",
+  "deathplace": "Vence",
+  "enwiki": "D. H. Lawrence",
+  "wikisource": "Author:David Herbert Lawrence"
  },
  "dante-gabriel-rossetti": {
   "name": "Dante Gabriel Rossetti",
@@ -515,6 +551,30 @@
   "enwiki": "Frederick William Faber",
   "wikisource": "Author:Frederick William Faber"
  },
+ "g-k-chesterton": {
+  "name": "G. K. Chesterton",
+  "sort_name": "Chesterton, G. K.",
+  "born": 1874,
+  "died": 1936,
+  "wikidata": "Q183167",
+  "description": "English author and Christian apologist (1874–1936)",
+  "birthplace": "Kensington",
+  "deathplace": "Beaconsfield",
+  "enwiki": "G. K. Chesterton",
+  "wikisource": "Author:Gilbert Keith Chesterton"
+ },
+ "gelett-burgess": {
+  "name": "Gelett Burgess",
+  "sort_name": "Burgess, Gelett",
+  "born": 1866,
+  "died": 1951,
+  "wikidata": "Q15998059",
+  "description": "American artist, art critic, poet, author and humorist (1866-1951)",
+  "birthplace": "Boston",
+  "deathplace": "Carmel-by-the-Sea",
+  "enwiki": "Gelett Burgess",
+  "wikisource": "Author:Frank Gelett Burgess"
+ },
  "george-herbert": {
   "name": "George Herbert",
   "sort_name": "Herbert, George",
@@ -575,6 +635,30 @@
   "enwiki": "Gerard Manley Hopkins",
   "wikisource": "Author:Gerard Manley Hopkins"
  },
+ "gerard-nolst-trenite": {
+  "name": "Gerard Nolst Trenité",
+  "sort_name": "Trenité, Gerard Nolst",
+  "born": 1870,
+  "died": 1946,
+  "wikidata": "Q2512354",
+  "description": "Dutch writer (1870–1946)",
+  "birthplace": "Utrecht",
+  "deathplace": "Haarlem",
+  "enwiki": "Gerard Nolst Trenité",
+  "wikisource": "Author:Gerard Nolst Trenité"
+ },
+ "h-d": {
+  "name": "H.D.",
+  "sort_name": "H.D.",
+  "born": 1886,
+  "died": 1961,
+  "wikidata": "Q236469",
+  "description": "American Imagist poet (1886–1961)",
+  "birthplace": "Bethlehem",
+  "deathplace": "",
+  "enwiki": "H.D.",
+  "wikisource": "Author:Hilda Doolittle"
+ },
  "henry-carey": {
   "name": "Henry Carey",
   "sort_name": "Carey, Henry",
@@ -634,6 +718,18 @@
   "deathplace": "London",
   "enwiki": "Isaac Watts",
   "wikisource": "Author:Isaac Watts"
+ },
+ "james-oppenheim": {
+  "name": "James Oppenheim",
+  "sort_name": "Oppenheim, James",
+  "born": 1882,
+  "died": 1932,
+  "wikidata": "Q1680917",
+  "description": "American poet, novelist and editor of The Seven Arts Magazine (1882-1932)",
+  "birthplace": "New York City",
+  "deathplace": "New York City",
+  "enwiki": "James Oppenheim",
+  "wikisource": "Author:James Oppenheim"
  },
  "james-russell-lowell": {
   "name": "James Russell Lowell",
@@ -743,6 +839,18 @@
   "enwiki": "John Greenleaf Whittier",
   "wikisource": "Author:John Greenleaf Whittier"
  },
+ "john-hall-wheelock": {
+  "name": "John Hall Wheelock",
+  "sort_name": "Wheelock, John Hall",
+  "born": 1886,
+  "died": 1978,
+  "wikidata": "Q6237358",
+  "description": "American poet (1886-1978)",
+  "birthplace": "United States",
+  "deathplace": "",
+  "enwiki": "John Hall Wheelock",
+  "wikisource": "Author:John Hall Wheelock"
+ },
  "john-henry-newman": {
   "name": "John Henry Newman",
   "sort_name": "Newman, John Henry",
@@ -790,6 +898,18 @@
   "deathplace": "St Luke's",
   "enwiki": "John Milton",
   "wikisource": "Author:John Milton"
+ },
+ "john-skelton": {
+  "name": "John Skelton",
+  "sort_name": "Skelton, John",
+  "born": 1460,
+  "died": 1529,
+  "wikidata": "Q638589",
+  "description": "English poet and tutor (1463-1529)",
+  "birthplace": "Kingdom of England",
+  "deathplace": "Westminster",
+  "enwiki": "John Skelton (poet)",
+  "wikisource": "Author:John Skelton (1460-1529)"
  },
  "john-suckling": {
   "name": "John Suckling",
@@ -1095,6 +1215,18 @@
   "sort_year": "1617",
   "sort_year_evidence": "wikidata:Q2016121 P569 earliest of [1617, 1618]"
  },
+ "robert-blair": {
+  "name": "Robert Blair",
+  "sort_name": "Blair, Robert",
+  "born": 1699,
+  "died": 1746,
+  "wikidata": "Q1935232",
+  "description": "Scottish writer (1699-1746)",
+  "birthplace": "Edinburgh",
+  "deathplace": "Athelstaneford",
+  "enwiki": "Robert Blair (poet)",
+  "wikisource": "Author:Robert Blair"
+ },
  "robert-browning": {
   "name": "Robert Browning",
   "sort_name": "Browning, Robert",
@@ -1130,6 +1262,18 @@
   "deathplace": "Boston",
   "enwiki": "Robert Frost",
   "wikisource": "Author:Robert Lee Frost"
+ },
+ "robert-henryson": {
+  "name": "Robert Henryson",
+  "sort_name": "Henryson, Robert",
+  "born": 1425,
+  "died": 1506,
+  "wikidata": "Q428771",
+  "description": "15th-century Scottish makar (poet)",
+  "birthplace": "",
+  "deathplace": "",
+  "enwiki": "Robert Henryson",
+  "wikisource": "Author:Robert Henryson"
  },
  "robert-herrick": {
   "name": "Robert Herrick",
@@ -1274,6 +1418,18 @@
   "deathplace": "Heytesbury",
   "enwiki": "Siegfried Sassoon",
   "wikisource": "Author:Siegfried Sassoon"
+ },
+ "swami-vivekananda": {
+  "name": "Swami Vivekananda",
+  "sort_name": "Vivekananda, Swami",
+  "born": 1863,
+  "died": 1902,
+  "wikidata": "Q47478",
+  "description": "Indian Hindu monk and philosopher (1863–1902)",
+  "birthplace": "Swami Vivekananda's Ancestral House & Cultural Centre",
+  "deathplace": "Belur",
+  "enwiki": "Swami Vivekananda",
+  "wikisource": "Author:Vivekananda"
  },
  "t-s-eliot": {
   "name": "T. S. Eliot",
@@ -1480,6 +1636,18 @@
   "deathplace": "Menton",
   "enwiki": "W. B. Yeats",
   "wikisource": "Author:William Butler Yeats"
+ },
+ "william-carlos-williams": {
+  "name": "William Carlos Williams",
+  "sort_name": "Williams, William Carlos",
+  "born": 1883,
+  "died": 1963,
+  "wikidata": "Q178106",
+  "description": "American poet (1883-1963)",
+  "birthplace": "Rutherford",
+  "deathplace": "Rutherford",
+  "enwiki": "William Carlos Williams",
+  "wikisource": "Author:William Carlos Williams"
  },
  "william-collins": {
   "name": "William Collins",
