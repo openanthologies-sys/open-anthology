@@ -1,0 +1,38 @@
+{
+ "poem": "lewis-carroll/how-doth-the-little-crocodile",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Lewis Carroll - Alice's Adventures in Wonderland.djvu@40#start=%22How%20doth%20the%20little%20crocodile&end=With%20gently%20smiling%20jaws%21%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Lewis+Carroll+-+Alice%27s+Adventures+in+Wonderland.djvu%22+from%3D40+to%3D40+%2F%3E&title=Lewis+Carroll+-+Alice%27s+Adventures+in+Wonderland.djvu",
+  "sha256": "2b8f4224e0aaf0215fe4892d4534b5c94dc7218180be2a7bfa08c769d640328e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/lewis-carroll/how-doth-the-little-crocodile.1.ws.html",
+  "source": "ws:Lewis Carroll - Alice's Adventures in Wonderland.djvu",
+  "edition": "Lewis Carroll, Alice's Adventures in Wonderland (London, MacMillan & Co., 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lewis_Carroll_-_Alice's_Adventures_in_Wonderland.djvu&oldid=11210118 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lewis Carroll - Alice's Adventures in Wonderland.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "How Doth the Little Crocodile",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Lewis Carroll - Alice's Adventures in Wonderland.djvu/40"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ALewis_Carroll_-_Alice%27s_Adventures_in_Wonderland.djvu/40"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "poem": "edgar-allan-poe/annabel-lee",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/Annabel Lee@14833598#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14833598&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f55f1baa6c5b42401882f2e448ccc2282854593ecae5ed137ea2c59ddb43adfe",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/edgar-allan-poe/annabel-lee.1.ws.html",
+  "source": "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu",
+  "edition": "Edgar Allan Poe, The Works of the Late Edgar Allan Poe, vol. 2, ed. Rufus Wilmot Griswold, Nathaniel Parker Willis, James Russell Lowell (New York, Blakeman & Mason, 1859)",
+  "edition_year": 1859,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Works_of_the_Late_Edgar_Allan_Poe_(Volume_II).djvu&oldid=14834166 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Annabel Lee",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Works of the Late Edgar Allan Poe (Volume II).djvu/54",
+   "Page:The Works of the Late Edgar Allan Poe (Volume II).djvu/55"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Works+of+the+Late+Edgar+Allan+Poe+%281859%29%2FVolume+2%2FAnnabel+Lee&oldid=14833598"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/edgar-allan-poe/annabel-lee.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    41,
+    41
+   ],
+   "identical_lines": 32,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "17:kinsman->kinsmen",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "kinsman",
+     "witness": "kinsmen",
+     "copy_text": "So that her highborn kinsman came",
+     "witness_text": "So that her high-born kinsmen came",
+     "status": "open"
+    },
+    {
+     "key": "25:by->one",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "by",
+     "witness": "one",
+     "copy_text": "That the wind came out of the cloud by night,",
+     "witness_text": "That the wind came out of the cloud one night,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/edgar-allan-poe/annabel-lee.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    41,
+    41
+   ],
+   "identical_lines": 31,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "17:kinsman->kinsmen",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "kinsman",
+     "witness": "kinsmen",
+     "copy_text": "So that her highborn kinsman came",
+     "witness_text": "So that her highborn kinsmen came",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

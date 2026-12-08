@@ -1,0 +1,47 @@
+{
+ "poem": "eugene-field/wynken-blynken-and-nod",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Childhood/Wynken, Blynken and Nod@9929528#start=WYNKEN%2C%20Blynken%2C%20and%20Nod%20one%20night&end=And%20Nod.&end_occurrence=4",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9929528&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4b17c3bca335ef5580cd53a0b37eac33cc28c7e30792ff0031563522cd450186",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/eugene-field/wynken-blynken-and-nod.1.ws.html",
+  "source": "ws:Field Poems of Childhood.djvu",
+  "edition": "Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Field_Poems_of_Childhood.djvu&oldid=11773101 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Field Poems of Childhood.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Wynken, Blynken and Nod",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Field Poems of Childhood.djvu/86",
+   "Page:Field Poems of Childhood.djvu/89",
+   "Page:Field Poems of Childhood.djvu/90"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Childhood%2FWynken%2C+Blynken+and+Nod&oldid=9929528"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:2619#first=Dutch%20Lullaby",
+   "error": "PG #2619: no poem starting like 'Dutch Lullaby'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

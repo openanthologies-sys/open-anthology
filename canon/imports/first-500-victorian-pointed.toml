@@ -1,0 +1,466 @@
+# Copy-texts for the victorian batch pointed by hand (anchors are source lines copied by code); tier first-500.
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/the-lady-of-shalott"
+copy = "wikisource:Poems (Tennyson, 1833)/The Lady of Shalott@13261827#start=PART%20THE%20FIRST.&end=The%20Lady%20of%20Shalott.%22"
+witnesses = []
+wikidata = "Q2091538"
+published = 1833
+pub_evidence = "wikidata:Q2091538 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+work_id = "henry-wadsworth-longfellow/paul-reveres-ride"
+copy = "wikisource:The Atlantic Monthly/Volume 7/Number 39/Paul Revere's Ride@12317518#start=Listen%2C%20my%20children%2C%20and%20you%20shall%20hear&end=And%20the%20midnight-message%20of%20Paul%20Revere."
+witnesses = []
+wikidata = "Q7153196"
+published = 1861
+pub_evidence = "wikidata:Q7153196 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "john-henry-newman"
+work_id = "john-henry-newman/lead-kindly-light"
+copy = "wikisource:Poems That Every Child Should Know/Lead, Kindly Light@6458005#start=Lead%2C%20kindly%20Light%2C%20amid%20th%27%20encircling%20gloom%2C&end=Which%20I%20have%20loved%20long%20since%2C%20and%20lost%20a%20while"
+witnesses = []
+wikidata = "Q3228615"
+published = 1833
+pub_evidence = "wikidata:Q3228615 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+work_id = "henry-wadsworth-longfellow/a-psalm-of-life"
+copy = "wikisource:Poems That Every Child Should Know/A Psalm of Life@6457977#start=Tell%20me%20not%2C%20in%20mournful%20numbers%2C&end=Learn%20to%20labour%20and%20to%20wait."
+witnesses = []
+wikidata = "Q56560009"
+published = 1838
+pub_evidence = "wikidata:Q56560009 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "bret-harte"
+work_id = "bret-harte/the-heathen-chinee"
+copy = "wikisource:The Overland Monthly/Volume 5/Plain Language from Truthful James@12277360#start=Which%20I%20wish%20to%20remark%E2%80%94&end=Which%20the%20same%20I%20am%20free%20to%20maintain."
+witnesses = []
+wikidata = "Q7739250"
+published = 1870
+pub_evidence = "wikidata:Q7739250 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "oscar-wilde"
+work_id = "oscar-wilde/the-harlots-house"
+copy = "wikisource:The Poems of Oscar Wilde/The Harlot's House@14232431#start=We%20caught%20the%20tread%20of%20dancing%20feet%2C&end=Crept%20like%20a%20frightened%20girl."
+witnesses = []
+wikidata = "Q4537680"
+tier = "first-500"
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+work_id = "ralph-waldo-emerson/boston-hymn"
+copy = "wikisource:Poems (Emerson, Household Edition, 1904)/Boston Hymn@5565658#start=The%20word%20of%20the%20Lord%20by%20night&end=His%20way%20home%20to%20the%20mark."
+witnesses = []
+wikidata = "Q20711735"
+published = 1863
+pub_evidence = "wikidata:Q20711735 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-louis-stevenson"
+work_id = "robert-louis-stevenson/the-lamplighter"
+copy = "wikisource:A Child's Garden of Verses/The Lamplighter@5624142#start=MY%20tea%20is%20nearly%20ready%20and%20the%20sun%20has%20left%20the%20sky%3B&end=O%20Leerie%2C%20see%20a%20little%20child%20and%20nod%20to%20him%20to-night%21"
+witnesses = []
+wikidata = "Q17116742"
+tier = "first-500"
+
+[[poem]]
+poet = "edward-lear"
+work_id = "edward-lear/the-owl-and-the-pussy-cat"
+copy = "wikisource:Poems That Every Child Should Know/The Owl and the Pussy-Cat@13119960#start=The%20Owl%20and%20the%20Pussy-Cat%20went%20to%20sea&end=They%20danced%20by%20the%20light%20of%20the%20moon."
+witnesses = []
+wikidata = "Q3522145"
+published = 1871
+pub_evidence = "wikidata:Q3522145 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "frederick-william-faber"
+work_id = "frederick-william-faber/faith-of-our-fathers"
+copy = "wikisource:A First Series of Hymns and Songs/Catholic Hymns/Faith of our Fathers@13810992#start=Faith%20of%20our%20fathers%21%20living%20still%2C&end=Faith%20of%20our%20fathers%21%20%26c.&end_occurrence=4"
+witnesses = []
+wikidata = "Q5431274"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/childe-roland-to-the-dark-tower-came"
+copy = "wikisource:Men and Women (Browning)/Volume 1/Childe Roland to the Dark Tower Came@14676267#start=1.&end=And%20blew.%20%22Childe%20Roland%20to%20the%20Dark%20Tower%20came.%22"
+witnesses = []
+wikidata = "Q2914734"
+tier = "first-500"
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/sohrab-and-rustum"
+copy = "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea."
+witnesses = []
+wikidata = "Q7554817"
+published = 1853
+pub_evidence = "wikidata:Q7554817 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "james-thomson"
+work_id = "james-thomson/city-of-dreadful-night"
+copy = "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Lo%2C%20thus%2C%20as%20prostrate%2C%20%22In%20the%20dust%20I%20write&end=And%20confirmation%20of%20the%20old%20despair."
+witnesses = []
+wikidata = "Q5123657"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/thyrsis"
+copy = "wikisource:The poetical works of Matthew Arnold/Thyrsis@4827276#start=How%20changed%20is%20here%20each%20spot%20man%20makes%20or%20fills%21&end=Our%20Scholar%20travels%20yet%20the%20loved%20hillside."
+witnesses = []
+wikidata = "Q7799784"
+published = 1865
+pub_evidence = "wikidata:Q7799784 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/tristram-and-iseult"
+copy = "wikisource:The poetical works of Matthew Arnold/Tristram and Iseult@13754091#start=I.&end=For%20she%20was%20passing%20weary%20of%20his%20love."
+witnesses = []
+wikidata = "Q7844220"
+published = 1852
+pub_evidence = "wikidata:Q7844220 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "oscar-wilde"
+work_id = "oscar-wilde/the-sphinx"
+copy = "wikisource:The Poems of Oscar Wilde/The Sphinx@14232160#start=In%20a%20dim%20corner%20of%20my%20room%20for%20longer%20than%20my%20fancy%20thinks&end=And%20weeps%20for%20every%20soul%20that%20dies%2C%20and%20weeps%20for%20every%20soul%20in%20vain."
+witnesses = []
+wikidata = "Q3824176"
+published = 1894
+pub_evidence = "wikidata:Q3824176 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "oscar-wilde"
+work_id = "oscar-wilde/charmides"
+copy = "wikisource:The Poems of Oscar Wilde/Charmides@14230064#start=I&end=Of%20the%20pale%20God%20who%20in%20the%20fields%20of%20Enna%20loosed%20her%20zone."
+witnesses = []
+wikidata = "Q19031396"
+tier = "first-500"
+
+[[poem]]
+poet = "emily-dickinson"
+work_id = "emily-dickinson/im-nobody-who-are-you"
+copy = "wikisource:The Complete Poems of Emily Dickinson/I'm nobody! Who are you?@16263658#start=I%20%E2%80%99M%20nobody%21%20Who%20are%20you%3F&end=To%20an%20admiring%20bog%21"
+witnesses = []
+wikidata = "Q5966534"
+published = 1891
+pub_evidence = "wikidata:Q5966534 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "emily-dickinson"
+work_id = "emily-dickinson/success-is-counted-sweetest"
+copy = "wikisource:Poems (Dickinson)/Success@13818865#start=SUCCESS%20is%20counted%20sweetest&end=Break%2C%20agonized%20and%20clear."
+witnesses = []
+wikidata = "Q7632593"
+published = 1864
+pub_evidence = "wikidata:Q7632593 P577 (P577 years [1864, 1878, 1890]; earliest)"
+tier = "first-500"
+
+[[poem]]
+poet = "lewis-carroll"
+work_id = "lewis-carroll/you-are-old-father-william"
+copy = "wikisource:Poems That Every Child Should Know/Father William@13126657#start=%22You%20are%20old%2C%20Father%20William%2C%22%20the%20young%20man%20said%2C&end=Be%20off%2C%20or%20I%27ll%20kick%20you%20down-stairs%21%22"
+witnesses = []
+wikidata = "Q8056885"
+published = 1866
+pub_evidence = "wikidata:Q8056885 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "algernon-charles-swinburne"
+work_id = "algernon-charles-swinburne/the-garden-of-proserpine"
+copy = "wikisource:Poems and Ballads (Swinburne)/The Garden of Proserpine@10707822#start=Here%2C%20where%20the%20world%20is%20quiet%3B&end=In%20an%20eternal%20night."
+witnesses = []
+wikidata = "Q30918342"
+tier = "first-500"
+
+[[poem]]
+poet = "algernon-charles-swinburne"
+work_id = "algernon-charles-swinburne/dolores"
+copy = "wikisource:Poems and Ballads (Swinburne)/Dolores@10707782#start=Cold%20eyelids%20that%20hide%20like%20a%20jewel&end=Our%20Lady%20of%20Pain.&end_occurrence=24"
+witnesses = []
+wikidata = "Q5289498"
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/the-charge-of-the-light-brigade"
+copy = "wikisource:Poems That Every Child Should Know/The Charge of the Light Brigade@13155754#start=Half%20a%20league%2C%20half%20a%20league%2C&end=Noble%20six%20hundred%21"
+witnesses = []
+wikidata = "Q1867023"
+published = 1854
+pub_evidence = "wikidata:Q1867023 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "oliver-wendell-holmes"
+work_id = "oliver-wendell-holmes/old-ironsides"
+copy = "wikisource:Poems That Every Child Should Know/Old Ironsides@13136196#start=Ay%2C%20tear%20her%20tattered%20ensign%20down%21&end=The%20lightning%20and%20the%20gale%21"
+witnesses = []
+wikidata = "Q7084278"
+published = 1830
+pub_evidence = "wikidata:Q7084278 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "lewis-carroll"
+work_id = "lewis-carroll/the-walrus-and-the-carpenter"
+title = "The Walrus and the Carpenter"
+title_evidence = "Wikidata Q1290846 label (canon/works.csv)"
+slug = "the-walrus-and-the-carpenter"
+copy = "wikisource:Through the Looking-Glass, and What Alice Found There/Chapter IV@4024900#start=%22The%20sun%20was%20shining%20on%20the%20sea%2C&end=They%27d%20eaten%20every%20one.%22"
+witnesses = []
+wikidata = "Q1290846"
+published = 1872
+pub_evidence = "wikidata:Q1290846 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "eugene-field"
+work_id = "eugene-field/wynken-blynken-and-nod"
+copy = "wikisource:Poems of Childhood/Wynken, Blynken and Nod@9929528#start=WYNKEN%2C%20Blynken%2C%20and%20Nod%20one%20night&end=And%20Nod.&end_occurrence=4"
+witnesses = ["gutenberg:2619#first=Dutch%20Lullaby"]
+wikidata = "Q2870460"
+published = 1889
+pub_evidence = "wikidata:Q2870460 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "james-whitcomb-riley"
+work_id = "james-whitcomb-riley/little-orphant-annie"
+copy = "wikisource:Poems That Every Child Should Know/Little Orphant Annie@13138293#start=Little%20Orphant%20Annie%27s%20come%20to%20our%20house%20to%20stay%2C&end=Out%21&end_occurrence=4"
+witnesses = ["gutenberg:2619#first=Little%20Orphant%20Annie%27s%20come%20to%20our%20house%20to%20stay%2C"]
+wikidata = "Q6651249"
+published = 1885
+pub_evidence = "wikidata:Q6651249 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "george-meredith"
+work_id = "george-meredith/the-lark-ascending"
+copy = "wikisource:Poems and Lyrics of the Joy of Earth/The Lark Ascending@6605708#start=He%20rises%20and%20begins%20to%20round%2C&end=In%20light%2C%20and%20then%20the%20fancy%20sings."
+witnesses = []
+wikidata = "Q1128601"
+tier = "first-500"
+
+[[poem]]
+poet = "gerard-manley-hopkins"
+work_id = "gerard-manley-hopkins/the-wreck-of-the-deutschland"
+copy = "wikisource:Poems of Gerard Manley Hopkins/The Wreck of the Deutschland@6593168#start=PART%20THE%20FIRST&end=Our%20hearts%27%20charity%27s%20hearth%27s%20fire%2C%20our%20thoughts%27%20chivalry%27s%20throng%27s%20Lord."
+witnesses = []
+wikidata = "Q7776270"
+published = 1918
+pub_evidence = "wikidata:Q7776270 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "gerard-manley-hopkins"
+work_id = "gerard-manley-hopkins/the-windhover"
+copy = "wikisource:Poems of Gerard Manley Hopkins/The Windhover@6593178#start=I%20caught%20this%20morning%20morning%27s%20minion%2C%20king-&end=Fall%2C%20gall%20themselves%2C%20and%20gash%20gold-vermillion."
+witnesses = []
+wikidata = "Q7775084"
+published = 1918
+pub_evidence = "wikidata:Q7775084 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "algernon-charles-swinburne"
+work_id = "algernon-charles-swinburne/hymn-to-proserpine"
+copy = "wikisource:Poems and Ballads (Swinburne)/Hymn to Proserpine@14967150#start=I%20have%20lived%20long%20enough%2C%20having%20seen%20one%20thing%2C%20that%20love%20hath%20an%20end%3B&end=For%20there%20is%20no%20God%20found%20stronger%20than%20death%3B%20and%20death%20is%20a%20sleep."
+witnesses = []
+wikidata = "Q5956776"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-louis-stevenson"
+work_id = "robert-louis-stevenson/from-a-railway-carriage"
+copy = "wikisource:A Child's Garden of Verses/From a Railway Carriage@5624162#start=FASTER%20than%20fairies%2C%20faster%20than%20witches%2C&end=Each%20a%20glimpse%20and%20gone%20for%20ever%21"
+witnesses = []
+wikidata = "Q96378770"
+tier = "first-500"
+
+[[poem]]
+poet = "james-russell-lowell"
+work_id = "james-russell-lowell/a-fable-for-critics"
+copy = "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared."
+witnesses = []
+wikidata = "Q4656626"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "dante-gabriel-rossetti"
+work_id = "dante-gabriel-rossetti/the-blessed-damozel"
+copy = "wikisource:Pictures & poems/The Blessed Damozel@15462917#start=THE%20blessed%20damozel%20leaned%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29"
+witnesses = ["gutenberg:66619#first=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out"]
+wikidata = "Q124743823"
+tier = "first-500"
+
+[[poem]]
+poet = "joseph-m-scriven"
+work_id = "joseph-m-scriven/what-a-friend-we-have-in-jesus"
+title = "What a Friend We Have in Jesus"
+title_evidence = "Wikidata Q3364742 label (canon/works.csv)"
+slug = "what-a-friend-we-have-in-jesus"
+copy = "wikisource:Canadian Singers and Their Songs/Joseph Scriven@9876524#start=What%20a%20Friend%20we%20have%20in%20Jesus%2C&end=Take%20it%20to%20the%20Lord%20in%20prayer."
+witnesses = []
+wikidata = "Q3364742"
+published = 1855
+pub_evidence = "wikidata:Q3364742 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/the-millers-daughter"
+copy = "wikisource:Poems (Tennyson, 1833)/The Miller's Daughter@15349294#start=I.&end=Is%20dry%20and%20dewless.%20Let%20us%20go."
+witnesses = ["gutenberg:66619#first=It%20is%20the%20miller%E2%80%99s%20daughter%2C", "gutenberg:2620#first=It%20is%20the%20miller%27s%20daughter%2C"]
+wikidata = "Q19093964"
+tier = "first-500"
+
+[[poem]]
+poet = "lewis-carroll"
+work_id = "lewis-carroll/how-doth-the-little-crocodile"
+title = "How Doth the Little Crocodile"
+title_evidence = "Wikidata Q5917680 label (canon/works.csv)"
+slug = "how-doth-the-little-crocodile"
+copy = "wspages:Lewis Carroll - Alice's Adventures in Wonderland.djvu@40#start=%22How%20doth%20the%20little%20crocodile&end=With%20gently%20smiling%20jaws%21%22"
+witnesses = []
+wikidata = "Q5917680"
+published = 1865
+pub_evidence = "wikidata:Q92640 P577 (P361 of Q5917680)"
+tier = "first-500"
+
+[[poem]]
+poet = "katherine-hankey"
+work_id = "katherine-hankey/tell-me-the-old-old-story"
+copy = "wikisource:The Army and Navy Hymnal/Hymns/Tell Me the Old, Old Story@13800251#start=Tell%20me%20the%20old%2C%20old%20story%2C&end=%27Christ%20Jesus%20makes%20thee%20whole.%27&occurrence=1"
+witnesses = []
+wikidata = "Q7697548"
+published = 1883
+pub_evidence = "wikidata:Q7697548 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "emily-bronte"
+work_id = "emily-bronte/a-death-scene"
+copy = "wikisource:Poems by Currer, Ellis, and Acton Bell/A Death Scene@4098767#start=%22O%20Day%21%20he%20cannot%20die&end=So%20I%20knew%20that%20he%20was%20dead."
+witnesses = []
+wikidata = "Q4656355"
+tier = "first-500"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/annabel-lee"
+copy = "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/Annabel Lee@14833598#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea."
+witnesses = ["gutenberg:66619#first=It%20was%20many%20and%20many%20a%20year%20ago%2C", "gutenberg:2620#first=It%20was%20many%20and%20many%20a%20year%20ago%2C"]
+wikidata = "Q564072"
+published = 1849
+pub_evidence = "wikidata:Q564072 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/a-dream-within-a-dream"
+copy = "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/A Dream within a Dream@14833594#start=Take%20this%20kiss%20upon%20the%20brow%21&end=But%20a%20dream%20within%20a%20dream%3F"
+witnesses = []
+wikidata = "Q3232663"
+published = 1849
+pub_evidence = "wikidata:Q3232663 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/the-haunted-palace"
+copy = "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/The Haunted Palace@14833618#start=In%20the%20greenest%20of%20our%20valleys&end=And%20laugh%E2%80%94but%20smile%20no%20more."
+witnesses = []
+wikidata = "Q7739028"
+published = 1839
+pub_evidence = "wikidata:Q7739028 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-louis-stevenson"
+work_id = "robert-louis-stevenson/my-shadow"
+copy = "wikisource:A Child's Garden of Verses/My Shadow@11623986#start=I%20HAVE%20a%20little%20shadow%20that%20goes%20in%20and%20out%20with%20me%2C&end=Had%20stayed%20at%20home%20behind%20me%20and%20was%20fast%20asleep%20in%20bed."
+witnesses = ["gutenberg:2619#first=I%20have%20a%20little%20shadow%20that%20goes%20in%20and%20out%20with%20me%2C"]
+wikidata = "Q56274773"
+published = 1885
+pub_evidence = "wikidata:Q56274773 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/to-helen"
+title = "To Helen"
+title_evidence = "Wikidata Q7810956 label (canon/works.csv); the copy-text page heading is TO HELEN"
+slug = "to-helen"
+copy = "wikisource:The Bells and other poems/To Helen (Helen, thy beauty is to me)@13788316#start=Helen%2C%20thy%20beauty%20is%20to%20me&end=Are%20Holy%20Land%21"
+witnesses = ["gutenberg:66619#first=Helen%2C%20thy%20beauty%20is%20to%20me", "gutenberg:2620#first=Helen%2C%20thy%20beauty%20is%20to%20me"]
+wikidata = "Q7810956"
+published = 1831
+pub_evidence = "wikidata:Q7810956 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-tennyson"
+work_id = "alfred-tennyson/summer-night"
+title = "Summer Night"
+title_evidence = "Wikidata Q16934242 label (canon/works.csv)"
+slug = "summer-night"
+copy = "wikisource:The Princess; a medley/Canto 7@12258563#start=%27Now%20sleeps%20the%20crimson%20petal%2C%20now%20the%20white%3B&end=Into%20my%20bosom%20and%20be%20lost%20in%20me.%27"
+witnesses = ["gutenberg:66619#first=Now%20sleeps%20the%20crimson%20petal%2C%20now%20the%20white%3B"]
+wikidata = "Q16934242"
+published = 1847
+pub_evidence = "wikidata:Q16934242 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "walt-whitman"
+work_id = "walt-whitman/song-of-myself"
+copy = "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you."
+witnesses = []
+wikidata = "Q3490350"
+published = 1855
+pub_evidence = "wikidata:Q3490350 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "walt-whitman"
+work_id = "walt-whitman/when-lilacs-last-in-the-dooryard-bloomd"
+copy = "wikisource:Leaves of Grass (1882)/Memories of President Lincoln/When Lilacs Last in the Dooryard Bloom'd@7994037#start=1&end=There%20in%20the%20fragrant%20pines%20and%20the%20cedars%20dusk%20and%20dim."
+witnesses = []
+wikidata = "Q7992653"
+published = 1865
+pub_evidence = "wikidata:Q7992653 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "walt-whitman"
+work_id = "walt-whitman/this-dust-was-once-the-man"
+copy = "wikisource:Leaves of Grass (1882)/Memories of President Lincoln/This Dust was Once the Man@7524473#start=This%20dust%20was%20once%20the%20man%2C&end=Was%20saved%20the%20Union%20of%20these%20States."
+witnesses = []
+wikidata = "Q7785687"
+published = 1871
+pub_evidence = "wikidata:Q7785687 P577"
+tier = "first-500"

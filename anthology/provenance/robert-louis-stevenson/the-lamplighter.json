@@ -1,0 +1,38 @@
+{
+ "poem": "robert-louis-stevenson/the-lamplighter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Child's Garden of Verses/The Lamplighter@5624142#start=MY%20tea%20is%20nearly%20ready%20and%20the%20sun%20has%20left%20the%20sky%3B&end=O%20Leerie%2C%20see%20a%20little%20child%20and%20nod%20to%20him%20to-night%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=5624142&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e0584aa784fe141e5366001276a6803313cfb624b70a5876cf1dcef729aff065",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-louis-stevenson/the-lamplighter.1.ws.html",
+  "source": "ws:Stevenson - A Child's Garden of Verses (1885).djvu",
+  "edition": "Robert Louis Stevenson, A Child's Garden of Verses (London, Longmans, Green, and Co., 1885)",
+  "edition_year": 1885,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Stevenson_-_A_Child's_Garden_of_Verses_(1885).djvu&oldid=11211749 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Stevenson - A Child's Garden of Verses (1885).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Lamplighter",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Stevenson - A Child's Garden of Verses (1885).djvu/54"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Child%27s+Garden+of+Verses%2FThe+Lamplighter&oldid=5624142"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "poem": "john-greenleaf-whittier/the-barefoot-boy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poetical Works of John Greenleaf Whittier/The Barefoot Boy@13880574#start=Blessings%20on%20thee%2C%20little%20man%2C&end=Ere%20it%20passes%2C%20barefoot%20boy%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13880574&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fdff3ad238e3b847956d3d86ab6e8faf96c5f76c289cc665248b3bce230fe8fa",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/john-greenleaf-whittier/the-barefoot-boy.1.ws.html",
+  "source": "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu",
+  "edition": "John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+  "edition_year": 1895,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Complete_Poetical_Works_of_John_Greenleaf_Whittier_(1895).djvu&oldid=16114115 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Barefoot Boy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Complete Poetical Works of John Greenleaf Whittier (1895).djvu/428",
+   "Page:Complete Poetical Works of John Greenleaf Whittier (1895).djvu/429"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+John+Greenleaf+Whittier%2FThe+Barefoot+Boy&oldid=13880574"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=Blessings%20on%20thee%2C%20little%20man%2C&end=Ere%20it%20passes%2C%20barefoot%20boy%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/john-greenleaf-whittier/the-barefoot-boy.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    102,
+    102
+   ],
+   "identical_lines": 99,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "24:wild-flower’s->wild flower’s",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "wild-flower’s",
+     "witness": "wild flower’s",
+     "copy_text": "Of the wild-flower’s time and place,",
+     "witness_text": "Of the wild flower’s time and place,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

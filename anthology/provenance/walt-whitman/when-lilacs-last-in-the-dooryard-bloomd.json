@@ -1,0 +1,52 @@
+{
+ "poem": "walt-whitman/when-lilacs-last-in-the-dooryard-bloomd",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Memories of President Lincoln/When Lilacs Last in the Dooryard Bloom'd@7994037#start=1&end=There%20in%20the%20fragrant%20pines%20and%20the%20cedars%20dusk%20and%20dim.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=7994037&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b61ba7f650ae82e1f54baa73735d6dd13fa96e8f14527d4439c7d11bcfe3566a",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/walt-whitman/when-lilacs-last-in-the-dooryard-bloomd.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "When Lilacs Last in the Dooryard Bloom’d",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/261",
+   "Page:Leaves of Grass (1882).djvu/262",
+   "Page:Leaves of Grass (1882).djvu/263",
+   "Page:Leaves of Grass (1882).djvu/264",
+   "Page:Leaves of Grass (1882).djvu/265",
+   "Page:Leaves of Grass (1882).djvu/266",
+   "Page:Leaves of Grass (1882).djvu/267",
+   "Page:Leaves of Grass (1882).djvu/268"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FMemories+of+President+Lincoln%2FWhen+Lilacs+Last+in+the+Dooryard+Bloom%27d&oldid=7994037"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

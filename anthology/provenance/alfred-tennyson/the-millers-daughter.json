@@ -1,0 +1,74 @@
+{
+ "poem": "alfred-tennyson/the-millers-daughter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Tennyson, 1833)/The Miller's Daughter@15349294#start=I.&end=Is%20dry%20and%20dewless.%20Let%20us%20go.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15349294&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c33c55616e386173c57086120ced0cbbe7b7ec116a971e29870d4df4254e0296",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/alfred-tennyson/the-millers-daughter.1.ws.html",
+  "source": "ws:Poems (IA poemstennalfr00tennrich).pdf",
+  "edition": "Alfred Tennyson, Poems (London, Edward Moxon, 1833)",
+  "edition_year": 1833,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(IA_poemstennalfr00tennrich).pdf&oldid=13261822 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (IA poemstennalfr00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Miller’s Daughter",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/45",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/46",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/47",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/48",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/49",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/50",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/51",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/52",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/53",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/54",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/55",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/56",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/57",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/58",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/59"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Tennyson%2C+1833%29%2FThe+Miller%27s+Daughter&oldid=15349294"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=It%20is%20the%20miller%E2%80%99s%20daughter%2C",
+   "error": "PG #66619: no poem starting like 'It is the miller’s daughter,'"
+  },
+  {
+   "locator": "gutenberg:2620#first=It%20is%20the%20miller%27s%20daughter%2C",
+   "error": "PG #2620: no poem starting like \"It is the miller's daughter,\""
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

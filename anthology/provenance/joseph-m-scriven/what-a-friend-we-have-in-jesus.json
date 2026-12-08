@@ -1,0 +1,38 @@
+{
+ "poem": "joseph-m-scriven/what-a-friend-we-have-in-jesus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Canadian Singers and Their Songs/Joseph Scriven@9876524#start=What%20a%20Friend%20we%20have%20in%20Jesus%2C&end=Take%20it%20to%20the%20Lord%20in%20prayer.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9876524&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fbefe774227e8dc2b8878b856f4aafee9bfb32bfdd05fa66d86454e187085587",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/joseph-m-scriven/what-a-friend-we-have-in-jesus.1.ws.html",
+  "source": "ws:Canadian Singers and Their Songs.djvu",
+  "edition": "Canadian Singers and Their Songs: A Collection of Portraits and Autograph Poems, ed. Caswell, Edwards S., comp (Toronto, McClelland & Stewart, 1919)",
+  "edition_year": 1919,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Canadian_Singers_and_Their_Songs.djvu&oldid=14606183 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Canadian Singers and Their Songs.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "What a Friend We Have in Jesus",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Canadian Singers and Their Songs.djvu/133"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Canadian+Singers+and+Their+Songs%2FJoseph+Scriven&oldid=9876524"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,81 @@
+# Copy-texts for the victorian batch drafted by `ebook draft` (Standard Ebooks / Wikisource scan search), entries reviewed; tier first-500.
+[[poem]]
+poet = "ralph-waldo-emerson"
+work_id = "ralph-waldo-emerson/the-rhodora"
+copy = "wikisource:Poems (Emerson, 1847)/The Rhodora@5268269#start=ON%20BEING%20ASKED%2C%20WHENCE%20IS%20THE%20FLOWER%3F&end=The%20self-same%20Power%20that%20brought%20me%20there%20brought%20you."
+witnesses = ["gutenberg:2621#first=On%20Being%20Asked%20Whence%20Is%20The%20Flower"]
+wikidata = "Q7760610"
+tier = "first-500"
+published = 1847
+pub_evidence = "by 1847: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_Emerson%2C_1847.djvu"
+# Wikisource Poems, Emerson, 1847.djvu (1847), page quality 3
+
+[[poem]]
+poet = "eugene-field"
+work_id = "eugene-field/the-duel"
+copy = "wikisource:Poems That Every Child Should Know/The Duel@13155757#start=The%20gingham%20dog%20and%20the%20calico%20cat&end=And%20that%20is%20how%20I%20came%20to%20know.%29"
+witnesses = ["gutenberg:2619#first=The%20gingham%20dog%20and%20the%20calico%20cat"]
+wikidata = "Q19085368"
+tier = "first-500"
+published = 1904
+pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu"
+# Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
+
+[[poem]]
+poet = "emily-dickinson"
+work_id = "emily-dickinson/hope-is-the-thing-with-feathers"
+copy = "wikisource:Poems: Second Series (Dickinson)/Hope@15378282#start=HOPE%20is%20the%20thing%20with%20feathers&end=It%20asked%20a%20crumb%20of%20me."
+witnesses = []
+wikidata = "Q18910107"
+tier = "first-500"
+published = 1891
+pub_evidence = "wikidata:Q18910107 P577"
+# Wikisource Emily Dickinson Poems - second series (1891).djvu (1891), page quality 4
+
+[[poem]]
+poet = "charles-kingsley"
+work_id = "charles-kingsley/the-three-fishers"
+copy = "wikisource:Andromeda, and Other Poems/The Three Fishers@12283803#start=THREE%20fishers%20went%20sailing%20away%20to%20the%20West%2C&end=And%20good-bye%20to%20the%20bar%20and%20its%20moaning."
+witnesses = ["gutenberg:2621#first=Three%20fishers%20went%20sailing%20away%20to%20the%20West%2C"]
+wikidata = "Q7797476"
+tier = "first-500"
+published = 1858
+pub_evidence = "by 1858: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AAndromeda%2C_and_other_poems_-_Kingsley_%281858%29.djvu"
+# Wikisource Andromeda, and other poems - Kingsley (1858).djvu (1858), page quality 3
+
+[[poem]]
+poet = "john-greenleaf-whittier"
+work_id = "john-greenleaf-whittier/the-barefoot-boy"
+copy = "wikisource:The Complete Poetical Works of John Greenleaf Whittier/The Barefoot Boy@13880574#start=Blessings%20on%20thee%2C%20little%20man%2C&end=Ere%20it%20passes%2C%20barefoot%20boy%21"
+witnesses = ["gutenberg:2619#first=Blessings%20on%20thee%2C%20little%20man%2C"]
+wikidata = "Q48772029"
+tier = "first-500"
+published = 1895
+pub_evidence = "by 1895: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu"
+# Wikisource Complete Poetical Works of John Greenleaf Whittier (1895).djvu (1895), page quality 3
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+work_id = "ralph-waldo-emerson/concord-hymn"
+title = "Concord Hymn"
+title_evidence = "Wikidata Q5158815 label (canon/works.csv)"
+slug = "concord-hymn"
+copy = "wikisource:Poems (Emerson, 1847)/Hymn@13154876#start=By%20the%20rude%20bridge%20that%20arched%20the%20flood%2C&end=The%20shaft%20we%20raise%20to%20them%20and%20thee."
+witnesses = []
+wikidata = "Q5158815"
+tier = "first-500"
+published = 1847
+pub_evidence = "wikidata:Q5158815 P577"
+# Wikisource Poems, Emerson, 1847.djvu (1847), page quality 4
+
+[[poem]]
+poet = "edwin-markham"
+work_id = "edwin-markham/the-man-with-the-hoe"
+copy = "wikisource:The Man with the Hoe, and Other Poems (Markham, Pyle, 1900)/The Man with the Hoe@5007495#start=Bowed%20by%20the%20weight%20of%20centuries%20he%20leans&end=After%20the%20silence%20of%20the%20centuries%3F"
+witnesses = []
+wikidata = "Q7749999"
+tier = "first-500"
+published = 1899
+pub_evidence = "wikidata:Q7749999 P577"
+# Wikisource The Man with the Hoe, Markham, 1900.djvu (1900), page quality 3
+

@@ -1,0 +1,43 @@
+{
+ "poem": "algernon-charles-swinburne/the-garden-of-proserpine",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems and Ballads (Swinburne)/The Garden of Proserpine@10707822#start=Here%2C%20where%20the%20world%20is%20quiet%3B&end=In%20an%20eternal%20night.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10707822&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "76186ccb7acabb6a727632b13ca114ac680f64ae5ed3886df914e06ef7356b50",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/algernon-charles-swinburne/the-garden-of-proserpine.1.ws.html",
+  "source": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "edition": "Algernon Charles Swinburne, Poems and Ballads (London, John Camden Hotten, 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_and_ballads_(IA_poemsballads00swinrich).pdf&oldid=14482704 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Garden of Proserpine",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/214",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/215",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/216",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/217"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+and+Ballads+%28Swinburne%29%2FThe+Garden+of+Proserpine&oldid=10707822"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}
