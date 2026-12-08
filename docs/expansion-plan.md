@@ -296,6 +296,14 @@ at level 1 or better (a proofread copy-text from a named edition, with a sourced
 tier stays at level 2 or better. Selection: `canon/first-500-selection.csv`, built from the core
 by `canon/first-500-overrides.toml`; edition: `selections/first-500.toml`.
 
+**Collated copy-texts** (owner request to loosen the tightest rules without risk to public-domain
+status, 2026-12-08): a copy-text with no known proofreading is level 1 when an independent
+transcription (another print edition, or another family) agrees with it on every word, or every
+substantive difference is adjudicated (`basis = "collated"`). The agreement is counted once: it
+does not also make the poem level 2. Rights rules are unchanged. Also: Project Gutenberg reissues
+dropped the producers' credit from many files; the superseded copy in the mirror's `old/`
+directory is read for a Distributed Proofreaders credit.
+
 **Named edition and year** (owner decision, December 2026). A poem ships only with a named
 copy-text edition (`edition`, `edition_year`) and a sourced first-publication year (`published`,
 `pub_evidence`). Either of these counts as the named edition:

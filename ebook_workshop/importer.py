@@ -280,6 +280,15 @@ def compute_level(prov: dict) -> tuple[int, list[str]]:
     ct = prov["copy_text"]
     why = []
     if not ct.get("proofread"):
+        # owner decision 2026-12-08 (plan §3.5): an unproofread copy-text that an independent
+        # transcription (another edition, or another family) confirms word for word is level 1;
+        # the agreement counts once, so it cannot also raise the poem to level 2
+        agreeing = [w for w in prov["witnesses"] if w["independent"] and w["agrees"]]
+        if agreeing:
+            prov["basis"] = "collated"
+            return 1, ['level 1: basis = "collated" (copy-text not from a known proofread source; agrees on '
+                       "every word with the independent transcription " + ", ".join(w["source"] for w in agreeing) + ")"]
+        prov.pop("basis", None)
         return 0, ["copy-text is not from a known proofread source"]
     level = 1
     why.append("level 1: " + ct["proofread"])

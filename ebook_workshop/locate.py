@@ -47,7 +47,7 @@ def catalog(fetcher: Fetcher) -> list[dict]:
     return list(csv.DictReader(io.StringIO(fetcher.get_text(PG_CATALOG))))
 
 
-def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = "", limit: int = 4) -> list[dict]:
+def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = "", limit: int = 8) -> list[dict]:
     """The poet's English verse books in the catalog: author entry 'Surname, Forename, born-died'
     as an author (not editor or contributor); collected editions first."""
     parts = name.replace(".", " ").split()
@@ -203,9 +203,33 @@ def title_page(fetcher: Fetcher, num: str, lines: int = 80) -> dict:
     paras = [" ".join(p.split()) for p in re.split(r"\r?\n\s*\r?\n", text[:20000])]
     credit = next((p for p in paras if re.search(r"(?i)distributed proofread|pgdp", p)), "") or next(
         (p for p in paras if re.search(r"(?i)\b(produced|prepared) by\b", p) and "Thousands of Volunteers" not in p), "")
+    if not re.search(r"(?i)distributed proofread|pgdp", credit):
+        # PG's reissued files (2020s) dropped the producers' credit from the text; the superseded
+        # file kept in the mirror's old/ directory still has it
+        credit = _old_credit(fetcher, num) or credit
     m = re.search(r"\b(?:[Pp]roduced|[Pp]repared) by\b", credit)
     credit = credit[m.start():][:300] if m else credit[:300]
     return {"lines": block, "years": years, "credit": credit}
+
+
+def _old_credit(fetcher: Fetcher, num: str) -> str:
+    """The Distributed Proofreaders credit in a superseded copy of the ebook (mirror old/), or ''."""
+    from .fetch import FetchError, pg_dir
+
+    try:
+        if 'href="old/"' not in fetcher.get(pg_dir(num)).decode("utf-8", "replace"):
+            return ""
+        listing = fetcher.get(pg_dir(num) + "old/").decode("utf-8", "replace")
+        for name in re.findall(r'href="([^"?/]+\.txt)"', listing):
+            text = fetcher.get(pg_dir(num) + "old/" + name).decode("utf-8", "replace")
+            paras = [" ".join(p.split()) for p in re.split(r"\r?\n\s*\r?\n", text[:20000])]
+            hit = next((p for p in paras if re.search(r"(?i)distributed proofread|pgdp", p)), "")
+            if hit:
+                m = re.search(r"\b(?:[Pp]roduced|[Pp]repared) by\b", hit)
+                return (hit[m.start():] if m else hit)[:250] + f" [credit in the superseded file old/{name}]"
+    except FetchError:
+        pass
+    return ""
 
 
 def locate(fetcher: Fetcher, todo: list[dict], cat: list[dict] | None = None) -> list[Found]:
@@ -214,6 +238,12 @@ def locate(fetcher: Fetcher, todo: list[dict], cat: list[dict] | None = None) ->
     out = []
     for w in todo:
         books = poet_books(cat, w["name"], w.get("born", ""), w.get("died", ""), w["title"])
+        # the indexed anthologies that print the poem (several are Distributed Proofreaders texts:
+        # the Oxford Book of English Verse, the Oxford Book of Ballads, Georgian Poetry, The New Poetry)
+        from .canon import pg_number
+
+        books += [{"Text#": n} for a in w.get("anthologies", "").split()
+                  if (n := pg_number(a)) and n not in {b["Text#"] for b in books}]
         hits = []
         for b in books:
             try:
@@ -300,13 +330,14 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
     todo, skipped = [], []
     for wid in work_ids:
         w = works.get(wid)
-        if not w or wid in have or w["poet_slug"] == "anonymous":
+        if not w or wid in have or (w["poet_slug"] == "anonymous" and not w.get("anthologies", "").strip()):
             skipped.append(wid)
             continue
         p = poets.get(w["poet_slug"], {})
         fl = w["first_line"] or wdp.get(w.get("wikidata", ""), {}).get("first_line", "")
         todo.append({"work_id": wid, "title": w["title"], "first_line": fl, "name": p.get("name", ""),
-                     "born": p.get("born", ""), "died": p.get("died", "")})
+                     "born": p.get("born", ""), "died": p.get("died", ""),
+                     "anthologies": w.get("anthologies", "")})
     found = locate(fetcher, todo)
     pages = {b: title_page(fetcher, b) for b in sorted({h.ebook for h in found})}
     by: dict[str, list[Found]] = {}

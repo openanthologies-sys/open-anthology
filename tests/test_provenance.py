@@ -67,3 +67,19 @@ class ProvenanceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CollatedLevelTests(unittest.TestCase):
+    def prov(self, proofread, agrees, independent=True):
+        return {"copy_text": {"proofread": proofread, "format": "pg-text"},
+                "witnesses": [{"source": "pg:66619", "independent": independent, "agrees": agrees}]}
+
+    def test_unproofread_copy_confirmed_by_independent_witness_is_level_1(self):
+        from ebook_workshop.importer import compute_level
+
+        p = self.prov("", True)
+        self.assertEqual(compute_level(p)[0], 1)
+        self.assertEqual(p["basis"], "collated")
+        self.assertEqual(compute_level(self.prov("", False))[0], 0)
+        self.assertEqual(compute_level(self.prov("", True, independent=False))[0], 0)
+        self.assertEqual(compute_level(self.prov("DP", True))[0], 2)  # unchanged for proofread copy-texts
