@@ -1,0 +1,50 @@
+{
+ "poem": "robert-w-service/the-cremation-of-sam-mcgee",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Spell of the Yukon and Other Verses/The Cremation of Sam McGee@4352429#start=There%20are%20strange%20things%20done%20in%20the%20midnight%20sun&end=I%20cremated%20Sam%20McGee.&occurrence=1&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4352429&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "aebed3d17af1fbaf7adf3d80ada7770f6b09af3625c9a690394a361659fed58e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-w-service/the-cremation-of-sam-mcgee.1.ws.html",
+  "source": "ws:The Spell of the Yukon and Other Verses.djvu",
+  "edition": "Robert William Service, The Spell of the Yukon and Other Verses (New York, Barse & Hopkins, 1907)",
+  "edition_year": 1907,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Spell_of_the_Yukon_and_Other_Verses.djvu&oldid=16358890 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Spell of the Yukon and Other Verses.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Cremation of Sam McGee",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Spell of the Yukon and Other Verses.djvu/65",
+   "Page:The Spell of the Yukon and Other Verses.djvu/66",
+   "Page:The Spell of the Yukon and Other Verses.djvu/67",
+   "Page:The Spell of the Yukon and Other Verses.djvu/68",
+   "Page:The Spell of the Yukon and Other Verses.djvu/69",
+   "Page:The Spell of the Yukon and Other Verses.djvu/70",
+   "Page:The Spell of the Yukon and Other Verses.djvu/71"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Spell+of+the+Yukon+and+Other+Verses%2FThe+Cremation+of+Sam+McGee&oldid=4352429"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

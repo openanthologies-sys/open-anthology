@@ -1,0 +1,91 @@
+{
+ "poem": "rupert-brooke/iii-the-dead",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:33902#start=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21&end=And%20we%20have%20come%20into%20our%20heritage.&title=III.%20THE%20DEAD",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/3/9/0/33902/33902-8.txt",
+  "sha256": "75be3d29dd0f73a2eb0a4d940aa4c5f2548a71ee41c0c74e39b8afed6dd62ba7",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/rupert-brooke/iii-the-dead.1.pg.txt",
+  "source": "pg:33902",
+  "edition": "1914 AND OTHER POEMS BY RUPERT BROOKE LONDON SIDGWICK & JACKSON LIMITED 3 ADAM STREET ADELPHI W.C. 1915",
+  "edition_year": 1915,
+  "edition_evidence": "PG #33902 transcribed title page (lines copied): 1914 / AND OTHER POEMS / BY RUPERT BROOKE / LONDON / SIDGWICK & JACKSON LIMITED / 3 ADAM STREET ADELPHI W.C. / 1915",
+  "family": "pg:33902",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by D Alexander and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "title": "Iii. the Dead",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21&end=And%20we%20have%20come%20into%20our%20heritage.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/rupert-brooke/iii-the-dead.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:8820#start=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21&end=And%20we%20have%20come%20into%20our%20heritage.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/8/2/8820/8820-8.txt",
+   "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
+   "excerpt": "sources/excerpts/rupert-brooke/iii-the-dead.3.pg.txt",
+   "source": "pg:8820",
+   "edition": "",
+   "family": "pg:8820",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:262#start=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21&end=And%20we%20have%20come%20into%20our%20heritage.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/262/262.txt",
+   "sha256": "31b4f2887fb7d617d5ddecc15ae2b509adcaf25065079e8859f8db46fdf0d870",
+   "excerpt": "sources/excerpts/rupert-brooke/iii-the-dead.4.pg.txt",
+   "source": "pg:262",
+   "edition": "",
+   "family": "pg:262",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by D Alexander and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "level 2: agrees with pg:65807, pg:8820, pg:262"
+ ]
+}

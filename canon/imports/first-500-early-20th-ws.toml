@@ -1,0 +1,114 @@
+[[poem]]
+poet = "rudyard-kipling"
+work_id = "rudyard-kipling/if"
+copy = "wikisource:Rewards and Fairies/If—@14970244#start=If%20you%20can%20keep%20your%20head%20when%20all%20about%20you&end=And%E2%80%94which%20is%20more%E2%80%94you%27ll%20be%20a%20Man%2C%20my%20son%21"
+witnesses = []
+wikidata = "Q1419321"
+tier = "first-500"
+published = 1910
+pub_evidence = "wikidata:Q1419321 P577"
+# Wikisource Rewards and Fairies (Kipling, 1910).djvu (1910), page quality 4
+
+[[poem]]
+poet = "rudyard-kipling"
+work_id = "rudyard-kipling/boots"
+copy = "wikisource:The Five Nations/Boots@11174034#start=%28INFANTRY%20COLUMNS%20OF%20THE%20EARLIER%20WAR%29&end=An%27%20there%27s%20no%20discharge%20in%20the%20war%21&end_occurrence=2"
+witnesses = []
+wikidata = "Q62010317"
+tier = "first-500"
+published = 1903
+pub_evidence = "wikidata:Q62010317 P577"
+# Wikisource page 'The Five Nations/Boots' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "walter-de-la-mare"
+work_id = "walter-de-la-mare/the-listeners"
+copy = "wikisource:Collected Poems, 1901-1918/Volume 1/The Listeners@15411029#start=%22IS%20there%20anybody%20there%3F%22%20said%20the%20Traveller%2C&end=When%20the%20plunging%20hoofs%20were%20gone."
+witnesses = ["gutenberg:65807#first=%E2%80%9CIs%20there%20anybody%20there%3F%E2%80%9D%20said%20the%20Traveller%2C", "gutenberg:9484#first=%27Is%20there%20anybody%20there%3F%27%20said%20the%20Traveller%2C"]
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACollected_poems_vol_1_de_la_mare.djvu"
+# Wikisource Collected poems vol 1 de la mare.djvu (1920), page quality 3
+
+[[poem]]
+poet = "wilfrid-wilson-gibson"
+work_id = "wilfrid-wilson-gibson/tenants"
+copy = "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@365-366#start=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C&end=Within%20its%20walls%2C%20were%20sleeping%20in%20our%20bed.&title=TENANTS"
+witnesses = ["gutenberg:65807#first=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C", "gutenberg:9546#first=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C"]
+tier = "first-500"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu"
+# Wikisource Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu (1916), page quality 3
+
+[[poem]]
+poet = "carl-sandburg"
+work_id = "carl-sandburg/nocturne-in-a-deserted-brickyard"
+copy = "wikisource:Chicago Poems/Nocturne in a Deserted Brickyard@10101545#start=Stuff%20of%20the%20moon&end=Make%20a%20wide%20dreaming%20pansy%20of%20an%20old%20pond%20in%20the%20night."
+witnesses = ["gutenberg:58992#first=Stuff%20of%20the%20moon", "gutenberg:65807#first=Stuff%20of%20the%20moon"]
+tier = "first-500"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AChicago_Poems.djvu"
+# Wikisource Chicago Poems.djvu (1916), page quality 4
+
+[[poem]]
+poet = "robert-nichols"
+work_id = "robert-nichols/fulfilment"
+copy = "wikisource:The Muse in Arms/Loving and Living@14775274#start=WAS%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%20my%20joy%2C%20my%20grief%2C%20my%20love%20are%20thine%21&title=Fulfilment"
+witnesses = ["gutenberg:9546#first=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.", "gutenberg:8820#first=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her."]
+tier = "first-500"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu"
+# Wikisource The Muse in Arms, Osborn (ed), 1917.djvu (1917), page quality 3
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+work_id = "edwin-arlington-robinson/miniver-cheevy"
+copy = "wikisource:The town down the river; a book of poems/Miniver Cheevy@11242303#start=Miniver%20Cheevy%2C%20child%20of%20scorn%2C&end=And%20kept%20on%20drinking."
+witnesses = ["gutenberg:2622#first=Miniver%20Cheevy%2C%20child%20of%20scorn%2C"]
+wikidata = "Q6867730"
+tier = "first-500"
+published = 1910
+pub_evidence = "wikidata:Q6867730 P577"
+# Wikisource The town down the river; a book of poems.djvu (1920), page quality 3
+
+[[poem]]
+poet = "robert-w-service"
+work_id = "robert-w-service/the-cremation-of-sam-mcgee"
+copy = "wikisource:The Spell of the Yukon and Other Verses/The Cremation of Sam McGee@4352429#start=There%20are%20strange%20things%20done%20in%20the%20midnight%20sun&end=I%20cremated%20Sam%20McGee.&occurrence=1&end_occurrence=2"
+witnesses = []
+wikidata = "Q7728017"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The Spell of the Yukon and Other Verses/The Cremation of Sam McGee' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "robert-w-service"
+work_id = "robert-w-service/the-shooting-of-dan-mcgrew"
+copy = "wikisource:The Spell of the Yukon and Other Verses/The Shooting of Dan McGrew@6119066#start=A%20bunch%20of%20the%20boys%20were%20whooping%20it%20up%20in%20the%20Malamute%20saloon%3B&end=The%20woman%20that%20kissed%20him%20and%E2%80%94pinched%20his%20poke%E2%80%94was%20the%20lady%20that%27s%20known%20as%20Lou."
+witnesses = []
+wikidata = "Q2205980"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The Spell of the Yukon and Other Verses/The Shooting of Dan McGrew' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "wallace-stevens"
+work_id = "wallace-stevens/the-snow-man"
+copy = "wikisource:Harmonium (Stevens)/The Snow Man@13724131#start=One%20must%20have%20a%20mind%20of%20winter&end=Nothing%20that%20is%20not%20there%20and%20the%20nothing%20that%20is."
+witnesses = []
+wikidata = "Q7765025"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'Harmonium (Stevens)/The Snow Man' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+work_id = "edwin-arlington-robinson/reuben-bright"
+copy = "wikisource:The Children of the Night (1921)/Reuben Bright@11250499#start=Because%20he%20was%20a%20butcher%20and%20thereby&end=In%20with%20them%2C%20and%20tore%20down%20the%20slaughter-house."
+witnesses = []
+wikidata = "Q96401664"
+tier = "first-500"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_children_of_the_night.djvu"
+# Wikisource The children of the night.djvu (1921), page quality 3
+

@@ -1,0 +1,342 @@
+{
+ "poem": "robert-nichols/fulfilment",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Muse in Arms/Loving and Living@14775274#start=WAS%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%20my%20joy%2C%20my%20grief%2C%20my%20love%20are%20thine%21&title=Fulfilment",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14775274&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2ce3d8b0652472fad4d953d473cb16a7ffa363f6f2c0c4d882ca9bf52c0e1f47",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-nichols/fulfilment.1.ws.html",
+  "source": "ws:The Muse in Arms, Osborn (ed), 1917.djvu",
+  "edition": "The Muse in Arms, ed. Edward Bolland Osborn (London, John Murray, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Muse_in_Arms,_Osborn_(ed),_1917.djvu&oldid=14786455 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Muse in Arms, Osborn (ed), 1917.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Fulfilment",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Muse in Arms, Osborn (ed), 1917.djvu/299",
+   "Page:The Muse in Arms, Osborn (ed), 1917.djvu/300"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Muse+in+Arms%2FLoving+and+Living&oldid=14775274"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/5/4/9546/9546-8.txt",
+   "sha256": "d1d78a65e6bdbd65c0227ba52c6a692bc1758de2bb4d347df9662238c986237d",
+   "excerpt": "sources/excerpts/robert-nichols/fulfilment.2.pg.txt",
+   "source": "pg:9546",
+   "edition": "",
+   "family": "pg:9546",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:still->yet",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "still",
+     "witness": "yet",
+     "copy_text": "Was there grief once? Grief still is mine.",
+     "witness_text": "Was there grief once? grief yet is mine.",
+     "status": "open"
+    },
+    {
+     "key": "None:->grief, more",
+     "copy_line": null,
+     "witness_line": 4,
+     "copy": "",
+     "witness": "grief, more",
+     "copy_text": "More joy, more grief than love of thee and thine.",
+     "witness_text": "More grief, more joy, than love of thee and thine.",
+     "status": "open"
+    },
+    {
+     "key": "4:more grief->",
+     "copy_line": 4,
+     "witness_line": null,
+     "copy": "more grief",
+     "witness": "",
+     "copy_text": "More joy, more grief than love of thee and thine.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "8:brothers->",
+     "copy_line": 8,
+     "witness_line": null,
+     "copy": "brothers",
+     "witness": "",
+     "copy_text": "As whose children, brothers we are and one.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "8:and->brethren:",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "and",
+     "witness": "brethren:",
+     "copy_text": "As whose children, brothers we are and one.",
+     "witness_text": "As whose children we are brethren: one.",
+     "status": "open"
+    },
+    {
+     "key": "10:and->",
+     "copy_line": 10,
+     "witness_line": null,
+     "copy": "and",
+     "witness": "",
+     "copy_text": "To shatter limbs! pulp, tear, and blast",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "11:rude->rough",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "rude",
+     "witness": "rough",
+     "copy_text": "Belovèd soldiers who love rude life and breath",
+     "witness_text": "Beloved soldiers who love rough life and breath",
+     "status": "open"
+    },
+    {
+     "key": "14:black,->mouth",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "black,",
+     "witness": "mouth",
+     "copy_text": "Oped, black, gushing mouth, fallen head,",
+     "witness_text": "Oped mouth gushing, fallen head,",
+     "status": "open"
+    },
+    {
+     "key": "14:mouth,->",
+     "copy_line": 14,
+     "witness_line": null,
+     "copy": "mouth,",
+     "witness": "",
+     "copy_text": "Oped, black, gushing mouth, fallen head,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "15:Failing->Lessening",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "Failing",
+     "witness": "Lessening",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
+     "status": "open"
+    },
+    {
+     "key": "15:held->",
+     "copy_line": 15,
+     "witness_line": null,
+     "copy": "held",
+     "witness": "",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->clammed,",
+     "copy_line": null,
+     "witness_line": 15,
+     "copy": "",
+     "witness": "clammed,",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
+     "status": "open"
+    },
+    {
+     "key": "18:still->yet",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "still",
+     "witness": "yet",
+     "copy_text": "Was there grief once? Grief still is mine.",
+     "witness_text": "Was there grief once? grief yet is mine.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/8/2/8820/8820-8.txt",
+   "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
+   "excerpt": "sources/excerpts/robert-nichols/fulfilment.3.pg.txt",
+   "source": "pg:8820",
+   "edition": "",
+   "family": "pg:8820",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:still->yet",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "still",
+     "witness": "yet",
+     "copy_text": "Was there grief once? Grief still is mine.",
+     "witness_text": "Was there grief once? Grief yet is mine.",
+     "status": "open"
+    },
+    {
+     "key": "None:->grief, more",
+     "copy_line": null,
+     "witness_line": 4,
+     "copy": "",
+     "witness": "grief, more",
+     "copy_text": "More joy, more grief than love of thee and thine.",
+     "witness_text": "More grief, more joy, than love of thee and thine.",
+     "status": "open"
+    },
+    {
+     "key": "4:more grief->",
+     "copy_line": 4,
+     "witness_line": null,
+     "copy": "more grief",
+     "witness": "",
+     "copy_text": "More joy, more grief than love of thee and thine.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "8:brothers->",
+     "copy_line": 8,
+     "witness_line": null,
+     "copy": "brothers",
+     "witness": "",
+     "copy_text": "As whose children, brothers we are and one.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "8:and->brethren:",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "and",
+     "witness": "brethren:",
+     "copy_text": "As whose children, brothers we are and one.",
+     "witness_text": "As whose children we are brethren: one.",
+     "status": "open"
+    },
+    {
+     "key": "10:and->",
+     "copy_line": 10,
+     "witness_line": null,
+     "copy": "and",
+     "witness": "",
+     "copy_text": "To shatter limbs! pulp, tear, and blast",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "11:rude->rough",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "rude",
+     "witness": "rough",
+     "copy_text": "Belovèd soldiers who love rude life and breath",
+     "witness_text": "Belovèd soldiers who love rough life and breath",
+     "status": "open"
+    },
+    {
+     "key": "14:black,->mouth",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "black,",
+     "witness": "mouth",
+     "copy_text": "Oped, black, gushing mouth, fallen head,",
+     "witness_text": "Oped mouth gushing, fallen head,",
+     "status": "open"
+    },
+    {
+     "key": "14:mouth,->",
+     "copy_line": 14,
+     "witness_line": null,
+     "copy": "mouth,",
+     "witness": "",
+     "copy_text": "Oped, black, gushing mouth, fallen head,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "15:Failing->Lessening",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "Failing",
+     "witness": "Lessening",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
+     "status": "open"
+    },
+    {
+     "key": "15:held->",
+     "copy_line": 15,
+     "witness_line": null,
+     "copy": "held",
+     "witness": "",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->clammed",
+     "copy_line": null,
+     "witness_line": 15,
+     "copy": "",
+     "witness": "clammed",
+     "copy_text": "Failing pressure of a held hand shrunk and stony,",
+     "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
+     "status": "open"
+    },
+    {
+     "key": "18:still->yet",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "still",
+     "witness": "yet",
+     "copy_text": "Was there grief once? Grief still is mine.",
+     "witness_text": "Was there grief once? Grief yet is mine.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

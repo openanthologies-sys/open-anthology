@@ -1,0 +1,57 @@
+{
+ "poem": "e-e-cummings/puella-mea",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:E. E. Cummings - Tulips and Chimneys.pdf@33-44#start=Harun%20Omar%20and%20Master%20Hafiz&end=Harun%20Omar%20and%20Master%20Hafiz.&title=Puella%20Mea",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22E.+E.+Cummings+-+Tulips+and+Chimneys.pdf%22+from%3D33+to%3D44+%2F%3E&title=E.+E.+Cummings+-+Tulips+and+Chimneys.pdf",
+  "sha256": "4f206a02a2282a5d157d20a3f4db42ab95a814d049aeb392c4657d880177b6f8",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/e-e-cummings/puella-mea.1.ws.html",
+  "source": "ws:E. E. Cummings - Tulips and Chimneys.pdf",
+  "edition": "E. E. Cummings, Tulips and Chimneys (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:E._E._Cummings_-_Tulips_and_Chimneys.pdf&oldid=16006553 (Index page fields; scan of the title page linked there)",
+  "family": "ws:E. E. Cummings - Tulips and Chimneys.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Puella Mea",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/33",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/34",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/35",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/36",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/37",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/38",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/39",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/40",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/41",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/42",
+   "Page:E. E. Cummings - Tulips and Chimneys.pdf/43"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AE._E._Cummings_-_Tulips_and_Chimneys.pdf/33"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,242 @@
+# Copy-texts pointed by hand on scan-backed Wikisource pages (quality 3-4, editions to 1930) for the
+# early-20th first-500 batch. Anchors are source chunks copied by code (extract.ws_lines_with_offsets).
+
+[[poem]]
+poet = "t-s-eliot"
+work_id = "t-s-eliot/portrait-of-a-lady-i-iii"
+copy = "wikisource:Prufrock and Other Observations/Portrait of a Lady@14646153#start=Among%20the%20smoke%20and%20fog%20of%20a%20December%20afternoon&end=And%20should%20I%20have%20the%20right%20to%20smile%3F"
+witnesses = ["gutenberg:1567#first=Among%20the%20smoke%20and%20fog%20of%20a%20December%20afternoon"]
+wikidata = "Q7232321"
+tier = "first-500"
+
+[[poem]]
+poet = "william-butler-yeats"
+work_id = "william-butler-yeats/the-lake-isle-of-innisfree"
+copy = "wikisource:The Year's at the Spring: An Anthology of Recent Poetry/Yeats, W. B@15559398#start=I%20WILL%20arise%20and%20go%20now%2C%20and%20go%20to%20Innisfree%2C&end=I%20hear%20it%20in%20the%20deep%20heart%27s%20core.&title=The%20Lake%20Isle%20of%20Innisfree"
+witnesses = ["se:w-b-yeats_poetry#the-rose-the-lake-isle-of-innisfree?file=text/poetry.xhtml", "gutenberg:66619#first=I%20will%20arise%20and%20go%20now%2C%20and%20go%20to%20Innisfree%2C"]
+wikidata = "Q15241318"
+tier = "first-500"
+
+[[poem]]
+poet = "wilfred-owen"
+work_id = "wilfred-owen/anthem-for-doomed-youth"
+copy = "wikisource:Poems by Wilfred Owen/Anthem for Doomed Youth@3817177#start=What%20passing-bells%20for%20these%20who%20die%20as%20cattle%3F&end=And%20each%20slow%20dusk%20a%20drawing-down%20of%20blinds."
+witnesses = []
+wikidata = "Q4771589"
+tier = "first-500"
+
+[[poem]]
+poet = "rudyard-kipling"
+work_id = "rudyard-kipling/mandalay"
+copy = "wikisource:Ballads and Barrack-Room Ballads/Mandalay@12477905#start=By%20the%20old%20Moulmein%20Pagoda%2C%20lookin%E2%80%99%20eastward%20to%20the%20sea%2C&end=An%E2%80%99%20the%20dawn%20comes%20up%20like%20thunder%20outer%20China%20%E2%80%99crost%20the%20Bay%21&end_occurrence=2"
+witnesses = []
+wikidata = "Q1247778"
+published = 1890
+pub_evidence = "wikidata:Q1247778 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "langston-hughes"
+work_id = "langston-hughes/i-too"
+copy = "wikisource:The Weary Blues (collection)/Epilogue@14886843#start=I%2C%20too%2C%20sing%20America.&end=I%2C%20too%2C%20am%20America."
+title = "I, Too"
+title_evidence = "Wikidata Q24964612 label; the copy-text heads it EPILOGUE"
+slug = "i-too"
+witnesses = []
+wikidata = "Q24964612"
+published = 1926
+pub_evidence = "wikidata:Q24964612 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "e-e-cummings"
+work_id = "e-e-cummings/puella-mea"
+copy = "wspages:E. E. Cummings - Tulips and Chimneys.pdf@33-44#start=Harun%20Omar%20and%20Master%20Hafiz&end=Harun%20Omar%20and%20Master%20Hafiz.&title=Puella%20Mea"
+witnesses = []
+wikidata = "Q7258491"
+published = 1921
+pub_evidence = "wikidata:Q7258491 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "rupert-brooke"
+work_id = "rupert-brooke/the-soldier"
+copy = "gutenberg:33902#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.&title=V.%20THE%20SOLDIER"
+title = "The Soldier"
+title_evidence = "Wikidata Q7765157 label; the copy-text heads it V. THE SOLDIER"
+slug = "the-soldier"
+witnesses = []
+wikidata = "Q7765157"
+lines = 14
+tier = "first-500"
+
+[[poem]]
+poet = "john-mccrae"
+work_id = "john-mccrae/in-flanders-fields"
+copy = "wikisource:In Flanders Fields and Other Poems/In Flanders Fields@6071189#start=IN%20Flanders%20fields%20the%20poppies%20blow&end=In%20Flanders%20fields.&end_occurrence=2"
+witnesses = []
+wikidata = "Q25772"
+published = 1915
+pub_evidence = "wikidata:Q25772 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "siegfried-sassoon"
+work_id = "siegfried-sassoon/suicide-in-the-trenches"
+copy = "wikisource:Counter-Attack and Other Poems/Suicide in the Trenches@10852481#start=I%20knew%20a%20simple%20soldier%20boy&end=The%20hell%20where%20youth%20and%20laughter%20go."
+witnesses = []
+wikidata = "Q7635390"
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-barton-paterson"
+work_id = "andrew-barton-paterson/the-man-from-snowy-river"
+copy = "wikisource:The Man from Snowy River and Other Verses/The Man from Snowy River@15233154#start=There%20was%20movement%20at%20the%20station%2C%20for%20the%20word%20had%20passed%20around&end=And%20the%20stockmen%20tell%20the%20story%20of%20his%20ride."
+witnesses = []
+wikidata = "Q16386865"
+published = 1890
+pub_evidence = "wikidata:Q16386865 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-barton-paterson"
+work_id = "andrew-barton-paterson/clancy-of-the-overflow"
+copy = "wikisource:The Man from Snowy River and Other Verses/Clancy of The Overflow@15209174#start=I%20had%20written%20him%20a%20letter%20which%20I%20had%2C%20for%20want%20of%20better%2C&end=But%20I%20doubt%20he%27d%20suit%20the%20office%2C%20Clancy%2C%20of%20%27The%20Overflow.%27"
+witnesses = []
+wikidata = "Q5125754"
+tier = "first-500"
+
+[[poem]]
+poet = "francis-thompson"
+work_id = "francis-thompson/the-hound-of-heaven"
+copy = "wikisource:Poems (Thompson)/The Hound of Heaven@15278427#start=I%20fled%20Him%2C%20down%20the%20nights%20and%20down%20the%20days%3B&end=Thou%20dravest%20love%20from%20thee%2C%20who%20dravest%20Me.%22"
+witnesses = []
+wikidata = "Q7740462"
+published = 1893
+pub_evidence = "wikidata:Q7740462 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "wallace-stevens"
+work_id = "wallace-stevens/the-emperor-of-ice-cream"
+copy = "wikisource:Harmonium (Stevens)/The Emperor of Ice-Cream@13705557#start=Call%20the%20roller%20of%20big%20cigars%2C&end=The%20only%20emperor%20is%20the%20emperor%20of%20ice-cream.&end_occurrence=2"
+witnesses = []
+wikidata = "Q7731935"
+tier = "first-500"
+
+[[poem]]
+poet = "wallace-stevens"
+work_id = "wallace-stevens/thirteen-ways-of-looking-at-a-blackbird"
+copy = "wikisource:Harmonium (Stevens)/Thirteen Ways of Looking at a Blackbird@13726155#start=I&end=In%20the%20cedar-limbs."
+witnesses = []
+wikidata = "Q7785177"
+tier = "first-500"
+
+[[poem]]
+poet = "langston-hughes"
+work_id = "langston-hughes/the-weary-blues"
+copy = "wikisource:The Weary Blues (collection)/The Weary Blues@14865426#start=Droning%20a%20drowsy%20syncopated%20tune%2C&end=He%20slept%20like%20a%20rock%20or%20a%20man%20that%27s%20dead."
+witnesses = []
+wikidata = "Q7774000"
+published = 1926
+pub_evidence = "wikidata:Q7774000 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-edward-housman"
+work_id = "alfred-edward-housman/to-an-athlete-dying-young"
+copy = "wikisource:A Shropshire Lad/To an Athlete Dying Young@14462090#start=The%20time%20you%20won%20your%20town%20the%20race&end=The%20garland%20briefer%20than%20a%20girl%27s."
+witnesses = []
+wikidata = "Q7810827"
+published = 1896
+pub_evidence = "wikidata:Q4659502 P577 (P361 of Q7810827)"
+tier = "first-500"
+
+[[poem]]
+poet = "a-a-milne"
+work_id = "a-a-milne/halfway-down"
+copy = "wikisource:When We Were Very Young/Halfway Down@11607731#start=Halfway%20down%20the%20stairs&end=Instead%21%E2%80%9D"
+witnesses = []
+wikidata = "Q5641935"
+published = 1924
+pub_evidence = "wikidata:Q5641935 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "a-a-milne"
+work_id = "a-a-milne/the-kings-breakfast"
+copy = "wikisource:When We Were Very Young/The King's Breakfast@11605779#start=The%20King%20asked&end=%22I%20do%20like%20a%20little%20bit%20of%20butter%20to%20my%20bread%21%22"
+witnesses = []
+wikidata = "Q122171916"
+published = 1924
+pub_evidence = "wikidata:Q122171916 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "a-a-milne"
+work_id = "a-a-milne/vespers"
+copy = "wikisource:When We Were Very Young/Vespers@11607838#start=Little%20Boy%20kneels%20at%20the%20foot%20of%20the%20bed%2C&end=Christopher%20Robin%20is%20saying%20his%20prayers.&occurrence=1&end_occurrence=2"
+witnesses = []
+wikidata = "Q122059603"
+published = 1923
+pub_evidence = "wikidata:Q122059603 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "rudyard-kipling"
+work_id = "rudyard-kipling/the-white-mans-burden"
+copy = "wikisource:The Five Nations/The White Man's Burden@11174102#start=Take%20up%20the%20White%20Man%27s%20burden%E2%80%94&end=The%20judgment%20of%20your%20peers%21&occurrence=1"
+witnesses = []
+wikidata = "Q908734"
+published = 1899
+pub_evidence = "wikidata:Q908734 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "ernest-thayer"
+work_id = "ernest-thayer/casey-at-the-bat"
+copy = "wikisource:Famous Single Poems/Casey at the Bat@13794683#start=The%20outlook%20wasn%27t%20brilliant%20for%20the%20Mudville%20nine%20that%20day%3A&end=But%20there%20is%20no%20joy%20in%20Mudville%E2%80%94great%20Casey%20has%20struck%20out."
+witnesses = []
+wikidata = "Q2735619"
+published = 1888
+pub_evidence = "wikidata:Q2735619 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+work_id = "edwin-arlington-robinson/the-man-who-died-twice"
+copy = "wikisource:The Man Who Died Twice (1924)@13696578#start=If%20I%20had%20not%20walked%20aimlessly%20up%20town&end=And%20while%20I%20sank%20his%20ashes%20in%20the%20sea.&title=THE%20MAN%20WHO%20DIED%20TWICE"
+witnesses = []
+wikidata = "Q30918903"
+published = 1924
+pub_evidence = "wikidata:Q30918903 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "robert-frost"
+work_id = "robert-frost/birches"
+copy = "wspages:Robert Frost - Collected Poems (1930).pdf@170-171#start=When%20I%20see%20birches%20bend%20to%20left%20and%20right&end=One%20could%20do%20worse%20than%20be%20a%20swinger%20of%20birches.&title=Birches"
+witnesses = ["gutenberg:59824#first=When%20I%20see%20birches%20bend%20to%20left%20and%20right"]
+wikidata = "Q16385136"
+published = 1916
+pub_evidence = "wikidata:Q6925009 P577 (P361 of Q16385136)"
+tier = "first-500"
+
+[[poem]]
+poet = "countee-cullen"
+work_id = "countee-cullen/incident"
+copy = "wikisource:Color (Cullen)/Incident@15593317#start=%28for%20Eric%20Walrond%29&end=That%E2%80%99s%20all%20that%20I%20remember."
+witnesses = []
+wikidata = "Q130198730"
+tier = "first-500"
+
+
+[[poem]]
+poet = "carl-sandburg"
+work_id = "carl-sandburg/chicago"
+copy = "wikisource:Chicago Poems/Chicago@12900233#start=Hog%20Butcher%20for%20the%20World%2C&end=Laughing%20the%20stormy%2C%20husky%2C%20brawling%20laughter%20of%20Youth%2C%20half-naked%2C%20sweating%2C%20proud%20to%20be%20Hog%20Butcher%2C%20Tool%20Maker%2C%20Stacker%20of%20Wheat%2C%20Player%20with%20Railroads%20and%20Freight%20Handler%20to%20the%20Nation."
+witnesses = ["gutenberg:65807#first=Hog-Butcher%20for%20the%20World%2C"]
+wikidata = "Q2963285"
+published = 1916
+pub_evidence = "wikidata:Q2963285 P577"
+tier = "first-500"

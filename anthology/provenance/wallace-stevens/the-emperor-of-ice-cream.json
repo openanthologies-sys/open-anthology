@@ -1,0 +1,38 @@
+{
+ "poem": "wallace-stevens/the-emperor-of-ice-cream",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/The Emperor of Ice-Cream@13705557#start=Call%20the%20roller%20of%20big%20cigars%2C&end=The%20only%20emperor%20is%20the%20emperor%20of%20ice-cream.&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13705557&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3729ca41edbe00c8ad3805f73d8af0a99f4d6050a23d2fa5842dea3e6cf82578",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/wallace-stevens/the-emperor-of-ice-cream.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Emperor of Ice-Cream",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/93"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FThe+Emperor+of+Ice-Cream&oldid=13705557"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

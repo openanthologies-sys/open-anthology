@@ -1,0 +1,42 @@
+{
+ "poem": "rudyard-kipling/boots",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Five Nations/Boots@11174034#start=%28INFANTRY%20COLUMNS%20OF%20THE%20EARLIER%20WAR%29&end=An%27%20there%27s%20no%20discharge%20in%20the%20war%21&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11174034&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "13858cd1adbc04e1be6352af04c463d3f1e44b5cf8807aae7239cb4e01bcbcd2",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/rudyard-kipling/boots.1.ws.html",
+  "source": "ws:The Five Nations.djvu",
+  "edition": "Rudyard Kipling, The Five Nations (New York, Doubleday, Page & Co., 1903)",
+  "edition_year": 1903,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Five_Nations.djvu&oldid=11209049 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Five Nations.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Boots",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Five Nations.djvu/205",
+   "Page:The Five Nations.djvu/206",
+   "Page:The Five Nations.djvu/207"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Five+Nations%2FBoots&oldid=11174034"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

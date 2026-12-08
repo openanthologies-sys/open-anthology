@@ -1,0 +1,71 @@
+{
+ "poem": "max-eastman/at-the-aquarium",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:36051#start=Serene%20the%20silver%20fishes%20glide%2C&end=Sometimes%20a%20pale%20and%20cold%20surprise.&title=AT%20THE%20AQUARIUM",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/6/0/5/36051/36051-8.txt",
+  "sha256": "c072d354e3a24ea618f134e156bc9bd3882a56f0cb57f08ae0ad5e2dc58a65df",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/max-eastman/at-the-aquarium.1.pg.txt",
+  "source": "pg:36051",
+  "edition": "COLORS OF LIFE POEMS AND SONGS AND SONNETS BY MAX EASTMAN NEW YORK     ALFRED A. KNOPF     MCMXVIII",
+  "edition_year": 1918,
+  "edition_evidence": "PG #36051 transcribed title page (lines copied): COLORS OF LIFE / POEMS AND SONGS AND SONNETS / BY / MAX EASTMAN / NEW YORK     ALFRED A. KNOPF     MCMXVIII",
+  "family": "pg:36051",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by David E. Brown, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "At the Aquarium",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Serene%20the%20silver%20fishes%20glide%2C&end=Sometimes%20a%20pale%20and%20cold%20surprise.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/max-eastman/at-the-aquarium.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:65807#start=Serene%20the%20silver%20fishes%20glide%2C&end=Sometimes%20a%20pale%20and%20cold%20surprise.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/max-eastman/at-the-aquarium.3.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by David E. Brown, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "level 2: agrees with pg:58992, pg:65807"
+ ]
+}

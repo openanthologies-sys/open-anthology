@@ -1,0 +1,79 @@
+{
+ "poem": "carl-sandburg/nocturne-in-a-deserted-brickyard",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Nocturne in a Deserted Brickyard@10101545#start=Stuff%20of%20the%20moon&end=Make%20a%20wide%20dreaming%20pansy%20of%20an%20old%20pond%20in%20the%20night.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10101545&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4a29fac250d4a2b180f13590929dfccd4a80c7bc2e6a0892557b0761212f9616",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/carl-sandburg/nocturne-in-a-deserted-brickyard.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Nocturne in a Deserted Brickyard",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/148"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FNocturne+in+a+Deserted+Brickyard&oldid=10101545"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Stuff%20of%20the%20moon&end=Make%20a%20wide%20dreaming%20pansy%20of%20an%20old%20pond%20in%20the%20night.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/carl-sandburg/nocturne-in-a-deserted-brickyard.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    7,
+    7
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:65807#start=Stuff%20of%20the%20moon&end=Make%20a%20wide%20dreaming%20pansy%20of%20an%20old%20pond%20in%20the%20night.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/carl-sandburg/nocturne-in-a-deserted-brickyard.3.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    7,
+    7
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:58992, pg:65807",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

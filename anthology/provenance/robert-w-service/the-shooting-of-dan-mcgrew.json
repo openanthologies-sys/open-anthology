@@ -1,0 +1,48 @@
+{
+ "poem": "robert-w-service/the-shooting-of-dan-mcgrew",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Spell of the Yukon and Other Verses/The Shooting of Dan McGrew@6119066#start=A%20bunch%20of%20the%20boys%20were%20whooping%20it%20up%20in%20the%20Malamute%20saloon%3B&end=The%20woman%20that%20kissed%20him%20and%E2%80%94pinched%20his%20poke%E2%80%94was%20the%20lady%20that%27s%20known%20as%20Lou.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6119066&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e29f46eb305be7c8aa82f4987544f9bfeb5b8675684307ada9dbf786ab1dbb22",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-w-service/the-shooting-of-dan-mcgrew.1.ws.html",
+  "source": "ws:The Spell of the Yukon and Other Verses.djvu",
+  "edition": "Robert William Service, The Spell of the Yukon and Other Verses (New York, Barse & Hopkins, 1907)",
+  "edition_year": 1907,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Spell_of_the_Yukon_and_Other_Verses.djvu&oldid=16358890 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Spell of the Yukon and Other Verses.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Shooting of Dan McGrew",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Spell of the Yukon and Other Verses.djvu/59",
+   "Page:The Spell of the Yukon and Other Verses.djvu/60",
+   "Page:The Spell of the Yukon and Other Verses.djvu/61",
+   "Page:The Spell of the Yukon and Other Verses.djvu/62",
+   "Page:The Spell of the Yukon and Other Verses.djvu/63",
+   "Page:The Spell of the Yukon and Other Verses.djvu/64"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Spell+of+the+Yukon+and+Other+Verses%2FThe+Shooting+of+Dan+McGrew&oldid=6119066"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

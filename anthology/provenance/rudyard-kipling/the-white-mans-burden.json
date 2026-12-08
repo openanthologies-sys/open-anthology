@@ -1,0 +1,42 @@
+{
+ "poem": "rudyard-kipling/the-white-mans-burden",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Five Nations/The White Man's Burden@11174102#start=Take%20up%20the%20White%20Man%27s%20burden%E2%80%94&end=The%20judgment%20of%20your%20peers%21&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11174102&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b71bef4d3c26c6cbbd62dbd840ecb96126af8b02d3cfdd30181c6ead724f2bd8",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/rudyard-kipling/the-white-mans-burden.1.ws.html",
+  "source": "ws:The Five Nations.djvu",
+  "edition": "Rudyard Kipling, The Five Nations (New York, Doubleday, Page & Co., 1903)",
+  "edition_year": 1903,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Five_Nations.djvu&oldid=11209049 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Five Nations.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The White Man’s Burden",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Five Nations.djvu/99",
+   "Page:The Five Nations.djvu/100",
+   "Page:The Five Nations.djvu/101"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Five+Nations%2FThe+White+Man%27s+Burden&oldid=11174102"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

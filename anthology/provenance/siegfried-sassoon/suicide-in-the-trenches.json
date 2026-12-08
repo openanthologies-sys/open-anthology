@@ -1,0 +1,38 @@
+{
+ "poem": "siegfried-sassoon/suicide-in-the-trenches",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Counter-Attack and Other Poems/Suicide in the Trenches@10852481#start=I%20knew%20a%20simple%20soldier%20boy&end=The%20hell%20where%20youth%20and%20laughter%20go.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10852481&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a35366906eee4f6284bc1b3e6928405cdc9ce35fb63d8de0465f4fd0134887b4",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/siegfried-sassoon/suicide-in-the-trenches.1.ws.html",
+  "source": "ws:Sassoon, Siegfried - Counter-Attack and Other Poems (1918).djvu",
+  "edition": "Siegfried Sassoon, Counter-Attack and Other Poems (New York, E. P. Dutton & Company, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sassoon,_Siegfried_-_Counter-Attack_and_Other_Poems_(1918).djvu&oldid=13674841 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sassoon, Siegfried - Counter-Attack and Other Poems (1918).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Suicide in the Trenches",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Sassoon, Siegfried - Counter-Attack and Other Poems (1918).djvu/43"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Counter-Attack+and+Other+Poems%2FSuicide+in+the+Trenches&oldid=10852481"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "poem": "rudyard-kipling/mandalay",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Ballads and Barrack-Room Ballads/Mandalay@12477905#start=By%20the%20old%20Moulmein%20Pagoda%2C%20lookin%E2%80%99%20eastward%20to%20the%20sea%2C&end=An%E2%80%99%20the%20dawn%20comes%20up%20like%20thunder%20outer%20China%20%E2%80%99crost%20the%20Bay%21&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12477905&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bbb4f0026404ed64c93edfc1a434aeb5000e02eb9090b0334f907e18f514bab2",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/rudyard-kipling/mandalay.1.ws.html",
+  "source": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "edition": "Rudyard Kipling, Ballads and Barrack-Room Ballads (New York and London, Macmillan and Co., 1892)",
+  "edition_year": 1892,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Ballads_and_Barrack-Room_Ballads_(1892).djvu&oldid=12476892 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Mandalay",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/202",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/203",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/204",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/205"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Ballads+and+Barrack-Room+Ballads%2FMandalay&oldid=12477905"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "poem": "walter-de-la-mare/the-listeners",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Collected Poems, 1901-1918/Volume 1/The Listeners@15411029#start=%22IS%20there%20anybody%20there%3F%22%20said%20the%20Traveller%2C&end=When%20the%20plunging%20hoofs%20were%20gone.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15411029&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "07a2082976b8f39051e0605dd83c3cf816eceb720f6467959a10c18d43a9d94a",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/walter-de-la-mare/the-listeners.1.ws.html",
+  "source": "ws:Collected poems vol 1 de la mare.djvu",
+  "edition": "Walter De la Mare, 1873-1956, Collected Poems, 1901-1918, vol. 1 (New York : H. Holt and company, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_vol_1_de_la_mare.djvu&oldid=15411011 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Collected poems vol 1 de la mare.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Listeners",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Collected poems vol 1 de la mare.djvu/158",
+   "Page:Collected poems vol 1 de la mare.djvu/159"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Collected+Poems%2C+1901-1918%2FVolume+1%2FThe+Listeners&oldid=15411029"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=%E2%80%9CIs%20there%20anybody%20there%3F%E2%80%9D%20said%20the%20Traveller%2C&end=When%20the%20plunging%20hoofs%20were%20gone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/walter-de-la-mare/the-listeners.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    36,
+    36
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:9484#start=%27Is%20there%20anybody%20there%3F%27%20said%20the%20Traveller%2C&end=When%20the%20plunging%20hoofs%20were%20gone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/4/8/9484/9484-8.txt",
+   "sha256": "7c439f3d29fcf2ca6f6c56f74f732614ed5daefc3eea18e678d0f2623ef885f7",
+   "excerpt": "sources/excerpts/walter-de-la-mare/the-listeners.3.pg.txt",
+   "source": "pg:9484",
+   "edition": "",
+   "family": "pg:9484",
+   "independent": true,
+   "lines": [
+    36,
+    36
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:65807, pg:9484"
+ ]
+}

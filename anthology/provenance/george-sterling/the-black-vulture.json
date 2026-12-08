@@ -1,0 +1,62 @@
+{
+ "poem": "george-sterling/the-black-vulture",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:56764#start=Aloof%20upon%20the%20day%E2%80%99s%20immeasured%20dome%2C&end=His%20roads%20between%20the%20thunder%20and%20the%20sun.&title=THE%20BLACK%20VULTURE",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/6/7/6/56764/56764-0.txt",
+  "sha256": "20659cb828f1a3f097c80de3499675cbf786fd1f67c108d39003cf1c85060285",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/george-sterling/the-black-vulture.1.pg.txt",
+  "source": "pg:56764",
+  "edition": "THE HOUSE OF ORCHIDS AND OTHER POEMS BY GEORGE STERLING Author of “The Testimony of the Suns” and “A Wine of Wizardry” A. M. ROBERTSON SAN FRANCISCO 1911",
+  "edition_year": 1911,
+  "edition_evidence": "PG #56764 transcribed title page (lines copied): THE HOUSE OF ORCHIDS / AND OTHER POEMS / BY / GEORGE STERLING / Author of “The Testimony of the Suns” / and “A Wine of Wizardry” / A. M. ROBERTSON / SAN FRANCISCO / 1911",
+  "family": "pg:56764",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Bryan Ness, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "The Black Vulture",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Aloof%20upon%20the%20day%E2%80%99s%20immeasured%20dome%2C&end=His%20roads%20between%20the%20thunder%20and%20the%20sun.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/george-sterling/the-black-vulture.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "11:fulfilment->fulfillment",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "fulfilment",
+     "witness": "fulfillment",
+     "copy_text": "To make their dream and its fulfilment one,",
+     "witness_text": "To make their dream and its fulfillment one,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Bryan Ness, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}
