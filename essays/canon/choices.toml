@@ -177,10 +177,6 @@ reason = "lineage over its ceiling; a review of Veblen, who is in the book"
 id = "oscar-wilde/the-decay-of-lying"
 reason = "balance: Wilde kept at one (The Soul of Man)"
 
-[[drop]]
-id = "arthur-schopenhauer/on-thinking-for-oneself"
-reason = "balance: words and the branch count; Schopenhauer was the most expendable of the branch authors with two works"
-
 
 [[drop]]
 id = "john-henry-newman/knowledge-its-own-end"
@@ -206,10 +202,6 @@ reason = "H: second and third works trimmed (Gandhi kept at one)"
 [[drop]]
 id = "rabindranath-tagore/nationalism-in-india"
 reason = "H: second works trimmed (Tagore kept at Nationalism in the West)"
-
-[[drop]]
-id = "swami-vivekananda/the-free-soul"
-reason = "H: weak single piece; South Asia is now carried by Roy, Ambedkar and Iqbal"
 
 [[drop]]
 id = "gu-hongming/the-war-and-the-way-out"
@@ -355,24 +347,99 @@ id = "joseph-addison/spectator-26"
 reason = "strand: English letters well represented"
 
 [[drop]]
-id = "alexis-de-tocqueville/what-sort-of-despotism-democratic-nations-have-to-fear"
-reason = "strand: liberal tradition carried by Milton, Locke, Smith, Kant, Mill"
-
-[[drop]]
-id = "g-k-chesterton/the-ethics-of-elfland"
-reason = "strand: Christian tradition carried by Augustine, Boethius, Pascal"
-
-[[drop]]
-id = "bertrand-russell/a-free-mans-worship"
-reason = "strand: secular and scientific outlook carried by Hume, Darwin, Clifford, Haldane"
-
-[[drop]]
 id = "percy-bysshe-shelley/a-defence-of-poetry"
 reason = "strand: lineage over its ceiling; 12,462 words"
 
+# Tradition balance (planning session, 2026-12-07): at most 8 works per tradition, a lineage work in each
+# living tradition, argument pairs kept together (`traditions:` reasons).
 [[drop]]
-id = "thomas-paine/the-crisis-i"
-reason = "strand: American founding carried by Jefferson and Madison"
+id = "erasmus/dulce-bellum-inexpertis"
+reason = "traditions: 16,312 words; drops to pay for Tocqueville, Russell, Chesterton, Paine and the new leads (planning session)"
+
+[[drop]]
+id = "lucian/the-way-to-write-history"
+reason = "traditions: kept Ibn Tufayl, a branch work, instead; classical tradition carried by Plato, Thucydides, Aristotle, Epicurus, Seneca and Marcus Aurelius"
+
+[[drop]]
+id = "francis-bacon/of-studies"
+reason = "traditions: English letters over its cap of 8; 505 words"
+
+[[drop]]
+id = "thomas-browne/hydriotaphia-chapter-v"
+reason = "traditions: English letters over its cap of 8"
+
+[[drop]]
+id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
+reason = "traditions: English letters over its cap of 8"
+
+[[drop]]
+id = "mark-twain/corn-pone-opinions"
+reason = "traditions: English letters over its cap of 8"
+
+[[drop]]
+id = "max-beerbohm/going-out-for-a-walk"
+reason = "traditions: English letters over its cap of 8"
+
+[[drop]]
+id = "david-hume/of-the-standard-of-taste"
+reason = "traditions: English letters over its cap of 8; Hume is in with Of Miracles"
+
+[[drop]]
+id = "william-hazlitt/on-going-a-journey"
+reason = "traditions: English letters over its cap of 8; Stevenson is kept as a branch work"
+
+[[drop]]
+id = "abraham-lincoln/second-inaugural-address"
+reason = "traditions: American civic over its cap of 8; 706 words"
+
+[[drop]]
+id = "thomas-jefferson/the-declaration-of-independence"
+reason = "traditions: American civic over its cap of 8; a state paper rather than an essay"
+
+[[drop]]
+id = "wu-tingfang/american-versus-chinese-civilization"
+reason = "traditions: national over its cap of 8"
+
+[[drop]]
+id = "ameen-rihani/the-path-of-vision"
+reason = "traditions: national over its cap of 8"
+
+[[drop]]
+id = "thorstein-veblen/conspicuous-consumption"
+reason = "traditions: scientific over its cap of 8"
+
+[[drop]]
+id = "charles-darwin/recapitulation-and-conclusion"
+reason = "traditions: scientific over its cap of 8; the closing chapter of a book"
+
+[[drop]]
+id = "henry-adams/the-dynamo-and-the-virgin"
+reason = "traditions: scientific over its cap of 8; technology carried by Haldane, Russell's Icarus, Butler and Morris"
+
+[[drop]]
+id = "h-g-wells/the-discovery-of-the-future"
+reason = "traditions: scientific over its cap of 8; technology carried by Haldane, Russell's Icarus, Butler and Morris"
+
+[[drop]]
+id = "rammohun-roy/a-letter-on-english-education"
+reason = "traditions: liberal over its cap of 8 with Tocqueville back"
+
+# Argument pairs (planning session, 2026-12-07): works that answer each other ship together or not at all.
+[[pair]]
+ids = ["william-kingdon-clifford/the-ethics-of-belief", "william-james/the-will-to-believe"]
+reason = "James's lecture answers Clifford"
+
+[[pair]]
+ids = ["bertrand-russell/a-free-mans-worship", "g-k-chesterton/the-ethics-of-elfland"]
+reason = "a secular and a Christian answer to the same question"
+
+[[pair]]
+ids = ["booker-t-washington/the-atlanta-exposition-address", "w-e-b-du-bois/of-our-spiritual-strivings"]
+reason = "the accommodation Du Bois's Souls argues against"
+
+[[pair]]
+ids = ["mahatma-gandhi/civilization", "leo-tolstoy/a-letter-to-a-hindu"]
+reason = "Tolstoy's letter and Gandhi's answer to modern civilization"
 
 # Close strand calls (planning session, 2026-12-07): strand is judged in the work's own tradition
 # (locators.toml lineage_of). These calls were close; the report lists them for review.
@@ -433,17 +500,17 @@ id = "robert-louis-stevenson/an-apology-for-idlers"
 reason = "a classic of the English essay that argues against the work ethic its society kept"
 
 [[strand_call]]
-id = "mark-twain/corn-pone-opinions"
-reason = "published after his death and little taken up"
-
-[[strand_call]]
-id = "alice-meynell/the-rhythm-of-life"
-reason = "fell out of use with its author's reputation"
-
-[[strand_call]]
 id = "condorcet/on-the-admission-of-women-to-the-rights-of-citizenship"
 reason = "lost in its day, won later: judged by the tradition's present course"
 
 [[strand_call]]
 id = "karl-marx/bourgeois-and-proletarians"
 reason = "branch in the West, lineage in China and Vietnam, where it is official doctrine"
+
+[[strand_call]]
+id = "ameen-rihani/the-path-of-vision"
+reason = "first called branch; the Arab revival is the mainstream of modern Arabic letters, so lineage (planning session)"
+
+[[strand_call]]
+id = "wu-tingfang/american-versus-chinese-civilization"
+reason = "first called Confucian branch; a diplomat's case for his own nation, so national lineage (planning session)"

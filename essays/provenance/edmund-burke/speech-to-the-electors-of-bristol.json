@@ -1,0 +1,50 @@
+{
+ "work": "edmund-burke/speech-to-the-electors-of-bristol",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:The Works of the Right Honourable Edmund Burke/Volume 2/Speeches at Bristol, 1774@9540280#start=Gentlemen%2C%E2%80%94I%20cannot%20avoid%20sympathizing%20strongly%20with%20the%20feelings%20of%20the%20gentleman%20who%20has%20received%20the%20same%20honor%20that%20you%20have%20conferred%20on%20me.%20If%20he%2C%20who%20was%20bred%20and%20passed%20his%20whole%20life%20amongst%20you%2C%E2%80%94if%20he%2C%20who%2C%20through%20the%20easy%20gradations%20of%20acquaintance%2C%20friendship%2C%20and%20esteem%2C%20has%20obtained%20the%20honor%20which%20seems%20of%20itself%2C%20naturally%20and%20almost%20insensibly%2C%20to%20meet%20with%20those%20who%2C%20by%20the%20even%20tenor%20of%20pleasing%20manners%20and%20social%20virtues%2C%20slide%20into%20the%20love%20and%20confidence%20of%20their%20fellow-citizens%2C%E2%80%94if%20he%20cannot%20speak%20but%20with%20great%20emotion%20on%20this%20subject%2C%20surrounded%20as%20he%20is%20on%20all%20sides%20with%20his%20old%20friends%2C%E2%80%94you%20will%20have%20the%20goodness%20to%20excuse%20me%2C%20if%20my%20real%2C%20unaffected%20embarrassment%20prevents%20me%20from%20expressing%20my%20gratitude%20to%20you%20as%20I%20ought.&end=%E2%86%91%20Mr.%20Brickdale%20opened%20his%20poll%2C%20it%20seems%2C%20with%20a%20tally%20of%20those%20very%20kind%20of%20freemen%2C%20and%20voted%20many%20hundreds%20of%20them.",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=The+Works+of+the+Right+Honourable+Edmund+Burke%2FVolume+2%2FSpeeches+at+Bristol%2C+1774&oldid=9540280",
+  "sha256": "152239a700954157d1ecd693b2e4318d166701e7ac5ce83e218b2d09ddc88add",
+  "excerpt": "sources/excerpts/essays/edmund-burke/speech-to-the-electors-of-bristol.1.ws.html",
+  "source_heading": "Speeches at Bristol, 1774",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "9540280",
+  "page": "The Works of the Right Honourable Edmund Burke/Volume 2/Speeches at Bristol, 1774",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/99",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/100",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/101",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/102",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/103",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/104",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/105",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/106",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/107",
+   "Page:Works of Burke (Nimmo 1887) vol. 2.djvu/108"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2693,
+  "words": 2690,
+  "first_sentence": "Gentlemen,—I cannot avoid sympathizing strongly with the feelings of the gentleman who has received the same honor that you have conferred on me.",
+  "last_sentence": "I trouble you no farther than once more to thank you all: you, Gentlemen, for your favors; the candidates, for their temperate and polite behavior; and the sheriffs, for a conduct which may give a model for all who are in public stations."
+ },
+ "witnesses": [],
+ "level": 1
+}

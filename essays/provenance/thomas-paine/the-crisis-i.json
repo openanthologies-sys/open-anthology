@@ -1,0 +1,32 @@
+{
+ "work": "thomas-paine/the-crisis-i",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:thomas-paine_the-american-crisis#crisis-1",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/thomas-paine_the-american-crisis/master/src/epub/text/crisis-1.xhtml",
+  "sha256": "8f678d5eaadae9606a80257a3952c2ffffbd825bdf97bd34727782cf7248e2ea",
+  "excerpt": "sources/excerpts/essays/thomas-paine/the-crisis-i.1.se.xml",
+  "source_heading": "The Crisis I",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "thomas-paine_the-american-crisis",
+  "file": "text/crisis-1.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/31270",
+   "https://catalog.hathitrust.org/Record/009832797"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/thomas-paine_the-american-crisis/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "dbd7e8f0452bb198634435f6e7c5f351320fa7fb01edcf25b1b6edcc3ed7321d"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3582,
+  "words": 3582,
+  "first_sentence": "These are the times that try men’s souls.",
+  "last_sentence": "December 23, 1776.[^5]"
+ },
+ "witnesses": [],
+ "level": 1
+}

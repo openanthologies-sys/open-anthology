@@ -1,0 +1,30 @@
+{
+ "work": "g-k-chesterton/the-ethics-of-elfland",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:g-k-chesterton_orthodoxy#chapter-4",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/g-k-chesterton_orthodoxy/master/src/epub/text/chapter-4.xhtml",
+  "sha256": "48396f1a9e79e7e98bc50ec6792ae7c3cd651a4d3c67bd958dee993acc0e8126",
+  "excerpt": "sources/excerpts/essays/g-k-chesterton/the-ethics-of-elfland.1.se.xml",
+  "source_heading": "The Ethics of Elfland",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "g-k-chesterton_orthodoxy",
+  "file": "text/chapter-4.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/16769",
+   "https://archive.org/details/orthodoxy0000ches"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8521,
+  "words": 8521,
+  "first_sentence": "When the business man rebukes the idealism of his office-boy, it is commonly in some such speech as this: “Ah, yes, when one is young, one has these ideals in the abstract and these castles in the air; but in middle age they all break up like clouds, and one comes down to a belief in practical polit …",
+  "last_sentence": "And all this time I had not even thought of Christian theology."
+ },
+ "witnesses": [],
+ "level": 1
+}
