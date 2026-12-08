@@ -1,0 +1,7 @@
+from lib import *
+M='ia:specimensofearly02morruoft'
+e=anth(M,4593,4596,5345)
+cand('robert-mannyng/handlyng-synne',1,"The Tale of Pers the Usurer (Furnivall's ll. ca. 5575-5946, as Morris & Skeat print it)",[e],copy="",
+ notes="Morris & Skeat print the whole tale from Harleian MS. 1701, with Furnivall's (Roxburghe Club, 1862) line numbers (OCR: 5575 near the start, 5945 at the second-last line). No proofread copy-text found (not on Project Gutenberg in the catalogue searched; no Wikisource text). OBEV's 'Praise of Women' (works.csv robert-mannyng-of-brunne/praise-of-women, a different poet slug) should be checked against Handlyng Synne: if it is an extract from it, the two slugs need merging.",excerpt_of='Handlyng Synne')
+rec(work_id='thomas-chestre/sir-launfal',rank=0,passage='(no candidate)',lines=None,first_line_number=None,evidence=[],leads=[],copy='',copy_first='',copy_last='',edition='',level_estimate='',
+ notes="No period anthology in the set prints a passage (Ward, Gilfillan's introductory survey of romances, Morris & Skeat, Skeat's Specimens). No proofread copy-text found: not on Project Gutenberg in the catalogue searched; the Wikisource search finds only Marie de France's lay in translation and Lowell's Vision of Sir Launfal. The romance runs to roughly a thousand lines, so it would need an excerpt. Recommend parking it.",excerpt_of='Sir Launfal',excerpt_evidence='',whole=False)

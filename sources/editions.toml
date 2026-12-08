@@ -20,7 +20,8 @@ edition = "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch 
 edition_year = 1931
 evidence = "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'"
 family = "pg:66619 (OBEV, Clarendon impression)"
-note = "Witness only: the impression transcribed is dated 1931."
+note = "The 1931 impression reprints the first edition of 1900 (title verso). Used as a copy-text from 2026-12-08: proofread by Distributed Proofreaders (credit in the superseded PG file); the poems' own years are sourced separately."
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')"
 
 [source."pg:19221"]
 edition = "The Golden Treasury, ed. Francis Turner Palgrave"
@@ -102,7 +103,10 @@ proofread = "Distributed Proofreaders (PG file credits)"
 
 [source."pg:11986"]
 edition = "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)"
+edition_year = 1922
+evidence = "Project Gutenberg #11986, title page: \"1922 / Harcourt, Brace and Company,\" (canon/signal-sources.toml [printed])"
 family = "pg:11986"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Charles M. Bidwell and the Online Distributed Proofreading Team. [credit in the superseded file old/11986-8.txt]')"
 
 [source."pg:2619"]
 edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1"

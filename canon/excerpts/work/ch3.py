@@ -1,0 +1,20 @@
+exec(open('ch2.py',encoding='utf-8').read().split('# ---- General Prologue')[0])
+B=L('11618')
+kt0=X(CT,'THE KNIGHTES TALE.'); kt1=X(CT,'THE MILLERES',kt0) or X(CT,'MILLER',kt0)
+print('KT region',kt0,kt1)
+s1=anth(W,5939,5941,6122)
+hb=[i+1 for i,l in enumerate(B) if l.strip()=='EMELIE IN THE GARDEN.'][0]; sb=sel2('11618',hb); eB=anth('11618',hb,sb[0],sb[1])
+r=M(s1,CT,kt0,kt1)
+cand('geoffrey-chaucer/the-knights-tale',1,"Group A, The Knightes Tale, ll. 1033-1122 (Emelye in the garden; Palamon and Arcite see her from the prison)",[s1,eB],CT,r['first_idx'],r['last_idx'],r['n0'][1],r['n1'][0]-r['n0'][1]+1,ED4,'',
+ "Ward prints this run under the note 'Palamon and Arcite first see Emelye from the prison window'; Beers prints its first 23 lines as 'Emelie in the Garden'."+SKN,'The Canterbury Tales')
+s3=anth(W,6280,6283,6499)
+r=M(s3,CT,kt0,kt1)
+cand('geoffrey-chaucer/the-knights-tale',2,"Group A, The Knightes Tale: the temples of Venus and Mars (range as Ward prints it; see lines)",[s3],CT,r['first_idx'],r['last_idx'],r['n0'][1],r['n1'][0]-r['n0'][1]+1,ED4,'',
+ "Ward's note: 'The poet describes the Temples of Venus and Mars, where Arcite and Palamon are about to offer their prayers before the final combat.' Check whether Ward skips stanzas inside this run before adopting the range."+SKN,'The Canterbury Tales')
+hb=[i+1 for i,l in enumerate(B) if l.strip()=="PALAMON'S FAREWELL TO EMELIE."][0]; sb=sel2('11618',hb); eB2=anth('11618',hb,sb[0],sb[1])
+r=M(eB2,CT,kt0,kt1)
+cand('geoffrey-chaucer/the-knights-tale',3,"Group A, The Knightes Tale, ll. 2765-2782 (Arcite's dying farewell to Emelye)",[eB2],CT,r['first_idx'],r['last_idx'],r['n0'][1],r['n1'][0]-r['n0'][1]+1,ED4,'',
+ "Beers titles it 'Palamon's Farewell to Emelie'; in the copy-text the speaker is Arcite (check the lines above the start anchor). Short; could be widened to the whole death scene if wanted."+SKN,'The Canterbury Tales')
+s2=anth(W,6123,6126,6279)
+r=M(s2,CT,kt0,kt1); print('seg2 (wood fight)',r)
+hA=X('32262','(CHAUCER: _Knight\'s Tale_, ll. 1741-1755.)'); print(clean(L('32262')[hA-1]))

@@ -203,6 +203,18 @@
   "enwiki": "Charles Kingsley",
   "wikisource": "Author:Charles Kingsley"
  },
+ "charles-lamb": {
+  "name": "Charles Lamb",
+  "sort_name": "Lamb, Charles",
+  "born": 1775,
+  "died": 1834,
+  "wikidata": "Q372984",
+  "description": "British essayist, poet, antiquarian (1775–1834)",
+  "birthplace": "London",
+  "deathplace": "Edmonton",
+  "enwiki": "Charles Lamb",
+  "wikisource": "Author:Charles Lamb"
+ },
  "charles-wesley": {
   "name": "Charles Wesley",
   "sort_name": "Wesley, Charles",
@@ -598,6 +610,18 @@
   "deathplace": "Dorking",
   "enwiki": "George Meredith",
   "wikisource": "Author:George Meredith"
+ },
+ "george-peele": {
+  "name": "George Peele",
+  "sort_name": "Peele, George",
+  "born": 1556,
+  "died": 1596,
+  "wikidata": "Q704626",
+  "description": "English poet and dramatist (1556-1596)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "George Peele",
+  "wikisource": "Author:George Peele"
  },
  "george-sterling": {
   "name": "George Sterling",

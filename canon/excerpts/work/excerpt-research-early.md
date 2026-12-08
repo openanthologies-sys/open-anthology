@@ -1,0 +1,27 @@
+# Excerpt research, part "early": resume note (paused on the owner's instruction)
+
+Worktree: core-100-560850. Nothing committed. My files:
+- canon/excerpts/proposals-early.toml (30 [[excerpt]] records; status = proposed when there is a checked locator and evidence, draft otherwise)
+- canon/excerpts/proposals-early.md (review table)
+- canon/excerpts/work/: lib.py (helpers: L(book) = pg_body lines or IA OCR; anth() evidence strings; skmap/gmap map anthology first/last lines into a copy-text and compute printed line numbers; pgloc() builds the locator and check_loc() runs ebook_workshop.extract on it; cand()/rec() append to results.jsonl), the work scripts (ch2-ch7 Chaucer, gw Gower, pp Piers, ly Layamon, wl Wallace, hn Henryson, lg Lydgate, hs Mannyng/Launfal, am Amoretti), results.jsonl, gen.py (regenerates the .toml/.md from results.jsonl). Run from that folder with PYTHONIOENCODING=utf-8; lib.py inserts the worktree into sys.path. Scripts append to results.jsonl, so re-running one duplicates its records: delete them first.
+
+## Done (records in the toml)
+- Chaucer: general-prologue (exists in works.csv, Q1090878): 1-308 (Baldwin + Ward), Parson 477-528, Prioress 118-150. knights-tale: 1033-1122, temples 1918-2030, Arcite's farewell 2765-2782. wife-of-baths-tale: PRINT WHOLE (tale 857-1264 = 408 lines), alt. gentillesse 1109-1176 (evidence weak: one-line quotation). troilus: I 148-259, II 596-679, V 1800-1855 (overlaps the OBEV "Love Unfeigned"). book-of-the-duchess 291-343. house-of-fame II 600-668, III 1091-1108. Copy-texts Skeat PG #22120 (DP), #44833, #45027, #43089: Skeat's interleaved variant notes, side-notes and stanza numbers need dropping by the importer.
+- Gower (PG #266 Macaulay text, not DP-credited): Alexander and the pirate III 2363-2417; Coffers V 2273-2390; Aeson V 3945-4174. Ward's Prologue extract is a different recension, not mapped.
+- Piers (Wright PG #43660/43661, half-line numbering): Prologue whole; XVIII opening; XVIII Mercy and Truth to end.
+- Layamon: Hall PG #26413 Hengest and Horsa (Caligula lines 1-299; Otho blocks interleaved). Mason #14305 is prose.
+- Wallace (Jamieson PG #49580, DP): XI 1305-1406 death; V 145-294; I 181-448.
+- Henryson (2 passages), Siege of Thebes (Skeat Specimens II 1065-1418), Handlyng Synne (Pers the Usurer): evidence only, no copy-text (draft). Troy Book, Sir Launfal: no evidence, recommend parking.
+- Already imported whole (no excerpt needed): Deserted Village 432 lines, Vanity of Human Wishes 371, Christabel 677 (non-blank lines in the poem files).
+
+## In progress
+- Amoretti: am.py was STOPPED UNFINISHED (TaskStop, no output written; amoretti.json does not exist). It was running when paused (matches each sonnet's first line in Child's Spenser PG #10602, DP, against all anthologies; writes amoretti.json in the scratchpad, not copied). Next step: re-run am.py, rank sonnets by anthology count (Alden cites LXXV; Home Book 2619-2622 "Sonnets from Amoretti"), record each sonnet with pgloc on 10602.
+
+## Not started (next steps)
+- Wroth (no PG; check Wikisource), Lanier (Wikisource "Salve Deus Rex Judaeorum" exists), Poly-Olbion (Ward vol. 1 "Extract from Polyolbion" p.535, Alden ll. 1-12; no PG copy found), Hero and Leander (Ward "Extracts from the First Sestiad"; Alden ll. 17-26; copy PG #18781 or #21262 DP).
+- Milton PL/PR (Ward vol. 2 extracts list at OCR line ~703/711; Beers "[From Paradise Lost]" x2; Alden PL I 544-587, II 618ff, VII 399-416; WBP vol. 4/8; Macmillan series lists "Paradise Lost, Books I and II").
+- Dryden Absalom (Ward vol. 2 Achitophel/Zimri, Beers, Alden 150-179), Hudibras (Ward vol. 2, WBP vol. 4/9, PG #4937), Pope Rape (Bernbaum prints it whole: check count), Essay on Man (Bernbaum "From", Ontario 1886, WBP 4), Essay on Criticism (Bernbaum, Baldwin, Alden 337-361), Young (Bernbaum NIGHT-THOUGHTS, WBP 4 Night VI; PG #33156 DP), Blair (Bernbaum "From The Grave"; PG #8695 DP), Cowper Task (Beers x2, Bernbaum, WBP 3/8, Alden VI 295-320).
+- Romantic: Marmion, Lady of the Lake, Don Juan, Childe Harold, Mazeppa. Hits already located: Beers [From Marmion]/[From Childe Harold]; WBP vol. 8 Childe Harold II and III, Don Juan III, Lady of the Lake II and VI, Marmion VI; WBP vol. 3 Lady of the Lake III; Home Book 2620 "From Marmion", 2621 "From Childe Harold"; Lyra Heroica Marmion and Lady of the Lake; Patriotic Song notes; Ontario 1911 Marmion/Lady of the Lake; Fuess #42058 prints Mazeppa (check whole; line count). Coordinator: use Coleridge/Prothero Byron vols (#25340 Childe Harold, #18762 Don Juan, DP) and prefer spans whose footnotes fall outside; look for the Isles of Greece (DJ III) and Ocean stanzas (CH IV).
+
+## Anthologies fetched (cached) and usefulness
+Most useful: Ward, The English Poets vols. 1-4 (archive.org OCR: englishpoetssele0[1-4]warduoft; contents lists name each extract); Beers #11618; Baldwin #30235; Alden #32262 (short cited specimens with line numbers); Gilfillan #9667 (Piers, Gower, Wallace, Henryson); Morris & Skeat pt. 2 and Morris pt. 1, Skeat Specimens 1394-1579 (archive.org OCR); Hall #26413; Bernbaum #10161; World's Best Poetry #12759/#12924/#16786/#43223. Little use for this part: OBEV #66619, Golden Treasury #19221, Lyra Heroica #19316 (Scott only), Five English Poets #13535, Trench #55496, Parton #6652, Eyre-Todd #49790, Patriotic Song #52133, Pollard #30851, Fuess #42058 (Mazeppa), Ontario readers #19923/#22795, Poems Every Child #16436, #1304, Chaucer for Children #43984 (prose retelling).

@@ -11,14 +11,14 @@
 # pub_evidence = "wikidata:Q19097017 P577"
 # tier = "first-500"
 
-# HELD (see first-500-victorian-r2-held.txt): an illustration caption inside the poem
-# [[poem]]
-# poet = "james-whitcomb-riley"
-# work_id = "james-whitcomb-riley/the-raggedy-man"
-# copy = "gutenberg:9777#start=O%20The%20Raggedy%20Man%21%20He%20works%20fer%20Pa%3B&end=Raggedy%21%20Raggedy%21%20Raggedy%20Man%21&end_occurrence=4&title=THE%20RAGGEDY%20MAN"
-# witnesses = []
-# wikidata = "Q7759275"
-# published = 1905
-# pub_evidence = "by 1905: title page of the copy-text edition, PG #9777 (transcribed title page: Copyright 1890, 1896, 1898 and 1905)"
-# tier = "first-500"
+# Re-imported 2026-12-08 after the normalizer dropped [Illustration] blocks (9cf3a1f)
+[[poem]]
+poet = "james-whitcomb-riley"
+work_id = "james-whitcomb-riley/the-raggedy-man"
+copy = "gutenberg:9777#start=O%20The%20Raggedy%20Man%21%20He%20works%20fer%20Pa%3B&end=Raggedy%21%20Raggedy%21%20Raggedy%20Man%21&end_occurrence=4&title=THE%20RAGGEDY%20MAN"
+witnesses = []
+wikidata = "Q7759275"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, PG #9777 (transcribed title page: Copyright 1890, 1896, 1898 and 1905)"
+tier = "first-500"
 

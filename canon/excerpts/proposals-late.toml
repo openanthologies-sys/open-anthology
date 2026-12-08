@@ -1,0 +1,745 @@
+# DRAFT: excerpt research, late works (paused 2026-12-08). Every entry status = "draft"; see work/ and the resume note.
+# first_line_number counts non-blank lines of the work text named in `numbered_in`, section headings and speaker labels excluded.
+# Evidence first/last are the anthology's lines that matched by code (cluster ends), not yet trimmed to the anthology's own excerpt bounds.
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/evangeline"
+rank = 1
+passage = "lines 524-665 (section label not yet resolved)"
+lines = 142
+first_line_number = 524
+numbered_in = "the imported poem's body (anthology/poems/henry-wadsworth-longfellow/evangeline.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #47476 Stevenson, Poems of American History (1908)"
+evidence = [
+  "PG #47476 Stevenson, Poems of American History (1908): near heading '[October 8, 1755]'; first 'Four times the sun had risen and set; and now on the fifth day'; last 'Leaving behind them the dead on the shore, and the village in ruins.' (source lines 12553-12651; 78 lines matched; work lines 524-665)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/evangeline"
+rank = 2
+passage = "lines 809-887 (section label not yet resolved)"
+lines = 79
+first_line_number = 809
+numbered_in = "the imported poem's body (anthology/poems/henry-wadsworth-longfellow/evangeline.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR); PG #11122 Martin, Choice Specimens of American Literature (1874)"
+evidence = [
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'slight undulations'; first 'Made by the passing oars, and, resplendent'; last 'With such a prelude as this, and hearts' (source lines 24510-24620; 35 lines matched; work lines 809-883)",
+  "PG #11122 Martin, Choice Specimens of American Literature (1874): near heading '=_369._= SONG OF THE MOCKING-BIRD, AT SUNSET.'; first 'Softly the evening came. The sun, from the western horizon,'; last 'Sounds of a horn they heard, and the distant lowing of cattle.' (source lines 17956-17986; 22 lines matched; work lines 864-887)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/evangeline"
+rank = 3
+passage = "lines 1298-1380 (section label not yet resolved)"
+lines = 83
+first_line_number = 1298
+numbered_in = "the imported poem's body (anthology/poems/henry-wadsworth-longfellow/evangeline.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'THE FINDING OF GABRIEL'; first 'Then it came to pass that a pestilence fell'; last 'Meekly she bowed her own, and murmured,' (source lines 24645-24901; 80 lines matched; work lines 1298-1380)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-greenleaf-whittier/snow-bound-a-winter-idyl"
+rank = 1
+passage = "lines 1-65 (section label not yet resolved)"
+lines = 65
+first_line_number = 1
+numbered_in = "the imported poem's body (anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #11122 Martin, Choice Specimens of American Literature (1874); IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "PG #11122 Martin, Choice Specimens of American Literature (1874): near heading '=_374._= DESCRIPTION OF A SNOW STORM.'; first 'The sun that brief December day'; last 'A universe of sky and snow!' (source lines 18205-18249; 39 lines matched; work lines 1-53)",
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'THE WORLD TRANSFORMED'; first 'Unwarmed by any sunset light'; last 'Of Pisa's leaning miracle.' (source lines 27454-27507; 34 lines matched; work lines 31-65)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-greenleaf-whittier/snow-bound-a-winter-idyl"
+rank = 2
+passage = "lines 155-211 (section label not yet resolved)"
+lines = 57
+first_line_number = 155
+numbered_in = "the imported poem's body (anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR); PG #30559 Baldwin & Bender, Eighth Reader (1911)"
+evidence = [
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'FIRELIGHT'; first 'Shut in from all the world without,'; last 'And Love can never lose its own !' (source lines 27512-27593; 55 lines matched; work lines 155-211)",
+  "PG #30559 Baldwin & Bender, Eighth Reader (1911): near heading 'A WINTER EVENING IN OLD NEW ENGLAND'; first 'Shut in from all the world without,'; last 'Could quench our hearth-fire's ruddy glow.' (source lines 2256-2281; 21 lines matched; work lines 155-178)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-greenleaf-whittier/snow-bound-a-winter-idyl"
+rank = 3
+passage = "lines 392-437 (section label not yet resolved)"
+lines = 46
+first_line_number = 392
+numbered_in = "the imported poem's body (anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'SISTER'; first 'As one who held herself a part'; last 'The welcome of thy beckoning hand ?' (source lines 27637-27700; 44 lines matched; work lines 392-437)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "arthur-hugh-clough/the-bothie-of-tober-na-vuolich"
+rank = 1
+passage = "lines 549-613 (section label not yet resolved)"
+lines = 65
+first_line_number = 549
+numbered_in = "the imported poem's body (anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'THE BATHERS'; first 'THERE is a stream, I name not its name,'; last 'Seated on slab by the margin, the Piper,' (source lines 36526-36724; 52 lines matched; work lines 549-613)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "arthur-hugh-clough/the-bothie-of-tober-na-vuolich"
+rank = 2
+passage = "lines 1726-1783 (section label not yet resolved)"
+lines = 58
+first_line_number = 1726
+numbered_in = "the imported poem's body (anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #34224 Warner (ed.), Library of the World's Best Literature vol. 9 (1896)"
+evidence = [
+  "PG #34224 Warner (ed.), Library of the World's Best Literature vol. 9 (1896): near heading '\"The Chartist, the poet, the eloquent speaker.\"]'; first 'What I said at Balloch has truth in it; only distorted.'; last 'Let us to Providence trust, and abide and work in our stations.' (source lines 15496-15558; 46 lines matched; work lines 1726-1783)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "arthur-hugh-clough/the-bothie-of-tober-na-vuolich"
+rank = 3
+passage = "lines 1822-1847 (section label not yet resolved)"
+lines = 26
+first_line_number = 1822
+numbered_in = "the imported poem's body (anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #32262 Alden, English Verse (1903)"
+evidence = [
+  "PG #32262 Alden, English Verse (1903): near heading ''Vanity, verily; yea, it is vanity, let me forsake it!'\"'; first 'But as the light of day enters some populous city,'; last 'Seems reaccepted, resumed to Primal Nature and Beauty.' (source lines 12669-12689; 19 lines matched; work lines 1822-1847)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "algernon-charles-swinburne/tristram-of-lyonesse"
+rank = 1
+passage = "lines 261-280 (section label not yet resolved)"
+lines = 20
+first_line_number = 261
+numbered_in = "the imported poem's body (anthology/poems/algernon-charles-swinburne/tristram-of-lyonesse.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #32262 Alden, English Verse (1903)"
+evidence = [
+  "PG #32262 Alden, English Verse (1903): near heading '(BROWNING: _Sordello_, ii. 1-12. 1840.)'; first 'Above the stem a gilded swallow shone,'; last 'The springs of unimaginable eyes.' (source lines 7932-7951; 20 lines matched; work lines 261-280)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "algernon-charles-swinburne/tristram-of-lyonesse"
+rank = 2
+passage = "lines 3386-3397 (section label not yet resolved)"
+lines = 12
+first_line_number = 3386
+numbered_in = "the imported poem's body (anthology/poems/algernon-charles-swinburne/tristram-of-lyonesse.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #32262 Alden, English Verse (1903)"
+evidence = [
+  "PG #32262 Alden, English Verse (1903): near heading '(SWINBURNE: _Tristram of Lyonesse; the Sailing of the Swallow_.)'; first 'The huge high presence, red as earth's first race,'; last 'Whose strength was as the shadow of death on all that land.' (source lines 7955-7966; 12 lines matched; work lines 3386-3397)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "james-russell-lowell/a-fable-for-critics"
+rank = 1
+passage = "lines 524-573 (section label not yet resolved)"
+lines = 50
+first_line_number = 524
+numbered_in = "the imported poem's body (anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #3650 Carhart (ed.), Selections from American Poetry; PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904)"
+evidence = [
+  "PG #3650 Carhart (ed.), Selections from American Poetry: near heading 'I. Emerson.'; first '\"There comes Emerson first, whose rich words, every one,'; last 'But you can't help suspecting the whole a post mortem.' (source lines 9106-9140; 30 lines matched; work lines 524-573)",
+  "PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904): near heading 'RALPH WALDO EMERSON.'; first 'A Greek head on right Yankee shoulders, whose range'; last 'E. sits in a mystery calm and intense,' (source lines 14697-14715; 15 lines matched; work lines 546-590)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "james-russell-lowell/a-fable-for-critics"
+rank = 2
+passage = "lines 1294-1333 (section label not yet resolved)"
+lines = 40
+first_line_number = 1294
+numbered_in = "the imported poem's body (anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #3650 Carhart (ed.), Selections from American Poetry; PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904)"
+evidence = [
+  "PG #3650 Carhart (ed.), Selections from American Poetry: near heading 'VI. Poe and Longfellow.'; first '\"There comes Poe, with his raven, like Barnaby Rudge,'; last 'As quiet and chaste as the author's own life.' (source lines 9294-9322; 26 lines matched; work lines 1294-1333)",
+  "PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904): near heading 'EDGAR ALLAN POE.'; first 'There comes Poe, with his raven, like Barnaby Rudge,'; last 'But the heart somehow seems all squeezed out by the mind.' (source lines 14721-14726; 6 lines matched; work lines 1294-1299)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "james-russell-lowell/a-fable-for-critics"
+rank = 3
+passage = "lines 872-911 (section label not yet resolved)"
+lines = 40
+first_line_number = 872
+numbered_in = "the imported poem's body (anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #3650 Carhart (ed.), Selections from American Poetry; PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904)"
+evidence = [
+  "PG #3650 Carhart (ed.), Selections from American Poetry: near heading 'II. Bryant.'; first '\"There is Bryant, as quiet, as cool, and as dignified,'; last 'When to look but a protest in silence was brave;' (source lines 9145-9202; 48 lines matched; work lines 811-911)",
+  "PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904): near heading 'JOHN GREENLEAF WHITTIER.'; first 'There is Whittier, whose swelling and vehement heart'; last 'And hitting his foes with the mallet of Thor.' (source lines 14731-14743; 10 lines matched; work lines 872-900)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "james-thomson/city-of-dreadful-night"
+rank = 1
+passage = "lines 1040-1123 (section label not yet resolved)"
+lines = 84
+first_line_number = 1040
+numbered_in = "the imported poem's body (anthology/poems/james-thomson/the-city-of-dreadful-night.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'FROM \"THE CITY OF DREADFUL NIGHT \"'; first 'ANEAR the centre of that northern crest'; last 'And confirmation of the old despair.' (source lines 62657-62849; 65 lines matched; work lines 1040-1123)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "james-thomson/city-of-dreadful-night"
+rank = 2
+passage = "lines 43-49 (section label not yet resolved)"
+lines = 7
+first_line_number = 43
+numbered_in = "the imported poem's body (anthology/poems/james-thomson/the-city-of-dreadful-night.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #32262 Alden, English Verse (1903)"
+evidence = [
+  "PG #32262 Alden, English Verse (1903): near heading '_ababccb_'; first 'The City is of Night; perchance of Death,'; last 'For it dissolveth in the daylight fair.' (source lines 3891-3897; 7 lines matched; work lines 43-49)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "matthew-arnold/sohrab-and-rustum"
+rank = 1
+passage = "lines 453-526 (section label not yet resolved)"
+lines = 74
+first_line_number = 453
+numbered_in = "the imported poem's body (anthology/poems/matthew-arnold/sohrab-and-rustum.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR); PG #19316 Henley, Lyra Heroica (1891); PG #43223 Carman (ed.), The World's Best Poetry vol. 9 (1904)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'star,'; first 'The baleful sign of fevers ; dust had soil'd'; last 'Sprang in a thousand shivers on the helm,' (source lines 37534-37679; 41 lines matched; work lines 453-512)",
+  "PG #19316 Henley, Lyra Heroica (1891): near heading 'THE DUEL'; first 'He spoke, and Sohrab kindled at his taunts,'; last 'Emerge, and shine upon the Aral Sea.' (source lines 9503-9945; 402 lines matched; work lines 470-892)",
+  "PG #43223 Carman (ed.), The World's Best Poetry vol. 9 (1904): near heading 'He spake; and Rustum answered not, but hurled'; first 'His spear. Down from the shoulder, down it came--'; last 'And darkened all; and a cold fog, with night,' (source lines 1374-1792; 385 lines matched; work lines 399-867)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "matthew-arnold/sohrab-and-rustum"
+rank = 2
+passage = "lines 875-892 (section label not yet resolved)"
+lines = 18
+first_line_number = 875
+numbered_in = "the imported poem's body (anthology/poems/matthew-arnold/sohrab-and-rustum.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #32262 Alden, English Verse (1903); IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR); PG #19316 Henley, Lyra Heroica (1891)"
+evidence = [
+  "PG #32262 Alden, English Verse (1903): near heading 'pp. 216, 217.)'; first 'But the majestic river floated on,'; last 'Emerge, and shine upon the Aral Sea.' (source lines 9178-9195; 13 lines matched; work lines 875-892)",
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'OXUS'; first 'But the majestic river floated on,'; last 'In his high mountain-cradle in Pamere,' (source lines 37726-37751; 10 lines matched; work lines 875-887)",
+  "PG #19316 Henley, Lyra Heroica (1891): near heading 'THE DUEL'; first 'He spoke, and Sohrab kindled at his taunts,'; last 'Emerge, and shine upon the Aral Sea.' (source lines 9503-9945; 402 lines matched; work lines 470-892)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "matthew-arnold/tristram-and-iseult"
+rank = 1
+passage = "lines 529-563 (section label not yet resolved)"
+lines = 35
+first_line_number = 529
+numbered_in = "the imported poem's body (anthology/poems/matthew-arnold/tristram-and-iseult.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #12788 Warner (ed.), Library of the World's Best Literature vol. 2 (1896)"
+evidence = [
+  "PG #12788 Warner (ed.), Library of the World's Best Literature vol. 2 (1896): near heading 'on the arras above the dead lovers:--'; first '\"A stately huntsman, clad in green,'; last 'O hunter! and without a fear' (source lines 16640-16651; 9 lines matched; work lines 529-563)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "walt-whitman/song-of-myself"
+rank = 1
+passage = "lines 895-926 (section label not yet resolved)"
+lines = 32
+first_line_number = 895
+numbered_in = "the imported poem's body (anthology/poems/walt-whitman/song-of-myself.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #19316 Henley, Lyra Heroica (1891); IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "PG #19316 Henley, Lyra Heroica (1891): near heading 'A SEA-FIGHT'; first 'Would you hear of an old-time sea-fight?'; last 'Toward twelve, there in the beams of the moon, they surrender to us.'' (source lines 9091-9144; 25 lines matched; work lines 895-926)",
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'shots under the water,'; first 'On our lower gun-deck two large pieces'; last 'Toward twelve there in the beams of the' (source lines 40653-40720; 21 lines matched; work lines 904-926)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "walt-whitman/song-of-myself"
+rank = 2
+passage = "lines 100-130 (section label not yet resolved)"
+lines = 31
+first_line_number = 100
+numbered_in = "the imported poem's body (anthology/poems/walt-whitman/song-of-myself.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR); PG #16436 Burt (ed.), Poems Every Child Should Know (1904)"
+evidence = [
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'to me with full hands ;'; first 'How could I answer the child ? I do not'; last 'And to die is different from what any one' (source lines 40366-40458; 27 lines matched; work lines 100-130)",
+  "PG #16436 Burt (ed.), Poems Every Child Should Know (1904): near heading 'You shall listen to all sides and filter them from yourself.'; first 'A child said, “_What is the grass?_” fetching it to me with full hands;'; last 'Bearing the owner’s name some way in the corners,' (source lines 11929-11936; 5 lines matched; work lines 99-104)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "walt-whitman/song-of-myself"
+rank = 3
+passage = "lines 1-37 (section label not yet resolved)"
+lines = 37
+first_line_number = 1
+numbered_in = "the imported poem's body (anthology/poems/walt-whitman/song-of-myself.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #16436 Burt (ed.), Poems Every Child Should Know (1904); IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "PG #16436 Burt (ed.), Poems Every Child Should Know (1904): near heading 'best lines.'; first 'I celebrate myself, and sing myself,'; last 'You shall listen to all sides and filter them from yourself.' (source lines 11901-11927; 17 lines matched; work lines 1-37)",
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'spear of summer grass.'; first 'My tongue, every atom of my blood, formed'; last 'Nature without check with original energy.' (source lines 40339-40359; 8 lines matched; work lines 6-13)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "g-k-chesterton/the-ballad-of-the-white-horse"
+rank = 1
+passage = "lines 2443-2589 (section label not yet resolved)"
+lines = 147
+first_line_number = 2443
+numbered_in = "the imported poem's body (anthology/poems/g-k-chesterton/the-ballad-of-the-white-horse.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #53206 Squire, Selections from Modern Poets (1921)"
+evidence = [
+  "PG #53206 Squire, Selections from Modern Poets (1921): near heading 'FROM THE BALLAD OF THE WHITE HORSE'; first 'Far northward and far westward'; last 'And the King took London Town.' (source lines 2292-2467; 135 lines matched; work lines 2443-2589)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-song-of-hiawatha"
+rank = 1
+passage = "lines 646-807 (section label not yet resolved)"
+lines = 162
+first_line_number = 646
+numbered_in = "Wikisource scan pages, held locator in canon/imports/first-500-victorian-r2-held.txt (normalized body: work/hiawatha.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #16436 Burt (ed.), Poems Every Child Should Know (1904); PG #1490 The New McGuffey Fourth Reader; PG #1490 The New McGuffey Fourth Reader"
+evidence = [
+  "PG #16436 Burt (ed.), Poems Every Child Should Know (1904): near heading 'poet’s house. (1807-82.)'; first 'By the shores of Gitche Gumee,'; last 'Called them “Hiawatha’s Brothers.”' (source lines 3588-3690; 93 lines matched; work lines 646-740)",
+  "PG #1490 The New McGuffey Fourth Reader: near heading 'BY HENRY WADSWORTH LONGFELLOW.'; first 'By the shores of Gitche Gumee,'; last '\"Do not shoot us, Hiawatha!\"' (source lines 2821-2946; 109 lines matched; work lines 646-759)",
+  "PG #1490 The New McGuffey Fourth Reader: near heading 'Sang the robin, sang the bluebird,'; first '\"Do not shoot us, Hiawatha!\"'; last 'As he bore the red deer homeward.' (source lines 2948-2992; 39 lines matched; work lines 759-807)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-song-of-hiawatha"
+rank = 2
+passage = "lines 4833-4937 (section label not yet resolved)"
+lines = 105
+first_line_number = 4833
+numbered_in = "Wikisource scan pages, held locator in canon/imports/first-500-victorian-r2-held.txt (normalized body: work/hiawatha.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #16786 Carman (ed.), The World's Best Poetry vol. 3 (1904); IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR)"
+evidence = [
+  "PG #16786 Carman (ed.), The World's Best Poetry vol. 3 (1904): near heading 'FROM \"THE SONG OF HIAWATHA.\"'; first 'All day long roved Hiawatha'; last 'To the Land of the Hereafter!\"' (source lines 11073-11177; 98 lines matched; work lines 4833-4937)",
+  "IA americanantholog00steduoft Stedman, An American Anthology 1787-1900 (Houghton Mifflin, 1901 printing per IA metadata; OCR): near heading 'THE DEATH OF MINNEHAHA'; first 'All day long roved Hiawatha'; last 'To the Land of the Hereafter ! \"' (source lines 24940-25079; 100 lines matched; work lines 4833-4937)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-song-of-hiawatha"
+rank = 3
+passage = "lines 1582-1693 (section label not yet resolved)"
+lines = 112
+first_line_number = 1582
+numbered_in = "Wikisource scan pages, held locator in canon/imports/first-500-victorian-r2-held.txt (normalized body: work/hiawatha.txt)"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #49339 Judson & Bender, Graded Literature Readers, Fourth Book (1900); PG #10811 De La Salle Fifth Reader (revised edition 1922)"
+evidence = [
+  "PG #49339 Judson & Bender, Graded Literature Readers, Fourth Book (1900): near heading '[Illustration]'; first '\"Give me of your bark, O Birch Tree!'; last 'Veered to right or left at pleasure.' (source lines 2956-3067; 105 lines matched; work lines 1582-1693)",
+  "PG #10811 De La Salle Fifth Reader (revised edition 1922): near heading 'THE BIRCH CANOE.'; first '\"Give me of your bark, O Birch Tree!'; last 'Like a yellow water lily.' (source lines 4301-4400; 97 lines matched; work lines 1582-1687)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "elizabeth-barrett-browning/aurora-leigh"
+rank = 1
+passage = "lines 850-889 (section label not yet resolved)"
+lines = 40
+first_line_number = 850
+numbered_in = "PG #56621 (1857 London edition, DP-credited), body lines 94-11858"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR); PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'THE POETS'; first 'I had found the secret of a garret-room'; last 'And that 's the measure of an angel, says' (source lines 25635-25704; 31 lines matched; work lines 850-889)",
+  "PG #12925 Carman (ed.), The World's Best Poetry vol. 10 (1904): near heading 'READING.'; first 'I had found the secret of a garret room'; last 'An hour before the sun would let me read!' (source lines 15615-15625; 11 lines matched; work lines 850-860)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "elizabeth-barrett-browning/aurora-leigh"
+rank = 2
+passage = "lines 29-63 (section label not yet resolved)"
+lines = 35
+first_line_number = 29
+numbered_in = "PG #56621 (1857 London edition, DP-credited), body lines 94-11858"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'MOTHERLESS'; first 'I WRITE. My mother was a Florentine,'; last 'And not as wisely, since less foolishly ;' (source lines 25542-25602; 30 lines matched; work lines 29-63)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "elizabeth-barrett-browning/aurora-leigh"
+rank = 3
+passage = "lines 997-1054 (section label not yet resolved)"
+lines = 58
+first_line_number = 997
+numbered_in = "PG #56621 (1857 London edition, DP-credited), body lines 94-11858"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'THE FERMENT OF NEW WINE'; first 'And so, like most young poets, in a flush'; last 'With less complacence.' (source lines 25709-25824; 48 lines matched; work lines 997-1054)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "coventry-patmore/the-angel-in-the-house"
+rank = 1
+passage = "lines 3573-3621 (section label not yet resolved)"
+lines = 49
+first_line_number = 3573
+numbered_in = "PG #4099 (Cassell 1891, transcribed by David Price; not DP), body lines 230-5190"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #2620 Stevenson (ed.), The Home Book of Verse vol. 2; PG #66619 Quiller-Couch, Oxford Book of English Verse (1900); IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "PG #2620 Stevenson (ed.), The Home Book of Verse vol. 2: near heading 'From \"The Angel in the House\"'; first 'Why, having won her, do I woo?'; last 'She's not and never can be mine.' (source lines 31600-31631; 30 lines matched; work lines 3573-3604)",
+  "PG #66619 Quiller-Couch, Oxford Book of English Verse (1900): near heading '_760._ _The Married Lover_'; first 'Why, having won her, do I woo?'; last 'She’s not and never can be mine.' (source lines 34297-34328; 32 lines matched; work lines 3573-3604)",
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'THE MARRIED LOVER'; first 'Why, having won her, do I woo ?'; last 'And more to-day than yesterday.' (source lines 39445-39525; 43 lines matched; work lines 3573-3621)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "coventry-patmore/the-angel-in-the-house"
+rank = 2
+passage = "lines 560-632 (section label not yet resolved)"
+lines = 73
+first_line_number = 560
+numbered_in = "PG #4099 (Cassell 1891, transcribed by David Price; not DP), body lines 230-5190"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #2619 Stevenson (ed.), The Home Book of Verse vol. 1"
+evidence = [
+  "PG #2619 Stevenson (ed.), The Home Book of Verse vol. 1: near heading 'THE ROSE OF THE WORLD'; first 'Lo, when the Lord made North and South,'; last 'To profit so by Eden's blame.' (source lines 19713-19793; 62 lines matched; work lines 560-632)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "coventry-patmore/the-angel-in-the-house"
+rank = 3
+passage = "lines 932-999 (section label not yet resolved)"
+lines = 68
+first_line_number = 932
+numbered_in = "PG #4099 (Cassell 1891, transcribed by David Price; not DP), body lines 230-5190"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR)"
+evidence = [
+  "IA victorianantholo00steduoft Stedman, A Victorian Anthology 1837-1895 (Houghton Mifflin, c1895; OCR): near heading 'THE DEAN'S CONSENT'; first 'THE Ladies rose. I held the door,'; last 'A vague, faint augury of despair.' (source lines 39212-39323; 52 lines matched; work lines 932-999)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-courtship-of-miles-standish"
+rank = 1
+passage = "lines 495-539 (section label not yet resolved)"
+lines = 45
+first_line_number = 495
+numbered_in = "PG #54414 (1905 Chicago edition, no producer credit), body lines 35-1460"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #47476 Stevenson, Poems of American History (1908)"
+evidence = [
+  "PG #47476 Stevenson, Poems of American History (1908): near heading '[April 1, 1622]'; first 'Meanwhile the choleric Captain strode wrathful away to the council,'; last 'Winding his sinuous way in the dark to the depths of the forest.' (source lines 7483-7527; 43 lines matched; work lines 495-539)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-courtship-of-miles-standish"
+rank = 2
+passage = "lines 810-921 (section label not yet resolved)"
+lines = 112
+first_line_number = 810
+numbered_in = "PG #54414 (1905 Chicago edition, no producer credit), body lines 35-1460"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #47476 Stevenson, Poems of American History (1908)"
+evidence = [
+  "PG #47476 Stevenson, Poems of American History (1908): near heading '* * * * *'; first 'Meanwhile the stalwart Miles Standish was marching steadily northward,'; last 'All who beheld it rejoiced, and praised the Lord, and took courage.' (source lines 7636-7727; 76 lines matched; work lines 810-921)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "henry-wadsworth-longfellow/the-courtship-of-miles-standish"
+rank = 3
+passage = "lines 1-41 (section label not yet resolved)"
+lines = 41
+first_line_number = 1
+numbered_in = "PG #54414 (1905 Chicago edition, no producer credit), body lines 35-1460"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #19721 The Literary World Seventh Reader (1919)"
+evidence = [
+  "PG #19721 The Literary World Seventh Reader (1919): near heading 'I'; first 'In the Old Colony days, in Plymouth the land of the Pilgrims,'; last 'Eighteen shillings a month, together with diet and pillage,' (source lines 1416-1454; 33 lines matched; work lines 1-41)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-henry-newman/the-dream-of-gerontius"
+rank = 1
+passage = "lines 806-824 (section label not yet resolved)"
+lines = 19
+first_line_number = 806
+numbered_in = "PG #48927 (Egan school edition, 1903 copyright, DP-credited), body lines 708-1897"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #23673 The St. Gregory Hymnal (1920)"
+evidence = [
+  "PG #23673 The St. Gregory Hymnal (1920): near heading '2.'; first 'O loving wisdom of our God!'; last 'Should teach His brethren and inspire' (source lines 7645-7671; 17 lines matched; work lines 806-824)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-masefield/the-everlasting-mercy"
+rank = 1
+passage = "lines 266-333 (section label not yet resolved)"
+lines = 68
+first_line_number = 266
+numbered_in = "PG #41467 (Sidgwick & Jackson 1913 impression; Al Haines), body lines 88-1888"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #61286 Masefield, Selected Poems (1922)"
+evidence = [
+  "PG #61286 Masefield, Selected Poems (1922): near heading 'THE SCALLENGE'; first 'The moonlight shone on Cabbage Walk,'; last 'Who’d some day pass that way to burial.' (source lines 614-674; 58 lines matched; work lines 266-333)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""
+
+[[excerpt]]
+status = "draft"
+work_id = "john-masefield/the-everlasting-mercy"
+rank = 2
+passage = "lines 1671-1690 (section label not yet resolved)"
+lines = 20
+first_line_number = 1671
+numbered_in = "PG #41467 (Sidgwick & Jackson 1913 impression; Al Haines), body lines 88-1888"
+excerpt_of = ""  # whole work title, from the poem file / works.csv when finalized
+excerpt_evidence = "PG #61286 Masefield, Selected Poems (1922)"
+evidence = [
+  "PG #61286 Masefield, Selected Poems (1922): near heading 'EPILOGUE'; first 'How swift the summer goes,'; last 'That I may flower to men.' (source lines 682-702; 18 lines matched; work lines 1671-1690)",
+]
+leads = []
+copy = ""  # next step: work/passage.py computes the sub-locator and verifies it by extract()
+edition = ""
+level_estimate = ""
+notes = ""

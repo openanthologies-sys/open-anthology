@@ -418,3 +418,107 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
              "|---|---|---|---|---|---|---|---|---|"] + rows
     out.with_name(out.stem + "-review.md").write_text("\n".join(table) + "\n", encoding="utf-8", newline="\n")
     return {"searched": len(todo), "found": len(by), "written": taken, "skipped": len(skipped)}
+
+
+# --- the indexed anthologies as copy-texts -----------------------------------------------------
+
+def anthology_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "") -> dict:
+    """Point each work at its place in an indexed anthology whose PG file credits Distributed
+    Proofreaders, from the anthology's own index (canon/signals/<anthology>.csv): the start anchor is
+    the file's line at the indexed position, the end anchor the index's last line (both copied by
+    code), and the span must stop before the next indexed poem. Writes a batch TOML and a review
+    table like ``write_batch``; the edition records must already exist (sources/editions.toml or
+    canon/imports/*-editions.toml) and carry ``proofread``."""
+    import json
+    import tomllib
+    import urllib.parse as up
+    from pathlib import Path
+
+    from .canon import CANON, INDEXERS, SIGNALS, first_line_key, pg_number, read_csv
+    from .extract import _find, pg_body
+    from .fetch import pg_text
+    from .importer import load_editions
+
+    out = Path(out)
+    works = {r["work_id"]: r for r in read_csv(CANON / "works.csv")}
+    editions = load_editions()
+    printed = tomllib.loads((CANON / "signal-sources.toml").read_text(encoding="utf-8")).get("printed", {})
+    index = {name: read_csv(SIGNALS / f"{name}.csv") for name in INDEXERS}
+    bodies: dict[str, list[str]] = {}
+    E = [f"# Copy-texts pointed in indexed anthologies by `locate.anthology_batch` ({len(work_ids)} works).",
+         "# Anchors are source lines copied by code. Review table: " + out.with_name(out.stem + "-review.md").name, ""]
+    rows, taken = [], 0
+    for wid in work_ids:
+        w = works.get(wid)
+        if not w:
+            continue
+        key = first_line_key(w["first_line"])[:30]
+        cands = []
+        for a in w.get("anthologies", "").split():
+            n = pg_number(a)
+            ed = editions.get(f"pg:{n}", {})
+            if a not in index or not ed.get("proofread"):
+                continue
+            rs = sorted(index[a], key=lambda r: int(r["line"] or 0))
+            for i, r in enumerate(rs):
+                if key and first_line_key(r["first_line"])[:30] == key and r.get("last_line"):
+                    cands.append((a, n, r, rs[i + 1] if i + 1 < len(rs) else None))
+        if not cands:
+            rows.append(f"| {wid} | none in a proofread indexed anthology | | | |")
+            continue
+        a, n, r, nxt = cands[0]
+        if n not in bodies:
+            _, text = pg_text(fetcher, n)
+            bodies[n] = pg_body(text)
+        L = bodies[n]
+        starts = _find(L, r["first_line"])
+        ends_all = _find(L, r["last_line"])
+        # the indexed position (file line numbers include the header; body lines do not)
+        guess = int(r["line"] or 0)
+        s = min(starts, key=lambda i: abs(i - guess), default=None) if starts else None
+        stop = None
+        if s is not None and nxt is not None:
+            nx = _find(L, nxt["first_line"], s + 1)
+            stop = nx[0] if nx else None
+        # the last line may be a refrain: its last occurrence before the next indexed poem
+        e = max((i for i in ends_all if s is not None and s <= i < (stop if stop is not None else s + 400)),
+                default=None)
+        if s is None or e is None or e - s > 400:
+            rows.append(f"| {wid} | {a} no. {r['n']} | anchors not found or span too long | | |")
+            continue
+        start, end = " ".join(L[s].split()), " ".join(L[e].split())
+        occ = [i for i in _find(L, start)].index(s) + 1
+        eocc = [i for i in _find(L, end, s)].index(e) + 1
+        frag = f"start={up.quote(start, safe='')}&end={up.quote(end, safe='')}"
+        if len(_find(L, start)) > 1:
+            frag += f"&occurrence={occ}"
+        if eocc > 1:
+            frag += f"&end_occurrence={eocc}"
+        taken += 1
+        rows.append(f"| {wid} | {a} no. {r['n']} | {e - s + 1} | {start[:35]!r} .. {end[:35]!r} | written |")
+        E += ["[[poem]]", f'poet = "{w["poet_slug"]}"', f'work_id = "{wid}"',
+              f"title = {json.dumps(r['title'], ensure_ascii=False)}",
+              f"title_evidence = {json.dumps('the heading of no. ' + r['n'] + f' in PG #{n} (canon/signals/{a}.csv)', ensure_ascii=False)}",
+              f'copy = "gutenberg:{n}#{frag}"']
+        wits = [f"gutenberg:{pg_number(o)}#first={up.quote(r2['first_line'], safe='')}"
+                for o in w.get("anthologies", "").split() if o != a and o in index
+                for r2 in index[o] if first_line_key(r2["first_line"])[:30] == key][:3]
+        E.append("witnesses = [" + ", ".join(json.dumps(x) for x in dict.fromkeys(wits)) + "]")
+        if w.get("wikidata"):
+            E.append(f'wikidata = "{w["wikidata"]}"')
+        if w.get("first_published") and w.get("pub_evidence"):
+            E += [f"published = {int(w['first_published'])}", f"pub_evidence = {json.dumps(w['pub_evidence'], ensure_ascii=False)}"]
+        elif a in printed:
+            y = int(printed[a]["year"])
+            E += [f"published = {y}", f"pub_evidence = {json.dumps(f'by {y}: printed in ' + printed[a]['evidence'], ensure_ascii=False)}"]
+        else:
+            E.append("# YEAR TO SOURCE")
+        if tier:
+            E.append(f'tier = "{tier}"')
+        E.append("")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("\n".join(E) + "\n", encoding="utf-8", newline="\n")
+    out.with_name(out.stem + "-review.md").write_text(
+        "| Work | Anthology | Lines | First .. last | |\n|---|---|---|---|---|\n" + "\n".join(rows) + "\n",
+        encoding="utf-8", newline="\n")
+    return {"works": len(work_ids), "written": taken}
