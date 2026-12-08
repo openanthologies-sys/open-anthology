@@ -23,6 +23,22 @@ class DraftTests(unittest.TestCase):
     def test_anchors_number_a_repeated_start(self):
         self.assertEqual(draft._anchors(CHUNKS, 6, 7)["occurrence"], "2")
 
+    def test_span_starts_at_first_of_equal_openings(self):
+        # an opening line that returns as a refrain: the poem starts at the first
+        self.assertEqual(draft._span(CHUNKS, "refrain line", "closing words", "Author")[0], 4)
+
+    def test_span_skips_layout_furniture(self):
+        chunks = ["alpha one", "beta two", "gamma three", "closing words here", "Layout 2", "NEXT HEADING", "x"]
+        self.assertEqual(draft._span(chunks, "alpha one", "closing words here", "Author"), (0, 3, False))
+
+    def test_phrase_folds_hyphens(self):
+        self.assertEqual(draft._phrase("Hog-Butcher for the World,"), '"Hog Butcher for the World"')
+
+    def test_index_pages_are_not_texts(self):
+        for t in ("The Golden Treasury/Index of First Lines", "Poems (Blake)/Contents", "Versions of The Tyger"):
+            self.assertTrue(draft._NOT_A_TEXT.search(t), t)
+        self.assertFalse(draft._NOT_A_TEXT.search("The Tyger (Blake)"))
+
     def test_se_author_alias(self):
         repos = {"alfred-lord-tennyson": ["alfred-lord-tennyson_poetry"], "john-keats": ["john-keats_poetry"]}
         self.assertEqual(draft._se_for(repos, "alfred-tennyson"), ["alfred-lord-tennyson_poetry"])

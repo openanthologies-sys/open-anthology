@@ -204,6 +204,16 @@ class NormalizeTests(unittest.TestCase):
                 'style="display:inline-block; inline-size:4em"></span>F. H.</p>')
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nLast test line!\n")
 
+    def test_gap_between_words_is_a_space(self):
+        gap = '<span class="wst-gap __gap" style="display:inline-block; inline-size:1em"></span>'
+        html = f"<p>First test line,<br />Echo{gap}echo{gap}echo</p>"
+        self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nEcho echo echo\n")
+
+    def test_drop_initial_image_joins_its_word(self):
+        html = ('<p><span><img alt="F" src="f.png" /></span>OR test words here,<br />'
+                'Last test line.</p>')
+        self.assertEqual(normalize.normalize(html, "ws-html"), "FOR test words here,\nLast test line.\n")
+
     def test_italic_margin_line_numbers_dropped(self):
         text = "First test line,\nLast test line?                           _70\n"
         self.assertEqual(normalize.normalize(text, "pg-text"), "First test line,\nLast test line?\n")

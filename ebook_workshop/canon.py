@@ -1192,7 +1192,16 @@ def wikidata_poems(fetcher: Fetcher) -> list[dict]:
         al = {q(x) for x in v.get("alangs", "").split()}
         ci = {q(x) for x in v.get("cits", "").split()}
         if wl:
-            basis = "P407" if wl & ENGLISH else ""
+            # the work's P407 is checked against the author: an item may give English for a
+            # translation (The Forest of Anykščiai, Akhundov's Eastern Poem). Where the author's
+            # languages (P1412) lack English, the work needs an English title (P1476) or an English
+            # Wikisource page (The Chaos, by a Dutch author); a work listing English among other
+            # languages (Lermontov's The Fugitive) needs an author from an English-speaking country.
+            en_text = bool(v.get("ws")) or ("title" in b and b["title"].get("xml:lang", "en").startswith("en"))
+            ok = bool(wl & ENGLISH) and (not al or bool(al & ENGLISH) or en_text)
+            if ok and not wl <= ENGLISH:
+                ok = not ci or bool(ci & ENGLISH_COUNTRIES)
+            basis = "P407" if ok else ""
         elif al:
             basis = "author P1412" if al & ENGLISH else ""
         else:

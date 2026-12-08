@@ -180,3 +180,13 @@ class LocateTests(unittest.TestCase):
 
         L = ["Test line one,", "Test line two.", "", "***", "", "NEXT POEM", "", "Other line."]
         self.assertEqual(_span(L, 0), (1, False))
+
+    def test_poet_books_title_is_not_a_forename(self):
+        from ebook_workshop.locate import poet_books
+
+        cat = [{"Language": "en", "Type": "Text", "Text#": "1", "Title": "Poems",
+                "Authors": "Byron, George Gordon Byron, Baron, 1788-1824"},
+               {"Language": "en", "Type": "Text", "Text#": "2", "Title": "Poems",
+                "Authors": "Byron, Henry James, 1835-1884"}]
+        self.assertEqual([r["Text#"] for r in poet_books(cat, "Lord Byron", "1788", "1824")], ["1"])
+        self.assertEqual(poet_books(cat, "George Byron", "1788", "1824")[0]["Text#"], "1")

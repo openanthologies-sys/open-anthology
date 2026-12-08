@@ -240,9 +240,15 @@ def extract_wspages(loc: Locator, fetcher: Fetcher) -> Excerpt:
     html = fetcher.get_json(url)["parse"]["text"]
     a, _, b = loc.place.partition("-")
     titles = [f"Page:{loc.source}/{n}" for n in range(int(a), int(b or a) + 1)]
-    rv = fetcher.get_json(wikisource_api({"action": "query", "titles": "|".join(titles), "prop": "revisions",
-                                          "rvprop": "ids"}))
-    revids = {p["title"]: p["revisions"][0]["revid"] for p in rv["query"]["pages"] if "revisions" in p}
+    revids = {}
+    # the API takes at most 50 titles a query (more fails, and a long URL is refused with HTTP 431);
+    # a range of 50 pages or fewer makes the same single request as before, so caches still match
+    for i in range(0, len(titles), 50):
+        rv = fetcher.get_json(wikisource_api({"action": "query", "titles": "|".join(titles[i:i + 50]),
+                                              "prop": "revisions", "rvprop": "ids"}))
+        if "query" not in rv:
+            raise ExtractError(f"Wikisource revision query failed for {loc.source} pages {i + 1}-: {str(rv)[:200]}")
+        revids.update({p["title"]: p["revisions"][0]["revid"] for p in rv["query"]["pages"] if "revisions" in p})
     meta = {"index": loc.source, "page_revids": revids,
             "url": "https://en.wikisource.org/wiki/" + urllib.parse.quote(titles[0].replace(" ", "_"))}
     return _ws_excerpt(loc, html, url, fetcher, "", meta)

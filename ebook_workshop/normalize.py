@@ -236,6 +236,7 @@ class _WSParser(HTMLParser):
         self.qualities: list[int] = []
         self.pages: list[str] = []
         self.blank_run = 0
+        self.initial = ""
 
     # line and stanza management
     def end_line(self, hard_break: bool) -> None:
@@ -288,6 +289,10 @@ class _WSParser(HTMLParser):
             or a.get("id") in ("headertemplate", "toc")
             or "display:none" in (a.get("style") or "").replace(" ", "")
         )
+        if tag == "img" and re.fullmatch(r"[A-Z]", a.get("alt") or ""):
+            # a drop initial set as an image (in a skipped figure): its alt text is the letter, and it
+            # begins the next word ("F" + "OR three years")
+            self.initial = a["alt"]
         if tag in _VOID:
             if tag == "br" and not self.skip_depth:
                 self.end_line(True)
@@ -303,6 +308,9 @@ class _WSParser(HTMLParser):
             self.buf += "_"
         if tag == "span" and not self.buf.strip():
             self.pending_indent += self._em(a.get("style") or "")
+        elif tag == "span" and "wst-gap" in cls and re.search(r"\w\W*$", self.buf):
+            # {{gap}} inside a line separates words ("Shantih   shantih   shantih")
+            self.buf += " "
 
     def handle_startendtag(self, tag, attrs):
         self.handle_starttag(tag, attrs)
@@ -337,6 +345,10 @@ class _WSParser(HTMLParser):
         if self.skip_depth:
             return
         data = data.replace("\n", " ").replace("​", "")
+        if self.initial and data.strip():
+            stripped = data.lstrip()
+            data = data[: len(data) - len(stripped)] + self.initial + stripped
+            self.initial = ""
         self.buf += data
 
     def close(self):

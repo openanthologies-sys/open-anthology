@@ -65,7 +65,8 @@ def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = ""
             m = re.match(r"([^,]+),\s*([^,]+)(?:,\s*(\d{3,4})\??-(\d{3,4})?)?", a)
             if not m or fold(m.group(1)) != fold(surname):
                 continue
-            if fold(m.group(2)).split()[0][:1] != fold(parts[0])[:1]:
+            # "Lord Byron", "Sir Walter Scott": a title, not a forename, so no initial to check
+            if parts[0].lower() not in ("lord", "lady", "sir", "dame") and                     fold(m.group(2)).split()[0][:1] != fold(parts[0])[:1]:
                 continue
             if born and m.group(3) and abs(int(m.group(3)) - int(born)) > 2:
                 continue

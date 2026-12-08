@@ -62,7 +62,7 @@ import re
 import tomllib
 from pathlib import Path
 
-from .canon import CANON, coverage, period_of, read_csv, write_csv
+from .canon import CANON, SIGNALS, coverage, period_of, read_csv, write_csv
 from .importer import ANTHOLOGY
 
 OUT = CANON / "core-selection.csv"
@@ -185,6 +185,8 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
         """(year, index) of the earliest imprint among the anthologies that print the work."""
         return min(((printed[a], a) for a in works[wid].get("anthologies", "").split() if a in printed), default=None)
 
+    # Wikidata items whose language checks as English (canon.wikidata_poems)
+    english_items = {r["work"] for r in read_csv(SIGNALS / "wikidata-poems.csv")}
     by_id = {s["work_id"]: s for s in scores}
 
     def blocked(wid: str) -> str:
@@ -204,6 +206,8 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
         if not w.get("anthologies", "").strip() and not w.get("excerpt"):
             # known only from Wikidata: the located copy-text shows whether it is short enough to
             # print whole (Paradise Lost and Confessio Amantis are not), and who wrote it
+            if w.get("wikidata") and w["wikidata"] not in english_items:
+                return "known only from Wikidata, with no English-language basis (canon wikidata-poems)"
             e = loc.get(wid)
             if not e and require_located:
                 return "known only from Wikidata: locate a copy-text to show its length"
@@ -218,6 +222,16 @@ def choose(n: int = 100, per_poet: int = 3, out: Path = OUT, present_reserve: in
         if w.get("enwiki"):
             article.setdefault(w["enwiki"], w["work_id"])
     dupes = {w["work_id"] for w in works.values() if w.get("enwiki") and article[w["enwiki"]] != w["work_id"]}
+    # so is a work with the poet and opening of another (one item for the poem, one for its sequence
+    # part): the imported one is kept, else the first
+    from .canon import first_line_key
+
+    opening: dict[tuple[str, str], str] = {}
+    for w in sorted(works.values(), key=lambda w: "imported" not in loc.get(w["work_id"], {})):
+        k = first_line_key(w.get("first_line", ""))[:30]
+        if len(k) >= 12 and w["poet_slug"] != "anonymous":
+            if opening.setdefault((w["poet_slug"], k), w["work_id"]) != w["work_id"]:
+                dupes.add(w["work_id"])
     # ties (many works have no present-day signal) go to the poet indexed most often
     appearances: dict[str, int] = {}
     for w in works.values():

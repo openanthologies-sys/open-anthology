@@ -82,7 +82,9 @@ def se_first_lines(fetcher: Fetcher, repo: str) -> list[tuple[str, str, str]]:
 
 
 def _phrase(first_line: str) -> str:
-    return '"' + " ".join(first_line.replace("_", "").split()[:8]).strip(",;:.!?\"“”") + '"'
+    # a hyphen in the index's line may be a space in the edition ("Hog-Butcher" / "Hog Butcher")
+    words = first_line.replace("_", "").replace("-", " ").split()
+    return '"' + " ".join(words[:8]).strip(",;:.!?\"“”") + '"'
 
 
 def ws_candidates(fetcher: Fetcher, first_line: str, limit: int = 6) -> list[str]:
@@ -123,6 +125,10 @@ def ws_index_year(fetcher: Fetcher, index: str) -> int | None:
 
 _BREAK = re.compile(r"^(?:[IVXLC]+\.?|\d+\.?|\d+\.\s+\S.*|[A-Z][A-Z’'\- ,.]+|[ivxlc]+)$")
 MAX_VERSE_CHUNK = 100  # a longer chunk is prose: the span ran out of the poem
+# Wikisource layout switches: page furniture, never a poem's last line nor a break between poems
+_FURNITURE = re.compile(r"^Layout \d+$")
+# pages that list poems rather than print them: indexes, contents, "Versions of" disambiguation
+_NOT_A_TEXT = re.compile(r"(?i)index of first lines|/contents$|/index$|^versions of |\(disambiguation\)")
 
 
 def _span(chunks: list[str], first_line: str, last_line: str, surname: str) -> tuple[int, int, bool] | None:
@@ -132,14 +138,15 @@ def _span(chunks: list[str], first_line: str, last_line: str, surname: str) -> t
     starts = [(r, i) for i, c in enumerate(chunks) if (r := _ratio(c, first_line)) >= 0.85]
     if not starts:
         return None
-    s = max(starts)[1]
+    # best match; of equal matches the first (a poem whose opening line returns later as a refrain)
+    s = min(starts, key=lambda x: (-x[0], x[1]))[1]
     best = first_break = None
     for e in range(s, min(len(chunks), s + 400)):
         if len(chunks[e]) > MAX_VERSE_CHUNK:
             break
-        if not chunks[e].strip():
+        if not chunks[e].strip() or _FURNITURE.match(chunks[e]):
             continue
-        nxt = next((c for c in chunks[e + 1:] if c.strip()), "")
+        nxt = next((c for c in chunks[e + 1:] if c.strip() and not _FURNITURE.match(c)), "")
         is_break = (not nxt or _BREAK.match(nxt.strip()) or (surname and surname[:4].lower() in nxt.lower()
                     and len(nxt) < 40) or e == len(chunks) - 1)
         if not is_break:
@@ -181,7 +188,7 @@ def ws_draft(fetcher: Fetcher, first_line: str, last_line: str, max_year: int, s
     years: dict[str, int | None] = {}
     for kind, c in cands:
         key = c if kind == "page" else (c["index"], c["n"])
-        if key in seen or (kind == "page" and re.search(r"(?i)index of first lines|/contents$", c)):
+        if key in seen or (kind == "page" and _NOT_A_TEXT.search(c)):
             continue
         seen.add(key)
         try:
@@ -245,6 +252,11 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         for r in read_csv(SIGNALS / f"{name}.csv"):
             index.setdefault(first_line_key(r["first_line"])[:30], []).append(r)
     editions = load_editions()
+    from .locate import OBEV, title_proposal
+
+    wdp = {r["work"]: r for r in read_csv(SIGNALS / "wikidata-poems.csv")}
+    obev = {first_line_key(r["first_line"])[:30]: r for r in read_csv(SIGNALS / f"{OBEV}.csv")}
+    labels = {q: r["label"] for q, r in wdp.items() if r.get("label")}
     se_repos = se_repos if se_repos is not None else globals()['se_repos'](fetcher)
     se_cache: dict[str, list] = {}
     lines, new_editions = [], []
@@ -272,6 +284,8 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         wit = [f"gutenberg:{PG_OF[r['anthology']]}#first=" + urllib.parse.quote(r["first_line"]) for r in rows]
         copy = None
         for repo in _se_for(se_repos, w["poet_slug"]):
+            if f"se:{repo}" not in editions:
+                continue  # no edition record for the repo: the import would refuse it
             if repo not in se_cache:
                 try:
                     se_cache[repo] = se_first_lines(fetcher, repo)
@@ -309,6 +323,14 @@ def draft(fetcher: Fetcher, work_ids: list[str], out: Path, se_repos: dict[str, 
         lines.append(f'poet = "{poet}"')
         # no slug: the file is named from the copy-text's own title at import
         lines.append(f'work_id = "{wid}"')
+        if copy and copy.startswith("wspages:") and "title=" not in copy:
+            # a scan transcription carries no page title: the familiar title, with its source
+            prop = title_proposal(w, obev, labels)
+            if prop:
+                lines.append(f"title = {_toml_str(prop[0])}")
+                lines.append(f"title_evidence = {_toml_str(prop[1] + '; the copy-text pages carry no title')}")
+            else:
+                lines.append('title_from = "first-line"  # no title with a source')
         if copy:
             lines.append(f"copy = {_toml_str(copy)}")
         else:

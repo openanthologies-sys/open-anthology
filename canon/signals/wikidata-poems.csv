@@ -2,7 +2,6 @@ work,label,title,author,author_label,born,died,enwiki,enwikisource,sitelinks,pub
 Q22726,The Raven,The Raven,Q16867,Edgar Allan Poe,1809,1849,The Raven,The Raven (Poe),73,1845,,,"Once upon a midnight dreary, while I pondered, weak and weary,",Q5185279 Q7725634,P407
 Q25772,In Flanders Fields,In Flanders Fields,Q470812,John McCrae,1872,1918,In Flanders Fields,In Flanders Fields,28,1915,,,在法蘭德斯戰場上 罌束花盛開,Q5185279 Q7725634,P407
 Q28754,Paradise Lost,Paradise Lost,Q79759,John Milton,1608,1674,Paradise Lost,Paradise Lost,74,1667,,,"Of Mans First Disobedience, and the Fruit",Q5185279 Q7725634,P407
-Q94481,Elene,,Q560915,Cynewulf,900,900,Elene,,4,,,,,Q474090 Q5185279 Q7725634,P407
 Q170601,Advance Australia Fair,Advance Australia Fair,Q3544059,Peter Dodds McCormick,1833,1916,Advance Australia Fair,Advance Australia Fair,90,,,,"Australians all let us rejoice,",Q23691 Q5956785 Q105543609,P407
 Q182794,Hyperion,Hyperion,Q82083,John Keats,1795,1821,Hyperion (poem),Hyperion (Keats),12,1820,,,,Q5185279 Q7725634 Q17537576,author P1412
 Q191663,The Canterbury Tales,The Canterbury Tales,Q5683,Geoffrey Chaucer,1343,1400,The Canterbury Tales,The Canterbury Tales,71,1387,,,Whan that Aprill with his shoures soote,Q1279564 Q5185279 Q7725634 Q27560760,P407
@@ -100,7 +99,6 @@ Q1757630,Piers Plowman,,Q467672,William Langland,1332,1386,Piers Plowman,Piers P
 Q1799229,Juliana,,Q560915,Cynewulf,900,900,Juliana (poem),,5,,,,,Q5185279 Q7725634,P407
 Q1813771,The Faerie Queene,The Faerie Qveene,Q4352055,Edmund Spenser,1552,1599,The Faerie Queene,The Faerie Queene,34,1590,,,,Q37484 Q5185279,P407
 Q1823920,The Rape of the Lock,The Rape of the Lock,Q164047,Alexander Pope,1688,1744,The Rape of the Lock,"The Rape of the Lock (1714, 2nd edition)",21,1712,,,"What dire Offence from am'rous Causes springs,",Q5185279 Q7725634,P407
-Q1863060,Eastern poem on the death of Pushkin,مرثیه شرق در رثای پوشکین,Q315158,Mirza Fatali Akhundov,1812,1878,Eastern poem on the death of Pushkin,,9,,P577 years [1837] not used: P1476 title is not English,,,Q5185279 Q7725634,P407
 Q1867023,The Charge of the Light Brigade,The Charge of the Light Brigade,Q173869,Alfred Tennyson,1809,1892,The Charge of the Light Brigade (poem),The Charge of the Light Brigade (Tennyson),19,1854,,,"Half a league, half a league,",Q5185279 Q7725634,P407
 Q1867257,Sonnet 81,,Q692,William Shakespeare,1564,1616,Sonnet 81,Sonnet 81 (Shakespeare),13,1609,P577 of the whole (P361) Q662550; the item's own P577 years [1840],Q662550,"Or I shall live your epitaph to make,",Q80056 Q5185279 Q7725634,P407
 Q1868520,Sonnet 5,,Q692,William Shakespeare,1564,1616,Sonnet 5,Sonnet 5 (Shakespeare),14,1609,P577 of the whole (P361) Q662550,Q662550,Those hours that with gentle work did frame,Q80056 Q5185279 Q7725634,P407
@@ -358,7 +356,6 @@ Q3989234,The Shepherd,,Q41513,William Blake,1757,1827,The Shepherd (poem),The Sh
 Q3989274,The Sick Rose,,Q41513,William Blake,1757,1827,The Sick Rose,The Sick Rose,6,,,,,Q5185279 Q7725634,author P1412
 Q4018750,Wee Willie Winkie,Willie Winkie,Q15442908,William Miller,1810,1872,Wee Willie Winkie,Willie Winkie,6,1838,,,Wee Willie Winkie rins through the town,Q1123037 Q5185279,P407
 Q4196945,"To the Virgins, to Make Much of Time","To the Virgins, to Make Much of Time",Q553554,Robert Herrick,1591,1674,"To the Virgins, to Make Much of Time","To the Virgins, to Make Much of Time",6,1648,,,,Q5185279 Q7725634,P407
-Q4198844,Dictes and Sayings of the Philosophers,,Q5687346,Al-Mubashshir ibn Fātik,1019,1097,Dictes and Sayings of the Philosophers,,6,1477,,,,Q216665 Q3331189,P407
 Q4206201,To Tirzah,,Q41513,William Blake,1757,1827,To Tirzah,To Tirzah,3,,,,,Q5185279 Q7725634,author P1412
 Q4373876,The Last Rose of Summer,,Q315346,Thomas Moore,1779,1852,The Last Rose of Summer,The Last Rose of Summer (Moore),10,,,,,Q5185279 Q7725634,P407
 Q4537680,The Harlot’s House,,Q30875,Oscar Wilde,1854,1900,The Harlot's House,The Harlot's House,3,,,,,Q5185279 Q7725634,author P1412
@@ -660,7 +657,6 @@ Q7718109,The Birks of Aberfeldy,,Q81960,Robert Burns,1759,1796,The Birks of Aber
 Q7718702,The Blossom,,Q41513,William Blake,1757,1827,The Blossom,The Blossom (Blake),4,,,,Merry merry sparrow!,Q5185279 Q7725634,P407
 Q7720070,The Bridge Builder,,Q8002673,Will Allen Dromgoole,1860,1934,The Bridge Builder,,1,,,,,Q5185279 Q7725634,author P27
 Q7720088,The Bridge of Sighs,The Bridge of Sighs,Q722533,Thomas Hood,1799,1845,The Bridge of Sighs (poem),The Poetical Works of Thomas Hood/The Bridge of Sighs,2,1844,,,,Q5185279 Q7725634,P407
-Q7720529,The Buik of Alexander,,Q5560962,Gilbert Hay,1403,1401,The Buik of Alexander,,1,1499,,,,Q5185279 Q7725634 Q125309905,P407
 Q7721214,The Canonization,,Q140412,John Donne,1572,1631,The Canonization,,2,1633,,,"For God’s sake hold your tongue, and let me love;",Q5185279 Q7725634,P407
 Q7721589,The Castle of Indolence,,Q555029,James Thomson,1700,1748,The Castle of Indolence,The Castle of Indolence,5,1748,,,,Q5185279 Q7725634 Q72406516,P407
 Q7722127,The Chaos,The Chaos,Q2512354,Gerard Nolst Trenité,1870,1946,The Chaos,Ruize-rijmen/De Chaos,9,1920,"P577 years [1920, 1993]",,"Dearest creature in Creation,",Q5185279 Q7725634,P407
@@ -838,7 +834,6 @@ Q13183181,Pagal,,Q3629422,Laxmi Prasad Devkota,1909,1959,Pagal (poem),,3,,,,,Q51
 Q13194894,Address to the Haggis,Address to the Haggis,Q81960,Robert Burns,1759,1796,Address to a Haggis,Address to a Haggis,5,1787,,,"Fair fa’ your honest, sonsie face,",Q5185279 Q7725634,P407
 Q13194991,Green Grow the Rashes,,Q81960,Robert Burns,1759,1796,Green Grow the Rashes,Green Grow the Rashes,3,,,,,Q5185279 Q7725634,P407
 Q13636447,Holy Thursday,,Q41513,William Blake,1757,1827,Holy Thursday (Songs of Innocence),"Holy Thursday (Blake, 1789)",3,1789,,,"’Twas on a Holy Thursday, their innocent faces clean,",Q5185279 Q7725634,P407
-Q14476398,The Forest of Anykščiai,,Q570952,Antanas Baranauskas,1835,1902,The Forest of Anykščiai,,5,1861,,,,Q5185279 Q7725634,P407
 Q14746852,Journey of the Magi,,Q37767,T. S. Eliot,1888,1965,Journey of the Magi,,8,1927,,,,Q5185279 Q7725634,author P1412
 Q14776522,A Song for Simeon,,Q37767,T. S. Eliot,1888,1965,A Song for Simeon,,7,,,,,Q5185279 Q7725634,P407
 Q14947980,Lucy Gray,,Q45546,William Wordsworth,1770,1850,Lucy Gray,Lucy Gray,7,,,,,Q5185279 Q7725634,author P1412
@@ -847,14 +842,12 @@ Q15241318,Lake Isle of Innisfree,Lake Isle of Innisfree,Q40213,William Butler Ye
 Q15275734,September 1913,,Q40213,William Butler Yeats,1865,1939,September 1913 (poem),,1,,,,,Q5185279 Q7725634,author P1412
 Q15624494,Lachin y Gair,,Q5679,Lord Byron,1788,1824,Lachin y Gair,Lachin y Gair,3,,,,,Q5185279 Q7725634,author P1412
 Q15726349,Address to the Devil,,Q81960,Robert Burns,1759,1796,Address to the Devil,The Poetical Works of Robert Burns/Address to the Deil,4,,,,,Q5185279 Q7725634,P407
-Q16158876,Kyng Alisaunder,,Q3525705,Thomas de Kent,1101,1201,King Alisaunder,,4,,,,,Q5185279 Q7725634,P407
 Q16209448,The Columbiad,,Q723604,Joel Barlow,1754,1812,The Columbiad,,2,1807,,,,Q5185279 Q7725634,P407
 Q16212662,The Lie,The Lie,Q189144,Walter Raleigh,1552,1618,The Lie (poem),,1,,,,,Q5185279 Q7725634,P407
 Q16238551,All in the golden afternoon...,,Q38082,Lewis Carroll,1832,1898,All in the golden afternoon...,All in the Golden Afternoon,3,,,,,Q5185279 Q7725634,P407
 Q16238954,The Banks O' Doon,,Q81960,Robert Burns,1759,1796,The Banks o' Doon,The Banks O' Doon,3,,,,,Q5185279 Q7725634,author P1412
 Q16385136,Birches,,Q168728,Robert Frost,1874,1963,Birches (poem),,1,1916,P577 of the whole (P361) Q6925009,Q6925009,,Q5185279 Q7725634,author P1412
 Q16385462,The Deserted Village,,Q236236,Oliver Goldsmith,1728,1774,The Deserted Village,,4,1770,,,,Q5185279 Q7725634,author P1412
-Q16385766,The Fugitive,,Q46599,Mikhail Lermontov,1814,1841,The Fugitive (poem),,4,1846,,,,Q5185279 Q7725634,P407
 Q16385860,The Good-Morrow,,Q140412,John Donne,1572,1631,The Good-Morrow,,5,1633,,,,Q5185279 Q7725634,P407
 Q16386090,Horae Canonicae,,Q178698,W. H. Auden,1907,1973,Horae Canonicae,,2,1955,,,,Q5185279 Q7725634,author P1412
 Q16386150,The Human Abstract,The Human Abstract,Q41513,William Blake,1757,1827,The Human Abstract (poem),The Human Abstract,3,,,,,Q5185279 Q7725634,author P1412
@@ -987,7 +980,6 @@ Q28970892,Abou Ben Adhem,,Q655213,Leigh Hunt,1784,1859,Abou Ben Adhem (poem),,2,
 Q29043441,Epipsychidion,,Q93343,Percy Bysshe Shelley,1792,1822,Epipsychidion,"The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)/Epipsychidion",6,1821,,,"Sweet Spirit! Sister of that orphan one,",Q5185279 Q7725634,P407
 Q29642987,"Lilith, The Legend of the First Woman",,Q29633762,Ada Langworthy Collier,1843,1919,"Lilith, The Legend of the First Woman",,2,1885,,,,Q5185279 Q7725634,P407
 Q30591289,Grace Greater Than All Our Sin,Grace Greater Than All Our Sin,Q41412468,Julia H. Johnston,1849,1919,Grace Greater Than All Our Sin,,1,1911,,,,Q856713,P407
-Q30715567,The Fall of Princes,,Q1402,Giovanni Boccaccio,1313,1375,The Fall of Princes,,2,1434,,,,Q5185279 Q7725634 Q21112633,P407
 Q30918342,The Garden of Proserpine,The Garden of Proserpine,Q315511,Algernon Charles Swinburne,1837,1909,The Garden of Proserpine,Poems and Ballads (Swinburne)/The Garden of Proserpine,3,,,,"Here, where the world is quiet",Q5185279 Q7725634,P407
 Q30918903,The Man Who Died Twice,The Man Who Died Twice,Q1294394,Edwin Arlington Robinson,1869,1935,The Man Who Died Twice (poem),,3,1924,,,,Q5185279 Q7725634,P407
 Q32846927,Pastorals,,Q164047,Alexander Pope,1688,1744,Pastorals (Pope),,1,1709,,,,Q5185279 Q7725634,P407
