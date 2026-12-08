@@ -32,114 +32,196 @@ reason = "682 words; Giles's longest Liang piece; nothing longer by Liang in Eng
 id = "joaquim-nabuco/lincolns-world-influence"
 reason = "979 words; a whole address; Nabuco's 1908-09 lectures have no source"
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Tradition balance (planning session, 2026-12-07): at most 8 works per tradition, a lineage work in each
+# living tradition, argument pairs kept together (`traditions:` reasons).
+[[short]]
+id = "francis-bacon/of-studies"
+reason = "505 words; a whole essay"
+
+[[short]]
+id = "abraham-lincoln/second-inaugural-address"
+reason = "706 words; a whole address"
+
+# Final hand selection (planning session, 2026-12-08): the owner asked for the hundred to be chosen
+# holistically by hand from the located pool. Tradition caps and the branch floor were loosened to fit
+# (coverage-targets.toml); the drops below are the result.
 [[drop]]
-id = "michel-de-montaigne/of-solitude"
-reason = "E9 cap: Montaigne has five located essays within the cap; kept Of Cannibals and That to Study Philosophy Is to Learn to Die"
+id = "abraham-lincoln/the-lyceum-address"
+reason = "balance: Lincoln kept at one (the Second Inaugural)"
 
 [[drop]]
-id = "michel-de-montaigne/of-the-education-of-children"
-reason = "E9 cap (Montaigne); also 16,746 words"
+id = "al-biruni/on-the-hindus-in-general"
+reason = "final hand selection (planning session, 2026-12-08): room; al-Ghazali, Averroes, Saadi, Ameer Ali and Iqbal carry the Islamic traditions"
 
 [[drop]]
-id = "michel-de-montaigne/of-friendship"
-reason = "E9 cap and balance: Montaigne kept at two"
+id = "ameen-rihani/the-oriental-heritage"
+reason = "one work per author (kept the title essay)"
 
 [[drop]]
-id = "francis-bacon/of-revenge"
-reason = "E9 cap: Bacon has four located essays; kept Of Truth and Of Studies"
+id = "ameen-rihani/the-path-of-vision"
+reason = "traditions: national over its cap of 8"
 
 [[drop]]
-id = "francis-bacon/of-death"
-reason = "balance: Bacon kept at two"
+id = "anna-julia-cooper/the-higher-education-of-women"
+reason = "second Cooper essay (planning session): replaced by a whole essay by a woman; Cooper kept at one"
 
 [[drop]]
-id = "samuel-johnson/idler-31"
-reason = "E9 cap: Johnson has four located papers; kept Rambler 4"
+id = "arthur-schopenhauer/on-thinking-for-oneself"
+reason = "final hand selection (planning session, 2026-12-08): Schopenhauer kept at one (On the Sufferings of the World, the pessimist statement)"
 
 [[drop]]
-id = "samuel-johnson/idler-103"
-reason = "balance: Johnson kept at one, to make room for more authors"
+id = "babur/description-of-hindustan"
+reason = "final hand selection (planning session, 2026-12-08): a description, not an argument"
 
 [[drop]]
-id = "samuel-johnson/rambler-60"
-reason = "balance: Johnson kept at one"
+id = "benjamin-franklin/the-way-to-wealth"
+reason = "final hand selection (planning session, 2026-12-08): a string of proverbs more than an essay"
 
 [[drop]]
-id = "seneca/letter-7-on-crowds"
-reason = "E9 cap: Seneca has four located works; kept On the Shortness of Life"
+id = "bertrand-russell/the-value-of-philosophy"
+reason = "balance: Russell kept at one (A Free Man's Worship)"
 
 [[drop]]
-id = "seneca/letter-88-on-liberal-and-vocational-studies"
-reason = "balance: Seneca kept at one"
+id = "boethius/consolation-book-ii"
+reason = "final hand selection (planning session, 2026-12-08): consolation is carried by Seneca, Marcus Aurelius and Augustine"
 
 [[drop]]
-id = "seneca/letter-47-on-master-and-slave"
-reason = "balance: Seneca kept at one; lineage over its ceiling of 70"
+id = "charles-lamb/a-dissertation-upon-roast-pig"
+reason = "balance: Lamb kept at one"
 
 [[drop]]
-id = "plutarch/on-contentedness-of-mind"
-reason = "balance: Plutarch kept at one (the Consolatory Letter)"
-
-[[drop]]
-id = "cicero/on-old-age"
-reason = "lineage over its ceiling; 13,453 words; Seneca, Marcus Aurelius and Plutarch carry the same themes"
-
-[[drop]]
-id = "epictetus/the-enchiridion"
-reason = "lineage over its ceiling; a handbook of maxims rather than an essay; the Stoics are represented by Seneca and Marcus Aurelius"
-
-[[drop]]
-id = "joseph-addison/spectator-10"
-reason = "balance: Addison kept at one (Spectator 26)"
-
-[[drop]]
-id = "joseph-addison/spectator-69"
-reason = "balance: Addison kept at one"
-
-[[drop]]
-id = "james-madison/federalist-51"
-reason = "balance: Madison kept at one (Federalist 10)"
-
-[[drop]]
-id = "thomas-robert-malthus/essay-on-population-i-ii"
-reason = "lineage over its ceiling; treatise chapters"
-
-[[drop]]
-id = "william-wordsworth/preface-to-lyrical-ballads"
-reason = "lineage over its ceiling; Shelley's Defence of Poetry carries the Romantic poetics"
-
-[[drop]]
-id = "william-hazlitt/on-the-fear-of-death"
-reason = "balance: Hazlitt kept at one (On Going a Journey, which has anthology signals)"
-
-[[drop]]
-id = "william-hazlitt/the-indian-jugglers"
-reason = "balance: Hazlitt kept at one"
+id = "charles-lamb/dream-children"
+reason = "balance: lineage over its ceiling"
 
 [[drop]]
 id = "charles-lamb/the-superannuated-man"
 reason = "balance: Lamb kept at one (Dream-Children)"
 
 [[drop]]
-id = "charles-lamb/a-dissertation-upon-roast-pig"
-reason = "balance: Lamb kept at one"
-
-
-[[drop]]
-id = "abraham-lincoln/the-lyceum-address"
-reason = "balance: Lincoln kept at one (the Second Inaugural)"
+id = "charles-sanders-peirce/the-fixation-of-belief"
+reason = "balance: lineage over its ceiling; the belief question is carried by William James"
 
 [[drop]]
-id = "ralph-waldo-emerson/experience"
-reason = "balance: Emerson kept at one (Self-Reliance, which has an anthology signal)"
+id = "cicero/on-old-age"
+reason = "lineage over its ceiling; 13,453 words; Seneca, Marcus Aurelius and Plutarch carry the same themes"
 
 [[drop]]
-id = "ralph-waldo-emerson/circles"
-reason = "balance: Emerson kept at one"
+id = "david-hume/of-the-standard-of-taste"
+reason = "traditions: English letters over its cap of 8; Hume is in with Of Miracles"
+
+[[drop]]
+id = "edgar-allan-poe/the-philosophy-of-composition"
+reason = "strand: English letters well represented"
+
+[[drop]]
+id = "edward-carpenter/civilisation-its-cause-and-cure"
+reason = "final hand selection (planning session, 2026-12-08): 17,215 words; Morris and Ruskin carry the anti-industrial argument"
+
+[[drop]]
+id = "epictetus/the-enchiridion"
+reason = "lineage over its ceiling; a handbook of maxims rather than an essay; the Stoics are represented by Seneca and Marcus Aurelius"
+
+[[drop]]
+id = "erasmus/dulce-bellum-inexpertis"
+reason = "traditions: 16,312 words; drops to pay for Tocqueville, Russell, Chesterton, Paine and the new leads (planning session)"
+
+[[drop]]
+id = "francis-bacon/of-death"
+reason = "balance: Bacon kept at two"
+
+[[drop]]
+id = "francis-bacon/of-revenge"
+reason = "E9 cap: Bacon has four located essays; kept Of Truth and Of Studies"
+
+[[drop]]
+id = "francis-bacon/of-truth"
+reason = "balance: Bacon kept at Of Studies"
+
+[[drop]]
+id = "francisco-garcia-calderon/the-problem-of-race"
+reason = "one work per author (kept The North American Peril)"
+
+[[drop]]
+id = "frederic-bastiat/petition-of-the-candlemakers"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "g-k-chesterton/a-piece-of-chalk"
+reason = "balance: Chesterton kept at one"
+
+[[drop]]
+id = "g-k-chesterton/on-lying-in-bed"
+reason = "balance: Chesterton kept at The Ethics of Elfland"
+
+[[drop]]
+id = "gu-hongming/the-chinese-language"
+reason = "owner: at most three 20th-century works from China; one per author"
+
+[[drop]]
+id = "gu-hongming/the-chinese-woman"
+reason = "final hand selection (planning session, 2026-12-08): replaced by his The War and the Way Out, which states his case against the modern West"
+
+[[drop]]
+id = "h-g-wells/the-discovery-of-the-future"
+reason = "traditions: scientific over its cap of 8; technology carried by Haldane, Russell's Icarus, Butler and Morris"
+
+[[drop]]
+id = "h-l-mencken/professor-veblen"
+reason = "lineage over its ceiling; a review of Veblen, who is in the book"
+
+[[drop]]
+id = "helen-keller/before-the-soul-dawn"
+reason = "weak piece (planning session): replaced by a whole essay by a woman (Eliot, Schreiner, Martineau)"
 
 [[drop]]
 id = "henry-david-thoreau/life-without-principle"
 reason = "balance: Thoreau kept at two"
+
+[[drop]]
+id = "henry-david-thoreau/walking"
+reason = "final hand selection (planning session, 2026-12-08): Thoreau kept at Civil Disobedience; 12,200 words"
+
+[[drop]]
+id = "ibn-tufayl/the-improvement-of-human-reason"
+reason = "final hand selection (planning session, 2026-12-08): 13,954 words from a philosophical tale; Averroes and al-Ghazali carry the tradition"
+
+[[drop]]
+id = "j-j-thomas/froudacity-the-negro-as-worker"
+reason = "one work per author (kept Negro Felicity in the West Indies)"
+
+[[drop]]
+id = "jack-london/what-life-means-to-me"
+reason = "final hand selection (planning session, 2026-12-08): the weakest of the socialist pieces"
+
+[[drop]]
+id = "james-madison/federalist-51"
+reason = "balance: Madison kept at one (Federalist 10)"
+
+[[drop]]
+id = "jane-addams/charitable-effort"
+reason = "H: second works trimmed first (Addams kept at one)"
+
+[[drop]]
+id = "john-henry-newman/knowledge-its-own-end"
+reason = "balance: a lecture from a course (Idea of a University); the branch count stays above 30 without it"
+
+[[drop]]
+id = "john-maynard-keynes/europe-before-the-war"
+reason = "H: weak single piece (Economic Possibilities for our Grandchildren has no source)"
 
 [[drop]]
 id = "john-stuart-mill/of-the-liberty-of-thought-and-discussion"
@@ -150,279 +232,200 @@ id = "john-stuart-mill/the-subjection-of-women-i"
 reason = "balance: Mill kept at one (On Liberty ch. 3); Harriet Taylor Mill's essay carries the subject"
 
 [[drop]]
-id = "william-james/what-pragmatism-means"
-reason = "balance: James kept at one (The Will to Believe, paired with Clifford)"
-
-[[drop]]
-id = "william-james/on-a-certain-blindness-in-human-beings"
-reason = "balance: James kept at one"
-
-[[drop]]
-id = "w-e-b-du-bois/the-souls-of-white-folk"
-reason = "balance: Du Bois kept at one (Of Our Spiritual Strivings)"
-
-[[drop]]
-id = "bertrand-russell/the-value-of-philosophy"
-reason = "balance: Russell kept at one (A Free Man's Worship)"
-
-[[drop]]
-id = "virginia-woolf/on-not-knowing-greek"
-reason = "balance: Woolf kept at two; 11,685 words"
-
-[[drop]]
-id = "h-l-mencken/professor-veblen"
-reason = "lineage over its ceiling; a review of Veblen, who is in the book"
-
-[[drop]]
-id = "oscar-wilde/the-decay-of-lying"
-reason = "balance: Wilde kept at one (The Soul of Man)"
-
-
-[[drop]]
-id = "john-henry-newman/knowledge-its-own-end"
-reason = "balance: a lecture from a course (Idea of a University); the branch count stays above 30 without it"
-
-
-[[drop]]
-id = "okakura-kakuzo/art-appreciation"
-reason = "H: second works trimmed first (Okakura kept at The Cup of Humanity)"
-
-[[drop]]
-id = "zhuangzi/the-identity-of-contraries"
-reason = "region spread: one work per author outside Europe and North America; kept Autumn Floods"
-
-[[drop]]
-id = "mahatma-gandhi/passive-resistance"
-reason = "H: second and third works trimmed (Gandhi kept at Civilization, which also carries the technology theme)"
-
-[[drop]]
-id = "mahatma-gandhi/what-is-true-civilization"
-reason = "H: second and third works trimmed (Gandhi kept at one)"
-
-[[drop]]
-id = "rabindranath-tagore/nationalism-in-india"
-reason = "H: second works trimmed (Tagore kept at Nationalism in the West)"
-
-[[drop]]
-id = "gu-hongming/the-war-and-the-way-out"
-reason = "owner: at most three 20th-century works from China; one per author (Ku kept at The Chinese Woman)"
-
-[[drop]]
-id = "gu-hongming/the-chinese-language"
-reason = "owner: at most three 20th-century works from China; one per author"
-
-[[drop]]
-id = "wu-tingfang/american-freedom-and-equality"
-reason = "one work per author outside Europe and North America (Wu kept at ch. 11)"
-
-[[drop]]
-id = "sun-yat-sen/the-international-development-of-china"
-reason = "owner: at most three 20th-century works from China (kept Ku, Wu, Liang); a development plan more than an essay"
-
-[[drop]]
-id = "francisco-garcia-calderon/the-problem-of-race"
-reason = "one work per author (kept The North American Peril)"
-
-[[drop]]
-id = "sol-plaatje/the-natives-land-act"
-reason = "one work per author (kept ch. I)"
-
-[[drop]]
-id = "j-j-thomas/froudacity-the-negro-as-worker"
-reason = "one work per author (kept Negro Felicity in the West Indies)"
-
-[[drop]]
-id = "saadi/the-preciousness-of-contentment"
-reason = "one work per author (kept On the Benefit of Being Silent)"
-
-[[drop]]
-id = "ameen-rihani/the-oriental-heritage"
-reason = "one work per author (kept the title essay)"
-
-[[drop]]
-id = "jane-addams/charitable-effort"
-reason = "H: second works trimmed first (Addams kept at one)"
-
-
-[[drop]]
-id = "thucydides/the-melian-dialogue"
-reason = "H: second works trimmed first (Thucydides kept at Pericles' Funeral Oration)"
-
-[[drop]]
-id = "mary-astell/a-serious-proposal-to-the-ladies"
-reason = "H: the long Astell trimmed (18,535 words)"
-
-
-[[drop]]
-id = "g-k-chesterton/on-lying-in-bed"
-reason = "balance: Chesterton kept at The Ethics of Elfland"
-
-[[drop]]
-id = "g-k-chesterton/a-piece-of-chalk"
-reason = "balance: Chesterton kept at one"
-
-[[drop]]
-id = "francis-bacon/of-truth"
-reason = "balance: Bacon kept at Of Studies"
-
-
-
-[[drop]]
-id = "walter-pater/conclusion-to-the-renaissance"
-reason = "balance: lineage over its ceiling"
-
-[[drop]]
-id = "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth"
-reason = "balance: lineage over its ceiling"
-
-
-[[drop]]
-id = "randolph-bourne/trans-national-america"
-reason = "balance: lineage over its ceiling"
-
-[[drop]]
-id = "frederic-bastiat/petition-of-the-candlemakers"
-reason = "balance: lineage over its ceiling"
-
-[[drop]]
-id = "charles-sanders-peirce/the-fixation-of-belief"
-reason = "balance: lineage over its ceiling; the belief question is carried by William James"
-
-
-
-[[drop]]
-id = "samuel-d-warren/the-right-to-privacy"
-reason = "balance: lineage over its ceiling"
-
-
-[[drop]]
-id = "charles-lamb/dream-children"
-reason = "balance: lineage over its ceiling"
-
-
-
-[[drop]]
-id = "john-maynard-keynes/europe-before-the-war"
-reason = "H: weak single piece (Economic Possibilities for our Grandchildren has no source)"
-
-[[drop]]
-id = "helen-keller/before-the-soul-dawn"
-reason = "weak piece (planning session): replaced by a whole essay by a woman (Eliot, Schreiner, Martineau)"
-
-[[drop]]
-id = "margaret-fuller/the-wrongs-of-american-women"
-reason = "weak short piece (planning session): replaced by a whole essay by a woman"
-
-[[drop]]
-id = "anna-julia-cooper/the-higher-education-of-women"
-reason = "second Cooper essay (planning session): replaced by a whole essay by a woman; Cooper kept at one"
-
-
-[[drop]]
-id = "thomas-henry-huxley/on-a-piece-of-chalk"
-reason = "balance: 103 essays; science is carried by Darwin, Poincaré and Haldane"
-
-[[drop]]
-id = "soren-kierkegaard/a-panegyric-on-abraham"
-reason = "balance: 103 essays; an excerpt from Fear and Trembling rather than a whole essay"
-
-[[drop]]
-id = "plutarch/consolatory-letter-to-his-wife"
-reason = "strand: classical works well represented (Plato, Thucydides, Aristotle)"
-
-[[drop]]
-id = "petrarch/the-ascent-of-mount-ventoux"
-reason = "strand: humanist tradition carried by Montaigne's two essays"
-
-[[drop]]
-id = "matthew-arnold/sweetness-and-light"
-reason = "strand: English letters well represented"
-
-[[drop]]
-id = "edgar-allan-poe/the-philosophy-of-composition"
-reason = "strand: English letters well represented"
+id = "joseph-addison/spectator-10"
+reason = "balance: Addison kept at one (Spectator 26)"
 
 [[drop]]
 id = "joseph-addison/spectator-26"
 reason = "strand: English letters well represented"
 
 [[drop]]
-id = "percy-bysshe-shelley/a-defence-of-poetry"
-reason = "strand: lineage over its ceiling; 12,462 words"
-
-# Tradition balance (planning session, 2026-12-07): at most 8 works per tradition, a lineage work in each
-# living tradition, argument pairs kept together (`traditions:` reasons).
-[[drop]]
-id = "erasmus/dulce-bellum-inexpertis"
-reason = "traditions: 16,312 words; drops to pay for Tocqueville, Russell, Chesterton, Paine and the new leads (planning session)"
+id = "joseph-addison/spectator-69"
+reason = "balance: Addison kept at one"
 
 [[drop]]
 id = "lucian/the-way-to-write-history"
 reason = "traditions: kept Ibn Tufayl, a branch work, instead; classical tradition carried by Plato, Thucydides, Aristotle, Epicurus, Seneca and Marcus Aurelius"
 
 [[drop]]
-id = "francis-bacon/of-studies"
-reason = "traditions: English letters over its cap of 8; 505 words"
+id = "mahatma-gandhi/what-is-true-civilization"
+reason = "H: second and third works trimmed (Gandhi kept at one)"
 
 [[drop]]
-id = "thomas-browne/hydriotaphia-chapter-v"
-reason = "traditions: English letters over its cap of 8"
-
-[[drop]]
-id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
-reason = "traditions: English letters over its cap of 8"
+id = "margaret-fuller/the-wrongs-of-american-women"
+reason = "weak short piece (planning session): replaced by a whole essay by a woman"
 
 [[drop]]
 id = "mark-twain/corn-pone-opinions"
 reason = "traditions: English letters over its cap of 8"
 
 [[drop]]
+id = "mary-astell/a-serious-proposal-to-the-ladies"
+reason = "H: the long Astell trimmed (18,535 words)"
+
+[[drop]]
+id = "matthew-arnold/sweetness-and-light"
+reason = "strand: English letters well represented"
+
+[[drop]]
 id = "max-beerbohm/going-out-for-a-walk"
 reason = "traditions: English letters over its cap of 8"
 
 [[drop]]
-id = "david-hume/of-the-standard-of-taste"
-reason = "traditions: English letters over its cap of 8; Hume is in with Of Miracles"
+id = "michel-de-montaigne/of-friendship"
+reason = "E9 cap and balance: Montaigne kept at two"
 
 [[drop]]
-id = "william-hazlitt/on-going-a-journey"
-reason = "traditions: English letters over its cap of 8; Stevenson is kept as a branch work"
+id = "michel-de-montaigne/of-solitude"
+reason = "E9 cap: Montaigne has five located essays within the cap; kept Of Cannibals and That to Study Philosophy Is to Learn to Die"
 
 [[drop]]
-id = "abraham-lincoln/second-inaugural-address"
-reason = "traditions: American civic over its cap of 8; 706 words"
+id = "michel-de-montaigne/of-the-education-of-children"
+reason = "E9 cap (Montaigne); also 16,746 words"
 
 [[drop]]
-id = "thomas-jefferson/the-declaration-of-independence"
-reason = "traditions: American civic over its cap of 8; a state paper rather than an essay"
+id = "nitobe-inazo/the-future-of-bushido"
+reason = "final hand selection (planning session, 2026-12-08): a closing chapter that does not stand well alone; Okakura stands for Japan"
+
+[[drop]]
+id = "okakura-kakuzo/art-appreciation"
+reason = "H: second works trimmed first (Okakura kept at The Cup of Humanity)"
+
+[[drop]]
+id = "oliver-wendell-holmes-jr/the-path-of-the-law"
+reason = "final hand selection (planning session, 2026-12-08): room; The Right to Privacy stands for American law"
+
+[[drop]]
+id = "oscar-wilde/the-decay-of-lying"
+reason = "balance: Wilde kept at one (The Soul of Man)"
+
+[[drop]]
+id = "percy-bysshe-shelley/a-defence-of-poetry"
+reason = "strand: lineage over its ceiling; 12,462 words"
+
+[[drop]]
+id = "plutarch/consolatory-letter-to-his-wife"
+reason = "strand: classical works well represented (Plato, Thucydides, Aristotle)"
+
+[[drop]]
+id = "plutarch/on-contentedness-of-mind"
+reason = "balance: Plutarch kept at one (the Consolatory Letter)"
+
+[[drop]]
+id = "rabindranath-tagore/nationalism-in-india"
+reason = "H: second works trimmed (Tagore kept at Nationalism in the West)"
+
+[[drop]]
+id = "ralph-waldo-emerson/circles"
+reason = "balance: Emerson kept at one"
+
+[[drop]]
+id = "ralph-waldo-emerson/experience"
+reason = "balance: Emerson kept at one (Self-Reliance, which has an anthology signal)"
+
+[[drop]]
+id = "saadi/the-preciousness-of-contentment"
+reason = "one work per author (kept On the Benefit of Being Silent)"
+
+[[drop]]
+id = "samuel-johnson/idler-103"
+reason = "balance: Johnson kept at one, to make room for more authors"
+
+[[drop]]
+id = "samuel-johnson/idler-31"
+reason = "E9 cap: Johnson has four located papers; kept Rambler 4"
+
+[[drop]]
+id = "samuel-johnson/rambler-4"
+reason = "final hand selection (planning session, 2026-12-08): English letters trimmed to ten; the least needed for its idea"
+
+[[drop]]
+id = "samuel-johnson/rambler-60"
+reason = "balance: Johnson kept at one"
+
+[[drop]]
+id = "seneca/letter-47-on-master-and-slave"
+reason = "balance: Seneca kept at one; lineage over its ceiling of 70"
+
+[[drop]]
+id = "seneca/letter-7-on-crowds"
+reason = "E9 cap: Seneca has four located works; kept On the Shortness of Life"
+
+[[drop]]
+id = "seneca/letter-88-on-liberal-and-vocational-studies"
+reason = "balance: Seneca kept at one"
+
+[[drop]]
+id = "sol-plaatje/the-natives-land-act"
+reason = "one work per author (kept ch. I)"
+
+[[drop]]
+id = "soren-kierkegaard/a-panegyric-on-abraham"
+reason = "balance: 103 essays; an excerpt from Fear and Trembling rather than a whole essay"
+
+[[drop]]
+id = "sun-yat-sen/the-international-development-of-china"
+reason = "owner: at most three 20th-century works from China (kept Ku, Wu, Liang); a development plan more than an essay"
+
+[[drop]]
+id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
+reason = "traditions: English letters over its cap of 8"
+
+[[drop]]
+id = "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "thomas-henry-huxley/on-a-piece-of-chalk"
+reason = "balance: 103 essays; science is carried by Darwin, Poincaré and Haldane"
+
+[[drop]]
+id = "thomas-robert-malthus/essay-on-population-i-ii"
+reason = "lineage over its ceiling; treatise chapters"
+
+[[drop]]
+id = "virginia-woolf/on-not-knowing-greek"
+reason = "balance: Woolf kept at two; 11,685 words"
+
+[[drop]]
+id = "w-e-b-du-bois/the-souls-of-white-folk"
+reason = "balance: Du Bois kept at one (Of Our Spiritual Strivings)"
+
+[[drop]]
+id = "walter-pater/conclusion-to-the-renaissance"
+reason = "balance: lineage over its ceiling"
+
+[[drop]]
+id = "william-hazlitt/on-the-fear-of-death"
+reason = "balance: Hazlitt kept at one (On Going a Journey, which has anthology signals)"
+
+[[drop]]
+id = "william-hazlitt/the-indian-jugglers"
+reason = "balance: Hazlitt kept at one"
+
+[[drop]]
+id = "william-james/on-a-certain-blindness-in-human-beings"
+reason = "balance: James kept at one"
+
+[[drop]]
+id = "william-james/what-pragmatism-means"
+reason = "balance: James kept at one (The Will to Believe, paired with Clifford)"
+
+[[drop]]
+id = "william-wordsworth/preface-to-lyrical-ballads"
+reason = "lineage over its ceiling; Shelley's Defence of Poetry carries the Romantic poetics"
+
+[[drop]]
+id = "wu-tingfang/american-freedom-and-equality"
+reason = "one work per author outside Europe and North America (Wu kept at ch. 11)"
 
 [[drop]]
 id = "wu-tingfang/american-versus-chinese-civilization"
 reason = "traditions: national over its cap of 8"
 
 [[drop]]
-id = "ameen-rihani/the-path-of-vision"
-reason = "traditions: national over its cap of 8"
-
-[[drop]]
-id = "thorstein-veblen/conspicuous-consumption"
-reason = "traditions: scientific over its cap of 8"
-
-[[drop]]
-id = "charles-darwin/recapitulation-and-conclusion"
-reason = "traditions: scientific over its cap of 8; the closing chapter of a book"
-
-[[drop]]
-id = "henry-adams/the-dynamo-and-the-virgin"
-reason = "traditions: scientific over its cap of 8; technology carried by Haldane, Russell's Icarus, Butler and Morris"
-
-[[drop]]
-id = "h-g-wells/the-discovery-of-the-future"
-reason = "traditions: scientific over its cap of 8; technology carried by Haldane, Russell's Icarus, Butler and Morris"
-
-[[drop]]
-id = "rammohun-roy/a-letter-on-english-education"
-reason = "traditions: liberal over its cap of 8 with Tocqueville back"
+id = "zhuangzi/the-identity-of-contraries"
+reason = "region spread: one work per author outside Europe and North America; kept Autumn Floods"
 
 # Argument pairs (planning session, 2026-12-07): works that answer each other ship together or not at all.
 [[pair]]

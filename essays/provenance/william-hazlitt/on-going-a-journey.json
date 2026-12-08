@@ -1,0 +1,32 @@
+{
+ "work": "william-hazlitt/on-going-a-journey",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:william-hazlitt_table-talk#on-going-on-a-journey",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/william-hazlitt_table-talk/master/src/epub/text/on-going-on-a-journey.xhtml",
+  "sha256": "31e0567dc4c140299bc587cad5613d861b9fb70de7bd3ed60d8e9b122966fd6b",
+  "excerpt": "sources/excerpts/essays/william-hazlitt/on-going-a-journey.1.se.xml",
+  "source_heading": "On Going a Journey",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "william-hazlitt_table-talk",
+  "file": "text/on-going-on-a-journey.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/3020",
+   "https://books.google.com/books?id=y8weAAAAMAAJ"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/william-hazlitt_table-talk/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "5eac58220bd0d5266b82dfd1ec3e55e4dd5b20e51434aa2e4fff8fc6c39e9c53"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4276,
+  "words": 4276,
+  "first_sentence": "One of the pleasantest things in the world is going a journey; but I like to go by myself.",
+  "last_sentence": "I should on this account like well enough to spend the whole of my life in travelling abroad, if I could anywhere borrow another life to spend afterwards at home!"
+ },
+ "witnesses": [],
+ "level": 1
+}

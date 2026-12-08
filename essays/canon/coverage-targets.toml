@@ -7,7 +7,7 @@
 [target.branch]
 field = "strand"
 value = "branch"
-min = 30
+min = 25   # was 30; lowered for the final hand selection (2026-12-08)
 
 [target.translated]
 field = "translated"
@@ -98,7 +98,7 @@ min = 5
 # list; a work counts under its first tag. At most max_works per tradition, and each living tradition
 # needs at least one lineage work.
 [traditions]
-max_works = 8
+max_works = 12   # was 8; that cap pushed out Darwin, Veblen and the Declaration (2026-12-08)
 list = ["classical", "christian", "jewish", "islamic", "hindu", "buddhist", "chinese-classical", "japanese",
         "humanist", "english-letters", "liberal", "conservative", "american-civic", "scientific", "pragmatist",
         "continental", "feminist", "black-freedom", "national", "socialist", "anarchist", "indigenous"]
