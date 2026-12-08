@@ -1,0 +1,51 @@
+{
+ "poem": "john-hall-wheelock/nirvana",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:65807#start=Sleep%20on%E2%80%94I%20lie%20at%20heaven%E2%80%99s%20high%20oriels%2C&end=Who%20loved%20you%20so.&occurrence=1&title=NIRVANA",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+  "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-hall-wheelock/nirvana.1.pg.txt",
+  "source": "pg:65807",
+  "edition": "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920",
+  "edition_year": 1920,
+  "edition_evidence": "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920",
+  "family": "pg:65807",
+  "proofread": "Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "title": "Nirvana",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Sleep%20on%2C%20I%20lie%20at%20heaven%E2%80%99s%20high%20oriels%2C&end=Who%20loved%20you%20so.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/john-hall-wheelock/nirvana.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    10,
+    10
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "level 2: agrees with pg:58992"
+ ]
+}

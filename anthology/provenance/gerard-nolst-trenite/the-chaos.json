@@ -1,0 +1,46 @@
+{
+ "poem": "gerard-nolst-trenite/the-chaos",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Ruize-rijmen/De Chaos@11133403#start=Dearest%20creature%20in%20Creation%2C&end=My%20advice%20is%E2%80%94give%20it%20up%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11133403&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a5f5011fd077ea78b45cf69188354d5297eea7c059c344f3610a7121b2953ead",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/gerard-nolst-trenite/the-chaos.1.ws.html",
+  "source": "ws:Ruize-rijmen 1922.pdf",
+  "edition": "RUIZE-RIJMEN DOOR CHARIVARIUS HAARLEM - H . D. TJEENK WILLINK & ZOON - 1922.",
+  "edition_year": 1922,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Page:Ruize-rijmen_1922.pdf/7&oldid=9515458 (transcribed title page, quality 4; lines copied: RUIZE-RIJMEN / DOOR / CHARIVARIUS / HAARLEM - H . D. TJEENK WILLINK & ZOON - 1922.). The Index page has no Year field.",
+  "family": "ws:Ruize-rijmen 1922.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Chaos",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Ruize-rijmen 1922.pdf/141",
+   "Page:Ruize-rijmen 1922.pdf/142",
+   "Page:Ruize-rijmen 1922.pdf/143",
+   "Page:Ruize-rijmen 1922.pdf/144",
+   "Page:Ruize-rijmen 1922.pdf/145"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Ruize-rijmen%2FDe+Chaos&oldid=11133403"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "poem": "john-hall-wheelock/sunday-evening-in-the-common",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:65807#start=Look%E2%80%94on%20the%20topmost%20branches%20of%20the%20world&end=So%20tawdry%20and%20so%20dear%21&title=SUNDAY%20EVENING%20IN%20THE%20COMMON",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+  "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-hall-wheelock/sunday-evening-in-the-common.1.pg.txt",
+  "source": "pg:65807",
+  "edition": "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920",
+  "edition_year": 1920,
+  "edition_evidence": "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920",
+  "family": "pg:65807",
+  "proofread": "Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "title": "Sunday Evening in the Common",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Look%E2%80%94on%20the%20topmost%20branches%20of%20the%20world&end=So%20tawdry%20and%20so%20dear%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/john-hall-wheelock/sunday-evening-in-the-common.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    15,
+    15
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->whole",
+     "copy_line": null,
+     "witness_line": 8,
+     "copy": "",
+     "witness": "whole",
+     "copy_text": "There is no sound around the world’s rim,",
+     "witness_text": "There is no sound around the whole world’s rim,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

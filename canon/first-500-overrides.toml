@@ -32,3 +32,15 @@ why = "Composed in Lithuanian, not English (plan §1.1: poems composed in Englis
 [[exclude]]
 work = "mirza-fatali-akhundov/eastern-poem-on-the-death-of-pushkin"
 why = "Composed in Persian, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "muhammad-iqbal/lab-pe-aati-hai-dua"
+why = "Composed in Urdu, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "konstantinos-p-cavafy/kaisarion"
+why = "Composed in Greek, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "laxmi-prasad-devkota/pagal"
+why = "Composed in Nepali, not English (plan §1.1: poems composed in English)."

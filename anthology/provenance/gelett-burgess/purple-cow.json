@@ -1,0 +1,37 @@
+{
+ "poem": "gelett-burgess/purple-cow",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu@183-183#start=I%20never%20saw%20a%20Purple%20Cow%2C&end=I%27d%20rather%20see%20than%20be%20one.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Hoyt%27s+New+Cyclopedia+Of+Practical+Quotations+%281922%29.djvu%22+from%3D183+to%3D183+%2F%3E&title=Hoyt%27s+New+Cyclopedia+Of+Practical+Quotations+%281922%29.djvu",
+  "sha256": "9e8fe5ac2284c27c25e18db0b6e367902554c309c1f7c9f2a7bcfa1f5ab61a49",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/gelett-burgess/purple-cow.1.ws.html",
+  "source": "ws:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu",
+  "edition": "Jehiel Keeler Hoyt, Hoyt's New Cyclopedia of Practical Quotations (1922), ed. Kate Louise Roberts (New York, Funk & Wagnalls Co., 1922)",
+  "edition_year": 1922,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Hoyt's_New_Cyclopedia_Of_Practical_Quotations_(1922).djvu&oldid=15140920 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Purple Cow",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu/183"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AHoyt%27s_New_Cyclopedia_Of_Practical_Quotations_%281922%29.djvu/183"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

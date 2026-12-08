@@ -1,0 +1,185 @@
+# Second pass (r2) on the early-20th first-500 batch: copy-texts pointed by hand on scan-backed Wikisource
+# pages (quality 3-4) and Distributed Proofreaders PG books. Anchors are source lines copied by code
+# (extract.ws_lines_with_offsets chunks, or PG body lines). Editions: first-500-early-20th-r2-pointed-editions.toml.
+# PG anthologies (The New Poetry 1920, Georgian Poetry 1916-1917) are used only where no proofread
+# copy of the poet's own book was found (plan §3.4 rule 1, rung e).
+
+[[poem]]
+poet = "t-s-eliot"
+work_id = "t-s-eliot/the-waste-land"
+copy = "wikisource:The Waste Land (Eliot, 1922)@15896716#start=I.%20The%20Burial%20of%20the%20Dead&end=Shantih%20shantih%20shantih&occurrence=1&title=THE%20WASTE%20LAND"
+witnesses = ["se:t-s-eliot_poetry#the-waste-land?file=text/poetry.xhtml"]
+wikidata = "Q581458"
+published = 1922
+pub_evidence = "wikidata:Q581458 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "h-d"
+work_id = "h-d/oread"
+copy = "gutenberg:65807#start=Whirl%20up%2C%20sea%E2%80%94&end=Cover%20us%20with%20your%20pools%20of%20fir.&title=OREAD"
+witnesses = ["gutenberg:58992#first=Whirl%20up%2C%20sea%E2%80%94"]
+wikidata = "Q7100987"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "arthur-davison-ficke"
+work_id = "arthur-davison-ficke/the-three-sisters"
+copy = "gutenberg:65807#start=Gone%20are%20the%20three%2C%20those%20sisters%20rare&end=But%20one%20was%20mine.&title=THE%20THREE%20SISTERS"
+witnesses = ["gutenberg:58992#first=Gone%20are%20the%20three%2C%20those%20sisters%20rare"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "arthur-davison-ficke"
+work_id = "arthur-davison-ficke/portrait-of-an-old-woman"
+copy = "gutenberg:65807#start=She%20limps%20with%20halting%20painful%20pace%2C&end=Abandoned%20to%20the%20final%20night.&title=PORTRAIT%20OF%20AN%20OLD%20WOMAN"
+witnesses = ["gutenberg:58992#first=She%20limps%20with%20halting%20painful%20pace%2C"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-kreymborg"
+work_id = "alfred-kreymborg/old-manuscript"
+copy = "gutenberg:65807#start=The%20sky&end=Or%20the%20sea.&title=OLD%20MANUSCRIPT"
+witnesses = ["gutenberg:58992#first=The%20sky"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "d-h-lawrence"
+work_id = "d-h-lawrence/service-of-all-the-dead"
+copy = "gutenberg:65807#start=Between%20the%20avenue%20of%20cypresses&end=The%20candle-flames%20beside%20the%20surplices.&title=SERVICE%20OF%20ALL%20THE%20DEAD"
+witnesses = []
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "james-oppenheim"
+work_id = "james-oppenheim/the-slave"
+copy = "gutenberg:65807#start=They%20set%20the%20slave%20free%2C%20striking%20off%20his%20chains....&end=Free%20men%20set%20themselves%20free.&title=THE%20SLAVE"
+witnesses = ["gutenberg:58992#first=They%20set%20the%20slave%20free%2C%20striking%20off%20his%20chains%20..."]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "ezra-pound"
+work_id = "ezra-pound/ballad-of-the-goodly-fere"
+copy = "gutenberg:65807#start=Ha%E2%80%99%20we%20lost%20the%20goodliest%20fere%20o%E2%80%99%20all&end=Sin%E2%80%99%20they%20nailed%20him%20to%20the%20tree.&title=BALLAD%20OF%20THE%20GOODLY%20FERE"
+witnesses = []
+wikidata = "Q4851341"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "ezra-pound"
+work_id = "ezra-pound/ballad-for-gloom"
+copy = "gutenberg:65807#start=For%20God%2C%20our%20God%2C%20is%20a%20gallant%20foe&end=hath%20need%20of%20triple%20mail.&occurrence=1&title=BALLAD%20FOR%20GLOOM"
+witnesses = ["gutenberg:58992#first=For%20God%2C%20our%20God%20is%20a%20gallant%20foe"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "john-hall-wheelock"
+work_id = "john-hall-wheelock/sunday-evening-in-the-common"
+copy = "gutenberg:65807#start=Look%E2%80%94on%20the%20topmost%20branches%20of%20the%20world&end=So%20tawdry%20and%20so%20dear%21&title=SUNDAY%20EVENING%20IN%20THE%20COMMON"
+witnesses = ["gutenberg:58992#first=Look%E2%80%94on%20the%20topmost%20branches%20of%20the%20world"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "john-hall-wheelock"
+work_id = "john-hall-wheelock/nirvana"
+copy = "gutenberg:65807#start=Sleep%20on%E2%80%94I%20lie%20at%20heaven%E2%80%99s%20high%20oriels%2C&end=Who%20loved%20you%20so.&occurrence=1&title=NIRVANA"
+witnesses = ["gutenberg:58992#first=Sleep%20on%2C%20I%20lie%20at%20heaven%E2%80%99s%20high%20oriels%2C"]
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #65807"
+tier = "first-500"
+
+[[poem]]
+poet = "siegfried-sassoon"
+work_id = "siegfried-sassoon/they"
+copy = "gutenberg:9546#start=The%20Bishop%20tells%20us%3A%20%27When%20the%20boys%20come%20back&end=And%20the%20Bishop%20said%3A%20%27The%20ways%20of%20God%20are%20strange%21%27&title=%27THEY%27"
+witnesses = ["gutenberg:14757#first=The%20Bishop%20tells%20us"]
+wikidata = "Q7783636"
+published = 1918
+pub_evidence = "by 1918: title page of the copy-text edition, PG #9546"
+tier = "first-500"
+
+[[poem]]
+poet = "walter-de-la-mare"
+work_id = "walter-de-la-mare/the-fool-rings-his-bells"
+copy = "gutenberg:9546#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=%27Tis%20time%20thy%20prayers%20were%20said.&title=THE%20FOOL%20RINGS%20HIS%20BELLS"
+witnesses = ["gutenberg:8820#first=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B"]
+published = 1918
+pub_evidence = "by 1918: title page of the copy-text edition, PG #9546"
+tier = "first-500"
+
+[[poem]]
+poet = "william-carlos-williams"
+work_id = "william-carlos-williams/the-red-wheelbarrow"
+copy = "wikisource:Spring and All/Section two@14478590#start=so%20much%20depends&end=chickens"
+title = "The Red Wheelbarrow"
+title_evidence = "Wikidata Q7759960 label; the copy-text heads it XXII"
+slug = "the-red-wheelbarrow"
+witnesses = []
+wikidata = "Q7759960"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Spring_and_all_-_William_Carlos_Williams.djvu&oldid=14478614 (Index page fields; scan of the title page linked there)"
+tier = "first-500"
+
+[[poem]]
+poet = "swami-vivekananda"
+work_id = "swami-vivekananda/kali-the-mother"
+copy = "wikisource:Kali the Mother (Nivedita)/Kali the Mother@9602235#start=The%20stars%20are%20blotted%20out%2C&end=To%20him%20the%20Mother%20comes.&title=Kali%20the%20Mother."
+witnesses = []
+wikidata = "Q6352457"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Kali_the_Mother.djvu&oldid=16365149 (Index page fields; scan of the title page linked there)"
+tier = "first-500"
+
+[[poem]]
+poet = "g-k-chesterton"
+work_id = "g-k-chesterton/the-ballad-of-the-white-horse"
+copy = "wspages:The ballad of the White Horse (IA balladofwhitehor00ches).pdf@25-156#start=Before%20the%20gods%20that%20made%20the%20gods&end=And%20the%20King%20took%20London%20Town.&occurrence=1&title=THE%20BALLAD%20OF%20THE%20WHITE%20HORSE"
+witnesses = []
+wikidata = "Q7715453"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_ballad_of_the_White_Horse_(IA_balladofwhitehor00ches).pdf&oldid=16261741 (Index page fields; scan of the title page linked there)"
+tier = "standard"
+
+[[poem]]
+poet = "gerard-nolst-trenite"
+work_id = "gerard-nolst-trenite/the-chaos"
+copy = "wikisource:Ruize-rijmen/De Chaos@11133403#start=Dearest%20creature%20in%20Creation%2C&end=My%20advice%20is%E2%80%94give%20it%20up%21"
+title = "The Chaos"
+title_evidence = "Wikidata Q7722127 label; the copy-text heads it 14. DE CHAOS."
+slug = "the-chaos"
+witnesses = []
+wikidata = "Q7722127"
+published = 1920
+pub_evidence = "wikidata:Q7722127 P577 (P577 years [1920, 1993]; earliest)"
+tier = "first-500"
+
+[[poem]]
+poet = "gelett-burgess"
+work_id = "gelett-burgess/purple-cow"
+copy = "wspages:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu@183-183#start=I%20never%20saw%20a%20Purple%20Cow%2C&end=I%27d%20rather%20see%20than%20be%20one."
+title = "The Purple Cow"
+title_evidence = "the copy-text's attribution line after the poem (Gelett Burgess—The Purple Cow.); Wikidata Q3866872 label: Purple Cow"
+slug = "purple-cow"
+witnesses = []
+wikidata = "Q3866872"
+published = 1895
+pub_evidence = "wikidata:Q3866872 P577"
+tier = "first-500"
