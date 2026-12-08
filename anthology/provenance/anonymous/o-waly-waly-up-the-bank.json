@@ -1,0 +1,463 @@
+{
+ "poem": "anonymous/o-waly-waly-up-the-bank",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Golden Treasury of English Songs and Lyrics/Book 2/Poem 106@16119564#start=O%20waly%20waly%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16119564&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9e59a5334ae58dbf22fa4b1d6d4f27c08a15b9d62dfeb471a8d56eb5cbac2397",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/anonymous/o-waly-waly-up-the-bank.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Waly, Waly",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/101",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/102"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Golden+Treasury+of+English+Songs+and+Lyrics%2FBook+2%2FPoem+106&oldid=16119564"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/o-waly-waly-up-the-bank.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 14,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:down->doun",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "down",
+     "witness": "doun",
+     "copy_text": "And waly waly down the brae,",
+     "witness_text": "And waly, waly, doun the brae,",
+     "status": "open"
+    },
+    {
+     "key": "5:leant->lean’d",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "leant",
+     "witness": "lean’d",
+     "copy_text": "I leant my back unto an aik,",
+     "witness_text": "I lean’d my back unto an aik,",
+     "status": "open"
+    },
+    {
+     "key": "6:thought->thocht",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "thought",
+     "witness": "thocht",
+     "copy_text": "I thought it was a trusty tree;",
+     "witness_text": "I thocht it was a trustie tree;",
+     "status": "open"
+    },
+    {
+     "key": "6:trusty->trustie",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "trusty",
+     "witness": "trustie",
+     "copy_text": "I thought it was a trusty tree;",
+     "witness_text": "I thocht it was a trustie tree;",
+     "status": "open"
+    },
+    {
+     "key": "8:lichtly->lichtlie",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "lichtly",
+     "witness": "lichtlie",
+     "copy_text": "Sae my true Love did lichtly me.",
+     "witness_text": "Sae my true love did lichtlie me.",
+     "status": "open"
+    },
+    {
+     "key": "9:but->gin",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "but",
+     "witness": "gin",
+     "copy_text": "O waly waly, but love be bonny",
+     "witness_text": "O waly, waly, gin love be bonnie",
+     "status": "open"
+    },
+    {
+     "key": "9:bonny->bonnie",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "bonny",
+     "witness": "bonnie",
+     "copy_text": "O waly waly, but love be bonny",
+     "witness_text": "O waly, waly, gin love be bonnie",
+     "status": "open"
+    },
+    {
+     "key": "13:head?->heid,",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "head?",
+     "witness": "heid,",
+     "copy_text": "O wherefore should I busk my head?",
+     "witness_text": "O wherefore should I busk my heid,",
+     "status": "open"
+    },
+    {
+     "key": "17:Arthur-seat sail->Arthur’s Seat sall",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Arthur-seat sail",
+     "witness": "Arthur’s Seat sall",
+     "copy_text": "Now Arthur-seat sail be my bed;",
+     "witness_text": "Now Arthur’s Seat sall be my bed,",
+     "status": "open"
+    },
+    {
+     "key": "18:shall->sall",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "shall",
+     "witness": "sall",
+     "copy_text": "The sheets shall ne’er be prest by me:",
+     "witness_text": "The sheets sall ne’er be ’filed by me;",
+     "status": "open"
+    },
+    {
+     "key": "18:prest->’filed",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "prest",
+     "witness": "’filed",
+     "copy_text": "The sheets shall ne’er be prest by me:",
+     "witness_text": "The sheets sall ne’er be ’filed by me;",
+     "status": "open"
+    },
+    {
+     "key": "19:sail->sall",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "sail",
+     "witness": "sall",
+     "copy_text": "Saint Anton’s well sail be my drink,",
+     "witness_text": "Saint Anton’s well sall be my drink;",
+     "status": "open"
+    },
+    {
+     "key": "29:came->cam",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "came",
+     "witness": "cam",
+     "copy_text": "When we came in by Glasgow town",
+     "witness_text": "When we cam in by Glasgow toun,",
+     "status": "open"
+    },
+    {
+     "key": "29:town->toun,",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "town",
+     "witness": "toun,",
+     "copy_text": "When we came in by Glasgow town",
+     "witness_text": "When we cam in by Glasgow toun,",
+     "status": "open"
+    },
+    {
+     "key": "30:sight->sicht",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "sight",
+     "witness": "sicht",
+     "copy_text": "We were a comely sight to see;",
+     "witness_text": "We were a comely sicht to see;",
+     "status": "open"
+    },
+    {
+     "key": "32:mysell->mysel",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "mysell",
+     "witness": "mysel",
+     "copy_text": "And I mysell in cramasie.",
+     "witness_text": "And I mysel in cramasie.",
+     "status": "open"
+    },
+    {
+     "key": "35:lockt->lock’d",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "lockt",
+     "witness": "lock’d",
+     "copy_text": "I had lockt my heart in a case of gowd",
+     "witness_text": "I had lock’d my heart in a case o’ gowd.",
+     "status": "open"
+    },
+    {
+     "key": "35:of->o’",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "of",
+     "witness": "o’",
+     "copy_text": "I had lockt my heart in a case of gowd",
+     "witness_text": "I had lock’d my heart in a case o’ gowd.",
+     "status": "open"
+    },
+    {
+     "key": "36:with->wi’",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "with",
+     "witness": "wi’",
+     "copy_text": "And pinn’d it with a siller pin.",
+     "witness_text": "And pinn’d it wi’ a siller pin.",
+     "status": "open"
+    },
+    {
+     "key": "39:mysell->mysel",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "mysell",
+     "witness": "mysel",
+     "copy_text": "And I mysell were dead and gane,",
+     "witness_text": "And I mysel were dead and gane,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=O%20waly%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/anonymous/o-waly-waly-up-the-bank.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "17:sail->sall",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "sail",
+     "witness": "sall",
+     "copy_text": "Now Arthur-seat sail be my bed;",
+     "witness_text": "Now Arthur-seat sall be my bed;",
+     "status": "open"
+    },
+    {
+     "key": "18:shall->sall",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "shall",
+     "witness": "sall",
+     "copy_text": "The sheets shall ne’er be prest by me:",
+     "witness_text": "The sheets sall ne’er be prest by me:",
+     "status": "open"
+    },
+    {
+     "key": "19:sail->sall",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "sail",
+     "witness": "sall",
+     "copy_text": "Saint Anton’s well sail be my drink,",
+     "witness_text": "Saint Anton’s well sall be my drink,",
+     "status": "open"
+    },
+    {
+     "key": "36:with->wi’",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "with",
+     "witness": "wi’",
+     "copy_text": "And pinn’d it with a siller pin.",
+     "witness_text": "And pinn’d it wi’ a siller pin.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/anonymous/o-waly-waly-up-the-bank.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:leant->leaned",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "leant",
+     "witness": "leaned",
+     "copy_text": "I leant my back unto an aik,",
+     "witness_text": "I leaned my back unto an aik,",
+     "status": "open"
+    },
+    {
+     "key": "10:time->",
+     "copy_line": 10,
+     "witness_line": null,
+     "copy": "time",
+     "witness": "",
+     "copy_text": "A little time while it is new;",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->when",
+     "copy_line": null,
+     "witness_line": 10,
+     "copy": "",
+     "witness": "when",
+     "copy_text": "A little time while it is new;",
+     "witness_text": "A little while when it is new;",
+     "status": "open"
+    },
+    {
+     "key": "17:sail->sall",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "sail",
+     "witness": "sall",
+     "copy_text": "Now Arthur-seat sail be my bed;",
+     "witness_text": "Now Arthur-seat sall be my bed;",
+     "status": "open"
+    },
+    {
+     "key": "19:sail->sall",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "sail",
+     "witness": "sall",
+     "copy_text": "Saint Anton’s well sail be my drink,",
+     "witness_text": "Saint Anton’s well sall be my drink,",
+     "status": "open"
+    },
+    {
+     "key": "21:Marti’mas->Martinmas",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "Marti’mas",
+     "witness": "Martinmas",
+     "copy_text": "Marti’mas wind, when wilt thou blaw",
+     "witness_text": "Martinmas wind, when wilt thou blaw",
+     "status": "open"
+    },
+    {
+     "key": "29:came->cam",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "came",
+     "witness": "cam",
+     "copy_text": "When we came in by Glasgow town",
+     "witness_text": "When we cam in by Glasgow town",
+     "status": "open"
+    },
+    {
+     "key": "31:the->",
+     "copy_line": 31,
+     "witness_line": null,
+     "copy": "the",
+     "witness": "",
+     "copy_text": "My Love was clad in the black velvét,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "32:mysell->mysel",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "mysell",
+     "witness": "mysel",
+     "copy_text": "And I mysell in cramasie.",
+     "witness_text": "And I mysel in cramasie.",
+     "status": "open"
+    },
+    {
+     "key": "35:lockt->locked",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "lockt",
+     "witness": "locked",
+     "copy_text": "I had lockt my heart in a case of gowd",
+     "witness_text": "I had locked my heart in a case of gowd",
+     "status": "open"
+    },
+    {
+     "key": "38:set->sat",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "set",
+     "witness": "sat",
+     "copy_text": "And set upon the nurse’s knee,",
+     "witness_text": "And sat upon the nurse’s knee,",
+     "status": "open"
+    },
+    {
+     "key": "39:mysell->mysel",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "mysell",
+     "witness": "mysel",
+     "copy_text": "And I mysell were dead and gane,",
+     "witness_text": "And I mysel were dead and gane,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

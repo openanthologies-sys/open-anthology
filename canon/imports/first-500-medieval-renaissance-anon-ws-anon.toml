@@ -1,0 +1,55 @@
+# Anonymous works drafted on Wikisource (ebook draft), reviewed: wrong texts and unplaced works removed
+# (see first-500-medieval-renaissance-anon-held.txt). basis_* = the life+70 basis for anonymous works:
+# publication year of the collected text and its editor's death year, sourced on the comment line.
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/waly-waly"
+copy = "wikisource:The Golden Treasury of English Songs and Lyrics/Book 2/Poem 106@16119564#start=O%20waly%20waly%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21"
+witnesses = ["gutenberg:66619#first=O%20waly%2C%20waly%2C%20up%20the%20bank%2C", "gutenberg:19221#first=O%20waly%20waly%2C%20up%20the%20bank%2C", "gutenberg:2620#first=O%20waly%20waly%20up%20the%20bank%2C"]
+title = "Waly, Waly"
+title_evidence = "the Oxford Book of English Verse (1900), no. 388 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it THE FORSAKEN BRIDE"
+slug = "o-waly-waly-up-the-bank"
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+basis_published = 1861
+basis_editor_died = 1897
+# basis: Golden Treasury (1861, Index page cited in pub_evidence); editor Francis Turner Palgrave died 1897 (wikidata:Q516497 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-bonnie-house-o-airlie"
+copy = "wikisource:The Book of Scottish Song/The bonnie House o' Airly@6803576#start=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20summer%20day%2C&end=Ha%27e%20plunder%27d%20the%20bonnie%20house%20o%27%20Airly.%22"
+witnesses = ["gutenberg:66619#first=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20simmer%20day%2C", "gutenberg:44593#first=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20simmer%20day%2C"]
+tier = "first-500"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+# Wikisource The Book of Scottish Song.djvu (1843), page quality 4
+basis_published = 1843
+basis_editor_died = 1846
+# basis: The Book of Scottish Song (1843, Index page cited in pub_evidence); editor Alexander Whitelaw died 1846 (wikidata:Q20871778 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/thomas-the-rhymer"
+copy = "wikisource:The Poetical Works of Sir Walter Scott/Thomas The Rhymer@12538452#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=True%20Thomas%20on%20earth%20was%20never%20seen."
+witnesses = ["gutenberg:66619#first=True%20Thomas%20lay%20on%20Huntlie%20bank%3B", "gutenberg:44593#first=True%20Thomas%20lay%20on%20Huntlie%20bank%3B"]
+tier = "first-500"
+published = 1858
+pub_evidence = "by 1858: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu"
+# Wikisource The Poetical Works of Sir Walter Scott, Bart.djvu (1858), page quality 3
+basis_published = 1858
+basis_editor_died = 1832
+# basis: The Poetical Works of Sir Walter Scott (1858, Index page cited in pub_evidence); the ballad text is Scott's (Minstrelsy of the Scottish Border), Walter Scott died 1832 (wikidata:Q79025 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-knight-and-the-shepherds-daughter"
+copy = "wikisource:The English and Scottish Popular Ballads/Part 4/Chapter 110@13827895"
+witnesses = []
+wikidata = "Q7744841"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The English and Scottish Popular Ballads/Part 4/Chapter 110' from the Wikidata sitelink; whole page, not checked against a scan

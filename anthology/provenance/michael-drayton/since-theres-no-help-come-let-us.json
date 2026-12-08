@@ -1,0 +1,76 @@
+{
+ "poem": "michael-drayton/since-theres-no-help-come-let-us",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@38-39#start=Since%20there%E2%80%99s%20no%20help%2C%20come%20let%20us%20kiss%20and%20part%2C%E2%80%94&end=Fom%20death%20to%20life%20thou%20might%E2%80%99st%20him%20yet%20recover%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D38+to%3D39+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "9c2bf592796a20bb7ba73cad0cc643ff599372dbf4dc15d62b6753b6394bbf62",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/michael-drayton/since-theres-no-help-come-let-us.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Parting",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/38",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/38"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Since%20there%E2%80%99s%20no%20help%2C%20come%20let%20us%20kiss%20and%20part--&end=From%20death%20to%20life%20thou%20might%E2%80%99st%20him%20yet%20recover.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/michael-drayton/since-theres-no-help-come-let-us.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "14:Fom->From",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "Fom",
+     "witness": "From",
+     "copy_text": "Fom death to life thou might’st him yet recover!",
+     "witness_text": "From death to life thou might’st him yet recover.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:19221#first=Since%20there%27s%20no%20help",
+   "error": "PG #19221: no poem starting like \"Since there's no help\""
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

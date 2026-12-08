@@ -1,0 +1,107 @@
+{
+ "poem": "john-donne/the-good-morrow",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-donne_poetry#the-good-morrow?file=text%2Fsongs-and-sonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/text/songs-and-sonnets.xhtml",
+  "sha256": "cd3f05b63dcfc299e374eb3277ec46497d7e56fd2737f77cdf76646e8045c845",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-donne/the-good-morrow.1.se.xml",
+  "source": "se:john-donne_poetry",
+  "edition": "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)",
+  "edition_year": 1912,
+  "edition_evidence": "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)",
+  "family": "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "The Good-Morrow",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/poemsofjohndonne01donn_1",
+   "https://archive.org/details/poemswithelegie00chamgoog",
+   "https://archive.org/details/poemswithelegie01chamgoog"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=I%20wonder%2C%20by%20my%20troth%2C%20what%20thou%20and%20I&end=Love%20just%20alike%20in%20all%2C%20none%20of%20these%20loves%20can%20die.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/john-donne/the-good-morrow.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    21,
+    21
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:snorted->snored",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "snorted",
+     "witness": "snored",
+     "copy_text": "Or snorted we in the Seven Sleepers’ den?",
+     "witness_text": "Or snored we in the Seven Sleepers’ den?",
+     "status": "open"
+    },
+    {
+     "key": "17:better->fitter",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "better",
+     "witness": "fitter",
+     "copy_text": "Where can we find two better hemispheres",
+     "witness_text": "Where can we find two fitter hemispheres",
+     "status": "open"
+    },
+    {
+     "key": "21:so->just",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "so",
+     "witness": "just",
+     "copy_text": "Love so alike that none can slacken, none can die.",
+     "witness_text": "Love just alike in all, none of these loves can die.",
+     "status": "open"
+    },
+    {
+     "key": "21:that->in all,",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "that",
+     "witness": "in all,",
+     "copy_text": "Love so alike that none can slacken, none can die.",
+     "witness_text": "Love just alike in all, none of these loves can die.",
+     "status": "open"
+    },
+    {
+     "key": "21:can slacken, none->of these loves",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "can slacken, none",
+     "witness": "of these loves",
+     "copy_text": "Love so alike that none can slacken, none can die.",
+     "witness_text": "Love just alike in all, none of these loves can die.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

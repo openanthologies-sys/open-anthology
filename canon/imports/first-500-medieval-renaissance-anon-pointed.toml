@@ -1,0 +1,85 @@
+# Copy-texts pointed by hand on scan-backed Wikisource pages; anchors copied from the page text by code
+# (ebook_workshop.extract.ws_lines_with_offsets on the parsed Page: revisions).
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/love-will-find-out-the-way"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@84-85#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way."
+title = "Love will find out the Way"
+title_evidence = "the Oxford Book of English Verse (1900), no. 391 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it THE GREAT ADVENTURER"
+slug = "over-the-mountains"
+witnesses = ["gutenberg:66619#first=Over%20the%20mountains", "gutenberg:19221#first=Over%20the%20mountains", "gutenberg:2620#first=Over%20the%20mountains"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+basis_published = 1861
+basis_editor_died = 1897
+# basis: Golden Treasury (1861, Index page cited in pub_evidence); editor Francis Turner Palgrave died 1897 (wikidata:Q516497 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-faithless-shepherdess"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@40-41#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4"
+title = "The Faithless Shepherdess"
+title_evidence = "the Oxford Book of English Verse (1900), no. 55 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it THE UNFAITHFUL SHEPHERDESS"
+slug = "while-that-the-sun-with-his-beams-hot"
+witnesses = ["gutenberg:66619#first=While%20that%20the%20sun%20with%20his%20beams%20hot", "gutenberg:19221#first=While%20that%20the%20sun%20with%20his%20beams%20hot"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+basis_published = 1861
+basis_editor_died = 1897
+# basis: Golden Treasury (1861, Index page cited in pub_evidence); editor Francis Turner Palgrave died 1897 (wikidata:Q516497 P570)
+
+[[poem]]
+poet = "michael-drayton"
+work_id = "michael-drayton/the-parting"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@38-39#start=Since%20there%E2%80%99s%20no%20help%2C%20come%20let%20us%20kiss%20and%20part%2C%E2%80%94&end=Fom%20death%20to%20life%20thou%20might%E2%80%99st%20him%20yet%20recover%21"
+title = "The Parting"
+title_evidence = "the Oxford Book of English Verse (1900), no. 117 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it LOVE’S FAREWELL"
+slug = "since-theres-no-help-come-let-us"
+witnesses = ["gutenberg:66619#first=Since%20there%E2%80%99s%20no%20help%2C%20come%20let%20us%20kiss%20and%20part", "gutenberg:19221#first=Since%20there%27s%20no%20help"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+
+[[poem]]
+poet = "walter-raleigh"
+work_id = "walter-raleigh/the-lie"
+copy = "wspages:Poems that every child should know (ed. Burt, 1904).djvu@321-323#start=Goe%2C%20soule%2C%20the%20bodie%27s%20guest%2C&end=No%20stab%20the%20soule%20can%20kill."
+title = "The Lie"
+title_evidence = "Wikidata Q16212662 label; the copy-text heads it The Lye."
+slug = "goe-soule-the-bodies-guest"
+witnesses = []
+wikidata = "Q16212662"
+tier = "first-500"
+published = 1904
+pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_that_every_child_should_know_(ed._Burt,_1904).djvu"
+
+[[poem]]
+poet = "george-herbert"
+work_id = "george-herbert/easter-wings"
+copy = "wspages:The Temple (2nd ed) - George Herbert (1633).djvu@48-49#start=Lord%2C%20who%20createdst%20man%20in%20wealth%20and%20store%2C&end=Affliction%20shall%20advance%20the%20flight%20in%20me."
+title = "Easter Wings"
+title_evidence = "Wikidata Q19091223 label; the copy-text heads it ¶ Easter-wings."
+slug = "lord-who-createdst-man-in-wealth-and"
+witnesses = []
+wikidata = "Q19091223"
+tier = "first-500"
+published = 1633
+pub_evidence = "by 1633: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Temple_(2nd_ed)_-_George_Herbert_(1633).djvu"
+
+# locator reused from canon/imports/core-100-more.toml (anchors copied there by code); not imported in the core tier
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/ii"
+title = "Winter"
+title_evidence = "the Golden Treasury (PG #19221; canon/signals/pg19221-golden-treasury.csv), no. 23; Wikidata Q16945877"
+slug = "when-icicles-hang-by-the-wall"
+copy = "wikisource:Taste Life's Glad Moments (1823, Edinburgh)/Cuckoo@14769191#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20heel%20the%20pot."
+witnesses = ["gutenberg:66619#first=When%20icicles%20hang%20by%20the%20wall%2C", "gutenberg:19221#first=When%20icicles%20hang%20by%20the%20wall"]
+wikidata = "Q16945877"
+tier = "first-500"
+published = 1823
+pub_evidence = "by 1823: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ATaste_life%27s_glad_moments_%281%29.pdf"
+# Wikisource Taste life's glad moments (1).pdf (1823), page quality 4

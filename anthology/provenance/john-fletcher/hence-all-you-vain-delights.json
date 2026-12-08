@@ -1,0 +1,130 @@
+{
+ "poem": "john-fletcher/hence-all-you-vain-delights",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@100#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D100+to%3D100+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "460ab5ad530cf8e0e5820e4e0d077b971c999eb9f40308c7cf6e360cedd39558",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/john-fletcher/hence-all-you-vain-delights.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Melancholy",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/100"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-fletcher/hence-all-you-vain-delights.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    19,
+    19
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:nought->naught",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "nought",
+     "witness": "naught",
+     "copy_text": "There’s nought in this life sweet",
+     "witness_text": "There’s naught in this life sweet,",
+     "status": "open"
+    },
+    {
+     "key": "5:man->men",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "man",
+     "witness": "men",
+     "copy_text": "If man were wise to see’t,",
+     "witness_text": "If men were wise to see’t,",
+     "status": "open"
+    },
+    {
+     "key": "9:sigh->sight",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "sigh",
+     "witness": "sight",
+     "copy_text": "A sigh that piercing mortifies,",
+     "witness_text": "A sight that piercing mortifies,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%27s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/john-fletcher/hence-all-you-vain-delights.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    19,
+    19
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:nought->naught",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "nought",
+     "witness": "naught",
+     "copy_text": "There’s nought in this life sweet",
+     "witness_text": "There’s naught in this life sweet",
+     "status": "open"
+    },
+    {
+     "key": "5:man->men",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "man",
+     "witness": "men",
+     "copy_text": "If man were wise to see’t,",
+     "witness_text": "If men were wise to see’t,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

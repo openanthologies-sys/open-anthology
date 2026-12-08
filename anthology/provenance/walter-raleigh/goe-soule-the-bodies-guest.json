@@ -1,0 +1,42 @@
+{
+ "poem": "walter-raleigh/goe-soule-the-bodies-guest",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Poems that every child should know (ed. Burt, 1904).djvu@321-323#start=Goe%2C%20soule%2C%20the%20bodie%27s%20guest%2C&end=No%20stab%20the%20soule%20can%20kill.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Poems+that+every+child+should+know+%28ed.+Burt%2C+1904%29.djvu%22+from%3D321+to%3D323+%2F%3E&title=Poems+that+every+child+should+know+%28ed.+Burt%2C+1904%29.djvu",
+  "sha256": "d5aed401790e679149e55db3dbbf422b692330d4a457773620f3f2e1dafc90af",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/walter-raleigh/goe-soule-the-bodies-guest.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Lie",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/321",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/322",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/323"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/321"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

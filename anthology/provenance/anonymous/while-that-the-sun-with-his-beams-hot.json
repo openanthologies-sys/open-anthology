@@ -1,0 +1,111 @@
+{
+ "poem": "anonymous/while-that-the-sun-with-his-beams-hot",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@40-41#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D40+to%3D41+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "3269ed241644467869747b00e0d533233b1f017497ebf8e97cfc60183f10b976",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/anonymous/while-that-the-sun-with-his-beams-hot.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Faithless Shepherdess",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   4
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/40",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/41"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/40"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/while-that-the-sun-with-his-beams-hot.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    36,
+    36
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 18,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:and->your",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "and",
+     "witness": "your",
+     "copy_text": "I was your heart, your soul, and treasure;",
+     "witness_text": "I was your heart, your soul, your treasure;",
+     "status": "open"
+    },
+    {
+     "key": "32:your->my",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "your",
+     "witness": "my",
+     "copy_text": "For all your love was past and done",
+     "witness_text": "For all my love was pass’d and done",
+     "status": "open"
+    },
+    {
+     "key": "32:past->pass’d",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "past",
+     "witness": "pass’d",
+     "copy_text": "For all your love was past and done",
+     "witness_text": "For all my love was pass’d and done",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&occurrence=1&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/anonymous/while-that-the-sun-with-his-beams-hot.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    36,
+    36
+   ],
+   "identical_lines": 34,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:19221"
+ ]
+}

@@ -1,0 +1,1693 @@
+{
+ "poem": "john-milton/hymn-on-the-morning-of-christs-nativity",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:31706#start=It%20was%20the%20winter%20wild%2C&end=Bright-harnessed%20Angels%20sit%20in%20order%20serviceable.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/1/7/0/31706/31706-8.txt",
+  "sha256": "a48a9f1e454644dd57c1b54791dcc8f5f9cb1e7b14d15db86b0853eba4336cac",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-milton/hymn-on-the-morning-of-christs-nativity.1.pg.txt",
+  "source": "pg:31706",
+  "edition": "The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
+  "edition_year": 1901,
+  "edition_evidence": "PG #31706 transcribed title page (lines copied): The Academy Series of English Classics / _MILTON_ / MINOR POEMS / L'Allegro Il Penseroso Comus / Arcades On the Nativity Lycidas / On Shakespeare At a Solemn Music Sonnets / WITH INTRODUCTION AND NOTES / BY / SAMUEL THURBER / ALLYN AND BACON / _Boston and Chicago_ / COPYRIGHT, 1901, / BY SAMUEL THURBER.",
+  "family": "pg:31706",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Hutcheson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Hymn on the Morning of Christ’s Nativity",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-milton/hymn-on-the-morning-of-christs-nativity.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    216,
+    216
+   ],
+   "identical_lines": 49,
+   "accidental_lines": 89,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:wild,->wilde,",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "wild,",
+     "witness": "wilde,",
+     "copy_text": "It was the winter wild,",
+     "witness_text": "It was the Winter wilde,",
+     "status": "open"
+    },
+    {
+     "key": "2:heaven-born child->Heav’n-born-childe,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "heaven-born child",
+     "witness": "Heav’n-born-childe,",
+     "copy_text": "While the heaven-born child",
+     "witness_text": "While the Heav’n-born-childe,",
+     "status": "open"
+    },
+    {
+     "key": "4:awe->aw",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "awe",
+     "witness": "aw",
+     "copy_text": "Nature, in awe to him,",
+     "witness_text": "Nature in aw to him",
+     "status": "open"
+    },
+    {
+     "key": "5:doffed->doff’t",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "doffed",
+     "witness": "doff’t",
+     "copy_text": "Had doffed her gaudy trim,",
+     "witness_text": "Had doff’t her gawdy trim,",
+     "status": "open"
+    },
+    {
+     "key": "5:gaudy->gawdy",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "gaudy",
+     "witness": "gawdy",
+     "copy_text": "Had doffed her gaudy trim,",
+     "witness_text": "Had doff’t her gawdy trim,",
+     "status": "open"
+    },
+    {
+     "key": "13:sinful->sinfull",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "sinful",
+     "witness": "sinfull",
+     "copy_text": "Pollute with sinful blame,",
+     "witness_text": "Pollute with sinfull blame,",
+     "status": "open"
+    },
+    {
+     "key": "14:veil->Vail",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "veil",
+     "witness": "Vail",
+     "copy_text": "The saintly veil of maiden white to throw;",
+     "witness_text": "The Saintly Vail of Maiden white to throw,",
+     "status": "open"
+    },
+    {
+     "key": "16:near->neer",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "near",
+     "witness": "neer",
+     "copy_text": "Should look so near upon her foul deformities.",
+     "witness_text": "Should look so neer upon her foul deformities.",
+     "status": "open"
+    },
+    {
+     "key": "20:sphere,->sphear",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "sphere,",
+     "witness": "sphear",
+     "copy_text": "Down through the turning sphere,",
+     "witness_text": "Down through the turning sphear",
+     "status": "open"
+    },
+    {
+     "key": "23:myrtle->mirtle",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "myrtle",
+     "witness": "mirtle",
+     "copy_text": "And, waving wide her myrtle wand,",
+     "witness_text": "And waving wide her mirtle wand,",
+     "status": "open"
+    },
+    {
+     "key": "24:universal->universall",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "universal",
+     "witness": "universall",
+     "copy_text": "She strikes a universal peace through sea and land.",
+     "witness_text": "She strikes a universall Peace through Sea and Land.",
+     "status": "open"
+    },
+    {
+     "key": "25:battle’s->Battails",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "battle’s",
+     "witness": "Battails",
+     "copy_text": "No war, or battle’s sound,",
+     "witness_text": "No War, or Battails sound",
+     "status": "open"
+    },
+    {
+     "key": "31:sat->sate",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "sat",
+     "witness": "sate",
+     "copy_text": "And kings sat still with awful eye,",
+     "witness_text": "And Kings sate still with awfull eye,",
+     "status": "open"
+    },
+    {
+     "key": "31:awful->awfull",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "awful",
+     "witness": "awfull",
+     "copy_text": "And kings sat still with awful eye,",
+     "witness_text": "And Kings sate still with awfull eye,",
+     "status": "open"
+    },
+    {
+     "key": "33:peaceful->peacefull",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "peaceful",
+     "witness": "peacefull",
+     "copy_text": "But peaceful was the night",
+     "witness_text": "But peacefull was the night",
+     "status": "open"
+    },
+    {
+     "key": "34:Wherein->Wherin",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "Wherein",
+     "witness": "Wherin",
+     "copy_text": "Wherein the Prince of Light",
+     "witness_text": "Wherin the Prince of light",
+     "status": "open"
+    },
+    {
+     "key": "35:reign->raign",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "reign",
+     "witness": "raign",
+     "copy_text": "His reign of peace upon the earth began.",
+     "witness_text": "His raign of peace upon the earth began:",
+     "status": "open"
+    },
+    {
+     "key": "36:winds,->Windes",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "winds,",
+     "witness": "Windes",
+     "copy_text": "The winds, with wonder whist,",
+     "witness_text": "The Windes with wonder whist,",
+     "status": "open"
+    },
+    {
+     "key": "38:joys->joyes",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "joys",
+     "witness": "joyes",
+     "copy_text": "Whispering new joys to the mild Ocean,",
+     "witness_text": "Whispering new joyes to the milde Ocean,",
+     "status": "open"
+    },
+    {
+     "key": "38:mild->milde",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "mild",
+     "witness": "milde",
+     "copy_text": "Whispering new joys to the mild Ocean,",
+     "witness_text": "Whispering new joyes to the milde Ocean,",
+     "status": "open"
+    },
+    {
+     "key": "42:fixed->fixt",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "fixed",
+     "witness": "fixt",
+     "copy_text": "Stand fixed in steadfast gaze,",
+     "witness_text": "Stand fixt in stedfast gaze,",
+     "status": "open"
+    },
+    {
+     "key": "42:steadfast->stedfast",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "steadfast",
+     "witness": "stedfast",
+     "copy_text": "Stand fixed in steadfast gaze,",
+     "witness_text": "Stand fixt in stedfast gaze,",
+     "status": "open"
+    },
+    {
+     "key": "43:precious->pretious",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "precious",
+     "witness": "pretious",
+     "copy_text": "Bending one way their precious influence,",
+     "witness_text": "Bending one way their pretious influence,",
+     "status": "open"
+    },
+    {
+     "key": "48:Until->Untill",
+     "copy_line": 48,
+     "witness_line": 48,
+     "copy": "Until",
+     "witness": "Untill",
+     "copy_text": "Until their Lord himself bespake, and bid them go.",
+     "witness_text": "Untill their Lord himself bespake, and bid them go.",
+     "status": "open"
+    },
+    {
+     "key": "53:inferior->inferiour",
+     "copy_line": 53,
+     "witness_line": 53,
+     "copy": "inferior",
+     "witness": "inferiour",
+     "copy_text": "As his inferior flame",
+     "witness_text": "As his inferiour flame,",
+     "status": "open"
+    },
+    {
+     "key": "54:new-enlightened->new enlightn’d",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "new-enlightened",
+     "witness": "new enlightn’d",
+     "copy_text": "The new-enlightened world no more should need:",
+     "witness_text": "The new enlightn’d world no more should need;",
+     "status": "open"
+    },
+    {
+     "key": "56:Than->Then",
+     "copy_line": 56,
+     "witness_line": 56,
+     "copy": "Than",
+     "witness": "Then",
+     "copy_text": "Than his bright throne or burning axletree could bear.",
+     "witness_text": "Then his bright Throne, or burning Axletree could bear.",
+     "status": "open"
+    },
+    {
+     "key": "59:Sat->Sate",
+     "copy_line": 59,
+     "witness_line": 59,
+     "copy": "Sat",
+     "witness": "Sate",
+     "copy_text": "Sat simply chatting in a rustic row;",
+     "witness_text": "Sate simply chatting in a rustick row;",
+     "status": "open"
+    },
+    {
+     "key": "59:rustic->rustick",
+     "copy_line": 59,
+     "witness_line": 59,
+     "copy": "rustic",
+     "witness": "rustick",
+     "copy_text": "Sat simply chatting in a rustic row;",
+     "witness_text": "Sate simply chatting in a rustick row;",
+     "status": "open"
+    },
+    {
+     "key": "62:come->com",
+     "copy_line": 62,
+     "witness_line": 62,
+     "copy": "come",
+     "witness": "com",
+     "copy_text": "Was kindly come to live with them below:",
+     "witness_text": "Was kindly com to live with them below;",
+     "status": "open"
+    },
+    {
+     "key": "63:else->els",
+     "copy_line": 63,
+     "witness_line": 63,
+     "copy": "else",
+     "witness": "els",
+     "copy_text": "Perhaps their loves, or else their sheep,",
+     "witness_text": "Perhaps their loves, or els their sheep,",
+     "status": "open"
+    },
+    {
+     "key": "64:busy->busie",
+     "copy_line": 64,
+     "witness_line": 64,
+     "copy": "busy",
+     "witness": "busie",
+     "copy_text": "Was all that did their silly thoughts so busy keep.",
+     "witness_text": "Was all that did their silly thoughts so busie keep.",
+     "status": "open"
+    },
+    {
+     "key": "67:mortal->mortall",
+     "copy_line": 67,
+     "witness_line": 67,
+     "copy": "mortal",
+     "witness": "mortall",
+     "copy_text": "As never was by mortal finger strook,",
+     "witness_text": "As never was by mortall finger strook,",
+     "status": "open"
+    },
+    {
+     "key": "70:blissful->blisfull",
+     "copy_line": 70,
+     "witness_line": 70,
+     "copy": "blissful",
+     "witness": "blisfull",
+     "copy_text": "As all their souls in blissful rapture took:",
+     "witness_text": "As all their souls in blisfull rapture took",
+     "status": "open"
+    },
+    {
+     "key": "77:done,->don,",
+     "copy_line": 77,
+     "witness_line": 77,
+     "copy": "done,",
+     "witness": "don,",
+     "copy_text": "To think her part was done,",
+     "witness_text": "To think her part was don,",
+     "status": "open"
+    },
+    {
+     "key": "78:reign->raign",
+     "copy_line": 78,
+     "witness_line": 78,
+     "copy": "reign",
+     "witness": "raign",
+     "copy_text": "And that her reign had here its last fulfilling:",
+     "witness_text": "And that her raign had here its last fulfilling;",
+     "status": "open"
+    },
+    {
+     "key": "83:shamefaced->shame-fac’t",
+     "copy_line": 83,
+     "witness_line": 83,
+     "copy": "shamefaced",
+     "witness": "shame-fac’t",
+     "copy_text": "That with long beams the shamefaced Night arrayed;",
+     "witness_text": "That with long beams the shame-fac’t night array’d,",
+     "status": "open"
+    },
+    {
+     "key": "86:displayed,->displaid,",
+     "copy_line": 86,
+     "witness_line": 86,
+     "copy": "displayed,",
+     "witness": "displaid,",
+     "copy_text": "Are seen in glittering ranks with wings displayed,",
+     "witness_text": "Are seen in glittering ranks with wings displaid,",
+     "status": "open"
+    },
+    {
+     "key": "94:well-balanced->well-ballanc’t",
+     "copy_line": 94,
+     "witness_line": 94,
+     "copy": "well-balanced",
+     "witness": "well-ballanc’t",
+     "copy_text": "And the well-balanced World on hinges hung,",
+     "witness_text": "And the well-ballanc’t world on hinges hung,",
+     "status": "open"
+    },
+    {
+     "key": "96:weltering->weltring",
+     "copy_line": 96,
+     "witness_line": 96,
+     "copy": "weltering",
+     "witness": "weltring",
+     "copy_text": "And bid the weltering waves their oozy channel keep.",
+     "witness_text": "And bid the weltring waves their oozy channel keep.",
+     "status": "open"
+    },
+    {
+     "key": "97:crystal spheres!->Crystall sphears,",
+     "copy_line": 97,
+     "witness_line": 97,
+     "copy": "crystal spheres!",
+     "witness": "Crystall sphears,",
+     "copy_text": "Ring out, ye crystal spheres!",
+     "witness_text": "Ring out ye Crystall sphears,",
+     "status": "open"
+    },
+    {
+     "key": "102:bass->Base",
+     "copy_line": 102,
+     "witness_line": 102,
+     "copy": "bass",
+     "witness": "Base",
+     "copy_text": "And let the bass of heaven’s deep organ blow;",
+     "witness_text": "And let the Base of Heav’ns deep Organ blow",
+     "status": "open"
+    },
+    {
+     "key": "104:the angelic->th’Angelike",
+     "copy_line": 104,
+     "witness_line": 104,
+     "copy": "the angelic",
+     "witness": "th’Angelike",
+     "copy_text": "Make up full consort to the angelic symphony.",
+     "witness_text": "Make up full consort to th’Angelike symphony.",
+     "status": "open"
+    },
+    {
+     "key": "115:Orbed in a->Th’enameld Arras of the",
+     "copy_line": 115,
+     "witness_line": 115,
+     "copy": "Orbed in a",
+     "witness": "Th’enameld Arras of the",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+     "status": "open"
+    },
+    {
+     "key": "None:->wearing,",
+     "copy_line": null,
+     "witness_line": 115,
+     "copy": "",
+     "witness": "wearing,",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+     "status": "open"
+    },
+    {
+     "key": "115:like glories wearing,->",
+     "copy_line": 115,
+     "witness_line": null,
+     "copy": "like glories wearing,",
+     "witness": "",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "116:will sit->set",
+     "copy_line": 116,
+     "witness_line": 116,
+     "copy": "will sit",
+     "witness": "set",
+     "copy_text": "Mercy will sit between,",
+     "witness_text": "And Mercy set between,",
+     "status": "open"
+    },
+    {
+     "key": "117:celestial->Celestiall",
+     "copy_line": 117,
+     "witness_line": 117,
+     "copy": "celestial",
+     "witness": "Celestiall",
+     "copy_text": "Throned in celestial sheen,",
+     "witness_text": "Thron’d in Celestiall sheen,",
+     "status": "open"
+    },
+    {
+     "key": "118:steering;->stearing,",
+     "copy_line": 118,
+     "witness_line": 118,
+     "copy": "steering;",
+     "witness": "stearing,",
+     "copy_text": "With radiant feet the tissued clouds down steering;",
+     "witness_text": "With radiant feet the tissued clouds down stearing,",
+     "status": "open"
+    },
+    {
+     "key": "119:some festival,->som festivall,",
+     "copy_line": 119,
+     "witness_line": 119,
+     "copy": "some festival,",
+     "witness": "som festivall,",
+     "copy_text": "And Heaven, as at some festival,",
+     "witness_text": "And Heav’n as at som festivall,",
+     "status": "open"
+    },
+    {
+     "key": "121:says->sayes",
+     "copy_line": 121,
+     "witness_line": 121,
+     "copy": "says",
+     "witness": "sayes",
+     "copy_text": "But wisest Fate says No,",
+     "witness_text": "But wisest Fate sayes no,",
+     "status": "open"
+    },
+    {
+     "key": "None:->lies",
+     "copy_line": null,
+     "witness_line": 123,
+     "copy": "",
+     "witness": "lies",
+     "copy_text": "The Babe yet lies in smiling infancy",
+     "witness_text": "The Babe lies yet in smiling Infancy,",
+     "status": "open"
+    },
+    {
+     "key": "123:lies->",
+     "copy_line": 123,
+     "witness_line": null,
+     "copy": "lies",
+     "witness": "",
+     "copy_text": "The Babe yet lies in smiling infancy",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "126:glorify:->glorifie:",
+     "copy_line": 126,
+     "witness_line": 126,
+     "copy": "glorify:",
+     "witness": "glorifie:",
+     "copy_text": "So both himself and us to glorify:",
+     "witness_text": "So both himself and us to glorifie:",
+     "status": "open"
+    },
+    {
+     "key": "128:wakeful->wakefull",
+     "copy_line": 128,
+     "witness_line": 128,
+     "copy": "wakeful",
+     "witness": "wakefull",
+     "copy_text": "The wakeful trump of doom must thunder through the deep.",
+     "witness_text": "The wakefull trump of doom must thunder through the deep,",
+     "status": "open"
+    },
+    {
+     "key": "131:smouldering->smouldring",
+     "copy_line": 131,
+     "witness_line": 131,
+     "copy": "smouldering",
+     "witness": "smouldring",
+     "copy_text": "While the red fire and smouldering clouds outbrake:",
+     "witness_text": "While the red fire, and smouldring clouds out brake:",
+     "status": "open"
+    },
+    {
+     "key": "132:aghast->agast",
+     "copy_line": 132,
+     "witness_line": 132,
+     "copy": "aghast",
+     "witness": "agast",
+     "copy_text": "The aged Earth, aghast",
+     "witness_text": "The agèd Earth agast",
+     "status": "open"
+    },
+    {
+     "key": "133:terror->terrour",
+     "copy_line": 133,
+     "witness_line": 133,
+     "copy": "terror",
+     "witness": "terrour",
+     "copy_text": "With terror of that blast,",
+     "witness_text": "With terrour of that blast,",
+     "status": "open"
+    },
+    {
+     "key": "136:dreadful->dreadfull",
+     "copy_line": 136,
+     "witness_line": 136,
+     "copy": "dreadful",
+     "witness": "dreadfull",
+     "copy_text": "The dreadful Judge in middle air shall spread his throne.",
+     "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
+     "status": "open"
+    },
+    {
+     "key": "143:wroth->wrath",
+     "copy_line": 143,
+     "witness_line": 143,
+     "copy": "wroth",
+     "witness": "wrath",
+     "copy_text": "And, wroth to see his kingdom fail,",
+     "witness_text": "And wrath to see his Kingdom fail,",
+     "status": "open"
+    },
+    {
+     "key": "144:Swinges->Swindges",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "Swinges",
+     "witness": "Swindges",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "144:horror->Horrour",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "horror",
+     "witness": "Horrour",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "144:folded->foulded",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "folded",
+     "witness": "foulded",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "145:dumb;->dumm,",
+     "copy_line": 145,
+     "witness_line": 145,
+     "copy": "dumb;",
+     "witness": "dumm,",
+     "copy_text": "The Oracles are dumb;",
+     "witness_text": "The Oracles are dumm,",
+     "status": "open"
+    },
+    {
+     "key": "146:hum->humm",
+     "copy_line": 146,
+     "witness_line": 146,
+     "copy": "hum",
+     "witness": "humm",
+     "copy_text": "No voice or hideous hum",
+     "witness_text": "No voice or hideous humm",
+     "status": "open"
+    },
+    {
+     "key": "150:shriek->shreik",
+     "copy_line": 150,
+     "witness_line": 150,
+     "copy": "shriek",
+     "witness": "shreik",
+     "copy_text": "With hollow shriek the steep of Delphos leaving.",
+     "witness_text": "With hollow shreik the steep of Delphos leaving.",
+     "status": "open"
+    },
+    {
+     "key": "153:o’er,->o’re,",
+     "copy_line": 153,
+     "witness_line": 153,
+     "copy": "o’er,",
+     "witness": "o’re,",
+     "copy_text": "The lonely mountains o’er,",
+     "witness_text": "The lonely mountains o’re,",
+     "status": "open"
+    },
+    {
+     "key": "159:flower-inwoven->flowre-inwov’n",
+     "copy_line": 159,
+     "witness_line": 159,
+     "copy": "flower-inwoven",
+     "witness": "flowre-inwov’n",
+     "copy_text": "With flower-inwoven tresses torn",
+     "witness_text": "With flowre-inwov’n tresses torn",
+     "status": "open"
+    },
+    {
+     "key": "160:Nymphs->Nimphs",
+     "copy_line": 160,
+     "witness_line": 160,
+     "copy": "Nymphs",
+     "witness": "Nimphs",
+     "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
+     "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
+     "status": "open"
+    },
+    {
+     "key": "166:flamens->Flamins",
+     "copy_line": 166,
+     "witness_line": 166,
+     "copy": "flamens",
+     "witness": "Flamins",
+     "copy_text": "Affrights the flamens at their service quaint;",
+     "witness_text": "Affrights the Flamins at their service quaint;",
+     "status": "open"
+    },
+    {
+     "key": "171:twice-battered->twise-batter’d",
+     "copy_line": 171,
+     "witness_line": 171,
+     "copy": "twice-battered",
+     "witness": "twise-batter’d",
+     "copy_text": "With that twice-battered god of Palestine;",
+     "witness_text": "With that twise-batter’d god of Palestine,",
+     "status": "open"
+    },
+    {
+     "key": "175:Lybic->Libyc",
+     "copy_line": 175,
+     "witness_line": 175,
+     "copy": "Lybic",
+     "witness": "Libyc",
+     "copy_text": "The Lybic Hammon shrinks his horn;",
+     "witness_text": "The Libyc Hammon shrinks his horn,",
+     "status": "open"
+    },
+    {
+     "key": "176:Thammuz->Thamuz",
+     "copy_line": 176,
+     "witness_line": 176,
+     "copy": "Thammuz",
+     "witness": "Thamuz",
+     "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
+     "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
+     "status": "open"
+    },
+    {
+     "key": "178:dread->dred,",
+     "copy_line": 178,
+     "witness_line": 178,
+     "copy": "dread",
+     "witness": "dred,",
+     "copy_text": "Hath left in shadows dread",
+     "witness_text": "Hath left in shadows dred,",
+     "status": "open"
+    },
+    {
+     "key": "182:dismal->dismall",
+     "copy_line": 182,
+     "witness_line": 182,
+     "copy": "dismal",
+     "witness": "dismall",
+     "copy_text": "In dismal dance about the furnace blue;",
+     "witness_text": "In dismall dance about the furnace blue;",
+     "status": "open"
+    },
+    {
+     "key": "184:haste.->hast.",
+     "copy_line": 184,
+     "witness_line": 184,
+     "copy": "haste.",
+     "witness": "hast.",
+     "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
+     "witness_text": "Isis and Orus, and the Dog Anubis hast.",
+     "status": "open"
+    },
+    {
+     "key": "187:unshowered grass->unshowr’d Grasse",
+     "copy_line": 187,
+     "witness_line": 187,
+     "copy": "unshowered grass",
+     "witness": "unshowr’d Grasse",
+     "copy_text": "Trampling the unshowered grass with lowings loud;",
+     "witness_text": "Trampling the unshowr’d Grasse with lowings loud:",
+     "status": "open"
+    },
+    {
+     "key": "190:Nought->Naught",
+     "copy_line": 190,
+     "witness_line": 190,
+     "copy": "Nought",
+     "witness": "Naught",
+     "copy_text": "Nought but profoundest Hell can be his shroud;",
+     "witness_text": "Naught but profoundest Hell can be his shroud,",
+     "status": "open"
+    },
+    {
+     "key": "191:timbrelled->Timbrel’d",
+     "copy_line": 191,
+     "witness_line": 191,
+     "copy": "timbrelled",
+     "witness": "Timbrel’d",
+     "copy_text": "In vain, with timbrelled anthems dark,",
+     "witness_text": "In vain with Timbrel’d Anthems dark",
+     "status": "open"
+    },
+    {
+     "key": "192:worshipped->worshipt",
+     "copy_line": 192,
+     "witness_line": 192,
+     "copy": "worshipped",
+     "witness": "worshipt",
+     "copy_text": "The sable-stoled sorcerers bear his worshipped ark.",
+     "witness_text": "The sable-stolèd Sorcerers bear his worshipt Ark.",
+     "status": "open"
+    },
+    {
+     "key": "194:dreaded->dredded",
+     "copy_line": 194,
+     "witness_line": 194,
+     "copy": "dreaded",
+     "witness": "dredded",
+     "copy_text": "The dreaded Infant’s hand;",
+     "witness_text": "The dredded Infants hand,",
+     "status": "open"
+    },
+    {
+     "key": "195:rays->rayes",
+     "copy_line": 195,
+     "witness_line": 195,
+     "copy": "rays",
+     "witness": "rayes",
+     "copy_text": "The rays of Bethlehem blind his dusky eyn;",
+     "witness_text": "The rayes of Bethlehem blind his dusky eyn;",
+     "status": "open"
+    },
+    {
+     "key": "200:swaddling->swadling",
+     "copy_line": 200,
+     "witness_line": 200,
+     "copy": "swaddling",
+     "witness": "swadling",
+     "copy_text": "Can in his swaddling bands control the damned crew.",
+     "witness_text": "Can in his swadling bands controul the damnèd crew,",
+     "status": "open"
+    },
+    {
+     "key": "200:control->controul",
+     "copy_line": 200,
+     "witness_line": 200,
+     "copy": "control",
+     "witness": "controul",
+     "copy_text": "Can in his swaddling bands control the damned crew.",
+     "witness_text": "Can in his swadling bands controul the damnèd crew,",
+     "status": "open"
+    },
+    {
+     "key": "205:the infernal->th’infernall",
+     "copy_line": 205,
+     "witness_line": 205,
+     "copy": "the infernal",
+     "witness": "th’infernall",
+     "copy_text": "Troop to the infernal jail,",
+     "witness_text": "Troop to th’infernall jail,",
+     "status": "open"
+    },
+    {
+     "key": "206:several->severall",
+     "copy_line": 206,
+     "witness_line": 206,
+     "copy": "several",
+     "witness": "severall",
+     "copy_text": "Each fettered ghost slips to his several grave,",
+     "witness_text": "Each fetter’d Ghost slips to his severall grave,",
+     "status": "open"
+    },
+    {
+     "key": "207:fays->Fayes,",
+     "copy_line": 207,
+     "witness_line": 207,
+     "copy": "fays",
+     "witness": "Fayes,",
+     "copy_text": "And the yellow-skirted fays",
+     "witness_text": "And the yellow-skirted Fayes,",
+     "status": "open"
+    },
+    {
+     "key": "213:fixed->fixt",
+     "copy_line": 213,
+     "witness_line": 213,
+     "copy": "fixed",
+     "witness": "fixt",
+     "copy_text": "Hath fixed her polished car,",
+     "witness_text": "Hath fixt her polisht Car,",
+     "status": "open"
+    },
+    {
+     "key": "213:polished->polisht",
+     "copy_line": 213,
+     "witness_line": 213,
+     "copy": "polished",
+     "witness": "polisht",
+     "copy_text": "Hath fixed her polished car,",
+     "witness_text": "Hath fixt her polisht Car,",
+     "status": "open"
+    },
+    {
+     "key": "216:Bright-harnessed->Bright-harnest",
+     "copy_line": 216,
+     "witness_line": 216,
+     "copy": "Bright-harnessed",
+     "witness": "Bright-harnest",
+     "copy_text": "Bright-harnessed Angels sit in order serviceable.",
+     "witness_text": "Bright-harnest Angels sit in order serviceable.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Pillows%20his%20chin%20upon%20an%20orient%20wave%2C",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/7/4/1745/1745.txt",
+   "sha256": "8c3a464a037288e6099a4104e00e2eb291e0e59ae6b5a1c5a33a5238db23c2f4",
+   "excerpt": "sources/excerpts/john-milton/hymn-on-the-morning-of-christs-nativity.3.pg.txt",
+   "source": "pg:1745",
+   "edition": "",
+   "family": "pg:1745",
+   "independent": true,
+   "lines": [
+    216,
+    203
+   ],
+   "identical_lines": 64,
+   "accidental_lines": 76,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:wild,->wilde,",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "wild,",
+     "witness": "wilde,",
+     "copy_text": "It was the winter wild,",
+     "witness_text": "IT was the Winter wilde,",
+     "status": "open"
+    },
+    {
+     "key": "2:heaven-born child->Heav’n-born-childe,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "heaven-born child",
+     "witness": "Heav’n-born-childe,",
+     "copy_text": "While the heaven-born child",
+     "witness_text": "While the Heav’n-born-childe,",
+     "status": "open"
+    },
+    {
+     "key": "4:awe->aw",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "awe",
+     "witness": "aw",
+     "copy_text": "Nature, in awe to him,",
+     "witness_text": "Nature in aw to him",
+     "status": "open"
+    },
+    {
+     "key": "5:doffed->doff’t",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "doffed",
+     "witness": "doff’t",
+     "copy_text": "Had doffed her gaudy trim,",
+     "witness_text": "Had doff’t her gawdy trim,",
+     "status": "open"
+    },
+    {
+     "key": "5:gaudy->gawdy",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "gaudy",
+     "witness": "gawdy",
+     "copy_text": "Had doffed her gaudy trim,",
+     "witness_text": "Had doff’t her gawdy trim,",
+     "status": "open"
+    },
+    {
+     "key": "10:woos->woo’d",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "woos",
+     "witness": "woo’d",
+     "copy_text": "She woos the gentle air",
+     "witness_text": "She woo’d the gentle Air",
+     "status": "open"
+    },
+    {
+     "key": "13:sinful->sinfull",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "sinful",
+     "witness": "sinfull",
+     "copy_text": "Pollute with sinful blame,",
+     "witness_text": "Pollute with sinfull blame,",
+     "status": "open"
+    },
+    {
+     "key": "14:veil->Vail",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "veil",
+     "witness": "Vail",
+     "copy_text": "The saintly veil of maiden white to throw;",
+     "witness_text": "The Saintly Vail of Maiden white to throw,",
+     "status": "open"
+    },
+    {
+     "key": "20:sphere,->sphear",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "sphere,",
+     "witness": "sphear",
+     "copy_text": "Down through the turning sphere,",
+     "witness_text": "Down through the turning sphear",
+     "status": "open"
+    },
+    {
+     "key": "23:myrtle->mirtle",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "myrtle",
+     "witness": "mirtle",
+     "copy_text": "And, waving wide her myrtle wand,",
+     "witness_text": "And waving wide her mirtle wand,",
+     "status": "open"
+    },
+    {
+     "key": "24:universal->universall",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "universal",
+     "witness": "universall",
+     "copy_text": "She strikes a universal peace through sea and land.",
+     "witness_text": "She strikes a universall Peace through Sea and Land.",
+     "status": "open"
+    },
+    {
+     "key": "25:battle’s->Battails",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "battle’s",
+     "witness": "Battails",
+     "copy_text": "No war, or battle’s sound,",
+     "witness_text": "No War, or Battails sound",
+     "status": "open"
+    },
+    {
+     "key": "31:sat->sate",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "sat",
+     "witness": "sate",
+     "copy_text": "And kings sat still with awful eye,",
+     "witness_text": "And Kings sate still with awfull eye,",
+     "status": "open"
+    },
+    {
+     "key": "31:awful->awfull",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "awful",
+     "witness": "awfull",
+     "copy_text": "And kings sat still with awful eye,",
+     "witness_text": "And Kings sate still with awfull eye,",
+     "status": "open"
+    },
+    {
+     "key": "33:peaceful->peacefull",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "peaceful",
+     "witness": "peacefull",
+     "copy_text": "But peaceful was the night",
+     "witness_text": "But peacefull was the night",
+     "status": "open"
+    },
+    {
+     "key": "34:Wherein->Wherin",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "Wherein",
+     "witness": "Wherin",
+     "copy_text": "Wherein the Prince of Light",
+     "witness_text": "Wherin the Prince of light",
+     "status": "open"
+    },
+    {
+     "key": "35:reign->raign",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "reign",
+     "witness": "raign",
+     "copy_text": "His reign of peace upon the earth began.",
+     "witness_text": "His raign of peace upon the earth began:",
+     "status": "open"
+    },
+    {
+     "key": "36:winds,->Windes",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "winds,",
+     "witness": "Windes",
+     "copy_text": "The winds, with wonder whist,",
+     "witness_text": "The Windes with wonder whist,",
+     "status": "open"
+    },
+    {
+     "key": "38:joys->joyes",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "joys",
+     "witness": "joyes",
+     "copy_text": "Whispering new joys to the mild Ocean,",
+     "witness_text": "Whispering new joyes to the milde Ocean,",
+     "status": "open"
+    },
+    {
+     "key": "38:mild->milde",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "mild",
+     "witness": "milde",
+     "copy_text": "Whispering new joys to the mild Ocean,",
+     "witness_text": "Whispering new joyes to the milde Ocean,",
+     "status": "open"
+    },
+    {
+     "key": "42:fixed->fit",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "fixed",
+     "witness": "fit",
+     "copy_text": "Stand fixed in steadfast gaze,",
+     "witness_text": "Stand fit in steadfast gaze,",
+     "status": "open"
+    },
+    {
+     "key": "43:precious->pretious",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "precious",
+     "witness": "pretious",
+     "copy_text": "Bending one way their precious influence,",
+     "witness_text": "Bending one way their pretious influence,",
+     "status": "open"
+    },
+    {
+     "key": "56:Than->Then",
+     "copy_line": 56,
+     "witness_line": 56,
+     "copy": "Than",
+     "witness": "Then",
+     "copy_text": "Than his bright throne or burning axletree could bear.",
+     "witness_text": "Then his bright Throne, or burning Axletree could bear.",
+     "status": "open"
+    },
+    {
+     "key": "59:Sat->Sate",
+     "copy_line": 59,
+     "witness_line": 59,
+     "copy": "Sat",
+     "witness": "Sate",
+     "copy_text": "Sat simply chatting in a rustic row;",
+     "witness_text": "Sate simply chatting in a rustic row;",
+     "status": "open"
+    },
+    {
+     "key": "62:come->com",
+     "copy_line": 62,
+     "witness_line": 62,
+     "copy": "come",
+     "witness": "com",
+     "copy_text": "Was kindly come to live with them below:",
+     "witness_text": "Was kindly com to live with them below;",
+     "status": "open"
+    },
+    {
+     "key": "63:else->els",
+     "copy_line": 63,
+     "witness_line": 63,
+     "copy": "else",
+     "witness": "els",
+     "copy_text": "Perhaps their loves, or else their sheep,",
+     "witness_text": "Perhaps their loves, or els their sheep,",
+     "status": "open"
+    },
+    {
+     "key": "64:busy->busie",
+     "copy_line": 64,
+     "witness_line": 64,
+     "copy": "busy",
+     "witness": "busie",
+     "copy_text": "Was all that did their silly thoughts so busy keep.",
+     "witness_text": "Was all that did their silly thoughts so busie keep.",
+     "status": "open"
+    },
+    {
+     "key": "70:blissful->blisfull",
+     "copy_line": 70,
+     "witness_line": 70,
+     "copy": "blissful",
+     "witness": "blisfull",
+     "copy_text": "As all their souls in blissful rapture took:",
+     "witness_text": "As all their souls in blisfull rapture took:",
+     "status": "open"
+    },
+    {
+     "key": "77:done,->don",
+     "copy_line": 77,
+     "witness_line": 77,
+     "copy": "done,",
+     "witness": "don",
+     "copy_text": "To think her part was done,",
+     "witness_text": "To think her part was don",
+     "status": "open"
+    },
+    {
+     "key": "78:reign->raign",
+     "copy_line": 78,
+     "witness_line": 78,
+     "copy": "reign",
+     "witness": "raign",
+     "copy_text": "And that her reign had here its last fulfilling:",
+     "witness_text": "And that her raign had here its last fulfilling;",
+     "status": "open"
+    },
+    {
+     "key": "86:displayed,->displaid,",
+     "copy_line": 86,
+     "witness_line": 86,
+     "copy": "displayed,",
+     "witness": "displaid,",
+     "copy_text": "Are seen in glittering ranks with wings displayed,",
+     "witness_text": "Are seen in glittering ranks with wings displaid,",
+     "status": "open"
+    },
+    {
+     "key": "94:well-balanced->well-ballanc’t",
+     "copy_line": 94,
+     "witness_line": 94,
+     "copy": "well-balanced",
+     "witness": "well-ballanc’t",
+     "copy_text": "And the well-balanced World on hinges hung,",
+     "witness_text": "And the well-ballanc’t world on hinges hung,",
+     "status": "open"
+    },
+    {
+     "key": "96:weltering->weltring",
+     "copy_line": 96,
+     "witness_line": 96,
+     "copy": "weltering",
+     "witness": "weltring",
+     "copy_text": "And bid the weltering waves their oozy channel keep.",
+     "witness_text": "And bid the weltring waves their oozy channel keep.",
+     "status": "open"
+    },
+    {
+     "key": "97:crystal spheres!->Crystall sphears,",
+     "copy_line": 97,
+     "witness_line": 97,
+     "copy": "crystal spheres!",
+     "witness": "Crystall sphears,",
+     "copy_text": "Ring out, ye crystal spheres!",
+     "witness_text": "Ring out ye Crystall sphears,",
+     "status": "open"
+    },
+    {
+     "key": "102:bass->Base",
+     "copy_line": 102,
+     "witness_line": 102,
+     "copy": "bass",
+     "witness": "Base",
+     "copy_text": "And let the bass of heaven’s deep organ blow;",
+     "witness_text": "And let the Base of Heav’ns deep Organ blow,",
+     "status": "open"
+    },
+    {
+     "key": "104:the angelic->th’Angelike",
+     "copy_line": 104,
+     "witness_line": 104,
+     "copy": "the angelic",
+     "witness": "th’Angelike",
+     "copy_text": "Make up full consort to the angelic symphony.",
+     "witness_text": "Make up full consort to th’Angelike symphony.",
+     "status": "open"
+    },
+    {
+     "key": "115:Orbed in a->Th’enameld Arras of the",
+     "copy_line": 115,
+     "witness_line": 115,
+     "copy": "Orbed in a",
+     "witness": "Th’enameld Arras of the",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+     "status": "open"
+    },
+    {
+     "key": "None:->wearing,",
+     "copy_line": null,
+     "witness_line": 115,
+     "copy": "",
+     "witness": "wearing,",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+     "status": "open"
+    },
+    {
+     "key": "115:like glories wearing,->",
+     "copy_line": 115,
+     "witness_line": null,
+     "copy": "like glories wearing,",
+     "witness": "",
+     "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "116:will sit->set",
+     "copy_line": 116,
+     "witness_line": 116,
+     "copy": "will sit",
+     "witness": "set",
+     "copy_text": "Mercy will sit between,",
+     "witness_text": "And Mercy set between",
+     "status": "open"
+    },
+    {
+     "key": "117:celestial->Celestiall",
+     "copy_line": 117,
+     "witness_line": 117,
+     "copy": "celestial",
+     "witness": "Celestiall",
+     "copy_text": "Throned in celestial sheen,",
+     "witness_text": "Thron’d in Celestiall sheen,",
+     "status": "open"
+    },
+    {
+     "key": "118:steering;->stearing,",
+     "copy_line": 118,
+     "witness_line": 118,
+     "copy": "steering;",
+     "witness": "stearing,",
+     "copy_text": "With radiant feet the tissued clouds down steering;",
+     "witness_text": "With radiant feet the tissued clouds down stearing,",
+     "status": "open"
+    },
+    {
+     "key": "119:some festival,->som festivall,",
+     "copy_line": 119,
+     "witness_line": 119,
+     "copy": "some festival,",
+     "witness": "som festivall,",
+     "copy_text": "And Heaven, as at some festival,",
+     "witness_text": "And Heav’n as at som festivall,",
+     "status": "open"
+    },
+    {
+     "key": "121:says->sayes",
+     "copy_line": 121,
+     "witness_line": 121,
+     "copy": "says",
+     "witness": "sayes",
+     "copy_text": "But wisest Fate says No,",
+     "witness_text": "But wisest Fate sayes no,",
+     "status": "open"
+    },
+    {
+     "key": "None:->lies",
+     "copy_line": null,
+     "witness_line": 123,
+     "copy": "",
+     "witness": "lies",
+     "copy_text": "The Babe yet lies in smiling infancy",
+     "witness_text": "The Babe lies yet in smiling Infancy,",
+     "status": "open"
+    },
+    {
+     "key": "123:lies->",
+     "copy_line": 123,
+     "witness_line": null,
+     "copy": "lies",
+     "witness": "",
+     "copy_text": "The Babe yet lies in smiling infancy",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "126:glorify:->glorifie:",
+     "copy_line": 126,
+     "witness_line": 126,
+     "copy": "glorify:",
+     "witness": "glorifie:",
+     "copy_text": "So both himself and us to glorify:",
+     "witness_text": "So both himself and us to glorifie:",
+     "status": "open"
+    },
+    {
+     "key": "131:smouldering->smouldring",
+     "copy_line": 131,
+     "witness_line": 131,
+     "copy": "smouldering",
+     "witness": "smouldring",
+     "copy_text": "While the red fire and smouldering clouds outbrake:",
+     "witness_text": "While the red fire, and smouldring clouds out brake:",
+     "status": "open"
+    },
+    {
+     "key": "132:aghast->agast",
+     "copy_line": 132,
+     "witness_line": 132,
+     "copy": "aghast",
+     "witness": "agast",
+     "copy_text": "The aged Earth, aghast",
+     "witness_text": "The aged Earth agast",
+     "status": "open"
+    },
+    {
+     "key": "133:terror->terrour",
+     "copy_line": 133,
+     "witness_line": 133,
+     "copy": "terror",
+     "witness": "terrour",
+     "copy_text": "With terror of that blast,",
+     "witness_text": "With terrour of that blast,",
+     "status": "open"
+    },
+    {
+     "key": "136:dreadful->dreadfull",
+     "copy_line": 136,
+     "witness_line": 136,
+     "copy": "dreadful",
+     "witness": "dreadfull",
+     "copy_text": "The dreadful Judge in middle air shall spread his throne.",
+     "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
+     "status": "open"
+    },
+    {
+     "key": "143:wroth->wrath",
+     "copy_line": 143,
+     "witness_line": 143,
+     "copy": "wroth",
+     "witness": "wrath",
+     "copy_text": "And, wroth to see his kingdom fail,",
+     "witness_text": "And wrath to see his Kingdom fail,",
+     "status": "open"
+    },
+    {
+     "key": "144:Swinges->Swindges",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "Swinges",
+     "witness": "Swindges",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "144:horror->Horrour",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "horror",
+     "witness": "Horrour",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "144:folded->foulded",
+     "copy_line": 144,
+     "witness_line": 144,
+     "copy": "folded",
+     "witness": "foulded",
+     "copy_text": "Swinges the scaly horror of his folded tail.",
+     "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+     "status": "open"
+    },
+    {
+     "key": "145:dumb;->dumm,",
+     "copy_line": 145,
+     "witness_line": 145,
+     "copy": "dumb;",
+     "witness": "dumm,",
+     "copy_text": "The Oracles are dumb;",
+     "witness_text": "The Oracles are dumm,",
+     "status": "open"
+    },
+    {
+     "key": "146:hum->humm",
+     "copy_line": 146,
+     "witness_line": 146,
+     "copy": "hum",
+     "witness": "humm",
+     "copy_text": "No voice or hideous hum",
+     "witness_text": "No voice or hideous humm",
+     "status": "open"
+    },
+    {
+     "key": "150:shriek->shreik",
+     "copy_line": 150,
+     "witness_line": 150,
+     "copy": "shriek",
+     "witness": "shreik",
+     "copy_text": "With hollow shriek the steep of Delphos leaving.",
+     "witness_text": "With hollow shreik the steep of Delphos leaving.",
+     "status": "open"
+    },
+    {
+     "key": "153:o’er,->o’re,",
+     "copy_line": 153,
+     "witness_line": 153,
+     "copy": "o’er,",
+     "witness": "o’re,",
+     "copy_text": "The lonely mountains o’er,",
+     "witness_text": "The lonely mountains o’re,",
+     "status": "open"
+    },
+    {
+     "key": "159:flower-inwoven->flowre-inwov’n",
+     "copy_line": 159,
+     "witness_line": 159,
+     "copy": "flower-inwoven",
+     "witness": "flowre-inwov’n",
+     "copy_text": "With flower-inwoven tresses torn",
+     "witness_text": "With flowre-inwov’n tresses torn",
+     "status": "open"
+    },
+    {
+     "key": "160:Nymphs->Nimphs",
+     "copy_line": 160,
+     "witness_line": 160,
+     "copy": "Nymphs",
+     "witness": "Nimphs",
+     "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
+     "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
+     "status": "open"
+    },
+    {
+     "key": "166:flamens->Flamins",
+     "copy_line": 166,
+     "witness_line": 166,
+     "copy": "flamens",
+     "witness": "Flamins",
+     "copy_text": "Affrights the flamens at their service quaint;",
+     "witness_text": "Affrights the Flamins at their service quaint;",
+     "status": "open"
+    },
+    {
+     "key": "171:twice-battered->twise-batter’d",
+     "copy_line": 171,
+     "witness_line": 171,
+     "copy": "twice-battered",
+     "witness": "twise-batter’d",
+     "copy_text": "With that twice-battered god of Palestine;",
+     "witness_text": "With that twise-batter’d god of Palestine,",
+     "status": "open"
+    },
+    {
+     "key": "175:Lybic->Libyc",
+     "copy_line": 175,
+     "witness_line": 175,
+     "copy": "Lybic",
+     "witness": "Libyc",
+     "copy_text": "The Lybic Hammon shrinks his horn;",
+     "witness_text": "The Libyc Hammon shrinks his horn,",
+     "status": "open"
+    },
+    {
+     "key": "176:Thammuz->Thamuz",
+     "copy_line": 176,
+     "witness_line": 176,
+     "copy": "Thammuz",
+     "witness": "Thamuz",
+     "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
+     "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
+     "status": "open"
+    },
+    {
+     "key": "178:dread->dred,",
+     "copy_line": 178,
+     "witness_line": 178,
+     "copy": "dread",
+     "witness": "dred,",
+     "copy_text": "Hath left in shadows dread",
+     "witness_text": "Hath left in shadows dred,",
+     "status": "open"
+    },
+    {
+     "key": "182:dismal->dismall",
+     "copy_line": 182,
+     "witness_line": 182,
+     "copy": "dismal",
+     "witness": "dismall",
+     "copy_text": "In dismal dance about the furnace blue;",
+     "witness_text": "In dismall dance about the furnace Blue;",
+     "status": "open"
+    },
+    {
+     "key": "183:The->And",
+     "copy_line": 183,
+     "witness_line": 183,
+     "copy": "The",
+     "witness": "And",
+     "copy_text": "The brutish gods of Nile as fast,",
+     "witness_text": "And Brutish gods of Nile as fast,",
+     "status": "open"
+    },
+    {
+     "key": "184:haste.->hast.",
+     "copy_line": 184,
+     "witness_line": 184,
+     "copy": "haste.",
+     "witness": "hast.",
+     "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
+     "witness_text": "Isis and Orus, and the Dog Anubis hast.",
+     "status": "open"
+    },
+    {
+     "key": "190:Nought->Naught",
+     "copy_line": 190,
+     "witness_line": 190,
+     "copy": "Nought",
+     "witness": "Naught",
+     "copy_text": "Nought but profoundest Hell can be his shroud;",
+     "witness_text": "Naught but profoundest Hell can be his shroud:",
+     "status": "open"
+    },
+    {
+     "key": "191:timbrelled->timbrel’d",
+     "copy_line": 191,
+     "witness_line": 191,
+     "copy": "timbrelled",
+     "witness": "timbrel’d",
+     "copy_text": "In vain, with timbrelled anthems dark,",
+     "witness_text": "In vain with timbrel’d anthems dark",
+     "status": "open"
+    },
+    {
+     "key": "204:The flocking shadows pale Troop to the infernal jail, Each fettered ghost slips to his several grave, And the yellow-skirted fays Fly after the night-steeds, leaving their moon-loved maze. But see! the Virgin blest Hath laid her Babe to rest. Time is our tedious song should here have ending: Heaven’s youngest-teemed star Hath fixed her polished car, Her sleeping Lord with handmaid lamp attending; And all about the courtly stable Bright-harnessed Angels sit in order serviceable.->",
+     "copy_line": 204,
+     "witness_line": null,
+     "copy": "The flocking shadows pale Troop to the infernal jail, Each fettered ghost slips to his several grave, And the yellow-skirted fays Fly after the night-steeds, leaving their moon-loved maze. But see! the Virgin blest Hath laid her Babe to rest. Time is our tedious song should here have ending: Heaven’s youngest-teemed star Hath fixed her polished car, Her sleeping Lord with handmaid lamp attending; And all about the courtly stable Bright-harnessed Angels sit in order serviceable.",
+     "witness": "",
+     "copy_text": "The flocking shadows pale",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Hutcheson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

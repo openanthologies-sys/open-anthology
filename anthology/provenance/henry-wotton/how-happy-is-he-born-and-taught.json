@@ -1,0 +1,142 @@
+{
+ "poem": "henry-wotton/how-happy-is-he-born-and-taught",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@77-78#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D77+to%3D78+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "b27d311851dbaed9bc4622237a395f33c035d85195527de1d3c11e3a42ca67dd",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/henry-wotton/how-happy-is-he-born-and-taught.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Character of a Happy Life",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/77",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/78"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/henry-wotton/how-happy-is-he-born-and-taught.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "7:Not tied->Untied",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "Not tied",
+     "witness": "Untied",
+     "copy_text": "Not tied unto the world with care",
+     "witness_text": "Untied unto the world by care",
+     "status": "open"
+    },
+    {
+     "key": "7:with->by",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "with",
+     "witness": "by",
+     "copy_text": "Not tied unto the world with care",
+     "witness_text": "Untied unto the world by care",
+     "status": "open"
+    },
+    {
+     "key": "10:Or->Nor",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "Or",
+     "witness": "Nor",
+     "copy_text": "Or vice; Who never understood",
+     "witness_text": "Nor vice; who never understood",
+     "status": "open"
+    },
+    {
+     "key": "16:accusers->oppressors",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "accusers",
+     "witness": "oppressors",
+     "copy_text": "Nor ruin make accusers great;",
+     "witness_text": "Nor ruin make oppressors great;",
+     "status": "open"
+    },
+    {
+     "key": "20:well-chosen->religious",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "well-chosen",
+     "witness": "religious",
+     "copy_text": "With a well-chosen book or friend;",
+     "witness_text": "With a religious book or friend;",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/henry-wotton/how-happy-is-he-born-and-taught.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "7:with->by",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "with",
+     "witness": "by",
+     "copy_text": "Not tied unto the world with care",
+     "witness_text": "Not tied unto the world by care",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}
