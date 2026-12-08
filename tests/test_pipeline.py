@@ -204,6 +204,12 @@ class NormalizeTests(unittest.TestCase):
                 'style="display:inline-block; inline-size:4em"></span>F. H.</p>')
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nLast test line!\n")
 
+    def test_editorial_blocks_dropped(self):
+        text = ("First test line,\n[Footnote 1: A note that runs\nover two lines [see p. 3].]\nSecond test line.\n\n"
+                "[Illustration: A caption]\n\nThird test line.\n")
+        self.assertEqual(normalize.normalize(text, "pg-text"),
+                         "First test line,\nSecond test line.\n\nThird test line.\n")
+
     def test_line_note_anchors_dropped(self):
         # Child's ballads (PG #38037) anchor line notes as [L17]
         text = "First test line,[L17]\nLast test line.\n"

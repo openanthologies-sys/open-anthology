@@ -123,11 +123,39 @@ _PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
 _PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|\^\d{1,3}(?!\d)")  # footnote anchors: key-stane[107], brig;^1
 
 
+_PG_EDITORIAL = re.compile(r"\[(?:Footnote|Illustration|Sidenote|Transcriber['’]s Note)\b", re.I)
+
+
+def _drop_editorial_blocks(text: str) -> str:
+    """Remove PG's bracketed editorial blocks ([Footnote 1: ...], [Illustration: ...], [Sidenote: ...]),
+    which may run over several lines and hold brackets of their own. A block that stood on lines of
+    its own leaves no blank line behind, so a stanza is not split where a note sat inside it."""
+    out, i = [], 0
+    while (m := _PG_EDITORIAL.search(text, i)):
+        depth, j = 0, m.start()
+        while j < len(text):
+            depth += {"[": 1, "]": -1}.get(text[j], 0)
+            j += 1
+            if depth == 0:
+                break
+        before = text[i:m.start()]
+        if before.endswith("\n") or not before.strip(" "):
+            # the block began a line: drop its own line ending too
+            if text[j:j + 1] == "\n":
+                j += 1
+            before = before.rstrip(" ")
+        out.append(before)
+        i = j
+    out.append(text[i:])
+    return "".join(out)
+
+
 def parse_pg_text(excerpt: str) -> Parsed:
     stanzas: list[list[VLine]] = []
     cur: list[VLine] = []
     raw_lines = []
-    for raw in excerpt.replace("\r\n", "\n").split("\n"):
+    excerpt = _drop_editorial_blocks(excerpt.replace("\r\n", "\n"))
+    for raw in excerpt.split("\n"):
         raw = raw.expandtabs(8).rstrip()
         if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw):
             continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry.")
