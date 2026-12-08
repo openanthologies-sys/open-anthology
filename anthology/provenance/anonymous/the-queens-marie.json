@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/the-queens-marie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:38037#start=Marie%20Hamilton%27s%20to%20the%20kirk%20gane%2C&occurrence=1&end=Or%20the%20death%20I%20was%20to%20die%21%22",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/0/3/38037/38037-8.txt",
+  "sha256": "88a6dfe30c34239ce24745837c37e8caa23c5c369bb57e08b91325c82342f3d4",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-queens-marie.1.pg.txt",
+  "source": "pg:38037",
+  "edition": "ENGLISH AND SCOTTISH / BALLADS. / EDITED BY / FRANCIS JAMES CHILD. / VOLUME III. / BOSTON: / LITTLE, BROWN AND COMPANY. / M.DCCC.LX.",
+  "edition_year": 1860,
+  "edition_evidence": "PG #38037 transcribed title page (line copied): M.DCCC.LX.",
+  "family": "pg:38037",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "title": "The Queen’s Marie",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=Marie%20Hamilton%E2%80%99s%20to%20the%20kirk%20gane%2C",
+   "error": "PG #66619: 2 places start like 'Marie Hamilton’s to the kirk gane,' (lines [16609, 16614]); give occurrence"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

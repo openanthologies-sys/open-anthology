@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/binnorie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=There%20were%20twa%20sisters%20sat%20in%20a%20bour%2C&end=_By%20the%20bonny%20mill-dams%20o%E2%80%99%20Binnorie._&end_occurrence=23",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/binnorie.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / First Series. Ballads of / Romance and Chivalry / ‘What hast here? Ballads? / ‘Pray now, buy some.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIII",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "Binnorie",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "not level 2: no independent witness"
+ ]
+}

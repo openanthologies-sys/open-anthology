@@ -204,6 +204,11 @@ class NormalizeTests(unittest.TestCase):
                 'style="display:inline-block; inline-size:4em"></span>F. H.</p>')
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nLast test line!\n")
 
+    def test_line_note_anchors_dropped(self):
+        # Child's ballads (PG #38037) anchor line notes as [L17]
+        text = "First test line,[L17]\nLast test line.\n"
+        self.assertEqual(normalize.normalize(text, "pg-text"), "First test line,\nLast test line.\n")
+
     def test_gap_between_words_is_a_space(self):
         gap = '<span class="wst-gap __gap" style="display:inline-block; inline-size:1em"></span>'
         html = f"<p>First test line,<br />Echo{gap}echo{gap}echo</p>"

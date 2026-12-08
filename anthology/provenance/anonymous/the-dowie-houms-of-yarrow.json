@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/the-dowie-houms-of-yarrow",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:38037#start=Late%20at%20e%27en%2C%20drinking%20the%20wine%2C&end=Than%20now%20lies%20cropp%27d%20on%20Yarrow.%22",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/0/3/38037/38037-8.txt",
+  "sha256": "88a6dfe30c34239ce24745837c37e8caa23c5c369bb57e08b91325c82342f3d4",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-dowie-houms-of-yarrow.1.pg.txt",
+  "source": "pg:38037",
+  "edition": "ENGLISH AND SCOTTISH / BALLADS. / EDITED BY / FRANCIS JAMES CHILD. / VOLUME III. / BOSTON: / LITTLE, BROWN AND COMPANY. / M.DCCC.LX.",
+  "edition_year": 1860,
+  "edition_evidence": "PG #38037 transcribed title page (line copied): M.DCCC.LX.",
+  "family": "pg:38037",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "title": "The Dowie Houms of Yarrow",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=Late%20at%20een%2C%20drinkin%E2%80%99%20the%20wine%2C",
+   "error": "PG #66619: best match for 'Late at een, drinkin’ the wine,' is weak (0.57)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

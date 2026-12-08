@@ -1,0 +1,122 @@
+{
+ "poem": "anonymous/sir-patrick-spens",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:38037#start=The%20king%20sits%20in%20Dunfermline%20town%2C&end=Wi%27%20the%20Scots%20lords%20at%20his%20feet.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/0/3/38037/38037-8.txt",
+  "sha256": "88a6dfe30c34239ce24745837c37e8caa23c5c369bb57e08b91325c82342f3d4",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/sir-patrick-spens.1.pg.txt",
+  "source": "pg:38037",
+  "edition": "ENGLISH AND SCOTTISH / BALLADS. / EDITED BY / FRANCIS JAMES CHILD. / VOLUME III. / BOSTON: / LITTLE, BROWN AND COMPANY. / M.DCCC.LX.",
+  "edition_year": 1860,
+  "edition_evidence": "PG #38037 transcribed title page (line copied): M.DCCC.LX.",
+  "family": "pg:38037",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "title": "Sir Patrick Spens",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20king%20sits%20in%20Dunfermline%20town&end=The%20tear%20blinded%20his%20e%E2%80%99e.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/sir-patrick-spens.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    104,
+    20
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:of->o’",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "of",
+     "witness": "o’",
+     "copy_text": "To sail this new ship of mine?”",
+     "witness_text": "To sail this new ship o’ mine?’",
+     "status": "open"
+    },
+    {
+     "key": "5:spake->spak",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "spake",
+     "witness": "spak",
+     "copy_text": "O up and spake an eldern knight,",
+     "witness_text": "O up and spak an eldern knight,",
+     "status": "open"
+    },
+    {
+     "key": "15:of->o’",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "of",
+     "witness": "o’",
+     "copy_text": "The king’s daughter of Noroway,",
+     "witness_text": "The king’s daughter o’ Noroway,",
+     "status": "open"
+    },
+    {
+     "key": "16:maun->must",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "maun",
+     "witness": "must",
+     "copy_text": "’Tis thou maun bring her hame!”",
+     "witness_text": "’Tis thou must bring her hame.’",
+     "status": "open"
+    },
+    {
+     "key": "18:Sae->So",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "Sae",
+     "witness": "So",
+     "copy_text": "Sae loud loud laughed he;",
+     "witness_text": "So loud, loud laugh’d he;",
+     "status": "open"
+    },
+    {
+     "key": "20:blindit->blinded",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "blindit",
+     "witness": "blinded",
+     "copy_text": "The tear blindit his e’e.",
+     "witness_text": "The tear blinded his e’e.",
+     "status": "open"
+    },
+    {
+     "key": "21:“O wha is this has done this deed, And tauld the king o’ me, To send us out at this time of the year, To sail upon the sea? “Be it wind, be it weet, be it hail, be it sleet, Our ship must sail the faem; The king’s daughter of Noroway, ’Tis we must fetch her hame.” They hoysed their sails on Monenday morn Wi’ a’ the speed they may; They hae landed in Noroway Upon a Wodensday. They hadna been a week, a week, In Noroway, but twae, When that the lords o’ Noroway Began aloud to say: “Ye Scottishmen spend a’ our king’s goud, And a’ our queenis fee.” “Ye lie, ye lie, ye liars loud! Fu’ loud I hear ye lie! “For I brought as much white monie As gane my men and me, And I brought a half-fou o’ gude red goud Out o’er the sea wi’ me. “Make ready, make ready, my merrymen a’! Our gude ship sails the morn.” “Now, ever alake! my master dear, I fear a deadly storm! “I saw the new moon, late yestreen, Wi’ the auld moon in her arm; And if we gang to sea, master, I fear we’ll come to harm.” They hadna sailed a league, a league, A league, but barely three, When the lift grew dark, and the wind blew loud, And gurly grew the sea. The ankers brak, and the topmasts lap, It was sic a deadly storm; And the waves came o’er the broken ship, Till a’ her sides were torn. “O where will I get a gude sailor, To take my helm in hand, Till I get up to the tall topmast, To see if I can spy land?” “O here am I, a sailor gude, To take the helm in hand, Till you go up to the tall topmast, But I fear you’ll ne’er spy land.” He hadna gane a step, a step, A step, but barely ane, When a bout flew out of our goodly ship, And the salt sea it came in. “Gae fetch a web o’ the silken claith, Another o’ the twine, And wap them into our ship’s side, And letna the sea come in.” They fetched a web o’ the silken claith, Another o’ the twine, And they wapped them roun’ that gude ship’s side, But still the sea came in. “O laith laith were our gude Scots lords To weet their cork-heeled shoon! But lang or a’ the play was played, They wat their hats aboon. And mony was the feather-bed That flatter’d on the faem; And mony was the gude lord’s son That never mair cam hame. The ladyes wrang their fingers white, The maidens tore their hair; A’ for the sake of their true loves, For them they’ll see nae mair. O lang lang may the ladyes sit, Wi’ their fans into their hand, Before they see Sir Patrick Spens Come sailing to the strand! And lang lang may the maidens sit, Wi’ their goud kaims in their hair, A’ waiting for their ain dear loves, For them they’ll see nae mair. O forty miles off Aberdeen ’Tis fifty fathoms deep, And there lies gude Sir Patrick Spens Wi’ the Scots lords at his feet.->",
+     "copy_line": 21,
+     "witness_line": null,
+     "copy": "“O wha is this has done this deed, And tauld the king o’ me, To send us out at this time of the year, To sail upon the sea? “Be it wind, be it weet, be it hail, be it sleet, Our ship must sail the faem; The king’s daughter of Noroway, ’Tis we must fetch her hame.” They hoysed their sails on Monenday morn Wi’ a’ the speed they may; They hae landed in Noroway Upon a Wodensday. They hadna been a week, a week, In Noroway, but twae, When that the lords o’ Noroway Began aloud to say: “Ye Scottishmen spend a’ our king’s goud, And a’ our queenis fee.” “Ye lie, ye lie, ye liars loud! Fu’ loud I hear ye lie! “For I brought as much white monie As gane my men and me, And I brought a half-fou o’ gude red goud Out o’er the sea wi’ me. “Make ready, make ready, my merrymen a’! Our gude ship sails the morn.” “Now, ever alake! my master dear, I fear a deadly storm! “I saw the new moon, late yestreen, Wi’ the auld moon in her arm; And if we gang to sea, master, I fear we’ll come to harm.” They hadna sailed a league, a league, A league, but barely three, When the lift grew dark, and the wind blew loud, And gurly grew the sea. The ankers brak, and the topmasts lap, It was sic a deadly storm; And the waves came o’er the broken ship, Till a’ her sides were torn. “O where will I get a gude sailor, To take my helm in hand, Till I get up to the tall topmast, To see if I can spy land?” “O here am I, a sailor gude, To take the helm in hand, Till you go up to the tall topmast, But I fear you’ll ne’er spy land.” He hadna gane a step, a step, A step, but barely ane, When a bout flew out of our goodly ship, And the salt sea it came in. “Gae fetch a web o’ the silken claith, Another o’ the twine, And wap them into our ship’s side, And letna the sea come in.” They fetched a web o’ the silken claith, Another o’ the twine, And they wapped them roun’ that gude ship’s side, But still the sea came in. “O laith laith were our gude Scots lords To weet their cork-heeled shoon! But lang or a’ the play was played, They wat their hats aboon. And mony was the feather-bed That flatter’d on the faem; And mony was the gude lord’s son That never mair cam hame. The ladyes wrang their fingers white, The maidens tore their hair; A’ for the sake of their true loves, For them they’ll see nae mair. O lang lang may the ladyes sit, Wi’ their fans into their hand, Before they see Sir Patrick Spens Come sailing to the strand! And lang lang may the maidens sit, Wi’ their goud kaims in their hair, A’ waiting for their ain dear loves, For them they’ll see nae mair. O forty miles off Aberdeen ’Tis fifty fathoms deep, And there lies gude Sir Patrick Spens Wi’ the Scots lords at his feet.",
+     "witness": "",
+     "copy_text": "“O wha is this has done this deed,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

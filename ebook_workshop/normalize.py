@@ -120,7 +120,7 @@ def typography(text: str) -> str:
 _LINE_NUMBER = re.compile(r"\s{4,}_?\d{1,4}_?\s*$")  # margin line numbers, italic ones too ("   _70")
 _PG_PAGE = re.compile(r"^\s*\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?\s*$", re.I)
 _PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
-_PG_NOTE_MARK = re.compile(r"\[\d{1,4}\]|\^\d{1,3}(?!\d)")  # footnote anchors: key-stane[107], brig;^1
+_PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|\^\d{1,3}(?!\d)")  # footnote anchors: key-stane[107], brig;^1
 
 
 def parse_pg_text(excerpt: str) -> Parsed:
