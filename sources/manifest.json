@@ -7937,6 +7937,24 @@
   "bytes": 318,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0%7C104%7C106&srsearch=Mazzini+Duties+of+Man": {
+  "file": "0ac04e4f113150743498ca04.php",
+  "sha256": "67657a3bf5c887f1a0da9931b02bae602a92d25d985949847ebad9402d120292",
+  "bytes": 4627,
+  "fetched": "2026-12-08"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0%7C104%7C106&srsearch=Mazzini+essays+Clark": {
+  "file": "6635042c3b8f47e4b1e3fd57.php",
+  "sha256": "ef772318fe03cec01d455e7b4d305eb5242743ebb087a67f6cfed43a6142f0ba",
+  "bytes": 3968,
+  "fetched": "2026-12-08"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0%7C104%7C106&srsearch=insource%3AMazzini+%22Duties+of+Man%22": {
+  "file": "dac4685255351ccd57dfebe0.php",
+  "sha256": "483c1156c367bb220dc60332b948ecff8c34267e0e6bcb127e874215c2db7018",
+  "bytes": 4099,
+  "fetched": "2026-12-08"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=10&srnamespace=0&srsearch=%22Ram+Mohun+Roy%22+Amherst+1823+English+education+letter": {
   "file": "9ef072e2352efa08c117989a.php",
   "sha256": "febfa9ac6f793d0dd882a3c67c5f607a5915a08594365d19adb65e86ab934669",
@@ -13792,6 +13810,18 @@
   "sha256": "7b9db9fee718f27ab3a7cbd8839758c8863ef56ebed2bfae2e0af8a299cd834c",
   "bytes": 962837,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/2/5/2/8/25282/": {
+  "file": "e75211607b05dde798a8c347.bin",
+  "sha256": "cc62f2e991c27799bd2465a57154eaae149acb37cfdec1608186f4e6a11cf3f6",
+  "bytes": 975,
+  "fetched": "2026-12-08"
+ },
+ "https://gutenberg.pglaf.org/2/5/2/8/25282/25282-8.txt": {
+  "file": "4e6cf4b7f131555f5b7d4293.txt",
+  "sha256": "397944095bb524d23843db5daaf370f85db5415a81244b2f91da0a7320ea4ae1",
+  "bytes": 280860,
+  "fetched": "2026-12-08"
  },
  "https://gutenberg.pglaf.org/2/5/4/4/25447/": {
   "file": "5893908c6cc1052081150157.bin",

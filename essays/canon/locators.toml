@@ -3435,7 +3435,7 @@ author = "ernest-renan"
 strand = "lineage"
 lineage_of = ["national"]
 status = "no-source"
-reason = "no PG, SE or Wikisource text found (PG has Renan's Life of Jesus, Apostles, Recollections and Rome and Christianity, not the nation lecture; Wikisource search empty); Internet Archive has the 1896 Walter Scott collection The Poetry of the Celtic Races, and Other Studies, tr. W. G. Hutchison (poetryofcelticra00renauoft), not checked there for the lecture; searched 2026-12-07"
+reason = "no PG, SE or Wikisource text found (PG has Renan's Life of Jesus, Apostles, Recollections and Rome and Christianity, not the nation lecture; Wikisource search empty); Internet Archive has the 1896 Walter Scott collection The Poetry of the Celtic Races, and Other Studies, tr. W. G. Hutchison (poetryofcelticra00renauoft), not checked there for the lecture; searched 2026-12-07; the Fordham Modern History Sourcebook page (sourcebooks.web.fordham.edu/mod/1882Renan-nation-eng.asp) is a DeepL machine translation of the lecture's closing section, with no printed source, so it cannot be a copy-text (checked 2026-12-08)"
 
 [[work]]
 id = "giuseppe-mazzini/the-duties-of-man"
@@ -3444,7 +3444,7 @@ author = "giuseppe-mazzini"
 strand = "lineage"
 lineage_of = ["national"]
 status = "no-source"
-reason = "no PG, SE or Wikisource text (PG has only biographies of Mazzini; Wikisource search finds no Duties of Man); Internet Archive scans of translations before 1931: dutiesofman00mazzuoft (1862, tr. Emilie Ashurst Venturi), essayondutiesofm00mazz (1892), dutiesofmanother00mazz (1919); searched 2026-12-07"
+reason = "no PG, SE or Wikisource text (PG has only biographies of Mazzini; Wikisource search finds no Duties of Man); Internet Archive scans of translations before 1931: dutiesofman00mazzuoft (1862, tr. Emilie Ashurst Venturi), essayondutiesofm00mazz (1892), dutiesofmanother00mazz (1919); searched 2026-12-07; the Fordham Modern History Sourcebook points to an unscanned transcription at history.hanover.edu (Funk & Wagnalls edition) and to an excerpt from William Clark's selection of Mazzini's essays (Walter Scott, London); neither is scan-backed, so both are leads for a Wikisource proofread (checked 2026-12-08)"
 
 [[work]]
 id = "wang-chong/lun-heng"
