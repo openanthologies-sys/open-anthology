@@ -2,3 +2,7 @@
 # canon/first-500-selection.csv --overrides canon/first-500-overrides.toml`).
 # Every work of the Core 100 is in it; the chooser fills the rest from scores and floors.
 extends = "canon/core-selection.csv"
+
+[[exclude]]
+work = "thomas-carew/the-unfading-beauty"
+why = "Owner's decision on the core (2026-12-07, canon/selection-swaps.toml): the only copy-texts print two of Carew's three stanzas under an anthologist's title, and no Carew edition is on Wikisource or Project Gutenberg. Kept out of the first 500 for the same reason."

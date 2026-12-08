@@ -79,7 +79,7 @@ work_id = "thomas-carew/the-unfading-beauty"
 copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@90#start=He%20that%20loves%20a%20rosy%20cheek&end=Lovely%20cheeks%20or%20lips%20or%20eyes."
 title_from = "first-line"
 witnesses = ["gutenberg:66619#first=He%20that%20loves%20a%20rosy%20cheek%2C", "gutenberg:19221#first=He%20that%20loves%20a%20rosy%20cheek", "gutenberg:2620#first=He%20that%20loves%20a%20rosy%20cheek%2C"]
-tier = "standard"  # swapped out for The New Colossus (canon/selection-swaps.toml)
+tier = "standard"  # swapped out of the core; not in the first 500 (canon/first-500-overrides.toml)
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
 # Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
@@ -164,7 +164,7 @@ work_id = "ralph-waldo-emerson/uriel"
 copy = "wikisource:Poems (Emerson, 1847)/Uriel@5258674#start=It%20fell%20in%20the%20ancient%20periods%2C&end=And%20the%20gods%20shook%2C%20they%20knew%20not%20why."
 witnesses = ["gutenberg:66619#first=It%20fell%20in%20the%20ancient%20periods"]
 wikidata = "Q7900587"
-tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
+tier = "first-500"  # in the first 500 (canon/first-500-selection.csv)
 published = 1847
 pub_evidence = "by 1847: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_Emerson%2C_1847.djvu"
 # Wikisource Poems, Emerson, 1847.djvu (1847), page quality 3
@@ -289,7 +289,7 @@ work_id = "eugene-field/little-boy-blue"
 copy = "wikisource:Poems of Childhood/Little Boy Blue@14241497#start=THE%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=%E2%86%91%20Cooing%20Dove"
 witnesses = ["gutenberg:2619#first=The%20little%20toy%20dog%20is%20covered%20with%20dust%2C"]
 wikidata = "Q6649249"
-tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
+tier = "first-500"  # in the first 500 (canon/first-500-selection.csv)
 published = 1888
 pub_evidence = "wikidata:Q6649249 P577"
 # Wikisource Field Poems of Childhood.djvu (1904), page quality 4
@@ -375,7 +375,7 @@ work_id = "epes-sargent/a-life-on-the-ocean-wave"
 copy = "wikisource:Poems That Every Child Should Know/A Life on the Ocean Wave@13095738#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21"
 witnesses = ["gutenberg:2621#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21", "gutenberg:16436#start=A%20life%20on%20the%20ocean%20wave%2C&end=A%20life%20on%20the%20ocean%20wave%21"]
 wikidata = "Q4657737"
-tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
+tier = "first-500"  # in the first 500 (canon/first-500-selection.csv)
 published = 1904
 pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu"
 # Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
