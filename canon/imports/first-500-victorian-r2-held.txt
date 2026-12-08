@@ -1,0 +1,35 @@
+# Victorian batch, second pass: works pointed but held (imported files removed). One per entry: work id, locator, reason.
+
+lewis-carroll/the-hunting-of-the-snark
+  copy = wspages:The Hunting of the Snark (1876).djvu@19-101#start=Fit%20the%20First.&end=For%20the%20Snark%20was%20a%20Boojum%2C%20you%20see.
+  tier = first-500 (587 lines), published 1876 (wikidata:Q1079681 P577), title from the Wikidata Q1079681 label
+  reason: layout wrong from Fit the Second on. Those scan pages set each verse line as its own <p> and mark stanza
+  breaks with <p><br /></p>; normalize._WSParser treats every </p> as a stanza break, so 357 lines come out as
+  one-line stanzas. The words are right (quality 4 throughout). Re-import after the parser treats a <p> holding
+  one line as a line, and only an empty <p><br /></p> as a stanza break.
+
+james-russell-lowell/the-present-crisis
+  copy = gutenberg:17119#start=When%20a%20deed%20is%20done%20for%20Freedom%2C%20through%20the%20broad%20earth%27s%20aching%20breast&end=Nor%20attempt%20the%20Future%27s%20portal%20with%20the%20Past%27s%20blood-rusted%20key.%2090&title=THE%20PRESENT%20CRISIS.
+  (entry commented out in first-500-victorian-r2-pg.toml / -r2-pg-editions.toml; PG #17119 credits Distributed Proofreaders)
+  reason: page furniture in the text. The Riverside school edition prints line numbers and footnotes inside the
+  poem. normalize keeps the line number where only one space separates it from the verse ("...the Future's heart. 10",
+  "...that light. 25" ... "...key. 90": ten lines), and keeps five "[Footnote 27: ...]" .. "[Footnote 31: ...]"
+  blocks as stanzas. Re-import after the PG normalizer drops trailing line numbers after one space when the numbers
+  run in fives, and moves [Footnote N: ...] blocks to glosses.
+
+james-whitcomb-riley/the-raggedy-man
+  copy = gutenberg:9777#start=O%20The%20Raggedy%20Man%21%20He%20works%20fer%20Pa%3B&end=Raggedy%21%20Raggedy%21%20Raggedy%20Man%21&end_occurrence=4&title=THE%20RAGGEDY%20MAN
+  (entry commented out in first-500-victorian-r2-pg.toml; edition record pg:9777 in -r2-pg-editions.toml; PG #9777 credits
+  Distributed Proofreaders; published "by 1905" from the copyright lines of the title page, no Wikidata P577)
+  reason: the PG span has an illustration caption between stanzas 2 and 3 ("[Illustration: He showed me the hole ...]"),
+  and the PG normalizer keeps it as a stanza. Re-import after normalize drops [Illustration: ...] lines from PG text.
+
+henry-wadsworth-longfellow/the-song-of-hiawatha
+  copy = wspages:Song of Hiawatha (1855).djvu@11-330#start=Should%20you%20ask%20me%2C%20whence%20these%20stories%3F&end=To%20the%20land%20of%20the%20Hereafter%21
+  (entry commented out in first-500-victorian-r2-ws.toml; tier standard, 5,436 lines; edition record already in
+  first-500-victorian-pointed-editions.toml)
+  reason: transcription errors in the Wikisource pages (quality 3, not validated). Page:Song of Hiawatha (1855).djvu/139
+  has broken template markup at the start of three lines ("({em|1}}Smiling answered Hiawatha:", "({em|1}}Still
+  dissuading said Nokomis:", "({em|1}}Laughing answered Hiawatha:"); page /214 reads "1 can shoot your heart and kill
+  it!" (a digit where the line begins with a word). Fix the two Page: transcriptions on Wikisource (checked against the
+  scan), then re-import with the same locator. Everything else extracted cleanly (22 chapter headings, no furniture).

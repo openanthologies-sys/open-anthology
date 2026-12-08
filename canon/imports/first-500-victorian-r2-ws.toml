@@ -1,0 +1,63 @@
+# Second pass, victorian batch: Wikisource copy-texts pointed by hand (anchors are source chunks printed by code from ws_lines_with_offsets).
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+work_id = "henry-wadsworth-longfellow/evangeline"
+title = "Evangeline"
+title_evidence = "Wikidata Q2625102 label (canon/signals/wikidata-poems.csv)"
+copy = "wspages:Evangeline 1847.djvu@9-170#start=PART%20THE%20FIRST.&end=Speaks%2C%20and%20in%20accents%20disconsolate%20answers%20the%20wail%20of%20the%20forest.&end_occurrence=2"
+witnesses = []
+wikidata = "Q2625102"
+published = 1847
+pub_evidence = "wikidata:Q2625102 P577"
+tier = "standard"
+
+# HELD (see first-500-victorian-r2-held.txt): transcription errors on two scan pages
+# [[poem]]
+# poet = "henry-wadsworth-longfellow"
+# work_id = "henry-wadsworth-longfellow/the-song-of-hiawatha"
+# title = "The Song of Hiawatha"
+# title_evidence = "Wikidata Q279486 label (canon/signals/wikidata-poems.csv)"
+# copy = "wspages:Song of Hiawatha (1855).djvu@11-330#start=Should%20you%20ask%20me%2C%20whence%20these%20stories%3F&end=To%20the%20land%20of%20the%20Hereafter%21"
+# witnesses = []
+# wikidata = "Q279486"
+# published = 1855
+# pub_evidence = "wikidata:Q279486 P577"
+# tier = "standard"
+
+[[poem]]
+poet = "john-greenleaf-whittier"
+work_id = "john-greenleaf-whittier/snow-bound-a-winter-idyl"
+title = "Snow-Bound: A Winter Idyl"
+title_evidence = "Wikidata Q7548132 label (canon/signals/wikidata-poems.csv)"
+copy = "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=The%20benediction%20of%20the%20air."
+witnesses = []
+wikidata = "Q7548132"
+published = 1866
+pub_evidence = "wikidata:Q7548132 P577"
+tier = "standard"
+
+[[poem]]
+poet = "arthur-hugh-clough"
+work_id = "arthur-hugh-clough/the-bothie-of-tober-na-vuolich"
+title = "The Bothie of Tober-na-Vuolich"
+title_evidence = "Wikidata Q3520068 label (canon/signals/wikidata-poems.csv)"
+copy = "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=I.&end=And%20the%20Antipodes%20too%20have%20a%20Bothie%20of%20Taper-na-fuosich."
+witnesses = []
+wikidata = "Q3520068"
+published = 1848
+pub_evidence = "by 1848: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_Bothie_of_Toper-na-fuosich_-_Clough_(1848).pdf&oldid=11216724"
+tier = "standard"
+
+[[poem]]
+poet = "algernon-charles-swinburne"
+work_id = "algernon-charles-swinburne/tristram-of-lyonesse"
+title = "Tristram of Lyonesse"
+title_evidence = "Wikidata Q7844222 label (canon/signals/wikidata-poems.csv)"
+copy = "wspages:Tristram of Lyonesse and other poems (IA tristramoflyonesswinrich).pdf@7-200#start=PRELUDE.&end=The%20light%20and%20sound%20and%20darkness%20of%20the%20sea."
+witnesses = []
+wikidata = "Q7844222"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Tristram_of_Lyonesse_and_other_poems_(IA_tristramoflyonesswinrich).pdf&oldid=11217063"
+tier = "standard"
+
