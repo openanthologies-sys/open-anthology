@@ -59,18 +59,6 @@ pub_evidence = "wikidata:Q7258491 P577"
 tier = "first-500"
 
 [[poem]]
-poet = "rupert-brooke"
-work_id = "rupert-brooke/the-soldier"
-copy = "gutenberg:33902#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.&title=V.%20THE%20SOLDIER"
-title = "The Soldier"
-title_evidence = "Wikidata Q7765157 label; the copy-text heads it V. THE SOLDIER"
-slug = "the-soldier"
-witnesses = []
-wikidata = "Q7765157"
-lines = 14
-tier = "first-500"
-
-[[poem]]
 poet = "john-mccrae"
 work_id = "john-mccrae/in-flanders-fields"
 copy = "wikisource:In Flanders Fields and Other Poems/In Flanders Fields@6071189#start=IN%20Flanders%20fields%20the%20poppies%20blow&end=In%20Flanders%20fields.&end_occurrence=2"
@@ -240,3 +228,6 @@ wikidata = "Q2963285"
 published = 1916
 pub_evidence = "wikidata:Q2963285 P577"
 tier = "first-500"
+
+# rupert-brooke/the-soldier: removed, the same poem as the core's rupert-brooke/v-the-soldier
+# (its import overwrote the core file; excluded in canon/first-500-overrides.toml).

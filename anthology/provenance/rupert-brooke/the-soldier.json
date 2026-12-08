@@ -2,29 +2,98 @@
  "poem": "rupert-brooke/the-soldier",
  "normalizer": "2",
  "copy_text": {
-  "locator": "gutenberg:33902#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.&title=V.%20THE%20SOLDIER",
-  "format": "pg-text",
-  "url": "https://gutenberg.pglaf.org/3/3/9/0/33902/33902-8.txt",
-  "sha256": "75be3d29dd0f73a2eb0a4d940aa4c5f2548a71ee41c0c74e39b8afed6dd62ba7",
-  "retrieved": "2026-12-07",
-  "excerpt": "sources/excerpts/rupert-brooke/the-soldier.1.pg.txt",
-  "source": "pg:33902",
-  "edition": "1914 AND OTHER POEMS BY RUPERT BROOKE LONDON SIDGWICK & JACKSON LIMITED 3 ADAM STREET ADELPHI W.C. 1915",
+  "locator": "wikisource:The Collected poems of Rupert Brooke/The Soldier@15560298#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15560298&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "77e7fc6a1481c539498d8258d3185546237e4f6dc6c9f7cb13975b96182a729e",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/rupert-brooke/the-soldier.1.ws.html",
+  "source": "ws:Collected poems of Rupert Brooke.djvu",
+  "edition": "Rupert Brooke, The Collected Poems of Rupert Brooke (New York, John Lane, 1915)",
   "edition_year": 1915,
-  "edition_evidence": "PG #33902 transcribed title page (lines copied): 1914 / AND OTHER POEMS / BY RUPERT BROOKE / LONDON / SIDGWICK & JACKSON LIMITED / 3 ADAM STREET ADELPHI W.C. / 1915",
-  "family": "pg:33902",
-  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by D Alexander and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_of_Rupert_Brooke.djvu&oldid=15514346 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Collected poems of Rupert Brooke.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
   "title": "The Soldier",
-  "title_source": "editor"
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Collected poems of Rupert Brooke.djvu/119"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Collected+poems+of+Rupert+Brooke%2FThe+Soldier&oldid=15560298"
  },
- "witnesses": [],
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/rupert-brooke/the-soldier.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:9506#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=In%20hearts%20at%20peace%2C%20under%20an%20English%20heaven.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/5/0/9506/9506-8.txt",
+   "sha256": "048fd8bb7b38cd4d4ebeeaede560dee7965ff6577aedf8e28e44f83a0af0fa67",
+   "excerpt": "sources/excerpts/rupert-brooke/the-soldier.3.pg.txt",
+   "source": "pg:9506",
+   "edition": "",
+   "family": "pg:9506",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:8820#start=If%20I%20should%20die%2C%20think%20only%20this%20of%20me%3A&end=_Rupert%20Brooke_",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/8/2/8820/8820-8.txt",
+   "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
+   "excerpt": "sources/excerpts/rupert-brooke/the-soldier.4.pg.txt",
+   "source": "pg:8820",
+   "edition": "",
+   "family": "pg:8820",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
  "failed_witnesses": [],
  "emendations": [],
  "adjudications": [],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
-  "level 1: Distributed Proofreaders (PG file credits: 'Produced by D Alexander and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
-  "not level 2: no independent witness"
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:65807, pg:9506, pg:8820",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }
