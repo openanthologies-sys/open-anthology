@@ -58,3 +58,5 @@ p.poet-links { font-size: 0.85em; text-indent: 0; margin: 0 0 1.5em; }
 /* cover page: the image fills the page */
 section.cover { margin: 0; padding: 0; text-align: center; page-break-after: always; }
 img.cover { max-width: 100%; max-height: 100%; height: auto; }
+p.excerpt-of { font-size: 0.9em; margin: -0.4em 0 0.8em; text-indent: 0; }
+span.lineno { float: right; font-size: 0.75em; color: #666; margin-left: 1em; }

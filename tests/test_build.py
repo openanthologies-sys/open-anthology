@@ -116,3 +116,19 @@ class CoverTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExcerptTests(unittest.TestCase):
+    def test_excerpt_label_and_original_line_numbers(self):
+        from ebook_workshop.sources import Line, Poem
+
+        stanzas = [[Line(f"Test line {i}.", 0) for i in range(8, 13)], [Line("Test line 13.", 0)]]
+        poem = Poem(slug="x", poet="p", title="Book One", stanzas=stanzas, excerpt_of="A Long Test Work",
+                    first_line_number=8)
+        html = anthology.render_poem(poem)
+        self.assertIn('<p class="excerpt-of">from <i>A Long Test Work</i></p>', html)
+        self.assertIn('Test line 10.<span class="lineno" aria-hidden="true">10</span>', html)
+        self.assertEqual(html.count('class="lineno"'), 1)
+        whole = anthology.render_poem(Poem(slug="y", poet="p", title="Whole", stanzas=stanzas))
+        self.assertNotIn("lineno", whole)
+        self.assertNotIn("excerpt-of", whole)

@@ -51,6 +51,14 @@ def split_front_matter(text: str, path: Path) -> tuple[dict[str, str], str]:
     return meta, text[end + len("\n---\n"):]
 
 
+def _line_number(value: str | None, path: Path) -> int | None:
+    if not value:
+        return None
+    if not str(value).strip().isdigit() or int(value) < 1:
+        raise SourceError(path, f"first_line_number: expected a positive whole number, got {value!r}")
+    return int(value)
+
+
 def _year(value: str | None, path: Path, key: str) -> int | None:
     if not value:
         return None
@@ -112,6 +120,10 @@ class Poem:
     pub_evidence: str = ""  # the source of `published` (wikidata:Q.. P577, a title-page URL, ...)
     basis_published: int | None = None
     basis_editor_died: int | None = None
+    # an excerpt (plan §1.6): the whole work's title, and the line number in the whole work of the
+    # excerpt's first line (computed by code from the copy-text), shown in the margin every ten lines
+    excerpt_of: str = ""
+    first_line_number: int | None = None
     path: Path | None = None
 
     @property
@@ -232,5 +244,7 @@ def load_poem(path: Path, poet_slug: str) -> Poem:
         pub_evidence=meta.get("pub_evidence", ""),
         basis_published=_year(meta.get("basis_published"), path, "basis_published"),
         basis_editor_died=_year(meta.get("basis_editor_died"), path, "basis_editor_died"),
+        excerpt_of=meta.get("excerpt_of", ""),
+        first_line_number=_line_number(meta.get("first_line_number"), path),
         path=path,
     )

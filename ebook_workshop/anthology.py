@@ -163,9 +163,18 @@ def render_poem(poem: Poem) -> str:
         f'<section class="poem" id="{poem.anchor}" epub:type="z3998:poem">',
         f'<h3 class="poem-title">{inline(poem.title)}</h3>',
     ]
+    if poem.excerpt_of:
+        out.append(f'<p class="excerpt-of">from <i>{inline(poem.excerpt_of)}</i></p>')
+    n = poem.first_line_number
     for stanza in poem.stanzas:
         out.append('<div class="stanza">')
-        out += [f'<p class="{_indent_class(l)}">{inline(l.text)}</p>' for l in stanza]
+        for l in stanza:
+            num = ""
+            if n is not None:
+                if n % 10 == 0:
+                    num = f'<span class="lineno" aria-hidden="true">{n}</span>'
+                n += 1
+            out.append(f'<p class="{_indent_class(l)}">{inline(l.text)}{num}</p>')
         out.append("</div>")
     if poem.published and poem.published_exact:
         out.append(f'<p class="pub-date">{poem.published}</p>')
