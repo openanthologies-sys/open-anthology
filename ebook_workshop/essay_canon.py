@@ -174,7 +174,10 @@ def is_woman(slug: str) -> bool:
 
 
 def load_locators(path: Path = CANON / "locators.toml") -> list[dict]:
-    return tomllib.loads(path.read_text(encoding="utf-8")).get("work", [])
+    """The [[work]] entries of locators.toml, then of any staging files beside it (locators-*.toml),
+    which hold leads being located before they are merged in."""
+    files = [path] + (sorted(path.parent.glob("locators-*.toml")) if path.name == "locators.toml" else [])
+    return [w for f in files for w in tomllib.loads(f.read_text(encoding="utf-8")).get("work", [])]
 
 
 # ---------------------------------------------------------------- signals: anthology contents pages
@@ -359,6 +362,52 @@ def _matches(spec: dict, r: dict) -> bool:
 SHORT_WEIGHT = 0.5  # a short piece counts as half an essay toward the floors and ceilings
 
 
+def traditions_spec() -> dict:
+    """coverage-targets.toml [traditions]: the fixed list, the cap per tradition and the living traditions."""
+    return tomllib.loads(TARGETS.read_text(encoding="utf-8")).get("traditions", {})
+
+
+def tradition_tags(r: dict) -> list[str]:
+    v = r.get("lineage_of", "")
+    return [t.strip() for t in (v.split(",") if isinstance(v, str) else v) if t.strip()]
+
+
+def tradition_counts(rows: list[dict], short: set[str] = frozenset()) -> dict[str, dict[str, int | float]]:
+    """Per tradition: works and lineage works, weighted as in coverage(). A work counts once, under its
+    first lineage_of tag (the tradition where it had its main effect)."""
+    out: dict[str, dict[str, float]] = {}
+    for r in rows:
+        tags = tradition_tags(r)
+        if not tags:
+            continue
+        c = out.setdefault(tags[0], {"works": 0, "lineage": 0, "branch": 0})
+        w = SHORT_WEIGHT if r["id"] in short else 1
+        c["works"] += w
+        c[r["strand"]] = c.get(r["strand"], 0) + w
+    return {t: {k: _num(v) for k, v in c.items()} for t, c in sorted(out.items())}
+
+
+def check_traditions(rows: list[dict], short: set[str] = frozenset()) -> list[str]:
+    spec = traditions_spec()
+    if not spec:
+        return []
+    known = set(spec["list"])
+    problems = sorted({f"{r['id']}: tradition {t!r} is not in the fixed list" for r in rows for t in tradition_tags(r) if t not in known})
+    problems += [f"{r['id']}: no lineage_of" for r in rows if not tradition_tags(r)]
+    counts = tradition_counts(rows, short)
+    cap = spec.get("max_works")
+    problems += [f"tradition {t}: {c['works']} works (cap {cap})" for t, c in counts.items() if cap and c["works"] > cap]
+    problems += [f"tradition {t}: no lineage work (a living tradition needs one)" for t in spec.get("living", [])
+                 if not counts.get(t, {}).get("lineage")]
+    return problems
+
+
+def pairs() -> list[dict]:
+    """Argument pairs (choices.toml [[pair]]): works that answer each other ship together or not at all."""
+    choices = tomllib.loads(CHOICES.read_text(encoding="utf-8")) if CHOICES.exists() else {}
+    return choices.get("pair", [])
+
+
 def _num(x: float) -> int | float:
     return int(x) if x == int(x) else x
 
@@ -433,6 +482,12 @@ def check_selection(sel: list[dict], short: set[str] | None = None) -> list[str]
             problems.append(f"{name}: {n} (floor {lo})")
         if hi is not None and n > hi:
             problems.append(f"{name}: {n} (ceiling {hi})")
+    problems += check_traditions(sel, short)
+    ids = {r["id"] for r in sel}
+    for p in pairs():
+        missing = [i for i in p["ids"] if i not in ids]
+        if missing and len(missing) < len(p["ids"]):
+            problems.append(f"pair {' + '.join(p['ids'])}: {', '.join(missing)} not in the selection")
     for name, spec in _targets().items():
         cap = spec.get("max_works_per_author")
         if cap is None:

@@ -2,17 +2,12 @@
 # is reported, not papered over. `ebook essays coverage` counts selection.csv against them.
 # field/value name a column of longlist.csv; a theme counts when it is one of the work's themes.
 
-[target.lineage]
-field = "strand"
-value = "lineage"
-min = 55
-max = 70
-
+# Strand (planning session, 2026-12-07): only a floor for branch works. Lineage has no ceiling: a work
+# central to its own tradition comes in as lineage, and balance is kept by tradition (below), not strand.
 [target.branch]
 field = "strand"
 value = "branch"
 min = 30
-max = 45
 
 [target.translated]
 field = "translated"
@@ -98,3 +93,14 @@ min = 5
 field = "themes"
 value = "technology and the future"
 min = 5
+
+# Traditions (planning session, 2026-12-07): every located work's lineage_of tags come from this fixed
+# list; a work counts under its first tag. At most max_works per tradition, and each living tradition
+# needs at least one lineage work.
+[traditions]
+max_works = 8
+list = ["classical", "christian", "jewish", "islamic", "hindu", "buddhist", "chinese-classical", "japanese",
+        "humanist", "english-letters", "liberal", "conservative", "american-civic", "scientific", "pragmatist",
+        "continental", "feminist", "black-freedom", "national", "socialist", "anarchist", "indigenous"]
+living = ["christian", "jewish", "islamic", "hindu", "buddhist", "chinese-classical", "liberal", "conservative",
+          "scientific", "feminist", "national", "socialist"]

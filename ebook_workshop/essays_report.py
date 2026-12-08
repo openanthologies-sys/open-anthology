@@ -23,10 +23,14 @@ INTERPRETATIONS = [
     ("Strand", "Strand records a work's standing in its own tradition, named in `lineage_of`, and not its "
      "distance from the West; region records where it comes from, and the region floor does the promoting. "
      "Lineage: the work is a foundation of a tradition that is mainstream in a major present-day society. "
-     "Branch: the work was set aside, defeated or never taken up in its own tradition, or argues against "
-     "the path it took. The work is tagged, not the author; a work central in one tradition and marginal in "
-     "another is tagged where it had its main effect, with both traditions recorded. Close calls are listed "
-     "under Strand by region (planning session, 2026-12-07)."),
+     "Branch: the work argues a position its tradition set aside, defeated or never took up; a work that "
+     "merely fell out of fashion is lineage in its tradition. The work is tagged, not the author; a work "
+     "central in one tradition and marginal in another is tagged where it had its main effect, with both "
+     "traditions recorded. Only branch has a floor (30); lineage has no ceiling (planning session, 2026-12-07)."),
+    ("Traditions", "`lineage_of` tags come from a fixed list of traditions (coverage-targets.toml "
+     "[traditions]); a work counts under its first tag. No tradition has more than eight works, and each "
+     "living tradition has at least one lineage work. Works that answer each other ship together or not at "
+     "all (choices.toml [[pair]])."),
     ("Level 1 sources", "Project Gutenberg texts count as level 1 (proofread by Distributed Proofreaders "
      "or a named producer); Standard Ebooks counts as level 1; a Wikisource page counts only when it is transcluded from a "
      "scan and its pages are proofread or validated (quality 3 or 4), which the importer checks; "
@@ -210,6 +214,18 @@ def build_report() -> str:
                   ", ".join(sorted({names.get(r["author"], r["author"]) for r in rs}))]
                  for reg, rs in sorted(by_region.items(), key=lambda kv: (-len(kv[1]), kv[0]))])
     L += [""]
+
+    L += ["### Traditions", ""]
+    tspec = C.traditions_spec()
+    tc = C.tradition_counts(sel, set(short))
+    living = set(tspec.get("living", []))
+    L += _table(["Tradition", "Works", "Lineage", "Branch", "Living", "Who"],
+                [[t, tc.get(t, {}).get("works", 0), tc.get(t, {}).get("lineage", 0), tc.get(t, {}).get("branch", 0),
+                  "yes" if t in living else "",
+                  ", ".join(sorted({names.get(r["author"], r["author"]) for r in sel if C.tradition_tags(r)[:1] == [t]}))]
+                 for t in tspec.get("list", [])])
+    L += ["", f"Cap: {tspec.get('max_works')} works per tradition. Pairs kept together: "
+          + "; ".join(" and ".join(titles.get(i, i) for i in p["ids"]) for p in C.pairs()) + ".", ""]
 
     L += ["### Strand by region", ""]
     regions = sorted({r["region"] for r in sel}, key=lambda g: (g not in ("europe", "north america"), g))

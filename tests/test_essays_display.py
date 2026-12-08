@@ -166,6 +166,28 @@ class CoverageAuthorsTests(unittest.TestCase):
         probs = essay_canon.check_selection(rows, {"c/short", "a/short"})
         self.assertTrue(any(p.startswith("2 essays (and 2 short pieces)") for p in probs), probs)
 
+    def test_traditions_capped_first_tag_counts_and_living_need_lineage(self):
+        spec = {"max_works": 2, "list": ["liberal", "jewish", "hindu"], "living": ["jewish", "hindu"]}
+        t = lambda i, strand, tags: dict(self.row(i), id=f"{i}/x", strand=strand, lineage_of=tags)
+        rows = [t("a", "lineage", "liberal, jewish"), t("b", "branch", "liberal"), t("c", "lineage", "liberal"),
+                t("d", "branch", "hindu"), t("e", "lineage", "taoist")]
+        with mock.patch.object(essay_canon, "traditions_spec", return_value=spec):
+            counts = essay_canon.tradition_counts(rows)
+            self.assertEqual(counts["liberal"], {"works": 3, "lineage": 2, "branch": 1})
+            self.assertNotIn("jewish", counts)  # a second tag does not count
+            probs = essay_canon.check_traditions(rows)
+        self.assertIn("tradition liberal: 3 works (cap 2)", probs)
+        self.assertIn("tradition jewish: no lineage work (a living tradition needs one)", probs)
+        self.assertIn("tradition hindu: no lineage work (a living tradition needs one)", probs)
+        self.assertIn("e/x: tradition 'taoist' is not in the fixed list", probs)
+
+    def test_argument_pairs_ship_together(self):
+        rows = [self.row("a", "europe"), self.row("b", "europe")]
+        with mock.patch.object(essay_canon, "pairs", return_value=[{"ids": ["a/x", "z/x"]}, {"ids": ["a/x", "b/x"]}]):
+            probs = essay_canon.check_selection(rows)
+        self.assertIn("pair a/x + z/x: z/x not in the selection", probs)
+        self.assertFalse(any("a/x + b/x" in p for p in probs))
+
     def test_per_author_cap_counts_joint_works_for_each_author(self):
         rows = [self.row("a", "europe"), self.row("b", "europe", "a"), self.row("c", "europe", "a"), self.row("d", "europe", "a")]
         self.assertTrue(any("a has 4 works (cap 3)" in p for p in essay_canon.check_selection(rows)))
