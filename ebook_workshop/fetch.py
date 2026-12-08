@@ -106,13 +106,21 @@ class FileLock:
                         continue
                 except FileNotFoundError:
                     continue
+                except PermissionError:
+                    pass  # Windows: another process has the lock file open this moment
                 time.sleep(0.2)
 
     def __exit__(self, *exc):
-        try:
-            self.path.unlink()
-        except FileNotFoundError:
-            pass
+        # on Windows the unlink fails while another process is reading the holder's pid
+        for _ in range(100):
+            try:
+                self.path.unlink()
+                return
+            except FileNotFoundError:
+                return
+            except PermissionError:
+                time.sleep(0.1)
+        self.path.unlink()
 
 
 def _today() -> str:
