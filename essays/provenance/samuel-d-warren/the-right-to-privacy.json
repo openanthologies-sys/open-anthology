@@ -1,0 +1,31 @@
+{
+ "work": "samuel-d-warren/the-right-to-privacy",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:37368#start=THE%20RIGHT%20TO%20PRIVACY.&stop=FOOTNOTES%3A",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/3/7/3/6/37368/37368-8.txt",
+  "sha256": "ce37e890211457a1a2da928615808a6ccced71857a8fd90055d4dad0f8493bae",
+  "excerpt": "sources/excerpts/essays/samuel-d-warren/the-right-to-privacy.1.pg.txt",
+  "source_heading": "THE RIGHT TO PRIVACY.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "37368",
+  "lines": [
+   41,
+   743
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7203,
+  "words": 7203,
+  "first_sentence": "“It could be done only on principles of private justice, moral fitness, and public convenience, which, when applied to a new subject, make common law without a precedent; much more when received and approved by usage.”",
+  "last_sentence": "Shall the courts thus close the front entrance to constituted authority, and open wide the back door to idle or prurient curiosity?"
+ },
+ "witnesses": [],
+ "level": 1
+}

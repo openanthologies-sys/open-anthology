@@ -1,0 +1,31 @@
+{
+ "work": "syed-ameer-ali/islam-its-meaning-and-ethical-code",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:70136#start=CHAPTER%20I&stop=CHAPTER%20II",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/7/0/1/3/70136/70136-0.txt",
+  "sha256": "c9e94504206baec995e224066a221a7438c5774f49f3065e76574013e7b1fb94",
+  "excerpt": "sources/excerpts/essays/syed-ameer-ali/islam-its-meaning-and-ethical-code.1.pg.txt",
+  "source_heading": "CHAPTER I",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "70136",
+  "lines": [
+   215,
+   868
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 6742,
+  "words": 6742,
+  "first_sentence": "_Foreword._—In the history of human development probably no subject is more interesting than the gradual evolution of spiritual ideals, or the endeavour to regulate man’s conduct in the ordinary relations of life by determinate ethical standards.",
+  "last_sentence": "But the conception will hardly be clear without some knowledge of the history of the Teacher or some idea of his wonderful and engaging personality."
+ },
+ "witnesses": [],
+ "level": 1
+}

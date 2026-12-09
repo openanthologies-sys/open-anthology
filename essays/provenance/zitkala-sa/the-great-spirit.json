@@ -1,0 +1,29 @@
+{
+ "work": "zitkala-sa/the-great-spirit",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:10376#start=THE%20GREAT%20SPIRIT&stop=THE%20SOFT-HEARTED%20SIOUX",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/0/3/7/10376/10376-0.txt",
+  "sha256": "17859a64edc0df67ccc1a9dafb2b395baa60cf48b9b5397349d5cb70d7c0ad91",
+  "excerpt": "sources/excerpts/essays/zitkala-sa/the-great-spirit.1.pg.txt",
+  "source_heading": "THE GREAT SPIRIT",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "10376",
+  "lines": [
+   1805,
+   1950
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1383,
+  "words": 1383,
+  "first_sentence": "When the spirit swells my breast I love to roam leisurely among the green hills; or sometimes, sitting on the brink of the murmuring Missouri, I marvel at the great blue overhead.",
+  "last_sentence": "Caught in its flowing fringes are the spangles and oscillating brilliants of sun, moon, and stars."
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -1,0 +1,29 @@
+{
+ "work": "harriet-martineau/woman",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:52685#start=WOMAN.&stop=CHAPTER%20III.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/2/6/8/52685/52685-0.txt",
+  "sha256": "52c715281f6cd666dbf166d4e5c1d8096734c50db4713ecab274ab33d33066fe",
+  "excerpt": "sources/excerpts/essays/harriet-martineau/woman.1.pg.txt",
+  "source_heading": "WOMAN.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "52685",
+  "lines": [
+   7073,
+   8257
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 12922,
+  "words": 12922,
+  "first_sentence": "“The vale best discovereth the hill.",
+  "last_sentence": "That one exists, is a grief which the whole of society should take to heart, and ponder with the entire strength of its understanding."
+ },
+ "witnesses": [],
+ "level": 1
+}

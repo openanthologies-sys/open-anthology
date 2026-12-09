@@ -1,0 +1,29 @@
+{
+ "work": "charles-darwin/recapitulation-and-conclusion",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1228#start=RECAPITULATION%20AND%20CONCLUSION.&stop=INDEX.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/2/2/1228/1228-0.txt",
+  "sha256": "ff6f6f4d08831ae2bcf583e7559799243f1672c82457db1c176ee06af08779ff",
+  "excerpt": "sources/excerpts/essays/charles-darwin/recapitulation-and-conclusion.1.pg.txt",
+  "source_heading": "RECAPITULATION AND CONCLUSION.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1228",
+  "lines": [
+   13664,
+   14591
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9624,
+  "words": 9624,
+  "first_sentence": "Recapitulation of the difficulties on the theory of Natural Selection.",
+  "last_sentence": "… s view of life, with its several powers, having been originally breathed into a few forms or into one; and that, whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved."
+ },
+ "witnesses": [],
+ "level": 1
+}

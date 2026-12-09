@@ -1,0 +1,29 @@
+{
+ "work": "alexis-de-tocqueville/what-sort-of-despotism-democratic-nations-have-to-fear",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:816#start=Chapter%20VI%3A%20What%20Sort%20Of%20Despotism%20Democratic%20Nations%20Have%20To%20Fear&stop=Chapter%20VII%3A%20Continuation%20Of%20The%20Preceding%20Chapters",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/8/1/816/816.txt",
+  "sha256": "2d06094e7bd9b0ffb86be58336449ec176fb14e8f61472d32bbd9a70cde8258d",
+  "excerpt": "sources/excerpts/essays/alexis-de-tocqueville/what-sort-of-despotism-democratic-nations-have-to-fear.1.pg.txt",
+  "source_heading": "Chapter VI: What Sort Of Despotism Democratic Nations Have To Fear",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "816",
+  "lines": [
+   10964,
+   11176
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2337,
+  "words": 2335,
+  "first_sentence": "I had remarked during my stay in the United States, that a democratic state of society, similar to that of the Americans, might offer singular facilities for the establishment of despotism; and I perceived, upon my return to Europe, how much use had already been made by most of our rulers, of the no …",
+  "last_sentence": "The vices of rulers and the ineptitude of the people would speedily bring about its ruin; and the nation, weary of its representatives and of itself, would create freer institutions, or soon return to stretch itself at the feet of a single master."
+ },
+ "witnesses": [],
+ "level": 1
+}

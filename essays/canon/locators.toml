@@ -1,0 +1,3480 @@
+# Essays book: every candidate from the plan's longlist (docs/essays-plan.md §4) and every
+# addition, with its tags and either a copy-text locator and sourced facts, or a status and reason.
+#
+# A candidate is one work. Fields:
+#   id          <author-slug>/<work-slug>
+#   lead        the longlist line it comes from ("plan §4: …") or "addition: <reason>"
+#   author      person slug (essays/canon/people.csv)
+#   strand      lineage | branch        themes: one to three from essays.THEMES
+#               lineage: the work is a foundation of a tradition that is mainstream in a major society
+#               today; branch: set aside, defeated or never taken up in its own tradition, or argues
+#               against the path it took. Judged in the work's own tradition, not the West's.
+#   lineage_of  the tradition(s) the strand is judged in, from the fixed list in coverage-targets.toml
+#               [traditions]; the first is where the work had its main effect. Branch needs an argued
+#               position: a work that merely fell out of fashion is lineage in its tradition.
+#   form        essay | speech | letter | dialogue | lecture | pamphlet | chapter
+#   language    original language (ISO 639-1)          region: tradition of origin
+#   copy_text   locator: a string, or a table {source = "gutenberg:N", start = …, stop|end = …,
+#               occurrence = n, title = …}; se:<repo>#<id>; wikisource:<title>@<revid>
+#   published   {year, wikidata} | {year, source, line, what} | {year, basis = "author-death"};
+#               exact = false marks an upper bound ("by YEAR")
+#   translator  person slug;  translation = {year, source, line, what, exact}
+#   status      set only when the work cannot be located or cleared:
+#               no-source | fails-rights | over-length | not-standalone; reason says why
+#   normalize   options for prose.normalize, e.g. {drop_refs = true} (editor's note references)
+#
+# Titles printed in the book are the source's heading unless `title` is given; a given title is
+# checked against the source heading in review (title_source records which).
+
+# ---------------------------------------------------------------- Medieval to 1600
+
+[[work]]
+id = "michel-de-montaigne/of-cannibals"
+lead = "plan §4: Montaigne, tr. Cotton, ed. Hazlitt (#3600): Of Cannibals"
+author = "michel-de-montaigne"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["justice and equality", "nature and place"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+copy_text = { source = "gutenberg:3600", start = "OF CANNIBALS", stop = "CHAPTER XXXI" }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition (Cotton's translation, ed. W. C. Hazlitt)" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
+
+[[work]]
+id = "michel-de-montaigne/that-to-study-philosophy-is-to-learn-to-die"
+lead = "plan §4: Montaigne: That to Study Philosophy Is to Learn to Die"
+author = "michel-de-montaigne"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["death and time", "self and conduct"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+title = "That to Study Philosophy Is to Learn to Die"
+copy_text = { source = "gutenberg:3600", start = "THAT TO STUDY PHILOSOPY IS TO LEARN TO DIE", stop = "CHAPTER XX", end_occurrence = 1 }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
+
+[[work]]
+id = "michel-de-montaigne/of-the-education-of-children"
+lead = "plan §4: Montaigne: Of the Education of Children"
+author = "michel-de-montaigne"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["knowledge and science", "self and conduct"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+copy_text = { source = "gutenberg:3600", start = "OF THE EDUCATION OF CHILDREN", stop = "CHAPTER XXVI" }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
+
+[[work]]
+id = "michel-de-montaigne/of-friendship"
+lead = "plan §4: Montaigne: Of Friendship"
+author = "michel-de-montaigne"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["self and conduct"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+copy_text = { source = "gutenberg:3600", start = "OF FRIENDSHIP", stop = "CHAPTER XXVIII." }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
+
+[[work]]
+id = "michel-de-montaigne/of-solitude"
+lead = "plan §4: Montaigne: Of Solitude"
+author = "michel-de-montaigne"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["self and conduct"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+copy_text = { source = "gutenberg:3600", start = "OF SOLITUDE", stop = "ETEXT EDITOR’S BOOKMARKS:" }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
+published = { year = 1580, source = "gutenberg:3600", line = "appeared at Bordeaux in 1580.", what = "Hazlitt's introduction: the first part (Book I) of the Essays appeared at Bordeaux in 1580" }
+
+[[work]]
+id = "michel-de-montaigne/of-experience"
+lead = "plan §4: Montaigne: Of Experience (long; check length)"
+author = "michel-de-montaigne"
+strand = "lineage"
+themes = ["self and conduct", "knowledge and science"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "charles-cotton"
+copy_text = { source = "gutenberg:3600", start = "OF EXPERIENCE", stop = "ETEXT EDITOR’S BOOKMARKS:" }
+translation = { year = 1877, source = "gutenberg:3600", line = "1877", exact = false, what = "title page of the copy-text edition" }
+published = { year = 1588, source = "gutenberg:3600", line = "1588 was the result.", what = "Hazlitt's introduction: the enlarged edition with the Third Book, 1588" }
+
+[[work]]
+id = "francis-bacon/of-truth"
+lead = "plan §4: Bacon, Essays (#575): Of Truth"
+author = "francis-bacon"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["knowledge and science", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:575", start = "Of Truth", occurrence = 2, stop = "Of Death" }
+published = { year = 1626, basis = "author-death" }
+
+[[work]]
+id = "francis-bacon/of-death"
+lead = "plan §4: Bacon: Of Death"
+author = "francis-bacon"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:575", start = "Of Death", occurrence = 2, stop = "Of Unity In Religion" }
+published = { year = 1626, basis = "author-death" }
+
+[[work]]
+id = "francis-bacon/of-revenge"
+lead = "plan §4: Bacon: Of Revenge"
+author = "francis-bacon"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["justice and equality", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:575", start = "Of Revenge", occurrence = 2, stop = "Of Adversity" }
+published = { year = 1626, basis = "author-death" }
+
+[[work]]
+id = "francis-bacon/of-studies"
+lead = "plan §4: Bacon: Of Studies"
+author = "francis-bacon"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:575", start = "Of Studies", occurrence = 2, stop = "Of Faction" }
+
+# ---------------------------------------------------------------- 1600 to 1799
+published = { year = 1626, basis = "author-death" }
+
+[[work]]
+id = "john-milton/areopagitica"
+lead = "plan §4: Milton, Areopagitica (#608); near the cap"
+author = "john-milton"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty", "art and writing"]
+form = "pamphlet"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:608", start = "AREOPAGITICA", end = "wisest men." }
+published = { year = 1644, wikidata = "Q642635" }
+
+[[work]]
+id = "thomas-browne/hydriotaphia-chapter-v"
+lead = "plan §4: Browne, Hydriotaphia ch. 5 (#586)"
+author = "thomas-browne"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Hydriotaphia, Urn-Burial: Chapter V"
+copy_text = { source = "gutenberg:586", start = "CHAPTER V.", stop = "A LETTER TO A FRIEND," }
+normalize = { drop_refs = true }
+published = { year = 1658, wikidata = "Q5954572" }
+
+[[work]]
+id = "jonathan-swift/a-modest-proposal"
+lead = "plan §4: Swift, A Modest Proposal (#1080)"
+author = "jonathan-swift"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["economy and work", "justice and equality"]
+form = "pamphlet"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:1080", title = "A Modest Proposal", start = "It is a melancholy object to those, who walk through this great town,", end = "my wife past child-bearing." }
+published = { year = 1729, source = "gutenberg:1080", line = "1729", what = "date printed under the title and by-line" }
+
+[[work]]
+id = "joseph-addison/spectator-10"
+lead = "plan §4: Addison and Steele, Spectator papers (#12030): No. 10"
+author = "joseph-addison"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Spectator, No. 10"
+copy_text = { source = "gutenberg:12030", start = "No. 10.                 Monday, March 12, 1711.              Addison.", stop = "No. 11.             Tuesday, March 13, 1711.               Steele." }
+published = { year = 1711, source = "gutenberg:12030", line = "No. 10.                 Monday, March 12, 1711.", what = "the paper's dateline" }
+
+[[work]]
+id = "joseph-addison/spectator-26"
+lead = "plan §4: Spectator No. 26 (Westminster Abbey)"
+author = "joseph-addison"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Spectator, No. 26"
+copy_text = { source = "gutenberg:12030", start = "No. 26.            Friday, March 30, 1711.             Addison.", stop = "No. 27.            Saturday, March 31, 1711.                  Steele." }
+published = { year = 1711, source = "gutenberg:12030", line = "No. 26.            Friday, March 30, 1711.", what = "the paper's dateline" }
+
+[[work]]
+id = "joseph-addison/spectator-69"
+lead = "plan §4: Spectator No. 69 (the Royal Exchange)"
+author = "joseph-addison"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["economy and work", "nature and place"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Spectator, No. 69"
+copy_text = { source = "gutenberg:12030", start = "No. 69.                   Saturday, May 19, 1711.           Addison.", stop = "No. 70.                   Monday, May 21, 1711.                Addison." }
+published = { year = 1711, source = "gutenberg:12030", line = "No. 69.                   Saturday, May 19, 1711.", what = "the paper's dateline" }
+
+[[work]]
+id = "samuel-johnson/rambler-4"
+lead = "plan §4: Johnson, Rambler No. 4 (fiction) (#43656)"
+author = "samuel-johnson"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Rambler, No. 4"
+copy_text = { source = "gutenberg:43656", start = "No. 4. SATURDAY, MARCH 31, 1750.", stop = "No. 5. TUESDAY, APRIL 3, 1750." }
+published = { year = 1750, source = "gutenberg:43656", line = "No. 4. SATURDAY, MARCH 31, 1750.", what = "the paper's dateline" }
+
+[[work]]
+id = "samuel-johnson/rambler-60"
+lead = "plan §4: Johnson, Rambler No. 60 (biography)"
+author = "samuel-johnson"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Rambler, No. 60"
+copy_text = { source = "gutenberg:43656", start = "No. 60. SATURDAY, OCTOBER 13, 1750.", stop = "No. 61. TUESDAY, OCTOBER 16, 1750." }
+published = { year = 1750, source = "gutenberg:43656", line = "No. 60. SATURDAY, OCTOBER 13, 1750.", what = "the paper's dateline" }
+
+[[work]]
+id = "samuel-johnson/idler-31"
+lead = "plan §4: Johnson, Idler No. 31 (#12050)"
+author = "samuel-johnson"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "economy and work"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Idler, No. 31"
+copy_text = { source = "gutenberg:12050", start = "No. 31. SATURDAY, NOVEMBER 18, 1758.", stop = "No. 32. SATURDAY, NOVEMBER 25, 1758." }
+published = { year = 1758, source = "gutenberg:12050", line = "No. 31. SATURDAY, NOVEMBER 18, 1758.", what = "the paper's dateline" }
+
+[[work]]
+id = "samuel-johnson/idler-103"
+lead = "plan §4: Johnson, Idler No. 103"
+author = "samuel-johnson"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Idler, No. 103"
+copy_text = { source = "gutenberg:12050", start = "No. 103. SATURDAY, APRIL 5, 1760.", stop = "END OF VOL. IV." }
+published = { year = 1760, source = "gutenberg:12050", line = "No. 103. SATURDAY, APRIL 5, 1760.", what = "the paper's dateline" }
+
+# ---------------------------------------------------------------- Antiquity
+
+[[work]]
+id = "plato/apology"
+lead = "plan §4: Plato, Apology, tr. Jowett (#1656)"
+author = "plato"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["death and time", "justice and equality", "knowledge and science"]
+form = "speech"
+language = "grc"
+region = "europe"
+translator = "benjamin-jowett"
+title = "Apology"
+copy_text = "se:plato_dialogues_benjamin-jowett#apology-text"
+published = { year = -348, basis = "author-death" }
+translation = { year = 1892, source = "se:plato_dialogues_benjamin-jowett/text/colophon.xhtml", line = "It was translated from Greek in 1892 by Benjamin Jowett.", what = "Standard Ebooks colophon (Jowett's third edition)" }
+
+[[work]]
+id = "thucydides/pericles-funeral-oration"
+lead = "plan §4: Thucydides, Pericles' funeral oration, tr. Crawley (#7142)"
+author = "thucydides"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["politics and liberty", "death and time"]
+form = "speech"
+language = "grc"
+region = "europe"
+translator = "richard-crawley"
+title = "Pericles’ Funeral Oration"
+copy_text = { source = "gutenberg:7142", start = "“Most of my predecessors in this place have commended him who made this", end = "relatives, you may depart.”" }
+published = { year = -395, basis = "author-death", exact = false }
+translation = { year = 1874, source = "se:thucydides_history-of-the-peloponnesian-war_richard-crawley/text/colophon.xhtml", line = "It was translated from Greek in 1874 by Richard Crawley.", what = "Standard Ebooks colophon for the same translation" }
+
+[[work]]
+id = "thucydides/the-melian-dialogue"
+lead = "plan §4: Thucydides, the Melian dialogue, tr. Crawley (#7142)"
+author = "thucydides"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["politics and liberty", "justice and equality"]
+form = "dialogue"
+language = "grc"
+region = "europe"
+translator = "richard-crawley"
+title = "The Melian Dialogue"
+copy_text = { source = "gutenberg:7142", start = "The next summer Alcibiades sailed with twenty ships to Argos and seized", end = "be most completely deceived.”" }
+published = { year = -395, basis = "author-death", exact = false }
+translation = { year = 1874, source = "se:thucydides_history-of-the-peloponnesian-war_richard-crawley/text/colophon.xhtml", line = "It was translated from Greek in 1874 by Richard Crawley.", what = "Standard Ebooks colophon for the same translation" }
+
+[[work]]
+id = "aristotle/nicomachean-ethics-viii"
+lead = "plan §4: Aristotle, Nicomachean Ethics VIII (friendship), a pre-1931 translation"
+author = "aristotle"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["self and conduct"]
+form = "chapter"
+language = "grc"
+region = "europe"
+translator = "drummond-percy-chase"
+title = "Nicomachean Ethics, Book VIII: Friendship"
+copy_text = "wikisource:Nicomachean Ethics (Chase)/Book Eight@11905575"
+published = { year = -322, basis = "author-death" }
+translation = { year = 1911, source = "wikisource:Nicomachean Ethics (Chase)@15993953", line = "First Published in this Edition 1911", exact = false, what = "Everyman's Library edition; front matter also says translated by Chase in 1847, revised 1861" }
+
+[[work]]
+id = "epicurus/letter-to-menoeceus"
+lead = "plan §4: Epicurus, Letter to Menoeceus, in Diogenes Laertius X, tr. Yonge (#57342)"
+author = "epicurus"
+strand = "branch"
+lineage_of = ["classical"]
+themes = ["death and time", "self and conduct"]
+form = "letter"
+language = "grc"
+region = "europe"
+translator = "charles-duke-yonge"
+title = "Letter to Menoeceus"
+copy_text = { source = "gutenberg:57342", start = "EPICURUS TO MENŒCEUS, GREETING", end = "being.”", end_occurrence = 1 }
+normalize = { drop_refs = true }
+published = { year = -270, basis = "author-death" }
+translation = { year = 1853, source = "se:diogenes-laertius_the-lives-and-opinions-of-eminent-philosophers_c-d-yonge/text/colophon.xhtml", line = "It was translated from Greek in 1853 by C. D. Yonge.", what = "Standard Ebooks colophon for the same translation" }
+
+[[work]]
+id = "zhuangzi/the-identity-of-contraries"
+lead = "plan §4: Zhuangzi, \"The Identity of Contraries\", tr. Giles (#59709)"
+author = "zhuangzi"
+strand = "lineage"
+lineage_of = ["chinese-classical"]
+themes = ["knowledge and science", "self and conduct"]
+form = "chapter"
+language = "zh"
+region = "east asia"
+translator = "herbert-giles"
+copy_text = { source = "gutenberg:59709", start = "CHAPTER II.", stop = "CHAPTER III." }
+published = { year = -288, basis = "author-death", exact = false }
+translation = { year = 1889, source = "gutenberg:59709", line = "1889", what = "title page of the copy-text edition (London: Bernard Quaritch)" }
+
+[[work]]
+id = "zhuangzi/autumn-floods"
+lead = "plan §4: Zhuangzi, \"Autumn Floods\", tr. Giles"
+author = "zhuangzi"
+strand = "lineage"
+lineage_of = ["chinese-classical"]
+themes = ["nature and place", "knowledge and science"]
+form = "chapter"
+language = "zh"
+region = "east asia"
+translator = "herbert-giles"
+copy_text = { source = "gutenberg:59709", start = "CHAPTER XVII.", stop = "CHAPTER XVIII." }
+published = { year = -288, basis = "author-death", exact = false }
+translation = { year = 1889, source = "gutenberg:59709", line = "1889", what = "title page of the copy-text edition" }
+
+[[work]]
+id = "mozi/universal-love"
+lead = "plan §4: Mozi, \"Universal Love\"; not in Legge (PG/SE), found in Giles, Gems of Chinese Literature (1922), Mo Ti, Love One Another I-II"
+author = "mozi"
+strand = "branch"
+lineage_of = ["chinese-classical"]
+themes = ["justice and equality", "politics and liberty"]
+form = "essay"
+language = "zh"
+region = "east asia"
+translator = "herbert-giles"
+title = "Love One Another"
+copy_text = { source = "wikisource:Gems of Chinese Literature/Chou and Ch'in Dynasties@5505346", start = "LOVE ONE ANOTHER.―I.", end = "Now, to achieve fame by scanty food, or coarse clothes, or loss of life, is repugnant to the feelings of people in general; but if they are ready to face such trials merely to gratify their sovereign, how much more could they not achieve if stimulated by mutual love and by mutual interests?", title = "LOVE ONE ANOTHER.―I." }
+published = { year = -391, basis = "author-death" }
+translation = { year = 1922, source = "wikisource:Gems of Chinese Literature@13723047", line = "1922", what = "title page of the second edition (Shanghai, Kelly and Walsh, Limited, 1922)" }
+
+[[work]]
+id = "cicero/on-old-age"
+lead = "plan §4: Cicero, On Old Age or On Friendship, tr. Shuckburgh (#2808)"
+author = "cicero"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["death and time", "self and conduct"]
+form = "dialogue"
+language = "la"
+region = "europe"
+translator = "evelyn-shuckburgh"
+copy_text = { source = "gutenberg:2808", start = "ON OLD AGE", end = "that you may put my words to a practical test." }
+published = { year = -43, basis = "author-death" }
+translation = { year = 1906, basis = "translator-death" }
+
+[[work]]
+id = "seneca/on-the-shortness-of-life"
+lead = "plan §4: Seneca, On the Shortness of Life, tr. Stewart"
+author = "seneca"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["death and time", "self and conduct"]
+form = "essay"
+language = "la"
+region = "europe"
+translator = "aubrey-stewart"
+copy_text = "se:seneca_dialogues_aubrey-stewart#on-the-shortness-of-life"
+published = { year = 65, basis = "author-death" }
+translation = { year = 1898, exact = false, source = "se:seneca_dialogues_aubrey-stewart/text/colophon.xhtml", line = "It was translated from Latin between 1887 and 1898 by Aubrey Stewart.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "seneca/letter-47-on-master-and-slave"
+lead = "plan §4: Seneca, Letter 47 (on slaves), tr. Gummere"
+author = "seneca"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["justice and equality", "self and conduct"]
+form = "letter"
+language = "la"
+region = "europe"
+translator = "richard-gummere"
+copy_text = "se:seneca_moral-letters-to-lucilius_richard-m-gummere#letter-47"
+published = { year = 65, basis = "author-death" }
+translation = { year = 1925, exact = false, source = "se:seneca_moral-letters-to-lucilius_richard-m-gummere/text/colophon.xhtml", line = "It was translated from Latin between 1917 and 1925 by Richard M. Gummere.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "seneca/letter-7-on-crowds"
+lead = "plan §4: Seneca, Letter 7, tr. Gummere"
+author = "seneca"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["self and conduct"]
+form = "letter"
+language = "la"
+region = "europe"
+translator = "richard-gummere"
+copy_text = "se:seneca_moral-letters-to-lucilius_richard-m-gummere#letter-7"
+published = { year = 65, basis = "author-death" }
+translation = { year = 1925, exact = false, source = "se:seneca_moral-letters-to-lucilius_richard-m-gummere/text/colophon.xhtml", line = "It was translated from Latin between 1917 and 1925 by Richard M. Gummere.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "seneca/letter-88-on-liberal-and-vocational-studies"
+lead = "plan §4: Seneca, Letter 88, tr. Gummere"
+author = "seneca"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["knowledge and science"]
+form = "letter"
+language = "la"
+region = "europe"
+translator = "richard-gummere"
+copy_text = "se:seneca_moral-letters-to-lucilius_richard-m-gummere#letter-88"
+published = { year = 65, basis = "author-death" }
+translation = { year = 1925, exact = false, source = "se:seneca_moral-letters-to-lucilius_richard-m-gummere/text/colophon.xhtml", line = "It was translated from Latin between 1917 and 1925 by Richard M. Gummere.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "epictetus/the-enchiridion"
+lead = "plan §4: Epictetus, Enchiridion, tr. Higginson (#45109) or Long (#10661)"
+author = "epictetus"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["self and conduct"]
+form = "essay"
+language = "grc"
+region = "europe"
+translator = "george-long"
+copy_text = "se:epictetus_short-works_george-long#the-enchiridion"
+published = { year = 138, basis = "author-death", exact = false }
+translation = { year = 1877, source = "se:epictetus_short-works_george-long/text/colophon.xhtml", line = "It was translated from Koine Greek in 1877 by George Long.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "plutarch/consolatory-letter-to-his-wife"
+lead = "plan §4: Plutarch, \"Consolation to His Wife\", tr. Shilleto (#23639)"
+author = "plutarch"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["death and time"]
+form = "letter"
+language = "grc"
+region = "europe"
+translator = "arthur-richard-shilleto"
+copy_text = { source = "gutenberg:23639", start = "CONSOLATORY LETTER TO HIS WIFE.", stop = "THAT VIRTUE MAY BE TAUGHT." }
+published = { year = 120, basis = "author-death", exact = false }
+translation = { year = 1898, exact = false, source = "gutenberg:23639", line = "1898", what = "title page of the copy-text edition" }
+
+[[work]]
+id = "plutarch/on-contentedness-of-mind"
+lead = "plan §4: Plutarch, \"On Contentedness of Mind\", tr. Shilleto"
+author = "plutarch"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["self and conduct"]
+form = "essay"
+language = "grc"
+region = "europe"
+translator = "arthur-richard-shilleto"
+copy_text = { source = "gutenberg:23639", start = "ON CONTENTEDNESS OF MIND.[711]", stop = "ON ENVY AND HATRED." }
+published = { year = 120, basis = "author-death", exact = false }
+translation = { year = 1898, exact = false, source = "gutenberg:23639", line = "1898", what = "title page of the copy-text edition" }
+
+[[work]]
+id = "marcus-aurelius/meditations-book-ii"
+lead = "plan §4: Marcus Aurelius, Meditations Book II, tr. Long"
+author = "marcus-aurelius"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["self and conduct", "death and time"]
+form = "chapter"
+language = "grc"
+region = "europe"
+translator = "george-long"
+title = "Meditations, Book II"
+copy_text = "se:marcus-aurelius_meditations_george-long#book-2"
+published = { year = 180, basis = "author-death" }
+translation = { year = 1862, source = "se:marcus-aurelius_meditations_george-long/text/colophon.xhtml", line = "It was translated from Koine Greek in 1862 by George Long.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "lucian/the-way-to-write-history"
+lead = "plan §4: Lucian, \"The Way to Write History\", tr. Fowler (#6327 and following)"
+author = "lucian"
+strand = "lineage"
+lineage_of = ["classical"]
+themes = ["art and writing", "knowledge and science"]
+form = "essay"
+language = "grc"
+region = "europe"
+translator = ["henry-watson-fowler", "francis-george-fowler"]
+copy_text = { source = "gutenberg:6585", start = "THE WAY TO WRITE HISTORY", occurrence = 2, stop = "THE TRUE HISTORY" }
+published = { year = 180, basis = "author-death", exact = false }
+translation = { year = 1905, exact = false, source = "url:https://archive.org/metadata/worksluciansamo13fowlgoog", line = "\"date\":\"1905\"", what = "Internet Archive record of the Clarendon Press (Oxford) four-volume Works of Lucian, tr. H. W. and F. G. Fowler" }
+
+[[work]]
+id = "longinus/on-the-sublime"
+lead = "plan §4: Longinus, On the Sublime (selected chapters), tr. Havell or Roberts"
+author = "longinus"
+strand = "lineage"
+themes = ["art and writing"]
+form = "chapter"
+language = "grc"
+region = "europe"
+status = "not-standalone"
+reason = "PG #17957 (Havell) is divided into 44 short numbered chapters with no source grouping; a selection would be an editorial cut, not a source boundary (E7), and the whole treatise is not chosen over other lineage works"
+
+[[work]]
+id = "augustine/confessions-book-ii"
+lead = "plan §4: Augustine, Confessions II (the pear theft), tr. Pusey (#3296)"
+author = "augustine"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["religion and doubt", "self and conduct"]
+form = "chapter"
+language = "la"
+region = "europe"
+translator = "edward-bouverie-pusey"
+title = "Confessions, Book II"
+copy_text = { source = "gutenberg:3296", start = "BOOK II", stop = "BOOK III" }
+published = { year = 430, basis = "author-death" }
+translation = { year = 1882, basis = "translator-death" }
+
+[[work]]
+id = "boethius/consolation-book-ii"
+lead = "plan §4: Boethius, Consolation Book II, tr. James (#14328)"
+author = "boethius"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["religion and doubt", "self and conduct"]
+form = "chapter"
+language = "la"
+region = "europe"
+translator = "henry-rosher-james"
+title = "The Consolation of Philosophy, Book II"
+copy_text = { source = "gutenberg:14328", start = "BOOK II.", occurrence = 3, stop = "BOOK III." }
+published = { year = 524, basis = "author-death" }
+translation = { year = 1897, source = "se:boethius_the-consolation-of-philosophy_h-r-james/text/colophon.xhtml", line = "It was translated from Latin in 1897 by H. R. James.", what = "Standard Ebooks colophon" }
+
+# ---------------------------------------------------------------- Medieval to 1600 (continued)
+
+[[work]]
+id = "al-ghazali/the-confessions"
+lead = "plan §4: Al-Ghazali, Deliverance from Error, tr. Field as The Confessions of Al Ghazzali (#58977)"
+author = "al-ghazali"
+strand = "lineage"
+lineage_of = ["islamic"]
+themes = ["religion and doubt", "knowledge and science"]
+form = "essay"
+language = "ar"
+region = "middle east"
+translator = "claud-field"
+title = "The Confessions of al-Ghazali"
+copy_text = { source = "gutenberg:58977", start = "GHAZZALI’S SEARCH FOR TRUTH", stop = "THE ORIENT LIBRARY" }
+published = { year = 1111, basis = "author-death" }
+translation = { year = 1909, source = "gutenberg:58977", line = "1909", what = "title page of the copy-text edition (London: John Murray)" }
+
+[[work]]
+id = "petrarch/the-ascent-of-mount-ventoux"
+lead = "plan §4: Petrarch, \"The Ascent of Mont Ventoux\", tr. Robinson (1898)"
+author = "petrarch"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["nature and place", "religion and doubt"]
+form = "letter"
+language = "la"
+region = "europe"
+translator = "james-harvey-robinson"
+copy_text = { source = "gutenberg:48776", start = "_The Ascent of Mount Ventoux._", end = "MALAUCÈNE, April 26." }
+normalize = { drop_refs = true }
+published = { year = 1374, basis = "author-death" }
+translation = { year = 1914, exact = false, source = "gutenberg:48776", line = "1914", what = "title page of the copy-text edition (second edition, Putnam)" }
+
+[[work]]
+id = "david-hume/of-miracles"
+lead = "plan §4: Hume, \"Of Miracles\" (Enquiry X)"
+author = "david-hume"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["religion and doubt", "knowledge and science"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Of Miracles"
+copy_text = "se:david-hume_an-enquiry-concerning-human-understanding#chapter-10"
+published = { year = 1748, source = "se:david-hume_an-enquiry-concerning-human-understanding/text/colophon.xhtml", line = "An Enquiry Concerning Human Understanding was published in 1748 by David Hume.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "adam-smith/of-the-division-of-labour"
+lead = "plan §4: Adam Smith, Wealth of Nations I.1 to I.2 (division of labour)"
+author = "adam-smith"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["economy and work"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Of the Division of Labour"
+copy_text = "se:adam-smith_the-wealth-of-nations#chapter-1-1"
+published = { year = 1776, source = "se:adam-smith_the-wealth-of-nations/text/colophon.xhtml", line = "The Wealth of Nations was published in 1776 by Adam Smith.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "thomas-paine/the-crisis-i"
+lead = "plan §4: Paine, The Crisis No. 1 (#3741)"
+author = "thomas-paine"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty"]
+form = "pamphlet"
+language = "en"
+region = "north america"
+copy_text = "se:thomas-paine_the-american-crisis#crisis-1"
+published = { year = 1783, exact = false, source = "se:thomas-paine_the-american-crisis/text/colophon.xhtml", line = "The American Crisis was published between 1776 and 1783 by Thomas Paine.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "james-madison/federalist-10"
+lead = "plan §4: Madison, Federalist No. 10 (#1404)"
+author = "james-madison"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Federalist, No. 10"
+copy_text = "se:alexander-hamilton_john-jay_james-madison_the-federalist-papers#chapter-10"
+published = { year = 1787, source = "gutenberg:1404", line = "From the Daily Advertiser. Thursday, November 22, 1787.", what = "the paper's dateline in PG #1404" }
+
+[[work]]
+id = "james-madison/federalist-51"
+lead = "plan §4: Madison, Federalist No. 51"
+author = "james-madison"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Federalist, No. 51"
+copy_text = "se:alexander-hamilton_john-jay_james-madison_the-federalist-papers#chapter-51"
+published = { year = 1788, source = "gutenberg:1404", line = "For the Independent Journal. Wednesday, February 6, 1788.", what = "the paper's dateline in PG #1404" }
+
+[[work]]
+id = "william-hazlitt/the-indian-jugglers"
+lead = "plan §4: Hazlitt, \"The Indian Jugglers\""
+author = "william-hazlitt"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "se:william-hazlitt_table-talk#the-indian-jugglers"
+published = { year = 1822, exact = false, source = "se:william-hazlitt_table-talk/text/colophon.xhtml", line = "Table-Talk was published between 1821 and 1822 by William Hazlitt.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "william-hazlitt/on-going-a-journey"
+lead = "plan §4: Hazlitt, \"On Going a Journey\""
+author = "william-hazlitt"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["nature and place", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "se:william-hazlitt_table-talk#on-going-on-a-journey"
+published = { year = 1822, exact = false, source = "se:william-hazlitt_table-talk/text/colophon.xhtml", line = "Table-Talk was published between 1821 and 1822 by William Hazlitt.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "william-hazlitt/on-the-fear-of-death"
+lead = "addition: Table-Talk, in SE alongside the two plan leads"
+author = "william-hazlitt"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "se:william-hazlitt_table-talk#on-the-fear-of-death"
+published = { year = 1822, exact = false, source = "se:william-hazlitt_table-talk/text/colophon.xhtml", line = "Table-Talk was published between 1821 and 1822 by William Hazlitt.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "ralph-waldo-emerson/self-reliance"
+lead = "plan §4: Emerson, \"Self Reliance\" (#2944, #2945)"
+author = "ralph-waldo-emerson"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:ralph-waldo-emerson_essays#self-reliance"
+published = { year = 1844, exact = false, source = "se:ralph-waldo-emerson_essays/text/colophon.xhtml", line = "Essays was compiled from essays published in 1841 and 1844 by Ralph Waldo Emerson.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "ralph-waldo-emerson/circles"
+lead = "plan §4: Emerson, \"Circles\" (#2944, #2945)"
+author = "ralph-waldo-emerson"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["knowledge and science", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:ralph-waldo-emerson_essays#circles"
+published = { year = 1844, exact = false, source = "se:ralph-waldo-emerson_essays/text/colophon.xhtml", line = "Essays was compiled from essays published in 1841 and 1844 by Ralph Waldo Emerson.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "ralph-waldo-emerson/experience"
+lead = "plan §4: Emerson, \"Experience\" (#2944, #2945)"
+author = "ralph-waldo-emerson"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["self and conduct", "death and time"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:ralph-waldo-emerson_essays#experience"
+published = { year = 1844, exact = false, source = "se:ralph-waldo-emerson_essays/text/colophon.xhtml", line = "Essays was compiled from essays published in 1841 and 1844 by Ralph Waldo Emerson.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "henry-david-thoreau/on-the-duty-of-civil-disobedience"
+lead = "plan §4: Thoreau, \"Civil Disobedience\" (#71)"
+author = "henry-david-thoreau"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:henry-david-thoreau_essays#on-the-duty-of-civil-disobedience"
+published = { year = 1849, wikidata = "Q106976799" }
+
+[[work]]
+id = "henry-david-thoreau/walking"
+lead = "plan §4: Thoreau, \"Walking\" (#1022)"
+author = "henry-david-thoreau"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["nature and place"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:henry-david-thoreau_essays#walking"
+published = { year = 1862, exact = false, source = "se:henry-david-thoreau_essays/text/colophon.xhtml", line = "Essays was compiled from essays published between 1840 and 1862 by Henry David Thoreau.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "henry-david-thoreau/life-without-principle"
+lead = "plan §4: Thoreau, \"Life Without Principle\""
+author = "henry-david-thoreau"
+strand = "branch"
+lineage_of = ["american-civic"]
+themes = ["economy and work", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:henry-david-thoreau_essays#life-without-principle"
+published = { year = 1862, exact = false, source = "se:henry-david-thoreau_essays/text/colophon.xhtml", line = "Essays was compiled from essays published between 1840 and 1862 by Henry David Thoreau.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "john-stuart-mill/of-individuality"
+lead = "plan §4: Mill, On Liberty ch. 3 (#34901)"
+author = "john-stuart-mill"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty", "self and conduct"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Of Individuality, as One of the Elements of Well-Being"
+copy_text = "se:john-stuart-mill_on-liberty#chapter-3"
+published = { year = 1859, source = "se:john-stuart-mill_on-liberty/text/colophon.xhtml", line = "On Liberty was published in 1859 by John Stuart Mill.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "john-stuart-mill/of-the-liberty-of-thought-and-discussion"
+lead = "plan §4: Mill, On Liberty ch. 2 (long; check)"
+author = "john-stuart-mill"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty", "knowledge and science"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Of the Liberty of Thought and Discussion"
+copy_text = "se:john-stuart-mill_on-liberty#chapter-2"
+published = { year = 1859, source = "se:john-stuart-mill_on-liberty/text/colophon.xhtml", line = "On Liberty was published in 1859 by John Stuart Mill.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "john-stuart-mill/the-subjection-of-women-i"
+lead = "plan §4: Mill, Subjection of Women ch. 1 (#27083)"
+author = "john-stuart-mill"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "The Subjection of Women, Chapter I"
+copy_text = "se:john-stuart-mill_the-subjection-of-women#chapter-1"
+published = { year = 1869, source = "se:john-stuart-mill_the-subjection-of-women/text/colophon.xhtml", line = "The Subjection of Women was published in 1869 by John Stuart Mill.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "karl-marx/bourgeois-and-proletarians"
+lead = "plan §4: Marx and Engels, Manifesto part 1, tr. Moore 1888"
+author = "karl-marx"
+strand = "lineage"
+lineage_of = ["socialist"]
+themes = ["economy and work", "politics and liberty"]
+form = "chapter"
+language = "de"
+region = "europe"
+translator = "samuel-moore"
+title = "Bourgeois and Proletarians"
+copy_text = "se:karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore#chapter-1"
+published = { year = 1848, source = "se:karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore/text/colophon.xhtml", line = "The Communist Manifesto was published in 1848 by Karl Marx and Friedrich Engels.", what = "Standard Ebooks colophon" }
+translation = { year = 1888, source = "se:karl-marx_friedrich-engels_the-communist-manifesto_samuel-moore/text/colophon.xhtml", line = "It was translated from German in 1888 by Samuel Moore.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "matthew-arnold/sweetness-and-light"
+lead = "plan §4: Arnold, \"Sweetness and Light\" (Culture and Anarchy ch. 1) (#4212)"
+author = "matthew-arnold"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+copy_text = "se:matthew-arnold_culture-and-anarchy#chapter-1"
+published = { year = 1869, source = "se:matthew-arnold_culture-and-anarchy/text/colophon.xhtml", line = "Culture and Anarchy was published in 1869 by Matthew Arnold.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "john-ruskin/the-roots-of-honour"
+lead = "addition: Ruskin, Unto This Last I (SE), alongside the plan's \"Traffic\""
+author = "john-ruskin"
+strand = "branch"
+lineage_of = ["socialist"]
+themes = ["economy and work", "justice and equality"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "se:john-ruskin_unto-this-last#chapter-1"
+published = { year = 1860, source = "se:john-ruskin_unto-this-last/text/colophon.xhtml", line = "Unto This Last was published in 1860 by John Ruskin.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "william-james/what-pragmatism-means"
+lead = "addition: William James, Pragmatism lecture II (SE), alongside the plan's leads"
+author = "william-james"
+strand = "lineage"
+lineage_of = ["pragmatist"]
+themes = ["knowledge and science"]
+form = "lecture"
+language = "en"
+region = "north america"
+copy_text = "se:william-james_pragmatism#chapter-2"
+published = { year = 1907, source = "se:william-james_pragmatism/text/colophon.xhtml", line = "Pragmatism was published in 1907 by William James.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "peter-kropotkin/mutual-aid-conclusion"
+lead = "plan §4: Kropotkin, Mutual Aid conclusion (#4341)"
+author = "peter-kropotkin"
+strand = "branch"
+lineage_of = ["anarchist"]
+themes = ["nature and place", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Mutual Aid: Conclusion"
+copy_text = "se:peter-kropotkin_mutual-aid#conclusion"
+published = { year = 1902, source = "se:peter-kropotkin_mutual-aid/text/colophon.xhtml", line = "Mutual Aid was published in 1902 by Peter Kropotkin.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "anna-julia-cooper/womanhood-a-vital-element"
+lead = "plan §4: Anna Julia Cooper, \"Womanhood a Vital Element\" (#61741)"
+author = "anna-julia-cooper"
+strand = "lineage"
+lineage_of = ["black-freedom", "feminist"]
+themes = ["justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:anna-julia-cooper_a-voice-from-the-south#chapter-1-1"
+published = { year = 1892, source = "se:anna-julia-cooper_a-voice-from-the-south/text/colophon.xhtml", line = "A Voice from the South was published in 1892 by Anna Julia Cooper.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "booker-t-washington/the-atlanta-exposition-address"
+lead = "plan §4: Booker T. Washington, Atlanta Exposition Address (Up from Slavery ch. 14, #2376)"
+author = "booker-t-washington"
+strand = "branch"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality", "economy and work"]
+form = "chapter"
+language = "en"
+region = "north america"
+copy_text = "se:booker-t-washington_up-from-slavery#chapter-14"
+published = { year = 1901, source = "se:booker-t-washington_up-from-slavery/text/colophon.xhtml", line = "Up from Slavery was published in 1901 by Booker T. Washington.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "thorstein-veblen/conspicuous-consumption"
+lead = "plan §4: Veblen, \"Conspicuous Consumption\" (Leisure Class ch. 4, #833)"
+author = "thorstein-veblen"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["economy and work"]
+form = "chapter"
+language = "en"
+region = "north america"
+copy_text = "se:thorstein-veblen_the-theory-of-the-leisure-class#chapter-4"
+published = { year = 1899, source = "se:thorstein-veblen_the-theory-of-the-leisure-class/text/colophon.xhtml", line = "The Theory of the Leisure Class was published in 1899 by Thorstein Veblen.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "jane-addams/the-subjective-necessity-for-social-settlements"
+lead = "plan §4: Jane Addams, \"The Subjective Necessity for Social Settlements\" (1892)"
+author = "jane-addams"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["justice and equality", "economy and work"]
+form = "lecture"
+language = "en"
+region = "north america"
+copy_text = "se:jane-addams_twenty-years-at-hull-house#chapter-6"
+published = { year = 1910, exact = false, source = "se:jane-addams_twenty-years-at-hull-house/text/colophon.xhtml", line = "Twenty Years at Hull House was published in 1910 by Jane Addams.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "w-e-b-du-bois/of-our-spiritual-strivings"
+lead = "plan §4: Du Bois, \"Of Our Spiritual Strivings\" (#408)"
+author = "w-e-b-du-bois"
+strand = "lineage"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:w-e-b-du-bois_the-souls-of-black-folk#of-our-spiritual-strivings"
+published = { year = 1903, exact = false, source = "se:w-e-b-du-bois_the-souls-of-black-folk/text/colophon.xhtml", line = "The Souls of Black Folk was published in 1903 by W. E. B. Du Bois.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "w-e-b-du-bois/the-souls-of-white-folk"
+lead = "plan §4: Du Bois, \"The Souls of White Folk\" (#15210)"
+author = "w-e-b-du-bois"
+strand = "lineage"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:w-e-b-du-bois_darkwater#chapter-2"
+published = { year = 1920, exact = false, source = "se:w-e-b-du-bois_darkwater/text/colophon.xhtml", line = "Darkwater was published in 1920 by W. E. B. Du Bois.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "okakura-kakuzo/the-cup-of-humanity"
+lead = "plan §4: Okakura, \"The Cup of Humanity\" (Book of Tea ch. 1, #769)"
+author = "okakura-kakuzo"
+strand = "lineage"
+lineage_of = ["japanese"]
+themes = ["art and writing", "nature and place"]
+form = "chapter"
+language = "en"
+region = "east asia"
+copy_text = "se:okakura-kakuzo_the-book-of-tea#chapter-1"
+published = { year = 1906, source = "se:okakura-kakuzo_the-book-of-tea/text/colophon.xhtml", line = "The Book of Tea was published in 1906 by Okakura Kakuzō.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "bertrand-russell/the-value-of-philosophy"
+lead = "addition: Russell, Problems of Philosophy ch. 15 (SE), alongside the plan's \"A Free Man's Worship\""
+author = "bertrand-russell"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "self and conduct"]
+form = "chapter"
+language = "en"
+region = "europe"
+copy_text = "se:bertrand-russell_the-problems-of-philosophy#chapter-15"
+published = { year = 1912, source = "se:bertrand-russell_the-problems-of-philosophy/text/colophon.xhtml", line = "The Problems of Philosophy was published in 1912 by Bertrand Russell.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "g-k-chesterton/the-ethics-of-elfland"
+lead = "plan §4: Chesterton, \"The Ethics of Elfland\" (#130)"
+author = "g-k-chesterton"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["religion and doubt", "art and writing"]
+form = "chapter"
+language = "en"
+region = "europe"
+copy_text = "se:g-k-chesterton_orthodoxy#chapter-4"
+published = { year = 1908, source = "se:g-k-chesterton_orthodoxy/text/colophon.xhtml", line = "Orthodoxy was published in 1908 by G. K. Chesterton.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "charlotte-perkins-gilman/women-and-economics-i"
+lead = "plan §4: Charlotte Perkins Gilman, Women and Economics ch. 1 (#57913)"
+author = "charlotte-perkins-gilman"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "north america"
+title = "Women and Economics, Chapter I"
+copy_text = "se:charlotte-perkins-gilman_women-and-economics#chapter-1"
+published = { year = 1898, source = "se:charlotte-perkins-gilman_women-and-economics/text/colophon.xhtml", line = "Women and Economics was published in 1898 by Charlotte Perkins Gilman.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "john-maynard-keynes/europe-before-the-war"
+lead = "addition: Keynes, Economic Consequences of the Peace ch. 2 (SE), in place of the plan's \"Economic Possibilities\" (no source)"
+author = "john-maynard-keynes"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["economy and work", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+copy_text = "se:john-maynard-keynes_the-economic-consequences-of-the-peace#chapter-2"
+published = { year = 1920, source = "se:john-maynard-keynes_the-economic-consequences-of-the-peace/text/colophon.xhtml", line = "The Economic Consequences of the Peace was published in 1920 by John Maynard Keynes.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "thomas-de-quincey/levana-and-our-ladies-of-sorrow"
+lead = "addition: De Quincey, Suspiria (SE), alongside the plan's \"Knocking at the Gate\""
+author = "thomas-de-quincey"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "se:thomas-de-quincey_suspiria-de-profundis#levana-and-our-ladies-of-sorrow"
+published = { year = 1891, exact = false, source = "se:thomas-de-quincey_suspiria-de-profundis/text/colophon.xhtml", line = "Suspiria de Profundis was published between 1845 and 1891 by Thomas De Quincey.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "rene-descartes/discourse-on-method-parts-i-iv"
+lead = "plan §4: Descartes, Discourse on Method parts 1 to 4, tr. Veitch"
+author = "rene-descartes"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "self and conduct"]
+form = "chapter"
+language = "fr"
+region = "europe"
+translator = "john-veitch"
+title = "Discourse on Method, Parts I–IV"
+copy_text = { source = "gutenberg:59", start = "PART I", occurrence = 2, stop = "PART V" }
+published = { year = 1637, wikidata = "Q731224" }
+translation = { year = 1853, exact = false, source = "se:rene-descartes_philosophical-works_john-veitch/text/colophon.xhtml", line = "They were translated from Latin and French between 1850 and 1853 by John Veitch.", what = "Standard Ebooks colophon for Veitch's translations" }
+
+[[work]]
+id = "blaise-pascal/of-the-necessity-of-the-wager"
+lead = "plan §4: Pascal, the wager, Pensées, tr. Trotter (#18269)"
+author = "blaise-pascal"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["religion and doubt"]
+form = "chapter"
+language = "fr"
+region = "europe"
+translator = "william-finlayson-trotter"
+title = "Of the Necessity of the Wager"
+copy_text = { source = "gutenberg:18269", start = "SECTION III", stop = "SECTION IV" }
+normalize = { drop_refs = true }
+published = { year = 1670, wikidata = "Q17360856" }
+translation = { year = 1910, exact = false, source = "url:https://archive.org/metadata/thoughtstrbywftr00pascuoft", line = "\"date\":\"[c1910]\"", what = "Internet Archive record: Thoughts, tr. by W.F. Trotter (Harvard Classics, New York: P. F. Collier & Son); PG #18269's Section III matches it (5894 of 6000 words compared)" }
+
+[[work]]
+id = "mary-astell/a-serious-proposal-to-the-ladies"
+lead = "plan §4: Mary Astell, A Serious Proposal extract: check sources"
+author = "mary-astell"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "knowledge and science"]
+form = "pamphlet"
+language = "en"
+region = "europe"
+title = "A Serious Proposal to the Ladies, Part I"
+copy_text = { source = "gutenberg:54984", start = "PROPOSAL", occurrence = 2, end = "_FINIS._" }
+published = { year = 1697, exact = false, source = "gutenberg:54984", line = "in St. _Paul’s Church-Yard_, 1697.", what = "imprint of the copy-text edition (both parts)" }
+
+[[work]]
+id = "john-locke/of-property"
+lead = "addition: Locke, Second Treatise ch. 5 (#7370), in place of the plan's Letter Concerning Toleration (over the cap; not in PG or SE)"
+author = "john-locke"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["economy and work", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Of Property"
+copy_text = { source = "gutenberg:7370", start = "CHAPTER. V.", stop = "CHAPTER. VI." }
+published = { year = 1689, source = "se:john-locke_two-treatises-of-government/text/colophon.xhtml", line = "Two Treatises of Government was published in 1689 by John Locke.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "thomas-jefferson/the-declaration-of-independence"
+lead = "plan §4: Jefferson, Declaration of Independence"
+author = "thomas-jefferson"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty", "justice and equality"]
+form = "pamphlet"
+language = "en"
+region = "north america"
+title = "The Declaration of Independence"
+copy_text = { source = "gutenberg:1", start = "IN CONGRESS, July 4, 1776", end = "Fortunes and our sacred Honor." }
+published = { year = 1776, source = "gutenberg:1", line = "IN CONGRESS, July 4, 1776", what = "the Declaration's dateline" }
+
+[[work]]
+id = "immanuel-kant/perpetual-peace-the-articles"
+lead = "plan §4: Kant, Perpetual Peace, tr. Campbell Smith (#50922), preliminary and definitive articles"
+author = "immanuel-kant"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "de"
+region = "europe"
+translator = "mary-campbell-smith"
+title = "Perpetual Peace: The Preliminary and Definitive Articles"
+copy_text = { source = "gutenberg:50922", start = "_FIRST SECTION_", stop = "FIRST SUPPLEMENT" }
+published = { year = 1795, wikidata = "Q229583" }
+translation = { year = 1903, source = "gutenberg:50922", line = "_First Edition, 1903_", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "mary-wollstonecraft/the-prevailing-opinion-of-a-sexual-character-discussed"
+lead = "plan §4: Wollstonecraft, Vindication ch. 2 (#3420)"
+author = "mary-wollstonecraft"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "self and conduct"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "The Prevailing Opinion of a Sexual Character Discussed"
+copy_text = { source = "gutenberg:3420", start = "CHAPTER 2.", stop = "CHAPTER 3." }
+published = { year = 1792, source = "se:mary-wollstonecraft_a-vindication-of-the-rights-of-woman/text/colophon.xhtml", line = "A Vindication of the Rights of Woman was published in 1792 by Mary Wollstonecraft.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "thomas-robert-malthus/essay-on-population-i-ii"
+lead = "plan §4: Malthus, Essay on Population chs. 1 to 2 (#4239)"
+author = "thomas-robert-malthus"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["economy and work", "nature and place"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "An Essay on the Principle of Population, Chapters 1 and 2"
+copy_text = { source = "gutenberg:4239", start = "CHAPTER 1", stop = "CHAPTER 3" }
+published = { year = 1798, source = "gutenberg:4239", line = "1798", what = "title page of the copy-text (the first edition text)" }
+
+[[work]]
+id = "condorcet/on-the-admission-of-women-to-the-rights-of-citizenship"
+lead = "addition: Condorcet, tr. Vickery (#31550), in place of the plan's Sketch tenth epoch (no pre-1931 translation found in PG or SE)"
+author = "condorcet"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "politics and liberty"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "alice-drysdale-vickery"
+title = "On the Admission of Women to the Rights of Citizenship"
+copy_text = { source = "gutenberg:31550", start = "BY THE MARQUIS DE CONDORCET.", stop = "REMARKS." }
+published = { year = 1794, basis = "author-death" }
+translation = { year = 1929, basis = "translator-death" }
+
+[[work]]
+id = "voltaire/philosophical-dictionary"
+lead = "plan §4: Voltaire, Philosophical Dictionary entries: Tolerance, Fanaticism (#18569)"
+author = "voltaire"
+strand = "lineage"
+themes = ["religion and doubt"]
+form = "essay"
+language = "fr"
+region = "europe"
+status = "fails-rights"
+reason = "PG #18569 (Carlton House, New York) names no translator and prints no date, so the translation's US status cannot be sourced"
+
+[[work]]
+id = "galileo-galilei/letter-to-the-grand-duchess-christina"
+lead = "plan §4: Galileo, Letter to the Grand Duchess Christina"
+author = "galileo-galilei"
+strand = "lineage"
+themes = ["knowledge and science", "religion and doubt"]
+form = "letter"
+language = "it"
+region = "europe"
+status = "no-source"
+reason = "no pre-1931 English translation in PG, SE or Wikisource search; PG has only the Discourse on Floating Bodies (#37729) and Sidereal Messenger (#46036); no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "john-locke/a-letter-concerning-toleration"
+lead = "plan §4: Locke, Letter Concerning Toleration (over cap)"
+author = "john-locke"
+strand = "lineage"
+themes = ["religion and doubt"]
+form = "letter"
+language = "la"
+region = "europe"
+status = "no-source"
+reason = "not in PG or SE (catalog searched 'locke toleration'); the Second Treatise ch. 5 stands in; on Wikisource (page rev 16236123) but not transcribed from scans: not level 1"
+
+[[work]]
+id = "edmund-burke/reflections-section"
+lead = "plan §4: Burke, a section of the Reflections"
+author = "edmund-burke"
+strand = "lineage"
+themes = ["politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+status = "not-standalone"
+reason = "the Reflections (SE) is one continuous letter with no source divisions; any section would be an editorial cut (E7), and the whole is far over the cap"
+
+[[work]]
+id = "jean-jacques-rousseau/discourse-on-the-arts-and-sciences"
+lead = "plan §4: Rousseau, Discourse on the Arts and Sciences part 1, tr. Cole"
+author = "jean-jacques-rousseau"
+strand = "branch"
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "fr"
+region = "europe"
+status = "no-source"
+reason = "SE's Cole edition holds only The Social Contract, whose chapters are separate short files; no Cole Discourses in PG"
+
+[[work]]
+id = "niccolo-machiavelli/the-prince-xv-xviii"
+lead = "plan §4: Machiavelli, The Prince chs. 15 to 18, tr. Marriott (#1232)"
+author = "niccolo-machiavelli"
+strand = "lineage"
+lineage_of = ["humanist"]
+themes = ["politics and liberty", "self and conduct"]
+form = "chapter"
+language = "it"
+region = "europe"
+translator = "w-k-marriott"
+title = "The Prince, Chapters XV–XVIII"
+copy_text = { source = "gutenberg:1232", start = "CHAPTER XV.", stop = "CHAPTER XIX." }
+normalize = { drop_refs = true }
+published = { year = 1532, wikidata = "Q131719" }
+translation = { year = 1908, source = "se:niccolo-machiavelli_the-prince_w-k-marriott/text/colophon.xhtml", line = "It was translated from Italian in 1908 by W. K. Marriott.", what = "Standard Ebooks colophon for the same translation" }
+
+[[work]]
+id = "charles-lamb/dream-children"
+lead = "plan §4: Lamb, \"Dream-Children\" (#10343)"
+author = "charles-lamb"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["death and time", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:10343", start = "DREAM-CHILDREN", stop = "DISTANT CORRESPONDENTS" }
+published = { year = 1833, exact = false, source = "gutenberg:10343", line = "book--_Elia_, 1823, and _The Last Essays of Elia_, 1833. The principal", what = "the editor's introduction in the copy-text: the two Elia books" }
+
+[[work]]
+id = "charles-lamb/a-dissertation-upon-roast-pig"
+lead = "plan §4: Lamb, \"A Dissertation upon Roast Pig\" (#10343)"
+author = "charles-lamb"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:10343", start = "A DISSERTATION UPON ROAST PIG", stop = "A BACHELOR'S COMPLAINT OF THE BEHAVIOUR OF MARRIED PEOPLE" }
+published = { year = 1833, exact = false, source = "gutenberg:10343", line = "book--_Elia_, 1823, and _The Last Essays of Elia_, 1833. The principal", what = "the editor's introduction in the copy-text: the two Elia books" }
+
+[[work]]
+id = "charles-lamb/the-superannuated-man"
+lead = "plan §4: Lamb, \"The Superannuated Man\" (#10343)"
+author = "charles-lamb"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["economy and work", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:10343", start = "THE SUPERANNUATED MAN", stop = "THE GENTEEL STYLE IN WRITING" }
+published = { year = 1833, exact = false, source = "gutenberg:10343", line = "book--_Elia_, 1823, and _The Last Essays of Elia_, 1833. The principal", what = "the editor's introduction in the copy-text: the two Elia books" }
+
+[[work]]
+id = "thomas-de-quincey/on-the-knocking-at-the-gate-in-macbeth"
+lead = "plan §4: De Quincey, \"On the Knocking at the Gate in Macbeth\" (#10708)"
+author = "thomas-de-quincey"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "On the Knocking at the Gate in Macbeth"
+copy_text = { source = "gutenberg:10708", start = "THE KNOCKING AT THE GATE,", stop = "ON MURDER," }
+published = { year = 1823, wikidata = "Q7091410" }
+
+[[work]]
+id = "percy-bysshe-shelley/a-defence-of-poetry"
+lead = "plan §4: Shelley, A Defence of Poetry (#5428)"
+author = "percy-bysshe-shelley"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:5428", start = "A DEFENCE OF POETRY", occurrence = 2, stop = "THE END" }
+published = { year = 1822, basis = "author-death" }
+
+[[work]]
+id = "giacomo-leopardi/dialogue-between-nature-and-an-icelander"
+lead = "plan §4: Leopardi, \"Dialogue between Nature and an Icelander\", tr. Edwardes (#52356)"
+author = "giacomo-leopardi"
+strand = "branch"
+lineage_of = ["continental"]
+themes = ["nature and place", "death and time"]
+form = "dialogue"
+language = "it"
+region = "europe"
+translator = "charles-edwardes"
+copy_text = { source = "gutenberg:52356", start = "_DIALOGUE BETWEEN NATURE AND AN ICELANDER._", stop = "_PARINI ON GLORY._" }
+published = { year = 1826, wikidata = "Q3884099", exact = false }
+translation = { year = 1882, source = "gutenberg:52356", line = "1882.", what = "title page of the copy-text edition" }
+
+[[work]]
+id = "alexis-de-tocqueville/what-sort-of-despotism-democratic-nations-have-to-fear"
+lead = "plan §4: Tocqueville, \"What Sort of Despotism Democratic Nations Have to Fear\" (vol. 2), tr. Reeve (#816)"
+author = "alexis-de-tocqueville"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty"]
+form = "chapter"
+language = "fr"
+region = "europe"
+translator = "henry-reeve"
+title = "What Sort of Despotism Democratic Nations Have to Fear"
+copy_text = { source = "gutenberg:816", start = "Chapter VI: What Sort Of Despotism Democratic Nations Have To Fear", stop = "Chapter VII: Continuation Of The Preceding Chapters" }
+published = { year = 1840, exact = false, source = "gutenberg:816", line = "March, 1840", what = "date of the author's preface to the second part (Vol. II)" }
+translation = { year = 1895, basis = "translator-death" }
+
+[[work]]
+id = "edgar-allan-poe/the-philosophy-of-composition"
+lead = "plan §4: Poe, \"The Philosophy of Composition\" (#55749)"
+author = "edgar-allan-poe"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Philosophy of Composition"
+copy_text = { source = "gutenberg:55749", start = "The Philosophy of Composition.", end = "Shall be lifted—nevermore!" }
+allow = ["upper- instead"]
+published = { year = 1846, wikidata = "Q942049" }
+
+[[work]]
+id = "abraham-lincoln/the-lyceum-address"
+lead = "plan §4: Lincoln, Lyceum Address (#2653)"
+author = "abraham-lincoln"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty"]
+form = "speech"
+language = "en"
+region = "north america"
+title = "Address Before the Young Men’s Lyceum of Springfield, Illinois"
+copy_text = { source = "gutenberg:2653", start = "ADDRESS BEFORE THE YOUNG MEN’S LYCEUM OF SPRINGFIELD, ILLINOIS.", stop = "PROTEST IN THE ILLINOIS LEGISLATURE ON THE SUBJECT OF SLAVERY." }
+published = { year = 1838, exact = false, source = "gutenberg:2653", line = "January 27, 1838.", what = "the date printed under the heading (delivered)" }
+
+[[work]]
+id = "abraham-lincoln/second-inaugural-address"
+lead = "plan §4: Lincoln, Second Inaugural (#2659)"
+author = "abraham-lincoln"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["justice and equality", "religion and doubt"]
+form = "speech"
+language = "en"
+region = "north america"
+title = "Second Inaugural Address"
+copy_text = { source = "gutenberg:2659", start = "SECOND INAUGURAL ADDRESS, MARCH 4, 1865.", stop = "TELEGRAM TO GENERAL JOHN POPE." }
+published = { year = 1865, exact = false, source = "gutenberg:2659", line = "SECOND INAUGURAL ADDRESS, MARCH 4, 1865.", what = "the heading's date (delivered)" }
+
+[[work]]
+id = "frederic-bastiat/petition-of-the-candlemakers"
+lead = "plan §4: Bastiat, \"The Candlemakers' Petition\" (#44145)"
+author = "frederic-bastiat"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["economy and work"]
+form = "essay"
+language = "fr"
+region = "europe"
+translator = "patrick-james-stirling"
+title = "Petition of the Manufacturers of Candles"
+copy_text = { source = "gutenberg:44145", start = "VII. OF THE MANUFACTURERS", stop = "VIII. DIFFERENTIAL DUTIES." }
+published = { year = 1845, wikidata = "Q2528274", property = "P571" }
+translation = { year = 1873, source = "gutenberg:44145", line = "1873", what = "title page of the copy-text edition (Edinburgh: Oliver and Boyd)" }
+
+[[work]]
+id = "charles-darwin/recapitulation-and-conclusion"
+lead = "plan §4: Darwin, Origin ch. 14 \"Recapitulation and Conclusion\" (#1228)"
+author = "charles-darwin"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "nature and place"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Recapitulation and Conclusion"
+copy_text = { source = "gutenberg:1228", start = "RECAPITULATION AND CONCLUSION.", stop = "INDEX." }
+published = { year = 1859, source = "gutenberg:1228", line = "1859.", what = "title page of the copy-text (the first edition)" }
+
+[[work]]
+id = "thomas-henry-huxley/on-a-piece-of-chalk"
+lead = "plan §4: T. H. Huxley, \"On a Piece of Chalk\" (#16729)"
+author = "thomas-henry-huxley"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "nature and place"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "On a Piece of Chalk"
+copy_text = { source = "gutenberg:16729", start = "ON A PIECE OF CHALK.", stop = "X." }
+published = { year = 1870, exact = false, source = "gutenberg:16729", line = "LONDON, _June 1870_.", what = "the preface date of the copy-text (Lay Sermons)" }
+
+[[work]]
+id = "walter-pater/conclusion-to-the-renaissance"
+lead = "plan §4: Pater, Conclusion to The Renaissance (#2398)"
+author = "walter-pater"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Conclusion"
+copy_text = { source = "gutenberg:2398", start = "CONCLUSION*", end = "pass, and simply for those moments' sake." }
+published = { year = 1894, basis = "author-death" }
+
+[[work]]
+id = "william-kingdon-clifford/the-ethics-of-belief"
+lead = "plan §4: Clifford, \"The Ethics of Belief\" (#50189)"
+author = "william-kingdon-clifford"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Ethics of Belief"
+copy_text = { source = "gutenberg:50189", start = "III. THE ETHICS OF BELIEF.", stop = "IV. THE ETHICS OF RELIGION." }
+published = { year = 1879, basis = "author-death" }
+
+[[work]]
+id = "charles-sanders-peirce/the-fixation-of-belief"
+lead = "plan §4: Peirce, \"The Fixation of Belief\" (#65274)"
+author = "charles-sanders-peirce"
+strand = "lineage"
+lineage_of = ["pragmatist"]
+themes = ["knowledge and science"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Fixation of Belief"
+copy_text = { source = "gutenberg:65274", start = "THE FIXATION OF BELIEF[26]", stop = "HOW TO MAKE OUR IDEAS CLEAR[31]" }
+normalize = { drop_refs = true }
+published = { year = 1877, source = "gutenberg:65274", line = "_Popular Science Monthly_, November, 1877.", what = "the editor's note on first printing, in the copy-text" }
+
+[[work]]
+id = "william-james/the-will-to-believe"
+lead = "plan §4: William James, \"The Will to Believe\" (#26659)"
+author = "william-james"
+strand = "lineage"
+lineage_of = ["pragmatist"]
+themes = ["religion and doubt", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "The Will to Believe"
+copy_text = { source = "gutenberg:26659", start = "THE WILL TO BELIEVE.[1]", stop = "IS LIFE WORTH LIVING?[1]" }
+published = { year = 1897, source = "gutenberg:26659", line = "First Edition. February, 1897,", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "william-james/on-a-certain-blindness-in-human-beings"
+lead = "plan §4: William James, \"On a Certain Blindness in Human Beings\" (#16287)"
+author = "william-james"
+strand = "lineage"
+lineage_of = ["pragmatist"]
+themes = ["self and conduct", "nature and place"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "On a Certain Blindness in Human Beings"
+copy_text = { source = "gutenberg:16287", start = "II. ON A CERTAIN BLINDNESS IN HUMAN BEINGS", occurrence = 2, stop = "III. WHAT MAKES A LIFE SIGNIFICANT" }
+published = { year = 1899, exact = false, source = "gutenberg:16287", line = "CAMBRIDGE, MASS., March, 1899.", what = "the preface date of the copy-text (Talks to Teachers)" }
+
+[[work]]
+id = "friedrich-nietzsche/on-truth-and-falsity-in-their-ultramoral-sense"
+lead = "plan §4: Nietzsche, \"On Truth and Falsity in Their Ultramoral Sense\", tr. Mügge (#51548)"
+author = "friedrich-nietzsche"
+strand = "lineage"
+lineage_of = ["continental"]
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "maximilian-mugge"
+title = "On Truth and Falsity in Their Ultramoral Sense"
+copy_text = { source = "gutenberg:51548", start = "ON TRUTH AND FALSITY IN THEIR ULTRAMORAL SENSE", stop = "THE END." }
+published = { year = 1898, wikidata = "Q2776897", exact = false }
+translation = { year = 1911, exact = false, source = "gutenberg:51548", line = "LONDON, _July_ 1911.", what = "the translator's preface date in the copy-text" }
+
+[[work]]
+id = "robert-louis-stevenson/an-apology-for-idlers"
+lead = "plan §4: Stevenson, \"An Apology for Idlers\" (#386)"
+author = "robert-louis-stevenson"
+strand = "branch"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "economy and work"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "An Apology for Idlers"
+copy_text = { source = "gutenberg:386", start = "AN APOLOGY FOR IDLERS", stop = "ORDERED SOUTH" }
+published = { year = 1897, exact = false, source = "gutenberg:386", line = "Transcribed from the 1897 Chatto & Windus edition", what = "PG header naming the print edition (Virginibus Puerisque)" }
+
+[[work]]
+id = "william-morris/useful-work-versus-useless-toil"
+lead = "plan §4: Morris, \"Useful Work versus Useless Toil\" (#3053)"
+author = "william-morris"
+strand = "branch"
+lineage_of = ["socialist"]
+themes = ["economy and work", "technology and the future"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Useful Work versus Useless Toil"
+copy_text = { source = "gutenberg:3053", start = "USEFUL WORK _VERSUS_ USELESS TOIL.", stop = "DAWN OF A NEW EPOCH." }
+published = { year = 1896, exact = false, source = "gutenberg:3053", line = "1896", what = "title page of the copy-text (Signs of Change, Longmans)" }
+
+[[work]]
+id = "oscar-wilde/the-soul-of-man"
+lead = "plan §4: Wilde, \"The Soul of Man under Socialism\" (#1017)"
+author = "oscar-wilde"
+strand = "branch"
+lineage_of = ["socialist"]
+themes = ["politics and liberty", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = { source = "gutenberg:1017", start = "THE SOUL OF MAN", end = "The new Individualism is the new Hellenism." }
+published = { year = 1900, exact = false, source = "gutenberg:1017", line = "1900", what = "title page of the copy-text (London: Arthur L. Humphreys)" }
+
+[[work]]
+id = "oscar-wilde/the-decay-of-lying"
+lead = "plan §4: Wilde, \"The Decay of Lying\" (#887)"
+author = "oscar-wilde"
+strand = "branch"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "dialogue"
+language = "en"
+region = "europe"
+title = "The Decay of Lying"
+copy_text = { source = "gutenberg:887", start = "THE DECAY OF LYING:", stop = "PEN, PENCIL AND POISON" }
+published = { year = 1889, wikidata = "Q7729495" }
+
+[[work]]
+id = "oliver-wendell-holmes-jr/the-path-of-the-law"
+lead = "plan §4: Holmes Jr., \"The Path of the Law\" (#2373)"
+author = "oliver-wendell-holmes-jr"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["justice and equality", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "north america"
+title = "The Path of the Law"
+copy_text = { source = "gutenberg:2373", start = "THE PATH OF THE LAW", end = "unfathomable process, a hint of the universal law." }
+published = { year = 1897, source = "gutenberg:2373", line = "10 HARVARD LAW REVIEW 457 (1897)", what = "the citation printed under the title" }
+
+[[work]]
+id = "ida-b-wells/southern-horrors"
+lead = "plan §4: Ida B. Wells, Southern Horrors (#14975)"
+author = "ida-b-wells"
+strand = "lineage"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality"]
+form = "pamphlet"
+language = "en"
+region = "north america"
+title = "Southern Horrors"
+copy_text = { source = "gutenberg:14975", start = "1 _The_ OFFENSE", end = "who help themselves.\"" }
+published = { year = 1892, exact = false, source = "gutenberg:14975", line = "_New York City_, Oct. 26, 1892", what = "the preface's date in the copy-text" }
+
+[[work]]
+id = "jose-rizal/the-indolence-of-the-filipino"
+lead = "plan §4: José Rizal, \"The Indolence of the Filipino\", tr. Derbyshire (#6885)"
+author = "jose-rizal"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["justice and equality", "economy and work"]
+form = "essay"
+language = "es"
+region = "southeast asia"
+title = "The Indolence of the Filipino"
+copy_text = { source = "gutenberg:6885", start = "I", occurrence = 1, stop = "1. Sancianco y Goson, Gregorio: El progreso de Filipinas. Estudios" }
+normalize = { drop_refs = true }
+translator = "charles-derbyshire"
+published = { year = 1890, source = "gutenberg:6885", line = "from July 15 to September 15, 1890.", what = "the editor's explanation: first appeared in La Solidaridad in five instalments" }
+translation = { year = 1913, exact = false, source = "gutenberg:6885", line = "Manila, December 20th, 1913.", what = "date of the editor's explanation (Austin Craig) in the copy-text, which says Derbyshire has rendered the essay into English" }
+
+[[work]]
+id = "alice-meynell/the-rhythm-of-life"
+lead = "plan §4: Alice Meynell, \"The Rhythm of Life\" (#1276)"
+author = "alice-meynell"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "The Rhythm of Life"
+copy_text = { source = "gutenberg:1276", start = "THE RHYTHM OF LIFE", stop = "DECIVILISED" }
+published = { year = 1893, exact = false, source = "gutenberg:1276", line = "Transcribed from the 1893 John Lane edition by David Price, email", what = "the PG header naming the print edition" }
+
+[[work]]
+id = "mark-twain/corn-pone-opinions"
+lead = "plan §4: Twain, \"Corn-pone Opinions\" (published 1923; #68604)"
+author = "mark-twain"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Corn-pone Opinions"
+copy_text = { source = "gutenberg:68604", start = "CORN-PONE OPINIONS", occurrence = 1, stop = "THE END" }
+published = { year = 1923, source = "gutenberg:68604", line = "Copyright, 1923", what = "copyright notice of the copy-text (Europe and Elsewhere)" }
+
+[[work]]
+id = "mencius/king-hwuy-of-leang"
+lead = "plan §4: Mencius, tr. Legge (lead: Book VI on human nature)"
+author = "mencius"
+strand = "lineage"
+lineage_of = ["chinese-classical"]
+themes = ["politics and liberty", "justice and equality"]
+form = "dialogue"
+language = "zh"
+region = "east asia"
+translator = "james-legge"
+title = "King Hwuy of Lëang"
+copy_text = { source = "gutenberg:10056", start = "KING HWUY OF LËANG", stop = "[NOTE: _Books II, III, and IV are omitted_]" }
+normalize = { drop_refs = true }
+published = { year = -289, basis = "author-death", exact = false }
+translation = { year = 1900, exact = false, source = "gutenberg:10056", line = "1900", what = "title page of the copy-text (revised edition; Legge's translation)" }
+
+[[work]]
+id = "zitkala-sa/the-great-spirit"
+lead = "plan §4: Zitkala-Ša, \"Why I Am a Pagan\" (1902; in #10376 as \"The Great Spirit\")"
+author = "zitkala-sa"
+strand = "branch"
+lineage_of = ["indigenous"]
+themes = ["religion and doubt", "nature and place"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Great Spirit"
+copy_text = { source = "gutenberg:10376", start = "THE GREAT SPIRIT", stop = "THE SOFT-HEARTED SIOUX" }
+published = { year = 1921, exact = false, source = "gutenberg:10376", line = "1921", what = "title page of the copy-text (American Indian Stories)" }
+
+[[work]]
+id = "mahatma-gandhi/civilization"
+lead = "plan §4: Gandhi, Hind Swaraj chapters on civilisation and passive resistance (#40461)"
+author = "mahatma-gandhi"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["politics and liberty", "technology and the future"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "Civilization"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER VI", stop = "CHAPTER VII" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "mahatma-gandhi/passive-resistance"
+lead = "plan §4: Gandhi, Hind Swaraj chapters on civilisation and passive resistance (#40461)"
+author = "mahatma-gandhi"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "Passive Resistance"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER XVII", stop = "CHAPTER XVIII" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "rabindranath-tagore/nationalism-in-the-west"
+lead = "plan §4: Tagore, \"Nationalism in the West\" (#40766)"
+author = "rabindranath-tagore"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["politics and liberty", "technology and the future"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "Nationalism in the West"
+copy_text = { source = "gutenberg:40766", start = "NATIONALISM IN THE WEST", stop = "NATIONALISM IN JAPAN" }
+published = { year = 1917, source = "gutenberg:40766", line = "_First Edition 1917_", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "rabindranath-tagore/nationalism-in-india"
+lead = "plan §4: Tagore, Nationalism (#40766); the third lecture, for the region floor"
+author = "rabindranath-tagore"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "Nationalism in India"
+copy_text = { source = "gutenberg:40766", start = "NATIONALISM IN INDIA", stop = "THE SUNSET OF THE CENTURY" }
+published = { year = 1917, source = "gutenberg:40766", line = "_First Edition 1917_", what = "edition statement of the copy-text" }
+
+[[work]]
+id = "emma-goldman/anarchism-what-it-really-stands-for"
+lead = "plan §4: Emma Goldman, \"Anarchism: What It Really Stands For\" (#2162)"
+author = "emma-goldman"
+strand = "branch"
+lineage_of = ["anarchist"]
+themes = ["politics and liberty"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Anarchism: What It Really Stands For"
+copy_text = { source = "gutenberg:2162", start = "ANARCHISM: WHAT IT REALLY STANDS FOR", stop = "MINORITIES VERSUS MAJORITIES" }
+published = { year = 1910, exact = false, source = "gutenberg:2162", line = "New York, December, 1910.", what = "the preface's date in the copy-text (Anarchism and Other Essays)" }
+
+[[work]]
+id = "jack-london/what-life-means-to-me"
+lead = "plan §4: Jack London, \"What Life Means to Me\" (#4953)"
+author = "jack-london"
+strand = "branch"
+lineage_of = ["socialist"]
+themes = ["economy and work", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "What Life Means to Me"
+copy_text = { source = "gutenberg:4953", start = "WHAT LIFE MEANS TO ME", end = "_November_ 1905." }
+published = { year = 1910, exact = false, source = "gutenberg:4953", line = "_Copyright in the United States of America_, 1910, _by The Macmillan", what = "copyright notice of the copy-text (Revolution and Other Essays)" }
+
+[[work]]
+id = "randolph-bourne/trans-national-america"
+lead = "plan §4: Randolph Bourne, \"Trans-National America\" (#69426)"
+author = "randolph-bourne"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Trans-National America"
+copy_text = { source = "gutenberg:69426", start = "TRANS-NATIONAL AMERICA", stop = "FRAGMENT OF A NOVEL" }
+published = { year = 1920, exact = false, source = "gutenberg:69426", line = "COPYRIGHT, 1920, BY B. W. HUEBSCH, INC.", what = "copyright notice of the copy-text (History of a Literary Radical)" }
+
+[[work]]
+id = "t-s-eliot/tradition-and-the-individual-talent"
+lead = "plan §4: T. S. Eliot, \"Tradition and the Individual Talent\" (#57795)"
+author = "t-s-eliot"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Tradition and the Individual Talent"
+copy_text = { source = "gutenberg:57795", start = "Tradition and the Individual Talent", occurrence = 1, stop = "The Possibility of a Poetic Drama" }
+published = { year = 1920, exact = false, source = "gutenberg:57795", line = "1920", what = "title page of the copy-text (The Sacred Wood, London: Methuen)" }
+
+[[work]]
+id = "max-beerbohm/going-out-for-a-walk"
+lead = "plan §4: Beerbohm, \"Going Out for a Walk\" (#1956)"
+author = "max-beerbohm"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["nature and place", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Going Out for a Walk"
+copy_text = { source = "gutenberg:1956", start = "GOING OUT FOR A WALK 1918.", stop = "QUIA IMPERFECTUM 1918." }
+published = { year = 1920, exact = false, source = "gutenberg:1956", line = "Rapallo, 1920.", what = "the preface's date in the copy-text (And Even Now)" }
+
+[[work]]
+id = "virginia-woolf/on-not-knowing-greek"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "On Not Knowing Greek"
+copy_text = { source = "gutenberg:64457", start = "_On Not Knowing Greek_", stop = "_Montaigne_" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "virginia-woolf/modern-fiction"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Modern Fiction"
+copy_text = { source = "gutenberg:64457", start = "_Modern Fiction_", stop = "_George Eliot_" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "virginia-woolf/montaigne"
+lead = "plan §4: Woolf, \"Modern Fiction\", \"On Not Knowing Greek\", \"Montaigne\" (#64457)"
+author = "virginia-woolf"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "self and conduct"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Montaigne"
+copy_text = { source = "gutenberg:64457", start = "_Montaigne_", stop = "_The Duchess of Newcastle_[4]" }
+published = { year = 1925, source = "gutenberg:64457", line = "COPYRIGHT, 1925, BY", what = "copyright notice of the copy-text (The Common Reader)" }
+
+[[work]]
+id = "j-b-s-haldane/daedalus"
+lead = "plan §4: J. B. S. Haldane, Daedalus (#70955)"
+author = "j-b-s-haldane"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["technology and the future", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Daedalus, or Science and the Future"
+copy_text = { source = "gutenberg:70955", start = "INTRODUCTION", end = "could be secularized.]" }
+published = { year = 1924, source = "gutenberg:70955", line = "Copyright, 1924", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "bertrand-russell/a-free-mans-worship"
+lead = "plan §4: Russell, \"A Free Man's Worship\" (#25447)"
+author = "bertrand-russell"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["religion and doubt", "death and time"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "A Free Man’s Worship"
+copy_text = { source = "gutenberg:25447", start = "A FREE MAN'S WORSHIP[9]", stop = "FOOTNOTES:" }
+normalize = { drop_refs = true }
+published = { year = 1910, exact = false, source = "gutenberg:25447", line = "_First published as \"Philosophical Essays\"_        _October 1910_", what = "edition history of the copy-text" }
+
+[[work]]
+id = "g-k-chesterton/a-piece-of-chalk"
+lead = "plan §4: Chesterton, \"A Piece of Chalk\" (#8092)"
+author = "g-k-chesterton"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["art and writing", "nature and place"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "A Piece of Chalk"
+copy_text = { source = "gutenberg:8092", start = "II. A Piece of Chalk", stop = "III. The Secret of a Train" }
+published = { year = 1909, wikidata = "Q17151530", exact = false }
+
+[[work]]
+id = "henri-poincare/mathematical-creation"
+lead = "plan §4: Poincaré, \"Mathematical Creation\", tr. Halsted (#39713)"
+author = "henri-poincare"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["knowledge and science", "art and writing"]
+form = "chapter"
+language = "fr"
+region = "europe"
+translator = "george-bruce-halsted"
+title = "Mathematical Creation"
+copy_text = { source = "gutenberg:39713", start = "MATHEMATICAL CREATION", occurrence = 1, stop = "CHAPTER IV" }
+published = { year = 1908, wikidata = "Q3475746" }
+translation = { year = 1913, source = "gutenberg:39713", line = "Copyright, 1913", what = "copyright notice of the copy-text (The Foundations of Science)" }
+
+[[work]]
+id = "samuel-butler/darwin-among-the-machines"
+lead = "plan §4: Samuel Butler, \"Darwin among the Machines\" (1863; #3279)"
+author = "samuel-butler"
+strand = "branch"
+lineage_of = ["scientific"]
+themes = ["technology and the future", "nature and place"]
+form = "letter"
+language = "en"
+region = "europe"
+title = "Darwin Among the Machines"
+copy_text = { source = "gutenberg:3279", start = "SIR—There are few things of which the present generation is more justly", stop = "CELLARIUS" }
+published = { year = 1863, source = "gutenberg:3279", line = "PRESS, 13 _June_, 1863.  _It was reprinted by Mr. Festing Jones in his", what = "the editor's note on first printing, in the copy-text" }
+
+[[work]]
+id = "arthur-schopenhauer/on-the-sufferings-of-the-world"
+lead = "plan §4: Schopenhauer, tr. Saunders, \"On the Sufferings of the World\" (#10732)"
+author = "arthur-schopenhauer"
+strand = "branch"
+lineage_of = ["continental"]
+themes = ["death and time", "religion and doubt"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "thomas-bailey-saunders"
+title = "On the Sufferings of the World"
+copy_text = { source = "gutenberg:10732", start = "ON THE SUFFERINGS OF THE WORLD.", stop = "THE VANITY OF EXISTENCE." }
+normalize = { drop_refs = true }
+published = { year = 1851, wikidata = "Q929229" }
+translation = { year = 1928, basis = "translator-death" }
+
+[[work]]
+id = "arthur-schopenhauer/on-thinking-for-oneself"
+lead = "plan §4: Schopenhauer, tr. Saunders, \"On Thinking for Oneself\" (#10714)"
+author = "arthur-schopenhauer"
+strand = "branch"
+lineage_of = ["continental"]
+themes = ["knowledge and science", "art and writing"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = "thomas-bailey-saunders"
+title = "On Thinking for Oneself"
+copy_text = { source = "gutenberg:10714", start = "ON THINKING FOR ONESELF.", stop = "ON CRITICISM." }
+published = { year = 1851, wikidata = "Q929229" }
+translation = { year = 1928, basis = "translator-death" }
+
+[[work]]
+id = "john-henry-newman/knowledge-its-own-end"
+lead = "plan §4: Newman, Idea of a University Discourse V (#24526)"
+author = "john-henry-newman"
+strand = "lineage"
+lineage_of = ["christian"]
+themes = ["knowledge and science"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "Knowledge Its Own End"
+copy_text = { source = "gutenberg:24526", start = "Knowledge Its Own End.", occurrence = 2, stop = "Discourse VI." }
+published = { year = 1852, exact = false, source = "gutenberg:24526", line = "NOV. 21, 1852", what = "date of the dedication of the Discourses (first edition, Dublin 1852)" }
+
+[[work]]
+id = "erasmus/dulce-bellum-inexpertis"
+lead = "plan §4: Erasmus, \"Dulce bellum inexpertis\" (#39487, Erasmus Against War)"
+author = "erasmus"
+strand = "branch"
+lineage_of = ["humanist"]
+themes = ["politics and liberty", "religion and doubt"]
+form = "essay"
+language = "la"
+region = "europe"
+translator = "anonymous"
+title = "Dulce Bellum Inexpertis"
+copy_text = { source = "gutenberg:39487", start = "DULCE BELLUM INEXPERTIS", stop = "FINIS" }
+published = { year = 1515, exact = false, source = "gutenberg:39487", line = "internal evidence, between the years 1513 and 1515", what = "introduction (Updike 1907): composed 1513-15 and printed in the 1515 Froben Adagia" }
+translation = { year = 1533, source = "gutenberg:39487", line = "1533-4.", what = "Mackail's introduction to the copy-text: the English translation reprinted there was printed in 1533-4" }
+
+[[work]]
+id = "soren-kierkegaard/a-panegyric-on-abraham"
+lead = "plan §4: Kierkegaard, selections tr. Hollander 1923 (#60333)"
+author = "soren-kierkegaard"
+strand = "lineage"
+lineage_of = ["continental"]
+themes = ["religion and doubt"]
+form = "essay"
+language = "da"
+region = "europe"
+translator = "lee-m-hollander"
+title = "A Panegyric on Abraham"
+copy_text = { source = "gutenberg:60333", start = "A PANEGYRIC ON ABRAHAM", stop = "PRELIMINARY EXPECTORATION" }
+normalize = { drop_refs = true }
+published = { year = 1843, wikidata = "Q1193229" }
+translation = { year = 1923, source = "gutenberg:60333", line = "NO. 2326: JULY 8, 1923", what = "University of Texas Bulletin number and date on the copy-text title page" }
+
+[[work]]
+id = "leo-tolstoy/a-letter-to-a-hindu"
+lead = "plan §4: Tolstoy, \"A Letter to a Hindu\", find sources"
+author = "leo-tolstoy"
+strand = "branch"
+lineage_of = ["christian"]
+themes = ["politics and liberty", "religion and doubt"]
+form = "letter"
+language = "ru"
+region = "europe"
+translator = "anonymous"
+title = "A Letter to a Hindu"
+copy_text = { source = "gutenberg:7176", start = "A LETTER TO A HINDU", occurrence = 2, end = "December 14th, 1908." }
+published = { year = 1909, exact = false, source = "gutenberg:7176", line = "[_19th November, 1909_] M. K. GANDHI", what = "the date of Gandhi's introduction to the printed letter" }
+translation = { year = 1909, exact = false, source = "gutenberg:7176", line = "[_19th November, 1909_] M. K. GANDHI", what = "the date of Gandhi's introduction to this English printing" }
+
+[[work]]
+id = "william-wordsworth/preface-to-lyrical-ballads"
+lead = "plan §4: Wordsworth, Preface to Lyrical Ballads (#16550)"
+author = "william-wordsworth"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "nature and place"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Preface to Lyrical Ballads"
+copy_text = { source = "gutenberg:8905", start = "PREFACE.", stop = "EXPOSTULATION AND REPLY." }
+published = { year = 1800, source = "gutenberg:8905", line = "1800", what = "title page of the copy-text (second edition)" }
+
+[[work]]
+id = "harriet-taylor-mill/enfranchisement-of-women"
+lead = "plan §4: Harriet Taylor Mill, \"Enfranchisement of Women\" (1851)"
+author = "harriet-taylor-mill"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Enfranchisement of Women"
+copy_text = { source = "gutenberg:73404", start = "Most of our readers will probably learn from these pages, for the", end = "and that literary ladies are likely to be bad wives." }
+published = { year = 1851, source = "gutenberg:73404", line = "FOR JULY, 1851.", what = "the copy-text's note of first printing (Westminster Review)" }
+
+[[work]]
+id = "helen-keller/before-the-soul-dawn"
+lead = "plan §4: Helen Keller, The World I Live In, a chapter (#27683)"
+author = "helen-keller"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "knowledge and science"]
+form = "chapter"
+language = "en"
+region = "north america"
+title = "Before the Soul Dawn"
+copy_text = { source = "gutenberg:27683", start = "BEFORE THE SOUL DAWN", occurrence = 2, stop = "THE LARGER SANCTIONS" }
+published = { year = 1908, exact = false, source = "gutenberg:27683", line = "Copyright 1904, 1908, by The Century Co.", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "swami-vivekananda/the-free-soul"
+lead = "plan §4: Vivekananda, Chicago addresses (1893); not in PG, so a lecture from Jnana Yoga (#72368)"
+author = "swami-vivekananda"
+strand = "lineage"
+lineage_of = ["hindu"]
+themes = ["religion and doubt", "self and conduct"]
+form = "lecture"
+language = "en"
+region = "south asia"
+title = "The Free Soul"
+copy_text = { source = "gutenberg:72368", start = "THE FREE SOUL", stop = "V" }
+published = { year = 1907, source = "gutenberg:72368", line = "COPYRIGHT, 1907", what = "copyright notice of the copy-text" }
+
+[[work]]
+id = "sei-shonagon/pillow-book"
+lead = "plan §4: Sei Shonagon, Pillow Book selections, tr. Waley 1928 (#76016)"
+author = "sei-shonagon"
+strand = "branch"
+themes = ["self and conduct", "art and writing"]
+form = "essay"
+language = "ja"
+region = "east asia"
+status = "not-standalone"
+reason = "Waley's book interleaves his own narrative with short passages of the Pillow Book; no source boundary isolates Sei Shonagon's text, and cutting her passages out would be an editorial construction (E7)"
+
+[[work]]
+id = "okakura-kakuzo/art-appreciation"
+lead = "addition: Okakura, Book of Tea ch. 5 (SE), for the region floor"
+author = "okakura-kakuzo"
+strand = "lineage"
+lineage_of = ["japanese"]
+themes = ["art and writing"]
+form = "chapter"
+language = "en"
+region = "east asia"
+copy_text = "se:okakura-kakuzo_the-book-of-tea#chapter-5"
+published = { year = 1906, source = "se:okakura-kakuzo_the-book-of-tea/text/colophon.xhtml", line = "The Book of Tea was published in 1906 by Okakura Kakuzō.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "mahatma-gandhi/what-is-true-civilization"
+lead = "addition: Gandhi, Hind Swaraj ch. 13 (#40461), with the plan's chapters"
+author = "mahatma-gandhi"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["technology and the future", "religion and doubt"]
+form = "chapter"
+language = "gu"
+region = "south asia"
+translator = "mahatma-gandhi"
+title = "What Is True Civilization?"
+copy_text = { source = "gutenberg:40461", start = "CHAPTER XIII", stop = "CHAPTER XIV" }
+published = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text (Ganesh & Co., Madras)" }
+translation = { year = 1922, exact = false, source = "gutenberg:40461", line = "1922", what = "title page of the copy-text: Gandhi's own English version" }
+
+[[work]]
+id = "jane-addams/charitable-effort"
+lead = "addition: Addams, Democracy and Social Ethics ch. 2 (SE)"
+author = "jane-addams"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "north america"
+copy_text = "se:jane-addams_democracy-and-social-ethics#chapter-2"
+published = { year = 1902, source = "se:jane-addams_democracy-and-social-ethics/text/colophon.xhtml", line = "Democracy and Social Ethics was published in 1902 by Jane Addams.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "anna-julia-cooper/the-higher-education-of-women"
+lead = "addition: Cooper, A Voice from the South (SE)"
+author = "anna-julia-cooper"
+strand = "lineage"
+lineage_of = ["black-freedom", "feminist"]
+themes = ["knowledge and science", "justice and equality"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "se:anna-julia-cooper_a-voice-from-the-south#chapter-1-2"
+published = { year = 1892, source = "se:anna-julia-cooper_a-voice-from-the-south/text/colophon.xhtml", line = "A Voice from the South was published in 1892 by Anna Julia Cooper.", what = "Standard Ebooks colophon" }
+
+# ---------------------------------------------------------------- additions, last pass
+
+[[work]]
+id = "h-l-mencken/professor-veblen"
+lead = "plan §4: Mencken, one from Prejudices (#53538 and following)"
+author = "h-l-mencken"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "economy and work"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "Professor Veblen"
+copy_text = { source = "gutenberg:53538", start = "V. PROFESSOR VEBLEN", stop = "VI. THE NEW POETRY MOVEMENT" }
+published = { year = 1919, source = "gutenberg:53538", line = "Published September, 1919", what = "imprint of the copy-text edition (Prejudices: First Series)" }
+
+[[work]]
+id = "margaret-fuller/the-wrongs-of-american-women"
+lead = "plan §4: Margaret Fuller, a section of Woman in the Nineteenth Century (#8642)"
+author = "margaret-fuller"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "economy and work"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Wrongs of American Women. The Duty of American Women"
+copy_text = { source = "gutenberg:8642", start = "THE WRONGS OF AMERICAN WOMEN. THE DUTY OF AMERICAN WOMEN.", stop = "GEORGE SAND." }
+published = { year = 1850, basis = "author-death" }
+
+# ---------------------------------------------------------------- leads not located (status and reason)
+# A lead whose author already has three located works is "not-pursued": E9 caps an author at three,
+# so a fourth candidate could not be chosen. Leads checked and missing say what was searched.
+
+[[work]]
+id = "plato/republic-vii-the-cave"
+lead = "plan §4: Plato, the cave, Republic VII opening section, tr. Jowett"
+author = "plato"
+strand = "lineage"
+status = "not-standalone"
+reason = "the cave is the opening of a continuous dialogue book with no source division at its end; the Apology (a whole work) stands for Plato"
+
+[[work]]
+id = "gautama-buddha/the-fire-sermon"
+lead = "plan §4: The Buddha, the Fire Sermon, tr. Warren, Buddhism in Translations (1896)"
+author = "gautama-buddha"
+strand = "lineage"
+lineage_of = ["buddhist"]
+themes = ["religion and doubt", "self and conduct"]
+form = "speech"
+language = "pi"
+region = "south asia"
+translator = "henry-clarke-warren"
+title = "The Fire-Sermon"
+copy_text = "wikisource:Buddhism in Translations/Chapter 4@12898770"
+published = { year = -500, basis = "author-death" }
+translation = { year = 1896, source = "wikisource:Buddhism in Translations@12898765", line = "Copyright, 1896,", what = "copyright line of the copy-text edition (Harvard Oriental Series)" }
+
+[[work]]
+id = "lucretius/de-rerum-natura"
+lead = "plan §4: Lucretius is verse: out"
+author = "lucretius"
+strand = "lineage"
+status = "not-prose"
+reason = "verse; excluded by the plan"
+
+[[work]]
+id = "kamo-no-chomei/hojoki"
+lead = "plan §4: Kamo no Chomei, Hojoki, tr. Dixon (1892) or Sadler (1928)"
+author = "kamo-no-chomei"
+strand = "branch"
+status = "no-source"
+reason = "neither translation is in the PG catalog (searched 'hojoki', 'chomei', 'dixon james') or SE; Wikisource (searched 2026-12-07) has them only in Keene's 1955 anthology, which fails the gate"
+
+[[work]]
+id = "yoshida-kenko/essays-in-idleness"
+lead = "plan §4: Yoshida Kenko, Essays in Idleness, tr. Porter (1914) or Sansom (1911)"
+author = "yoshida-kenko"
+strand = "branch"
+status = "no-source"
+reason = "neither translation is in the PG catalog (searched 'kenko', 'yoshida', 'idleness', 'sansom') or SE; Wikisource (searched 2026-12-07) has them only in Keene's 1955 anthology, which fails the gate"
+
+[[work]]
+id = "maimonides/guide-for-the-perplexed"
+lead = "plan §4: Maimonides, Guide for the Perplexed, a chapter, tr. Friedlander; planning session tradition review: a Jewish lineage work"
+author = "maimonides"
+strand = "lineage"
+lineage_of = ["jewish"]
+themes = ["religion and doubt", "death and time"]
+form = "chapter"
+language = "ar"
+region = "middle east"
+title = "The Guide for the Perplexed, Part III, Chapter XII: On Evil"
+translator = "michael-friedlander"
+copy_text = { source = "gutenberg:73584", start = "Men frequently think that the evils in the world are more numerous than", end = "towards them, as has been shown by us." }
+published = { year = 1204, basis = "author-death" }
+translation = { year = 1904, source = "gutenberg:73584", line = "Jews’ College, July 1904.", what = "translator's preface to the second, revised edition (the copy-text); the first edition's preface is dated June 1881" }
+
+[[work]]
+id = "christine-de-pizan/any"
+lead = "plan §4: Christine de Pizan: no pre-1931 translation known; skip unless found"
+author = "christine-de-pizan"
+strand = "branch"
+status = "no-source"
+reason = "PG has only The Book of the Duke of True Lovers (#36737, verse romance) and the Epistle of Othea (#60567, Middle English); no prose essay in translation; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "erasmus/praise-of-folly-section"
+lead = "plan §4: Erasmus, a section of The Praise of Folly, tr. Wilson (#9371)"
+author = "erasmus"
+strand = "branch"
+status = "not-pursued"
+reason = "the plan's alternative, Dulce bellum inexpertis, is a whole work and was located instead"
+
+[[work]]
+id = "thomas-more/any"
+lead = "plan §4: Thomas More: fiction-adjacent; skip"
+author = "thomas-more"
+strand = "lineage"
+status = "not-pursued"
+reason = "skipped by the plan"
+
+[[work]]
+id = "francis-bacon/the-idols"
+lead = "plan §4: Bacon, the Idols, Novum Organum I aphorisms 38 to 68"
+author = "francis-bacon"
+strand = "lineage"
+status = "not-pursued"
+reason = "Bacon already has four located essays (E9 caps an author at three)"
+
+[[work]]
+id = "philip-sidney/defence-of-poesie"
+lead = "plan §4: Sidney, Defence of Poesie (#1962): over the length cap; skip or note"
+author = "philip-sidney"
+strand = "lineage"
+status = "over-length"
+reason = "the plan notes it is over the 20,000-word cap and has no internal division that stands alone"
+
+[[work]]
+id = "margaret-cavendish/any"
+lead = "plan §4: Margaret Cavendish: check sources"
+author = "margaret-cavendish"
+strand = "branch"
+status = "no-source"
+reason = "PG has Blazing World (#51783, fiction) and Philosophical Letters (#53679) but no standalone essay found; not in SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "immanuel-kant/what-is-enlightenment"
+lead = "plan §4: Kant, \"What Is Enlightenment?\" (find a pre-1931 translation; Wikisource lead)"
+author = "immanuel-kant"
+strand = "lineage"
+status = "fails-rights"
+reason = "Wikisource has only the 1963 Beck translation (fails the gate); no pre-1931 translation found among the Kant titles in the PG catalog; Perpetual Peace (#50922) stands for Kant"
+
+[[work]]
+id = "thomas-jefferson/virginia-statute"
+lead = "plan §4: Jefferson, Virginia Statute for Religious Freedom"
+author = "thomas-jefferson"
+strand = "lineage"
+status = "not-pursued"
+reason = "not a separate PG title (searched 'jefferson thomas'); the Declaration (#1) stands for Jefferson"
+
+[[work]]
+id = "judith-sargent-murray/on-the-equality-of-the-sexes"
+lead = "plan §4: Judith Sargent Murray, \"On the Equality of the Sexes\" (1790)"
+author = "judith-sargent-murray"
+strand = "lineage"
+status = "no-source"
+reason = "not in the PG catalog (searched 'murray judith') or SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "olympe-de-gouges/declaration-of-the-rights-of-woman"
+lead = "plan §4: Olympe de Gouges, Declaration of the Rights of Woman: translation lead"
+author = "olympe-de-gouges"
+strand = "lineage"
+status = "no-source"
+reason = "no pre-1931 English translation in PG (searched 'gouges') or SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "william-hazlitt/on-the-pleasure-of-hating"
+lead = "plan §4: Hazlitt, \"On the Pleasure of Hating\", \"On the Feeling of Immortality in Youth\""
+author = "william-hazlitt"
+strand = "lineage"
+status = "not-pursued"
+reason = "Hazlitt has three located essays from SE Table-Talk (E9 cap); these two are not in that edition; \"On the Pleasure of Hating\" is on Wikisource (page rev 15808019) but not transcribed from scans: not level 1"
+
+[[work]]
+id = "thomas-carlyle/signs-of-the-times"
+lead = "plan §4: Carlyle, \"Signs of the Times\""
+author = "thomas-carlyle"
+strand = "branch"
+status = "no-source"
+reason = "Critical and Miscellaneous Essays is not among the Carlyle titles in the PG catalog (searched 'carlyle'); not in SE; Wikisource (searched 2026-12-07) has no transcription of the Works volume that contains it"
+
+[[work]]
+id = "alexis-de-tocqueville/unlimited-power-of-the-majority"
+lead = "plan §4: Tocqueville, \"Unlimited Power of the Majority\" (vol. 1 ch. 15), tr. Reeve (#815)"
+author = "alexis-de-tocqueville"
+strand = "lineage"
+status = "not-pursued"
+reason = "the vol. 2 chapter was located; one Tocqueville is enough for the strand and themes"
+
+[[work]]
+id = "ralph-waldo-emerson/the-american-scholar"
+lead = "plan §4: Emerson, \"The American Scholar\" (#16643)"
+author = "ralph-waldo-emerson"
+strand = "lineage"
+status = "not-pursued"
+reason = "Emerson has three located essays (E9 cap)"
+
+[[work]]
+id = "william-apess/an-indians-looking-glass"
+lead = "plan §4: William Apess, \"An Indian's Looking-Glass for the White Man\" (1833)"
+author = "william-apess"
+strand = "branch"
+status = "no-source"
+reason = "PG #12486 does not contain the Looking-Glass; not in SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "frederick-douglass/what-to-the-slave-is-the-fourth-of-july"
+lead = "plan §4: Douglass, \"What to the Slave Is the Fourth of July?\" (1852); check #99 and Wikisource"
+author = "frederick-douglass"
+strand = "lineage"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality", "politics and liberty"]
+form = "speech"
+language = "en"
+region = "north america"
+copy_text = "wikisource:What to the Slave Is the Fourth of July?@16296474"
+published = { year = 1852, source = "wikisource:What to the Slave Is the Fourth of July?@16296474", line = "Corinthian Hall, Rochester by Frederick Douglass, July 5th, 1852", what = "header note: published as this pamphlet the same year; Index year 1852, Lee, Mann & Co." }
+
+[[work]]
+id = "elizabeth-cady-stanton/the-solitude-of-self"
+lead = "plan §4: Declaration of Sentiments (1848); Stanton, \"The Solitude of Self\" (1892)"
+author = "elizabeth-cady-stanton"
+strand = "lineage"
+status = "no-source"
+reason = "\"The Solitude of Self\" is not in the PG Stanton titles (searched 'stanton elizabeth') or SE; the Declaration of Sentiments (in History of Woman Suffrage I, #28020) is a collective document with many signers, not pursued; on Wikisource (page rev 9515334) but not transcribed from scans: not level 1"
+
+[[work]]
+id = "sojourner-truth/1851-speech"
+lead = "plan §4: Sojourner Truth's 1851 speech: the Anti-Slavery Bugle report only, if a proofread source exists"
+author = "sojourner-truth"
+strand = "lineage"
+status = "no-source"
+reason = "PG #1674 (Narrative) prints the later rewriting, not the 1851 Bugle report; no proofread source for the Bugle text"
+
+[[work]]
+id = "abraham-lincoln/gettysburg-address"
+lead = "plan §4: Lincoln, Gettysburg Address (#2653 to #2659)"
+author = "abraham-lincoln"
+strand = "lineage"
+status = "not-pursued"
+reason = "under 300 words; the Lyceum Address and Second Inaugural were located"
+
+[[work]]
+id = "frederic-bastiat/that-which-is-seen"
+lead = "plan §4: Bastiat, \"That Which Is Seen, and That Which Is Not Seen\" (#15962)"
+author = "frederic-bastiat"
+strand = "lineage"
+status = "not-pursued"
+reason = "the Candlemakers' Petition (#44145) was located; one Bastiat is enough"
+
+[[work]]
+id = "arthur-schopenhauer/on-noise"
+lead = "plan §4: Schopenhauer, \"On Noise\", \"On Reading and Books\" (#10714)"
+author = "arthur-schopenhauer"
+strand = "branch"
+status = "not-pursued"
+reason = "two Schopenhauer essays were located; more would not add coverage"
+
+[[work]]
+id = "thomas-henry-huxley/evolution-and-ethics"
+lead = "plan §4: T. H. Huxley, \"Evolution and Ethics\" (#2940)"
+author = "thomas-henry-huxley"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"On a Piece of Chalk\" was located; one Huxley is enough"
+
+[[work]]
+id = "john-ruskin/traffic"
+lead = "plan §4: Ruskin, \"Traffic\" (#26716); \"The Nature of Gothic\" (over cap)"
+author = "john-ruskin"
+strand = "branch"
+status = "not-pursued"
+reason = "Unto This Last I (SE, level 1) stands for Ruskin; \"The Nature of Gothic\" is over the cap"
+
+[[work]]
+id = "charles-sanders-peirce/how-to-make-our-ideas-clear"
+lead = "plan §4: Peirce, \"How to Make Our Ideas Clear\" (#65274)"
+author = "charles-sanders-peirce"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"The Fixation of Belief\" was located; one Peirce is enough"
+
+[[work]]
+id = "william-james/the-moral-equivalent-of-war"
+lead = "plan §4: William James, \"What Makes a Life Significant\"; \"The Moral Equivalent of War\" (#20768)"
+author = "william-james"
+strand = "lineage"
+status = "not-pursued"
+reason = "James has three located works (E9 cap)"
+
+[[work]]
+id = "leo-tolstoy/a-confession"
+lead = "plan §4: Tolstoy, A Confession (over cap), \"Patriotism and Government\", tr. Maude"
+author = "leo-tolstoy"
+strand = "branch"
+status = "not-pursued"
+reason = "\"A Letter to a Hindu\" (#7176) was located; A Confession is over the cap"
+
+[[work]]
+id = "fyodor-dostoevsky/pushkin-speech"
+lead = "plan §4: Dostoevsky, Pushkin speech: translation lead"
+author = "fyodor-dostoevsky"
+strand = "branch"
+status = "no-source"
+reason = "no pre-1931 English translation of the speech in PG (searched 'pushkin', 'dostoyevsky') or SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "robert-louis-stevenson/aes-triplex"
+lead = "plan §4: Stevenson, \"Aes Triplex\" (#386)"
+author = "robert-louis-stevenson"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"An Apology for Idlers\" was located from the same book"
+
+[[work]]
+id = "peter-kropotkin/law-and-authority"
+lead = "plan §4: Kropotkin, \"Law and Authority\""
+author = "peter-kropotkin"
+strand = "branch"
+status = "not-pursued"
+reason = "the Mutual Aid conclusion (SE, level 1) stands for Kropotkin"
+
+[[work]]
+id = "samuel-d-warren/the-right-to-privacy"
+lead = "plan §4: Warren and Brandeis, \"The Right to Privacy\" (1890)"
+author = "samuel-d-warren"
+coauthors = ["louis-brandeis"]
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["politics and liberty", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Right to Privacy"
+copy_text = { source = "gutenberg:37368", start = "THE RIGHT TO PRIVACY.", stop = "FOOTNOTES:" }
+normalize = { drop_refs = true }
+published = { year = 1890, source = "gutenberg:37368", line = "VOL. IV. DECEMBER 15, 1890. NO. 5.", what = "Harvard Law Review volume and issue line above the article in the copy-text" }
+
+[[work]]
+id = "mark-twain/fenimore-coopers-literary-offenses"
+lead = "plan §4: Twain, \"Fenimore Cooper's Literary Offenses\""
+author = "mark-twain"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"Corn-pone Opinions\" was located; one Twain is enough"
+
+[[work]]
+id = "w-e-b-du-bois/criteria-of-negro-art"
+lead = "plan §4: Du Bois, \"Criteria of Negro Art\" (1926)"
+author = "w-e-b-du-bois"
+strand = "lineage"
+status = "no-source"
+reason = "a 1926 periodical piece not in PG or SE; two Du Bois chapters were located; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "g-k-chesterton/on-lying-in-bed"
+lead = "plan §4: Chesterton, \"On Lying in Bed\" (#8092)"
+author = "g-k-chesterton"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["self and conduct", "art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "On Lying in Bed"
+copy_text = { source = "gutenberg:8092", start = "X. On Lying in Bed", stop = "XI. The Twelve Men" }
+published = { year = 1909, wikidata = "Q17151530", exact = false }
+
+[[work]]
+id = "sigmund-freud/the-disappointments-of-war"
+lead = "plan §4: Freud, a short paper in a pre-1931 translation"
+author = "sigmund-freud"
+strand = "lineage"
+lineage_of = ["continental"]
+themes = ["politics and liberty", "death and time"]
+form = "essay"
+language = "de"
+region = "europe"
+translator = ["a-a-brill", "alfred-b-kuttner"]
+title = "The Disappointments of War"
+copy_text = { source = "gutenberg:35875", start = "THE DISAPPOINTMENTS OF WAR", stop = "II" }
+published = { year = 1915, wikidata = "Q7797009" }
+translation = { year = 1918, source = "gutenberg:35875", line = "Copyright, 1918, by", what = "copyright line of the copy-text (Moffat, Yard and Company, New York)" }
+
+[[work]]
+id = "randolph-bourne/the-state"
+lead = "plan §4: Bourne, \"The Handicapped\" (#67628); \"The State\" (#68626; over cap?)"
+author = "randolph-bourne"
+strand = "lineage"
+status = "not-pursued"
+reason = "\"Trans-National America\" was located; one Bourne is enough"
+
+[[work]]
+id = "eugene-v-debs/statement-to-the-court"
+lead = "plan §4: Eugene Debs, Statement to the Court (1918)"
+author = "eugene-v-debs"
+strand = "branch"
+status = "no-source"
+reason = "the PG Debs collections (#34012; #59110, 1908) predate the 1918 statement or do not contain it (catalog searched 'debs'); not in SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "virginia-woolf/a-room-of-ones-own"
+lead = "plan §4: Woolf, \"Mr. Bennett and Mrs. Brown\" (1924); \"On Being Ill\" (1926); A Room of One's Own (1929)"
+author = "virginia-woolf"
+strand = "lineage"
+status = "not-pursued"
+reason = "Woolf has three located essays from The Common Reader (E9 cap)"
+
+[[work]]
+id = "j-b-s-haldane/on-being-the-right-size"
+lead = "plan §4: J. B. S. Haldane, \"On Being the Right Size\" (1926)"
+author = "j-b-s-haldane"
+strand = "lineage"
+status = "no-source"
+reason = "not in PG or SE; Daedalus (#70955) stands for Haldane; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "langston-hughes/the-negro-artist-and-the-racial-mountain"
+lead = "plan §4: Langston Hughes, \"The Negro Artist and the Racial Mountain\" (The Nation, 1926)"
+author = "langston-hughes"
+strand = "lineage"
+status = "no-source"
+reason = "a periodical printing not in PG or SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "zora-neale-hurston/how-it-feels-to-be-colored-me"
+lead = "plan §4: Zora Neale Hurston, \"How It Feels to Be Colored Me\" (1928)"
+author = "zora-neale-hurston"
+strand = "lineage"
+status = "no-source"
+reason = "a periodical printing not in PG or SE; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "alain-locke/the-new-negro"
+lead = "plan §4: Alain Locke, \"The New Negro\" (1925)"
+author = "alain-locke"
+strand = "lineage"
+lineage_of = ["black-freedom"]
+themes = ["justice and equality", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+copy_text = "wikisource:The New Negro/The New Negro@12340349"
+published = { year = 1925, source = "wikisource:The New Negro@15194131", line = "1925", what = "title page of the Boni anthology (also 'Published, December, 1925')" }
+
+[[work]]
+id = "john-maynard-keynes/economic-possibilities-for-our-grandchildren"
+lead = "plan §4: Keynes, \"Economic Possibilities for Our Grandchildren\" (1930 periodical printing)"
+author = "john-maynard-keynes"
+strand = "lineage"
+status = "no-source"
+reason = "the 1930 periodical printing is not in PG or SE; the 1931 book fails the gate; no Wikisource hit (searched 2026-12-07)"
+
+[[work]]
+id = "ortega-y-gasset/any"
+lead = "plan §4: Ortega y Gasset, Unamuno, Lu Xun, Benjamin, Weber, Simmel: English translations after 1930. Out"
+author = "ortega-y-gasset"
+strand = "branch"
+status = "fails-rights"
+reason = "English translations published after 1930 (the plan's note); not searched further"
+
+[[work]]
+id = "george-orwell/a-hanging"
+lead = "plan §4: Orwell, \"A Hanging\" (1931): eligible from 1 Jan 2027"
+author = "george-orwell"
+strand = "lineage"
+status = "fails-rights"
+reason = "first published 1931; in the US public domain from 1 January 2027, after this build"
+
+# ---- G: 20th-century China and Latin America (searched 2026-12-07: PG catalog, SE repos, Wikisource search and Author: pages)
+
+[[work]]
+id = "gu-hongming/the-chinese-woman"
+lead = "addition: G, China: Ku Hung-ming, The Spirit of the Chinese People (Peking, 1915), The Chinese Woman (written in English)"
+author = "gu-hongming"
+strand = "branch"
+lineage_of = ["chinese-classical"]
+themes = ["self and conduct", "justice and equality"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Chinese Woman"
+copy_text = "wikisource:The Spirit of the Chinese People/2@4474311"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-war-and-the-way-out"
+lead = "addition: G, China: Ku Hung-ming, The Spirit of the Chinese People (1915), appendix essay"
+author = "gu-hongming"
+strand = "branch"
+lineage_of = ["chinese-classical"]
+themes = ["politics and liberty", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Religion of Mob-Worship; or, The War and the Way Out"
+copy_text = "wikisource:The Spirit of the Chinese People/8@6061042"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-chinese-language"
+lead = "addition: G, China: Ku Hung-ming, The Spirit of the Chinese People (1915), The Chinese Language"
+author = "gu-hongming"
+strand = "branch"
+lineage_of = ["chinese-classical"]
+themes = ["art and writing", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "east asia"
+title = "The Chinese Language"
+copy_text = "wikisource:The Spirit of the Chinese People/3@4616423"
+published = { year = 1915, source = "wikisource:The Spirit of the Chinese People@10776264", line = "1915", what = "title page (Peking, The Peking Daily News, 1915)" }
+
+[[work]]
+id = "gu-hongming/the-spirit-of-the-chinese-people"
+lead = "addition: G, China: Ku Hung-ming, title essay of The Spirit of the Chinese People (1915)"
+author = "gu-hongming"
+strand = "branch"
+status = "over-length"
+reason = "Wikisource The Spirit of the Chinese People/1 is about 19,900 words after normalizing (22,239 raw), at the 20,000-word cap; the shorter essays from the same book stand in"
+
+[[work]]
+id = "sun-yat-sen/the-international-development-of-china"
+lead = "addition: G, China: Sun Yat-sen, The International Development of China (written in English), opening section"
+author = "sun-yat-sen"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["economy and work", "politics and liberty", "technology and the future"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "The International Development of China"
+copy_text = { source = "gutenberg:45188", start = "THE INTERNATIONAL DEVELOPMENT OF CHINA", stop = "PART I", title = "The International Development of China" }
+published = { year = 1922, source = "gutenberg:45188", line = "1922", exact = false, what = "title page of the Putnam edition (New York, 1922); preface dated April 1921" }
+
+[[work]]
+id = "sun-yat-sen/san-min-chu-i"
+lead = "addition: G, China: Sun Yat-sen, San Min Chu I, tr. Price (1927)"
+author = "sun-yat-sen"
+strand = "branch"
+status = "no-source"
+reason = "Price 1927 not in PG, SE or Wikisource; PG has only Linebarger's 1937 book (#39356, after 1930); Wikisource 'Fundamentals of National Reconstruction' (rev 15684164) and 'Manifesto to Foreign Powers' are not transcribed from scans"
+
+[[work]]
+id = "wu-tingfang/american-versus-chinese-civilization"
+lead = "addition: G, China: Wu Ting-fang, America, Through the Spectacles of an Oriental Diplomat (1914, written in English), ch. 11"
+author = "wu-tingfang"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["self and conduct", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "American versus Chinese Civilization"
+copy_text = { source = "gutenberg:609", start = "Chapter 11.  American versus Chinese Civilization", stop = "Chapter 12.  American versus Chinese Civilization (Continued)", occurrence = 2 }
+published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
+
+[[work]]
+id = "wu-tingfang/american-freedom-and-equality"
+lead = "addition: G, China: Wu Ting-fang, America, Through the Spectacles of an Oriental Diplomat (1914), ch. 7"
+author = "wu-tingfang"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "American Freedom and Equality"
+copy_text = { source = "gutenberg:609", start = "Chapter 7.  American Freedom and Equality", stop = "Chapter 8.  American Manners", occurrence = 2 }
+published = { year = 1914, source = "gutenberg:609", line = "America of 1914", exact = false, what = "the PG edition's introduction dating the book; the title page carries no year" }
+
+[[work]]
+id = "liang-qichao/liberty"
+lead = "addition: G, China: Liang Ch'i-ch'ao, Liberty, tr. H. A. Giles in Gems of Chinese Literature (1922); History of Chinese Political Thought (tr. Chen, 1930) not in PG or Wikisource"
+author = "liang-qichao"
+strand = "branch"
+lineage_of = ["liberal"]
+themes = ["politics and liberty"]
+form = "essay"
+language = "zh"
+region = "east asia"
+title = "Liberty"
+translator = "herbert-giles"
+copy_text = "wikisource:Gems of Chinese Literature/Liang Ch‘i-ch‘ao-Liberty@6559035"
+published = { year = 1929, basis = "author-death" }
+translation = { year = 1922, source = "wikisource:Gems of Chinese Literature@13723047", line = "1922", what = "title page of the second edition (Shanghai, Kelly and Walsh, Limited, 1922)" }
+
+[[work]]
+id = "hu-shih/has-china-remained-stationary"
+lead = "addition: G, China: Hu Shih, essays in English 1919-1930 (Whither Mankind, Chinese Students' Monthly, The Chinese Renaissance)"
+author = "hu-shih"
+strand = "branch"
+status = "no-source"
+reason = "Wikisource 'Has China Remained Stationary During the Last Thousand Years?' (rev 15776797, 1926) is not transcribed from scans (not level 1); no other Hu Shih English text in PG, SE or Wikisource; 'The Chinese Renaissance' is a red link and the Chicago book is 1934"
+
+[[work]]
+id = "china-20c/other-leads"
+lead = "addition: G, China: Fung Yu-lan 'Why China Has No Science' (1922); Chiang Monlin (1918); Lin Yutang (China Critic 1930); Lu Xun, Chen Duxiu, Cai Yuanpei, Qiu Jin, He-Yin Zhen in English by 1930; Ku Hung-ming, Papers from a Viceroy's Yamen (1901)"
+strand = "branch"
+status = "no-source"
+reason = "no PG entry, no SE repo, and no Wikisource page or Author page with these works (searched 2026-12-07); Lu Xun on Wikisource is fiction; Ku's Story of a Chinese Oxford Movement is about 48,000 words and not scan-backed"
+
+[[work]]
+id = "joaquim-nabuco/lincolns-world-influence"
+lead = "addition: G, Latin America: Nabuco, English-language address Lincoln's World Influence (1906); the 1908-09 lectures are not in PG or Wikisource"
+author = "joaquim-nabuco"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["politics and liberty", "justice and equality"]
+form = "speech"
+language = "en"
+region = "latin america"
+copy_text = "wikisource:Lincoln's World Influence@14927122"
+published = { year = 1906, source = "wikisource:Lincoln's World Influence@14927122", line = "1906", what = "date in the Wikisource page header" }
+
+[[work]]
+id = "francisco-garcia-calderon/the-north-american-peril"
+lead = "addition: G, Latin America: García Calderón, Latin America: Its Rise and Progress, tr. Miall, Book VI ch. III"
+author = "francisco-garcia-calderon"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "fr"
+region = "latin america"
+translator = "bernard-miall"
+copy_text = { source = "gutenberg:62541", start = "THE NORTH AMERICAN PERIL", stop = "CHAPTER IV", occurrence = 2 }
+published = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the copy-text edition (the French original, dedication dated 1911, is earlier)" }
+translation = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the Scribner edition (New York)" }
+
+[[work]]
+id = "francisco-garcia-calderon/the-problem-of-race"
+lead = "addition: G, Latin America: García Calderón, Latin America: Its Rise and Progress, tr. Miall, Book VII ch. II"
+author = "francisco-garcia-calderon"
+strand = "branch"
+lineage_of = ["national"]
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "fr"
+region = "latin america"
+translator = "bernard-miall"
+copy_text = { source = "gutenberg:62541", start = "THE PROBLEM OF RACE", stop = "CHAPTER III", occurrence = 2 }
+published = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the copy-text edition (the French original, dedication dated 1911, is earlier)" }
+translation = { year = 1915, source = "gutenberg:62541", line = "1915", exact = false, what = "title page of the Scribner edition (New York)" }
+
+[[work]]
+id = "domingo-faustino-sarmiento/physical-aspect-of-the-argentine-republic"
+lead = "addition: G, Latin America: Sarmiento, Facundo (Civilization and Barbarism), tr. Mary Mann (1868), ch. 1"
+author = "domingo-faustino-sarmiento"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["nature and place", "politics and liberty"]
+form = "chapter"
+language = "es"
+region = "latin america"
+title = "Physical Aspect of the Argentine Republic, and the Forms of Character, Habits, and Ideas Induced by It"
+translator = "mary-mann"
+copy_text = "wikisource:Civilization and Barbarism/Chapter 1@15677480"
+published = { year = 1845, wikidata = "Q807736" }
+translation = { year = 1868, source = "wikisource:Civilization and Barbarism@5330482", line = "1868", what = "date in the Wikisource page header of Mary Mann's translation" }
+
+[[work]]
+id = "latin-america-20c/other-leads"
+lead = "addition: G, Latin America: Rodó, Ariel (tr. Stimson 1922) and Motives of Proteus; García Calderón in Foreign Affairs (1925); Vasconcelos and Gamio (1926); Ugarte (1925); Oliveira Lima, Evolution of Brazil (1914); Haya de la Torre; Flores Magón; Sáenz; Martí, Our America; Bolívar, Jamaica Letter; Inter-America; Mariátegui, González Prada, Reyes, Henríquez Ureña, da Cunha"
+strand = "branch"
+status = "no-source"
+reason = "no English text in PG, SE or Wikisource (searched 2026-12-07); PG has Rodó, Oliveira Lima, Ingenieros and Blanco-Fombona only in Spanish, Portuguese or French; Martí 'Our America' and Oliveira Lima's Evolution of Brazil are red links on their Wikisource Author pages"
+
+# ---- Owner list: Africa, the Caribbean, South and Southeast Asia, Japan (searched 2026-12-07: PG catalog, SE repos, Wikisource)
+
+[[work]]
+id = "sol-plaatje/native-life-in-south-africa-chapter-1"
+lead = "addition: owner list (Africa): Plaatje, Native Life in South Africa (1916), ch. I"
+author = "sol-plaatje"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+title = "A Retrospect"
+copy_text = { source = "gutenberg:1452", start = "Chapter I       A Retrospect", occurrence = 2, stop = "Chapter II      The Grim Struggle between Right and Wrong," }
+published = { year = 1916, source = "gutenberg:1452", line = "The book was published in 1916 by P. S. King in London.", what = "introduction in the PG edition" }
+
+[[work]]
+id = "sol-plaatje/the-natives-land-act"
+lead = "addition: owner list (Africa): Plaatje, Native Life in South Africa (1916), ch. III"
+author = "sol-plaatje"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["politics and liberty", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+copy_text = { source = "gutenberg:1452", start = "Chapter III     The Natives' Land Act", occurrence = 2, stop = "Chapter IV      One Night with the Fugitives" }
+published = { year = 1916, source = "gutenberg:1452", line = "The book was published in 1916 by P. S. King in London.", what = "introduction in the PG edition" }
+
+[[work]]
+id = "j-j-thomas/froudacity-negro-felicity-in-the-west-indies"
+lead = "addition: owner list (Caribbean): J. J. Thomas, Froudacity (1889), Book II"
+author = "j-j-thomas"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "caribbean"
+title = "Negro Felicity in the West Indies"
+copy_text = { source = "gutenberg:4068", start = "BOOK II: NEGRO FELICITY IN THE WEST INDIES", stop = "BOOK III: SOCIAL REVOLUTION" }
+normalize = { drop_refs = true }
+published = { year = 1889, wikidata = "Q5506247" }
+
+[[work]]
+id = "j-j-thomas/froudacity-the-negro-as-worker"
+lead = "addition: owner list (Caribbean): J. J. Thomas, Froudacity (1889), The Negro as Worker"
+author = "j-j-thomas"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "caribbean"
+title = "The Negro as Worker"
+copy_text = { source = "gutenberg:4068", start = "BOOK III: THE NEGRO AS WORKER", stop = "BOOK III: RELIGION FOR NEGROES" }
+normalize = { drop_refs = true }
+published = { year = 1889, wikidata = "Q5506247" }
+
+[[work]]
+id = "b-r-ambedkar/castes-in-india"
+lead = "addition: owner list (South Asia): Ambedkar, Castes in India (read 1916; Indian Antiquary 1917)"
+author = "b-r-ambedkar"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["justice and equality", "knowledge and science"]
+form = "essay"
+language = "en"
+region = "south asia"
+title = "Castes in India: Their Mechanism, Genesis and Development"
+copy_text = { source = "gutenberg:63231", start = "Many of us, I dare say, have witnessed local, national, or international", end = "be untenable I shall be equally willing to give it up." }
+published = { year = 1917, source = "gutenberg:63231", line = "VOL. XLVI.—1917.", what = "volume title page of The Indian Antiquary, vol. 46, transcribed in the PG text" }
+
+[[work]]
+id = "rammohun-roy/a-letter-on-english-education"
+lead = "addition: owner list (South Asia): Rammohun Roy, letter to Lord Amherst on English education"
+author = "rammohun-roy"
+strand = "lineage"
+lineage_of = ["liberal"]
+themes = ["knowledge and science", "politics and liberty"]
+form = "letter"
+language = "en"
+region = "south asia"
+copy_text = "wikisource:The English Works of Raja Rammohun Roy/Volume II/A Letter on English Education@13886229"
+published = { year = 1823, exact = false, source = "wikisource:Henry Derozio, the Eurasian, poet, teacher, and journalist/Chapter 4@12988658", line = "in 1823, he declared, that the teaching of Sanscrit would completely defeat the object of the Government", what = "Edwards, Henry Derozio (1884): Roy's letter to Lord Amherst in 1823; the text is the same as Trevelyan's 1838 printing" }
+
+[[work]]
+id = "kartini/letter-to-stella-zeehandelaar-1899"
+lead = "addition: owner list (Southeast Asia): Kartini, Letters of a Javanese Princess, tr. Symmers (1921), letter I"
+author = "kartini"
+strand = "lineage"
+lineage_of = ["feminist", "national"]
+themes = ["justice and equality", "self and conduct"]
+form = "letter"
+language = "nl"
+region = "southeast asia"
+title = "Letter to Stella Zeehandelaar, 25 May 1899"
+translator = "agnes-louise-symmers"
+copy_text = { source = "gutenberg:34647", start = "_Japara, 25 May, 1899._[1]", end = "country and my people." }
+normalize = { drop_refs = true }
+published = { year = 1911, source = "gutenberg:34647", line = "in 1911 under the title, \"Door Duisternis tot Licht,\"", what = "translator's note: the letters first published at The Hague in 1911" }
+translation = { year = 1921, exact = false, source = "gutenberg:34647", line = "_First published in 1921_", what = "title page of the copy-text (Duckworth, London)" }
+
+[[work]]
+id = "nitobe-inazo/the-future-of-bushido"
+lead = "addition: owner list (Japan): Nitobe, Bushido, the Soul of Japan (written in English), last chapter"
+author = "nitobe-inazo"
+strand = "lineage"
+lineage_of = ["japanese"]
+themes = ["self and conduct", "religion and doubt"]
+form = "chapter"
+language = "en"
+region = "east asia"
+title = "The Future of Bushido"
+copy_text = { source = "gutenberg:12096", start = "THE FUTURE OF BUSHIDO,", end = "The benediction of the air.”" }
+normalize = { drop_refs = true }
+published = { year = 1899, wikidata = "Q2928718" }
+
+[[work]]
+id = "africa-asia/other-leads"
+lead = "addition: owner list: Blyden, Mohammedanism and the Negro Race; Casely Hayford, Ethiopia Unbound; Seme, The Regeneration of Africa; Pandita Ramabai, The High-Caste Hindu Woman; Coomaraswamy, The Dance of Siva; Uchimura, How I Became a Christian"
+strand = "branch"
+status = "no-source"
+reason = "none in PG or SE; Wikisource author pages for Blyden (rev 12383948) and Ramabai (rev 12920009) list the works without pages; Uchimura's 'The Diary of a Japanese Convert' (rev 15326731) is not transcribed from scans and about 57,000 words (searched 2026-12-07)"
+
+# ---- Owner list: the Arabic and Persian classical tradition, the modern Muslim world (searched 2026-12-07: PG catalog, SE repos, Wikisource; Internet Archive records for years only)
+
+[[work]]
+id = "ibn-tufayl/the-improvement-of-human-reason"
+lead = "addition: owner list (Arabic classical): Ibn Tufayl, Hayy ibn Yaqzan, tr. Simon Ockley (1708), §52b to §103"
+author = "ibn-tufayl"
+strand = "branch"
+lineage_of = ["islamic", "christian"]
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "ar"
+region = "middle east"
+title = "The Improvement of Human Reason"
+translator = "simon-ockley"
+copy_text = { source = "gutenberg:16831", start = "§ 52b. When by the singular strength of his Genius, (which he exerted in", stop = "[Illustration 7]" }
+normalize = { drop_refs = true }
+published = { year = 1185, basis = "author-death" }
+translation = { year = 1708, source = "gutenberg:16831", line = "(1708)", what = "date of Ockley's translation as given in the PG header" }
+
+[[work]]
+id = "saadi/the-benefit-of-being-silent"
+lead = "addition: owner list (Persian classical): Saadi, Gulistan, tr. James Ross, in Persian Literature (rev. ed. 1900), ch. IV; Eastwick 1880 not in PG or Wikisource"
+author = "saadi"
+strand = "lineage"
+lineage_of = ["islamic"]
+themes = ["self and conduct"]
+form = "chapter"
+language = "fa"
+region = "middle east"
+title = "On the Benefit of Being Silent"
+translator = "james-ross"
+copy_text = { source = "gutenberg:13060", start = "CHAPTER IV", stop = "CHAPTER V" }
+published = { year = 1292, basis = "author-death" }
+translation = { year = 1900, source = "gutenberg:13060", line = "1900", exact = false, what = "title page of the copy-text edition (Persian Literature, rev. ed.)" }
+
+[[work]]
+id = "saadi/the-preciousness-of-contentment"
+lead = "addition: owner list (Persian classical): Saadi, Gulistan, tr. James Ross, ch. III"
+author = "saadi"
+strand = "lineage"
+lineage_of = ["islamic"]
+themes = ["self and conduct"]
+form = "chapter"
+language = "fa"
+region = "middle east"
+title = "On the Preciousness of Contentment"
+translator = "james-ross"
+copy_text = { source = "gutenberg:13060", start = "CHAPTER III", stop = "CHAPTER IV" }
+published = { year = 1292, basis = "author-death" }
+translation = { year = 1900, source = "gutenberg:13060", line = "1900", exact = false, what = "title page of the copy-text edition (Persian Literature, rev. ed.)" }
+
+[[work]]
+id = "averroes/the-decisive-treatise"
+lead = "addition: owner list (Arabic classical): Averroes, Decisive Treatise, tr. Mohammad Jamil-ur-Rehman (Baroda, 1921)"
+author = "averroes"
+strand = "branch"
+lineage_of = ["islamic", "christian"]
+themes = ["religion and doubt", "knowledge and science"]
+form = "essay"
+language = "ar"
+region = "middle east"
+title = "The Decisive Treatise: On the Relation between Religion and Philosophy"
+translator = "mohammad-jamil-ur-rehman"
+copy_text = { source = "gutenberg:65708", start = "A DECISIVE DISCOURSE ON THE DELINEATION", occurrence = 2, stop = "FOOTNOTES" }
+normalize = { drop_refs = true }
+published = { year = 1198, basis = "author-death" }
+translation = { year = 1921, source = "gutenberg:65708", line = "1-1-1921", exact = false, what = "imprint date of the Gaekwad Studies edition, Baroda" }
+
+[[work]]
+id = "ameen-rihani/the-path-of-vision"
+lead = "addition: owner list (modern Arab world): Rihani, The Path of Vision: Pocket Essays of East and West (1921, written in English), title essay"
+author = "ameen-rihani"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["self and conduct", "religion and doubt"]
+form = "essay"
+language = "en"
+region = "middle east"
+title = "The Path of Vision"
+copy_text = "wikisource:Path of Vision; pocket essays of East and West/Part First, 1@3059517"
+published = { year = 1921, source = "wikisource:Path of Vision; pocket essays of East and West@10808669", line = "1921", what = "the book's page header" }
+
+[[work]]
+id = "ameen-rihani/the-oriental-heritage"
+lead = "addition: owner list (modern Arab world): Rihani, The Path of Vision (1921), The Oriental Heritage"
+author = "ameen-rihani"
+strand = "lineage"
+lineage_of = ["national"]
+themes = ["knowledge and science"]
+form = "essay"
+language = "en"
+region = "middle east"
+title = "The Oriental Heritage"
+copy_text = "wikisource:Path of Vision; pocket essays of East and West/Part Second, 6@3068144"
+published = { year = 1921, source = "wikisource:Path of Vision; pocket essays of East and West@10808669", line = "1921", what = "the book's page header" }
+
+[[work]]
+id = "muhammad-iqbal/the-rise-and-fall-of-rationalism-in-islam"
+lead = "addition: owner list (modern Muslim world): Iqbal, The Development of Metaphysics in Persia (1908, written in English), ch. III; stands in for the Reconstruction (Lahore 1930), which has no text source"
+author = "muhammad-iqbal"
+strand = "lineage"
+lineage_of = ["islamic", "national"]
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "en"
+region = "south asia"
+title = "The Rise and Fall of Rationalism in Islām"
+copy_text = { source = "gutenberg:41707", start = "CHAP. III.", stop = "CHAP. IV." }
+published = { year = 1908, source = "gutenberg:41707", line = "1908", what = "title page of the Luzac edition, London" }
+
+[[work]]
+id = "al-biruni/on-the-hindus-in-general"
+lead = "addition: owner list (Arabic classical): Al-Biruni, India, tr. Sachau (1888), ch. I"
+author = "al-biruni"
+strand = "branch"
+lineage_of = ["islamic"]
+themes = ["knowledge and science", "religion and doubt"]
+form = "chapter"
+language = "ar"
+region = "middle east"
+title = "On the Hindus in General"
+translator = "eduard-sachau"
+copy_text = { source = "gutenberg:79672", start = "CHAPTER I.", occurrence = 2, stop = "CHAPTER II." }
+normalize = { drop_refs = true, drop_summaries = true }
+published = { year = 1048, basis = "author-death" }
+translation = { year = 1888, source = "gutenberg:79672", line = "Berlin, August 4, 1888.", what = "date of the translator's preface (the copy-text is the 1910 reprint)" }
+
+[[work]]
+id = "babur/description-of-hindustan"
+lead = "addition: owner list (Persianate/Turkic): Babur, Memoirs, tr. Annette Beveridge (1922), Description of Hindustan, sections a-h"
+author = "babur"
+strand = "lineage"
+lineage_of = ["islamic"]
+themes = ["nature and place"]
+form = "chapter"
+language = "chg"
+region = "central asia"
+title = "Description of Hindūstān"
+translator = "annette-beveridge"
+copy_text = { source = "gutenberg:44608", start = "DESCRIPTION OF HINDŪSTĀN.", stop = "(_i. Fauna of Hindūstān:—Mammals._)" }
+normalize = { drop_refs = true }
+published = { year = 1530, basis = "author-death" }
+translation = { year = 1922, source = "gutenberg:44608", line = "First Printed   1922", what = "title page of the Beveridge translation" }
+
+[[work]]
+id = "syed-ameer-ali/islam-its-meaning-and-ethical-code"
+lead = "addition: owner list (modern Muslim world): Syed Ameer Ali, Islâm (1906), ch. I; The Spirit of Islam is not in PG, SE or Wikisource"
+author = "syed-ameer-ali"
+strand = "branch"
+lineage_of = ["islamic"]
+themes = ["religion and doubt", "self and conduct"]
+form = "chapter"
+language = "en"
+region = "south asia"
+title = "Islâm: Its Meaning, Its Ethical Code"
+copy_text = { source = "gutenberg:70136", start = "CHAPTER I", stop = "CHAPTER II" }
+normalize = { drop_refs = true }
+published = { year = 1906, source = "gutenberg:70136", line = "_Published 1906_", what = "title page: published 1906, reprinted 1909" }
+
+[[work]]
+id = "muslim-world/other-leads"
+lead = "addition: owner list: Usama ibn Munqidh (tr. Hitti 1929); Ibn Battuta (tr. Gibb 1929); Halide Edib, Turkey Faces West (1930); al-Afghani's reply to Renan; Ibn Khaldun, Muqaddimah; Iqbal, Reconstruction (1930) and 'Islam as an Ethical and Political Ideal'; Malkum Khan; Abdu'l-Baha, Mysterious Forces of Civilization (1910/1918); Khuda Bukhsh, Essays Indian and Islamic (1912); Sayyid Ahmad Khan, Causes of the Indian Revolt; Nizami Aruzi, Chahar Maqala (tr. Browne)"
+strand = "branch"
+status = "no-source"
+reason = "no text in PG, SE or Wikisource scans (searched 2026-12-07); Internet Archive records show some of these books exist, but the archive is not a level 1 source; Iqbal's Wikisource lectures are marked no-scan; Ibn Khaldun had no English translation by 1930; PG 19237 (Abdu'l-Baha) is a later translation"
+
+# ---- Women: stronger whole essays and chapters to replace short pieces (planning session, 2026-12-07)
+
+[[work]]
+id = "george-eliot/silly-novels-by-lady-novelists"
+lead = "addition: women: George Eliot, Silly Novels by Lady Novelists (Westminster Review, 1856), from Essays of George Eliot (1883)"
+author = "george-eliot"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing", "justice and equality"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "wikisource:Essays of George Eliot/Silly Novels by Lady Novelists@11503641"
+published = { year = 1856, source = "wikisource:Author:George Eliot@16366213", line = ", 1856", occurrence = 3, what = "Wikisource author page, list of works: the year printed after 'Silly Novels by Lady Novelists'" }
+
+[[work]]
+id = "olive-schreiner/parasitism"
+lead = "addition: women: Olive Schreiner, Woman and Labour (1911), ch. I"
+author = "olive-schreiner"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "africa"
+title = "Woman and Labour, Chapter I: Parasitism"
+copy_text = { source = "gutenberg:1440", start = "Chapter I. Parasitism.", stop = "Chapter II. Parasitism (continued)." }
+published = { year = 1911, source = "gutenberg:1440", line = "De Aar, Cape of Good Hope, South Africa. 1911.", what = "author's dated preface" }
+
+[[work]]
+id = "harriet-martineau/woman"
+lead = "addition: women: Harriet Martineau, Society in America (1837), part III ch. II, Woman"
+author = "harriet-martineau"
+strand = "lineage"
+lineage_of = ["feminist"]
+themes = ["justice and equality", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "Society in America: Woman"
+copy_text = { source = "gutenberg:52685", start = "WOMAN.", stop = "CHAPTER III." }
+published = { year = 1837, source = "gutenberg:52685", line = "Ann Street, June, 1837.", what = "publisher's list bound in the copy-text (Saunders and Otley, London, 1837)" }
+
+[[work]]
+id = "women/other-leads"
+lead = "addition: women: Woolf, A Room of One's Own (1929, scan-backed Wikisource, located); Voltairine de Cleyre (PG 43098, located); Edith Wharton, The Writing of Fiction (PG 72446, located); Ellen Key, The Morality of Woman (PG 34267, located; original year unsourced); Stanton, The Solitude of Self; Pankhurst, Freedom or Death; Cobbe, Wife-Torture in England; Stein, Composition as Explanation; Naidu; Maria W. Stewart; Sister Nivedita; Lady Mary Wortley Montagu; Frances E. W. Harper; Rosa Luxemburg"
+strand = "branch"
+status = "not-pursued"
+reason = "Eliot, Schreiner and Martineau were taken (new authors, whole essays or chapters); Woolf already has two works, and de Cleyre, Wharton and Key are reserves. Stanton's text is an abridged convention report (PG 29870); Pankhurst's speech is not scan-backed on Wikisource; Cobbe, Stein, Stewart and Nivedita have no PG, SE or scan-backed text; Naidu and Harper are verse in PG; Montagu's letter is about 1,300 words; Luxemburg's English is 1951 (searched 2026-12-07)"
+
+[[work]]
+id = "mencius/gaozi"
+lead = "plan §4 lead and planning session F: Mencius Book VI Part I (Kaou Tsze, on human nature), Legge"
+author = "mencius"
+strand = "branch"
+status = "no-source"
+reason = "Legge's Book VI is on Wikisource only as unscanned mainspace pages (The Chinese Classics/Volume 2/The Works of Mencius/chapter11, level 0); the scan index has 590 of about 604 pages uncreated; no PG or SE text (PG 10056 has Book I only, 33815 Book V); Book I stays (searched 2026-12-07)"
+
+# Leads from the planning session's tradition review (located 2026-12-07, or recorded as no-source).
+
+[[work]]
+id = "bertrand-russell/icarus"
+lead = "addition: planning session tradition review: Russell's reply to Haldane's Daedalus"
+author = "bertrand-russell"
+strand = "branch"
+lineage_of = ["scientific"]
+themes = ["technology and the future", "politics and liberty"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Icarus, or the Future of Science"
+copy_text = { source = "gutenberg:66225", start = "I. INTRODUCTORY", end = "preferable to this alternative." }
+published = { year = 1924, source = "gutenberg:66225", line = "Copyright, 1924", what = "copyright notice of the copy-text (first printing April 1924)" }
+
+[[work]]
+id = "henry-adams/the-dynamo-and-the-virgin"
+lead = "addition: planning session tradition review: Adams, Education ch. XXV"
+author = "henry-adams"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["technology and the future", "religion and doubt"]
+form = "chapter"
+language = "en"
+region = "north america"
+title = "The Dynamo and the Virgin"
+copy_text = "se:henry-adams_the-education-of-henry-adams#chapter-25"
+published = { year = 1907, source = "se:henry-adams_the-education-of-henry-adams/text/preface-1.xhtml", line = "as it was printed in 1907, with only such marginal corrections as the author made", what = "Lodge's editor's preface: the Education as privately printed in 1907 (1906 printing of 100 copies for correction; public edition 1918)" }
+
+[[work]]
+id = "h-g-wells/the-discovery-of-the-future"
+lead = "addition: planning session tradition review: Wells, Royal Institution discourse"
+author = "h-g-wells"
+strand = "lineage"
+lineage_of = ["scientific"]
+themes = ["technology and the future", "knowledge and science"]
+form = "lecture"
+language = "en"
+region = "europe"
+title = "The Discovery of the Future"
+copy_text = { source = "gutenberg:44867", start = "It will lead into my subject most conveniently to contrast and separate", end = "laugh and reach out their hands amid the stars." }
+published = { year = 1902, source = "url:https://archive.org/metadata/thediscoveryofth00welluoft", line = "\"date\":\"1902\"", what = "Internet Archive record of the 1902 printing, 'The discovery of the future: a discourse delivered to the Royal Institution'; the PG copy-text is the 1913 Huebsch reprint" }
+
+[[work]]
+id = "benjamin-franklin/the-way-to-wealth"
+lead = "addition: planning session tradition review: Franklin, The Way to Wealth (preface to Poor Richard Improved, 1758)"
+author = "benjamin-franklin"
+strand = "lineage"
+lineage_of = ["american-civic"]
+themes = ["economy and work", "self and conduct"]
+form = "essay"
+language = "en"
+region = "north america"
+title = "The Way to Wealth"
+copy_text = { source = "gutenberg:43855", start = "COURTEOUS READER,", end = "RICHARD SAUNDERS." }
+published = { year = 1769, exact = false, source = "url:https://archive.org/metadata/fisherchapbook680", line = "\"date\":\"1769\"", what = "Internet Archive record of an eighteenth-century printing (upper bound; the piece is the preface to Poor Richard Improved for 1758)" }
+
+[[work]]
+id = "pierre-joseph-proudhon/what-is-property-method-and-revolution"
+lead = "addition: planning session tradition review: Proudhon, What Is Property? ch. 1 (tr. Tucker)"
+author = "pierre-joseph-proudhon"
+strand = "branch"
+lineage_of = ["anarchist"]
+themes = ["justice and equality", "economy and work"]
+form = "chapter"
+language = "fr"
+region = "europe"
+title = "What Is Property? Chapter I: Method Pursued in This Work"
+translator = "benjamin-tucker"
+copy_text = "se:pierre-joseph-proudhon_what-is-property_benjamin-tucker#chapter-1-1"
+translation = { year = 1876, source = "se:pierre-joseph-proudhon_what-is-property_benjamin-tucker/text/colophon.xhtml", line = "It was translated from French in 1876 by Benjamin Tucker.", what = "Standard Ebooks colophon" }
+published = { year = 1840, source = "se:pierre-joseph-proudhon_what-is-property_benjamin-tucker/text/colophon.xhtml", line = "was published in 1840 by Pierre-Joseph Proudhon.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "henry-george/the-problem"
+lead = "addition: planning session tradition review: Henry George, Progress and Poverty, Introductory: The Problem"
+author = "henry-george"
+strand = "branch"
+lineage_of = ["liberal"]
+themes = ["economy and work", "justice and equality"]
+form = "chapter"
+language = "en"
+region = "north america"
+title = "Progress and Poverty: The Problem"
+copy_text = "se:henry-george_progress-and-poverty#the-problem"
+published = { year = 1879, source = "se:henry-george_progress-and-poverty/text/colophon.xhtml", line = "was published in 1879 by Henry George.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "hilaire-belloc/the-servile-state-definitions"
+lead = "addition: planning session tradition review: Belloc, The Servile State ch. I"
+author = "hilaire-belloc"
+strand = "branch"
+lineage_of = ["christian"]
+themes = ["economy and work", "politics and liberty"]
+form = "chapter"
+language = "en"
+region = "europe"
+title = "The Servile State, Chapter I: Definitions"
+copy_text = "se:hilaire-belloc_the-servile-state#chapter-1"
+published = { year = 1912, source = "se:hilaire-belloc_the-servile-state/text/colophon.xhtml", line = "was published in 1912 by Hilaire Belloc.", what = "Standard Ebooks colophon" }
+
+[[work]]
+id = "edmund-burke/speech-to-the-electors-of-bristol"
+lead = "addition: planning session tradition review: Burke, Speech to the Electors of Bristol (1774)"
+author = "edmund-burke"
+strand = "lineage"
+lineage_of = ["conservative"]
+themes = ["politics and liberty"]
+form = "speech"
+language = "en"
+region = "europe"
+title = "Speech to the Electors of Bristol"
+copy_text = { source = "wikisource:The Works of the Right Honourable Edmund Burke/Volume 2/Speeches at Bristol, 1774@9540280", start = "Gentlemen,—I cannot avoid sympathizing strongly with the feelings of the gentleman who has received the same honor that you have conferred on me. If he, who was bred and passed his whole life amongst you,—if he, who, through the easy gradations of acquaintance, friendship, and esteem, has obtained the honor which seems of itself, naturally and almost insensibly, to meet with those who, by the even tenor of pleasing manners and social virtues, slide into the love and confidence of their fellow-citizens,—if he cannot speak but with great emotion on this subject, surrounded as he is on all sides with his old friends,—you will have the goodness to excuse me, if my real, unaffected embarrassment prevents me from expressing my gratitude to you as I ought.", end = "↑ Mr. Brickdale opened his poll, it seems, with a tally of those very kind of freemen, and voted many hundreds of them." }
+published = { year = 1775, exact = false, source = "url:https://archive.org/metadata/mredmundburkessp00burkiala", line = "\"date\":\"1775\"", what = "Internet Archive record of the printed speeches at Bristol (upper bound; the speech was delivered on 3 November 1774)" }
+
+[[work]]
+id = "marcus-garvey/africa-for-the-africans"
+lead = "addition: planning session tradition review: Garvey, Philosophy and Opinions (1923), Africa for the Africans"
+author = "marcus-garvey"
+strand = "branch"
+lineage_of = ["black-freedom"]
+themes = ["politics and liberty", "justice and equality"]
+form = "essay"
+language = "en"
+region = "caribbean"
+copy_text = { source = "wikisource:Philosophy and Opinions of Marcus Garvey@10797005", title = "Africa for the Africans", start = "For five years the Universal Negro Improvement Association has been advocating the cause of Africa for the Africans—that is, that the Negro peoples of the world should concentrate upon the object of building up for themselves a great nation in Africa.", end = "The time has really come for the Asiatic to govern themselves in Asia, as the Europeans are in Europe and the Western world, so also is it wise for the Africans to govern themselves at home, and thereby bring peace and satisfaction to the entire human family." }
+published = { year = 1923, source = "wikisource:Philosophy and Opinions of Marcus Garvey@10797005", line = "February, 23, 1923", what = "date of the compiler's preface to the volume (the compilation was published in 1923; the piece itself is an earlier UNIA article, so this is an upper bound)", exact = false }
+
+[[work]]
+id = "david-hume/of-the-standard-of-taste"
+lead = "addition: planning session tradition review: Hume, Of the Standard of Taste (Four Dissertations, 1757)"
+author = "david-hume"
+strand = "lineage"
+lineage_of = ["english-letters"]
+themes = ["art and writing"]
+form = "essay"
+language = "en"
+region = "europe"
+copy_text = "wikisource:Four Dissertations/Of the Standard of Taste@12997443"
+published = { year = 1757, source = "wikisource:Four Dissertations@13013751", line = "1757", what = "year in the Wikisource header of the transcription of the first and only edition (London, A. Millar; title page dated MDCCLVII)" }
+
+[[work]]
+id = "swami-vivekananda/paper-on-hinduism"
+lead = "addition: planning session tradition review: Vivekananda, Paper on Hinduism (Chicago, 1893)"
+author = "swami-vivekananda"
+strand = "lineage"
+lineage_of = ["hindu"]
+status = "no-source"
+reason = "Wikisource has the text (The Complete Works of Swami Vivekananda/Volume 1/Addresses at The Parliament of Religions/Paper on Hinduism, 4929 words) only as an unscanned mainspace page (level 0, no scan backing); no PG or SE text (PG 72368 is Jnana Yoga Part II only); searched 2026-12-07"
+
+[[work]]
+id = "sarvepalli-radhakrishnan/the-hindu-view-of-life"
+lead = "addition: planning session tradition review: Radhakrishnan, The Hindu View of Life (1927), one lecture"
+author = "sarvepalli-radhakrishnan"
+strand = "lineage"
+lineage_of = ["hindu"]
+status = "no-source"
+reason = "no PG or SE text and nothing on Wikisource (searched 2026-12-07); the Upton Lectures (Allen and Unwin, 1927) exist as Internet Archive scans (hinduviewoflifeu0000radh, in.ernet.dli.2015.1200), which could be proofread on Wikisource; 1927 is inside the US gate"
+
+[[work]]
+id = "baruch-spinoza/freedom-of-thought-tpt-xx"
+lead = "addition: planning session tradition review: Spinoza, Theologico-Political Treatise ch. XX, tr. Elwes 1883"
+author = "baruch-spinoza"
+strand = "lineage"
+lineage_of = ["liberal", "jewish"]
+status = "no-source"
+reason = "the only PG text of the Elwes translation (#989 to #992; chapter XX is in #992, Part IV) is a volunteer sentence-numbered edition: every sentence carries inserted markers such as (1), (2) and [20:0] search strings, and endnote tags, so the copy-text would not be the translation as printed; Wikisource has only a landing page and a PG pointer, no SE text; not imported (searched 2026-12-07)"
+
+[[work]]
+id = "ernest-renan/what-is-a-nation"
+lead = "addition: planning session tradition review: Renan, What Is a Nation? (1882) in an English collection c. 1896"
+author = "ernest-renan"
+strand = "lineage"
+lineage_of = ["national"]
+status = "no-source"
+reason = "no PG, SE or Wikisource text found (PG has Renan's Life of Jesus, Apostles, Recollections and Rome and Christianity, not the nation lecture; Wikisource search empty); Internet Archive has the 1896 Walter Scott collection The Poetry of the Celtic Races, and Other Studies, tr. W. G. Hutchison (poetryofcelticra00renauoft), not checked there for the lecture; searched 2026-12-07; the Fordham Modern History Sourcebook page (sourcebooks.web.fordham.edu/mod/1882Renan-nation-eng.asp) is a DeepL machine translation of the lecture's closing section, with no printed source, so it cannot be a copy-text (checked 2026-12-08)"
+
+[[work]]
+id = "giuseppe-mazzini/the-duties-of-man"
+lead = "addition: planning session tradition review: Mazzini, The Duties of Man (a chapter)"
+author = "giuseppe-mazzini"
+strand = "lineage"
+lineage_of = ["national"]
+status = "no-source"
+reason = "no PG, SE or Wikisource text (PG has only biographies of Mazzini; Wikisource search finds no Duties of Man); Internet Archive scans of translations before 1931: dutiesofman00mazzuoft (1862, tr. Emilie Ashurst Venturi), essayondutiesofm00mazz (1892), dutiesofmanother00mazz (1919); searched 2026-12-07; the Fordham Modern History Sourcebook points to an unscanned transcription at history.hanover.edu (Funk & Wagnalls edition) and to an excerpt from William Clark's selection of Mazzini's essays (Walter Scott, London); neither is scan-backed, so both are leads for a Wikisource proofread (checked 2026-12-08)"
+
+[[work]]
+id = "wang-chong/lun-heng"
+lead = "addition: planning session tradition review: Wang Chong, a chapter of Lun Heng, tr. Forke 1907"
+author = "wang-chong"
+strand = "branch"
+lineage_of = ["chinese-classical"]
+status = "no-source"
+reason = "no PG, SE or Wikisource text (searched 2026-12-07); Forke's Lun-Heng (Reimer, Berlin and Luzac, London, 1907 and 1911) exists on the Internet Archive as lunheng01wang, lunheng02wang and bub_gb_KxoNAAAAYAAJ, usable if the owner proofreads scans on Wikisource"
+
+[[work]]
+id = "edward-carpenter/civilisation-its-cause-and-cure"
+lead = "addition: planning session tradition review: Carpenter, Civilisation: Its Cause and Cure (Fabian lecture 1888)"
+author = "edward-carpenter"
+strand = "branch"
+lineage_of = ["socialist"]
+themes = ["technology and the future", "nature and place", "economy and work"]
+form = "essay"
+language = "en"
+region = "europe"
+title = "Civilisation: Its Cause and Cure"
+copy_text = { source = "gutenberg:44094", start = "The friendly and flowing savage, who is he? Is he waiting for", end = "[16] See Notes at end of this chapter." }
+published = { year = 1889, source = "gutenberg:44094", line = "First Edition, _June 1889_", what = "edition list of the copy-text (the Complete Edition of 1921): the volume was first published in 1889" }
+
+[[work]]
+id = "ahad-haam/slavery-in-freedom"
+lead = "addition: planning session tradition review: Ahad Ha'am, Selected Essays tr. Leon Simon (one essay)"
+author = "ahad-haam"
+strand = "lineage"
+lineage_of = ["jewish"]
+translator = "leon-simon"
+status = "no-source"
+reason = "Project Gutenberg #67667 (Ten Essays on Zionism and Judaism, tr. Leon Simon) is the likely source, but the PG mirror timed out on the text file in every attempt (8 tries on 2026-12-07, directory listing fine), so no anchors could be copied and the contents were not inspected; retry later and locate one essay (Slavery in Freedom or Imitation and Assimilation, if present). Internet Archive scans of the 1912 Selected Essays: selectedessays0000ahad_t6e1"

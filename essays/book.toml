@@ -1,0 +1,36 @@
+# Essays book configuration (docs/essays-plan.md). Works are placed in the first part whose
+# `until` (first-publication year, exclusive) is greater than the work's year.
+
+title = "One Hundred Essays"
+slug = "one-hundred-essays"
+language = "en"
+date = "2026"
+description = "One hundred public-domain essays, from antiquity to 1930, each imported from a named public-domain edition by locator. A private build."
+subjects = ["Essays", "Anthologies"]
+
+# Cover: covers/cover-essays-ring.svg exported by covers/export_cover.ps1.
+cover = "cover.jpg"
+
+# Public-domain cutoffs are computed from this year (see ebook_workshop/rights.py).
+as_of = 2026
+
+# US public domain is the gate, for a translation as well as its original (plan E2).
+[editions.us]
+label = "United States edition"
+identifier = "urn:uuid:195a3392-ea93-49ba-b5da-6f029583283a"
+rights = "The texts in this edition, and the translations of those not written in English, are believed to be in the public domain in the United States. Some are not in the public domain elsewhere. This is not legal advice."
+
+[[parts]]
+title = "Before 1600"
+until = 1600
+
+[[parts]]
+title = "1600 to 1799"
+until = 1800
+
+[[parts]]
+title = "1800 to 1899"
+until = 1900
+
+[[parts]]
+title = "1900 to 1930"

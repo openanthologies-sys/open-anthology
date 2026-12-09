@@ -1,0 +1,31 @@
+{
+ "work": "j-j-thomas/froudacity-negro-felicity-in-the-west-indies",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:4068#start=BOOK%20II%3A%20NEGRO%20FELICITY%20IN%20THE%20WEST%20INDIES&stop=BOOK%20III%3A%20SOCIAL%20REVOLUTION",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/4/0/6/4068/4068-8.txt",
+  "sha256": "810f62a611da1aaf5cf5cb0ef5ac2ca4d68df929afed4f283cc301ab71876a06",
+  "excerpt": "sources/excerpts/essays/j-j-thomas/froudacity-negro-felicity-in-the-west-indies.1.pg.txt",
+  "source_heading": "BOOK II: NEGRO FELICITY IN THE WEST INDIES",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "4068",
+  "lines": [
+   1359,
+   1910
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5659,
+  "words": 5659,
+  "first_sentence": " We come now to the ingenious and novel fashion in which Mr.",
+  "last_sentence": "In this, to acquit oneself tolerably, some acquaintance with the language, customs, and habits of thought of the population is everywhere else held to be of prime importance,—native conscientiousness and honesty of purpose being definitively presupposed."
+ },
+ "witnesses": [],
+ "level": 1
+}

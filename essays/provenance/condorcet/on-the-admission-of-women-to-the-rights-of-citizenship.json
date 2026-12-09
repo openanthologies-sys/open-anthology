@@ -1,0 +1,29 @@
+{
+ "work": "condorcet/on-the-admission-of-women-to-the-rights-of-citizenship",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:31550#start=BY%20THE%20MARQUIS%20DE%20CONDORCET.&stop=REMARKS.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/1/5/5/31550/31550-0.txt",
+  "sha256": "70acc006b5b0174cab25423f1f8069c2ad0c95b938d66e2c2c2c9b95fcb456f9",
+  "excerpt": "sources/excerpts/essays/condorcet/on-the-admission-of-women-to-the-rights-of-citizenship.1.pg.txt",
+  "source_heading": "BY THE MARQUIS DE CONDORCET.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "31550",
+  "lines": [
+   119,
+   387
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2629,
+  "words": 2629,
+  "first_sentence": "Custom may familiarise mankind with the violation of their natural rights to such an extent, that even among those who have lost or been deprived of these rights, no one thinks of reclaiming them, or is even conscious that they have suffered any injustice.",
+  "last_sentence": "Why, if it be found absurd to exercise the right of citizenship by proxy, deprive women of this right, rather than leave them the liberty of exercising it in person?"
+ },
+ "witnesses": [],
+ "level": 1
+}

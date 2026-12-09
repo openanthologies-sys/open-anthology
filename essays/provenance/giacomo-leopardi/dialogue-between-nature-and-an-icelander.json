@@ -1,0 +1,29 @@
+{
+ "work": "giacomo-leopardi/dialogue-between-nature-and-an-icelander",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:52356#start=_DIALOGUE%20BETWEEN%20NATURE%20AND%20AN%20ICELANDER._&stop=_PARINI%20ON%20GLORY._",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/2/3/5/52356/52356-0.txt",
+  "sha256": "e34f2eff7473572fa7673b3a1c660a42f672ea3e14b4bda947fe41b79a72c809",
+  "excerpt": "sources/excerpts/essays/giacomo-leopardi/dialogue-between-nature-and-an-icelander.1.pg.txt",
+  "source_heading": "_DIALOGUE BETWEEN NATURE AND AN ICELANDER._",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "52356",
+  "lines": [
+   3434,
+   3662
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2316,
+  "words": 2316,
+  "first_sentence": "An Icelander who had travelled over most of the earth, and had lived in very many different lands, found himself one day in the heart of Africa.",
+  "last_sentence": "Subsequently, some travellers discovered the body, and carried it off as a specimen, ultimately depositing it in one of the museums of Europe."
+ },
+ "witnesses": [],
+ "level": 1
+}

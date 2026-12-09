@@ -1,0 +1,34 @@
+{
+ "work": "mozi/universal-love",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:Gems of Chinese Literature/Chou and Ch'in Dynasties@5505346#start=LOVE%20ONE%20ANOTHER.%E2%80%95I.&end=Now%2C%20to%20achieve%20fame%20by%20scanty%20food%2C%20or%20coarse%20clothes%2C%20or%20loss%20of%20life%2C%20is%20repugnant%20to%20the%20feelings%20of%20people%20in%20general%3B%20but%20if%20they%20are%20ready%20to%20face%20such%20trials%20merely%20to%20gratify%20their%20sovereign%2C%20how%20much%20more%20could%20they%20not%20achieve%20if%20stimulated%20by%20mutual%20love%20and%20by%20mutual%20interests%3F&title=LOVE%20ONE%20ANOTHER.%E2%80%95I.",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=Gems+of+Chinese+Literature%2FChou+and+Ch%27in+Dynasties&oldid=5505346",
+  "sha256": "e02c15fb6dfe0fded834b9ec94899c435aa65324452371e11858d028785114ed",
+  "excerpt": "sources/excerpts/essays/mozi/universal-love.1.ws.html",
+  "source_heading": "LOVE ONE ANOTHER.―I.",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "5505346",
+  "page": "Gems of Chinese Literature/Chou and Ch'in Dynasties",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Gems of Chinese literature (1922).djvu/36",
+   "Page:Gems of Chinese literature (1922).djvu/37"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 471,
+  "words": 470,
+  "first_sentence": "LOVE ONE ANOTHER.―I.",
+  "last_sentence": "Now, to achieve fame by scanty food, or coarse clothes, or loss of life, is repugnant to the feelings of people in general; but if they are ready to face such trials merely to gratify their sovereign, how much more could they not achieve if stimulated by mutual love and by mutual interests?"
+ },
+ "witnesses": [],
+ "level": 1
+}

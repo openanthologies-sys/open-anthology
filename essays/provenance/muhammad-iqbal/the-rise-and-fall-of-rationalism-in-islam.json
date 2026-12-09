@@ -1,0 +1,29 @@
+{
+ "work": "muhammad-iqbal/the-rise-and-fall-of-rationalism-in-islam",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:41707#start=CHAP.%20III.&stop=CHAP.%20IV.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/1/7/0/41707/41707-0.txt",
+  "sha256": "384cf7e36364c6f9634affcc7bb10905ae5048c24742198171120787cc5f6123",
+  "excerpt": "sources/excerpts/essays/muhammad-iqbal/the-rise-and-fall-of-rationalism-in-islam.1.pg.txt",
+  "source_heading": "CHAP. III.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "41707",
+  "lines": [
+   1252,
+   2017
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 7098,
+  "words": 7098,
+  "first_sentence": "The Metaphysics of Rationalism—Materialism.",
+  "last_sentence": "(Boer’s Philosophy in Islām, p. 150)."
+ },
+ "witnesses": [],
+ "level": 1
+}

@@ -1,0 +1,33 @@
+{
+ "work": "henry-george/the-problem",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:henry-george_progress-and-poverty#the-problem",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/henry-george_progress-and-poverty/master/src/epub/text/the-problem.xhtml",
+  "sha256": "3976cf2ec4479d6960e25eb57af7cbb5593d42a8216dc3e2b641a185abe56086",
+  "excerpt": "sources/excerpts/essays/henry-george/the-problem.1.se.xml",
+  "source_heading": "The Problem",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "henry-george_progress-and-poverty",
+  "file": "text/the-problem.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/55308",
+   "https://archive.org/details/writingsofhenryg01geor",
+   "https://archive.org/details/writingsofhenryg02geor"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/henry-george_progress-and-poverty/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "704ff33959dcef96d897e60aaa59e30725e1d586c7d326c4e1568e5c55649caf"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3396,
+  "words": 3396,
+  "first_sentence": "The present century has been marked by a prodigious increase in wealth-producing power.",
+  "last_sentence": "If the conclusions that we reach run counter to our prejudices, let us not flinch; if they challenge institutions that have long been deemed wise and natural, let us not turn back."
+ },
+ "witnesses": [],
+ "level": 1
+}

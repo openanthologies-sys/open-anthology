@@ -1,0 +1,29 @@
+{
+ "work": "virginia-woolf/montaigne",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:64457#start=_Montaigne_&stop=_The%20Duchess%20of%20Newcastle_%5B4%5D",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/4/4/5/64457/64457-0.txt",
+  "sha256": "dad145a67d4ba3aba74e8b173e98e6389982b2e23b94a8d0b32cff881f21358b",
+  "excerpt": "sources/excerpts/essays/virginia-woolf/montaigne.1.pg.txt",
+  "source_heading": "_Montaigne_",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "64457",
+  "lines": [
+   1980,
+   2316
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3714,
+  "words": 3714,
+  "first_sentence": "Once at Bar-le-Duc Montaigne saw a portrait which René, King of Sicily, had painted of himself, and asked, “Why is it not, in like manner, lawful for every one to draw himself with a pen, as he did with a crayon?”",
+  "last_sentence": "There is only one more question: “Que scais-je?”"
+ },
+ "witnesses": [],
+ "level": 1
+}

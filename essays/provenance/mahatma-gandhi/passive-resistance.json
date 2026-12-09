@@ -1,0 +1,29 @@
+{
+ "work": "mahatma-gandhi/passive-resistance",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:40461#start=CHAPTER%20XVII&stop=CHAPTER%20XVIII",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/0/4/6/40461/40461-0.txt",
+  "sha256": "936e059b21770b82795ee0d9e35bc72bb0cddbd00032703c44b726534a7175a3",
+  "excerpt": "sources/excerpts/essays/mahatma-gandhi/passive-resistance.1.pg.txt",
+  "source_heading": "CHAPTER XVII",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "40461",
+  "lines": [
+   2091,
+   2391
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3077,
+  "words": 3077,
+  "first_sentence": "READER: Is there any historical evidence as to the success of what you have called soul-force or truth-force?",
+  "last_sentence": "That moment he dropped the stick, and found himself free from all fear."
+ },
+ "witnesses": [],
+ "level": 1
+}

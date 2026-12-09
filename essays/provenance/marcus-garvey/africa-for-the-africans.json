@@ -1,0 +1,38 @@
+{
+ "work": "marcus-garvey/africa-for-the-africans",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:Philosophy and Opinions of Marcus Garvey@10797005#title=Africa%20for%20the%20Africans&start=For%20five%20years%20the%20Universal%20Negro%20Improvement%20Association%20has%20been%20advocating%20the%20cause%20of%20Africa%20for%20the%20Africans%E2%80%94that%20is%2C%20that%20the%20Negro%20peoples%20of%20the%20world%20should%20concentrate%20upon%20the%20object%20of%20building%20up%20for%20themselves%20a%20great%20nation%20in%20Africa.&end=The%20time%20has%20really%20come%20for%20the%20Asiatic%20to%20govern%20themselves%20in%20Asia%2C%20as%20the%20Europeans%20are%20in%20Europe%20and%20the%20Western%20world%2C%20so%20also%20is%20it%20wise%20for%20the%20Africans%20to%20govern%20themselves%20at%20home%2C%20and%20thereby%20bring%20peace%20and%20satisfaction%20to%20the%20entire%20human%20family.",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=Philosophy+and+Opinions+of+Marcus+Garvey&oldid=10797005",
+  "sha256": "1b9816462c224cd2f3260610f01a5f3da6350fb2e09fa7cfbea8666f67c26feb",
+  "excerpt": "sources/excerpts/essays/marcus-garvey/africa-for-the-africans.1.ws.html",
+  "source_heading": "Africa for the Africans",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "10797005",
+  "page": "Philosophy and Opinions of Marcus Garvey",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Marcus Garvey - Philosophy and Opinions of Marcus Garvey (2009 printing).pdf/42",
+   "Page:Marcus Garvey - Philosophy and Opinions of Marcus Garvey (2009 printing).pdf/43",
+   "Page:Marcus Garvey - Philosophy and Opinions of Marcus Garvey (2009 printing).pdf/44",
+   "Page:Marcus Garvey - Philosophy and Opinions of Marcus Garvey (2009 printing).pdf/45"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1586,
+  "words": 1586,
+  "first_sentence": "For five years the Universal Negro Improvement Association has been advocating the cause of Africa for the Africans—that is, that the Negro peoples of the world should concentrate upon the object of building up for themselves a great nation in Africa.",
+  "last_sentence": "The time has really come for the Asiatic to govern themselves in Asia, as the Europeans are in Europe and the Western world, so also is it wise for the Africans to govern themselves at home, and thereby bring peace and satisfaction to the entire human family."
+ },
+ "witnesses": [],
+ "level": 1
+}

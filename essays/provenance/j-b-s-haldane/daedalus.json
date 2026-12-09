@@ -1,0 +1,29 @@
+{
+ "work": "j-b-s-haldane/daedalus",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:70955#start=INTRODUCTION&end=could%20be%20secularized.%5D",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/0/9/5/70955/70955-0.txt",
+  "sha256": "e343103e5d9e8842956c5414ff2c710e7d5bc0f779ad991820716bfafa0f495c",
+  "excerpt": "sources/excerpts/essays/j-b-s-haldane/daedalus.1.pg.txt",
+  "source_heading": "INTRODUCTION",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "70955",
+  "lines": [
+   110,
+   1251
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 11699,
+  "words": 11699,
+  "first_sentence": "I have slightly expanded certain parts of this paper since reading it.",
+  "last_sentence": "The scientific worker of the future will more and more resemble the lonely figure of Daedalus as he becomes conscious of his ghastly mission, and proud of it."
+ },
+ "witnesses": [],
+ "level": 1
+}

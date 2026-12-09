@@ -1,0 +1,29 @@
+{
+ "work": "jonathan-swift/a-modest-proposal",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1080#title=A%20Modest%20Proposal&start=It%20is%20a%20melancholy%20object%20to%20those%2C%20who%20walk%20through%20this%20great%20town%2C&end=my%20wife%20past%20child-bearing.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/0/8/1080/1080-0.txt",
+  "sha256": "dcabf7a133d50490f99d1ce496764d9f7f21a2008662f89ccfd77bc114732c98",
+  "excerpt": "sources/excerpts/essays/jonathan-swift/a-modest-proposal.1.pg.txt",
+  "source_heading": "A Modest Proposal",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1080",
+  "lines": [
+   15,
+   340
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3386,
+  "words": 3386,
+  "first_sentence": "It is a melancholy object to those, who walk through this great town, or travel in the country, when they see the streets, the roads, and cabbin-doors crowded with beggars of the female sex, followed by three, four, or six children, all in rags, and importuning every passenger for an alms.",
+  "last_sentence": "I have no children, by which I can propose to get a single penny; the youngest being nine years old, and my wife past child-bearing."
+ },
+ "witnesses": [],
+ "level": 1
+}

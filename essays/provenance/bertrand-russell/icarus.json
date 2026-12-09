@@ -1,0 +1,29 @@
+{
+ "work": "bertrand-russell/icarus",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:66225#start=I.%20INTRODUCTORY&end=preferable%20to%20this%20alternative.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/6/2/2/66225/66225-0.txt",
+  "sha256": "bc5fb6eedc68e4d4962b04eefe65950351776cd8d235d2f479afb8aaa937485c",
+  "excerpt": "sources/excerpts/essays/bertrand-russell/icarus.1.pg.txt",
+  "source_heading": "I. INTRODUCTORY",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "66225",
+  "lines": [
+   91,
+   789
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 6927,
+  "words": 6927,
+  "first_sentence": "Mr.",
+  "last_sentence": "But perhaps, in view of the sterility of the Roman Empire, the collapse of our civilization would in the end be preferable to this alternative."
+ },
+ "witnesses": [],
+ "level": 1
+}

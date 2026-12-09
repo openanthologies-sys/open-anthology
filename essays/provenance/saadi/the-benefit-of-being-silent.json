@@ -1,0 +1,29 @@
+{
+ "work": "saadi/the-benefit-of-being-silent",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:13060#start=CHAPTER%20IV&stop=CHAPTER%20V",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/3/0/6/13060/13060-0.txt",
+  "sha256": "c58bdb9b9d7e9de438749818d42beb3a9af9d2a6f270ffb697d995d679f3d9ea",
+  "excerpt": "sources/excerpts/essays/saadi/the-benefit-of-being-silent.1.pg.txt",
+  "source_heading": "CHAPTER IV",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "13060",
+  "lines": [
+   2544,
+   2729
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1583,
+  "words": 1583,
+  "first_sentence": "I spoke to one of my friends, saying: “A prudent restraint on my words is on that account advisable, because in conversation there on most occasions occur good and bad; and the eyes of rivals only note what is bad.”",
+  "last_sentence": "The good and holy man replied: “For God’s sake do not read:—for if thou chantest the Koran after this manner, thou must cast a shade over the glory of Islamism or Mussulman orthodoxy.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

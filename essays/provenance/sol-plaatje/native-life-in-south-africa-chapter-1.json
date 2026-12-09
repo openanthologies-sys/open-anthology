@@ -1,0 +1,29 @@
+{
+ "work": "sol-plaatje/native-life-in-south-africa-chapter-1",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1452#start=Chapter%20I%20%20%20%20%20%20%20A%20Retrospect&occurrence=2&stop=Chapter%20II%20%20%20%20%20%20The%20Grim%20Struggle%20between%20Right%20and%20Wrong%2C",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/4/5/1452/1452.txt",
+  "sha256": "4bd0051063c4d8f2a852a8928700b03de68777af3e7741294771bfd15f511054",
+  "excerpt": "sources/excerpts/essays/sol-plaatje/native-life-in-south-africa-chapter-1.1.pg.txt",
+  "source_heading": "Chapter I A Retrospect",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1452",
+  "lines": [
+   884,
+   1232
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3508,
+  "words": 3508,
+  "first_sentence": "Awaking on Friday morning, June 20, 1913, the South African Native found himself, not actually a slave, but a pariah in the land of his birth.",
+  "last_sentence": "And under severe pains and penalties they were to be deprived of the bare human rights of living on the land, except as servants in the employ of the whites — rights which were never seriously challenged under the Republican regime, no matter how politicians raved against the Natives."
+ },
+ "witnesses": [],
+ "level": 1
+}

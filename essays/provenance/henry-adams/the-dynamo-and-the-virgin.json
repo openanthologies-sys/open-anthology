@@ -1,0 +1,30 @@
+{
+ "work": "henry-adams/the-dynamo-and-the-virgin",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:henry-adams_the-education-of-henry-adams#chapter-25",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/henry-adams_the-education-of-henry-adams/master/src/epub/text/chapter-25.xhtml",
+  "sha256": "7ab0c65a8bc5519a36943fbf22b06fdc044a472fd310948d0ebb1146e07ca1a6",
+  "excerpt": "sources/excerpts/essays/henry-adams/the-dynamo-and-the-virgin.1.se.xml",
+  "source_heading": "The Dynamo and the Virgin (1900)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "henry-adams_the-education-of-henry-adams",
+  "file": "text/chapter-25.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/2044",
+   "https://archive.org/details/educationofhenr00adam"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4013,
+  "words": 4013,
+  "first_sentence": "Until the Great Exposition of 1900 closed its doors in November, Adams haunted it, aching to absorb knowledge, and helpless to find it.",
+  "last_sentence": "… ered more thousands of pages with figures as formal as though they were algebra, laboriously striking out, altering, burning, experimenting, until the year had expired, the Exposition had long been closed, and winter drawing to its end, before he sailed from Cherbourg, on January 19, 1901, for home."
+ },
+ "witnesses": [],
+ "level": 1
+}

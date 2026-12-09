@@ -1,0 +1,29 @@
+{
+ "work": "maimonides/guide-for-the-perplexed",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:73584#start=Men%20frequently%20think%20that%20the%20evils%20in%20the%20world%20are%20more%20numerous%20than&end=towards%20them%2C%20as%20has%20been%20shown%20by%20us.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/3/5/8/73584/73584-0.txt",
+  "sha256": "7bc5e8a35b481ff8b1f74475dbdf67e2f5ff10c812653d5b787ede79de298d1c",
+  "excerpt": "sources/excerpts/essays/maimonides/guide-for-the-perplexed.1.pg.txt",
+  "source_heading": "Men frequently think that the evils in the world are more numerous than",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "73584",
+  "lines": [
+   18474,
+   18710
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2777,
+  "words": 2777,
+  "first_sentence": "Men frequently think that the evils in the world are more numerous than the good things; many savings and songs of the nations dwell on this idea.",
+  "last_sentence": "… so says expressly, “The Lord is good to all; and his tender mercies are over all his works” (ibid. cxlv. 9); for it is an act of great and perfect goodness that He gave us existence; and the creation of the controlling faculty in animals is a proof of His mercy towards them, as has been shown by us."
+ },
+ "witnesses": [],
+ "level": 1
+}

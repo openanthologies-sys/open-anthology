@@ -1,0 +1,29 @@
+{
+ "work": "william-morris/useful-work-versus-useless-toil",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:3053#start=USEFUL%20WORK%20_VERSUS_%20USELESS%20TOIL.&stop=DAWN%20OF%20A%20NEW%20EPOCH.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/0/5/3053/3053-0.txt",
+  "sha256": "eac9f4b5aef1d8da5fc9766b8e1882752c0949cbd030233ab5be03dab01302ea",
+  "excerpt": "sources/excerpts/essays/william-morris/useful-work-versus-useless-toil.1.pg.txt",
+  "source_heading": "USEFUL WORK _VERSUS_ USELESS TOIL.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "3053",
+  "lines": [
+   3173,
+   3927
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8542,
+  "words": 8542,
+  "first_sentence": "THE above title may strike some of my readers as strange.",
+  "last_sentence": "… ver keep it in view, a reflection from that peace of the future will illumine the turmoil and trouble of our lives, whether the trouble be seemingly petty, or obviously tragic; and we shall, in our hopes at least, live the lives of men: nor can the present times give us any reward greater than that."
+ },
+ "witnesses": [],
+ "level": 1
+}

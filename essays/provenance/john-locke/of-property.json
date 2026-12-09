@@ -1,0 +1,29 @@
+{
+ "work": "john-locke/of-property",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:7370#start=CHAPTER.%20V.&stop=CHAPTER.%20VI.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/3/7/7370/7370-0.txt",
+  "sha256": "da0301fcda925d27dd6a78859539e50557e69fe9adde2a6809d1e6a49b59dcb1",
+  "excerpt": "sources/excerpts/essays/john-locke/of-property.1.pg.txt",
+  "source_heading": "CHAPTER. V.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "7370",
+  "lines": [
+   631,
+   1135
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5909,
+  "words": 5909,
+  "first_sentence": "Sect. 25.",
+  "last_sentence": "This left no room for controversy about the title, nor for encroachment on the right of others; what portion a man carved to himself, was easily seen; and it was useless, as well as dishonest, to carve himself too much, or take more than he needed."
+ },
+ "witnesses": [],
+ "level": 1
+}

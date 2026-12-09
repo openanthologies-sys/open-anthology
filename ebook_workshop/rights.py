@@ -84,6 +84,10 @@ class Work:
     basis_published: int | None = None  # anonymous works: year the collected text was published
     basis_editor_died: int | None = None  # anonymous works: that collection's editor's death year
     poet: str = ""
+    # translations (essays book): the translation must pass the US rule as well as the original
+    translated: bool = False
+    translator_died: int | None = None
+    translation_published: int | None = None
 
 
 def allowed(
@@ -107,6 +111,11 @@ def allowed(
         return False, f"not US public domain ({why})"
     if w.edition_year is not None and not us_public_domain(w.edition_year, as_of):
         return False, f"copy-text edition ({w.edition_year}) is not US public domain"
+    if w.translated:
+        if w.translation_published is None:
+            return False, "translation has no sourced publication year"
+        if not us_public_domain(w.translation_published, as_of):
+            return False, f"translation published {w.translation_published}: not US public domain"
     for trap in traps or []:
         if trap.poet == w.poet and w.edition:
             hit = trap.matches(w.edition)
@@ -123,4 +132,7 @@ def allowed(
         elif not life_plus_70(w.died, as_of):
             why = "no death year" if w.died is None else f"author died {w.died}"
             return False, f"not public domain under life+70 ({why})"
+        if w.translated and not life_plus_70(w.translator_died, as_of):
+            why = "no death year for the translator" if w.translator_died is None else f"translator died {w.translator_died}"
+            return False, f"translation not public domain under life+70 ({why})"
     return True, ""

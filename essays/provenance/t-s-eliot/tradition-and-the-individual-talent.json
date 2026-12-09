@@ -1,0 +1,29 @@
+{
+ "work": "t-s-eliot/tradition-and-the-individual-talent",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:57795#start=Tradition%20and%20the%20Individual%20Talent&occurrence=1&stop=The%20Possibility%20of%20a%20Poetic%20Drama",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/7/7/9/57795/57795-0.txt",
+  "sha256": "f00e9ffc3fd05f812cc6cd67df5cb51c44cc6c1ccbe04ef9bcf008584d9eadf3",
+  "excerpt": "sources/excerpts/essays/t-s-eliot/tradition-and-the-individual-talent.1.pg.txt",
+  "source_heading": "Tradition and the Individual Talent",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "57795",
+  "lines": [
+   1402,
+   1716
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3263,
+  "words": 3263,
+  "first_sentence": "In English writing we seldom speak of tradition, though we occasionally apply its name in deploring its absence.",
+  "last_sentence": "And he is not likely to know what is to be done unless he lives in what is not merely the present, but the present moment of the past, unless he is conscious, not of what is dead, but of what is already living."
+ },
+ "witnesses": [],
+ "level": 1
+}

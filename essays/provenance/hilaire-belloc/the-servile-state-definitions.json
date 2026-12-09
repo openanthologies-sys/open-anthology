@@ -1,0 +1,32 @@
+{
+ "work": "hilaire-belloc/the-servile-state-definitions",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:hilaire-belloc_the-servile-state#chapter-1",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/hilaire-belloc_the-servile-state/master/src/epub/text/chapter-1.xhtml",
+  "sha256": "bb8c98c0ac948c8bd00cf576979bd709b665d0200165fa81456b1788d0a17cea",
+  "excerpt": "sources/excerpts/essays/hilaire-belloc/the-servile-state-definitions.1.se.xml",
+  "source_heading": "Definitions",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "hilaire-belloc_the-servile-state",
+  "file": "text/chapter-1.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/64882",
+   "https://archive.org/details/cu31924013586049"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/hilaire-belloc_the-servile-state/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "95dc36782772245674476f1c0eaf72813ed5e9be46eaff69ce854644ceb8915f"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4322,
+  "words": 4322,
+  "first_sentence": "What “wealth” is and why necessary to man—How produced—The meaning of the words “capital,” “proletariat,” “property,” “means of production”—The definition of the “capitalist state”—The definition of the “Servile State”—What it is and what it is not—The reestablishment of status in the place of contr …",
+  "last_sentence": "… e servile state in England today to a man who knew nothing of the past of Europe; but that tendency will seem to him far more reasonably probable, far more a matter of experience and less a matter of mere deduction, when he knows what our society once was, and how it changed into what we know today."
+ },
+ "witnesses": [],
+ "level": 1
+}

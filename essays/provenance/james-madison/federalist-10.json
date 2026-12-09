@@ -1,0 +1,31 @@
+{
+ "work": "james-madison/federalist-10",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:alexander-hamilton_john-jay_james-madison_the-federalist-papers#chapter-10",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/alexander-hamilton_john-jay_james-madison_the-federalist-papers/master/src/epub/text/chapter-10.xhtml",
+  "sha256": "26ed125afaa6122395a3be412576e9eddaf6776481492bd57454f38130539466",
+  "excerpt": "sources/excerpts/essays/james-madison/federalist-10.1.se.xml",
+  "source_heading": "The Same Subject Continued (The Union as a Safeguard Against Domestic Faction and Insurrection)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "alexander-hamilton_john-jay_james-madison_the-federalist-papers",
+  "file": "text/chapter-10.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/1404",
+   "https://archive.org/details/federalistcollec00unse_0",
+   "https://archive.org/details/federalistacomm02lodggoog"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3029,
+  "words": 3029,
+  "first_sentence": "Madison: From _The Daily Advertiser_, Thursday, November 22, 1787.",
+  "last_sentence": "Publius"
+ },
+ "witnesses": [],
+ "level": 1
+}

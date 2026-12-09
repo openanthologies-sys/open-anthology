@@ -1,0 +1,31 @@
+{
+ "work": "epicurus/letter-to-menoeceus",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:57342#start=EPICURUS%20TO%20MEN%C5%92CEUS%2C%20GREETING&end=being.%E2%80%9D&end_occurrence=1",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/5/7/3/4/57342/57342-0.txt",
+  "sha256": "c0cd31987ce5512cc1423059fe3e0dbce210088ed27941565240428f8b3c8e1b",
+  "excerpt": "sources/excerpts/essays/epicurus/letter-to-menoeceus.1.pg.txt",
+  "source_heading": "EPICURUS TO MENŒCEUS, GREETING",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "57342",
+  "lines": [
+   17709,
+   17877
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2026,
+  "words": 2026,
+  "first_sentence": "“Let no one delay to study philosophy while he is young, and when he is old let him not become weary of the study; for no man can ever find the time unsuitable or too late to study the health of his soul.",
+  "last_sentence": "… m, by all means day and night, pondering on them by yourself, and discussing them with any one like yourself, and then you will never be disturbed by either sleeping or waking fancies, but you will live like a God among men; for a man living amid immortal Gods, is in no respect like a mortal being.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

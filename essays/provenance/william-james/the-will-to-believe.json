@@ -1,0 +1,29 @@
+{
+ "work": "william-james/the-will-to-believe",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:26659#start=THE%20WILL%20TO%20BELIEVE.%5B1%5D&stop=IS%20LIFE%20WORTH%20LIVING%3F%5B1%5D",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/2/6/6/5/26659/26659-8.txt",
+  "sha256": "71b432054162a377f4aebde3b3625306582dd170e6a79cd1bc6f6253377b68cf",
+  "excerpt": "sources/excerpts/essays/william-james/the-will-to-believe.1.pg.txt",
+  "source_heading": "THE WILL TO BELIEVE.[1]",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "26659",
+  "lines": [
+   426,
+   1296
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9092,
+  "words": 9092,
+  "first_sentence": "In the recently published Life by Leslie Stephen of his brother, Fitz-James, there is an account of a school to which the latter went when he was a boy.",
+  "last_sentence": "If death ends all, we cannot meet death better.”[^5]"
+ },
+ "witnesses": [],
+ "level": 1
+}

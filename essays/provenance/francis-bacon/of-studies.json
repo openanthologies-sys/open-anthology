@@ -1,0 +1,29 @@
+{
+ "work": "francis-bacon/of-studies",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:575#start=Of%20Studies&occurrence=2&stop=Of%20Faction",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/7/575/575.txt",
+  "sha256": "6d24b0b28b793b57e09e95a3e01ca0170d87bd33d0b5725c8590cee920ecc6ab",
+  "excerpt": "sources/excerpts/essays/francis-bacon/of-studies.1.pg.txt",
+  "source_heading": "Of Studies",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "575",
+  "lines": [
+   4279,
+   4326
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 505,
+  "words": 505,
+  "first_sentence": "STUDIES serve for delight, for ornament, and for ability.",
+  "last_sentence": "So every defect of the mind, may have a special receipt."
+ },
+ "witnesses": [],
+ "level": 1
+}

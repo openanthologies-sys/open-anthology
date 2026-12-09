@@ -1,0 +1,30 @@
+{
+ "work": "w-e-b-du-bois/of-our-spiritual-strivings",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:w-e-b-du-bois_the-souls-of-black-folk#of-our-spiritual-strivings",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/w-e-b-du-bois_the-souls-of-black-folk/master/src/epub/text/of-our-spiritual-strivings.xhtml",
+  "sha256": "3329d12a448fb95bfe6a0eb6498dbc6cea4cec07440a16e25b907c52bfa7adf7",
+  "excerpt": "sources/excerpts/essays/w-e-b-du-bois/of-our-spiritual-strivings.1.se.xml",
+  "source_heading": "Of Our Spiritual Strivings",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "w-e-b-du-bois_the-souls-of-black-folk",
+  "file": "text/of-our-spiritual-strivings.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/408",
+   "https://catalog.hathitrust.org/Record/100321385"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3122,
+  "words": 3120,
+  "first_sentence": "Between me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it.",
+  "last_sentence": "And now what I have briefly sketched in large outline let me on coming pages tell again in many ways, with loving emphasis and deeper detail, that men may listen to the striving in the souls of black folk."
+ },
+ "witnesses": [],
+ "level": 1
+}

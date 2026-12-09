@@ -1,0 +1,31 @@
+{
+ "work": "averroes/the-decisive-treatise",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:65708#start=A%20DECISIVE%20DISCOURSE%20ON%20THE%20DELINEATION&occurrence=2&stop=FOOTNOTES",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/6/5/7/0/65708/65708-0.txt",
+  "sha256": "a6285e4d03a365c154a08ef224ba48b86403fa30c2d8637f112a6cbf78600b47",
+  "excerpt": "sources/excerpts/essays/averroes/the-decisive-treatise.1.pg.txt",
+  "source_heading": "A DECISIVE DISCOURSE ON THE DELINEATION",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "65708",
+  "lines": [
+   113,
+   978
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9577,
+  "words": 9577,
+  "first_sentence": "And after: Praise be to God for all His praiseworthy acts, and blessings on Mohammad, His slave, the Pure, the Chosen One and His Apostle.",
+  "last_sentence": "Because it has called the people to the knowledge of God by mediate paths, which are higher than the depressions of the blind followers: and lower than that of the high-sounding Mutakallimun; and has called the learned to their duty of considering fully the principles of Law."
+ },
+ "witnesses": [],
+ "level": 1
+}

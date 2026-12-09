@@ -1,0 +1,32 @@
+{
+ "work": "adam-smith/of-the-division-of-labour",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:adam-smith_the-wealth-of-nations#chapter-1-1",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/adam-smith_the-wealth-of-nations/master/src/epub/text/chapter-1-1.xhtml",
+  "sha256": "bec2105f6e832966ef35001ecd2000b6021aedd814b5490b543b8647c18bfaac",
+  "excerpt": "sources/excerpts/essays/adam-smith/of-the-division-of-labour.1.se.xml",
+  "source_heading": "Of the Division of Labour",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "adam-smith_the-wealth-of-nations",
+  "file": "text/chapter-1-1.xhtml",
+  "dc_source": [
+   "https://oll.libertyfund.org/title/smith-an-inquiry-into-the-nature-and-causes-of-the-wealth-of-nations-cannan-ed-in-2-vols",
+   "https://www.google.com/books/edition/An_Inquiry_Into_the_Nature_and_Causes_of/ogs_AQAAMAAJ"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/adam-smith_the-wealth-of-nations/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "71e66be6b957663f8d47160cf5e9369d48ec438d1d2aa6f79ecc3cf399139f6d"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4814,
+  "words": 4811,
+  "first_sentence": "The greatest improvement[^113] in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is anywhere directed, or applied, seem to have been the effects of the division of labour.",
+  "last_sentence": "…  it may be true, perhaps, that the accommodation of a European prince does not always so much exceed that of an industrious and frugal peasant, as the accommodation of the latter exceeds that of many an African king, the absolute master of the lives and liberties of ten thousand naked savages.[^136]"
+ },
+ "witnesses": [],
+ "level": 1
+}

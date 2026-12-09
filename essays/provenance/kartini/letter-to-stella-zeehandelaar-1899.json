@@ -1,0 +1,31 @@
+{
+ "work": "kartini/letter-to-stella-zeehandelaar-1899",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:34647#start=_Japara%2C%2025%20May%2C%201899._%5B1%5D&end=country%20and%20my%20people.",
+  "format": "pg-text",
+  "options": {
+   "drop_refs": true
+  },
+  "url": "https://gutenberg.pglaf.org/3/4/6/4/34647/34647-0.txt",
+  "sha256": "cbd9a398cb1e9015fd23a9abc33a3760c29b7518559b7f615d3b47d004ca4380",
+  "excerpt": "sources/excerpts/essays/kartini/letter-to-stella-zeehandelaar-1899.1.pg.txt",
+  "source_heading": "_Japara, 25 May, 1899._[1]",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "34647",
+  "lines": [
+   449,
+   684
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 2456,
+  "words": 2456,
+  "first_sentence": "I have longed to make the acquaintance of a “modern girl,” that proud, independent girl who has all my sympathy!",
+  "last_sentence": "I am ready to tell you all that I know about my country and my people."
+ },
+ "witnesses": [],
+ "level": 1
+}

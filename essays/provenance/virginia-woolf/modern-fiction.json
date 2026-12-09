@@ -1,0 +1,29 @@
+{
+ "work": "virginia-woolf/modern-fiction",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:64457#start=_Modern%20Fiction_&stop=_George%20Eliot_",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/4/4/5/64457/64457-0.txt",
+  "sha256": "dad145a67d4ba3aba74e8b173e98e6389982b2e23b94a8d0b32cff881f21358b",
+  "excerpt": "sources/excerpts/essays/virginia-woolf/modern-fiction.1.pg.txt",
+  "source_heading": "_Modern Fiction_",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "64457",
+  "lines": [
+   4812,
+   5298
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 5571,
+  "words": 5571,
+  "first_sentence": "In making any survey, even the freest and loosest, of modern fiction it is difficult not to take it for granted that the modern practice of the art is somehow an improvement upon the old.",
+  "last_sentence": "She could free life from its dependence on facts; with a few touches indicate the spirit of a face so that it needs no body; by speaking of the moor make the wind blow and the thunder roar."
+ },
+ "witnesses": [],
+ "level": 1
+}

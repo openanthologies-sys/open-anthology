@@ -1,0 +1,29 @@
+{
+ "work": "alice-meynell/the-rhythm-of-life",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:1276#start=THE%20RHYTHM%20OF%20LIFE&stop=DECIVILISED",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/1/2/7/1276/1276.txt",
+  "sha256": "ef773d183040e744557a9986cabb9eecdda6ba85be93361ef4e08678eef6878d",
+  "excerpt": "sources/excerpts/essays/alice-meynell/the-rhythm-of-life.1.pg.txt",
+  "source_heading": "THE RHYTHM OF LIFE",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "1276",
+  "lines": [
+   41,
+   144
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1126,
+  "words": 1125,
+  "first_sentence": "If life is not always poetical, it is at least metrical.",
+  "last_sentence": "Their joy is flying away from them on its way home; their life will wax and wane; and if they would be wise, they must wake and rest in its phases, knowing that they are ruled by the law that commands all things—a sun’s revolutions and the rhythmic pangs of maternity."
+ },
+ "witnesses": [],
+ "level": 1
+}

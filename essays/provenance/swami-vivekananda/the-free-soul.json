@@ -1,0 +1,29 @@
+{
+ "work": "swami-vivekananda/the-free-soul",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:72368#start=THE%20FREE%20SOUL&stop=V",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/7/2/3/6/72368/72368-0.txt",
+  "sha256": "4c7e1686e75878dbcc9c1fe86ca0db1c13a4deb496c324bba5d39d8bd73f98a6",
+  "excerpt": "sources/excerpts/essays/swami-vivekananda/the-free-soul.1.pg.txt",
+  "source_heading": "THE FREE SOUL",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "72368",
+  "lines": [
+   1373,
+   1765
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 4802,
+  "words": 4802,
+  "first_sentence": "We have seen that the analysis of the _Sânkhyas_ stops with the duality of existence, Nature and souls.",
+  "last_sentence": "“I am Existence-Absolute, Knowledge-Absolute, Bliss-Absolute; I am He; I am He.”"
+ },
+ "witnesses": [],
+ "level": 1
+}

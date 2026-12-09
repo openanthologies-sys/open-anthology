@@ -9,7 +9,26 @@ from pathlib import Path
 from . import anthology, check
 
 
+def cmd_build_essays(args: argparse.Namespace) -> int:
+    from . import essays
+
+    book = essays.load(args.source or essays.ESSAYS, args.territory or "us", args.selection)
+    epub = essays.build(book, args.out)
+    words = sum(w.words for w in book.works)
+    print(f"Built {epub}  ({len(book.works)} works, {len(book.authors)} authors, {words:,} words, "
+          f"territory={book.config['territory']})")
+    for w, why in book.excluded:
+        print(f"  excluded {w.author}/{w.slug}: {why}")
+    if args.check:
+        return _check(epub)
+    return 0
+
+
 def cmd_build(args: argparse.Namespace) -> int:
+    if args.book == "essays":
+        return cmd_build_essays(args)
+    args.source = args.source or Path("anthology")
+    args.territory = args.territory or "life70"
     anth = anthology.load(args.source, args.territory, args.selection)
     epub = anthology.build(anth, args.out)
     poems = anth.poems
@@ -191,6 +210,79 @@ def cmd_poets(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_essays(args: argparse.Namespace) -> int:
+    from . import essay_canon, essay_import
+    from .fetch import Fetcher
+
+    f = Fetcher(offline=args.offline)
+    if args.action == "people":
+        essay_canon.sync_people(f)
+        return 0
+    if args.action == "signals":
+        for num, n in essay_canon.write_anthology_signals(f).items():
+            print(f"pg{num}: {n} contents lines")
+        return 0
+    if args.action == "longlist":
+        entries = essay_canon.load_locators()
+        people = essay_import.people_index()
+        results = {e["id"]: essay_import.dry_run(e, f, people) for e in entries if e.get("copy_text")}
+        rows = essay_canon.longlist_rows(entries, results, people)
+        essay_canon.write_longlist(rows)
+        counts = {}
+        for r in rows:
+            counts[r["status"]] = counts.get(r["status"], 0) + 1
+        print(f"{len(rows)} leads: " + ", ".join(f"{n} {s}" for s, n in sorted(counts.items())))
+        for r in rows:
+            if r["status"] == "error":
+                print(f"  {r['id']}: {r['reason']}")
+        return 0
+    if args.action == "report":
+        from . import essays_report
+
+        print(essays_report.write_report())
+        return 0
+    if args.action == "select":
+        sel, problems = essay_canon.select(essay_canon.read_csv(essay_canon.LONGLIST))
+        essay_canon.write_selection(sel)
+        short = set(essay_canon.short_pieces())
+        print(f"{len(sel)} works ({len(sel) - len(short)} essays, {len(short)} short pieces counted as "
+              f"{essay_canon.SHORT_WEIGHT}), {len({r['author'] for r in sel})} authors, "
+              f"{sum(int(r['words']) for r in sel)} words")
+        for name, n, lo, hi in essay_canon.coverage(sel, short):
+            print(f"  {name}: {n}" + (f" (floor {lo})" if lo is not None else "") + (f" (ceiling {hi})" if hi is not None else ""))
+        for p in problems:
+            print("  PROBLEM " + p)
+        return 1 if problems else 0
+    entries = [e for e in essay_canon.load_locators() if e.get("copy_text") and not e.get("status")]
+    if args.action == "import" and not args.ids and essay_canon.SELECTION.exists():
+        chosen = {r["id"] for r in essay_canon.read_csv(essay_canon.SELECTION)}  # import the hundred
+        entries = [e for e in entries if e["id"] in chosen]
+    if args.ids:
+        entries = [e for e in entries if e["id"] in args.ids or e["id"].split("/")[0] in args.ids]
+    people = essay_import.people_index()
+    bad = 0
+    for e in entries:
+        if args.action == "check":
+            r = essay_import.dry_run(e, f, people)
+            if "error" in r or r.get("problems"):
+                bad += 1
+            print(f"{r['id']}: {r.get('words', '?')} words, level {r.get('level', '?')}"
+                  + (f"  ERROR {r['error']}" if "error" in r else "")
+                  + "".join("\n    PROBLEM " + p for p in r.get("problems", [])))
+            if args.verbose and "first" in r:
+                print("    heading: " + r["heading"] + "\n    first: " + r["first"] + "\n    last:  " + r["last"]
+                      + "\n    facts: " + str(r.get("facts")))
+        elif args.action == "import":
+            try:
+                rec = essay_import.import_entry(e, f, people)
+                print(f"{e['id']}: level {rec['level']}, {rec['sanity']['words']} words"
+                      + ("" if rec["sanity"]["ok"] else f"  SANITY {rec['sanity']['problems']}"))
+            except Exception as ex:
+                bad += 1
+                print(f"{e['id']}: FAILED {ex}")
+    return 1 if bad else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -198,13 +290,16 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="command", required=True)
 
     b = sub.add_parser("build", help="build the anthology EPUB")
-    b.add_argument("source", nargs="?", type=Path, default=Path("anthology"))
+    b.add_argument("source", nargs="?", type=Path, default=None, help="book folder (default: anthology/ or essays/)")
     b.add_argument("-o", "--out", type=Path, default=Path("build"))
+    b.add_argument("--book", choices=["poetry", "essays"], default="poetry",
+                   help="poetry (default) = the anthology in anthology/; essays = the essays book in essays/")
     b.add_argument(
         "--territory",
         choices=["life70", "us", "world"],
-        default="life70",
-        help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70",
+        default=None,
+        help="life70 = PD in the US and under life+70; us = PD in the US only; world = old name for life70 "
+             "(default: life70 for poetry, us for essays)",
     )
     b.add_argument("--check", action="store_true", help="run checks after building")
     b.add_argument("--selection", type=Path, help="selection file, e.g. selections/core.toml")
@@ -285,6 +380,13 @@ def main(argv: list[str] | None = None) -> int:
     ps.add_argument("--offline", action="store_true")
     ps.add_argument("--write-files", action="store_true", help="also regenerate anthology/poets/*.md")
     ps.set_defaults(func=cmd_poets)
+
+    es = sub.add_parser("essays", help="essays book: people sync, signals, check locators, longlist, select, import")
+    es.add_argument("action", choices=["people", "signals", "check", "longlist", "select", "import", "report"])
+    es.add_argument("ids", nargs="*", help="work ids or author slugs (default: all located)")
+    es.add_argument("--offline", action="store_true")
+    es.add_argument("-v", "--verbose", action="store_true")
+    es.set_defaults(func=cmd_essays)
 
     args = ap.parse_args(argv)
     return args.func(args)

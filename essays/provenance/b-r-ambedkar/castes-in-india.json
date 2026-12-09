@@ -1,0 +1,29 @@
+{
+ "work": "b-r-ambedkar/castes-in-india",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:63231#start=Many%20of%20us%2C%20I%20dare%20say%2C%20have%20witnessed%20local%2C%20national%2C%20or%20international&end=be%20untenable%20I%20shall%20be%20equally%20willing%20to%20give%20it%20up.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/6/3/2/3/63231/63231-0.txt",
+  "sha256": "89a94e7847e0f729b63954a7e9a101b6546468802beff2b477e3637702b04810",
+  "excerpt": "sources/excerpts/essays/b-r-ambedkar/castes-in-india.1.pg.txt",
+  "source_heading": "Many of us, I dare say, have witnessed local, national, or international",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "63231",
+  "lines": [
+   66,
+   920
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9428,
+  "words": 9428,
+  "first_sentence": "Many of us, I dare say, have witnessed local, national, or international expositions of material objects that make up the sum total of human civilization.",
+  "last_sentence": "To conclude, while I am ambitious to advance a Theory of Caste, if it can be shown to be untenable I shall be equally willing to give it up."
+ },
+ "witnesses": [],
+ "level": 1
+}

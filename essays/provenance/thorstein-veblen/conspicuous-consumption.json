@@ -1,0 +1,30 @@
+{
+ "work": "thorstein-veblen/conspicuous-consumption",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:thorstein-veblen_the-theory-of-the-leisure-class#chapter-4",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/thorstein-veblen_the-theory-of-the-leisure-class/master/src/epub/text/chapter-4.xhtml",
+  "sha256": "bf44aa803eef260f4c29f7c72d3f2dd79558a4f7c2f6ec72901c02602884cb92",
+  "excerpt": "sources/excerpts/essays/thorstein-veblen/conspicuous-consumption.1.se.xml",
+  "source_heading": "Conspicuous Consumption",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "thorstein-veblen_the-theory-of-the-leisure-class",
+  "file": "text/chapter-4.xhtml",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/833",
+   "https://archive.org/details/theoryofleisurec01vebl"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8950,
+  "words": 8950,
+  "first_sentence": "In what has been said of the evolution of the vicarious leisure class and its differentiation from the general body of the working classes, reference has been made to a further division of labour—that between the different servant classes.",
+  "last_sentence": "…  absent from the utility of any article or of any service, however obviously its prime purpose and chief element is conspicuous waste; and it would be only less hazardous to assert of any primarily useful product that the element of waste is in no way concerned in its value, immediately or remotely."
+ },
+ "witnesses": [],
+ "level": 1
+}

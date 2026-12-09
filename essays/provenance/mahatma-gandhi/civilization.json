@@ -1,0 +1,29 @@
+{
+ "work": "mahatma-gandhi/civilization",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:40461#start=CHAPTER%20VI&stop=CHAPTER%20VII",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/4/0/4/6/40461/40461-0.txt",
+  "sha256": "936e059b21770b82795ee0d9e35bc72bb0cddbd00032703c44b726534a7175a3",
+  "excerpt": "sources/excerpts/essays/mahatma-gandhi/civilization.1.pg.txt",
+  "source_heading": "CHAPTER VI",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "40461",
+  "lines": [
+   786,
+   904
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 1169,
+  "words": 1169,
+  "first_sentence": "READER: Now you will have to explain what you mean by civilization.",
+  "last_sentence": "Civilization is not an incurable disease, but it should never be forgotten that the English people are at present afflicted by it."
+ },
+ "witnesses": [],
+ "level": 1
+}

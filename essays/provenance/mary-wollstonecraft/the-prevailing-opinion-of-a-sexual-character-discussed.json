@@ -1,0 +1,29 @@
+{
+ "work": "mary-wollstonecraft/the-prevailing-opinion-of-a-sexual-character-discussed",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:3420#start=CHAPTER%202.&stop=CHAPTER%203.",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/4/2/3420/3420.txt",
+  "sha256": "6af3a7ac244acae04aca16e8ee2972294d30769b91ddb26c8cf70a119663d177",
+  "excerpt": "sources/excerpts/essays/mary-wollstonecraft/the-prevailing-opinion-of-a-sexual-character-discussed.1.pg.txt",
+  "source_heading": "CHAPTER 2.",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "3420",
+  "lines": [
+   1327,
+   2198
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 8354,
+  "words": 8354,
+  "first_sentence": "To account for, and excuse the tyranny of man, many ingenious arguments have been brought forward to prove, that the two sexes, in the acquirement of virtue, ought to aim at attaining a very different character:  or, to speak explicitly, women are not allowed to have sufficient strength of mind to a …",
+  "last_sentence": "I shall not pursue this argument any further than to establish an obvious inference, that as sound politics diffuse liberty, mankind, including woman, will become more wise and virtuous."
+ },
+ "witnesses": [],
+ "level": 1
+}

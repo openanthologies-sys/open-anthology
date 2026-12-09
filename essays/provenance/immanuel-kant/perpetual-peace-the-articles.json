@@ -1,0 +1,29 @@
+{
+ "work": "immanuel-kant/perpetual-peace-the-articles",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:50922#start=_FIRST%20SECTION_&stop=FIRST%20SUPPLEMENT",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/5/0/9/2/50922/50922-0.txt",
+  "sha256": "44b6b22160c7c44cd9695db7286884a5fb716783193c8cef370be1e8621d6a8b",
+  "excerpt": "sources/excerpts/essays/immanuel-kant/perpetual-peace-the-articles.1.pg.txt",
+  "source_heading": "_FIRST SECTION_",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "50922",
+  "lines": [
+   3104,
+   4130
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9862,
+  "words": 9862,
+  "first_sentence": "1.—“No treaty of peace shall be regarded as valid, if made with the secret reservation of material for a future war.”",
+  "last_sentence": "For only by endeavouring to fulfil the conditions laid down by this cosmopolitan law can we flatter ourselves that we are gradually approaching that ideal."
+ },
+ "witnesses": [],
+ "level": 1
+}

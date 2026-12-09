@@ -1,0 +1,32 @@
+{
+ "work": "pierre-joseph-proudhon/what-is-property-method-and-revolution",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "se:pierre-joseph-proudhon_what-is-property_benjamin-tucker#chapter-1-1",
+  "format": "se-xml",
+  "options": {},
+  "url": "https://raw.githubusercontent.com/standardebooks/pierre-joseph-proudhon_what-is-property_benjamin-tucker/master/src/epub/text/chapter-1-1.xhtml",
+  "sha256": "82f0271eb623414703fe66fea2b3c4c0ef0833a00230ddae4bf09cc54b676ea6",
+  "excerpt": "sources/excerpts/essays/pierre-joseph-proudhon/what-is-property-method-and-revolution.1.se.xml",
+  "source_heading": "I",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "repo": "pierre-joseph-proudhon_what-is-property_benjamin-tucker",
+  "file": "text/chapter-1-1.xhtml",
+  "dc_source": [
+   "https://en.wikisource.org/wiki/What_is_Property%3F",
+   "https://archive.org/details/what-is-property"
+  ],
+  "endnotes_url": "https://raw.githubusercontent.com/standardebooks/pierre-joseph-proudhon_what-is-property_benjamin-tucker/master/src/epub/text/endnotes.xhtml",
+  "endnotes_sha256": "e7f54dc66f726ddcf06600217dd65ff860091e2dfc1b064756ad223836ef1f92"
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 9542,
+  "words": 9542,
+  "first_sentence": "Method pursued in this work.—The idea of a revolution.",
+  "last_sentence": "May I, in this momentous struggle, carry into all hearts the light with which I am filled; and show, by the success of my argument, that equality failed to conquer by the sword only that it might conquer by the pen!"
+ },
+ "witnesses": [],
+ "level": 1
+}

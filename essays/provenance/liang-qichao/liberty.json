@@ -1,0 +1,38 @@
+{
+ "work": "liang-qichao/liberty",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "wikisource:Gems of Chinese Literature/Liang Ch‘i-ch‘ao-Liberty@6559035",
+  "format": "ws-html",
+  "options": {},
+  "url": "https://en.wikisource.org/w/index.php?title=Gems+of+Chinese+Literature%2FLiang+Ch%E2%80%98i-ch%E2%80%98ao-Liberty&oldid=6559035",
+  "sha256": "63d14af90cd0c7cc78fdba15694019536f2ec079de2c9ac7bc63bb1af9a823e2",
+  "excerpt": "sources/excerpts/essays/liang-qichao/liberty.1.ws.html",
+  "source_heading": "Liang Ch‘i-ch‘ao-Liberty",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "revid": "6559035",
+  "page": "Gems of Chinese Literature/Liang Ch‘i-ch‘ao-Liberty",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Gems of Chinese literature (1922).djvu/292",
+   "Page:Gems of Chinese literature (1922).djvu/294",
+   "Page:Gems of Chinese literature (1922).djvu/295",
+   "Page:Gems of Chinese literature (1922).djvu/296"
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 682,
+  "words": 682,
+  "first_sentence": "“Without Liberty, better die.”",
+  "last_sentence": "Viewed in this light, I ask you, “who are they who enjoy liberty,[^1]―the people of China, or the people of other nations?”"
+ },
+ "witnesses": [],
+ "level": 1
+}

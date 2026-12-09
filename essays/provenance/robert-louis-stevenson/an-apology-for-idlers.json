@@ -1,0 +1,29 @@
+{
+ "work": "robert-louis-stevenson/an-apology-for-idlers",
+ "normalizer": "1",
+ "copy_text": {
+  "locator": "gutenberg:386#start=AN%20APOLOGY%20FOR%20IDLERS&stop=ORDERED%20SOUTH",
+  "format": "pg-text",
+  "options": {},
+  "url": "https://gutenberg.pglaf.org/3/8/386/386-0.txt",
+  "sha256": "efd643a8c579304a9f134c7726acdc73d25be50338fae1d0bd522facc425b3dd",
+  "excerpt": "sources/excerpts/essays/robert-louis-stevenson/an-apology-for-idlers.1.pg.txt",
+  "source_heading": "AN APOLOGY FOR IDLERS",
+  "proofread": "Project Gutenberg transcription (proofread source under plan E4)",
+  "ebook": "386",
+  "lines": [
+   1620,
+   1952
+  ]
+ },
+ "sanity": {
+  "ok": true,
+  "problems": [],
+  "source_words": 3697,
+  "words": 3697,
+  "first_sentence": "“JOHNSON: That is, sir, because others being busy, we want company; but if we were idle, there would be no growing weary; we should all entertain one another.”",
+  "last_sentence": "The ends for which they give away their priceless youth, for all they know, may be chimerical or hurtful; the glory and riches they expect may never come, or may find them indifferent; and they and the world they inhabit are so inconsiderable that the mind freezes at the thought."
+ },
+ "witnesses": [],
+ "level": 1
+}
