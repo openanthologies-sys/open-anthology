@@ -54,6 +54,7 @@ class BookMeta:
     rights: str = ""
     description: str = ""
     subjects: list[str] = field(default_factory=list)
+    cover_id: str = ""  # manifest id of the cover image, for the EPUB 2 <meta name="cover"/> fallback
 
 
 def xhtml_page(title: str, body: str, lang: str = "en", css: str = "style.css") -> bytes:
@@ -68,13 +69,25 @@ def xhtml_page(title: str, body: str, lang: str = "en", css: str = "style.css") 
     ).encode("utf-8")
 
 
-def _modified() -> str:
+def build_epoch() -> int:
+    """Timestamp for a reproducible build: SOURCE_DATE_EPOCH, else the last commit's time."""
     epoch = os.environ.get("SOURCE_DATE_EPOCH")
-    now = (
-        datetime.datetime.fromtimestamp(int(epoch), datetime.timezone.utc)
-        if epoch
-        else datetime.datetime.now(datetime.timezone.utc)
-    )
+    if epoch:
+        return int(epoch)
+    try:
+        import subprocess
+
+        out = subprocess.run(["git", "log", "-1", "--format=%ct"], capture_output=True, text=True,
+                             cwd=os.path.dirname(__file__), timeout=10)
+        if out.returncode == 0 and out.stdout.strip():
+            return int(out.stdout.strip())
+    except (OSError, ValueError, subprocess.SubprocessError):
+        pass
+    return 1767225600  # 2026-01-01T00:00:00Z
+
+
+def _modified() -> str:
+    now = datetime.datetime.fromtimestamp(build_epoch(), datetime.timezone.utc)
     return now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
@@ -100,6 +113,8 @@ def _opf(meta: BookMeta, items: list[Item]) -> str:
             md.append(f"<dc:{tag}>{escape(value)}</dc:{tag}>")
     md += [f"<dc:subject>{escape(s)}</dc:subject>" for s in meta.subjects]
     md.append(f'<meta property="dcterms:modified">{_modified()}</meta>')
+    if meta.cover_id:
+        md.append(f'<meta name="cover" content="{escape(meta.cover_id)}"/>')  # Kindle, Calibre
 
     manifest = [
         '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
@@ -210,14 +225,26 @@ def write_epub(
     landmarks: list[Landmark],
 ) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
+    # Reproducible: fixed timestamp and permissions on every entry, fixed order.
+    stamp = datetime.datetime.fromtimestamp(max(build_epoch(), 315532800), datetime.timezone.utc).timetuple()[:6]
+
+    def entry(name: str, data, method: int) -> tuple[zipfile.ZipInfo, bytes]:
+        info = zipfile.ZipInfo(name, date_time=stamp)
+        info.compress_type = method
+        info.external_attr = 0o644 << 16
+        info.create_system = 0
+        return info, data.encode("utf-8") if isinstance(data, str) else data
+
     with zipfile.ZipFile(path, "w") as z:
         # The mimetype entry must come first and be stored uncompressed.
-        z.writestr(zipfile.ZipInfo("mimetype"), b"application/epub+zip", zipfile.ZIP_STORED)
+        z.writestr(*entry("mimetype", b"application/epub+zip", zipfile.ZIP_STORED))
         deflate = zipfile.ZIP_DEFLATED
-        z.writestr("META-INF/container.xml", CONTAINER, deflate)
-        z.writestr("OEBPS/content.opf", _opf(meta, items), deflate)
-        z.writestr("OEBPS/nav.xhtml", _nav(meta, toc, landmarks), deflate)
-        z.writestr("OEBPS/toc.ncx", _ncx(meta, toc), deflate)
+        z.writestr(*entry("META-INF/container.xml", CONTAINER, deflate))
+        z.writestr(*entry("OEBPS/content.opf", _opf(meta, items), deflate))
+        z.writestr(*entry("OEBPS/nav.xhtml", _nav(meta, toc, landmarks), deflate))
+        z.writestr(*entry("OEBPS/toc.ncx", _ncx(meta, toc), deflate))
         for it in items:
-            z.writestr(f"OEBPS/{it.href}", it.data, deflate)
+            # images are already compressed: store them byte for byte
+            method = zipfile.ZIP_STORED if it.media_type.startswith("image/") else deflate
+            z.writestr(*entry(f"OEBPS/{it.href}", it.data, method))
     return path

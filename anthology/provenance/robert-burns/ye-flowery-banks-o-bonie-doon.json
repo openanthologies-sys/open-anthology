@@ -1,0 +1,149 @@
+{
+ "poem": "robert-burns/ye-flowery-banks-o-bonie-doon",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/The Banks o' Doon (2)@14229692#start=Ye%20flowery%20banks%20o%27%20bonie%20Doon%2C&end=But%20left%20the%20thorn%20wi%27%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14229692&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e0cb4bfb6e086b7e13f0be17a678c670429ed11f86d5ec2d2e2fe927ab360b9f",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-burns/ye-flowery-banks-o-bonie-doon.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Ye flowery banks o’ bonie Doon",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/285"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FThe+Banks+o%27+Doon+%282%29&oldid=14229692"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20sae%20was%20pu%E2%80%99d%20or%E2%80%99%20noon.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-burns/ye-flowery-banks-o-bonie-doon.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 6,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "1:bonie->bonnie",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Ye flowery banks o’ bonie Doon,",
+     "witness_text": "Ye flowery banks o’ bonnie Doon,",
+     "status": "open"
+    },
+    {
+     "key": "5:bonie->bonnie",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Thou’ll break my heart, thou bonie bird,",
+     "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+     "status": "open"
+    },
+    {
+     "key": "9:Thou’lt->Thou’ll",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Thou’lt",
+     "witness": "Thou’ll",
+     "copy_text": "Thou’lt break my heart, thou bonie bird,",
+     "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+     "status": "open"
+    },
+    {
+     "key": "9:bonie->bonnie",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Thou’lt break my heart, thou bonie bird,",
+     "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+     "status": "open"
+    },
+    {
+     "key": "13:bonie->bonnie",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Aft hae I rov’d by bonie Doon,",
+     "witness_text": "Aft hae I roved by bonnie Doon,",
+     "status": "open"
+    },
+    {
+     "key": "15:love,->luve,",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "love,",
+     "witness": "luve,",
+     "copy_text": "And ilka bird sang o’ its love,",
+     "witness_text": "And ilka bird sang o’ its luve,",
+     "status": "open"
+    },
+    {
+     "key": "18:Frae off its thorny tree;->Upon a morn in June;",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "Frae off its thorny tree;",
+     "witness": "Upon a morn in June;",
+     "copy_text": "Frae off its thorny tree;",
+     "witness_text": "Upon a morn in June;",
+     "status": "open"
+    },
+    {
+     "key": "19:my fause luver staw my rose, But left->sae I flourish’d on",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "my fause luver staw my rose, But left",
+     "witness": "sae I flourish’d on",
+     "copy_text": "And my fause luver staw my rose,",
+     "witness_text": "And sae I flourish’d on the morn,",
+     "status": "open"
+    },
+    {
+     "key": "20:thorn wi’ me.->morn, And sae was pu’d or’ noon.",
+     "copy_line": 20,
+     "witness_line": 19,
+     "copy": "thorn wi’ me.",
+     "witness": "morn, And sae was pu’d or’ noon.",
+     "copy_text": "But left the thorn wi’ me.",
+     "witness_text": "And sae I flourish’d on the morn,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

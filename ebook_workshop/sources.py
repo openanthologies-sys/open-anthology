@@ -7,8 +7,10 @@ Both are UTF-8 text files with a small front-matter block::
     ---
     body
 
-Poet files (``anthology/poets/<slug>.md``): the body is the headnote, one paragraph
-per blank-line-separated block.
+Poet files (``anthology/poets/<slug>.md``): front matter generated from Wikidata
+(``ebook poets sync``); the body is empty or holds a quotation extracted by locator from a
+public-domain reference work (``note_locator``, ``note_author``, ``note_year``). The project
+writes no prose about poets.
 
 Poem files (``anthology/poems/<poet-slug>/<poem-slug>.txt``): the body is the verse.
 One verse line per text line; a blank line separates stanzas; leading spaces are kept
@@ -49,6 +51,14 @@ def split_front_matter(text: str, path: Path) -> tuple[dict[str, str], str]:
     return meta, text[end + len("\n---\n"):]
 
 
+def _line_number(value: str | None, path: Path) -> int | None:
+    if not value:
+        return None
+    if not str(value).strip().isdigit() or int(value) < 1:
+        raise SourceError(path, f"first_line_number: expected a positive whole number, got {value!r}")
+    return int(value)
+
+
 def _year(value: str | None, path: Path, key: str) -> int | None:
     if not value:
         return None
@@ -71,6 +81,21 @@ class Line:
     indent: int = 0  # number of leading spaces in the source
 
 
+def _list(value: str | None) -> list[str]:
+    return [v.strip() for v in (value or "").split(",") if v.strip()]
+
+
+def _level(value: str | None, path: Path) -> int:
+    value = (value or "").strip().lower()
+    if not value or value in {"no", "false", "n", "0"}:
+        return 0
+    if value in TRUE_WORDS - {"1"}:
+        return 1
+    if value in {"1", "2", "3"}:
+        return int(value)
+    raise SourceError(path, f"verified: expected a level 0-3, got {value!r}")
+
+
 @dataclass
 class Poem:
     slug: str
@@ -83,7 +108,22 @@ class Poem:
     collection: str = ""
     source: str = ""
     source_url: str = ""
-    verified: bool = False
+    verified: int = 0  # verification level 0-3 (expansion plan §3.5)
+    copy_text: str = ""  # locator of the copy-text
+    edition: str = ""  # citation of the print edition the text follows
+    edition_year: int | None = None
+    wikidata: str = ""
+    forms: list[str] = field(default_factory=list)
+    themes: list[str] = field(default_factory=list)
+    tier: str = ""
+    published_exact: bool = False  # True when `published` comes from a cited source, not an upper bound
+    pub_evidence: str = ""  # the source of `published` (wikidata:Q.. P577, a title-page URL, ...)
+    basis_published: int | None = None
+    basis_editor_died: int | None = None
+    # an excerpt (plan §1.6): the whole work's title, and the line number in the whole work of the
+    # excerpt's first line (computed by code from the copy-text), shown in the margin every ten lines
+    excerpt_of: str = ""
+    first_line_number: int | None = None
     path: Path | None = None
 
     @property
@@ -99,9 +139,20 @@ class Poet:
     born: int
     died: int | None
     dates: str
-    bio: list[str]
+    bio: list[str]  # extracted quotation paragraphs (may be empty)
     poems: list[Poem] = field(default_factory=list)
     path: Path | None = None
+    wikidata: str = ""
+    description: str = ""
+    birthplace: str = ""
+    deathplace: str = ""
+    anonymous: bool = False
+    note_author: str = ""
+    note_year: str = ""
+    note_locator: str = ""
+    enwiki: str = ""
+    wikisource: str = ""
+    meta: dict[str, str] = field(default_factory=dict)
 
     @property
     def file(self) -> str:
@@ -130,13 +181,14 @@ def load_poet(path: Path) -> Poet:
     name = meta.get("name") or ""
     if not name:
         raise SourceError(path, "'name' is required")
-    born = _year(meta.get("born"), path, "born")
+    born = _year(meta.get("born") or meta.get("sort_year"), path, "born")
     if born is None:
-        raise SourceError(path, "'born' is required (used for chronological order)")
+        raise SourceError(path, "'born' (or 'sort_year' for anonymous work) is required for ordering")
     died = _year(meta.get("died"), path, "died")
     parts = name.rsplit(" ", 1)
     default_sort = f"{parts[1]}, {parts[0]}" if len(parts) == 2 else name
-    dates = meta.get("dates") or f"{born}–{died if died is not None else ''}"
+    anonymous = meta.get("anonymous", "").lower() in TRUE_WORDS
+    dates = meta.get("dates") or ("" if anonymous else f"{born}–{died if died is not None else ''}")
     bio = [" ".join(p.split()) for p in re.split(r"\n\s*\n", body.strip()) if p.strip()]
     return Poet(
         slug=_slug(path),
@@ -147,6 +199,17 @@ def load_poet(path: Path) -> Poet:
         dates=dates,
         bio=bio,
         path=path,
+        wikidata=meta.get("wikidata", ""),
+        description=meta.get("description", ""),
+        birthplace=meta.get("birthplace", ""),
+        deathplace=meta.get("deathplace", ""),
+        anonymous=anonymous,
+        note_author=meta.get("note_author", ""),
+        note_year=meta.get("note_year", ""),
+        note_locator=meta.get("note_locator", ""),
+        enwiki=meta.get("enwiki", ""),
+        wikisource=meta.get("wikisource", ""),
+        meta=meta,
     )
 
 
@@ -169,6 +232,19 @@ def load_poem(path: Path, poet_slug: str) -> Poem:
         collection=meta.get("collection", ""),
         source=meta.get("source", ""),
         source_url=meta.get("source_url", ""),
-        verified=meta.get("verified", "").lower() in TRUE_WORDS,
+        verified=_level(meta.get("verified"), path),
+        copy_text=meta.get("copy_text", ""),
+        edition=meta.get("edition", ""),
+        edition_year=_year(meta.get("edition_year"), path, "edition_year"),
+        wikidata=meta.get("wikidata", ""),
+        forms=_list(meta.get("forms")),
+        themes=_list(meta.get("themes")),
+        tier=meta.get("tier", ""),
+        published_exact=meta.get("pub_evidence", "").startswith("wikidata:"),
+        pub_evidence=meta.get("pub_evidence", ""),
+        basis_published=_year(meta.get("basis_published"), path, "basis_published"),
+        basis_editor_died=_year(meta.get("basis_editor_died"), path, "basis_editor_died"),
+        excerpt_of=meta.get("excerpt_of", ""),
+        first_line_number=_line_number(meta.get("first_line_number"), path),
         path=path,
     )

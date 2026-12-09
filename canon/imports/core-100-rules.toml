@@ -1,0 +1,163 @@
+# Copy-texts moved up the rung order before rule 2 (docs/expansion-plan.md §3.4 rules 1-3), and
+# Dickinson's Because I could not stop for Death in place of Auld Robin Gray (selection swap).
+# Anchors are source lines copied by code; the earlier copy-text becomes a witness.
+
+[[poem]]
+poet = "clement-clarke-moore"
+work_id = "clement-clarke-moore/a-vtstt-from-st-nicholas"  # the canon's work id (works.csv), typo and all
+slug = "a-visit-from-st-nicholas"
+copy = "wikisource:Poems (Moore)/A visit from St. Nicholas@7325477#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good%20night.%22"
+witnesses = ["wikisource:Selections from the American Poets/A Visit from St. Nicholas@14890062#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night%21%22", "gutenberg:2619#start=%27Twas%20the%20night%20before%20Christmas%2C%20when%20all%20through%20the%20house&end=%22Happy%20Christmas%20to%20all%2C%20and%20to%20all%20a%20good-night.%22"]
+wikidata = "Q1704645"
+published = 1823
+pub_evidence = "wikidata:Q1704645 P577"
+tier = "core"
+
+[[poem]]
+poet = "wallace-stevens"
+work_id = "wallace-stevens/sunday-morning-i-v"
+slug = "complacencies-of-the-peignoir-and-late"
+copy = "wikisource:Harmonium (Stevens)/Sunday Morning@15825730#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=Downward%20to%20darkness%2C%20on%20extended%20wings."
+witnesses = ["wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@113-115#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest.", "gutenberg:65807#start=Complacencies%20of%20the%20peignoir%2C%20and%20late&end=The%20dew%20upon%20their%20feet%20shall%20manifest."]
+wikidata = "Q7639465"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu"
+tier = "core"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/the-raven"
+slug = "the-raven"
+copy = "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/The Raven@14833620#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Shall%20be%20lifted%E2%80%94nevermore%21"
+witnesses = ["gutenberg:17192#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Shall%20be%20lifted--nevermore%21&title=THE%20RAVEN.", "gutenberg:1065#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Shall%20be%20lifted%E2%80%94nevermore%21", "gutenberg:25525#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Published%201845."]
+wikidata = "Q22726"
+published = "1845"
+pub_evidence = "wikidata:Q22726 P577"
+tier = "core"
+
+[[poem]]
+poet = "edmund-spenser"
+work_id = "edmund-spenser/prothalamion"
+slug = "calm-was-the-day-and-through-the-trembling"
+copy = "wspages:Works of Edmund Spenser - 1857.djvu@452-454#start=Calme%20was%20the%20day%2C%20and%20through%20the%20trembling%20ayre&end=Sweet%20Themmes%21%20runne%20softly%2C%20till%20I%20end%20my%20song.&end_occurrence=5&title=PROTHALAMION%3A"
+witnesses = ["wspages:Golden Treasury of English Songs and Lyrics.djvu@47-51#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&end_occurrence=9", "gutenberg:19221#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&occurrence=1&end_occurrence=8", "gutenberg:66619#start=Calme%20was%20the%20day%2C%20and%20through%20the%20trembling%20ayre&end=Sweete%20Themmes%21%20runne%20softly%2C%20till%20I%20end%20my%20Song.&end_occurrence=8"]
+tier = "core"
+
+[[poem]]
+poet = "george-wither"
+work_id = "george-wither/the-lovers-resolution"
+slug = "shall-i-wasting-in-despair"
+copy = "wspages:Breton Wither Browne.djvu@42-43#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be."
+title = "The Lover’s Resolution"
+title_evidence = "the Oxford Book of English Verse (1900), no. 237 (PG #66619; canon/signals/pg66619-obev.csv)"
+witnesses = ["gutenberg:22001#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be.", "wspages:Golden Treasury of English Songs and Lyrics.djvu@99-100#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:66619#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:19221#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F", "gutenberg:2620#start=Shall%20I%2C%20wasting%20in%20despair%2C&end=What%20care%20I%20for%20whom%20she%20be%3F"]
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"  # printed by 1861 in the Golden Treasury, now a witness
+tier = "core"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/tam-o-shanter"
+slug = "tam-o-shanter"
+copy = "wikisource:The Poetical Works of Robert Burns/Tam O'Shanter@13702094#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%27%20Shanter%27s%20mare."
+witnesses = ["gutenberg:18500#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20O%27%20Shanter%27s%20mare.&title=TAM%20O%27%20SHANTER.", "gutenberg:1279#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20o%E2%80%99%20Shanter%E2%80%99s%20mare.", "gutenberg:75462#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tom%20o%E2%80%99%20Shanter%E2%80%99s%20mare."]
+wikidata = "Q3980542"
+published = "1791"
+pub_evidence = "wikidata:Q3980542 P577"
+tier = "core"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/highland-mary"
+slug = "highland-mary"
+copy = "wikisource:The Poetical Works of Robert Burns/Highland Mary@14692777#start=Ye%20banks%2C%20and%20braes%2C%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary."
+witnesses = ["wikisource:Five excellent love songs/Highland Mary@14778421#start=Ye%20banks%20and%20braes%2C%20and%20streams%20around&end=shall%20live%20my%20Highland%20Mary", "gutenberg:66619#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.", "gutenberg:19221#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary.&occurrence=1", "gutenberg:2620#start=Ye%20banks%20and%20braes%20and%20streams%20around&end=Shall%20live%20my%20Highland%20Mary."]
+wikidata = "Q5758894"
+published = 1811
+pub_evidence = "by 1811: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AFive_excellent_love_songs.pdf"
+tier = "core"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/ae-fond-kiss"
+slug = "ae-fond-kiss"
+copy = "wikisource:The Poetical Works of Robert Burns/Farewell to Nancy@14637908#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%21&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&end_occurrence=2"
+title = "Ae Fond Kiss"
+title_evidence = "the Oxford Book of English Verse (1900), no. 499 (PG #66619; canon/signals/pg66619-obev.csv)"
+witnesses = ["wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2"]
+wikidata = "Q15726350"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+tier = "core"
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/the-scholar-gipsy"
+slug = "the-scholar-gipsy"
+copy = "wikisource:The poetical works of Matthew Arnold/The Scholar-Gypsy@16360959#start=Go%2C%20for%20they%20call%20you%2C%20shepherd%2C%20from%20the%20hill%3B&end=And%20on%20the%20beach%20undid%20his%20corded%20bales."
+witnesses = ["gutenberg:27739#start=Go%2C%20for%20they%20call%20you%2C%20shepherd%2C%20from%20the%20hill%3B&end=And%20on%20the%20beach%20undid%20his%20corded%20bales.&title=THE%20SCHOLAR-GIPSY%5B16%5D", "se:matthew-arnold_poetry#the-scholar-gipsy?file=text%2Fpoetry.xhtml", "gutenberg:66619#start=Go%2C%20for%20they%20call%20you%2C%20Shepherd%2C%20from%20the%20hill%3B&end=And%20on%20the%20beach%20undid%20his%20corded%20bales."]
+wikidata = "Q7762509"
+published = 1853
+pub_evidence = "wikidata:Q7762509 P577"
+tier = "core"
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+work_id = "paul-laurence-dunbar/sympathy"
+slug = "sympathy"
+copy = "gutenberg:18338#start=I%20know%20what%20the%20caged%20bird%20feels%2C%20alas%21&end=I%20know%20why%20the%20caged%20bird%20sings%21&title=SYMPATHY"
+witnesses = ["wikisource:Caroling Dusk/Sympathy@14859297#start=I%20know%20what%20the%20caged%20bird%20feels%2C%20alas%21&end=I%20know%20why%20the%20caged%20bird%20sings%21"]
+wikidata = "Q19072652"
+published = "1899"
+pub_evidence = "wikidata:Q19072652 P577"
+tier = "core"
+
+[[poem]]
+poet = "emily-dickinson"
+work_id = "emily-dickinson/because-i-could-not-stop-for-death"
+copy = "wikisource:Poems (Dickinson)/The Chariot@13820384#start=Because%20I%20could%20not%20stop%20for%20Death%2C&end=Were%20toward%20eternity."
+title = "Because I could not stop for Death"
+title_evidence = "Wikidata Q4878480 label"
+slug = "the-chariot"
+witnesses = ["gutenberg:2678#start=Because%20I%20could%20not%20stop%20for%20Death%2C&end=Were%20toward%20eternity."]
+wikidata = "Q4878480"
+published = 1890
+pub_evidence = "wikidata:Q4878480 P577"
+tier = "core"
+
+# Selection swaps (docs/expansion-plan.md §3.4): these two replace the Lovelace poems, which have no source
+# above rung (e) on Wikisource or Project Gutenberg.
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/dover-beach"
+slug = "dover-beach"
+copy = "wspages:The poetical works of Matthew Arnold, 1897.djvu@250-252#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night.&title=DOVER%20BEACH."
+witnesses = ["gutenberg:27739#start=The%20sea%20is%20calm%20to-night.&end=Where%20ignorant%20armies%20clash%20by%20night."]
+wikidata = "Q5302469"
+published = 1867
+pub_evidence = "wikidata:Q5302469 P577"
+tier = "core"
+
+[[poem]]
+poet = "william-butler-yeats"
+work_id = "william-butler-yeats/the-second-coming"
+slug = "the-second-coming"
+copy = "wspages:Michael Robartes and the Dancer (1920).djvu@22-24#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F&title=THE%20SECOND%20COMING"
+witnesses = ["wspages:The Dial (Volume 69).djvu@546#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F&title=The%20Second%20Coming", "gutenberg:72987#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F"]
+wikidata = "Q1754273"
+published = 1920
+pub_evidence = "wikidata:Q1754273 P577"
+tier = "core"
+
+# Selection swap (docs/expansion-plan.md §3.4 rule 3): replaces Carew's "Disdain Returned", which has no
+# source above rung (e); the anthologies print two of its three stanzas under their own titles.
+[[poem]]
+poet = "emma-lazarus"
+work_id = "emma-lazarus/the-new-colossus"
+slug = "the-new-colossus"
+copy = "wspages:The poems of Emma Lazarus volume 1.djvu@216-217#start=%7B%7Bblock%20center%7CNot%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%20%22&title=THE%20NEW%20COLOSSUS.%20%5B1%5D"
+witnesses = ["gutenberg:3295#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22", "wikisource:The New Colossus@15492692#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22"]
+wikidata = "Q1361263"
+published = 1883
+pub_evidence = "wikidata:Q1361263 P577"
+tier = "core"

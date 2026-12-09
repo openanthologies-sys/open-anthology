@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Raw excerpts and fixtures are kept byte-for-byte as extracted.
+sources/excerpts/** -text
+tests/fixtures/** -text

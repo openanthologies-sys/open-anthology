@@ -1,0 +1,58 @@
+{
+ "poem": "william-blake/infant-joy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/Infant Joy@16427247#start=I%20have%20no%20name&end=Sweet%20joy%20befall%20thee.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427247&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3851e7b51617789eed9f51f644628148499163062a1c8f7362a9d7aab0fa5d41",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-blake/infant-joy.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Infant Joy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/25"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Innocence%2FInfant+Joy&oldid=16427247"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=%22I%20have%20no%20name%3B&end=Sweet%20joy%20befall%20thee%21&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-blake/infant-joy.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:2619"
+ ]
+}

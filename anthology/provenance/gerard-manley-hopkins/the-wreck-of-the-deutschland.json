@@ -1,0 +1,61 @@
+{
+ "poem": "gerard-manley-hopkins/the-wreck-of-the-deutschland",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Gerard Manley Hopkins/The Wreck of the Deutschland@6593168#start=PART%20THE%20FIRST&end=Our%20hearts%27%20charity%27s%20hearth%27s%20fire%2C%20our%20thoughts%27%20chivalry%27s%20throng%27s%20Lord.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593168&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5bfb7a38386e5656cfd1e21bbfcdd654e3cee91cb2c1f6a3d61e8fc3de5a804b",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/gerard-manley-hopkins/the-wreck-of-the-deutschland.1.ws.html",
+  "source": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "edition": "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Wreck of the Deutschland",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/25",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/26",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/27",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/28",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/29",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/30",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/31",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/32",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/33",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/34",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/35",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/36",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/37"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Gerard+Manley+Hopkins%2FThe+Wreck+of+the+Deutschland&oldid=6593168"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

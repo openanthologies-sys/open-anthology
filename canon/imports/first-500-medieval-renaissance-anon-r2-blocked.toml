@@ -1,0 +1,53 @@
+# NOT IMPORTED (blocked): these Child copy-texts carry PG transcriber line-note anchors ([L17], [L24] ...) that the pg-text
+# normalizer does not drop (it drops [17] only). Import with --batch once the normalizer strips [L##].
+# Second pass (medieval-renaissance-anon): copy-texts pointed in Distributed Proofreaders PG books
+# (Child, English and Scottish Ballads 1857-60; Sidgwick, Popular Ballads of the Olden Time 1903-04;
+# Dyce's Skelton 1843). Anchors are source lines copied by code from the cached PG files.
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/edom-o-gordon"
+copy = "gutenberg:39766#start=It%20fell%20about%20the%20Martinmas%2C&end=And%20bad%20the%20world%20adieu."
+witnesses = ["gutenberg:66619#first=It%20fell%20about%20the%20Martinmas%2C"]
+title = "Edom o’ Gordon"
+title_evidence = "the Oxford Book of English Verse (1900), no. 374 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "edom-o-gordon"
+published = 1858
+pub_evidence = "by 1858: PG #39766 title-page verso (line copied): Entered according to Act of Congress, in the year 1858, by LITTLE, BROWN"
+tier = "first-500"
+# 116 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #39766 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-queens-marie"
+copy = "gutenberg:38037#start=Marie%20Hamilton%27s%20to%20the%20kirk%20gane%2C&occurrence=1&end=Or%20the%20death%20I%20was%20to%20die%21%22"
+witnesses = ["gutenberg:66619#first=Marie%20Hamilton%E2%80%99s%20to%20the%20kirk%20gane%2C"]
+title = "The Queen’s Marie"
+title_evidence = "the Oxford Book of English Verse (1900), no. 375 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-queens-marie"
+published = 1857
+pub_evidence = "by 1857: PG #38037 title-page verso (line copied): Entered according to Act of Congress, in the year 1857 by LITTLE,"
+tier = "first-500"
+# 104 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #38037 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-dowie-houms-of-yarrow"
+copy = "gutenberg:38037#start=Late%20at%20e%27en%2C%20drinking%20the%20wine%2C&end=Than%20now%20lies%20cropp%27d%20on%20Yarrow.%22"
+witnesses = ["gutenberg:66619#first=Late%20at%20een%2C%20drinkin%E2%80%99%20the%20wine%2C"]
+title = "The Dowie Houms of Yarrow"
+title_evidence = "the Oxford Book of English Verse (1900), no. 370 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-dowie-houms-of-yarrow"
+published = 1857
+pub_evidence = "by 1857: PG #38037 title-page verso (line copied): Entered according to Act of Congress, in the year 1857 by LITTLE,"
+tier = "first-500"
+# 68 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #38037 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)

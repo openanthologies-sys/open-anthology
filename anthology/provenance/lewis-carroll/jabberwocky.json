@@ -1,0 +1,103 @@
+{
+ "poem": "lewis-carroll/jabberwocky",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Through the Looking-Glass, and What Alice Found There.djvu@41-44#start=%E2%80%99Twas%20brillig%2C%20and%20the%20slithy%20toves&end=And%20the%20mome%20raths%20outgrabe.&occurrence=2&end_occurrence=2&title=JABBERWOCKY.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Through+the+Looking-Glass%2C+and+What+Alice+Found+There.djvu%22+from%3D41+to%3D44+%2F%3E&title=Through+the+Looking-Glass%2C+and+What+Alice+Found+There.djvu",
+  "sha256": "7cc470bee20d37b68b5ba3d3a4b6891bff1383005c72c6b175b877f319145f90",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/lewis-carroll/jabberwocky.1.ws.html",
+  "source": "ws:Through the Looking-Glass, and What Alice Found There.djvu",
+  "edition": "Lewis Carroll, Through the Looking-Glass, and What Alice Found There (London, MacMillan & Co., 1872)",
+  "edition_year": 1872,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Through_the_Looking-Glass,_and_What_Alice_Found_There.djvu&oldid=11209957 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Through the Looking-Glass, and What Alice Found There.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Jabberwocky",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/41",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/42",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/43",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/44"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_What_Alice_Found_There.djvu/41"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:12#start=%E2%80%99Twas%20brillig%2C%20and%20the%20slithy%20toves&end=And%20the%20mome%20raths%20outgrabe.&occurrence=1&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/12/12-0.txt",
+   "sha256": "4b4733954ef0679d22ee1b811ed6f5553a39bb53bd0da40cc8e6e7f95de15ea5",
+   "excerpt": "sources/excerpts/lewis-carroll/jabberwocky.2.pg.txt",
+   "source": "pg:12",
+   "edition": "",
+   "family": "pg:12",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 27,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:wade;->wabe;",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "wade;",
+     "witness": "wabe;",
+     "copy_text": "Did gyre and gimble in the wade;",
+     "witness_text": "Did gyre and gimble in the wabe;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:12#start=%E2%80%99Twas%20brillig%2C%20and%20the%20slithy%20toves&end=And%20the%20mome%20raths%20outgrabe.&occurrence=1&end_occurrence=2",
+   "difference": "2:wade;->wabe;",
+   "category": "variant",
+   "copy": "wade;",
+   "witness_reading": "wabe;",
+   "copy_text": "Did gyre and gimble in the wade;",
+   "witness_text": "Did gyre and gimble in the wabe;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Lewis Carroll, Through the Looking-Glass, and What Alice Found There (London, MacMillan & Co., 1872)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_What_Alice_Found_There.djvu/41",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "scan_check": {
+    "verdict": "unclear",
+    "page": "https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_What_Alice_Found_There.djvu/41",
+    "note": "the third letter of the word is damaged in this scan: it can be read as d (the transcription's wade) or as b (wabe, as in the mirror-printed stanza above it and the last stanza). The only witness (PG #12) reads wabe.",
+    "checked_by": "Claude (agent)",
+    "checked": "2026-12-07"
+   },
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_What_Alice_Found_There.djvu/41"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:12",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

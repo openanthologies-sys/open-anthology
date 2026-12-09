@@ -1,0 +1,60 @@
+{
+ "poem": "robert-frost/after-apple-picking",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Robert Frost - Collected Poems (1930).pdf@106-108#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=Or%20just%20some%20human%20sleep.&title=After%20Apple-Picking",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Robert+Frost+-+Collected+Poems+%281930%29.pdf%22+from%3D106+to%3D108+%2F%3E&title=Robert+Frost+-+Collected+Poems+%281930%29.pdf",
+  "sha256": "7f03dde58ac842e87723f5324492bc1dfefd01111684b82cbae360337e2b5606",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/after-apple-picking.1.ws.html",
+  "source": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "edition": "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)",
+  "edition_year": 1930,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "After Apple-Picking",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Robert Frost - Collected Poems (1930).pdf/106",
+   "Page:Robert Frost - Collected Poems (1930).pdf/107"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/106"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=My%20long%20two-pointed%20ladder%E2%80%99s%20sticking%20through%20a%20tree&end=Or%20just%20some%20human%20sleep.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/robert-frost/after-apple-picking.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    42,
+    42
+   ],
+   "identical_lines": 42,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:65807"
+ ]
+}

@@ -1,0 +1,647 @@
+{
+ "poem": "andrew-marvell/the-garden",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/The Garden@15630915#start=How%20vainly%20men%20themselves%20amaze&end=Be%20reckon%27d%20but%20with%20herbs%20and%20flow%27rs%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15630915&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1333ac61516b8ed9d414316b7446e06993b4d82d319983693c642c7b0b357f6f",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/andrew-marvell/the-garden.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Garden",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/54",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/55",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/56",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/57"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FThe+Garden&oldid=15630915"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=How%20vainly%20men%20themselves%20amaze&end=Be%20reckon%E2%80%99d%2C%20but%20with%20herbs%20and%20flowers%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/andrew-marvell/the-garden.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    72,
+    72
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 50,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:Oke,->oak,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Oke,",
+     "witness": "oak,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "2:Bayes;->bays,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Bayes;",
+     "witness": "bays,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "6:Toyles->toils",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Toyles",
+     "witness": "toils",
+     "copy_text": "Does prudently their Toyles upbraid;",
+     "witness_text": "Does prudently their toils upbraid;",
+     "status": "open"
+    },
+    {
+     "key": "7:Flow’rs->the flowers",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "Flow’rs",
+     "witness": "the flowers",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "While all the flowers and trees do close",
+     "status": "open"
+    },
+    {
+     "key": "7:all->",
+     "copy_line": 7,
+     "witness_line": null,
+     "copy": "all",
+     "witness": "",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "12:busie->busy",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "busie",
+     "witness": "busy",
+     "copy_text": "In busie Companies of Men.",
+     "witness_text": "In busy companies of men:",
+     "status": "open"
+    },
+    {
+     "key": "18:am’rous->amorous",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "So am’rous as this lovely green.",
+     "witness_text": "So amorous as this lovely green.",
+     "status": "open"
+    },
+    {
+     "key": "23:where s’eer you barkes->wheres’e’er your barks",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "where s’eer you barkes",
+     "witness": "wheres’e’er your barks",
+     "copy_text": "Fair Trees! where s’eer you barkes I wound,",
+     "witness_text": "Fair trees! wheres’e’er your barks I wound,",
+     "status": "open"
+    },
+    {
+     "key": "37:Nectaren,->nectarine",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Nectaren,",
+     "witness": "nectarine",
+     "copy_text": "The Nectaren, and curious Peach,",
+     "witness_text": "The nectarine and curious peach",
+     "status": "open"
+    },
+    {
+     "key": "40:Insnar’d->Ensnared",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "Insnar’d",
+     "witness": "Ensnared",
+     "copy_text": "Insnar’d with Flow’rs, I fall on Grass.",
+     "witness_text": "Ensnared with flowers, I fall on grass.",
+     "status": "open"
+    },
+    {
+     "key": "44:streight->straight",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "streight",
+     "witness": "straight",
+     "copy_text": "Does streight its own resemblance find;",
+     "witness_text": "Does straight its own resemblance find;",
+     "status": "open"
+    },
+    {
+     "key": "51:Bodies->body’s",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "Bodies",
+     "witness": "body’s",
+     "copy_text": "Casting the Bodies Vest aside,",
+     "witness_text": "Casting the body’s vest aside,",
+     "status": "open"
+    },
+    {
+     "key": "66:herbes->herbs",
+     "copy_line": 66,
+     "witness_line": 66,
+     "copy": "herbes",
+     "witness": "herbs",
+     "copy_text": "Of flow’rs and herbes this Dial new;",
+     "witness_text": "Of flowers and herbs this dial new!",
+     "status": "open"
+    },
+    {
+     "key": "68:Zodiack->zodiac",
+     "copy_line": 68,
+     "witness_line": 68,
+     "copy": "Zodiack",
+     "witness": "zodiac",
+     "copy_text": "Does through a fragrant Zodiack run;",
+     "witness_text": "Does through a fragrant zodiac run:",
+     "status": "open"
+    },
+    {
+     "key": "71:wholsome->wholesome",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "wholsome",
+     "witness": "wholesome",
+     "copy_text": "How could such sweet and wholsome Hours",
+     "witness_text": "How could such sweet and wholesome hours",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=How%20vainly%20men%20themselves%20amaze&end=Be%20reckon%27d%2C%20but%20with%20herbs%20and%20flowers%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/andrew-marvell/the-garden.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    72,
+    72
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 45,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:Oke,->oak,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Oke,",
+     "witness": "oak,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "2:Bayes;->bays,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Bayes;",
+     "witness": "bays,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "3:uncessant->incessant",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "uncessant",
+     "witness": "incessant",
+     "copy_text": "And their uncessant Labours see",
+     "witness_text": "And their incessant labours see",
+     "status": "open"
+    },
+    {
+     "key": "6:Toyles->toils",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Toyles",
+     "witness": "toils",
+     "copy_text": "Does prudently their Toyles upbraid;",
+     "witness_text": "Does prudently their toils upbraid;",
+     "status": "open"
+    },
+    {
+     "key": "7:Flow’rs->the flowers",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "Flow’rs",
+     "witness": "the flowers",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "While all the flowers and trees do close",
+     "status": "open"
+    },
+    {
+     "key": "7:all->",
+     "copy_line": 7,
+     "witness_line": null,
+     "copy": "all",
+     "witness": "",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "12:busie->busy",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "busie",
+     "witness": "busy",
+     "copy_text": "In busie Companies of Men.",
+     "witness_text": "In busy companies of men:",
+     "status": "open"
+    },
+    {
+     "key": "18:am’rous->amorous",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "So am’rous as this lovely green.",
+     "witness_text": "So amorous as this lovely green.",
+     "status": "open"
+    },
+    {
+     "key": "23:where s’eer you barkes->where’er your barks",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "where s’eer you barkes",
+     "witness": "where’er your barks",
+     "copy_text": "Fair Trees! where s’eer you barkes I wound,",
+     "witness_text": "Fair trees! where’er your barks I wound,",
+     "status": "open"
+    },
+    {
+     "key": "27:that->who",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "that",
+     "witness": "who",
+     "copy_text": "The _Gods_, that mortal Beauty chase,",
+     "witness_text": "The gods, who mortal beauty chase,",
+     "status": "open"
+    },
+    {
+     "key": "37:Nectaren,->nectarine",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Nectaren,",
+     "witness": "nectarine",
+     "copy_text": "The Nectaren, and curious Peach,",
+     "witness_text": "The nectarine and curious peach",
+     "status": "open"
+    },
+    {
+     "key": "40:Insnar’d->Ensnared",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "Insnar’d",
+     "witness": "Ensnared",
+     "copy_text": "Insnar’d with Flow’rs, I fall on Grass.",
+     "witness_text": "Ensnared with flowers, I fall on grass.",
+     "status": "open"
+    },
+    {
+     "key": "44:streight->straight",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "streight",
+     "witness": "straight",
+     "copy_text": "Does streight its own resemblance find;",
+     "witness_text": "Does straight its own resemblance find;",
+     "status": "open"
+    },
+    {
+     "key": "51:Bodies->body’s",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "Bodies",
+     "witness": "body’s",
+     "copy_text": "Casting the Bodies Vest aside,",
+     "witness_text": "Casting the body’s vest aside",
+     "status": "open"
+    },
+    {
+     "key": "54:combs->claps",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "combs",
+     "witness": "claps",
+     "copy_text": "Then whets, and combs its silver Wings;",
+     "witness_text": "Then whets and claps its silver wings,",
+     "status": "open"
+    },
+    {
+     "key": "63:’twere->are",
+     "copy_line": 63,
+     "witness_line": 63,
+     "copy": "’twere",
+     "witness": "are",
+     "copy_text": "Two Paradises ’twere in one",
+     "witness_text": "Two paradises are in one,",
+     "status": "open"
+    },
+    {
+     "key": "65:Gardner->gardener",
+     "copy_line": 65,
+     "witness_line": 65,
+     "copy": "Gardner",
+     "witness": "gardener",
+     "copy_text": "How well the skilful Gardner drew",
+     "witness_text": "How well the skilful gardener drew",
+     "status": "open"
+    },
+    {
+     "key": "66:herbes->herbs",
+     "copy_line": 66,
+     "witness_line": 66,
+     "copy": "herbes",
+     "witness": "herbs",
+     "copy_text": "Of flow’rs and herbes this Dial new;",
+     "witness_text": "Of flowers and herbs this dial new!",
+     "status": "open"
+    },
+    {
+     "key": "68:Zodiack->zodiac",
+     "copy_line": 68,
+     "witness_line": 68,
+     "copy": "Zodiack",
+     "witness": "zodiac",
+     "copy_text": "Does through a fragrant Zodiack run;",
+     "witness_text": "Does through a fragrant zodiac run:",
+     "status": "open"
+    },
+    {
+     "key": "71:wholsome->wholesome",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "wholsome",
+     "witness": "wholesome",
+     "copy_text": "How could such sweet and wholsome Hours",
+     "witness_text": "How could such sweet and wholesome hours",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2621#start=How%20vainly%20men%20themselves%20amaze&end=Be%20reckoned%2C%20but%20with%20herbs%20and%20flowers",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/andrew-marvell/the-garden.4.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    72,
+    72
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 45,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:Oke,->oak,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Oke,",
+     "witness": "oak,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "2:Bayes;->bays,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Bayes;",
+     "witness": "bays,",
+     "copy_text": "To win the Palm, the Oke, or Bayes;",
+     "witness_text": "To win the palm, the oak, or bays,",
+     "status": "open"
+    },
+    {
+     "key": "3:uncessant->incessant",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "uncessant",
+     "witness": "incessant",
+     "copy_text": "And their uncessant Labours see",
+     "witness_text": "And their incessant labors see",
+     "status": "open"
+    },
+    {
+     "key": "6:Toyles->toils",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Toyles",
+     "witness": "toils",
+     "copy_text": "Does prudently their Toyles upbraid;",
+     "witness_text": "Does prudently their toils upbraid;",
+     "status": "open"
+    },
+    {
+     "key": "7:Flow’rs->the flowers",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "Flow’rs",
+     "witness": "the flowers",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "While all the flowers and trees do close",
+     "status": "open"
+    },
+    {
+     "key": "7:all->",
+     "copy_line": 7,
+     "witness_line": null,
+     "copy": "all",
+     "witness": "",
+     "copy_text": "While all Flow’rs and all Trees do close",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "12:busie->busy",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "busie",
+     "witness": "busy",
+     "copy_text": "In busie Companies of Men.",
+     "witness_text": "In busy companies of men:",
+     "status": "open"
+    },
+    {
+     "key": "18:am’rous->amorous",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "So am’rous as this lovely green.",
+     "witness_text": "So amorous as this lovely green.",
+     "status": "open"
+    },
+    {
+     "key": "23:where s’eer you barkes->where’er your barks",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "where s’eer you barkes",
+     "witness": "where’er your barks",
+     "copy_text": "Fair Trees! where s’eer you barkes I wound,",
+     "witness_text": "Fair trees! where’er your barks I wound,",
+     "status": "open"
+    },
+    {
+     "key": "24:be->he",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "be",
+     "witness": "he",
+     "copy_text": "No Name shall but your own be found.",
+     "witness_text": "No name shall but your own he found.",
+     "status": "open"
+    },
+    {
+     "key": "33:in->is",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "in",
+     "witness": "is",
+     "copy_text": "What wond’rous Life in this I lead!",
+     "witness_text": "What wondrous life is this I lead!",
+     "status": "open"
+    },
+    {
+     "key": "37:Nectaren,->nectarine",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Nectaren,",
+     "witness": "nectarine",
+     "copy_text": "The Nectaren, and curious Peach,",
+     "witness_text": "The nectarine and curious peach",
+     "status": "open"
+    },
+    {
+     "key": "40:Insnar’d->Ensnared",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "Insnar’d",
+     "witness": "Ensnared",
+     "copy_text": "Insnar’d with Flow’rs, I fall on Grass.",
+     "witness_text": "Ensnared with flowers, I fall on grass.",
+     "status": "open"
+    },
+    {
+     "key": "44:streight->straight",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "streight",
+     "witness": "straight",
+     "copy_text": "Does streight its own resemblance find;",
+     "witness_text": "Does straight its own resemblance find;",
+     "status": "open"
+    },
+    {
+     "key": "51:Bodies->body’s",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "Bodies",
+     "witness": "body’s",
+     "copy_text": "Casting the Bodies Vest aside,",
+     "witness_text": "Casting the body’s vest aside,",
+     "status": "open"
+    },
+    {
+     "key": "65:Gardner->gardener",
+     "copy_line": 65,
+     "witness_line": 65,
+     "copy": "Gardner",
+     "witness": "gardener",
+     "copy_text": "How well the skilful Gardner drew",
+     "witness_text": "How well the skilful gardener drew",
+     "status": "open"
+    },
+    {
+     "key": "66:herbes->herbs",
+     "copy_line": 66,
+     "witness_line": 66,
+     "copy": "herbes",
+     "witness": "herbs",
+     "copy_text": "Of flow’rs and herbes this Dial new;",
+     "witness_text": "Of flowers and herbs this dial new!",
+     "status": "open"
+    },
+    {
+     "key": "68:Zodiack->zodiac",
+     "copy_line": 68,
+     "witness_line": 68,
+     "copy": "Zodiack",
+     "witness": "zodiac",
+     "copy_text": "Does through a fragrant Zodiack run;",
+     "witness_text": "Does through a fragrant zodiac run:",
+     "status": "open"
+    },
+    {
+     "key": "71:wholsome->wholesome",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "wholsome",
+     "witness": "wholesome",
+     "copy_text": "How could such sweet and wholsome Hours",
+     "witness_text": "How could such sweet and wholesome hours",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

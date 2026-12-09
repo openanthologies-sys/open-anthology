@@ -1,0 +1,40 @@
+{
+ "poem": "edgar-allan-poe/the-haunted-palace",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/The Haunted Palace@14833618#start=In%20the%20greenest%20of%20our%20valleys&end=And%20laugh%E2%80%94but%20smile%20no%20more.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14833618&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6a0a92b3e040f5f12606bb04659feb1f09529285086214894a3d85d62082d583",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/edgar-allan-poe/the-haunted-palace.1.ws.html",
+  "source": "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu",
+  "edition": "Edgar Allan Poe, The Works of the Late Edgar Allan Poe, vol. 2, ed. Rufus Wilmot Griswold, Nathaniel Parker Willis, James Russell Lowell (New York, Blakeman & Mason, 1859)",
+  "edition_year": 1859,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Works_of_the_Late_Edgar_Allan_Poe_(Volume_II).djvu&oldid=14834166 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Haunted Palace",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Works of the Late Edgar Allan Poe (Volume II).djvu/56",
+   "Page:The Works of the Late Edgar Allan Poe (Volume II).djvu/57"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Works+of+the+Late+Edgar+Allan+Poe+%281859%29%2FVolume+2%2FThe+Haunted+Palace&oldid=14833618"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

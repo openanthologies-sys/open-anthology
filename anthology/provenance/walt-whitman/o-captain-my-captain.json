@@ -1,0 +1,101 @@
+{
+ "poem": "walt-whitman/o-captain-my-captain",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:27494#start=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C&end=Fallen%20cold%20and%20dead.&end_occurrence=2&title=O%20CAPTAIN%21%20MY%20CAPTAIN%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/7/4/9/27494/27494-8.txt",
+  "sha256": "c5c97cfa40d64218d04e91b912737895d8887efceff2940fd4f540534d0335c7",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/walt-whitman/o-captain-my-captain.1.pg.txt",
+  "source": "pg:27494",
+  "edition": "THE PATRIOTIC POEMS OF WALT WHITMAN GARDEN CITY NEW YORK DOUBLEDAY, PAGE & COMPANY 1918",
+  "edition_year": 1918,
+  "edition_evidence": "PG #27494 transcribed title page (lines copied): THE PATRIOTIC POEMS / OF / WALT WHITMAN / GARDEN CITY NEW YORK / DOUBLEDAY, PAGE & COMPANY / 1918",
+  "family": "pg:27494",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by K. Nordquist, Carla Foust and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made av')",
+  "title": "O Captain! My Captain!",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "se:walt-whitman_leaves-of-grass#o-captain-my-captain?file=text%2Fmemories-of-president-lincoln.xhtml",
+   "format": "se-xml",
+   "url": "https://raw.githubusercontent.com/standardebooks/walt-whitman_leaves-of-grass/master/src/epub/text/memories-of-president-lincoln.xhtml",
+   "sha256": "db960e838dbf388b999234c5971229c99ed257a23c61d7013310c1949a7cdab5",
+   "excerpt": "sources/excerpts/walt-whitman/o-captain-my-captain.2.se.xml",
+   "source": "se:walt-whitman_leaves-of-grass",
+   "edition": "",
+   "family": "pg:1322",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 24,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:66619#start=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C&end=Fallen%20cold%20and%20dead.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/walt-whitman/o-captain-my-captain.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:a-crowding,->crowding,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "a-crowding,",
+     "witness": "crowding,",
+     "copy_text": "For you bouquets and ribbon’d wreaths—for you the shores a-crowding,",
+     "witness_text": "For you bouquets and ribbon’d wreaths—for you the shores crowding,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C&end=Fallen%20cold%20and%20dead.&end_occurrence=2",
+   "difference": "11:a-crowding,->crowding,",
+   "category": "supported",
+   "copy": "a-crowding,",
+   "witness_reading": "crowding,",
+   "copy_text": "For you bouquets and ribbon’d wreaths—for you the shores a-crowding,",
+   "witness_text": "For you bouquets and ribbon’d wreaths—for you the shores crowding,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of se:walt-whitman_leaves-of-grass",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by K. Nordquist, Carla Foust and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made av')",
+  "level 2: agrees with se:walt-whitman_leaves-of-grass, pg:66619"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "poem": "anonymous/the-bonnie-house-o-airly",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Book of Scottish Song/The bonnie House o' Airly@6803576#start=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20summer%20day%2C&end=Ha%27e%20plunder%27d%20the%20bonnie%20house%20o%27%20Airly.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6803576&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "86c5104cbf6767d79659b379b56bb9297e56a18a639fe8800af2cda7aea6cbfb",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/anonymous/the-bonnie-house-o-airly.1.ws.html",
+  "source": "ws:The Book of Scottish Song.djvu",
+  "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Book of Scottish Song.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The bonnie House o’ Airly",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Book of Scottish Song.djvu/563",
+   "Page:The Book of Scottish Song.djvu/564"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FThe+bonnie+House+o%27+Airly&oldid=6803576"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20simmer%20day%2C",
+   "error": "PG #66619: no poem starting like 'It fell on a day, and a bonnie simmer day,'"
+  },
+  {
+   "locator": "gutenberg:44593#first=It%20fell%20on%20a%20day%2C%20and%20a%20bonnie%20simmer%20day%2C",
+   "error": "PG #44593: no poem starting like 'It fell on a day, and a bonnie simmer day,'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,41 @@
+# Second pass, romantic-18th batch: book-length works over 700 lines, imported whole at tier "standard"
+# (parked until the owner names an excerpt, plan §1.6). Locators printed by a script (anchors copied by code).
+
+[[poem]]
+poet = "lord-byron"
+work_id = "lord-byron/mazeppa"
+title = "Mazeppa"
+slug = "mazeppa"
+title_evidence = "the copy-text's heading MAZEPPA. (Mazeppa, a Poem, 1819); Wikidata Q2028190"
+copy = "wikisource:Mazeppa, a Poem/Mazeppa@12203435#start=%E2%80%99Twas%20after%20dread%20Pultowa%E2%80%99s%20day%2C&end=The%20king%20had%20been%20an%20hour%20asleep."
+witnesses = []
+wikidata = "Q2028190"
+published = 1819
+pub_evidence = "wikidata:Q2028190 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "john-dryden"
+work_id = "john-dryden/absalom-and-achitophel"
+title = "Absalom and Achitophel"
+slug = "absalom-and-achitophel"
+title_evidence = "the copy-text's heading ABSALOM AND ACHITOPHEL. A POEM. (1682); Wikidata Q331718"
+copy = "wikisource:Absalom and Achitophel/Absalom and Achitophel, a Poem@12318449#start=IN%20pious%20times%2C%20e%27re%20priest-craft%20did%20begin%2C&end=And%20willing%20Nations%20knew%20their%20Lawful%20Lord."
+witnesses = []
+wikidata = "Q331718"
+published = 1681
+pub_evidence = "wikidata:Q331718 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+
+[[poem]]
+poet = "robert-blair"
+work_id = "robert-blair/the-grave"
+title = "The Grave"
+slug = "the-grave"
+title_evidence = "the copy-text's title page THE GRAVE. A POEM. (Falkirk, 1788); Wikidata Q15070433"
+copy = "wikisource:The Grave (Blair, 1788)@13125658#start=WHILST%20some%20affect%20the%20sun%2C%20and%20some%20the%20shade%2C&end=Then%20claps%20his%20well-fledg%27d%20wings%2C%20and%20bears%20away."
+witnesses = []
+wikidata = "Q15070433"
+published = 1743
+pub_evidence = "wikidata:Q15070433 P577"
+tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)

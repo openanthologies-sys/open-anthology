@@ -1,0 +1,8 @@
+# Works the index knows under one title and Wikidata under another, where neither the title nor
+# the first-line rule can match them (canon.py _add_wikidata_poems). Each link names the printed
+# source that shows they are one poem.
+
+[[link]]
+work = "john-clare/written-in-northampton-county-asylum"
+wikidata = "Q5975921"  # "I Am" (Clare)
+evidence = "PG #8672, John Clare, Poems Chiefly from Manuscript (1920), prints under the heading '_I Am_' the poem the Oxford Book of English Verse (PG #66619, no. 621) prints as 'Written in Northampton County Asylum' (first line in both: index of first lines and body, located by ebook_workshop.extract.pg_find_first_line)"

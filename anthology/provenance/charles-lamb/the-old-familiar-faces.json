@@ -1,0 +1,71 @@
+{
+ "poem": "charles-lamb/the-old-familiar-faces",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=I%20have%20had%20playmates%2C%20I%20have%20had%20companions%2C&end=All%2C%20all%20are%20gone%2C%20the%20old%20familiar%20faces.&end_occurrence=4",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/charles-lamb/the-old-familiar-faces.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "The Old Familiar Faces",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=I%20have%20had%20playmates%2C%20I%20have%20had%20companions&end=All%2C%20all%20are%20gone%2C%20the%20old%20familiar%20faces.&occurrence=1&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/charles-lamb/the-old-familiar-faces.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    21,
+    21
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=I%20have%20had%20playmates%2C%20I%20have%20had%20companions%2C&end=All%2C%20all%20are%20gone%2C%20the%20old%20familiar%20faces.&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/charles-lamb/the-old-familiar-faces.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    21,
+    21
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:19221, pg:2619"
+ ]
+}

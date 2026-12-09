@@ -1,0 +1,252 @@
+{
+ "poem": "andrew-marvell/to-his-coy-mistress",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/To his Coy Mistress@15484636#start=Had%20we%20but%20World%20enough%2C%20and%20Time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15484636&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "18d4223318632be770a28af9efc419e5d2ae6fbf1982761aac28173ac29c1033",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/andrew-marvell/to-his-coy-mistress.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To his Coy Mistress",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/25",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/26"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FTo+his+Coy+Mistress&oldid=15484636"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/andrew-marvell/to-his-coy-mistress.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    46,
+    46
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 34,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "12:then->than",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "then",
+     "witness": "than",
+     "copy_text": "Vaster then Empires, and more slow.",
+     "witness_text": "Vaster than empires, and more slow;",
+     "status": "open"
+    },
+    {
+     "key": "21:alwaies->always",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "alwaies",
+     "witness": "always",
+     "copy_text": "But at my back I alwaies hear",
+     "witness_text": "But at my back I always hear",
+     "status": "open"
+    },
+    {
+     "key": "22:Charriot->chariot",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "Charriot",
+     "witness": "chariot",
+     "copy_text": "Times winged Charriot hurrying near:",
+     "witness_text": "Time’s winged chariot hurrying near;",
+     "status": "open"
+    },
+    {
+     "key": "23:lye->lie",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "lye",
+     "witness": "lie",
+     "copy_text": "And yonder all before us lye",
+     "witness_text": "And yonder all before us lie",
+     "status": "open"
+    },
+    {
+     "key": "27:ecchoing->echoing",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "ecchoing",
+     "witness": "echoing",
+     "copy_text": "My ecchoing Song: then Worms shall try",
+     "witness_text": "My echoing song: then worms shall try",
+     "status": "open"
+    },
+    {
+     "key": "33:hew->hue",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "hew",
+     "witness": "hue",
+     "copy_text": "Now therefore, while the youthful hew",
+     "witness_text": "Now therefore, while the youthful hue",
+     "status": "open"
+    },
+    {
+     "key": "34:glew,->dew,",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "glew,",
+     "witness": "dew,",
+     "copy_text": "Sits on thy skin like morning glew,",
+     "witness_text": "Sits on thy skin like morning dew,",
+     "status": "open"
+    },
+    {
+     "key": "38:am’rous->amorous",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "And now, like am’rous birds of prey,",
+     "witness_text": "And now, like amorous birds of prey,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/andrew-marvell/to-his-coy-mistress.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    46,
+    46
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 33,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "12:then->than",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "then",
+     "witness": "than",
+     "copy_text": "Vaster then Empires, and more slow.",
+     "witness_text": "Vaster than empires, and more slow;",
+     "status": "open"
+    },
+    {
+     "key": "21:alwaies->always",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "alwaies",
+     "witness": "always",
+     "copy_text": "But at my back I alwaies hear",
+     "witness_text": "But at my back I always hear",
+     "status": "open"
+    },
+    {
+     "key": "22:Charriot->chariot",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "Charriot",
+     "witness": "chariot",
+     "copy_text": "Times winged Charriot hurrying near:",
+     "witness_text": "Time’s winged chariot hurrying near;",
+     "status": "open"
+    },
+    {
+     "key": "23:lye->lie",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "lye",
+     "witness": "lie",
+     "copy_text": "And yonder all before us lye",
+     "witness_text": "And yonder all before us lie",
+     "status": "open"
+    },
+    {
+     "key": "27:ecchoing->echoing",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "ecchoing",
+     "witness": "echoing",
+     "copy_text": "My ecchoing Song: then Worms shall try",
+     "witness_text": "My echoing song: then worms shall try",
+     "status": "open"
+    },
+    {
+     "key": "33:hew->hue",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "hew",
+     "witness": "hue",
+     "copy_text": "Now therefore, while the youthful hew",
+     "witness_text": "Now therefore, while the youthful hue",
+     "status": "open"
+    },
+    {
+     "key": "34:glew,->dew,",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "glew,",
+     "witness": "dew,",
+     "copy_text": "Sits on thy skin like morning glew,",
+     "witness_text": "Sits on thy skin like morning dew,",
+     "status": "open"
+    },
+    {
+     "key": "38:am’rous->amorous",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "And now, like am’rous birds of prey,",
+     "witness_text": "And now, like amorous birds of prey,",
+     "status": "open"
+    },
+    {
+     "key": "44:Thorough->Through",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "Thorough",
+     "witness": "Through",
+     "copy_text": "Thorough the Iron gates of Life.",
+     "witness_text": "Through the iron gates of life:",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

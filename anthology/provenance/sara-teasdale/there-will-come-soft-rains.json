@@ -1,0 +1,61 @@
+{
+ "poem": "sara-teasdale/there-will-come-soft-rains",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Flame and Shadow.djvu@108-109#start=There%20will%20come%20soft%20rains%20and%20the%20smell%20of%20the%20ground%2C&end=Would%20scarcely%20know%20that%20we%20were%20gone.&title=%22THERE%20WILL%20COME%20SOFT%20RAINS%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Flame+and+Shadow.djvu%22+from%3D108+to%3D109+%2F%3E&title=Flame+and+Shadow.djvu",
+  "sha256": "7bf8bc558f4d49a59120faf08d84b94952604dcbd4e319c7b029ef5d94daeb40",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/sara-teasdale/there-will-come-soft-rains.1.ws.html",
+  "source": "ws:Flame and Shadow.djvu",
+  "edition": "Sara Teasdale, Flame and Shadow (New York, The Macmillan Company, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Flame_and_Shadow.djvu&oldid=14900823 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Flame and Shadow.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "“There Will Come Soft Rains”",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Flame and Shadow.djvu/108",
+   "Page:Flame and Shadow.djvu/109"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AFlame_and_Shadow.djvu/108"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:591#start=There%20will%20come%20soft%20rains%20and%20the%20smell%20of%20the%20ground%2C&end=Would%20scarcely%20know%20that%20we%20were%20gone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/9/591/591.txt",
+   "sha256": "98351515108d1644c533a1f37fde06ac09203be637be58901f6e4581a4eebb77",
+   "excerpt": "sources/excerpts/sara-teasdale/there-will-come-soft-rains.2.pg.txt",
+   "source": "pg:591",
+   "edition": "",
+   "family": "pg:591",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:591",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

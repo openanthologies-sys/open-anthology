@@ -1,0 +1,25 @@
+# Coverage floors for a selection (expansion plan §1.4). Floors, not quotas. The owner sets the
+# numbers; these are starting values for the Core 100 only.
+
+[period]
+min_share = 0.08   # no period of book.toml below 8% of the selection (where the PD allows)
+
+[region]
+min_poets = 1      # Core 100: at least one poet per region where the public domain allows
+regions = ["England", "Scotland", "Wales", "Ireland", "United States", "Canada",
+           "Australia and New Zealand", "South Asia", "Caribbean", "Africa",
+           "Indigenous North America", "anonymous and oral"]
+
+[voice]
+women = 15
+black = 6
+labouring-class = 2
+
+[form]
+min_examples = 1   # Core 100: at least one of each form below where available
+forms = ["sonnet", "ballad", "ode", "elegy", "blank-verse", "dramatic-monologue", "song",
+         "hymn", "spiritual", "free-verse", "dialect", "nonsense", "epigram", "villanelle"]
+
+[theme]
+themes = ["love", "death", "war", "nature", "faith", "work", "city", "childhood", "freedom",
+          "exile-empire", "comic"]

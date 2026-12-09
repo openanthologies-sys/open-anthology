@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .venv/
 *.egg-info/
+sources/manifest.lock
+sources/manifest.*.tmp

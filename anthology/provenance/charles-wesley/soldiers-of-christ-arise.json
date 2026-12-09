@@ -1,0 +1,37 @@
+{
+ "poem": "charles-wesley/soldiers-of-christ-arise",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 107@10477454#start=Soldiers%20of%20Christ%21%20arise%2C&end=And%20stand%20complete%20at%20last.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10477454&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1eea070ba62d5575cb9eec9279397b8adf5c1de02db52480872ead299c866723",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/charles-wesley/soldiers-of-christ-arise.1.ws.html",
+  "source": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "edition": "A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)",
+  "edition_year": 1863,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Selection_of_Hymns_Used_in_the_Parish_Church,_and_the_Church_of_the_Holy_Trinity,_Ulverston,_Ed._by_R._Daniel.djvu&oldid=16339970 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Soldiers of Christ, Arise",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu/81"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Selection+of+Hymns%2C+Used+in+the+Parish+Church%2C+and+the+Church+of+the+Holy+Trinity%2C+Ulverston%2FHymn+107&oldid=10477454"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

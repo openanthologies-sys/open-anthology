@@ -1,0 +1,42 @@
+{
+ "poem": "alfred-edward-housman/to-an-athlete-dying-young",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Shropshire Lad/To an Athlete Dying Young@14462090#start=The%20time%20you%20won%20your%20town%20the%20race&end=The%20garland%20briefer%20than%20a%20girl%27s.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14462090&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "03fd8820e949040e3400b6fccf98c2520097f5dd4eecb1547457357c5ebf8058",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/alfred-edward-housman/to-an-athlete-dying-young.1.ws.html",
+  "source": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "edition": "A. E. Housman, A Shropshire Lad (New York, John Lane Company, 1906)",
+  "edition_year": 1906,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Shropshire_lad_(IA_shropshirelad00hous).pdf&oldid=15555558 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "To an Athlete Dying Young",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/40",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/41",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/42"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Shropshire+Lad%2FTo+an+Athlete+Dying+Young&oldid=14462090"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

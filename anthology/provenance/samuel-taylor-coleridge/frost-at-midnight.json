@@ -1,0 +1,43 @@
+{
+ "poem": "samuel-taylor-coleridge/frost-at-midnight",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sibylline Leaves (Coleridge)/Frost at Midnight@10272944#start=The%20Frost%20performs%20its%20secret%20ministry%2C&end=Quietly%20shining%20to%20the%20quiet%20Moon.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10272944&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5876a986f5888f9730352c2113450de2f85aee55ec22f03d118e491b0264cd06",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/frost-at-midnight.1.ws.html",
+  "source": "ws:Sibylline Leaves (Coleridge).djvu",
+  "edition": "Samuel Taylor Coleridge, Sibylline Leaves: a collection of poems (London, Rest Fenner, 1817)",
+  "edition_year": 1817,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sibylline_Leaves_(Coleridge).djvu&oldid=11215874 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sibylline Leaves (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Frost at Midnight",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Sibylline Leaves (Coleridge).djvu/232",
+   "Page:Sibylline Leaves (Coleridge).djvu/233",
+   "Page:Sibylline Leaves (Coleridge).djvu/234",
+   "Page:Sibylline Leaves (Coleridge).djvu/235"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sibylline+Leaves+%28Coleridge%29%2FFrost+at+Midnight&oldid=10272944"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "poem": "emma-lazarus/the-new-colossus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:The poems of Emma Lazarus volume 1.djvu@216-217#start=%7B%7Bblock%20center%7CNot%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%20%22&title=THE%20NEW%20COLOSSUS.%20%5B1%5D",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+poems+of+Emma+Lazarus+volume+1.djvu%22+from%3D216+to%3D217+%2F%3E&title=The+poems+of+Emma+Lazarus+volume+1.djvu",
+  "sha256": "8b515d34860f60cea8ce2e0f6bde36b00eeb40961e6040b87b78d8e2ef00d87e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/emma-lazarus/the-new-colossus.1.ws.html",
+  "source": "ws:The poems of Emma Lazarus volume 1.djvu",
+  "edition": "Emma Lazarus, The poems of Emma Lazarus, vol. 1 (Boston and New York, Houghton, Mifflin and company, 1889)",
+  "edition_year": 1889,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poems_of_Emma_Lazarus_volume_1.djvu&oldid=9364731 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poems of Emma Lazarus volume 1.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The New Colossus",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poems of Emma Lazarus volume 1.djvu/216",
+   "Page:The poems of Emma Lazarus volume 1.djvu/217"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThe_poems_of_Emma_Lazarus_volume_1.djvu/216"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:3295#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/3/2/9/3295/3295-0.txt",
+   "sha256": "86af5f2398137d0edbb9f8fba1c33954383cb477d188154f05081c7b4f8d41d5",
+   "excerpt": "sources/excerpts/emma-lazarus/the-new-colossus.2.pg.txt",
+   "source": "pg:3295",
+   "edition": "",
+   "family": "pg:3295",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:breathe->be",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "breathe",
+     "witness": "be",
+     "copy_text": "Your huddled masses yearning to breathe free,",
+     "witness_text": "Your huddled masses yearning to be free,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "wikisource:The New Colossus@15492692#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22",
+   "format": "ws-html",
+   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15492692&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+   "sha256": "d3afb3e56f8cf77c0c80d01039a95308d540189f1809ba9e2ac549fb66a97aee",
+   "excerpt": "sources/excerpts/emma-lazarus/the-new-colossus.3.ws.html",
+   "source": "ws:New Colossus manuscript Lazarus.jpg",
+   "edition": "Emma Lazarus, autograph manuscript of The New Colossus (photograph on Wikimedia Commons, File:New Colossus manuscript Lazarus.jpg)",
+   "family": "ws:New Colossus manuscript Lazarus.jpg (autograph manuscript)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:3295#start=Not%20like%20the%20brazen%20giant%20of%20Greek%20fame%2C&end=I%20lift%20my%20lamp%20beside%20the%20golden%20door%21%22",
+   "difference": "11:breathe->be",
+   "category": "supported",
+   "copy": "breathe",
+   "witness_reading": "be",
+   "copy_text": "Your huddled masses yearning to breathe free,",
+   "witness_text": "Your huddled masses yearning to be free,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of wikisource:The New Colossus",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poems_of_Emma_Lazarus_volume_1.djvu/217",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-07"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:3295, ws:New Colossus manuscript Lazarus.jpg"
+ ]
+}

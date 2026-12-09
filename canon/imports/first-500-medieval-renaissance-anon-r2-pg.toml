@@ -1,0 +1,180 @@
+# Second pass (medieval-renaissance-anon): copy-texts pointed in Distributed Proofreaders PG books
+# (Child, English and Scottish Ballads 1857-60; Sidgwick, Popular Ballads of the Olden Time 1903-04;
+# Dyce's Skelton 1843). Anchors are source lines copied by code from the cached PG files.
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/sir-patrick-spens"
+copy = "gutenberg:38037#start=The%20king%20sits%20in%20Dunfermline%20town%2C&end=Wi%27%20the%20Scots%20lords%20at%20his%20feet."
+witnesses = ["gutenberg:66619#first=The%20king%20sits%20in%20Dunfermline%20town"]
+title = "Sir Patrick Spens"
+title_evidence = "the Oxford Book of English Verse (1900), no. 368 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "sir-patrick-spens"
+wikidata = "Q943578"
+published = 1857
+pub_evidence = "by 1857: PG #38037 title-page verso (line copied): Entered according to Act of Congress, in the year 1857 by LITTLE,"
+tier = "first-500"
+# 104 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #38037 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-lass-of-lochroyan"
+copy = "gutenberg:37738#start=%22O%20wha%20will%20shoe%20my%20bonny%20foot%3F&end=Wha%20died%20for%20love%20o%27%20me.%22"
+witnesses = ["gutenberg:66619#first=%E2%80%98O%20wha%20will%20shoe%20my%20bonny%20foot%3F"]
+title = "The Lass of Lochroyan"
+title_evidence = "the Oxford Book of English Verse (1900), no. 369 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-lass-of-lochroyan"
+published = 1857
+pub_evidence = "by 1857: PG #37738 title-page verso (line copied): Entered according to Act of Congress, in the year 1857, by LITTLE,"
+tier = "first-500"
+# 156 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #37738 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/barbara-allens-cruelty"
+copy = "gutenberg:37738#start=In%20Scarlet%20towne%2C%20where%20I%20was%20borne%2C&end=Of%20cruel%20Barbara%20Allen.%22"
+witnesses = ["gutenberg:66619#first=In%20Scarlet%20town%2C%20where%20I%20was%20born%2C"]
+title = "Barbara Allen’s Cruelty"
+title_evidence = "the Oxford Book of English Verse (1900), no. 389 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "barbara-allens-cruelty"
+published = 1857
+pub_evidence = "by 1857: PG #37738 title-page verso (line copied): Entered according to Act of Congress, in the year 1857, by LITTLE,"
+tier = "first-500"
+# 64 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #37738 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-three-ravens"
+copy = "gutenberg:38037#start=There%20were%20three%20ravens%20sat%20on%20a%20tree%2C&occurrence=1&end=Such%20haukes%2C%20such%20houndes%2C%20and%20such%20a%20leman.%2020"
+witnesses = ["gutenberg:66619#first=There%20were%20three%20ravens%20sat%20on%20a%20tree%2C"]
+title = "The Three Ravens"
+title_evidence = "the Oxford Book of English Verse (1900), no. 379 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-three-ravens"
+wikidata = "Q1982361"
+published = 1857
+pub_evidence = "by 1857: PG #38037 title-page verso (line copied): Entered according to Act of Congress, in the year 1857 by LITTLE,"
+tier = "first-500"
+# 25 verse lines in the span
+basis_published = 1860
+basis_editor_died = 1896
+# basis: the copy-text edition (1860, PG #38037 title page); editor Francis James Child died 1896 (wikidata:Q2344992 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/edward-edward"
+copy = "gutenberg:20469#start=%E2%80%98Why%20dois%20your%20brand%20sae%20drap%20wi%E2%80%99%20bluid%2C&end=Sic%20counseils%20ye%20gave%20to%20me%2C%20O.%E2%80%99"
+witnesses = ["gutenberg:66619#first=%E2%80%98Why%20does%20your%20brand%20sae%20drop%20wi%E2%80%99%20blude%2C"]
+title = "Edward, Edward"
+title_evidence = "the Oxford Book of English Verse (1900), no. 373 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "edward-edward"
+tier = "first-500"
+# 62 verse lines in the span
+basis_published = 1903
+basis_editor_died = 1939
+# basis: the copy-text edition (1903, PG #20469 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/binnorie"
+copy = "gutenberg:20469#start=There%20were%20twa%20sisters%20sat%20in%20a%20bour%2C&end=_By%20the%20bonny%20mill-dams%20o%E2%80%99%20Binnorie._&end_occurrence=23"
+witnesses = ["gutenberg:66619#first=There%20were%20twa%20sisters%20sat%20in%20a%20bour%3B"]
+title = "Binnorie"
+title_evidence = "the Oxford Book of English Verse (1900), no. 376 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "binnorie"
+tier = "first-500"
+# 124 verse lines in the span
+basis_published = 1903
+basis_editor_died = 1939
+# basis: the copy-text edition (1903, PG #20469 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-nut-brown-maid"
+copy = "gutenberg:20469#start=Be%20it%20right%2C%20or%20wrong%2C%20these%20men%20among&end=And%20serue%20but%20Hym%20alone."
+witnesses = ["gutenberg:66619#first=_He._%20_Be%20it%20right%20or%20wrong%2C%20these%20men%20among_"]
+title = "The Nut-Brown Maid"
+title_evidence = "the Oxford Book of English Verse (1900), no. 25 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-nut-brown-maid"
+tier = "first-500"
+# 389 verse lines in the span
+basis_published = 1903
+basis_editor_died = 1939
+# basis: the copy-text edition (1903, PG #20469 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-wife-of-ushers-well"
+copy = "gutenberg:25511#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20Well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99"
+witnesses = ["gutenberg:66619#first=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C"]
+title = "The Wife of Usher’s Well"
+title_evidence = "the Oxford Book of English Verse (1900), no. 378 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-wife-of-ushers-well"
+tier = "first-500"
+# 61 verse lines in the span
+basis_published = 1904
+basis_editor_died = 1939
+# basis: the copy-text edition (1904, PG #25511 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-bonny-earl-of-murray"
+copy = "gutenberg:25511#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=_E%E2%80%99er%20she%2C%20%26c._"
+witnesses = ["gutenberg:66619#first=Ye%20Highlands%20and%20ye%20Lawlands%2C"]
+title = "The Bonny Earl of Murray"
+title_evidence = "the Oxford Book of English Verse (1900), no. 386 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-bonny-earl-of-murray"
+tier = "first-500"
+# 35 verse lines in the span
+basis_published = 1904
+basis_editor_died = 1939
+# basis: the copy-text edition (1904, PG #25511 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-knight-and-the-shepherds-daughter"
+copy = "gutenberg:25511#start=There%20was%20a%20shepherd%E2%80%99s%20dochter&end=And%20the%20Queen%20of%20Scotland%E2%80%99s%20brither.%E2%80%99"
+title = "The Knight and the Shepherd's Daughter"
+title_evidence = "Wikidata Q7744841 label"
+slug = "the-knight-and-the-shepherds-daughter"
+wikidata = "Q7744841"
+tier = "first-500"
+# 164 verse lines in the span
+basis_published = 1904
+basis_editor_died = 1939
+# basis: the copy-text edition (1904, PG #25511 title page); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "robert-henryson"
+work_id = "robert-henryson/robin-and-makyne"
+copy = "gutenberg:38416#start=Robene%20sat%20on%20gud%20grene%20hill%2C&end=Amang%20the%20holtis%20hair."
+witnesses = ["gutenberg:66619#first=Robin%20sat%20on%20gude%20green%20hill%2C"]
+title = "Robin and Makyne"
+title_evidence = "the Oxford Book of English Verse (1900), no. 16 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "robin-and-makyne"
+wikidata = "Q7341123"
+published = 1857
+pub_evidence = "by 1857: PG #38416 title-page verso (line copied): Entered according to Act of Congress, in the year 1857 by LITTLE,"
+tier = "first-500"
+# 128 verse lines in the span
+
+[[poem]]
+poet = "john-skelton"
+work_id = "john-skelton/the-tunning-of-elynour-rummyng"
+copy = "gutenberg:59997#start=Tell%20you%20I%20chyll%2C&end=Of%20this%20worthy%20fest."
+title = "The Tunning of Elynour Rummyng"
+title_evidence = "Wikidata Q7770723 label"
+slug = "the-tunning-of-elynour-rummyng"
+wikidata = "Q7770723"
+published = 1551
+pub_evidence = "wikidata:Q7770723 P577"
+tier = "first-500"
+# 630 verse lines in the span

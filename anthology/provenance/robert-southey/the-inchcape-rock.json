@@ -1,0 +1,213 @@
+{
+ "poem": "robert-southey/the-inchcape-rock",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems That Every Child Should Know/The Inchcape Rock@10603446#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10603446&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "405bdb41e68e4facff95e1e0582fc2d5aba7bfc6d7740bd6b4b78bd887159f5d",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-southey/the-inchcape-rock.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Inchcape Rock",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/183",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/184",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/185"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FThe+Inchcape+Rock&oldid=10603446"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-southey/the-inchcape-rock.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    68,
+    68
+   ],
+   "identical_lines": 32,
+   "accidental_lines": 23,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->holy",
+     "copy_line": null,
+     "witness_line": 9,
+     "copy": "",
+     "witness": "holy",
+     "copy_text": "The Abbot of Aberbrothok",
+     "witness_text": "The holy Abbot of Aberbrothok",
+     "status": "open"
+    },
+    {
+     "key": "19:round,->around,",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "round,",
+     "witness": "around,",
+     "copy_text": "The sea-birds screamed as they wheeled round,",
+     "witness_text": "The sea-birds screamed as they wheeled around,",
+     "status": "open"
+    },
+    {
+     "key": "22:dark spot->darker speck",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "dark spot",
+     "witness": "darker speck",
+     "copy_text": "A dark spot on the ocean green;",
+     "witness_text": "A darker speck on the ocean green;",
+     "status": "open"
+    },
+    {
+     "key": "36:he->",
+     "copy_line": 36,
+     "witness_line": null,
+     "copy": "he",
+     "witness": "",
+     "copy_text": "And he cut the Bell from the Inchcape float.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "40:Won’t->Will not",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "Won’t",
+     "witness": "Will not",
+     "copy_text": "Won’t bless the Abbot of Aberbrothok.”",
+     "witness_text": "Will not bless the Abbot of Aberbrothok.”",
+     "status": "open"
+    },
+    {
+     "key": "42:sea->seas",
+     "copy_line": 42,
+     "witness_line": 42,
+     "copy": "sea",
+     "witness": "seas",
+     "copy_text": "He scoured the sea for many a day;",
+     "witness_text": "He scoured the seas for many a day;",
+     "status": "open"
+    },
+    {
+     "key": "45:o’erspread->o’erspreads",
+     "copy_line": 45,
+     "witness_line": 45,
+     "copy": "o’erspread",
+     "witness": "o’erspreads",
+     "copy_text": "So thick a haze o’erspread the sky,",
+     "witness_text": "So thick a haze o’erspreads the sky",
+     "status": "open"
+    },
+    {
+     "key": "51:brighter->lighter",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "brighter",
+     "witness": "lighter",
+     "copy_text": "Quoth Sir Ralph, “It will be brighter soon,",
+     "witness_text": "Quoth Sir Ralph, “It will be lighter soon,",
+     "status": "open"
+    },
+    {
+     "key": "53:broken->breakers",
+     "copy_line": 53,
+     "witness_line": 53,
+     "copy": "broken",
+     "witness": "breakers",
+     "copy_text": "“Canst hear,” said one, “the broken roar?",
+     "witness_text": "“Canst hear,” said one, “the breakers roar?",
+     "status": "open"
+    },
+    {
+     "key": "None:->yonder,",
+     "copy_line": null,
+     "witness_line": 54,
+     "copy": "",
+     "witness": "yonder,",
+     "copy_text": "For methinks we should be near the shore.”",
+     "witness_text": "For yonder, methinks, should be the shore.”",
+     "status": "open"
+    },
+    {
+     "key": "54:we->",
+     "copy_line": 54,
+     "witness_line": null,
+     "copy": "we",
+     "witness": "",
+     "copy_text": "For methinks we should be near the shore.”",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "54:near->",
+     "copy_line": 54,
+     "witness_line": null,
+     "copy": "near",
+     "witness": "",
+     "copy_text": "For methinks we should be near the shore.”",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "56:I->we",
+     "copy_line": 56,
+     "witness_line": 56,
+     "copy": "I",
+     "witness": "we",
+     "copy_text": "But I wish I could hear the Inchcape Bell.”",
+     "witness_text": "But I wish we could hear the Inchcape Bell.”",
+     "status": "open"
+    },
+    {
+     "key": "62:curst->cursed",
+     "copy_line": 62,
+     "witness_line": 62,
+     "copy": "curst",
+     "witness": "cursed",
+     "copy_text": "He curst himself in his despair:",
+     "witness_text": "He cursed himself in his despair.",
+     "status": "open"
+    },
+    {
+     "key": "66:could the Rover->he seemed to",
+     "copy_line": 66,
+     "witness_line": 66,
+     "copy": "could the Rover",
+     "witness": "he seemed to",
+     "copy_text": "One dreadful sound could the Rover hear,—",
+     "witness_text": "One dreadful sound he seemed to hear,—",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

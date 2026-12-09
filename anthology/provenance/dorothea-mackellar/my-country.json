@@ -1,0 +1,51 @@
+{
+ "poem": "dorothea-mackellar/my-country",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:58803#start=The%20love%20of%20field%20and%20coppice%2C&end=My%20homing%20thoughts%20will%20fly.&title=MY%20COUNTRY",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/8/8/0/58803/58803-0.txt",
+  "sha256": "9025d787303d938e370782ca1158090cb6ebfb94181e4bfdcf143c548e93140a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/dorothea-mackellar/my-country.1.pg.txt",
+  "source": "pg:58803",
+  "edition": "THE WITCH-MAID & OTHER VERSES DOROTHEA MACKELLAR 1914 LONDON AND TORONTO J. M. DENT & SONS LTD. NEW YORK: E. P. DUTTON & CO.",
+  "edition_year": 1914,
+  "edition_evidence": "PG #58803 transcribed title page (lines copied): THE WITCH-MAID / & / OTHER VERSES / DOROTHEA MACKELLAR / 1914 / LONDON AND TORONTO / J. M. DENT & SONS LTD. / NEW YORK: E. P. DUTTON _&_ CO.",
+  "family": "pg:58803",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available b')",
+  "title": "My Country",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "wikisource:The Witch-Maid, and Other Verses/My Country@12202869#start=The%20love%20of%20field%20and%20coppice%2C&end=My%20homing%20thoughts%20will%20fly.",
+   "format": "ws-html",
+   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12202869&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+   "sha256": "8527d08fa7e3d5070d1230c6ef2a482dd9a9090a3b0a2b0251aae1b288af74be",
+   "excerpt": "sources/excerpts/dorothea-mackellar/my-country.2.ws.html",
+   "source": "ws:The witch-maid & other verses (1914).djvu",
+   "edition": "",
+   "family": "ws:The witch-maid & other verses (1914).djvu",
+   "independent": true,
+   "lines": [
+    48,
+    48
+   ],
+   "identical_lines": 48,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available b')",
+  "level 2: agrees with ws:The witch-maid & other verses (1914).djvu"
+ ]
+}

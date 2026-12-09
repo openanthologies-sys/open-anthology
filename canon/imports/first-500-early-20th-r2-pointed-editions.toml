@@ -1,0 +1,59 @@
+# Edition records for first-500-early-20th-r2-pointed.toml: Wikisource Index page fields (discover.ws_index_entry)
+# and PG title-page lines copied by code from the PG files.
+
+[source."ws:The Wasteland.djvu"]
+edition = "T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)"
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Wasteland.djvu&oldid=14646467 (Index page fields; scan of the title page linked there)"
+family = "ws:The Wasteland.djvu"
+
+
+
+[source."pg:65807"]
+edition = "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920"
+edition_year = 1920
+evidence = "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920"
+family = "pg:65807"
+proofread = "Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')"
+
+[source."pg:9546"]
+edition = "GEORGIAN POETRY 1916-1917 FOURTH THOUSAND THE POETRY BOOKSHOP 35 DEVONSHIRE ST. THEOBALDS RD. LONDON W.C.1 MCMXVIII"
+edition_year = 1918
+evidence = "PG #9546 transcribed title page (lines copied): GEORGIAN POETRY / 1916-1917 / TO EDMUND GOSSE / FOURTH THOUSAND / THE POETRY BOOKSHOP / 35 DEVONSHIRE ST. THEOBALDS RD. / LONDON W.C.1 / MCMXVIII"
+family = "pg:9546"
+note = "The edition string leaves out the dedication line (TO EDMUND GOSSE) that the evidence copies."
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon, and PG Distributed Proofreaders')"
+
+[source."ws:Spring and all - William Carlos Williams.djvu"]
+edition = "William Carlos Williams, Spring and All (Paris, Contact Publishing Co., 1923)"
+edition_year = 1923
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Spring_and_all_-_William_Carlos_Williams.djvu&oldid=14478614 (Index page fields; scan of the title page linked there)"
+family = "ws:Spring and all - William Carlos Williams.djvu"
+
+
+[source."ws:Kali the Mother.djvu"]
+edition = "Sister Nivedita, Kali the Mother (London, Swan Sonnenschein & Co., 1900)"
+edition_year = 1900
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Kali_the_Mother.djvu&oldid=16365149 (Index page fields; scan of the title page linked there)"
+family = "ws:Kali the Mother.djvu"
+
+
+[source."ws:The ballad of the White Horse (IA balladofwhitehor00ches).pdf"]
+edition = "Gilbert Keith Chesterton, The Ballad of the White Horse (New York, John Lane Company, 1911)"
+edition_year = 1911
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_ballad_of_the_White_Horse_(IA_balladofwhitehor00ches).pdf&oldid=16261741 (Index page fields; scan of the title page linked there)"
+family = "ws:The ballad of the White Horse (IA balladofwhitehor00ches).pdf"
+
+
+
+[source."ws:Ruize-rijmen 1922.pdf"]
+edition = "RUIZE-RIJMEN DOOR CHARIVARIUS HAARLEM - H . D. TJEENK WILLINK & ZOON - 1922."
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Page:Ruize-rijmen_1922.pdf/7&oldid=9515458 (transcribed title page, quality 4; lines copied: RUIZE-RIJMEN / DOOR / CHARIVARIUS / HAARLEM - H . D. TJEENK WILLINK & ZOON - 1922.). The Index page has no Year field."
+family = "ws:Ruize-rijmen 1922.pdf"
+
+[source."ws:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu"]
+edition = "Jehiel Keeler Hoyt, Hoyt's New Cyclopedia of Practical Quotations (1922), ed. Kate Louise Roberts (New York, Funk & Wagnalls Co., 1922)"
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hoyt's_New_Cyclopedia_Of_Practical_Quotations_(1922).djvu&oldid=15140920 (Index page fields; scan of the title page linked there)"
+family = "ws:Hoyt's New Cyclopedia Of Practical Quotations (1922).djvu"

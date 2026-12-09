@@ -1,0 +1,109 @@
+# Swaps of 2026-12-07 (planning session's instructions): the six light pieces out for poems that could be
+# sourced; the women's and medieval floors. Copy-texts and witnesses pointed by hand from Wikisource searches.
+# Reasons: canon/selection-swaps.toml. Years: Wikidata P577 where it gives one, else the copy-text title page (upper bound).
+
+[[poem]]
+poet = "christina-rossetti"
+work_id = "christina-rossetti/goblin-market"
+slug = "goblin-market"
+copy = "wspages:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu@17-46#start=Morning%20and%20evening&end=To%20strengthen%20whilst%20one%20stands.%22&title=GOBLIN%20MARKET."
+witnesses = ["gutenberg:16950#first=Morning%20and%20evening"]
+wikidata = "Q3109629"
+published = 1862
+pub_evidence = "wikidata:Q3109629 P577"
+tier = "core"
+
+[[poem]]
+poet = "t-s-eliot"
+work_id = "t-s-eliot/the-love-song-of-j-alfred-prufrock"
+slug = "the-love-song-of-j-alfred-prufrock"
+copy = "wspages:Prufrock and Other Observations (1917).djvu@11-19#start=S%27io%20credesse%20che%20mia%20risposta%20fosse&end=Till%20human%20voices%20wake%20us%2C%20and%20we%20drown.&title=The%20Love%20Song%20of%20J.%20Alfred%20Prufrock"
+witnesses = ["gutenberg:1459#first=Let%20us%20go%20then%2C%20you%20and%20I%2C"]
+wikidata = "Q2247005"
+tier = "core"
+# in place of Tennyson's Ulysses, which has no independent witness (only the 1843 scan, quality 3, on Wikisource; not in PG or PoetryDB)
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/my-last-duchess"
+slug = "my-last-duchess"
+copy = "wspages:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf@154-155#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=Which%20Claus%20of%20Innsbruck%20cast%20in%20bronze%20for%20me."
+title = "My Last Duchess"
+title_evidence = "Wikidata Q2465048 label; the copy-text prints the section heading ITALY AND FRANCE. I.—ITALY."
+witnesses = ["gutenberg:16376#first=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C", "gutenberg:2620#first=Ferrara"]
+wikidata = "Q2465048"
+published = 1842
+pub_evidence = "wikidata:Q2465048 P577"
+tier = "core"
+
+[[poem]]
+poet = "lewis-carroll"
+work_id = "lewis-carroll/jabberwocky"
+slug = "jabberwocky"
+copy = "wspages:Through the Looking-Glass, and What Alice Found There.djvu@41-44#start=%E2%80%99Twas%20brillig%2C%20and%20the%20slithy%20toves&end=And%20the%20mome%20raths%20outgrabe.&occurrence=2&end_occurrence=2&title=JABBERWOCKY."
+witnesses = ["gutenberg:12#first=%27Twas%20brillig%2C%20and%20the%20slithy%20toves"]
+wikidata = "Q250371"
+published = 1871
+pub_evidence = "wikidata:Q250371 P577"
+tier = "core"
+
+[[poem]]
+poet = "wilfred-owen"
+work_id = "wilfred-owen/dulce-et-decorum-est"
+slug = "dulce-et-decorum-est"
+copy = "wspages:Poems (Owen, 1920).djvu@35-36#start=Bent%20double%2C%20like%20old%20beggars%20under%20sacks%2C&end=Pro%20patria%20mori.&title=DULCE%20ET%20DECORUM%20EST"
+title = "Dulce et Decorum est"
+title_evidence = "Wikidata Q766381 label; the copy-text heading is in capitals, DULCE ET DECORUM EST"
+witnesses = ["gutenberg:1034#first=Bent%20double%2C%20like%20old%20beggars%20under%20sacks%2C"]
+wikidata = "Q766381"
+published = 1920
+pub_evidence = "wikidata:Q766381 P577"
+tier = "core"
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+work_id = "paul-laurence-dunbar/we-wear-the-mask"
+slug = "we-wear-the-mask"
+copy = "wspages:Lyrics of Lowly Life Dunbar (1896).djvu@193#start=WE%20wear%20the%20mask%20that%20grins%20and%20lies%2C&end=We%20wear%20the%20mask%21&title=WE%20WEAR%20THE%20MASK."
+witnesses = ["gutenberg:18338#first=We%20wear%20the%20mask%20that%20grins%20and%20lies%2C"]
+wikidata = "Q19063133"
+tier = "core"
+
+[[poem]]
+poet = "sara-teasdale"
+work_id = "sara-teasdale/there-will-come-soft-rains"
+slug = "there-will-come-soft-rains"
+copy = "wspages:Flame and Shadow.djvu@108-109#start=There%20will%20come%20soft%20rains%20and%20the%20smell%20of%20the%20ground%2C&end=Would%20scarcely%20know%20that%20we%20were%20gone.&title=%22THERE%20WILL%20COME%20SOFT%20RAINS%22"
+witnesses = ["gutenberg:591#first=There%20will%20come%20soft%20rains%20and%20the%20smell%20of%20the%20ground%2C"]
+wikidata = "Q3647792"
+tier = "core"
+
+[[poem]]
+poet = "emily-bronte"
+work_id = "emily-bronte/last-lines"
+slug = "last-lines"
+copy = "wspages:The complete poems of Emily Bronte.djvu@137-138#start=No%20coward%20soul%20is%20mine%2C&end=And%20what%20Thou%20art%20may%20never%20be%20destroyed."
+title = "Last Lines"
+title_evidence = "the Oxford Book of English Verse (1900), no. 738 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it XVIII"
+witnesses = ["gutenberg:66619#first=No%20coward%20soul%20is%20mine%2C"]
+tier = "core"
+
+[[poem]]
+poet = "felicia-hemans"
+work_id = "felicia-hemans/casabianca"
+slug = "casabianca"
+copy = "wspages:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf@5#start=The%20boy%20stood%20on%20the%20burning%20deck&end=Was%20that%20young%20faithful%20heart%21F.%20H.&title=CASABIANCA.%2A%5B1%5D"
+witnesses = ["gutenberg:66785#first=The%20boy%20stood%20on%20the%20burning%20deck"]
+wikidata = "Q1046613"
+published = 1826
+pub_evidence = "wikidata:Q1046613 P577"
+tier = "core"
+
+[[poem]]
+poet = "william-dunbar"
+work_id = "william-dunbar/lament-for-the-makers"
+slug = "lament-for-the-makaris"
+copy = "wspages:Poems of William Dunbar (1834) Vol 1.djvu@303-307#start=I%20that%20in%20heill%20wes%20and%20glaidness%2C&end=Timor%20Mortis%20conturbat%20me.%20100&title=LAMENT%20FOR%20THE%20MAKARIS."
+witnesses = ["gutenberg:66619#first=I%20that%20in%20heill%20was%20and%20gladn%C3%A8ss"]
+wikidata = "Q6481748"
+tier = "core"

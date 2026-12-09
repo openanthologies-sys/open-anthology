@@ -1,0 +1,42 @@
+{
+ "poem": "emily-bronte/a-death-scene",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Currer, Ellis, and Acton Bell/A Death Scene@4098767#start=%22O%20Day%21%20he%20cannot%20die&end=So%20I%20knew%20that%20he%20was%20dead.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4098767&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d70f9b28de46656ba6f51f47ba2917f6541ed148f27e7cf1b2cc22d18fcee20e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/emily-bronte/a-death-scene.1.ws.html",
+  "source": "ws:Poems by Currer, Ellis, and Acton Bell (Charlotte, Emily and Anne Brontë, 1846).djvu",
+  "edition": "Charlotte, Emily and Anne Brontë, Poems by Currer, Ellis, and Acton Bell (London, Smith, Elder and Co., 1846)",
+  "edition_year": 1846,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_by_Currer,_Ellis,_and_Acton_Bell_(Charlotte,_Emily_and_Anne_Brontë,_1846).djvu&oldid=11210024 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems by Currer, Ellis, and Acton Bell (Charlotte, Emily and Anne Brontë, 1846).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Death Scene",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems by Currer, Ellis, and Acton Bell (Charlotte, Emily and Anne Brontë, 1846).djvu/50",
+   "Page:Poems by Currer, Ellis, and Acton Bell (Charlotte, Emily and Anne Brontë, 1846).djvu/51",
+   "Page:Poems by Currer, Ellis, and Acton Bell (Charlotte, Emily and Anne Brontë, 1846).djvu/52"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Currer%2C+Ellis%2C+and+Acton+Bell%2FA+Death+Scene&oldid=4098767"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

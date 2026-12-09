@@ -1,0 +1,111 @@
+{
+ "poem": "william-butler-yeats/the-second-coming",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Michael Robartes and the Dancer (1920).djvu@22-24#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F&title=THE%20SECOND%20COMING",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Michael+Robartes+and+the+Dancer+%281920%29.djvu%22+from%3D22+to%3D24+%2F%3E&title=Michael+Robartes+and+the+Dancer+%281920%29.djvu",
+  "sha256": "0b3c7faccc2deb29b250a2c72c169857a992a05625c891c2a5fffd74a40e948a",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/william-butler-yeats/the-second-coming.1.ws.html",
+  "source": "ws:Michael Robartes and the Dancer (1920).djvu",
+  "edition": "William Butler Yeats, Michael Robartes and the Dancer (Churchtown, Dundrum, The Cuala Press, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Michael_Robartes_and_the_Dancer_(1920).djvu&oldid=14361898 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Michael Robartes and the Dancer (1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Second Coming",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Michael Robartes and the Dancer (1920).djvu/23",
+   "Page:Michael Robartes and the Dancer (1920).djvu/24"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AMichael_Robartes_and_the_Dancer_%281920%29.djvu/22"
+ },
+ "witnesses": [
+  {
+   "locator": "wspages:The Dial (Volume 69).djvu@546#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F&title=The%20Second%20Coming",
+   "format": "ws-html",
+   "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Dial+%28Volume+69%29.djvu%22+from%3D546+to%3D546+%2F%3E&title=The+Dial+%28Volume+69%29.djvu",
+   "sha256": "e08fe1959d8fa6a2648fccf9e816ab08b5e97f6a2e5858f35cf7a58683c6bc38",
+   "excerpt": "sources/excerpts/william-butler-yeats/the-second-coming.2.ws.html",
+   "source": "ws:The Dial (Volume 69).djvu",
+   "edition": "The Dial, vol. 69 (Chicago, The Dial Publishing Company, 1920)",
+   "family": "ws:The Dial (Volume 69).djvu",
+   "independent": true,
+   "lines": [
+    22,
+    22
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "19:twenty->thirty",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "twenty",
+     "witness": "thirty",
+     "copy_text": "That twenty centuries of stony sleep",
+     "witness_text": "That thirty centuries of stony sleep",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:72987#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/2/9/8/72987/72987-0.txt",
+   "sha256": "6e0f510485d1d41ed135301f9938eacdd30754089ffaa4529c0a0b137593dc5f",
+   "excerpt": "sources/excerpts/william-butler-yeats/the-second-coming.3.pg.txt",
+   "source": "pg:72987",
+   "edition": "",
+   "family": "pg:72987",
+   "independent": true,
+   "lines": [
+    22,
+    22
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "wspages:The Dial (Volume 69).djvu@546#start=Turning%20and%20turning%20in%20the%20widening%20gyre&end=Slouches%20towards%20Bethlehem%20to%20be%20born%3F&title=The%20Second%20Coming",
+   "difference": "19:twenty->thirty",
+   "category": "supported",
+   "copy": "twenty",
+   "witness_reading": "thirty",
+   "copy_text": "That twenty centuries of stony sleep",
+   "witness_text": "That thirty centuries of stony sleep",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:72987",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMichael_Robartes_and_the_Dancer_%281920%29.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-07"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with ws:The Dial (Volume 69).djvu, pg:72987",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

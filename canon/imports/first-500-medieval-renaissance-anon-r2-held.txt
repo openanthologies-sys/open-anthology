@@ -1,0 +1,51 @@
+george-peele/a-farewell-to-arms no DP PG Peele; OBEV Wikisource pages quality 1; Wikisource hits are EB1911 quotations only
+john-milton/paradise-lost book-length; no named excerpt (batch lead: skip unless one exists)
+geoffrey-chaucer/the-knights-tale book-length; no named excerpt (batch lead: skip unless one exists)
+william-langland/piers-plowman book-length; no named excerpt (batch lead: skip unless one exists)
+geoffrey-chaucer/the-wife-of-baths-tale no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+geoffrey-chaucer/troilus-and-criseyde book-length; no named excerpt (batch lead: skip unless one exists)
+anonymous/cradle-song no DP or scan-backed copy (Wedderburn's Balulalow); OBEV Wikisource pages are quality 1
+anonymous/a-lyke-wake-dirge only DP text is Sidgwick's Aubrey-MS text (PG #25511, 1904), which prints a folio marker '[fol. 114 _verso_]' as a line inside the poem; OBEV Wikisource pages are quality 1; Child ESB has no copy
+anonymous/edom-o-gordon [L##] blocked: DP copy-text pointed in canon/imports/first-500-medieval-renaissance-anon-r2-blocked.toml (Child, English and Scottish Ballads, PG #39766), not imported because the span carries PG transcriber line-note anchors ([L24], [L90], [L97]) that the pg-text normalizer keeps
+anonymous/the-dowie-houms-of-yarrow [L##] blocked: DP copy-text pointed in canon/imports/first-500-medieval-renaissance-anon-r2-blocked.toml (Child, English and Scottish Ballads, PG #38037), not imported because the span carries PG transcriber line-note anchors ([L17]) that the pg-text normalizer keeps
+anonymous/the-old-cloak OBEV's English (Percy) version has no DP/scan-backed copy; the Book of Scottish Song (Wikisource, 1843, q4) prints the Scottish version 'The Auld Cloak' (first line 'In winter, when the rain rain'd cauld') -- owner decision whether that version may stand for the work
+anonymous/the-queens-marie [L##] blocked: DP copy-text pointed in canon/imports/first-500-medieval-renaissance-anon-r2-blocked.toml (Child, English and Scottish Ballads, PG #38037), not imported because the span carries PG transcriber line-note anchors ([L73], [L80]) that the pg-text normalizer keeps
+anonymous/the-seven-virgins no DP or scan-backed copy (not in Child ESB 1857-60 or Sidgwick); OBEV Wikisource pages are quality 1 (942 of 1060 OBEV pages are quality 1)
+geoffrey-chaucer/the-book-of-the-duchess book-length; no named excerpt (batch lead: skip unless one exists); PG #43089 (Skeat) not DP-credited
+john-gower/confessio-amantis book-length; no named excerpt (batch lead: skip unless one exists)
+geoffrey-chaucer/the-house-of-fame book-length; no named excerpt (batch lead: skip unless one exists)
+layamon/brut book-length; no named excerpt (batch lead: skip unless one exists)
+christopher-marlowe/hero-and-leander PG #21262 (DP, 1885) has it, but footnotes are printed between the sestiads, so no single anchored span is clean; Marlowe's two sestiads are ~800 lines (tier standard) -- owner decision whether to import the First Sestiad as a named excerpt
+edmund-spenser/amoretti book-length; no named excerpt (batch lead: skip unless one exists)
+blind-harry/the-actes-and-deidis-of-the-illustre-and book-length; no named excerpt (batch lead: skip unless one exists)
+al-mubashshir-ibn-fatik/dictes-and-sayings-of-the-philosophers book-length; no named excerpt (batch lead: skip unless one exists)
+cynewulf/juliana book-length; no named excerpt (batch lead: skip unless one exists); Old English, needs a pre-1931 translation
+thomas-chestre/sir-launfal book-length; no named excerpt (batch lead: skip unless one exists)
+cynewulf/elene book-length; no named excerpt (batch lead: skip unless one exists); Old English, needs a pre-1931 translation
+michael-drayton/poly-olbion book-length; no named excerpt (batch lead: skip unless one exists)
+elizabeth-i-of-england/on-monsieurs-departure Wikisource main page only (not scan-backed, level 0); no Page-namespace hit for its first line
+cynewulf/the-fates-of-the-apostles no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+cynewulf/christ-ii book-length; no named excerpt (batch lead: skip unless one exists); Old English, needs a pre-1931 translation
+robert-henryson/the-testament-of-cresseid Wikisource 'Chaucerian and Other Pieces/Piece17' (Skeat) is not scan-backed (level 0); PG #43195 has no DP credit
+emilia-lanier/salve-deus-rex-judaeorum book-length; no named excerpt (batch lead: skip unless one exists)
+thomas-de-kent/kyng-alisaunder book-length; no named excerpt (batch lead: skip unless one exists)
+robert-henryson/the-morall-fabillis-of-esope-the-phrygian book-length; no named excerpt (batch lead: skip unless one exists)
+alfred-the-great/the-proverbs-of-alfred no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+giovanni-boccaccio/the-fall-of-princes book-length; no named excerpt (batch lead: skip unless one exists)
+john-audelay/the-three-dead-kings no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+thomas-nashe/the-choice-of-valentines no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+thomas-dekker/the-merry-month-of-may Wikisource 'The First Three-Men's Song' is not scan-backed (level 0); Mermaid Dekker PG #45357 has no DP credit
+william-dunbar/the-thrissil-and-the-rois Laing 1834 vol. 1 pp. 95-102 (Wikisource, quality 3) has transcription errors visible against the scan: long s read as f ('fscho', 'fum', 'increffis', 'raife'), 'Iraperiall', 'nobiluess', 'to-sorrow', 'awoilk', 'cristall ene.' (scan: comma). Needs emendations checked against the scan pages before import; draft locator would be wspages:Poems of William Dunbar (1834) Vol 1.djvu@95-102
+john-lydgate/troy-book book-length; no named excerpt (batch lead: skip unless one exists)
+qu-yuan/the-great-summons only Waley's translation (1919; translator d. 1966): not life+70, and the Wikisource page is not scan-backed
+lady-mary-wroth/pamphilia-to-amphilanthus book-length; no named excerpt (batch lead: skip unless one exists)
+robert-mannyng/handlyng-synne book-length; no named excerpt (batch lead: skip unless one exists)
+edmund-spenser/mother-hubberds-tale no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+edmund-spenser/colin-clouts-come-home-againe no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+anonymous/the-bonny-hind only in Child ESPB vol. 1 (PG #44969, no DP credit); no Wikidata first line
+robert-henryson/the-tale-of-orpheus-and-erudices-his-quene no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+john-lydgate/siege-of-thebes book-length; no named excerpt (batch lead: skip unless one exists)
+john-lydgate/the-complaint-of-the-black-knight Skeat's Chaucerian and Other Pieces: PG #43195 no DP credit, Wikisource text not scan-backed
+gilbert-hay/the-buik-of-alexander book-length; no named excerpt (batch lead: skip unless one exists)
+david-lyndsay/the-dreme no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)
+walter-kennedy/the-passioun-of-crist no level-1 copy-text: no DP-credited PG text and no scan-backed (quality >= 3) Wikisource text found (draft, Page-namespace first-line and title searches; PG catalog of ballad/anthology/poet books checked for DP credit)

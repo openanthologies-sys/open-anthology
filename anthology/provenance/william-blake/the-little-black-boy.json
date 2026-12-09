@@ -1,0 +1,253 @@
+{
+ "poem": "william-blake/the-little-black-boy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Little Black Boy@16427216#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%20and%20he%20will%20then%20love%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427216&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "44da0dd23d7c20b6ea6f83cea4ac48d55c2e9043935d44de0862bfc2995f3d04",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-blake/the-little-black-boy.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Little Black Boy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/9",
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/10"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Innocence%2FThe+Little+Black+Boy&oldid=16427216"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-blake/the-little-black-boy.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 21,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:on->at",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "on",
+     "witness": "at",
+     "copy_text": "Look on the rising sun: there God does live",
+     "witness_text": "‘Look at the rising sun: there God does live,",
+     "status": "accepted"
+    },
+    {
+     "key": "11:receiv->receive",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "receiv",
+     "witness": "receive",
+     "copy_text": "And flowers and trees and beasts and men receiv",
+     "witness_text": "And flowers and trees and beasts and men receive",
+     "status": "accepted"
+    },
+    {
+     "key": "16:Is->Are",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is but a cloud, and like a shady grove.",
+     "witness_text": "Are but a cloud, and like a shady grove.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-blake/the-little-black-boy.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 21,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:O!->oh,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "O!",
+     "witness": "oh,",
+     "copy_text": "And I am black, but O! my soul is white",
+     "witness_text": "And I am black, but oh, my soul is white!",
+     "status": "accepted"
+    },
+    {
+     "key": "11:receiv->receive",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "receiv",
+     "witness": "receive",
+     "copy_text": "And flowers and trees and beasts and men receiv",
+     "witness_text": "And flowers and trees and beasts and men receive",
+     "status": "accepted"
+    },
+    {
+     "key": "16:Is->Are",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Is",
+     "witness": "Are",
+     "copy_text": "Is but a cloud, and like a shady grove.",
+     "witness_text": "Are but a cloud, and like a shady grove.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "9:on->at",
+   "category": "supported",
+   "copy": "on",
+   "witness_reading": "at",
+   "copy_text": "Look on the rising sun: there God does live",
+   "witness_text": "‘Look at the rising sun: there God does live,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "11:receiv->receive",
+   "category": "spelling",
+   "copy": "receiv",
+   "witness_reading": "receive",
+   "copy_text": "And flowers and trees and beasts and men receiv",
+   "witness_text": "And flowers and trees and beasts and men receive",
+   "proposal": "copy",
+   "reason": "spelling only: 'receiv' in the copy-text edition, 'receive' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "2:O!->oh,",
+   "category": "supported",
+   "copy": "O!",
+   "witness_reading": "oh,",
+   "copy_text": "And I am black, but O! my soul is white",
+   "witness_text": "And I am black, but oh, my soul is white!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "11:receiv->receive",
+   "category": "spelling",
+   "copy": "receiv",
+   "witness_reading": "receive",
+   "copy_text": "And flowers and trees and beasts and men receiv",
+   "witness_text": "And flowers and trees and beasts and men receive",
+   "proposal": "copy",
+   "reason": "spelling only: 'receiv' in the copy-text edition, 'receive' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "16:Is->Are",
+   "category": "check-scan",
+   "copy": "Is",
+   "witness_reading": "Are",
+   "copy_text": "Is but a cloud, and like a shady grove.",
+   "witness_text": "Are but a cloud, and like a shady grove.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Is” (“Is but a cloud, and like a shady grove.”), OBEV reads “Are”: copy page p.9 reads “Is but a cloud”; the witnesses regularise to “Are”, not an OCR-shaped difference."
+  },
+  {
+   "witness": "gutenberg:2619#start=My%20mother%20bore%20me%20in%20the%20southern%20wild%2C&end=And%20be%20like%20him%2C%20and%20he%20will%20then%20love%20me.",
+   "difference": "16:Is->Are",
+   "category": "check-scan",
+   "copy": "Is",
+   "witness_reading": "Are",
+   "copy_text": "Is but a cloud, and like a shady grove.",
+   "witness_text": "Are but a cloud, and like a shady grove.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/9",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06",
+   "decision": "copy",
+   "decision_basis": "agent first pass (canon/adjudications-firstpass.md): Copy reads “Is” (“Is but a cloud, and like a shady grove.”), HBV reads “Are”: copy page p.9 reads “Is but a cloud”; the witnesses regularise to “Are”, not an OCR-shaped difference."
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:2619"
+ ]
+}

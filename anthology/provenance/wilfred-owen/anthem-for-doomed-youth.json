@@ -1,0 +1,38 @@
+{
+ "poem": "wilfred-owen/anthem-for-doomed-youth",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Anthem for Doomed Youth@3817177#start=What%20passing-bells%20for%20these%20who%20die%20as%20cattle%3F&end=And%20each%20slow%20dusk%20a%20drawing-down%20of%20blinds.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3817177&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1fc19ecb5832b41c87a701a9724f720ce1d48614c0f8a474bbf97bceb654d17d",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/wilfred-owen/anthem-for-doomed-youth.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Anthem for Doomed Youth",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FAnthem+for+Doomed+Youth&oldid=3817177"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

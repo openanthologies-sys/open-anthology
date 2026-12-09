@@ -1,0 +1,16 @@
+# Edition records for indexed anthologies used as copy-texts (locate.anthology_batch).
+# Title-page lines and the producers' credit are copied by code from the PG files.
+
+[source."pg:9621"]
+edition = "GEORGIAN POETRY 1918-1919 EDITED BY SIR EDWARD MARSH TO THOMAS HARDY EIGHTH THOUSAND THE POETRY BOOKSHOP 35 Devonshire Street Theobalds Road W.C.1 MCMXX"
+edition_year = 1920
+evidence = "PG #9621 transcribed title page (lines copied): GEORGIAN / POETRY / 1918-1919 / EDITED BY SIR EDWARD MARSH / TO / THOMAS HARDY / EIGHTH THOUSAND / THE POETRY BOOKSHOP / 35 Devonshire Street / Theobalds Road / W.C.1 / MCMXX"
+family = "pg:9621"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Keren Vergon, Clytie Siddall and PG Distributed Proofreaders')"
+
+[source."pg:9640"]
+edition = "GEORGIAN POETRY 1920-1922 EDITED BY SIR EDWARD MARSH TO ALICE MEYNELL The Poetry Bookshop 35 Devonshire St. Theobalds Rd. London W.C.1 MCMXXII"
+edition_year = 1922
+evidence = "PG #9640 transcribed title page (lines copied): GEORGIAN POETRY / 1920-1922 / EDITED BY SIR EDWARD MARSH / TO ALICE MEYNELL / The Poetry Bookshop / 35 Devonshire St. Theobalds Rd. / London W.C.1 / MCMXXII"
+family = "pg:9640"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon and PG Distributed Proofreaders')"

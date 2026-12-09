@@ -1,0 +1,52 @@
+{
+ "poem": "algernon-charles-swinburne/hymn-to-proserpine",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems and Ballads (Swinburne)/Hymn to Proserpine@14967150#start=I%20have%20lived%20long%20enough%2C%20having%20seen%20one%20thing%2C%20that%20love%20hath%20an%20end%3B&end=For%20there%20is%20no%20God%20found%20stronger%20than%20death%3B%20and%20death%20is%20a%20sleep.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14967150&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "65da5165d9c30ae6a30a69bf5e93283261263bca83e9992f998bea9d1833a6cc",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/algernon-charles-swinburne/hymn-to-proserpine.1.ws.html",
+  "source": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "edition": "Algernon Charles Swinburne, Poems and Ballads (London, John Camden Hotten, 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_and_ballads_(IA_poemsballads00swinrich).pdf&oldid=14482704 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Hymn to Proserpine",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/95",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/96",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/97",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/98",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/99",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/100",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/101",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/102"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+and+Ballads+%28Swinburne%29%2FHymn+to+Proserpine&oldid=14967150"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

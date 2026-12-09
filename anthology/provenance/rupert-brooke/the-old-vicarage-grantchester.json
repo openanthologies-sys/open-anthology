@@ -1,0 +1,98 @@
+{
+ "poem": "rupert-brooke/the-old-vicarage-grantchester",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:1914 and other poems/The Old Vicarage, Grantchester@15560252#start=Just%20now%20the%20lilac%20is%20in%20bloom%2C&end=And%20is%20there%20honey%20still%20for%20tea%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15560252&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "ae602bdf728bc2e2468d88f2283fa48874a7958ee319a05a1e09d9034eb1ef2a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/rupert-brooke/the-old-vicarage-grantchester.1.ws.html",
+  "source": "ws:1914 & other poems (1915).djvu",
+  "edition": "Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)",
+  "edition_year": 1915,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:1914_&_other_poems_(1915).djvu&oldid=14039795 (Index page fields; scan of the title page linked there)",
+  "family": "ws:1914 & other poems (1915).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Old Vicarage, Grantchester",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:1914 & other poems (1915).djvu/65",
+   "Page:1914 & other poems (1915).djvu/66",
+   "Page:1914 & other poems (1915).djvu/67",
+   "Page:1914 & other poems (1915).djvu/68",
+   "Page:1914 & other poems (1915).djvu/69"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=1914+and+other+poems%2FThe+Old+Vicarage%2C+Grantchester&oldid=15560252"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:9484#start=Just%20now%20the%20lilac%20is%20in%20bloom%2C&end=And%20is%20there%20honey%20still%20for%20tea%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/4/8/9484/9484-8.txt",
+   "sha256": "7c439f3d29fcf2ca6f6c56f74f732614ed5daefc3eea18e678d0f2623ef885f7",
+   "excerpt": "sources/excerpts/rupert-brooke/the-old-vicarage-grantchester.2.pg.txt",
+   "source": "pg:9484",
+   "edition": "",
+   "family": "pg:9484",
+   "independent": true,
+   "lines": [
+    141,
+    142
+   ],
+   "identical_lines": 119,
+   "accidental_lines": 21,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "34:εἴθε γενοίμην->[Greek: eithe genoímaen]",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "εἴθε γενοίμην",
+     "witness": "[Greek: eithe genoímaen]",
+     "copy_text": "_εἴθε γενοίμην_ … would I were",
+     "witness_text": "[Greek: eithe genoímaen] … would I were",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:9484#start=Just%20now%20the%20lilac%20is%20in%20bloom%2C&end=And%20is%20there%20honey%20still%20for%20tea%3F",
+   "difference": "34:εἴθε γενοίμην->[Greek: eithe genoímaen]",
+   "category": "variant",
+   "copy": "εἴθε γενοίμην",
+   "witness_reading": "[Greek: eithe genoímaen]",
+   "copy_text": "_εἴθε γενοίμην_ … would I were",
+   "witness_text": "[Greek: eithe genoímaen] … would I were",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)",
+   "scan": "https://en.wikisource.org/wiki/Page%3A1914_%26_other_poems_%281915%29.djvu/66",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "c"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:9484",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

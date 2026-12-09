@@ -1,0 +1,130 @@
+{
+ "poem": "robert-herrick/fair-pledges-of-a-fruitful-tree",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@105#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D105+to%3D105+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "13b2d9bc725f0f1b0071a9e585f57ddce9d6750409d1c27fbde84bde20e6f3a9",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-herrick/fair-pledges-of-a-fruitful-tree.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To Blossoms",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/105"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/105"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/fair-pledges-of-a-fruitful-tree.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:good-night?->good night?",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "good-night?",
+     "witness": "good night?",
+     "copy_text": "And so to bid good-night?",
+     "witness_text": "And so to bid good night?",
+     "status": "open"
+    },
+    {
+     "key": "10:ye->you",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "ye",
+     "witness": "you",
+     "copy_text": "’Twas pity Nature brought ye forth",
+     "witness_text": "’Twas pity Nature brought you forth",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/robert-herrick/fair-pledges-of-a-fruitful-tree.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2621#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-herrick/fair-pledges-of-a-fruitful-tree.4.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:ye->you",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "ye",
+     "witness": "you",
+     "copy_text": "’Twas pity Nature brought ye forth",
+     "witness_text": "’Twas pity Nature brought you forth",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:19221"
+ ]
+}

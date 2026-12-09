@@ -1,0 +1,41 @@
+{
+ "poem": "thomas-hood/the-song-of-the-shirt",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Thomas Hood/The Song of the Shirt@15529509#start=With%20fingers%20weary%20and%20worn%2C&end=She%20sang%20this%20%22Song%20of%20the%20Shirt%21%22&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15529509&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0c8ce138beebb2c2a62bdba7faf3276e8a849441c8b00d00b1a693a698c5a08e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/thomas-hood/the-song-of-the-shirt.1.ws.html",
+  "source": "ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf",
+  "edition": "Thomas Hood, The Poetical Works of Thomas Hood (New York, G. P. Putnam's sons, 1873)",
+  "edition_year": 1873,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_(IA_poeticalworksoft02hood).pdf&oldid=14963571 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Song of the Shirt",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/67",
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/68",
+   "Page:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf/69"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Thomas+Hood%2FThe+Song+of+the+Shirt&oldid=15529509"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

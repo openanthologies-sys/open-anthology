@@ -1,0 +1,59 @@
+{
+ "poem": "alfred-tennyson/the-lady-of-shalott",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Tennyson, 1833)/The Lady of Shalott@13261827#start=PART%20THE%20FIRST.&end=The%20Lady%20of%20Shalott.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13261827&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c8758f8549dbe529a7a8c741fc1790df7be9fdd87477545a9d2d9d77fd243834",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/alfred-tennyson/the-lady-of-shalott.1.ws.html",
+  "source": "ws:Poems (IA poemstennalfr00tennrich).pdf",
+  "edition": "Alfred Tennyson, Poems (London, Edward Moxon, 1833)",
+  "edition_year": 1833,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(IA_poemstennalfr00tennrich).pdf&oldid=13261822 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (IA poemstennalfr00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Lady of Shalott",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/20",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/21",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/22",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/23",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/24",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/25",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/26",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/27",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/28",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/29",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/30",
+   "Page:Poems (IA poemstennalfr00tennrich).pdf/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Tennyson%2C+1833%29%2FThe+Lady+of+Shalott&oldid=13261827"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

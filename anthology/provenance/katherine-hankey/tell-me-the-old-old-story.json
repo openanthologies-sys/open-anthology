@@ -1,0 +1,37 @@
+{
+ "poem": "katherine-hankey/tell-me-the-old-old-story",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Army and Navy Hymnal/Hymns/Tell Me the Old, Old Story@13800251#start=Tell%20me%20the%20old%2C%20old%20story%2C&end=%27Christ%20Jesus%20makes%20thee%20whole.%27&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13800251&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5ae38df101e0beb9958f89762aa793799552d2c8a91aa6334e3bd83b2f1f521d",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/katherine-hankey/tell-me-the-old-old-story.1.ws.html",
+  "source": "ws:The Army and Navy Hymnal.djvu",
+  "edition": "H. Augustine Smith, The Army and Navy Hymnal (New York, The Century Co, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Army_and_Navy_Hymnal.djvu&oldid=13236607 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Army and Navy Hymnal.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tell Me the Old, Old Story",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Army and Navy Hymnal.djvu/96"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Army+and+Navy+Hymnal%2FHymns%2FTell+Me+the+Old%2C+Old+Story&oldid=13800251"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

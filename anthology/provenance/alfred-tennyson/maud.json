@@ -1,0 +1,119 @@
+{
+ "poem": "alfred-tennyson/maud",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Maud, and other poems/Maud@13869154#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13869154&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9ce79b6b3729e0b5665f1755edecd5923c137c030bc38902be3c64c4e5fdbfe9",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/alfred-tennyson/maud.1.ws.html",
+  "source": "ws:Maud, and other poems.djvu",
+  "edition": "Alfred Tennyson, Maud, and other poems (London, Edward Moxon, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Maud,_and_other_poems.djvu&oldid=15399891 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Maud, and other poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Maud",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Maud, and other poems.djvu/87",
+   "Page:Maud, and other poems.djvu/88",
+   "Page:Maud, and other poems.djvu/89",
+   "Page:Maud, and other poems.djvu/90",
+   "Page:Maud, and other poems.djvu/91",
+   "Page:Maud, and other poems.djvu/92"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Maud%2C+and+other+poems%2FMaud&oldid=13869154"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/alfred-tennyson/maud.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    72,
+    72
+   ],
+   "identical_lines": 69,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/alfred-tennyson/maud.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    72,
+    72
+   ],
+   "identical_lines": 57,
+   "accidental_lines": 14,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:roses->rose is",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "roses",
+     "witness": "rose is",
+     "copy_text": "And the musk of the roses blown.",
+     "witness_text": "And the musk of the rose is blown.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2",
+   "difference": "4:roses->rose is",
+   "category": "supported",
+   "copy": "roses",
+   "witness_reading": "rose is",
+   "copy_text": "And the musk of the roses blown.",
+   "witness_text": "And the musk of the rose is blown.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMaud%2C_and_other_poems.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619, pg:2620",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

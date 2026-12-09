@@ -1,0 +1,60 @@
+{
+ "poem": "alfred-tennyson/summer-night",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Princess; a medley/Canto 7@12258563#start=%27Now%20sleeps%20the%20crimson%20petal%2C%20now%20the%20white%3B&end=Into%20my%20bosom%20and%20be%20lost%20in%20me.%27",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12258563&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2a685d557c69dd298b55f990f13fa6e4708db2f860db288defdfddc61dc81f95",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/alfred-tennyson/summer-night.1.ws.html",
+  "source": "ws:The princess; a medley (IA princessmedley00tennrich).pdf",
+  "edition": "Alfred Tennyson, The Princess; a medley (London, Edward Moxon, 1847)",
+  "edition_year": 1847,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_princess;_a_medley_(IA_princessmedley00tennrich).pdf&oldid=12491156 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The princess; a medley (IA princessmedley00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Summer Night",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The princess; a medley (IA princessmedley00tennrich).pdf/158",
+   "Page:The princess; a medley (IA princessmedley00tennrich).pdf/159"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Princess%3B+a+medley%2FCanto+7&oldid=12258563"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Now%20sleeps%20the%20crimson%20petal%2C%20now%20the%20white%3B&end=Into%20my%20bosom%20and%20be%20lost%20in%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/alfred-tennyson/summer-night.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619"
+ ]
+}

@@ -1,0 +1,24 @@
+# Second pass, victorian batch: Project Gutenberg (Distributed Proofreaders) copy-texts pointed by hand; anchors are pg_body lines printed by code.
+
+# HELD (see first-500-victorian-r2-held.txt): line numbers and footnotes in the text
+# [[poem]]
+# poet = "james-russell-lowell"
+# work_id = "james-russell-lowell/the-present-crisis"
+# copy = "gutenberg:17119#start=When%20a%20deed%20is%20done%20for%20Freedom%2C%20through%20the%20broad%20earth%27s%20aching%20breast&end=Nor%20attempt%20the%20Future%27s%20portal%20with%20the%20Past%27s%20blood-rusted%20key.%2090&title=THE%20PRESENT%20CRISIS."
+# witnesses = []
+# wikidata = "Q19097017"
+# published = 1845
+# pub_evidence = "wikidata:Q19097017 P577"
+# tier = "first-500"
+
+# Re-imported 2026-12-08 after the normalizer dropped [Illustration] blocks (9cf3a1f)
+[[poem]]
+poet = "james-whitcomb-riley"
+work_id = "james-whitcomb-riley/the-raggedy-man"
+copy = "gutenberg:9777#start=O%20The%20Raggedy%20Man%21%20He%20works%20fer%20Pa%3B&end=Raggedy%21%20Raggedy%21%20Raggedy%20Man%21&end_occurrence=4&title=THE%20RAGGEDY%20MAN"
+witnesses = []
+wikidata = "Q7759275"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, PG #9777 (transcribed title page: Copyright 1890, 1896, 1898 and 1905)"
+tier = "first-500"
+

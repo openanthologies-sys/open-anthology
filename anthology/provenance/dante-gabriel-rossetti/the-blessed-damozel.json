@@ -1,0 +1,583 @@
+{
+ "poem": "dante-gabriel-rossetti/the-blessed-damozel",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Pictures & poems/The Blessed Damozel@15462917#start=THE%20blessed%20damozel%20leaned%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15462917&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d5b2d51e5f8d9dd80dfa7a943c8ec55bae43e045843536f7941e6a228bc6b63c",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/dante-gabriel-rossetti/the-blessed-damozel.1.ws.html",
+  "source": "ws:Pictures & poems.djvu",
+  "edition": "Dante Gabriel Rossetti, Pictures & poems, ed. Fitzroy Carrington (New York, R. H. Russell, 1899)",
+  "edition_year": 1899,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Pictures_&_poems.djvu&oldid=11673586 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Pictures & poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Blessed Damozel",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Pictures & poems.djvu/24",
+   "Page:Pictures & poems.djvu/25",
+   "Page:Pictures & poems.djvu/26",
+   "Page:Pictures & poems.djvu/27",
+   "Page:Pictures & poems.djvu/28",
+   "Page:Pictures & poems.djvu/30",
+   "Page:Pictures & poems.djvu/33",
+   "Page:Pictures & poems.djvu/34"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Pictures+%26+poems%2FThe+Blessed+Damozel&oldid=15462917"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/dante-gabriel-rossetti/the-blessed-damozel.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    144,
+    150
+   ],
+   "identical_lines": 48,
+   "accidental_lines": 39,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->blue grave",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "blue grave",
+     "copy_text": "Her eyes were deeper than the depth",
+     "witness_text": "Her blue grave eyes were deeper much",
+     "status": "open"
+    },
+    {
+     "key": "None:->much",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "much",
+     "copy_text": "Her eyes were deeper than the depth",
+     "witness_text": "Her blue grave eyes were deeper much",
+     "status": "open"
+    },
+    {
+     "key": "3:the depth Of waters stilled at->a deep water,",
+     "copy_line": 3,
+     "witness_line": 4,
+     "copy": "the depth Of waters stilled at",
+     "witness": "a deep water,",
+     "copy_text": "Her eyes were deeper than the depth",
+     "witness_text": "Than a deep water, even.",
+     "status": "open"
+    },
+    {
+     "key": "10:For service->On the neck",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "For service",
+     "witness": "On the neck",
+     "copy_text": "For service meetly worn;",
+     "witness_text": "On the neck meetly worn;",
+     "status": "open"
+    },
+    {
+     "key": "None:->And",
+     "copy_line": null,
+     "witness_line": 11,
+     "copy": "",
+     "witness": "And",
+     "copy_text": "For service meetly worn;",
+     "witness_text": "And her hair, lying down her back,",
+     "status": "open"
+    },
+    {
+     "key": "11:that lay along->lying down",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "that lay along",
+     "witness": "lying down",
+     "copy_text": "Her hair that lay along her back",
+     "witness_text": "And her hair, lying down her back,",
+     "status": "open"
+    },
+    {
+     "key": "20:and->here",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "and",
+     "witness": "here",
+     "copy_text": "… Yet, now, and in this place,",
+     "witness_text": "… Yet now, here in this place,",
+     "status": "open"
+    },
+    {
+     "key": "25:rampart->terrace",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "rampart",
+     "witness": "terrace",
+     "copy_text": "It was the rampart of God’s house",
+     "witness_text": "It was the terrace of God’s house",
+     "status": "open"
+    },
+    {
+     "key": "28:The->In",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "The",
+     "witness": "In",
+     "copy_text": "The which is Space begun;",
+     "witness_text": "In which Space is begun;",
+     "status": "open"
+    },
+    {
+     "key": "None:->Space",
+     "copy_line": null,
+     "witness_line": 28,
+     "copy": "",
+     "witness": "Space",
+     "copy_text": "The which is Space begun;",
+     "witness_text": "In which Space is begun;",
+     "status": "open"
+    },
+    {
+     "key": "28:Space->",
+     "copy_line": 28,
+     "witness_line": null,
+     "copy": "Space",
+     "witness": "",
+     "copy_text": "The which is Space begun;",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "31:in->from",
+     "copy_line": 31,
+     "witness_line": 31,
+     "copy": "in",
+     "witness": "from",
+     "copy_text": "It lies in Heaven, across the flood",
+     "witness_text": "It lies from Heaven across the flood",
+     "status": "open"
+    },
+    {
+     "key": "37:Around->But in those tracts, with",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Around",
+     "witness": "But in those tracts, with",
+     "copy_text": "Around her, lovers, newly met",
+     "witness_text": "But in those tracts, with her, it was",
+     "status": "open"
+    },
+    {
+     "key": "37:lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore->it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore",
+     "witness": "it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
+     "copy_text": "Around her, lovers, newly met",
+     "witness_text": "But in those tracts, with her, it was",
+     "status": "open"
+    },
+    {
+     "key": "40:heart-remembered->virginal chaste",
+     "copy_line": 40,
+     "witness_line": 46,
+     "copy": "heart-remembered",
+     "witness": "virginal chaste",
+     "copy_text": "Their heart-remembered names;",
+     "witness_text": "Their virginal chaste names;",
+     "status": "open"
+    },
+    {
+     "key": "44:Out of->Into",
+     "copy_line": 44,
+     "witness_line": 50,
+     "copy": "Out of",
+     "witness": "Into",
+     "copy_text": "Out of the circling charm;",
+     "witness_text": "Into the vast waste calm;",
+     "status": "open"
+    },
+    {
+     "key": "44:circling charm; Until->vast waste calm; Till",
+     "copy_line": 44,
+     "witness_line": 50,
+     "copy": "circling charm; Until",
+     "witness": "vast waste calm; Till",
+     "copy_text": "Out of the circling charm;",
+     "witness_text": "Into the vast waste calm;",
+     "status": "open"
+    },
+    {
+     "key": "45:bosom->bosom’s pressure",
+     "copy_line": 45,
+     "witness_line": 51,
+     "copy": "bosom",
+     "witness": "bosom’s pressure",
+     "copy_text": "Until her bosom must have made",
+     "witness_text": "Till her bosom’s pressure must have made",
+     "status": "open"
+    },
+    {
+     "key": "49:fixed place->fixt lull",
+     "copy_line": 49,
+     "witness_line": 55,
+     "copy": "fixed place",
+     "witness": "fixt lull",
+     "copy_text": "From the fixed place of Heaven she saw",
+     "witness_text": "From the fixt lull of Heaven, she saw",
+     "status": "open"
+    },
+    {
+     "key": "52:Within the->In that steep",
+     "copy_line": 52,
+     "witness_line": 58,
+     "copy": "Within the",
+     "witness": "In that steep",
+     "copy_text": "Within the gulf to pierce",
+     "witness_text": "In that steep gulf, to pierce",
+     "status": "open"
+    },
+    {
+     "key": "53:Its path;->The swarm;",
+     "copy_line": 53,
+     "witness_line": 59,
+     "copy": "Its path;",
+     "witness": "The swarm;",
+     "copy_text": "Its path; and now she spoke as when",
+     "witness_text": "The swarm; and then she spoke, as when",
+     "status": "open"
+    },
+    {
+     "key": "53:now->then",
+     "copy_line": 53,
+     "witness_line": 59,
+     "copy": "now",
+     "witness": "then",
+     "copy_text": "Its path; and now she spoke as when",
+     "witness_text": "The swarm; and then she spoke, as when",
+     "status": "open"
+    },
+    {
+     "key": "55:The sun was gone now; the curled moon Was like a little feather Fluttering far down the gulf; and now She spoke through the still weather. Her voice was like the voice of stars Had when they sang together. (Ah sweet! Even now, in that bird’s song, Strove not her accents there, Fain to be hearkened? When those bells Possessed the mid-day air, Strove not her steps to reach my side Down all the echoing stair?)->",
+     "copy_line": 55,
+     "witness_line": null,
+     "copy": "The sun was gone now; the curled moon Was like a little feather Fluttering far down the gulf; and now She spoke through the still weather. Her voice was like the voice of stars Had when they sang together. (Ah sweet! Even now, in that bird’s song, Strove not her accents there, Fain to be hearkened? When those bells Possessed the mid-day air, Strove not her steps to reach my side Down all the echoing stair?)",
+     "witness": "",
+     "copy_text": "The sun was gone now; the curled moon",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->solemn",
+     "copy_line": null,
+     "witness_line": 63,
+     "copy": "",
+     "witness": "solemn",
+     "copy_text": "“Have I not prayed in Heaven?—on earth,",
+     "witness_text": "‘Have I not pray’d in solemn Heaven?",
+     "status": "open"
+    },
+    {
+     "key": "70:Lord, Lord,->",
+     "copy_line": 70,
+     "witness_line": null,
+     "copy": "Lord, Lord,",
+     "witness": "",
+     "copy_text": "Lord, Lord, has he not pray’d?",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "77:As unto a stream->And",
+     "copy_line": 77,
+     "witness_line": 71,
+     "copy": "As unto a stream",
+     "witness": "And",
+     "copy_text": "As unto a stream we will step down,",
+     "witness_text": "And we will step down as to a stream",
+     "status": "open"
+    },
+    {
+     "key": "None:->as to a stream",
+     "copy_line": null,
+     "witness_line": 71,
+     "copy": "",
+     "witness": "as to a stream",
+     "copy_text": "As unto a stream we will step down,",
+     "witness_text": "And we will step down as to a stream",
+     "status": "open"
+    },
+    {
+     "key": "81:are stirred->tremble",
+     "copy_line": 81,
+     "witness_line": 75,
+     "copy": "are stirred",
+     "witness": "tremble",
+     "copy_text": "Whose lamps are stirred continually",
+     "witness_text": "Whose lamps tremble continually",
+     "status": "open"
+    },
+    {
+     "key": "83:see our old prayers, granted, melt->where",
+     "copy_line": 83,
+     "witness_line": 77,
+     "copy": "see our old prayers, granted, melt",
+     "witness": "where",
+     "copy_text": "And see our old prayers, granted, melt",
+     "witness_text": "And where each need, reveal’d, expects",
+     "status": "open"
+    },
+    {
+     "key": "84:like a little cloud.->need, reveal’d, expects Its patient period.",
+     "copy_line": 84,
+     "witness_line": 77,
+     "copy": "like a little cloud.",
+     "witness": "need, reveal’d, expects Its patient period.",
+     "copy_text": "Each like a little cloud.",
+     "witness_text": "And where each need, reveal’d, expects",
+     "status": "open"
+    },
+    {
+     "key": "None:->Sometimes",
+     "copy_line": null,
+     "witness_line": 82,
+     "copy": "",
+     "witness": "Sometimes",
+     "copy_text": "Within whose secret growth the Dove",
+     "witness_text": "Sometimes is felt to be,",
+     "status": "open"
+    },
+    {
+     "key": "88:sometimes->",
+     "copy_line": 88,
+     "witness_line": null,
+     "copy": "sometimes",
+     "witness": "",
+     "copy_text": "Is sometimes felt to be,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "93:voice->mouth",
+     "copy_line": 93,
+     "witness_line": 87,
+     "copy": "voice",
+     "witness": "mouth",
+     "copy_text": "The songs I sing here; which his voice",
+     "witness_text": "The songs I sing here; which his mouth",
+     "status": "open"
+    },
+    {
+     "key": "95:And find->Finding",
+     "copy_line": 95,
+     "witness_line": 89,
+     "copy": "And find",
+     "witness": "Finding",
+     "copy_text": "And find some knowledge at each pause,",
+     "witness_text": "Finding some knowledge at each pause,",
+     "status": "open"
+    },
+    {
+     "key": "96:Or->And",
+     "copy_line": 96,
+     "witness_line": 90,
+     "copy": "Or",
+     "witness": "And",
+     "copy_text": "Or some new thing to know.”",
+     "witness_text": "And some new thing to know.’",
+     "status": "open"
+    },
+    {
+     "key": "97:we two, we two, thou say’st! Yea, one wast thou with me->to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
+     "copy_line": 97,
+     "witness_line": 91,
+     "copy": "we two, we two, thou say’st! Yea, one wast thou with me",
+     "witness": "to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
+     "copy_text": "(Alas! we two, we two, thou say’st!",
+     "witness_text": "(Alas! to _her_ wise simple mind",
+     "status": "open"
+    },
+    {
+     "key": "99:once of old. But shall God lift To endless unity The soul whose likeness with thy soul Was but its love for thee?)->knew not prayer Praise ever, though they would?)",
+     "copy_line": 99,
+     "witness_line": 101,
+     "copy": "once of old. But shall God lift To endless unity The soul whose likeness with thy soul Was but its love for thee?)",
+     "witness": "knew not prayer Praise ever, though they would?)",
+     "copy_text": "That once of old. But shall God lift",
+     "witness_text": "May the close lips that knew not prayer",
+     "status": "open"
+    },
+    {
+     "key": "110:foreheads garlanded;->bosoms coverèd;",
+     "copy_line": 110,
+     "witness_line": 110,
+     "copy": "foreheads garlanded;",
+     "witness": "bosoms coverèd;",
+     "copy_text": "And foreheads garlanded;",
+     "witness_text": "And bosoms coverèd;",
+     "status": "open"
+    },
+    {
+     "key": "None:->I",
+     "copy_line": null,
+     "witness_line": 116,
+     "copy": "",
+     "witness": "I",
+     "copy_text": "Then will I lay my cheek",
+     "witness_text": "Then I will lay my cheek",
+     "status": "open"
+    },
+    {
+     "key": "116:I->",
+     "copy_line": 116,
+     "witness_line": null,
+     "copy": "I",
+     "witness": "",
+     "copy_text": "Then will I lay my cheek",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "123:clear-ranged->",
+     "copy_line": 123,
+     "witness_line": null,
+     "copy": "clear-ranged",
+     "witness": "",
+     "copy_text": "Kneel, the clear-ranged unnumbered heads",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "None:->solemn",
+     "copy_line": null,
+     "witness_line": 123,
+     "copy": "",
+     "witness": "solemn",
+     "copy_text": "Kneel, the clear-ranged unnumbered heads",
+     "witness_text": "Kneel—the unnumber’d solemn heads",
+     "status": "open"
+    },
+    {
+     "key": "129:Only->",
+     "copy_line": 129,
+     "witness_line": null,
+     "copy": "Only",
+     "witness": "",
+     "copy_text": "Only to live as once on earth",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "129:live as once->have more blessing than",
+     "copy_line": 129,
+     "witness_line": 129,
+     "copy": "live as once",
+     "witness": "have more blessing than",
+     "copy_text": "Only to live as once on earth",
+     "witness_text": "To have more blessing than on earth",
+     "status": "open"
+    },
+    {
+     "key": "130:With Love, only->In nowise; but",
+     "copy_line": 130,
+     "witness_line": 130,
+     "copy": "With Love, only",
+     "witness": "In nowise; but",
+     "copy_text": "With Love,—only to be,",
+     "witness_text": "In nowise; but to be",
+     "status": "open"
+    },
+    {
+     "key": "131:awhile, for ever now Together, I->we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
+     "copy_line": 131,
+     "witness_line": 131,
+     "copy": "awhile, for ever now Together, I",
+     "witness": "we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
+     "copy_text": "As then awhile, for ever now",
+     "witness_text": "As then we were,—being as then",
+     "status": "open"
+    },
+    {
+     "key": "132:he.”->thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
+     "copy_line": 132,
+     "witness_line": 134,
+     "copy": "he.”",
+     "witness": "thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
+     "copy_text": "Together, I and he.”",
+     "witness_text": "We will do thus and thus:",
+     "status": "open"
+    },
+    {
+     "key": "136:towards->past",
+     "copy_line": 136,
+     "witness_line": 142,
+     "copy": "towards",
+     "witness": "past",
+     "copy_text": "The light thrilled towards her, fill’d",
+     "witness_text": "The light thrill’d past her, fill’d",
+     "status": "open"
+    },
+    {
+     "key": "137:flight.->lapse.",
+     "copy_line": 137,
+     "witness_line": 143,
+     "copy": "flight.",
+     "witness": "lapse.",
+     "copy_text": "With angels in strong level flight.",
+     "witness_text": "With Angels, in strong level lapse.",
+     "status": "open"
+    },
+    {
+     "key": "139:path->flight",
+     "copy_line": 139,
+     "witness_line": 145,
+     "copy": "path",
+     "witness": "flight",
+     "copy_text": "(I saw her smile.) But soon their path",
+     "witness_text": "(I saw her smile.) But soon their flight",
+     "status": "open"
+    },
+    {
+     "key": "140:in distant->’mid the poised",
+     "copy_line": 140,
+     "witness_line": 146,
+     "copy": "in distant",
+     "witness": "’mid the poised",
+     "copy_text": "Was vague in distant spheres:",
+     "witness_text": "Was vague ’mid the poised spheres.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

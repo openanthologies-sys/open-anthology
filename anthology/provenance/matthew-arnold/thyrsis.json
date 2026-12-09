@@ -1,0 +1,53 @@
+{
+ "poem": "matthew-arnold/thyrsis",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The poetical works of Matthew Arnold/Thyrsis@4827276#start=How%20changed%20is%20here%20each%20spot%20man%20makes%20or%20fills%21&end=Our%20Scholar%20travels%20yet%20the%20loved%20hillside.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4827276&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fceb35c33bad4cd143eea9756be9d111971b5fd12b46d0419a8760778165f770",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/matthew-arnold/thyrsis.1.ws.html",
+  "source": "ws:The poetical works of Matthew Arnold, 1897.djvu",
+  "edition": "Matthew Arnold, The Poetical Works of Matthew Arnold (Boston and New York, Thomas Y. Crowell & Company, 1897)",
+  "edition_year": 1897,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Matthew_Arnold,_1897.djvu&oldid=14750603 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Matthew Arnold, 1897.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Thyrsis",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/427",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/428",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/429",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/430",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/431",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/432",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/433",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/434",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/435"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+poetical+works+of+Matthew+Arnold%2FThyrsis&oldid=4827276"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

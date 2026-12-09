@@ -1,0 +1,239 @@
+{
+ "poem": "richard-lovelace/tell-me-not-sweet-i-am-unkind",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@87#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D87+to%3D87+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "6a1cfe57bea5f6440bb656c4e0ac8a0c5e270700dce7403c29d94dd3ee9e2de9",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/richard-lovelace/tell-me-not-sweet-i-am-unkind.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tell me not, Sweet, I am unkind",
+  "title_source": "first line",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/87"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honour%20more.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/richard-lovelace/tell-me-not-sweet-i-am-unkind.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:you->thou",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "you",
+     "witness": "thou",
+     "copy_text": "As you too shall adore;",
+     "witness_text": "As thou too shalt adore;",
+     "status": "drafted"
+    },
+    {
+     "key": "10:shall->shalt",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "shall",
+     "witness": "shalt",
+     "copy_text": "As you too shall adore;",
+     "witness_text": "As thou too shalt adore;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/richard-lovelace/tell-me-not-sweet-i-am-unkind.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:shall->shalt",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "shall",
+     "witness": "shalt",
+     "copy_text": "As you too shall adore;",
+     "witness_text": "As you too shalt adore;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/richard-lovelace/tell-me-not-sweet-i-am-unkind.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:you->thou",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "you",
+     "witness": "thou",
+     "copy_text": "As you too shall adore;",
+     "witness_text": "As thou too shalt adore;",
+     "status": "drafted"
+    },
+    {
+     "key": "10:shall->shalt",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "shall",
+     "witness": "shalt",
+     "copy_text": "As you too shall adore;",
+     "witness_text": "As thou too shalt adore;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honour%20more.",
+   "difference": "10:shall->shalt",
+   "category": "check-scan",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
+  },
+  {
+   "witness": "gutenberg:19221#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind&end=Loved%20I%20not%20Honour%20more.&occurrence=1",
+   "difference": "10:shall->shalt",
+   "category": "check-scan",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As you too shalt adore;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
+  },
+  {
+   "witness": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
+   "difference": "10:shall->shalt",
+   "category": "check-scan",
+   "copy": "shall",
+   "witness_reading": "shalt",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-07",
+   "decision": "copy",
+   "decision_basis": "owner compared the readings in the adjudication page with the scan https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87"
+  },
+  {
+   "witness": "gutenberg:66619#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honour%20more.",
+   "difference": "10:you->thou",
+   "category": "variant",
+   "copy": "you",
+   "witness_reading": "thou",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Tell%20me%20not%2C%20Sweet%2C%20I%20am%20unkind%2C&end=Loved%20I%20not%20Honor%20more.",
+   "difference": "10:you->thou",
+   "category": "variant",
+   "copy": "you",
+   "witness_reading": "thou",
+   "copy_text": "As you too shall adore;",
+   "witness_text": "As thou too shalt adore;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:19221"
+ ]
+}

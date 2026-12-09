@@ -1,0 +1,110 @@
+{
+ "poem": "william-wordsworth/on-the-extinction-of-the-venetian-republic",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/On the Extinction of the Venetian Republic@14765652#start=Once%20did%20She%20hold%20the%20gorgeous%20East%20in%20fee%3B&end=Of%20that%20which%20once%20was%20great%20is%20pass%27d%20away.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14765652&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b124e69faad2516bc021afe43d2cd75ccb127da38d5c71f9e475099fbfd6cd27",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-wordsworth/on-the-extinction-of-the-venetian-republic.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume01word).pdf&oldid=14757468 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "On the Extinction of the Venetian Republic",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume01word).pdf/144"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+1%2FOn+the+Extinction+of+the+Venetian+Republic&oldid=14765652"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Once%20did%20she%20hold%20the%20gorgeous%20East%20in%20fee%3B&end=Of%20that%20which%20once%20was%20great%20is%20pass%E2%80%99d%20away.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-wordsworth/on-the-extinction-of-the-venetian-republic.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "12:bath->hath",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "bath",
+     "witness": "hath",
+     "copy_text": "When her long life bath reach’d its final day:",
+     "witness_text": "When her long life hath reach’d its final day:",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Once%20did%20She%20hold%20the%20gorgeous%20East%20in%20fee&end=Of%20that%20which%20once%20was%20great%20has%20pass%27d%20away.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-wordsworth/on-the-extinction-of-the-venetian-republic.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "12:bath->hath",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "bath",
+     "witness": "hath",
+     "copy_text": "When her long life bath reach’d its final day:",
+     "witness_text": "When her long life hath reach’d its final day:",
+     "status": "open"
+    },
+    {
+     "key": "14:is->has",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "is",
+     "witness": "has",
+     "copy_text": "Of that which once was great is pass’d away.",
+     "witness_text": "Of that which once was great has pass’d away.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "poem": "andrew-marvell/bermudas",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/Bermudas@15484614#start=Where%20the%20remote%20Bermudas%20ride&end=With%20falling%20Oars%20they%20kept%20the%20time.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15484614&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bd716fdb78092f4a518ac38e60cdba928f3b7ee0bab0afbf50bec232a697468a",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/andrew-marvell/bermudas.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Bermudas",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/16",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/17"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FBermudas&oldid=15484614"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Where%20the%20remote%20Bermudas%20ride&end=With%20falling%20oars%20they%20kept%20the%20time.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/andrew-marvell/bermudas.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 28,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:bosome unespy’d,->bosom unespied,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "bosome unespy’d,",
+     "witness": "bosom unespied,",
+     "copy_text": "In th’ Oceans bosome unespy’d,",
+     "witness_text": "In the ocean’s bosom unespied,",
+     "status": "open"
+    },
+    {
+     "key": "4:listning Winds->listening woods",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "listning Winds",
+     "witness": "listening woods",
+     "copy_text": "The listning Winds receiv’d this Song.",
+     "witness_text": "The listening woods received this song:",
+     "status": "open"
+    },
+    {
+     "key": "6:watry->watery",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "watry",
+     "witness": "watery",
+     "copy_text": "That led us through the watry Maze,",
+     "witness_text": "That led us through the watery maze",
+     "status": "open"
+    },
+    {
+     "key": "14:enamells every thing;->enamels everything,",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "enamells every thing;",
+     "witness": "enamels everything,",
+     "copy_text": "Which here enamells every thing;",
+     "witness_text": "Which here enamels everything,",
+     "status": "open"
+    },
+    {
+     "key": "19:Pomgranates->pomegranates",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Pomgranates",
+     "witness": "pomegranates",
+     "copy_text": "And does in the Pomgranates close,",
+     "witness_text": "And does in the pomegranates close",
+     "status": "open"
+    },
+    {
+     "key": "28:Proclaime->Proclaim",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "Proclaime",
+     "witness": "Proclaim",
+     "copy_text": "Proclaime the Ambergris on shoar.",
+     "witness_text": "Proclaim the ambergris on shore.",
+     "status": "open"
+    },
+    {
+     "key": "28:shoar.->shore.",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "shoar.",
+     "witness": "shore.",
+     "copy_text": "Proclaime the Ambergris on shoar.",
+     "witness_text": "Proclaim the ambergris on shore.",
+     "status": "open"
+    },
+    {
+     "key": "33:Oh->O,",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "Oh",
+     "witness": "O,",
+     "copy_text": "Oh let our Voice his Praise exalt,",
+     "witness_text": "O, let our voice His praise exalt",
+     "status": "open"
+    },
+    {
+     "key": "36:Eccho->Echo",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "Eccho",
+     "witness": "Echo",
+     "copy_text": "Eccho beyond the _Mexique Bay_.",
+     "witness_text": "Echo beyond the Mexique bay!’",
+     "status": "open"
+    },
+    {
+     "key": "38:An->A",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "An",
+     "witness": "A",
+     "copy_text": "An holy and a chearful Note,",
+     "witness_text": "A holy and a cheerful note:",
+     "status": "open"
+    },
+    {
+     "key": "38:chearful->cheerful",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "chearful",
+     "witness": "cheerful",
+     "copy_text": "An holy and a chearful Note,",
+     "witness_text": "A holy and a cheerful note:",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Where%20the%20remote%20Bermudas%20ride&end=With%20falling%20oars%20they%20kept%20the%20time.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/andrew-marvell/bermudas.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:bosome unespy’d,->bosom unespied,",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "bosome unespy’d,",
+     "witness": "bosom unespied,",
+     "copy_text": "In th’ Oceans bosome unespy’d,",
+     "witness_text": "In the ocean’s bosom unespied,",
+     "status": "open"
+    },
+    {
+     "key": "4:listning Winds->listening woods",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "listning Winds",
+     "witness": "listening woods",
+     "copy_text": "The listning Winds receiv’d this Song.",
+     "witness_text": "The listening woods received this song.",
+     "status": "open"
+    },
+    {
+     "key": "6:watry->watery",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "watry",
+     "witness": "watery",
+     "copy_text": "That led us through the watry Maze,",
+     "witness_text": "That led us through the watery maze",
+     "status": "open"
+    },
+    {
+     "key": "None:->Where He the huge sea-monsters wracks, That lift the deep upon their backs,",
+     "copy_line": null,
+     "witness_line": 7,
+     "copy": "",
+     "witness": "Where He the huge sea-monsters wracks, That lift the deep upon their backs,",
+     "copy_text": "That led us through the watry Maze,",
+     "witness_text": "Where He the huge sea-monsters wracks,",
+     "status": "open"
+    },
+    {
+     "key": "9:Where he the huge Sea-Monsters wracks, That lift the Deep upon their Backs.->",
+     "copy_line": 9,
+     "witness_line": null,
+     "copy": "Where he the huge Sea-Monsters wracks, That lift the Deep upon their Backs.",
+     "witness": "",
+     "copy_text": "Where he the huge Sea-Monsters wracks,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "14:enamells every thing;->enamels everything,",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "enamells every thing;",
+     "witness": "enamels everything,",
+     "copy_text": "Which here enamells every thing;",
+     "witness_text": "Which here enamels everything,",
+     "status": "open"
+    },
+    {
+     "key": "19:Pomgranates->pomegranates",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Pomgranates",
+     "witness": "pomegranates",
+     "copy_text": "And does in the Pomgranates close,",
+     "witness_text": "And does in the pomegranates close",
+     "status": "open"
+    },
+    {
+     "key": "28:Proclaime->Proclaim",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "Proclaime",
+     "witness": "Proclaim",
+     "copy_text": "Proclaime the Ambergris on shoar.",
+     "witness_text": "Proclaim the ambergris on shore.",
+     "status": "open"
+    },
+    {
+     "key": "28:shoar.->shore.",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "shoar.",
+     "witness": "shore.",
+     "copy_text": "Proclaime the Ambergris on shoar.",
+     "witness_text": "Proclaim the ambergris on shore.",
+     "status": "open"
+    },
+    {
+     "key": "33:Oh->O",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "Oh",
+     "witness": "O",
+     "copy_text": "Oh let our Voice his Praise exalt,",
+     "witness_text": "O let our voice His praise exalt",
+     "status": "open"
+    },
+    {
+     "key": "35:thence->then",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "thence",
+     "witness": "then",
+     "copy_text": "Which thence (perhaps) rebounding, may",
+     "witness_text": "Which then perhaps rebounding may",
+     "status": "open"
+    },
+    {
+     "key": "36:Eccho->Echo",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "Eccho",
+     "witness": "Echo",
+     "copy_text": "Eccho beyond the _Mexique Bay_.",
+     "witness_text": "Echo beyond the Mexique bay!”",
+     "status": "open"
+    },
+    {
+     "key": "38:An->A",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "An",
+     "witness": "A",
+     "copy_text": "An holy and a chearful Note,",
+     "witness_text": "A holy and a cheerful note:",
+     "status": "open"
+    },
+    {
+     "key": "38:chearful->cheerful",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "chearful",
+     "witness": "cheerful",
+     "copy_text": "An holy and a chearful Note,",
+     "witness_text": "A holy and a cheerful note:",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

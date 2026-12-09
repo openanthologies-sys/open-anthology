@@ -1,0 +1,59 @@
+{
+ "poem": "robert-louis-stevenson/my-shadow",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Child's Garden of Verses/My Shadow@11623986#start=I%20HAVE%20a%20little%20shadow%20that%20goes%20in%20and%20out%20with%20me%2C&end=Had%20stayed%20at%20home%20behind%20me%20and%20was%20fast%20asleep%20in%20bed.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11623986&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "80e3dc70da7c25d0bc9f0bae90b235071b12019b64be4e37524c6d26b9c8e0e1",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-louis-stevenson/my-shadow.1.ws.html",
+  "source": "ws:Stevenson - A Child's Garden of Verses (1885).djvu",
+  "edition": "Robert Louis Stevenson, A Child's Garden of Verses (London, Longmans, Green, and Co., 1885)",
+  "edition_year": 1885,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Stevenson_-_A_Child's_Garden_of_Verses_(1885).djvu&oldid=11211749 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Stevenson - A Child's Garden of Verses (1885).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "My Shadow",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Stevenson - A Child's Garden of Verses (1885).djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Child%27s+Garden+of+Verses%2FMy+Shadow&oldid=11623986"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=I%20have%20a%20little%20shadow%20that%20goes%20in%20and%20out%20with%20me%2C&end=Had%20stayed%20at%20home%20behind%20me%20and%20was%20fast%20asleep%20in%20bed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/robert-louis-stevenson/my-shadow.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

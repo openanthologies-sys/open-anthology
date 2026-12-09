@@ -1,0 +1,71 @@
+{
+ "poem": "richard-crashaw/whoeer-she-be",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@82-84#start=Whoe%E2%80%99er%20she%20be%2C&end=Be%20ye%20my%20fictions%3A%20%E2%80%94%20but%20her%20story.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D82+to%3D84+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "5d360d3003fab8eab9cfe20d24d3b078d91eea6190d1d4f914f2a823ff681d5a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/richard-crashaw/whoeer-she-be.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Wishes to His Supposed Mistress",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/82",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/83",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/84"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/82"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Whoe%27er%20she%20be%2C&end=Be%20ye%20my%20fictions%3A--but%20her%20story.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/richard-crashaw/whoeer-she-be.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    63,
+    63
+   ],
+   "identical_lines": 59,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=Whoe%E2%80%99er%20she%20be--",
+   "error": "PG #66619: best match for 'Whoe’er she be--' is weak (0.58)"
+  },
+  {
+   "locator": "gutenberg:2620#first=Whoe%27er%20she%20be%2C",
+   "error": "PG #2620: best match for \"Whoe'er she be,\" is weak (0.56)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:19221"
+ ]
+}

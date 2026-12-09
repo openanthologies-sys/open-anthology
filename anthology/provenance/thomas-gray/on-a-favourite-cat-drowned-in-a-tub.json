@@ -1,0 +1,123 @@
+{
+ "poem": "thomas-gray/on-a-favourite-cat-drowned-in-a-tub",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=Twas%20on%20a%20lofty%20vase%E2%80%99s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-gray/on-a-favourite-cat-drowned-in-a-tub.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "On a Favourite Cat, Drowned in a Tub of Gold Fishes",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=%27Twas%20on%20a%20lofty%20vase%27s%20side&end=Nor%20all%20that%20glisters%2C%20gold%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-gray/on-a-favourite-cat-drowned-in-a-tub.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    42,
+    42
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 30,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "17:Thro’->Through",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Thro’",
+     "witness": "Through",
+     "copy_text": "Thro’ richest purple to the view",
+     "witness_text": "Through richest purple, to the view",
+     "status": "open"
+    },
+    {
+     "key": "36:Fav’rite->favourite",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "Fav’rite",
+     "witness": "favourite",
+     "copy_text": "A Fav’rite has no friend!",
+     "witness_text": "A favourite has no friend!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2622#start=%27Twas%20on%20a%20lofty%20vase%27s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2622/2622-0.txt",
+   "sha256": "0aea3be1d68a7df1ec40442bd98e958f9fb88cfc5b8333337b86ea15c9c87f4e",
+   "excerpt": "sources/excerpts/thomas-gray/on-a-favourite-cat-drowned-in-a-tub.3.pg.txt",
+   "source": "pg:2622",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 4",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    42,
+    42
+   ],
+   "identical_lines": 26,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "17:Thro’->Through",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Thro’",
+     "witness": "Through",
+     "copy_text": "Thro’ richest purple to the view",
+     "witness_text": "Through richest purple to the view",
+     "status": "open"
+    },
+    {
+     "key": "25:Presumptuous->Presumptous",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "Presumptuous",
+     "witness": "Presumptous",
+     "copy_text": "Presumptuous Maid! with looks intent",
+     "witness_text": "Presumptous Maid! with looks intent",
+     "status": "open"
+    },
+    {
+     "key": "36:Fav’rite->Favorite",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "Fav’rite",
+     "witness": "Favorite",
+     "copy_text": "A Fav’rite has no friend!",
+     "witness_text": "A Favorite has no friend!",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

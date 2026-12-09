@@ -1,0 +1,92 @@
+{
+ "poem": "edgar-allan-poe/to-helen",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Bells and other poems/To Helen (Helen, thy beauty is to me)@13788316#start=Helen%2C%20thy%20beauty%20is%20to%20me&end=Are%20Holy%20Land%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13788316&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6eb8018a6b2f7ae77c006f708a2bb674b4b9c147324d8a2bbd77d8d7bc6efc27",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/edgar-allan-poe/to-helen.1.ws.html",
+  "source": "ws:The Bells and Other Poems (1912).pdf",
+  "edition": "Edgar Allan Poe, The Bells and other poems (London; New York, Hodder and Stoughton, 1912)",
+  "edition_year": 1912,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Bells_and_Other_Poems_(1912).pdf&oldid=15401785 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Bells and Other Poems (1912).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "To Helen",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Bells and Other Poems (1912).pdf/206",
+   "Page:The Bells and Other Poems (1912).pdf/211"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Bells+and+other+poems%2FTo+Helen+%28Helen%2C+thy+beauty+is+to+me%29&oldid=13788316"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Helen%2C%20thy%20beauty%20is%20to%20me&end=Are%20holy%20land%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/edgar-allan-poe/to-helen.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    15,
+    15
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=Helen%2C%20thy%20beauty%20is%20to%20me&end=Are%20Holy%20Land%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/edgar-allan-poe/to-helen.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    15,
+    15
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:Nicean->Nicaean",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Nicean",
+     "witness": "Nicaean",
+     "copy_text": "Like those Nicean barks of yore,",
+     "witness_text": "Like those Nicaean barks of yore,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

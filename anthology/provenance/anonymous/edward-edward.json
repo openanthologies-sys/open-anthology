@@ -1,0 +1,372 @@
+{
+ "poem": "anonymous/edward-edward",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=%E2%80%98Why%20dois%20your%20brand%20sae%20drap%20wi%E2%80%99%20bluid%2C&end=Sic%20counseils%20ye%20gave%20to%20me%2C%20O.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/edward-edward.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / First Series. Ballads of / Romance and Chivalry / ‘What hast here? Ballads? / ‘Pray now, buy some.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIII",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "Edward, Edward",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=%E2%80%98Why%20does%20your%20brand%20sae%20drop%20wi%E2%80%99%20blude%2C&end=Alas%2C%20and%20wae%20is%20me%2C%20O%21%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/edward-edward.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    56,
+    24
+   ],
+   "identical_lines": 1,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:dois->does",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "dois",
+     "witness": "does",
+     "copy_text": "‘Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "‘Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "1:drap->drop",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "drap",
+     "witness": "drop",
+     "copy_text": "‘Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "‘Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "1:bluid,->blude,",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "bluid,",
+     "witness": "blude,",
+     "copy_text": "‘Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "‘Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "3:dois->does",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "dois",
+     "witness": "does",
+     "copy_text": "Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "3:drap->drop",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "drap",
+     "witness": "drop",
+     "copy_text": "Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "3:bluid,->blude,",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "bluid,",
+     "witness": "blude,",
+     "copy_text": "Why dois your brand sae drap wi’ bluid,",
+     "witness_text": "Why does your brand sae drop wi’ blude,",
+     "status": "open"
+    },
+    {
+     "key": "4:yee,->ye,",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "yee,",
+     "witness": "ye,",
+     "copy_text": "And why sae sad gang yee, O?’",
+     "witness_text": "And why sae sad gang ye, O?’",
+     "status": "open"
+    },
+    {
+     "key": "5:hauke->hawk",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "hauke",
+     "witness": "hawk",
+     "copy_text": "‘O, I hae killed my hauke sae guid,",
+     "witness_text": "‘O I hae kill’d my hawk sae gude,",
+     "status": "open"
+    },
+    {
+     "key": "5:guid,->gude,",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "guid,",
+     "witness": "gude,",
+     "copy_text": "‘O, I hae killed my hauke sae guid,",
+     "witness_text": "‘O I hae kill’d my hawk sae gude,",
+     "status": "open"
+    },
+    {
+     "key": "7:hauke->hawk",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "hauke",
+     "witness": "hawk",
+     "copy_text": "O, I hae killed my hauke sae guid,",
+     "witness_text": "O I hae kill’d my hawk sae gude,",
+     "status": "open"
+    },
+    {
+     "key": "7:guid,->gude,",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "guid,",
+     "witness": "gude,",
+     "copy_text": "O, I hae killed my hauke sae guid,",
+     "witness_text": "O I hae kill’d my hawk sae gude,",
+     "status": "open"
+    },
+    {
+     "key": "8:bot hee,->but he,",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "bot hee,",
+     "witness": "but he,",
+     "copy_text": "And I had nae mair bot hee, O.’",
+     "witness_text": "And I had nae mair but he, O.’",
+     "status": "open"
+    },
+    {
+     "key": "9:haukis bluid->hawk’s blude",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "haukis bluid",
+     "witness": "hawk’s blude",
+     "copy_text": "‘Your haukis bluid was nevir sae reid,",
+     "witness_text": "‘Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "9:nevir->never",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "nevir",
+     "witness": "never",
+     "copy_text": "‘Your haukis bluid was nevir sae reid,",
+     "witness_text": "‘Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "9:reid,->red,",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "reid,",
+     "witness": "red,",
+     "copy_text": "‘Your haukis bluid was nevir sae reid,",
+     "witness_text": "‘Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "11:haukis bluid->hawk’s blude",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "haukis bluid",
+     "witness": "hawk’s blude",
+     "copy_text": "Your haukis bluid was nevir sae reid,",
+     "witness_text": "Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "11:nevir->never",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "nevir",
+     "witness": "never",
+     "copy_text": "Your haukis bluid was nevir sae reid,",
+     "witness_text": "Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "11:reid,->red,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "reid,",
+     "witness": "red,",
+     "copy_text": "Your haukis bluid was nevir sae reid,",
+     "witness_text": "Your hawk’s blude was never sae red,",
+     "status": "open"
+    },
+    {
+     "key": "12:deir->dear",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "deir",
+     "witness": "dear",
+     "copy_text": "My deir son I tell thee, O.’",
+     "witness_text": "My dear son, I tell thee, O.’",
+     "status": "open"
+    },
+    {
+     "key": "13:reid-roan steid,->red-roan steed,",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "reid-roan steid,",
+     "witness": "red-roan steed,",
+     "copy_text": "‘O, I hae killed my reid-roan steid,",
+     "witness_text": "‘O I hae kill’d my red-roan steed,",
+     "status": "open"
+    },
+    {
+     "key": "15:reid-roan steid,->red-roan steed,",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "reid-roan steid,",
+     "witness": "red-roan steed,",
+     "copy_text": "O, I hae killed my reid-roan steid,",
+     "witness_text": "O I hae kill’d my red-roan steed,",
+     "status": "open"
+    },
+    {
+     "key": "16:frie,->free,",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "frie,",
+     "witness": "free,",
+     "copy_text": "That erst was sae fair and frie, O.’",
+     "witness_text": "That erst was sae fair and free, O.’",
+     "status": "open"
+    },
+    {
+     "key": "17:steid->steed",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "steid",
+     "witness": "steed",
+     "copy_text": "‘Your steid was auld, and ye hae gat mair,",
+     "witness_text": "‘Your steed was auld, and ye hae got mair,",
+     "status": "open"
+    },
+    {
+     "key": "17:gat->got",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "gat",
+     "witness": "got",
+     "copy_text": "‘Your steid was auld, and ye hae gat mair,",
+     "witness_text": "‘Your steed was auld, and ye hae got mair,",
+     "status": "open"
+    },
+    {
+     "key": "19:steid->steed",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "steid",
+     "witness": "steed",
+     "copy_text": "Your steid was auld, and ye hae gat mair,",
+     "witness_text": "Your steed was auld, and ye hae got mair;",
+     "status": "open"
+    },
+    {
+     "key": "19:gat->got",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "gat",
+     "witness": "got",
+     "copy_text": "Your steid was auld, and ye hae gat mair,",
+     "witness_text": "Your steed was auld, and ye hae got mair;",
+     "status": "open"
+    },
+    {
+     "key": "20:Sum->Some",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "Sum",
+     "witness": "Some",
+     "copy_text": "Sum other dule ye drie, O.’",
+     "witness_text": "Some other dule ye dree, O.’",
+     "status": "open"
+    },
+    {
+     "key": "20:drie,->dree,",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "drie,",
+     "witness": "dree,",
+     "copy_text": "Sum other dule ye drie, O.’",
+     "witness_text": "Some other dule ye dree, O.’",
+     "status": "open"
+    },
+    {
+     "key": "21:fadir deir,->father dear,",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "fadir deir,",
+     "witness": "father dear,",
+     "copy_text": "‘O, I hae killed my fadir deir,",
+     "witness_text": "‘O I hae kill’d my father dear,",
+     "status": "open"
+    },
+    {
+     "key": "23:fadir deir,->father dear,",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "fadir deir,",
+     "witness": "father dear,",
+     "copy_text": "O, I hae killed my fadir deir,",
+     "witness_text": "O I hae kill’d my father dear,",
+     "status": "open"
+    },
+    {
+     "key": "24:mee, O!’ ‘And whatten penance wul ye drie for that, Edward, Edward? And whatten penance will ye drie for that. My deir son, now tell->",
+     "copy_line": 24,
+     "witness_line": null,
+     "copy": "mee, O!’ ‘And whatten penance wul ye drie for that, Edward, Edward? And whatten penance will ye drie for that. My deir son, now tell",
+     "witness": "",
+     "copy_text": "Alas! and wae is mee, O!’",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "29:‘Ile set my feit in yonder boat, Mither, mither: Ile set my feit in yonder boat, And Ile fare ovir the sea, O.’ ‘And what wul ye doe wi’ your towirs and your ha’, Edward, Edward? And what wul ye doe wi’ your towirs and your ha’, That were sae fair to see, O?’ ‘Ile let thame stand tul they doun fa’, Mither, mither: Ile let thame stand tul they doun fa’, For here nevir mair maun I bee, O.’ ‘And what wul ye leive to your bairns and your wife, Edward, Edward? And what wul ye leive to your bairns and your wife, Whan ye gang ovir the sea, O?’ ‘The warldis room, late them beg thrae life, Mither, mither: The warldis room, let them beg thrae life, For thame nevir mair wul I see, O.’ ‘And what wul ye leive to your ain mither deir, Edward, Edward? And what wul ye leive to your ain mither deir? My deir son, now tell me, O.’ ‘The curse of hell frae me sall ye beir, Mither, mither: The curse of hell frae me sall ye beir, Sic counseils ye gave to me, O.’->",
+     "copy_line": 29,
+     "witness_line": null,
+     "copy": "‘Ile set my feit in yonder boat, Mither, mither: Ile set my feit in yonder boat, And Ile fare ovir the sea, O.’ ‘And what wul ye doe wi’ your towirs and your ha’, Edward, Edward? And what wul ye doe wi’ your towirs and your ha’, That were sae fair to see, O?’ ‘Ile let thame stand tul they doun fa’, Mither, mither: Ile let thame stand tul they doun fa’, For here nevir mair maun I bee, O.’ ‘And what wul ye leive to your bairns and your wife, Edward, Edward? And what wul ye leive to your bairns and your wife, Whan ye gang ovir the sea, O?’ ‘The warldis room, late them beg thrae life, Mither, mither: The warldis room, let them beg thrae life, For thame nevir mair wul I see, O.’ ‘And what wul ye leive to your ain mither deir, Edward, Edward? And what wul ye leive to your ain mither deir? My deir son, now tell me, O.’ ‘The curse of hell frae me sall ye beir, Mither, mither: The curse of hell frae me sall ye beir, Sic counseils ye gave to me, O.’",
+     "witness": "",
+     "copy_text": "‘Ile set my feit in yonder boat,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

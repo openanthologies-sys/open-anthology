@@ -1,0 +1,59 @@
+{
+ "poem": "emily-dickinson/the-railway-train",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems: Second Series (Dickinson)/The Railway Train@15378342#start=I%20LIKE%20to%20see%20it%20lap%20the%20miles%2C&end=At%20its%20own%20stable%20door.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378342&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d1ee1095ba98f26ac32bacb57e09e14b7e0632afc0f59bc6790f7a98dfda756c",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/emily-dickinson/the-railway-train.1.ws.html",
+  "source": "ws:Emily Dickinson Poems - second series (1891).djvu",
+  "edition": "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)",
+  "edition_year": 1891,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_-_second_series_(1891).djvu&oldid=13992156 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Emily Dickinson Poems - second series (1891).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "I like to see it lap the Miles",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Emily Dickinson Poems - second series (1891).djvu/51"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%3A+Second+Series+%28Dickinson%29%2FThe+Railway+Train&oldid=15378342"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=I%20like%20to%20see%20it%20lap%20the%20miles%2C&end=At%20its%20own%20stable%20door.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/emily-dickinson/the-railway-train.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:58992",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

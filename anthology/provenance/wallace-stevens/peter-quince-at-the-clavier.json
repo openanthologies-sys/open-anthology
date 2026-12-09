@@ -1,0 +1,131 @@
+{
+ "poem": "wallace-stevens/peter-quince-at-the-clavier",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/Peter Quince at the Clavier@13726154#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13726154&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e108c408b6030e8f0e7e755243deeaa7b8e9c4941dedf58f030c8b4d122879d0",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/wallace-stevens/peter-quince-at-the-clavier.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Peter Quince at the Clavier",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/130",
+   "Page:Harmonium - Wallace Stevens.djvu/131",
+   "Page:Harmonium - Wallace Stevens.djvu/132"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FPeter+Quince+at+the+Clavier&oldid=13726154"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/wallace-stevens/peter-quince-at-the-clavier.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    66,
+    66
+   ],
+   "identical_lines": 63,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:65807#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/wallace-stevens/peter-quince-at-the-clavier.3.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    66,
+    66
+   ],
+   "identical_lines": 57,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "13:beings->being",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "beings",
+     "witness": "being",
+     "copy_text": "The basses of their beings throb",
+     "witness_text": "The basses of their being throb",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=Just%20as%20my%20fingers%20on%20these%20keys&end=Of%20spent%20emotions.",
+   "difference": "13:beings->being",
+   "category": "supported",
+   "copy": "beings",
+   "witness_reading": "being",
+   "copy_text": "The basses of their beings throb",
+   "witness_text": "The basses of their being throb",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:58992",
+   "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/130",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:65807#start=Just%20as%20my%20fingers%20on%20these%20keys&end=And%20makes%20a%20constant%20sacrament%20of%20praise.",
+   "difference": "13:beings->being",
+   "category": "supported",
+   "copy": "beings",
+   "witness_reading": "being",
+   "copy_text": "The basses of their beings throb",
+   "witness_text": "The basses of their being throb",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:58992",
+   "scan": "https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/130",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:58992, pg:65807",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

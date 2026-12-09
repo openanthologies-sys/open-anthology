@@ -1,0 +1,38 @@
+{
+ "poem": "walt-whitman/this-dust-was-once-the-man",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Memories of President Lincoln/This Dust was Once the Man@7524473#start=This%20dust%20was%20once%20the%20man%2C&end=Was%20saved%20the%20Union%20of%20these%20States.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=7524473&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "39583ad28c7f2098630abb9f3710ece16b1cba2fb167b9b9a72892d0278d59cb",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/walt-whitman/this-dust-was-once-the-man.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "This Dust was Once the Man",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/269"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FMemories+of+President+Lincoln%2FThis+Dust+was+Once+the+Man&oldid=7524473"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

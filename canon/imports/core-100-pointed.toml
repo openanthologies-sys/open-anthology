@@ -1,0 +1,61 @@
+# Copy-texts pointed by hand on scan-backed Wikisource pages (quality 4); anchors copied from the
+# page wikitext by code (small-caps template and line breaks removed).
+
+[[poem]]
+poet = "christopher-marlowe"
+work_id = "christopher-marlowe/the-passionate-shepherd-to-his-love"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@20#start=Come%20live%20with%20me%20and%20be%20my%20Love%2C&end=Then%20live%20with%20me%20and%20be%20my%20Love."
+title = "The Passionate Shepherd to His Love"
+title_evidence = "the Oxford Book of English Verse (1900), no. 121 (PG #66619; canon/signals/pg66619-obev.csv); Wikidata Q7756286 label"
+slug = "come-live-with-me-and-be-my-love"
+witnesses = ["gutenberg:19221#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C", "gutenberg:2620#first=Come%20live%20with%20me%20and%20be%20my%20Love%2C"]
+lines = 28
+tier = "core"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/daffodils"
+copy = "wspages:Poems by William Wordsworth (1815) Volume 1.djvu@388-389#start=I%20wandered%20lonely%20as%20a%20Cloud&end=And%20dances%20with%20the%20Daffodils."
+title_from = "first-line"
+witnesses = ["gutenberg:19221#first=I%20wandered%20lonely%20as%20a%20Cloud", "gutenberg:66619#first=I%20wandered%20lonely%20as%20a%20Cloud"]
+wikidata = "Q2295398"
+published = "1807"
+pub_evidence = "wikidata:Q2295398 P577"
+lines = 24
+tier = "core"
+
+[[poem]]
+poet = "edmund-spenser"
+work_id = "edmund-spenser/prothalamion"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@47-51#start=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air&end=Sweet%20Thames%21%20run%20softly%2C%20till%20I%20end%20my%20song.&end_occurrence=9"
+title_from = "first-line"
+witnesses = ["gutenberg:19221#first=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air", "gutenberg:66619#first=Calm%20was%20the%20day%2C%20and%20through%20the%20trembling%20air"]
+tier = "core"
+
+[[poem]]
+poet = "ben-jonson"
+work_id = "ben-jonson/to-celia"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@91#start=Drink%20to%20me%20only%20with%20thine%20eyes%2C&end=Not%20of%20itself%20but%20thee%21"
+title = "To Celia"
+title_evidence = "the Oxford Book of English Verse (1900), no. 185 (PG #66619; canon/signals/pg66619-obev.csv); Wikidata Q1872158 label"
+slug = "drink-to-me-only-with-thine-eyes"
+witnesses = ["gutenberg:19221#first=Drink%20to%20me%20only%20with%20thine%20eyes%2C", "gutenberg:66619#first=Drink%20to%20me%20only%20with%20thine%20eyes%2C"]
+tier = "core"
+
+[[poem]]
+poet = "richard-lovelace"
+work_id = "richard-lovelace/to-althea-from-prison"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@96#start=When%20Love%20with%20unconfin%C3%A9d%20wings&end=Enjoy%20such%20liberty."
+title_from = "first-line"
+witnesses = ["gutenberg:19221#first=When%20Love%20with%20unconfin%C3%A9d%20wings", "gutenberg:66619#first=When%20Love%20with%20unconfin%C3%A9d%20wings"]
+tier = "core"
+
+[[poem]]
+poet = "thomas-dekker"
+work_id = "thomas-dekker/sweet-content"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@52#start=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F&end=Then%20hey%20nonny%20nonny%2C%20hey%20nonny%20nonny%21&end_occurrence=2"
+title = "Sweet Content"
+title_evidence = "the Oxford Book of English Verse (1900), no. 204 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "art-thou-poor-yet-hast-thou-golden-slumbers"
+witnesses = ["gutenberg:19221#first=Art%20thou%20poor%2C%20yet%20hast%20thou%20golden%20slumbers%3F"]
+tier = "core"

@@ -1,0 +1,120 @@
+{
+ "poem": "william-drummond-of-hawthornden/the-last-and-greatest-herald-of-heavens",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Golden Treasury of English Songs and Lyrics/Book 1/Poem 61@11581473#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King&end=Rung%20from%20their%20flinty%20caves%2C%20Repent%21%20Repent%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11581473&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fac2984b5d1450335f2fd2c573cec2d910e37b4c463a472bb7df6e612f8f77c0",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-drummond-of-hawthornden/the-last-and-greatest-herald-of-heavens.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Saint John Baptist",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/56"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Golden+Treasury+of+English+Songs+and+Lyrics%2FBook+1%2FPoem+61&oldid=11581473"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C&end=Rung%20from%20their%20marble%20caves%20%E2%80%98Repent%21%20Repent%21%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-drummond-of-hawthornden/the-last-and-greatest-herald-of-heavens.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->than man",
+     "copy_line": null,
+     "witness_line": 4,
+     "copy": "",
+     "witness": "than man",
+     "copy_text": "Which he more harmless found than man, and mild.",
+     "witness_text": "Which he than man more harmless found and mild.",
+     "status": "open"
+    },
+    {
+     "key": "4:than man,->",
+     "copy_line": 4,
+     "witness_line": null,
+     "copy": "than man,",
+     "witness": "",
+     "copy_text": "Which he more harmless found than man, and mild.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "5:there->young",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "there",
+     "witness": "young",
+     "copy_text": "His food was locusts, and what there doth spring,",
+     "witness_text": "His food was locusts, and what young doth spring",
+     "status": "open"
+    },
+    {
+     "key": "14:flinty->marble",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "flinty",
+     "witness": "marble",
+     "copy_text": "Rung from their flinty caves, Repent! Repent!",
+     "witness_text": "Rung from their marble caves ‘Repent! Repent!’",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%27s%20King&end=Rung%20from%20their%20flinty%20caves%2C%20Repent%21%20Repent%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-drummond-of-hawthornden/the-last-and-greatest-herald-of-heavens.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:19221",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "poem": "george-herbert/lord-who-createdst-man-in-wealth-and",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:The Temple (2nd ed) - George Herbert (1633).djvu@48-49#start=Lord%2C%20who%20createdst%20man%20in%20wealth%20and%20store%2C&end=Affliction%20shall%20advance%20the%20flight%20in%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22The+Temple+%282nd+ed%29+-+George+Herbert+%281633%29.djvu%22+from%3D48+to%3D49+%2F%3E&title=The+Temple+%282nd+ed%29+-+George+Herbert+%281633%29.djvu",
+  "sha256": "22418894cffe38eb655dca791166d813a335f0feac2434b7e8d6a04e6c59e108",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/george-herbert/lord-who-createdst-man-in-wealth-and.1.ws.html",
+  "source": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "edition": "George Herbert, The Temple: Sacred Poems and Private Ejaculations (London, 1633)",
+  "edition_year": 1633,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Temple_(2nd_ed)_-_George_Herbert_(1633).djvu&oldid=15006807 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Easter Wings",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Temple (2nd ed) - George Herbert (1633).djvu/48",
+   "Page:The Temple (2nd ed) - George Herbert (1633).djvu/49"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/48"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

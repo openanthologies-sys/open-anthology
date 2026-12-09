@@ -1,0 +1,34 @@
+# Copy-texts pointed in poets' Project Gutenberg books by `ebook locate` (110 works searched).
+# Anchors are source lines copied by code. Review table: first-500-early-20th-pg-review.md
+
+[[poem]]
+poet = "george-sterling"
+work_id = "george-sterling/the-black-vulture"
+copy = "gutenberg:56764#start=Aloof%20upon%20the%20day%E2%80%99s%20immeasured%20dome%2C&end=His%20roads%20between%20the%20thunder%20and%20the%20sun.&title=THE%20BLACK%20VULTURE"
+witnesses = ["gutenberg:58992#first=Aloof%20upon%20the%20day%E2%80%99s%20immeasured%20dome%2C"]
+wikidata = "Q122828240"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #56764"
+lines = 14
+tier = "first-500"
+
+[[poem]]
+poet = "rupert-brooke"
+work_id = "rupert-brooke/iii-the-dead"
+copy = "gutenberg:33902#start=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21&end=And%20we%20have%20come%20into%20our%20heritage.&title=III.%20THE%20DEAD"
+witnesses = ["gutenberg:65807#first=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21", "gutenberg:8820#first=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21", "gutenberg:262#first=Blow%20out%2C%20you%20bugles%2C%20over%20the%20rich%20Dead%21"]
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, PG #33902"
+lines = 14
+tier = "first-500"
+
+[[poem]]
+poet = "max-eastman"
+work_id = "max-eastman/at-the-aquarium"
+copy = "gutenberg:36051#start=Serene%20the%20silver%20fishes%20glide%2C&end=Sometimes%20a%20pale%20and%20cold%20surprise.&title=AT%20THE%20AQUARIUM"
+witnesses = ["gutenberg:58992#first=Serene%20the%20silver%20fishes%20glide%2C", "gutenberg:65807#first=Serene%20the%20silver%20fishes%20glide%2C"]
+published = 1918
+pub_evidence = "by 1918: title page of the copy-text edition, PG #36051"
+lines = 14
+tier = "first-500"
+

@@ -1,0 +1,149 @@
+# Copy-texts pointed in poets' Project Gutenberg editions with a Distributed Proofreaders credit and a
+# dated title page (ebook_workshop.locate; spans reviewed). Anchors are source lines copied by code.
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/elegy-to-the-memory-of-an-unfortunate-lady"
+copy = "gutenberg:9413#start=What%20beckoning%20ghost%2C%20along%20the%20moonlight%20shade&end=The%20Muse%20forgot%2C%20and%20thou%20beloved%20no%20more%21&title=ELEGY%20TO%20THE%20MEMORY%20OF%20AN%20UNFORTUNATE%20LADY%5B58%5D"
+witnesses = ["gutenberg:66619#first=What%20beckoning%20ghost%2C%20along%20the%20moonlight%20shade"]
+wikidata = "Q5358719"
+published = "1717"
+pub_evidence = "wikidata:Q5358719 P577"
+lines = 82
+tier = "core"
+
+[[poem]]
+poet = "dorothea-mackellar"
+work_id = "dorothea-mackellar/my-country"
+copy = "gutenberg:58803#start=The%20love%20of%20field%20and%20coppice%2C&end=My%20homing%20thoughts%20will%20fly.&title=MY%20COUNTRY"
+witnesses = ["wikisource:The Witch-Maid, and Other Verses/My Country@12202869#start=The%20love%20of%20field%20and%20coppice%2C&end=My%20homing%20thoughts%20will%20fly."]
+wikidata = "Q6945183"
+published = "1908"
+pub_evidence = "wikidata:Q6945183 P577"
+lines = 48
+tier = "core"
+
+[[poem]]
+poet = "edgar-allan-poe"
+work_id = "edgar-allan-poe/the-raven"
+copy = "gutenberg:17192#start=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C&end=Shall%20be%20lifted--nevermore%21&title=THE%20RAVEN."
+witnesses = ["gutenberg:1065#first=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C", "gutenberg:25525#first=Once%20upon%20a%20midnight%20dreary%2C%20while%20I%20pondered%2C%20weak%20and%20weary%2C"]
+wikidata = "Q22726"
+published = "1845"
+pub_evidence = "wikidata:Q22726 P577"
+lines = 108
+tier = "core"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+work_id = "edna-st-vincent-millay/renascence"
+copy = "gutenberg:59167#start=All%20I%20could%20see%20from%20where%20I%20stood&end=Will%20cave%20in%20on%20him%20by%20and%20by.&title=_Renascence_"
+witnesses = ["gutenberg:109#first=All%20I%20could%20see%20from%20where%20I%20stood"]
+wikidata = "Q17143111"
+lines = 214
+tier = "core"
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/ode-on-a-grecian-urn"
+copy = "gutenberg:23684#start=Thou%20still%20unravish%27d%20bride%20of%20quietness%2C&end=Ye%20know%20on%20earth%2C%20and%20all%20ye%20need%20to%20know.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2050&title=ODE%20ON%20A%20GRECIAN%20URN."
+witnesses = ["gutenberg:66619#first=Thou%20still%20unravish%27d%20bride%20of%20quietness%2C"]
+wikidata = "Q1087628"
+published = "1819"
+pub_evidence = "wikidata:Q1087628 P577"
+lines = 50
+tier = "core"
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/lallegro"
+copy = "gutenberg:31706#start=Hence%2C%20loathed%20Melancholy%2C&end=Mirth%2C%20with%20thee%20I%20mean%20to%20live.&title=L%27ALLEGRO."
+witnesses = ["gutenberg:19221#first=Hence%2C%20loathed%20Melancholy%2C", "gutenberg:66619#first=Hence%2C%20loathed%20Melancholy%2C"]
+wikidata = "Q3201713"
+published = "1645"
+pub_evidence = "wikidata:Q3201713 P577"
+lines = 152
+tier = "core"
+
+[[poem]]
+poet = "matthew-arnold"
+work_id = "matthew-arnold/the-scholar-gipsy"
+copy = "gutenberg:27739#start=Go%2C%20for%20they%20call%20you%2C%20shepherd%2C%20from%20the%20hill%3B&end=And%20on%20the%20beach%20undid%20his%20corded%20bales.&title=THE%20SCHOLAR-GIPSY%5B16%5D"
+witnesses = ["se:matthew-arnold_poetry#the-scholar-gipsy?file=text/poetry.xhtml", "gutenberg:66619#first=Go%2C%20for%20they%20call%20you%2C%20shepherd%2C%20from%20the%20hill%3B"]
+wikidata = "Q7762509"
+published = "1853"
+pub_evidence = "wikidata:Q7762509 P577"
+lines = 250
+tier = "core"
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+work_id = "paul-laurence-dunbar/sympathy"
+copy = "gutenberg:18338#start=I%20know%20what%20the%20caged%20bird%20feels%2C%20alas%21&end=I%20know%20why%20the%20caged%20bird%20sings%21&title=SYMPATHY"
+witnesses = []
+wikidata = "Q19072652"
+published = "1899"
+pub_evidence = "wikidata:Q19072652 P577"
+lines = 21
+tier = "core"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/tam-o-shanter"
+copy = "gutenberg:18500#start=When%20chapman%20billies%20leave%20the%20street%2C&end=Remember%20Tam%20O%27%20Shanter%27s%20mare.&title=TAM%20O%27%20SHANTER."
+witnesses = ["gutenberg:1279#first=When%20chapman%20billies%20leave%20the%20street%2C", "gutenberg:75462#first=When%20chapman%20billies%20leave%20the%20street%2C"]
+wikidata = "Q3980542"
+published = "1791"
+pub_evidence = "wikidata:Q3980542 P577"
+lines = 224
+tier = "core"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/to-a-mouse"
+copy = "gutenberg:18500#start=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C&end=I%20guess%20an%27%20fear.&title=TO%20A%20MOUSE%2C"
+witnesses = ["gutenberg:2621#first=Wee%2C%20sleekit%2C%20cow%27rin%27%2C%20tim%27rous%20beastie%2C"]
+wikidata = "Q3307327"
+lines = 48
+tier = "core"
+
+[[poem]]
+poet = "robert-frost"
+work_id = "robert-frost/fire-and-ice"
+copy = "gutenberg:58611#start=Some%20say%20the%20world%20will%20end%20in%20fire%2C&end=And%20would%20suffice.&title=FIRE%20AND%20ICE"
+witnesses = ["gutenberg:78327#first=Some%20say%20the%20world%20will%20end%20in%20fire%2C"]
+wikidata = "Q3072813"
+published = "1920"
+pub_evidence = "wikidata:Q3072813 P577"
+lines = 9
+tier = "core"
+
+[[poem]]
+poet = "robert-frost"
+work_id = "robert-frost/stopping-by-woods-on-a-snowy-evening"
+copy = "gutenberg:58611#start=Whose%20woods%20these%20are%20I%20think%20I%20know.&end=And%20miles%20to%20go%20before%20I%20sleep.&title=STOPPING%20BY%20WOODS%20ON%20SNOWY%20EVENING"
+witnesses = ["gutenberg:78327#first=Whose%20woods%20these%20are%20I%20think%20I%20know."]
+wikidata = "Q3278047"
+published = "1923"
+pub_evidence = "wikidata:Q3278047 P577"
+lines = 16
+tier = "core"
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/love"
+copy = "gutenberg:29090#start=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C&end=My%20bright%20and%20beauteous%20Bride.&occurrence=1&title=LOVE%5B330%3A1%5D"
+witnesses = ["se:william-wordsworth_samuel-taylor-coleridge_lyrical-ballads#love?file=text/volume-1.xhtml", "gutenberg:19221#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C", "gutenberg:2620#first=All%20thoughts%2C%20all%20passions%2C%20all%20delights%2C"]
+lines = 96
+tier = "standard"  # swapped out of the core (canon/selection-swaps.toml)
+
+[[poem]]
+poet = "walt-whitman"
+work_id = "walt-whitman/o-captain-my-captain"
+copy = "gutenberg:27494#start=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C&end=Fallen%20cold%20and%20dead.&end_occurrence=2&title=O%20CAPTAIN%21%20MY%20CAPTAIN%21"
+witnesses = ["se:walt-whitman_leaves-of-grass#o-captain-my-captain?file=text/memories-of-president-lincoln.xhtml", "gutenberg:66619#first=O%20Captain%21%20my%20Captain%21%20our%20fearful%20trip%20is%20done%2C"]
+wikidata = "Q2008338"
+published = "1865"
+pub_evidence = "wikidata:Q2008338 P577"
+lines = 24
+tier = "core"

@@ -1,0 +1,37 @@
+{
+ "poem": "frederick-william-faber/faith-of-our-fathers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A First Series of Hymns and Songs/Catholic Hymns/Faith of our Fathers@13810992#start=Faith%20of%20our%20fathers%21%20living%20still%2C&end=Faith%20of%20our%20fathers%21%20%26c.&end_occurrence=4",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13810992&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d1c29ebea20e12b52ff287160f56b2e4615657028d21a0d35e0130d56811f231",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/frederick-william-faber/faith-of-our-fathers.1.ws.html",
+  "source": "ws:FirstSeriesOfHymns.djvu",
+  "edition": "Henry Formby, A First Series of Hymns and Songs (1853)",
+  "edition_year": 1853,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:FirstSeriesOfHymns.djvu&oldid=14747373 (Index page fields; scan of the title page linked there)",
+  "family": "ws:FirstSeriesOfHymns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Faith of our Fathers",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:FirstSeriesOfHymns.djvu/51"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+First+Series+of+Hymns+and+Songs%2FCatholic+Hymns%2FFaith+of+our+Fathers&oldid=13810992"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

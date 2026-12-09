@@ -1,0 +1,73 @@
+{
+ "poem": "edwin-arlington-robinson/miniver-cheevy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The town down the river; a book of poems/Miniver Cheevy@11242303#start=Miniver%20Cheevy%2C%20child%20of%20scorn%2C&end=And%20kept%20on%20drinking.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11242303&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2ffa5f4f1181e7cccbbd2554437da08b185466415626fc0ecf6854be9a439919",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/edwin-arlington-robinson/miniver-cheevy.1.ws.html",
+  "source": "ws:The town down the river; a book of poems.djvu",
+  "edition": "Edwin Arlington Robinson, The town down the river; a book of poems (New York, Charles Scribner's Sons, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_town_down_the_river;_a_book_of_poems.djvu&oldid=16218976 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The town down the river; a book of poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Miniver Cheevy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The town down the river; a book of poems.djvu/111",
+   "Page:The town down the river; a book of poems.djvu/112",
+   "Page:The town down the river; a book of poems.djvu/113"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+town+down+the+river%3B+a+book+of+poems%2FMiniver+Cheevy&oldid=11242303"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2622#start=Miniver%20Cheevy%2C%20child%20of%20scorn%2C&end=And%20kept%20on%20drinking.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2622/2622-0.txt",
+   "sha256": "0aea3be1d68a7df1ec40442bd98e958f9fb88cfc5b8333337b86ea15c9c87f4e",
+   "excerpt": "sources/excerpts/edwin-arlington-robinson/miniver-cheevy.2.pg.txt",
+   "source": "pg:2622",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 4",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "23:mediæval->medieval",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "mediæval",
+     "witness": "medieval",
+     "copy_text": "He missed the mediæval grace",
+     "witness_text": "He missed the medieval grace",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

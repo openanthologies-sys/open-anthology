@@ -1,0 +1,59 @@
+{
+ "poem": "percy-bysshe-shelley/ozymandias",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Rosalind and Helen, A Modern Eclogue (1819)/Sonnet@13980707#start=I%20met%20a%20traveller%20from%20an%20antique%20land&end=The%20lone%20and%20level%20sands%20stretch%20far%20away.&title=OZYMANDIAS.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13980707&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b489b9a7c218a21db1d5437b8bc2ff5c1c3ffc1833fb1dbb56cea269a17a868a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/percy-bysshe-shelley/ozymandias.1.ws.html",
+  "source": "ws:Rosalind and Helen (Shelley).djvu",
+  "edition": "Percy Bysshe Shelley, Rosalind and Helen, A Modern Eclogue (1819) (London, Printed for C. and J. Ollier, 1819)",
+  "edition_year": 1819,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Rosalind_and_Helen_(Shelley).djvu&oldid=12914451 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Rosalind and Helen (Shelley).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Ozymandias",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Rosalind and Helen (Shelley).djvu/106"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Rosalind+and+Helen%2C+A+Modern+Eclogue+%281819%29%2FSonnet&oldid=13980707"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=I%20met%20a%20traveller%20from%20an%20antique%20land&end=The%20lone%20and%20level%20sands%20stretch%20far%20away.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/percy-bysshe-shelley/ozymandias.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:19221",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

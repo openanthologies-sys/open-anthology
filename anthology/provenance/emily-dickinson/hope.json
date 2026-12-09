@@ -1,0 +1,38 @@
+{
+ "poem": "emily-dickinson/hope",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems: Second Series (Dickinson)/Hope@15378282#start=HOPE%20is%20the%20thing%20with%20feathers&end=It%20asked%20a%20crumb%20of%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378282&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "121bdc0b2002d0109ed2a32f78d969cd8177c0754b6fda7d62fa28975524218e",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/emily-dickinson/hope.1.ws.html",
+  "source": "ws:Emily Dickinson Poems - second series (1891).djvu",
+  "edition": "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)",
+  "edition_year": 1891,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_-_second_series_(1891).djvu&oldid=13992156 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Emily Dickinson Poems - second series (1891).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Hope",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Emily Dickinson Poems - second series (1891).djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%3A+Second+Series+%28Dickinson%29%2FHope&oldid=15378282"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

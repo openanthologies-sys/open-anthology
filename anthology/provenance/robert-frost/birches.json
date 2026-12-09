@@ -1,0 +1,81 @@
+{
+ "poem": "robert-frost/birches",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Robert Frost - Collected Poems (1930).pdf@170-171#start=When%20I%20see%20birches%20bend%20to%20left%20and%20right&end=One%20could%20do%20worse%20than%20be%20a%20swinger%20of%20birches.&title=Birches",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Robert+Frost+-+Collected+Poems+%281930%29.pdf%22+from%3D170+to%3D171+%2F%3E&title=Robert+Frost+-+Collected+Poems+%281930%29.pdf",
+  "sha256": "f932c7b550fc7ed887cb6d9752c032516d07723451fd87bd7616a574d921e354",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/robert-frost/birches.1.ws.html",
+  "source": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "edition": "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)",
+  "edition_year": 1930,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Birches",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Robert Frost - Collected Poems (1930).pdf/170",
+   "Page:Robert Frost - Collected Poems (1930).pdf/171"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/170"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:59824#start=When%20I%20see%20birches%20bend%20to%20left%20and%20right&end=One%20could%20do%20worse%20than%20be%20a%20swinger%20of%20birches.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/9/8/2/59824/59824-0.txt",
+   "sha256": "9464fef58e701ddba51095c0263794833e30d7825053a5e238770b80afed18fd",
+   "excerpt": "sources/excerpts/robert-frost/birches.2.pg.txt",
+   "source": "pg:59824",
+   "edition": "",
+   "family": "pg:59824",
+   "independent": true,
+   "lines": [
+    59,
+    62
+   ],
+   "identical_lines": 50,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "8:many-colored->many-coloured",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "many-colored",
+     "witness": "many-coloured",
+     "copy_text": "As the breeze rises, and turn many-colored",
+     "witness_text": "As the breeze rises, and turn many-coloured",
+     "status": "open"
+    },
+    {
+     "key": "50:willfully->wilfully",
+     "copy_line": 50,
+     "witness_line": 53,
+     "copy": "willfully",
+     "witness": "wilfully",
+     "copy_text": "May no fate willfully misunderstand me",
+     "witness_text": "May no fate wilfully misunderstand me",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

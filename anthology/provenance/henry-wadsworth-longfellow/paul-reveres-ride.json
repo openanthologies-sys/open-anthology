@@ -1,0 +1,41 @@
+{
+ "poem": "henry-wadsworth-longfellow/paul-reveres-ride",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Atlantic Monthly/Volume 7/Number 39/Paul Revere's Ride@12317518#start=Listen%2C%20my%20children%2C%20and%20you%20shall%20hear&end=And%20the%20midnight-message%20of%20Paul%20Revere.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12317518&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "034a4c577722bd06b89a1d4bbb3a6a5c3bb1e6ea7e8c55c695652721467b0dd5",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/henry-wadsworth-longfellow/paul-reveres-ride.1.ws.html",
+  "source": "ws:The Atlantic Monthly Volume 7.djvu",
+  "edition": "various, vol. 7 (Boston, Ticknor and Fields, 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Atlantic_Monthly_Volume_7.djvu&oldid=15857473 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Atlantic Monthly Volume 7.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Paul Revere’s Ride",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Atlantic Monthly Volume 7.djvu/35",
+   "Page:The Atlantic Monthly Volume 7.djvu/36",
+   "Page:The Atlantic Monthly Volume 7.djvu/37"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Atlantic+Monthly%2FVolume+7%2FNumber+39%2FPaul+Revere%27s+Ride&oldid=12317518"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "poem": "isaac-watts/when-i-survey-the-wondrous-cross",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Army and Navy Hymnal/Hymns/When I Survey the Wondrous Cross@13800281#start=When%20I%20survey%20the%20wondrous%20cross&end=Demands%20my%20soul%2C%20my%20life%2C%20my%20all.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13800281&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5a70d203a61169413bcb5af99e106d2d12cc208ef6958cf9f1d1d4496bc23139",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/isaac-watts/when-i-survey-the-wondrous-cross.1.ws.html",
+  "source": "ws:The Army and Navy Hymnal.djvu",
+  "edition": "H. Augustine Smith, The Army and Navy Hymnal (New York, The Century Co, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Army_and_Navy_Hymnal.djvu&oldid=13236607 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Army and Navy Hymnal.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "When I Survey the Wondrous Cross",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Army and Navy Hymnal.djvu/85"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Army+and+Navy+Hymnal%2FHymns%2FWhen+I+Survey+the+Wondrous+Cross&oldid=13800281"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "siegfried-sassoon/they",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9546#start=The%20Bishop%20tells%20us%3A%20%27When%20the%20boys%20come%20back&end=And%20the%20Bishop%20said%3A%20%27The%20ways%20of%20God%20are%20strange%21%27&title=%27THEY%27",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/5/4/9546/9546-8.txt",
+  "sha256": "d1d78a65e6bdbd65c0227ba52c6a692bc1758de2bb4d347df9662238c986237d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/siegfried-sassoon/they.1.pg.txt",
+  "source": "pg:9546",
+  "edition": "GEORGIAN POETRY 1916-1917 FOURTH THOUSAND THE POETRY BOOKSHOP 35 DEVONSHIRE ST. THEOBALDS RD. LONDON W.C.1 MCMXVIII",
+  "edition_year": 1918,
+  "edition_evidence": "PG #9546 transcribed title page (lines copied): GEORGIAN POETRY / 1916-1917 / TO EDMUND GOSSE / FOURTH THOUSAND / THE POETRY BOOKSHOP / 35 DEVONSHIRE ST. THEOBALDS RD. / LONDON W.C.1 / MCMXVIII",
+  "family": "pg:9546",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon, and PG Distributed Proofreaders')",
+  "title": "‘They’",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon, and PG Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

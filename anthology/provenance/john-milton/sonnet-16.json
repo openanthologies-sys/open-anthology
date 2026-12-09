@@ -1,0 +1,220 @@
+{
+ "poem": "john-milton/sonnet-16",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, &c. Upon Several Occasions/Sonnets/Sonnet 16@15481188#start=When%20I%20consider%20how%20my%20light%20is%20spent%2C&end=They%20also%20serve%20who%20only%20stand%20and%20waite.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15481188&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6e997d6fb45b2664dca0e1b4bc395f2cef5e31f695fe3c54792d29ce41cda73f",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-milton/sonnet-16.1.ws.html",
+  "source": "ws:Poems, etc. upon several occasions - Milton - 1673.djvu",
+  "edition": "John Milton, Poems, &c. Upon Several Occasions (London, Thomas Dring, 1673)",
+  "edition_year": 1673,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_etc._upon_several_occasions_-_Milton_-_1673.djvu&oldid=13881454 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, etc. upon several occasions - Milton - 1673.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Sonnet 16",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, etc. upon several occasions - Milton - 1673.djvu/75"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+%26c.+Upon+Several+Occasions%2FSonnets%2FSonnet+16&oldid=15481188"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=When%20I%20consider%20how%20my%20light%20is%20spent%2C&end=They%20also%20serve%20who%20only%20stand%20and%20waite.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-milton/sonnet-16.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/john-milton/sonnet-16.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 1,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "6:least->lest",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "least",
+     "witness": "lest",
+     "copy_text": "My true account, least he returning chide,",
+     "witness_text": "My true account, lest He returning chide,—",
+     "status": "accepted"
+    },
+    {
+     "key": "7:deny’d,->denied?",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "deny’d,",
+     "witness": "denied?",
+     "copy_text": "Doth God exact day-labour, light deny’d,",
+     "witness_text": "Doth God exact day-labour, light denied?",
+     "status": "accepted"
+    },
+    {
+     "key": "11:milde yoak,->mild yoke,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "milde yoak,",
+     "witness": "mild yoke,",
+     "copy_text": "Bear his milde yoak, they serve him best, his State",
+     "witness_text": "Bear His mild yoke, they serve Him best: His state",
+     "status": "accepted"
+    },
+    {
+     "key": "13:o’re->o’er",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "o’re",
+     "witness": "o’er",
+     "copy_text": "And post o’re Land and Ocean without rest:",
+     "witness_text": "And post o’er land and ocean without rest:—",
+     "status": "accepted"
+    },
+    {
+     "key": "14:waite.->wait.",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "waite.",
+     "witness": "wait.",
+     "copy_text": "They also serve who only stand and waite.",
+     "witness_text": "They also serve who only stand and wait.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "difference": "6:least->lest",
+   "category": "supported",
+   "copy": "least",
+   "witness_reading": "lest",
+   "copy_text": "My true account, least he returning chide,",
+   "witness_text": "My true account, lest He returning chide,—",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "difference": "7:deny’d,->denied?",
+   "category": "supported",
+   "copy": "deny’d,",
+   "witness_reading": "denied?",
+   "copy_text": "Doth God exact day-labour, light deny’d,",
+   "witness_text": "Doth God exact day-labour, light denied?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "difference": "11:milde yoak,->mild yoke,",
+   "category": "supported",
+   "copy": "milde yoak,",
+   "witness_reading": "mild yoke,",
+   "copy_text": "Bear his milde yoak, they serve him best, his State",
+   "witness_text": "Bear His mild yoke, they serve Him best: His state",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "difference": "13:o’re->o’er",
+   "category": "supported",
+   "copy": "o’re",
+   "witness_reading": "o’er",
+   "copy_text": "And post o’re Land and Ocean without rest:",
+   "witness_text": "And post o’er land and ocean without rest:—",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu/75",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20I%20consider%20how%20my%20light%20is%20spent&end=They%20also%20serve%20who%20only%20stand%20and%20wait.&occurrence=1",
+   "difference": "14:waite.->wait.",
+   "category": "supported",
+   "copy": "waite.",
+   "witness_reading": "wait.",
+   "copy_text": "They also serve who only stand and waite.",
+   "witness_text": "They also serve who only stand and wait.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/w/index.php?title=Poems%2C+%26c.+Upon+Several+Occasions%2FSonnets%2FSonnet+16&oldid=15481188",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:19221"
+ ]
+}

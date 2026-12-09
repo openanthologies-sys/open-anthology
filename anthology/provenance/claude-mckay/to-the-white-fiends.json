@@ -1,0 +1,88 @@
+{
+ "poem": "claude-mckay/to-the-white-fiends",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Book of American Negro Poetry/To the White Fiends@12151776#start=Think%20you%20I%20am%20not%20fiend%20and%20savage%20too%3F&end=Layout%202",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12151776&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6711a3ffa933834a7ec97a5a998a8f885d52eafe9d0608fd73981edf0236821a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/claude-mckay/to-the-white-fiends.1.ws.html",
+  "source": "ws:The book of American negro poetry.djvu",
+  "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (New York, Harcourt, Brace and company, 1922)",
+  "edition_year": 1922,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_book_of_American_negro_poetry.djvu&oldid=12168653 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The book of American negro poetry.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "To the White Fiends",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The book of American negro poetry.djvu/187"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+American+Negro+Poetry%2FTo+the+White+Fiends&oldid=12151776"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=Think%20you%20I%20am%20not%20fiend%20and%20savage%20too%3F&end=To%20show%20thy%20little%20lamp%3A%20go%20forth%2C%20go%20forth%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/to-the-white-fiends.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:even->every",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "even",
+     "witness": "every",
+     "copy_text": "And shoot down ten of you for even one",
+     "witness_text": "And shoot down ten of you for every one",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=Think%20you%20I%20am%20not%20fiend%20and%20savage%20too%3F&end=To%20show%20thy%20little%20lamp%3A%20go%20forth%2C%20go%20forth%21",
+   "difference": "3:even->every",
+   "category": "variant",
+   "copy": "even",
+   "witness_reading": "every",
+   "copy_text": "And shoot down ten of you for even one",
+   "witness_text": "And shoot down ten of you for every one",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Book of American Negro Poetry, ed. James Weldon Johnson (New York, Harcourt, Brace and company, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_book_of_American_negro_poetry.djvu/187",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:11986",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

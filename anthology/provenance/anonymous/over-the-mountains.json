@@ -1,0 +1,313 @@
+{
+ "poem": "anonymous/over-the-mountains",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@84-85#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D84+to%3D85+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "a68dd00eb20243917db8e6234eb643fce1b33cc61509de34d1fc023efb44a53f",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/anonymous/over-the-mountains.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Love will find out the Way",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/84",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/85"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Over%20the%20mountains&end=And%20will%20find%20out%20the%20way.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/over-the-mountains.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    40,
+    48
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 12,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "9:Where->When",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where there is no place",
+     "witness_text": "When there is no place",
+     "status": "open"
+    },
+    {
+     "key": "11:Where->When",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where there is no space",
+     "witness_text": "When there is no space",
+     "status": "open"
+    },
+    {
+     "key": "13:Where->When",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where the midge dares not venture",
+     "witness_text": "When the midge dares not venture",
+     "status": "open"
+    },
+    {
+     "key": "16:soon->will",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "soon",
+     "witness": "will",
+     "copy_text": "And soon find out his way.",
+     "witness_text": "And will find out the way.",
+     "status": "open"
+    },
+    {
+     "key": "16:his->the",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "his",
+     "witness": "the",
+     "copy_text": "And soon find out his way.",
+     "witness_text": "And will find out the way.",
+     "status": "open"
+    },
+    {
+     "key": "20:from->for",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "from",
+     "witness": "for",
+     "copy_text": "A coward from his flight;",
+     "witness_text": "A coward for his flight;",
+     "status": "open"
+    },
+    {
+     "key": "28:thing,->heart!",
+     "copy_line": 28,
+     "witness_line": 28,
+     "copy": "thing,",
+     "witness": "heart!",
+     "copy_text": "Poor thing, to be blind;",
+     "witness_text": "Poor heart! to be blind;",
+     "status": "open"
+    },
+    {
+     "key": "30:you->ye",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "you",
+     "witness": "ye",
+     "copy_text": "Do the best that you may.",
+     "witness_text": "Do the best that ye may,",
+     "status": "open"
+    },
+    {
+     "key": "None:->He",
+     "copy_line": null,
+     "witness_line": 32,
+     "copy": "",
+     "witness": "He",
+     "copy_text": "Blind love, if so ye call him,",
+     "witness_text": "He will find out his way.",
+     "status": "open"
+    },
+    {
+     "key": "37:ye->you",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "ye",
+     "witness": "you",
+     "copy_text": "The lioness, ye may move her",
+     "witness_text": "The lioness, you may move her",
+     "status": "open"
+    },
+    {
+     "key": "None:->the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
+     "copy_line": null,
+     "witness_line": 40,
+     "copy": "",
+     "witness": "the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
+     "copy_text": "He will find out his way.",
+     "witness_text": "He will find out the way.",
+     "status": "open"
+    },
+    {
+     "key": "None:->Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
+     "copy_line": null,
+     "witness_line": 45,
+     "copy": "",
+     "witness": "Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
+     "copy_text": "He will find out his way.",
+     "witness_text": "Should his Love become a swallow,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/anonymous/over-the-mountains.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:Where->When",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where there is no place",
+     "witness_text": "When there is no place",
+     "status": "open"
+    },
+    {
+     "key": "11:Where->When",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where there is no space",
+     "witness_text": "When there is no space",
+     "status": "open"
+    },
+    {
+     "key": "13:Where->When",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Where",
+     "witness": "When",
+     "copy_text": "Where the midge dares not venture",
+     "witness_text": "When the midge dares not venture",
+     "status": "open"
+    },
+    {
+     "key": "16:soon->will",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "soon",
+     "witness": "will",
+     "copy_text": "And soon find out his way.",
+     "witness_text": "And will find out his way.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/anonymous/over-the-mountains.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 20,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "16:soon->",
+     "copy_line": 16,
+     "witness_line": null,
+     "copy": "soon",
+     "witness": "",
+     "copy_text": "And soon find out his way.",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "16:his->the",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "his",
+     "witness": "the",
+     "copy_text": "And soon find out his way.",
+     "witness_text": "And find out the way.",
+     "status": "open"
+    },
+    {
+     "key": "32:his->the",
+     "copy_line": 32,
+     "witness_line": 32,
+     "copy": "his",
+     "witness": "the",
+     "copy_text": "Will find out his way.",
+     "witness_text": "Will find out the way.",
+     "status": "open"
+    },
+    {
+     "key": "37:lioness,->tiger,",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "lioness,",
+     "witness": "tiger,",
+     "copy_text": "The lioness, ye may move her",
+     "witness_text": "The tiger, ye may move her",
+     "status": "open"
+    },
+    {
+     "key": "40:his->the",
+     "copy_line": 40,
+     "witness_line": 40,
+     "copy": "his",
+     "witness": "the",
+     "copy_text": "He will find out his way.",
+     "witness_text": "He will find out the way.",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

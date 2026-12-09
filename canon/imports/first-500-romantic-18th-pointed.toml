@@ -1,0 +1,334 @@
+# Copy-texts for the romantic-18th batch pointed by hand or carried over (locator lines copied by code)
+# from canon/imports/core-100-more.toml, where they were drafted for the core and not imported; tier first-500.
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/when-i-have-fears-that-i-may-cease"
+title_from = "first-line"
+copy = "se:john-keats_poetry#sonnet-8?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be", "gutenberg:19221#first=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be"]
+wikidata = "Q7992599"
+tier = "first-500"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/on-the-extinction-of-the-venetian-republic-1802"
+copy = "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/On the Extinction of the Venetian Republic@14765652#start=Once%20did%20She%20hold%20the%20gorgeous%20East%20in%20fee%3B&end=Of%20that%20which%20once%20was%20great%20is%20pass%27d%20away."
+witnesses = ["gutenberg:66619#first=Once%20did%20she%20hold%20the%20gorgeous%20East%20in%20fee%3B", "gutenberg:19221#first=Once%20did%20She%20hold%20the%20gorgeous%20East%20in%20fee"]
+wikidata = "Q19086789"
+tier = "first-500"
+published = 1807
+pub_evidence = "by 1807: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/the-world"
+copy = "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/The world is too much with us; late and soon@14746604#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreathed%20horn."
+witnesses = ["gutenberg:66619#first=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C", "gutenberg:2621#first=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C"]
+wikidata = "Q7776006"
+tier = "first-500"
+published = 1807
+pub_evidence = "wikidata:Q7776006 P577"
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/night"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/Night@16427239#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%27er%20the%20fold"
+witnesses = ["gutenberg:66619#first=The%20sun%20descending%20in%20the%20west%2C", "gutenberg:2621#first=The%20sun%20descending%20in%20the%20West%2C"]
+wikidata = "Q17012455"
+tier = "first-500"
+published = 1789
+pub_evidence = "wikidata:Q17012455 P577"
+
+
+[[poem]]
+poet = "percy-bysshe-shelley"
+work_id = "percy-bysshe-shelley/ode-to-the-west-wind"
+copy = "wikisource:Prometheus Unbound; a lyrical drama in four acts with other poems/Ode to the West Wind@11182000#start=O%2C%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F"
+witnesses = ["gutenberg:66619#first=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%E2%80%99s%20being", "gutenberg:19221#first=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C", "gutenberg:2621#first=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C"]
+wikidata = "Q3880836"
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/bermudas"
+copy = "wikisource:Miscellaneous Poems (Marvell)/Bermudas@15484614#start=Where%20the%20remote%20Bermudas%20ride&end=With%20falling%20Oars%20they%20kept%20the%20time."
+witnesses = ["gutenberg:66619#first=Where%20the%20remote%20Bermudas%20ride", "gutenberg:19221#first=Where%20the%20remote%20Bermudas%20ride"]
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/thoughts-in-a-garden"
+copy = "wikisource:Miscellaneous Poems (Marvell)/The Garden@15630915#start=How%20vainly%20men%20themselves%20amaze&end=Be%20reckon%27d%20but%20with%20herbs%20and%20flow%27rs%21"
+witnesses = ["gutenberg:66619#first=How%20vainly%20men%20themselves%20amaze", "gutenberg:19221#first=How%20vainly%20men%20themselves%20amaze", "gutenberg:2621#first=How%20vainly%20men%20themselves%20amaze"]
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/to-his-coy-mistress"
+copy = "wikisource:Miscellaneous Poems (Marvell)/To his Coy Mistress@15484636#start=Had%20we%20but%20World%20enough%2C%20and%20Time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run."
+witnesses = ["gutenberg:66619#first=Had%20we%20but%20world%20enough%2C%20and%20time%2C", "gutenberg:2620#first=Had%20we%20but%20world%20enough%2C%20and%20time%2C"]
+wikidata = "Q932859"
+tier = "first-500"
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/infant-joy"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/Infant Joy@16427247#start=I%20have%20no%20name&end=Sweet%20joy%20befall%20thee."
+witnesses = ["gutenberg:2619#first=%22I%20have%20no%20name%3B"]
+wikidata = "Q2629421"
+published = 1789
+pub_evidence = "wikidata:Q2629421 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/the-rime-of-the-ancient-mariner"
+copy = "wikisource:Lyrical Ballads (1800)/Volume 1/The Ancient Mariner@10395425#start=It%20is%20an%20ancient%20Mariner%2C&end=He%20rose%20the%20morrow%20morn."
+witnesses = ["gutenberg:66619#first=It%20is%20an%20ancient%20Mariner%2C"]
+wikidata = "Q708177"
+published = 1798
+pub_evidence = "wikidata:Q708177 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "william-wordsworth"
+work_id = "william-wordsworth/ii-3"
+title_from = "first-line"
+copy = "wikisource:Lyrical Ballads (1800)/Volume 2/Song@13158597#start=She%20dwelt%20among%20th%27%20untrodden%20ways&end=The%20difference%20to%20me."
+witnesses = ["gutenberg:66619#first=She%20dwelt%20among%20the%20untrodden%20ways", "gutenberg:19221#first=She%20dwelt%20among%20the%20untrodden%20ways"]
+wikidata = "Q7492109"
+tier = "first-500"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/elegy-written-in-a-country-churchyard"
+title = "An Elegy Wrote in a Country Church Yard"
+title_evidence = "the title page of the copy-text edition (Index:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu); the Wikisource page title adds the year"
+copy = "wikisource:An Elegy Wrote in a Country Church Yard (1751)@14973283#start=The%20Curfeu%20tolls%20the%20Knell%20of%20parting%20Day%2C&end=The%20Bosom%20of%20his%20Father%20and%20his%20God."
+witnesses = ["gutenberg:66619#first=The%20Curfew%20tolls%20the%20knell%20of%20parting%20day%2C", "gutenberg:19221#first=The%20curfew%20tolls%20the%20knell%20of%20parting%20day%2C"]
+wikidata = "Q1936762"
+published = 1750
+pub_evidence = "wikidata:Q1936762 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "carolina-nairne"
+work_id = "carolina-nairne/the-land-o-the-leal"
+copy = "wikisource:The Book of Scottish Song/Land o' the Leal@14272323#start=I%27m%20wearing%20awa%27%2C%20Jean%2C&end=In%20the%20land%20o%27%20the%20leal.&end_occurrence=2&occurrence=1"
+witnesses = ["gutenberg:66619#first=I%E2%80%99m%20wearin%E2%80%99%20awa%E2%80%99%2C%20John"]
+tier = "first-500"
+
+[[poem]]
+poet = "leigh-hunt"
+work_id = "leigh-hunt/abou-ben-adhem"
+copy = "wikisource:The Poetical Works of Leigh Hunt/Abou Ben Adhem and the Angel@14529126#start=Abou%20Ben%20Adhem%20%28may%20his%20tribe%20increase%29&end=And%20lo%21%20Ben%20Adhem%27s%20name%20led%20all%20the%20rest.%5B1%5D"
+witnesses = []
+wikidata = "Q28970892"
+published = 1838
+pub_evidence = "wikidata:Q28970892 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/frost-at-midnight"
+copy = "wikisource:Sibylline Leaves (Coleridge)/Frost at Midnight@10272944#start=The%20Frost%20performs%20its%20secret%20ministry%2C&end=Quietly%20shining%20to%20the%20quiet%20Moon."
+witnesses = []
+wikidata = "Q5506178"
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/christabel"
+copy = "wikisource:Christabel; Kubla Khan; The Pains of Sleep (1816)/Christabel@14965670#start=%27Tis%20the%20middle%20of%20night%20by%20the%20castle%20clock%2C&end=So%20talks%20as%20it%27s%20most%20used%20to%20do."
+witnesses = []
+wikidata = "Q2790646"
+published = 1816
+pub_evidence = "wikidata:Q2790646 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/a-red-red-rose"
+copy = "wikisource:The Poetical Works of Robert Burns/A red, red Rose@14217104#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose%2C&end=Tho%27%20it%20were%20ten%20thousand%20mile."
+witnesses = ["gutenberg:66619#first=O%20my%20Luve%E2%80%99s%20like%20a%20red%2C%20red%20rose", "gutenberg:2620#first=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose"]
+wikidata = "Q4659183"
+tier = "first-500"
+
+[[poem]]
+poet = "thomas-moore"
+work_id = "thomas-moore/the-light-of-other-days"
+copy = "wikisource:Poems That Every Child Should Know/The Light of Other Days@13155762#start=Oft%20in%20the%20stilly%20night&end=Of%20other%20days%20around%20me.&end_occurrence=2"
+witnesses = ["gutenberg:66619#first=Oft%2C%20in%20the%20stilly%20night%2C", "gutenberg:19221#first=Oft%2C%20in%20the%20stilly%20night%2C", "gutenberg:2619#first=Oft%20in%20the%20stilly%20night%2C"]
+tier = "first-500"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/comin-through-the-rye"
+copy = "wikisource:The Poetical Works of Robert Burns/Coming through the Rye@14799209#start=Coming%20through%20the%20rye%2C%20poor%20body%2C&end=Coming%20through%20the%20rye.&end_occurrence=3"
+witnesses = ["gutenberg:2620#first=Comin%27%20through%20the%20rye%2C%20poor%20body%2C"]
+wikidata = "Q852744"
+tier = "first-500"
+
+[[poem]]
+poet = "robert-burns"
+work_id = "robert-burns/the-banks-o-doon"
+title_from = "first-line"
+copy = "wikisource:The Poetical Works of Robert Burns/The Banks o' Doon (2)@14229692#start=Ye%20flowery%20banks%20o%27%20bonie%20Doon%2C&end=But%20left%20the%20thorn%20wi%27%20me."
+witnesses = ["gutenberg:66619#first=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C"]
+wikidata = "Q16238954"
+tier = "first-500"
+
+[[poem]]
+poet = "lord-byron"
+work_id = "lord-byron/well-go-no-more-a-roving"
+copy = "wikisource:The Works of Lord Byron (ed. Coleridge, Prothero)/Poetry/Volume 4/So we'll go no more a-roving@4223892#start=So%20we%27ll%20go%20no%20more%20a-roving&end=By%20the%20light%20of%20the%20moon.&occurrence=2"
+witnesses = ["gutenberg:66619#first=So%2C%20we%E2%80%99ll%20go%20no%20more%20a-roving", "gutenberg:2620#first=So%2C%20we%27ll%20go%20no%20more%20a%20roving"]
+wikidata = "Q7548962"
+tier = "first-500"
+
+[[poem]]
+poet = "john-bunyan"
+work_id = "john-bunyan/to-be-a-pilgrim"
+title_from = "first-line"
+copy = "wspages:The Pilgrim's Progress, the Holy War, Grace Abounding Chunk1.djvu@306#start=Who%20would%20true%20valour%20see%2C&end=To%20be%20a%20pilgrim.&end_occurrence=3"
+witnesses = []
+wikidata = "Q7810857"
+tier = "first-500"
+
+[[poem]]
+poet = "caroline-keppel"
+work_id = "caroline-keppel/robin-adair"
+copy = "wikisource:Robin Adair (1818)/Robin Adair@14706807#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair.&end_occurrence=5"
+witnesses = ["gutenberg:2620#first=What%27s%20this%20dull%20town%20to%20me%3F"]
+wikidata = "Q23461206"
+tier = "first-500"
+
+[[poem]]
+poet = "isaac-watts"
+work_id = "isaac-watts/when-i-survey-the-wondrous-cross"
+copy = "wikisource:The Army and Navy Hymnal/Hymns/When I Survey the Wondrous Cross@13800281#start=When%20I%20survey%20the%20wondrous%20cross&end=Demands%20my%20soul%2C%20my%20life%2C%20my%20all."
+witnesses = []
+wikidata = "Q5969162"
+published = 1707
+pub_evidence = "wikidata:Q5969162 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "william-cullen-bryant"
+work_id = "william-cullen-bryant/thanatopsis"
+copy = "wikisource:Poems (Bryant, 1821)/Thanatopsis@12351835#start=To%20him%20who%20in%20the%20love%20of%20Nature%20holds&end=About%20him%2C%20and%20lies%20down%20to%20pleasant%20dreams."
+witnesses = []
+wikidata = "Q7710153"
+published = 1817
+pub_evidence = "wikidata:Q7710153 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-taylor-coleridge"
+work_id = "samuel-taylor-coleridge/dejection-an-ode"
+copy = "wikisource:Sibylline Leaves (Coleridge)/Dejection: an Ode@10273345#start=Late%2C%20late%20yestreen%20I%20saw%20the%20new%20Moon%2C&end=Thus%20may%27st%20thou%20ever%2C%20evermore%20rejoice."
+witnesses = []
+wikidata = "Q5252726"
+published = 1802
+pub_evidence = "wikidata:Q5252726 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "oliver-goldsmith"
+work_id = "oliver-goldsmith/the-deserted-village"
+title = "The Deserted Village"
+title_evidence = "the title page of the copy-text edition (Index:The Deserted Village - Oliver Goldsmith (1770).djvu); the Wikisource page title adds the year"
+copy = "wikisource:The Deserted Village (1770)@16155079#start=Sweet%20Auburn%2C%20loveliest%20village%20of%20the%20plain%2C&end=As%20rocks%20resist%20the%20billows%20and%20the%20sky."
+witnesses = []
+wikidata = "Q16385462"
+published = 1770
+pub_evidence = "wikidata:Q16385462 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "oliver-goldsmith"
+work_id = "oliver-goldsmith/the-traveller-or-a-prospect-of-society"
+copy = "wikisource:The Traveller (Goldsmith, 1765)/The Traveller@14986019#start=Remote%2C%20unfriended%2C%20melancholy%2C%20slow%2C&end=Leave%20reason%2C%20faith%20and%20conscience%20all%20our%20own."
+witnesses = []
+wikidata = "Q17062125"
+published = 1764
+pub_evidence = "wikidata:Q17062125 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "william-cowper"
+work_id = "william-cowper/the-castaway"
+copy = "wikisource:The Poetical Works of William Cowper (Benham)/The Castaway@13916176#start=Obscurest%20night%20involved%20the%20sky%2C&end=And%20whelmed%20in%20deeper%20gulfs%20than%20he."
+witnesses = []
+wikidata = "Q17058088"
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-johnson"
+work_id = "samuel-johnson/london"
+copy = "wikisource:Trivia (Gay)/London@14965795#start=Though%20grief%20and%20fondness%20in%20my%20breast%20rebel&end=Thy%20satire%20point%2C%20and%20animate%20thy%20page.%27"
+witnesses = []
+wikidata = "Q3836562"
+published = 1738
+pub_evidence = "wikidata:Q3836562 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "william-cowper"
+work_id = "william-cowper/the-diverting-history-of-john-gilpin"
+copy = "wikisource:The Poetical Works of William Cowper (Benham)/The Diverting History of John Gilpin@16459156#start=John%20Gilpin%20was%20a%20citizen&end=May%20I%20be%20there%20to%20see%21"
+witnesses = []
+wikidata = "Q7730402"
+tier = "first-500"
+
+[[poem]]
+poet = "thomas-hood"
+work_id = "thomas-hood/the-song-of-the-shirt"
+copy = "wikisource:The Poetical Works of Thomas Hood/The Song of the Shirt@15529509#start=With%20fingers%20weary%20and%20worn%2C&end=She%20sang%20this%20%22Song%20of%20the%20Shirt%21%22&occurrence=1"
+witnesses = []
+wikidata = "Q7765262"
+published = 1843
+pub_evidence = "wikidata:Q7765262 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/an-horatian-ode"
+title_from = "first-line"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@66-69#start=The%20forward%20youth%20that%20would%20appear%2C&end=A%20power%2C%20must%20it%20maintain."
+witnesses = ["gutenberg:66619#first=The%20forward%20youth%20that%20would%20appear", "gutenberg:19221#first=The%20forward%20youth%20that%20would%20appear%2C"]
+tier = "first-500"
+
+[[poem]]
+poet = "charles-wesley"
+work_id = "charles-wesley/o-for-a-thousand-tongues-to-sing"
+title_from = "first-line"
+copy = "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 95@10477507#start=O%20for%20a%20thousand%20tongues%20to%20sing&end=Be%20saved%20by%20sov%27reign%20grace."
+witnesses = []
+wikidata = "Q7073362"
+published = 1740
+pub_evidence = "wikidata:Q7073362 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "henry-carey"
+work_id = "henry-carey/sally-in-our-alley"
+title = "Sally in our Alley"
+title_evidence = "the title of the copy-text edition (Index:Sally in our alley.djvu, title page)"
+copy = "wikisource:Sally in our Alley (1889)@13919311#start=Of%20all%20the%20girls%20that%20are%20so%20smart%2C&end=%E2%81%A0But%20not%20in%20our%20alley.&occurrence=2"
+witnesses = ["gutenberg:66619#first=Of%20all%20the%20girls%20that%20are%20so%20smart", "gutenberg:19221#first=Of%20all%20the%20girls%20that%20are%20so%20smart", "gutenberg:2620#first=Of%20all%20the%20girls%20that%20are%20so%20smart"]
+tier = "first-500"
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/eloisa-to-abelard"
+title = "Eloisa to Abelard"
+title_evidence = "the copy-text's heading above the argument (PG #9413 'ELOISA TO ABELARD.'); Wikidata Q5367068 label"
+copy = "gutenberg:9413#start=In%20these%20deep%20solitudes%20and%20awful%20cells%2C&end=He%20best%20can%20paint%20them%20who%20shall%20feel%20them%20most."
+witnesses = []
+wikidata = "Q5367068"
+published = 1717
+pub_evidence = "wikidata:Q5367068 P577"
+lines = 366
+tier = "first-500"

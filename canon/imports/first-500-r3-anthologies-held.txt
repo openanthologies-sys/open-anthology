@@ -1,0 +1,3 @@
+anonymous/the-old-cloak OBEV no. 29: the index's last line ("And other things she will not fail.") falls mid-poem, so the span stops early; fix the OBEV indexer's last line, then re-import
+christopher-smart/song-to-david OBEV no. 465 prints 19 stanzas (114 lines) of a much longer poem without marking the cut: treat as an excerpt (excerpt_of, first_line_number) when the excerpt work resumes
+percy-bysshe-shelley/hellas OBEV no. 607 is the final chorus of the verse drama: treat as an excerpt (excerpt_of = "Hellas") when the excerpt work resumes

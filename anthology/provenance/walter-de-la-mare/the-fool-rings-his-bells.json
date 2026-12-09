@@ -1,0 +1,182 @@
+{
+ "poem": "walter-de-la-mare/the-fool-rings-his-bells",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9546#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=%27Tis%20time%20thy%20prayers%20were%20said.&title=THE%20FOOL%20RINGS%20HIS%20BELLS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/5/4/9546/9546-8.txt",
+  "sha256": "d1d78a65e6bdbd65c0227ba52c6a692bc1758de2bb4d347df9662238c986237d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/walter-de-la-mare/the-fool-rings-his-bells.1.pg.txt",
+  "source": "pg:9546",
+  "edition": "GEORGIAN POETRY 1916-1917 FOURTH THOUSAND THE POETRY BOOKSHOP 35 DEVONSHIRE ST. THEOBALDS RD. LONDON W.C.1 MCMXVIII",
+  "edition_year": 1918,
+  "edition_evidence": "PG #9546 transcribed title page (lines copied): GEORGIAN POETRY / 1916-1917 / TO EDMUND GOSSE / FOURTH THOUSAND / THE POETRY BOOKSHOP / 35 DEVONSHIRE ST. THEOBALDS RD. / LONDON W.C.1 / MCMXVIII",
+  "family": "pg:9546",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon, and PG Distributed Proofreaders')",
+  "title": "The Fool Rings His Bells",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/8/2/8820/8820-8.txt",
+   "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
+   "excerpt": "sources/excerpts/walter-de-la-mare/the-fool-rings-his-bells.2.pg.txt",
+   "source": "pg:8820",
+   "edition": "",
+   "family": "pg:8820",
+   "independent": true,
+   "lines": [
+    70,
+    70
+   ],
+   "identical_lines": 53,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "7:Aye,->Ay,",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "Aye,",
+     "witness": "Ay,",
+     "copy_text": "Aye, music hath small sense.",
+     "witness_text": "Ay, music hath small sense,",
+     "status": "open"
+    },
+    {
+     "key": "8:time’s->tune’s",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "time’s",
+     "witness": "tune’s",
+     "copy_text": "And a time’s soon told,",
+     "witness_text": "And a tune’s soon told,",
+     "status": "open"
+    },
+    {
+     "key": "None:->have",
+     "copy_line": null,
+     "witness_line": 11,
+     "copy": "",
+     "witness": "have",
+     "copy_text": "Yet I have secrets,—dark, my dear,",
+     "witness_text": "Yet have I secrets,—dark, my dear,",
+     "status": "open"
+    },
+    {
+     "key": "11:have->",
+     "copy_line": 11,
+     "witness_line": null,
+     "copy": "have",
+     "witness": "",
+     "copy_text": "Yet I have secrets,—dark, my dear,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "14:the->my",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "the",
+     "witness": "my",
+     "copy_text": "I’ll ring the bells.",
+     "witness_text": "I’ll ring my bells.",
+     "status": "open"
+    },
+    {
+     "key": "19:mire->mud",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "mire",
+     "witness": "mud",
+     "copy_text": "Dragging cold cannon through a mire",
+     "witness_text": "Dragging cold cannon through a mud",
+     "status": "open"
+    },
+    {
+     "key": "20:and spouting fire,->",
+     "copy_line": 20,
+     "witness_line": null,
+     "copy": "and spouting fire,",
+     "witness": "",
+     "copy_text": "Of rain and blood and spouting fire,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "43:the->their",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "the",
+     "witness": "their",
+     "copy_text": "Faintly the thin bones rattle and … there, there,",
+     "witness_text": "Faintly their thin bones rattle, and…. There, there;",
+     "status": "open"
+    },
+    {
+     "key": "None:->a",
+     "copy_line": null,
+     "witness_line": 48,
+     "copy": "",
+     "witness": "a",
+     "copy_text": "Not simple happy mad like me,",
+     "witness_text": "Not a simple happy mad like me,",
+     "status": "open"
+    },
+    {
+     "key": "59:clear->dear",
+     "copy_line": 59,
+     "witness_line": 59,
+     "copy": "clear",
+     "witness": "dear",
+     "copy_text": "In Earth’s clear green and blue",
+     "witness_text": "In Earth’s dear green and blue",
+     "status": "open"
+    },
+    {
+     "key": "62:Death->he",
+     "copy_line": 62,
+     "witness_line": 62,
+     "copy": "Death",
+     "witness": "he",
+     "copy_text": "There, now!—Death goes—",
+     "witness_text": "There, now! he goes—",
+     "status": "open"
+    },
+    {
+     "key": "63:Mayhap I have->Old Bones; I’ve",
+     "copy_line": 63,
+     "witness_line": 63,
+     "copy": "Mayhap I have",
+     "witness": "Old Bones; I’ve",
+     "copy_text": "Mayhap I have wearied him.",
+     "witness_text": "Old Bones; I’ve wearied him.",
+     "status": "open"
+    },
+    {
+     "key": "64:Aye,->Ay,",
+     "copy_line": 64,
+     "witness_line": 64,
+     "copy": "Aye,",
+     "witness": "Ay,",
+     "copy_text": "Aye, and the light doth dim,",
+     "witness_text": "Ay, and the light doth dim,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Keren Vergon, and PG Distributed Proofreaders')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

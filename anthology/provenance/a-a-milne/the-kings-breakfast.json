@@ -1,0 +1,46 @@
+{
+ "poem": "a-a-milne/the-kings-breakfast",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:When We Were Very Young/The King's Breakfast@11605779#start=The%20King%20asked&end=%22I%20do%20like%20a%20little%20bit%20of%20butter%20to%20my%20bread%21%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11605779&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9a6a2137ae7e4ed006d12828c7f8e22daa1fb7fb5296f85f14c119176e6421d5",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/a-a-milne/the-kings-breakfast.1.ws.html",
+  "source": "ws:When we were very young.pdf",
+  "edition": "Alan Alexander Milne, When We Were Very Young (London, Methuen, 1925)",
+  "edition_year": 1925,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:When_we_were_very_young.pdf&oldid=14727257 (Index page fields; scan of the title page linked there)",
+  "family": "ws:When we were very young.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The King’s Breakfast",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:When we were very young.pdf/71",
+   "Page:When we were very young.pdf/72",
+   "Page:When we were very young.pdf/73",
+   "Page:When we were very young.pdf/74",
+   "Page:When we were very young.pdf/75"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=When+We+Were+Very+Young%2FThe+King%27s+Breakfast&oldid=11605779"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

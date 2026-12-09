@@ -1,0 +1,61 @@
+# Second pass, romantic-18th batch: Wikisource scan-backed copy-texts pointed by hand. Locator lines
+# printed by a script from ws_lines_with_offsets (anchors copied by code); tier first-500.
+
+[[poem]]
+poet = "thomas-moore"
+work_id = "thomas-moore/the-last-rose-of-summer"
+copy = "wikisource:Poems That Every Child Should Know/The Last Rose of Summer@13155758#start=%27Tis%20the%20last%20rose%20of%20summer&end=This%20bleak%20world%20alone%3F"
+witnesses = []
+wikidata = "Q4373876"
+tier = "first-500"
+published = 1904
+pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu"
+# Wikidata Q4373876 has no P577; Moore's own Irish Melodies scan on Wikisource (1821) does not print it
+
+[[poem]]
+poet = "samuel-johnson"
+work_id = "samuel-johnson/the-vanity-of-human-wishes"
+title = "The Vanity of Human Wishes"
+slug = "the-vanity-of-human-wishes"
+title_evidence = "the title page of the copy-text edition (Index:The Vanity of Human Wishes - Johnson (1749).djvu); Wikidata Q3824747 label; the Wikisource page is headed THE TENTH SATIRE OF JUVENAL"
+copy = "wikisource:The Vanity of Human Wishes/Poem@9907242#start=ET%20%5B1%5D%20Observation%20with%20extensive%20View%2C&end=And%20makes%20the%20Happiness%20she%20does%20not%20find."
+witnesses = []
+wikidata = "Q3824747"
+tier = "first-500"
+published = 1749
+pub_evidence = "wikidata:Q3824747 P577"
+
+[[poem]]
+poet = "charles-wesley"
+work_id = "charles-wesley/soldiers-of-christ-arise"
+title = "Soldiers of Christ, Arise"
+slug = "soldiers-of-christ-arise"
+title_evidence = "Wikidata Q7557424 label; the copy-text heads it HYMN 107"
+copy = "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 107@10477454#start=Soldiers%20of%20Christ%21%20arise%2C&end=And%20stand%20complete%20at%20last."
+witnesses = []
+wikidata = "Q7557424"
+tier = "first-500"
+published = 1863
+pub_evidence = "by 1863: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AA_Selection_of_Hymns_Used_in_the_Parish_Church%2C_and_the_Church_of_the_Holy_Trinity%2C_Ulverston%2C_Ed._by_R._Daniel.djvu"
+
+[[poem]]
+poet = "charles-wesley"
+work_id = "charles-wesley/christ-the-lord-is-risen-today"
+copy = "wikisource:The Army and Navy Hymnal/Hymns/Christ the Lord Is Risen To-day@13920498#start=Christ%20the%20Lord%20is%20risen%20today%2C%20Alleluia%21&end=Ours%20the%20cross%2C%20the%20grave%2C%20the%20skies.%20Alleluia%21"
+witnesses = []
+wikidata = "Q5108997"
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Army_and_Navy_Hymnal.djvu"
+
+[[poem]]
+poet = "samuel-johnson"
+work_id = "samuel-johnson/on-the-death-of-mr-robert-levet-a"
+title = "On the Death of Mr. Robert Levet, a Practiser in Physic"
+slug = "on-the-death-of-mr-robert-levet"
+title_evidence = "the Oxford Book of English Verse (1900), no. 451 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it Robert Levett"
+copy = "wikisource:Samuel Johnson (Meynell & Chesterton)/Chapter 14h@10045617#start=Condemn%27d%20to%20Hope%27s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way."
+witnesses = ["gutenberg:66619#first=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C"]
+tier = "first-500"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ASamuel_Johnson_%281911%29.djvu"

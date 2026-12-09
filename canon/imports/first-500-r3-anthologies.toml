@@ -1,0 +1,154 @@
+# Copy-texts pointed in indexed anthologies by `locate.anthology_batch` (167 works).
+# Anchors are source lines copied by code. Review table: first-500-r3-anthologies-review.md
+
+[[poem]]
+poet = "george-peele"
+work_id = "george-peele/a-farewell-to-arms"
+title = "A Farewell to Arms"
+title_evidence = "the heading of no. 102 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=His%20golden%20locks%20Time%20hath%20to%20silver%20turn%E2%80%99d%3B&end=To%20be%20your%20beadsman%20now%20that%20was%20your%20knight."
+witnesses = ["gutenberg:2619#first=His%20golden%20locks%20Time%20hath%20to%20silver%20turned%3B"]
+wikidata = "Q112577941"
+published = 1590
+pub_evidence = "wikidata:Q112577941 P577"
+tier = "first-500"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/cradle-song"
+title = "Cradle Song"
+title_evidence = "the heading of no. 384 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=O%20my%20deir%20hert%2C%20young%20Jesus%20sweit%2C&end=And%20sing%20that%20richt%20_Balulalow_%21"
+witnesses = []
+wikidata = "Q25182955"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/a-lyke-wake-dirge"
+title = "A Lyke-Wake Dirge"
+title_evidence = "the heading of no. 381 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=This%20ae%20nighte%2C%20this%20ae%20nighte%2C&end=_And%20Christe%20receive%20thy%20saule_.&occurrence=1&end_occurrence=9"
+witnesses = ["gutenberg:44593#first=This%20ae%20nighte%2C%20this%20ae%20nighte%2C"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+# [[poem]] HELD (see -held.txt)
+
+# poet = "anonymous"
+# work_id = "anonymous/the-old-cloak"
+# title = "The Old Cloak"
+# title_evidence = "the heading of no. 29 in PG #66619 (canon/signals/pg66619-obev.csv)"
+# copy = "gutenberg:66619#start=This%20winter%E2%80%99s%20weather%20it%20waxeth%20cold%2C&end=And%20other%20things%20she%20will%20not%20fail."
+# witnesses = ["gutenberg:44593#first=This%20winter%E2%80%99s%20weather%20it%20waxeth%20cold%2C"]
+# published = 1900
+# pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+# tier = "first-500"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-seven-virgins"
+title = "The Seven Virgins"
+title_evidence = "the heading of no. 382 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=All%20under%20the%20leaves%20and%20the%20leaves%20of%20life&end=Is%20the%20ending%20of%20my%20song."
+witnesses = ["gutenberg:44593#first=All%20under%20the%20leaves%20and%20the%20leaves%20of%20life"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+# [[poem]] HELD (see -held.txt)
+
+# poet = "percy-bysshe-shelley"
+# work_id = "percy-bysshe-shelley/hellas"
+# title = "Hellas"
+# title_evidence = "the heading of no. 607 in PG #66619 (canon/signals/pg66619-obev.csv)"
+# copy = "gutenberg:66619#start=The%20world%E2%80%99s%20great%20age%20begins%20anew%2C&end=O%20might%20it%20die%20or%20rest%20at%20last%21"
+# witnesses = []
+# wikidata = "Q16385988"
+# published = 1900
+# pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+# tier = "first-500"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/on-a-favourite-cat-drowned-in-a-tub"
+title = "On a Favourite Cat, Drowned in a Tub of Gold Fishes"
+title_evidence = "the heading of no. 456 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Twas%20on%20a%20lofty%20vase%E2%80%99s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold."
+witnesses = ["gutenberg:19221#first=%27Twas%20on%20a%20lofty%20vase%27s%20side", "gutenberg:2622#first=%27Twas%20on%20a%20lofty%20vase%27s%20side%2C"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+[[poem]]
+poet = "charles-lamb"
+work_id = "charles-lamb/the-old-familiar-faces"
+title = "The Old Familiar Faces"
+title_evidence = "the heading of no. 577 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=I%20have%20had%20playmates%2C%20I%20have%20had%20companions%2C&end=All%2C%20all%20are%20gone%2C%20the%20old%20familiar%20faces.&end_occurrence=4"
+witnesses = ["gutenberg:19221#first=I%20have%20had%20playmates%2C%20I%20have%20had%20companions", "gutenberg:2619#first=I%20have%20had%20playmates%2C%20I%20have%20had%20companions%2C"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+# [[poem]] HELD (see -held.txt)
+
+# poet = "christopher-smart"
+# work_id = "christopher-smart/song-to-david"
+# title = "Song to David"
+# title_evidence = "the heading of no. 465 in PG #66619 (canon/signals/pg66619-obev.csv)"
+# copy = "gutenberg:66619#start=Sublime--invention%20ever%20young%2C&end=Glorious%20th%E2%80%99%20enraptured%20main%3A"
+# witnesses = []
+# wikidata = "Q4659703"
+# published = 1900
+# pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+# tier = "first-500"
+
+[[poem]]
+poet = "robert-southey"
+work_id = "robert-southey/his-books"
+title = "His Books"
+title_evidence = "the heading of no. 556 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=My%20days%20among%20the%20Dead%20are%20past%3B&end=That%20will%20not%20perish%20in%20the%20dust."
+witnesses = ["gutenberg:19221#first=My%20days%20among%20the%20Dead%20are%20past%3B"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+[[poem]]
+poet = "charles-lamb"
+work_id = "charles-lamb/hester"
+title = "Hester"
+title_evidence = "the heading of no. 578 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=When%20maidens%20such%20as%20Hester%20die&end=A%20sweet%20forewarning%3F"
+witnesses = ["gutenberg:19221#first=When%20maidens%20such%20as%20Hester%20die"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+[[poem]]
+poet = "charles-lamb"
+work_id = "charles-lamb/on-an-infant-dying-as-soon-as-born"
+title = "On an Infant dying as soon as born"
+title_evidence = "the heading of no. 579 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=I%20saw%20where%20in%20the%20shroud%20did%20lurk&end=A%20more%20harmless%20vanity%3F"
+witnesses = ["gutenberg:19221#first=I%20saw%20where%20in%20the%20shroud%20did%20lurk"]
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+
+[[poem]]
+poet = "robert-browning"
+work_id = "robert-browning/meeting-at-night"
+title = "Meeting at Night"
+title_evidence = "the heading of no. 724 in PG #66619 (canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=The%20gray%20sea%20and%20the%20long%20black%20land%3B&end=Than%20the%20two%20hearts%20beating%20each%20to%20each%21"
+witnesses = ["gutenberg:2620#first=The%20gray%20sea%20and%20the%20long%20black%20land%3B"]
+wikidata = "Q16386956"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+tier = "first-500"
+

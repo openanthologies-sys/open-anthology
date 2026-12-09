@@ -1,0 +1,190 @@
+# Wikisource / Standard Ebooks pass (ebook draft), reviewed: entries without a copy-text and held works removed
+# (see first-500-medieval-renaissance-anon-held.txt); end anchors fixed where the draft ran into an attribution line.
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/the-ph-nix-and-the-turtle"
+copy = "se:william-shakespeare_poetry#the-pheonix-and-the-turtle?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Let%20the%20bird%20of%20loudest%20lay"]
+wikidata = "Q1196220"
+tier = "first-500"
+published = 1601
+pub_evidence = "wikidata:Q1196220 P577"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/xix"
+title = "Sonnet 129"
+title_evidence = "Wikidata Q2609188 label"
+copy = "se:william-shakespeare_poetry#sonnet-129?file=text/sonnets.xhtml"
+witnesses = ["gutenberg:66619#first=Th%E2%80%99%20expense%20of%20Spirit%20in%20a%20waste%20of%20shame"]
+wikidata = "Q2609188"
+tier = "first-500"
+published = 1609
+pub_evidence = "wikidata:Q2609188 P577"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/blind-love"
+title = "Sonnet 148"
+title_evidence = "Wikidata Q3490554 label"
+copy = "se:william-shakespeare_poetry#sonnet-148?file=text/sonnets.xhtml"
+witnesses = ["gutenberg:19221#first=O%20me%21%20what%20eyes%20hath%20love%20put%20in%20my%20head"]
+wikidata = "Q3490554"
+tier = "first-500"
+published = 1609
+pub_evidence = "wikidata:Q3490554 P577"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-blossoms"
+title = "To Blossoms"
+title_evidence = "the Oxford Book of English Verse (1900), no. 253 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "fair-pledges-of-a-fruitful-tree"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@105#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave."
+witnesses = ["gutenberg:66619#first=Fair%20pledges%20of%20a%20fruitful%20tree%2C", "gutenberg:19221#first=Fair%20pledges%20of%20a%20fruitful%20tree%2C", "gutenberg:2621#first=Fair%20pledges%20of%20a%20fruitful%20tree%2C"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-daffodils"
+title = "To Daffodils"
+title_evidence = "the Golden Treasury (PG #19221; canon/signals/pg19221-golden-treasury.csv), no. 94"
+slug = "fair-daffodils-we-weep-to-see"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@105-106#start=Fair%20Daffodils%2C%20we%20weep%20to%20see&end=Ne%E2%80%99er%20to%20be%20found%20again."
+witnesses = ["gutenberg:66619#first=Fair%20daffodils%2C%20we%20weep%20to%20see", "gutenberg:19221#first=Fair%20Daffodils%2C%20we%20weep%20to%20see", "gutenberg:2621#first=Fair%20Daffodils%2C%20we%20weep%20to%20see"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-good-morrow"
+copy = "se:john-donne_poetry#the-good-morrow?file=text/songs-and-sonnets.xhtml"
+witnesses = ["gutenberg:2620#first=I%20wonder%2C%20by%20my%20troth%2C%20what%20thou%20and%20I"]
+wikidata = "Q16385860"
+tier = "first-500"
+published = 1633
+pub_evidence = "wikidata:Q16385860 P577"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-dream"
+copy = "se:john-donne_poetry#the-dream?file=text/songs-and-sonnets.xhtml"
+witnesses = ["gutenberg:66619#first=Dear%20love%2C%20for%20nothing%20less%20than%20thee"]
+wikidata = "Q7730908"
+tier = "first-500"
+published = 1900
+pub_evidence = "by 1900: printed in the Oxford Book of English Verse, no. 199 (PG #66619, title verso 'First edition, 1900'; canon/signals/pg66619-obev.csv)"
+
+[[poem]]
+poet = "william-drummond-of-hawthornden"
+work_id = "william-drummond-of-hawthornden/inexorable"
+title = "Inexorable"
+title_evidence = "the Oxford Book of English Verse (1900), no. 230 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text heads it MADRIGAL"
+slug = "my-thoughts-hold-mortal-strife"
+copy = "wikisource:The Golden Treasury of English Songs and Lyrics/Book 1/Poem 43@11581379#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come."
+witnesses = ["gutenberg:66619#first=My%20thoughts%20hold%20mortal%20strife%3B", "gutenberg:19221#first=My%20thoughts%20hold%20mortal%20strife%3B"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 4
+
+[[poem]]
+poet = "william-drummond-of-hawthornden"
+work_id = "william-drummond-of-hawthornden/saint-john-baptist"
+title = "Saint John Baptist"
+title_evidence = "the Oxford Book of English Verse (1900), no. 232 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "the-last-and-greatest-herald-of-heavens"
+copy = "wikisource:The Golden Treasury of English Songs and Lyrics/Book 1/Poem 61@11581473#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King&end=Rung%20from%20their%20flinty%20caves%2C%20Repent%21%20Repent%21"
+witnesses = ["gutenberg:66619#first=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C", "gutenberg:19221#first=The%20last%20and%20greatest%20Herald%20of%20Heaven%27s%20King"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 4
+
+[[poem]]
+poet = "john-fletcher"
+work_id = "john-fletcher/melancholy"
+title = "Melancholy"
+title_evidence = "the Oxford Book of English Verse (1900), no. 216 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "hence-all-you-vain-delights"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@100#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy."
+witnesses = ["gutenberg:66619#first=Hence%2C%20all%20you%20vain%20delights%2C", "gutenberg:19221#first=Hence%2C%20all%20you%20vain%20delights%2C"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "philip-sidney"
+work_id = "philip-sidney/the-bargain"
+title = "A Ditty"
+title_evidence = "the copy-text heads it A DITTY (Golden Treasury, 1861, no. xxiv); the canon title The Bargain has no source on file"
+slug = "my-true-love-hath-my-heart-and-i"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@31-32#start=My%20true-love%20hath%20my%20heart%2C%20and%20I%20have%20his.&end=My%20true-love%20hath%20my%20heart%2C%20and%20I%20have%20his.&occurrence=1&end_occurrence=3"
+witnesses = ["gutenberg:66619#first=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his%2C", "gutenberg:19221#first=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his%2C"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 4
+
+[[poem]]
+poet = "henry-wotton"
+work_id = "henry-wotton/elizabeth-of-bohemia"
+title = "Elizabeth of Bohemia"
+title_evidence = "the Oxford Book of English Verse (1900), no. 178 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "you-meaner-beauties-of-the-night"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@87-88#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind%3F"
+witnesses = ["gutenberg:66619#first=You%20meaner%20beauties%20of%20the%20night%2C", "gutenberg:19221#first=You%20meaner%20beauties%20of%20the%20night%2C", "gutenberg:2620#first=You%20meaner%20beauties%20of%20the%20night%2C"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "henry-wotton"
+work_id = "henry-wotton/the-character-of-a-happy-life"
+title = "The Character of a Happy Life"
+title_evidence = "the Oxford Book of English Verse (1900), no. 179 (PG #66619; canon/signals/pg66619-obev.csv)"
+slug = "how-happy-is-he-born-and-taught"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@77-78#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all."
+witnesses = ["gutenberg:66619#first=How%20happy%20is%20he%20born%20and%20taught", "gutenberg:19221#first=How%20happy%20is%20he%20born%20and%20taught"]
+tier = "first-500"
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+# Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+
+[[poem]]
+poet = "george-herbert"
+work_id = "george-herbert/easter-wings"
+copy = "wikisource:The Temple: Sacred Poems and Private Ejaculations/Easter Wings@14921217"
+witnesses = []
+wikidata = "Q19091223"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The Temple: Sacred Poems and Private Ejaculations/Easter Wings' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "william-dunbar"
+work_id = "william-dunbar/ane-dance-in-the-quenis-chalmer"
+copy = "wikisource:The Poems of William Dunbar/Volume 1/Of a Dance in the Quenis Chalmer@13316056#start=Schir%20Jhon%20Sinclair%20begowthe%20to%20dance%2C&end=A%20mirrear%20Dance%20mycht%20na%20man%20see.&end_occurrence=5"
+witnesses = []
+wikidata = "Q108418094"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The Poems of William Dunbar/Volume 1/Of a Dance in the Quenis Chalmer' from the Wikidata sitelink; whole page, not checked against a scan
+
+[[poem]]
+poet = "william-dunbar"
+work_id = "william-dunbar/the-twa-cummeris"
+copy = "wikisource:The Poems of William Dunbar/Volume 1/The Twa Cummeris@13315476#start=Rycht%20airlie%20on%20Ash%20Weddinsday%2C&end=That%20Lentren%20suld%20nocht%20mak%20thame%20lene.30"
+witnesses = []
+wikidata = "Q7770775"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'The Poems of William Dunbar/Volume 1/The Twa Cummeris' from the Wikidata sitelink; whole page, not checked against a scan

@@ -1,0 +1,51 @@
+{
+ "poem": "anonymous/the-seven-virgins",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=All%20under%20the%20leaves%20and%20the%20leaves%20of%20life&end=Is%20the%20ending%20of%20my%20song.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/anonymous/the-seven-virgins.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "The Seven Virgins",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:44593#start=All%20under%20the%20leaves%20and%20the%20leaves%20of%20life&end=Is%20the%20ending%20of%20my%20song.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
+   "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
+   "excerpt": "sources/excerpts/anonymous/the-seven-virgins.2.pg.txt",
+   "source": "pg:44593",
+   "edition": "",
+   "family": "pg:44593",
+   "independent": true,
+   "lines": [
+    44,
+    44
+   ],
+   "identical_lines": 41,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:44593"
+ ]
+}

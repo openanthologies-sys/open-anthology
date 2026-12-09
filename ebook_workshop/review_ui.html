@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adjudicate</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6b6b70; --line:#e3e3e6; --bg:#fafafa; --pick:#1f6feb; --mark:#ffe08a; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; gap:12px; align-items:center; padding:8px 14px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:2; }
+  header .count { color:var(--muted); margin-left:auto; }
+  select, input, button { font:inherit; }
+  main { display:grid; grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr); height: calc(100vh - 46px); }
+  #scanpane { overflow:auto; border-right:1px solid var(--line); background:#f0f0f2; position:relative; }
+  #scanpane img { display:block; width:100%; height:auto; cursor:zoom-in; }
+  #scanpane img.zoom { width:200%; cursor:zoom-out; }
+  #scannav { position:sticky; top:0; display:flex; gap:8px; align-items:center; padding:6px 10px; background:rgba(255,255,255,.92); border-bottom:1px solid var(--line); font-size:13px; }
+  #noscan { padding:24px; color:var(--muted); }
+  #panel { overflow:auto; padding:16px 20px 40px; }
+  h2 { margin:0 0 2px; font-size:18px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:14px; }
+  .opt { display:block; width:100%; text-align:left; border:1px solid var(--line); background:#fff; border-radius:8px; padding:10px 12px; margin:8px 0; cursor:pointer; }
+  .opt:hover { border-color:var(--pick); }
+  .opt .who { font-size:12px; color:var(--muted); margin-bottom:4px; }
+  .opt .verse { font-family: Georgia, "Times New Roman", serif; font-size:17px; }
+  .opt .key { float:right; font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 6px; }
+  .opt.disabled { opacity:.55; cursor:not-allowed; }
+  mark { background:var(--mark); padding:0 1px; }
+  .hint { font-size:12px; color:var(--muted); }
+  .fp { font-size:12px; color:#5a4a00; background:#fff7d6; border-radius:6px; padding:6px 8px; margin-top:12px; }
+  .row { display:flex; gap:8px; margin-top:12px; align-items:center; }
+  #msg { margin-top:10px; font-size:13px; }
+  #msg.err { color:#b42318; }
+  #msg.ok { color:#067647; }
+  .cat { display:inline-block; font-size:11px; border-radius:4px; padding:0 6px; background:#eef; color:#334; margin-left:6px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Adjudicate</strong>
+  <select id="poemsel" title="Poem"></select>
+  <select id="catsel" title="Category"><option value="">all categories</option></select>
+  <button id="prev" title="Previous (←)">←</button>
+  <button id="next" title="Skip (→ or S)">→</button>
+  <span class="count" id="count"></span>
+</header>
+<main>
+  <section id="scanpane">
+    <div id="scannav"><button id="pgprev">◀ page</button><button id="pgnext">page ▶</button><a id="pglink" target="_blank" rel="noopener">open on Wikisource</a><span class="hint">click image to zoom</span></div>
+    <img id="scan" alt="">
+    <div id="noscan" hidden></div>
+  </section>
+  <section id="panel"><div id="card">Loading…</div></section>
+</main>
+<script>
+let ALL = [], VIEW = [], idx = 0, BY = "", delta = 0;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function markIn(text, words) {
+  const t = esc(text); if (!words) return t;
+  const w = esc(words); const i = t.indexOf(w);
+  if (i >= 0) return t.slice(0, i) + "<mark>" + w + "</mark>" + t.slice(i + w.length);
+  // words may be split by punctuation: mark each word
+  let out = t;
+  for (const part of w.split(/\s+/).filter(Boolean)) out = out.replace(part, "<mark>" + part + "</mark>");
+  return out;
+}
+
+async function load(keepId) {
+  const r = await fetch("/api/items"); const j = await r.json();
+  ALL = j.items; BY = j.by;
+  const poems = [...new Set(ALL.map(i => i.poem))];
+  const cats = [...new Set(ALL.flatMap(i => i.readings.flatMap(r => r.rows.map(x => x.category))))].sort();
+  const ps = $("poemsel"), cur = ps.value;
+  ps.innerHTML = `<option value="">all poems (${poems.length})</option>` + poems.map(p => `<option ${p===cur?"selected":""}>${esc(p)}</option>`).join("");
+  const cs = $("catsel"), cc = cs.value;
+  cs.innerHTML = `<option value="">all categories</option>` + cats.map(c => `<option ${c===cc?"selected":""}>${esc(c)}</option>`).join("");
+  filter(keepId);
+}
+
+function filter(keepId) {
+  const p = $("poemsel").value, c = $("catsel").value;
+  VIEW = ALL.filter(i => (!p || i.poem === p) && (!c || i.readings.some(r => r.rows.some(x => x.category === c))));
+  if (keepId !== undefined) { const k = VIEW.findIndex(i => i.id >= keepId); idx = k < 0 ? Math.max(0, VIEW.length - 1) : k; }
+  if (idx >= VIEW.length) idx = Math.max(0, VIEW.length - 1);
+  render();
+}
+
+function render() {
+  $("count").textContent = VIEW.length ? `${idx + 1} of ${VIEW.length} (${ALL.length} open)` : `nothing open (${ALL.length} in all)`;
+  const it = VIEW[idx];
+  if (!it) { $("card").innerHTML = "<p>Nothing left here.</p>"; showScan(null); return; }
+  delta = 0; showScan(it);
+  const cats = [...new Set(it.readings.flatMap(r => r.rows.map(x => x.category)))];
+  const fps = it.readings.flatMap(r => r.rows).filter(x => x.first_pass);
+  let h = `<h2>${esc(it.title)}</h2>
+    <div class="meta">${esc(it.poem)} · line ${esc(it.line)} · level ${it.level} ${cats.map(c => `<span class="cat">${esc(c)}</span>`).join("")}</div>
+    <div class="hint">Which reading does the page print?</div>
+    ${it.scan_check && it.scan_check.verdict === "unclear" ? `<div class="fp"><strong>Agent's reading of the scan:</strong> unclear. ${esc(it.scan_check.note || "")} Pick what the page prints.</div>` : ""}
+    ${it.scan_check && it.scan_check.verdict !== "unclear" ? `<div class="fp"><strong>Agent's reading of the scan:</strong> the page appears to print <mark>${esc(it.scan_check.matches)}</mark>, not the transcription's <mark>${esc(it.copy)}</mark>. Is that right? Pick the witness reading for yes, the copy-text for no.</div>` : ""}
+    <button class="opt" data-choice="copy"><span class="key">1</span>
+      <div class="who">Copy-text: ${esc(it.edition)}</div>
+      <div class="verse">${markIn(it.copy_text, it.copy) || "<em>(line absent)</em>"}</div></button>`;
+  it.readings.forEach((r, k) => {
+    const blocked = !it.copy || !/^\d+$/.test(it.line);
+    h += `<button class="opt ${blocked ? "disabled" : ""}" data-choice="${k}" ${blocked ? 'title="The witness adds or drops words here: write that emendation by hand"' : ""}><span class="key">${k + 2}</span>
+      <div class="who">${r.rows.map(x => esc(x.label)).join("<br>")}</div>
+      <div class="verse">${markIn(r.witness_text, r.reading)}</div></button>`;
+  });
+  const nver = ALL.filter(i => i.poem === it.poem).reduce((n, i) => n + i.readings.reduce((m, r) => m + r.rows.filter(x => x.category === "version").length, 0), 0);
+  if (cats.includes("version") && nver > 1) h += `<div class="row"><button id="allver" title="Every open version row of this poem">Keep the copy-text's version for all ${nver} version rows of this poem</button></div>`;
+  h += `<div class="row"><input id="evidence" placeholder="${it.scan && it.scan.includes("Page") ? "evidence: the scan page (default)" : "evidence URL of the page image (needed to adopt a witness)"}" style="flex:1"></div>`;
+  if (fps.length) h += `<div class="fp"><strong>First pass:</strong> ${[...new Set(fps.map(x => x.first_pass + ": " + x.first_pass_reason))].map(esc).join("<br>")}</div>`;
+  h += `<div id="msg"></div><p class="hint">Keys: 1 copy-text · 2… witness · → / S skip · ← back. Recorded as <strong>${esc(BY)}</strong>.</p>`;
+  $("card").innerHTML = h;
+  document.querySelectorAll(".opt").forEach(b => b.onclick = () => pick(b.dataset.choice));
+  if ($("allver")) $("allver").onclick = () => { if (confirm(`Keep the copy-text (${it.edition}) against every version row of ${it.poem}?`)) pick("copy", it.poem + "|*version"); };
+}
+
+async function showScan(it) {
+  const img = $("scan"), ns = $("noscan");
+  if (!it || !it.scan || !/Page(%3A|:)/.test(it.scan)) {
+    img.hidden = true; ns.hidden = false; $("pglink").removeAttribute("href"); $("pglink").textContent = "";
+    ns.innerHTML = it ? `No scan page for this copy-text.${it.source_url ? ` <a target="_blank" rel="noopener" href="${esc(it.source_url)}">Open the source</a>.` : ""}` : "";
+    return;
+  }
+  ns.hidden = true; img.hidden = false; img.src = ""; img.alt = "loading scan…";
+  const r = await fetch(`/api/scan?page=${encodeURIComponent(it.scan)}&delta=${delta}`); const j = await r.json();
+  if (VIEW[idx] !== it) return;
+  if (j.error || !j.thumb) { img.hidden = true; ns.hidden = false; ns.textContent = j.error || "no image"; return; }
+  img.src = j.thumb; $("pglink").href = j.page_url; $("pglink").textContent = `page ${j.page} on Wikisource`;
+}
+
+async function pick(choice, gid) {
+  const it = VIEW[idx]; if (!it) return;
+  const body = { id: gid || it.id, by: BY, evidence: ($("evidence") || {}).value || "" };
+  if (choice === "copy") body.choice = "copy";
+  else { if (!it.copy || !/^\d+$/.test(it.line)) return; body.choice = it.readings[+choice].reading; }
+  $("msg").className = ""; $("msg").textContent = "Saving…";
+  const r = await fetch("/api/decide", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json();
+  if (j.error) { $("msg").className = "err"; $("msg").textContent = j.error; return; }
+  await load(it.id);
+  const m = $("msg"); if (m) { m.className = "ok"; m.textContent = `Saved (${j.accepted} row${j.accepted === 1 ? "" : "s"}${j.emendation ? ", emendation recorded" : ""}); ${it.poem} is level ${j.level}.`; }
+}
+
+$("poemsel").onchange = () => { idx = 0; filter(); };
+$("catsel").onchange = () => { idx = 0; filter(); };
+$("next").onclick = () => { if (idx < VIEW.length - 1) { idx++; render(); } };
+$("prev").onclick = () => { if (idx > 0) { idx--; render(); } };
+$("pgprev").onclick = () => { delta--; showScan(VIEW[idx]); };
+$("pgnext").onclick = () => { delta++; showScan(VIEW[idx]); };
+$("scan").onclick = (e) => e.target.classList.toggle("zoom");
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  if (e.key === "ArrowRight" || e.key === "s") $("next").click();
+  else if (e.key === "ArrowLeft") $("prev").click();
+  else if (e.key === "1") pick("copy");
+  else if (/^[2-9]$/.test(e.key)) { const k = +e.key - 2; if (VIEW[idx] && k < VIEW[idx].readings.length) pick(String(k)); }
+});
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+ "poem": "william-wordsworth/i-wandered-lonely-as-a-cloud",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Poems by William Wordsworth (1815) Volume 1.djvu@388-389#start=I%20wandered%20lonely%20as%20a%20Cloud&end=And%20dances%20with%20the%20Daffodils.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Poems+by+William+Wordsworth+%281815%29+Volume+1.djvu%22+from%3D388+to%3D389+%2F%3E&title=Poems+by+William+Wordsworth+%281815%29+Volume+1.djvu",
+  "sha256": "c5495c7575c400a0ed483101971ca50ce880cbec9f1014b4a451c536fa53a925",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-wordsworth/i-wandered-lonely-as-a-cloud.1.ws.html",
+  "source": "ws:Poems by William Wordsworth (1815) Volume 1.djvu",
+  "edition": "William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)",
+  "edition_year": 1815,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_by_William_Wordsworth_(1815)_Volume_1.djvu&oldid=11885526 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems by William Wordsworth (1815) Volume 1.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "I wandered lonely as a Cloud",
+  "title_source": "first line",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/388",
+   "Page:Poems by William Wordsworth (1815) Volume 1.djvu/389"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3APoems_by_William_Wordsworth_%281815%29_Volume_1.djvu/388"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=I%20wander%27d%20lonely%20as%20a%20cloud&end=And%20dances%20with%20the%20daffodils.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-wordsworth/i-wandered-lonely-as-a-cloud.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 12,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:66619#start=I%20wander%E2%80%99d%20lonely%20as%20a%20cloud&end=And%20dances%20with%20the%20daffodils.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-wordsworth/i-wandered-lonely-as-a-cloud.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 12,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:19221, pg:66619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

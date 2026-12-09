@@ -1,0 +1,84 @@
+# Equivalences for collation (ebook_workshop/collate.py). Two words whose keys match after
+# these rules differ only in accidentals: spelling convention, elision marks, British and
+# American spelling. Keys are lower-case letters and digits only (apostrophes and hyphens
+# are already removed, "&" is already "and").
+#
+# Each group lists spellings treated as the same word; the first is the key used.
+# Do not add a pair that can be two different words in context.
+
+words = [
+  ["and", "nd"],
+  ["over", "oer"],
+  ["ever", "eer"],
+  ["never", "neer"],
+  ["even", "een"],
+  ["heaven", "heavn"],
+  ["colour", "color"],
+  ["honour", "honor"],
+  ["labour", "labor"],
+  ["favour", "favor"],
+  ["harbour", "harbor"],
+  ["valour", "valor"],
+  ["vapour", "vapor"],
+  ["ardour", "ardor"],
+  ["rumour", "rumor"],
+  ["splendour", "splendor"],
+  ["clamour", "clamor"],
+  ["savour", "savor"],
+  ["odour", "odor"],
+  ["humour", "humor"],
+  ["neighbour", "neighbor"],
+  ["arbour", "arbor"],
+  ["armour", "armor"],
+  ["behaviour", "behavior"],
+  ["centre", "center"],
+  ["theatre", "theater"],
+  ["sepulchre", "sepulcher"],
+  ["grey", "gray"],
+  ["show", "shew"],
+  ["shown", "shewn"],
+  ["showed", "shewed"],
+  ["tiger", "tyger"],
+  ["burned", "burnt"],
+  ["learned", "learnt"],
+  ["spilled", "spilt"],
+  ["dreamed", "dreamt"],
+  ["leaped", "leapt"],
+  ["spelled", "spelt"],
+  ["mixed", "mixt"],
+  ["passed", "passt"],
+  ["dressed", "drest"],
+  ["blessed", "blest"],
+  ["kissed", "kist"],
+  ["tossed", "tost"],
+  ["pressed", "prest"],
+  ["stopped", "stopt"],
+  ["dropped", "dropt"],
+  ["whipped", "whipt"],
+  ["wrapped", "wrapt"],
+  ["clasped", "claspt"],
+  ["publicly", "publickly"],
+  ["music", "musick", "musique"],
+  ["antique", "antick"],
+  ["public", "publick"],
+  ["magic", "magick"],
+  ["gaol", "jail"],
+  ["ancient", "antient"],
+  ["choir", "quire"],
+  ["connection", "connexion"],
+  ["recognize", "recognise"],
+  ["realize", "realise"],
+  ["civilize", "civilise"],
+  ["agonize", "agonise"],
+  ["ago", "agone"],
+  ["seize", "sieze"],
+  ["desert", "desart"],
+]
+
+# Suffix rules applied when the whole word is not in the table: [from, to, unless].
+# "water'd" (apostrophe already removed: "waterd") ~ "watered"; a word already ending in
+# "ed" is left alone. The rule is applied to both texts, so it cannot hide a difference
+# except between a word and its elided form.
+suffixes = [
+  ["d", "ed", "ed"],
+]

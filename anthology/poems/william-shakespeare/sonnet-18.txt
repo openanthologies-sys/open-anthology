@@ -1,21 +1,27 @@
 ---
 title: Sonnet 18
 published: 1609
-collection: Shake-speares Sonnets
-source: Shake-speares Sonnets (1609), modernized spelling. Sample text typed for the scaffold; verify against the 1609 quarto.
-verified: no
+pub_evidence: wikidata:Q2527863 P577
+edition: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition
+edition_year: 1887
+source: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition
+source_url: https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml
+copy_text: se:william-shakespeare_poetry#sonnet-18
+verified: 2
+wikidata: Q2527863
+tier: core
 ---
 Shall I compare thee to a summer’s day?
 Thou art more lovely and more temperate:
 Rough winds do shake the darling buds of May,
-And summer’s lease hath all too short a date;
+And summer’s lease hath all too short a date:
 Sometime too hot the eye of heaven shines,
 And often is his gold complexion dimm’d;
 And every fair from fair sometime declines,
 By chance or nature’s changing course untrimm’d;
-But thy eternal summer shall not fade,
-Nor lose possession of that fair thou ow’st;
+But thy eternal summer shall not fade
+Nor lose possession of that fair thou owest;
 Nor shall Death brag thou wander’st in his shade,
-When in eternal lines to time thou grow’st:
+When in eternal lines to time thou growest:
   So long as men can breathe or eyes can see,
-  So long lives this, and this gives life to thee.
+  So long lives this and this gives life to thee.

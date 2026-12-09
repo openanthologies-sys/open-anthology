@@ -1,0 +1,553 @@
+{
+ "poem": "henry-carey/sally-in-our-alley",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sally in our Alley (1889)@13919311#start=Of%20all%20the%20girls%20that%20are%20so%20smart%2C&end=%E2%81%A0But%20not%20in%20our%20alley.&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13919311&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "eff284cfda8f2de6cfa6b71511950caa6e5df050c6aed807bf76d597fe296d76",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/henry-carey/sally-in-our-alley.1.ws.html",
+  "source": "ws:Sally in our alley.djvu",
+  "edition": "Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+  "edition_year": 1889,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sally_in_our_alley.djvu&oldid=13672011 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sally in our alley.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Sally in our Alley",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Sally in our alley.djvu/42",
+   "Page:Sally in our alley.djvu/43"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sally+in+our+Alley+%281889%29&oldid=13919311"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/henry-carey/sally-in-our-alley.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    56,
+    56
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:There’s ne’er a->There is no",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "There’s ne’er a",
+     "witness": "There is no",
+     "copy_text": "There’s ne’er a lady in the land",
+     "witness_text": "There is no lady in the land",
+     "status": "open"
+    },
+    {
+     "key": "6:That’s->Is",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "That’s",
+     "witness": "Is",
+     "copy_text": "That’s half so sweet as Sally;",
+     "witness_text": "Is half so sweet as Sally;",
+     "status": "open"
+    },
+    {
+     "key": "10:them;->’em;",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "them;",
+     "witness": "’em;",
+     "copy_text": "And through the streets does cry them;",
+     "witness_text": "And through the streets does cry ’em;",
+     "status": "open"
+    },
+    {
+     "key": "12:them:->’em:",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "them:",
+     "witness": "’em:",
+     "copy_text": "To such as please to buy them:",
+     "witness_text": "To such as please to buy ’em:",
+     "status": "open"
+    },
+    {
+     "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "folk can have no part In such",
+     "witness": "folks could ne’er beget So sweet",
+     "copy_text": "But sure such folk can have no part",
+     "witness_text": "But sure such folks could ne’er beget",
+     "status": "open"
+    },
+    {
+     "key": "21:long as he will,->his bellyful,",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "long as he will,",
+     "witness": "his bellyful,",
+     "copy_text": "But let him bang long as he will,",
+     "witness_text": "But let him bang his bellyful,",
+     "status": "open"
+    },
+    {
+     "key": "25:are->that’s",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "are",
+     "witness": "that’s",
+     "copy_text": "Of all the days are in the week,",
+     "witness_text": "Of all the days that’s in the week",
+     "status": "open"
+    },
+    {
+     "key": "43:and->it",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "and",
+     "witness": "it",
+     "copy_text": "I’ll hoard it up, and, box and all,",
+     "witness_text": "I’ll hoard it up, and box it all,",
+     "status": "open"
+    },
+    {
+     "key": "44:unto->it to",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "unto",
+     "witness": "it to",
+     "copy_text": "I’ll give unto my honey:",
+     "witness_text": "I’ll give it to my honey:",
+     "status": "open"
+    },
+    {
+     "key": "45:pounds,->pound,",
+     "copy_line": 45,
+     "witness_line": 45,
+     "copy": "pounds,",
+     "witness": "pound,",
+     "copy_text": "I would it were ten thousand pounds,",
+     "witness_text": "I would it were ten thousand pound,",
+     "status": "open"
+    },
+    {
+     "key": "51:she->her,",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "she",
+     "witness": "her,",
+     "copy_text": "And but for she I’d better be",
+     "witness_text": "And, but for her, I’d better be",
+     "status": "open"
+    },
+    {
+     "key": "54:Oh,->O,",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "Oh,",
+     "witness": "O,",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O, then I’ll marry Sally;",
+     "status": "open"
+    },
+    {
+     "key": "None:->O, then we’ll wed,",
+     "copy_line": null,
+     "witness_line": 55,
+     "copy": "",
+     "witness": "O, then we’ll wed,",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O, then we’ll wed, and then we’ll bed—",
+     "status": "open"
+    },
+    {
+     "key": "55:how happily->",
+     "copy_line": 55,
+     "witness_line": null,
+     "copy": "how happily",
+     "witness": "",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "55:live,->bed",
+     "copy_line": 55,
+     "witness_line": 55,
+     "copy": "live,",
+     "witness": "bed",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "O, then we’ll wed, and then we’ll bed—",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/henry-carey/sally-in-our-alley.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    56,
+    56
+   ],
+   "identical_lines": 25,
+   "accidental_lines": 17,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:There’s ne’er a->There is no",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "There’s ne’er a",
+     "witness": "There is no",
+     "copy_text": "There’s ne’er a lady in the land",
+     "witness_text": "There is no lady in the land",
+     "status": "open"
+    },
+    {
+     "key": "6:That’s->Is",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "That’s",
+     "witness": "Is",
+     "copy_text": "That’s half so sweet as Sally;",
+     "witness_text": "Is half so sweet as Sally;",
+     "status": "open"
+    },
+    {
+     "key": "10:them;->’em;",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "them;",
+     "witness": "’em;",
+     "copy_text": "And through the streets does cry them;",
+     "witness_text": "And through the streets does cry ’em;",
+     "status": "open"
+    },
+    {
+     "key": "12:them:->’em;",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "them:",
+     "witness": "’em;",
+     "copy_text": "To such as please to buy them:",
+     "witness_text": "To such as please to buy ’em;",
+     "status": "open"
+    },
+    {
+     "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "folk can have no part In such",
+     "witness": "folks could ne’er beget So sweet",
+     "copy_text": "But sure such folk can have no part",
+     "witness_text": "But sure such folks could ne’er beget",
+     "status": "open"
+    },
+    {
+     "key": "21:long as he will,->his bellyful,",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "long as he will,",
+     "witness": "his bellyful,",
+     "copy_text": "But let him bang long as he will,",
+     "witness_text": "But let him bang his bellyful,",
+     "status": "open"
+    },
+    {
+     "key": "25:are->that’s",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "are",
+     "witness": "that’s",
+     "copy_text": "Of all the days are in the week,",
+     "witness_text": "Of all the days that’s in the week",
+     "status": "open"
+    },
+    {
+     "key": "43:and->it",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "and",
+     "witness": "it",
+     "copy_text": "I’ll hoard it up, and, box and all,",
+     "witness_text": "I’ll hoard it up, and box it all,",
+     "status": "open"
+    },
+    {
+     "key": "44:unto->it to",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "unto",
+     "witness": "it to",
+     "copy_text": "I’ll give unto my honey:",
+     "witness_text": "I’ll give it to my honey:",
+     "status": "open"
+    },
+    {
+     "key": "45:pounds,->pound,",
+     "copy_line": 45,
+     "witness_line": 45,
+     "copy": "pounds,",
+     "witness": "pound,",
+     "copy_text": "I would it were ten thousand pounds,",
+     "witness_text": "I would it were ten thousand pound,",
+     "status": "open"
+    },
+    {
+     "key": "51:she->her,",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "she",
+     "witness": "her,",
+     "copy_text": "And but for she I’d better be",
+     "witness_text": "And, but for her, I’d better be",
+     "status": "open"
+    },
+    {
+     "key": "54:Oh,->O",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "Oh,",
+     "witness": "O",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O then I’ll marry Sally,—",
+     "status": "open"
+    },
+    {
+     "key": "None:->O then we’ll wed,",
+     "copy_line": null,
+     "witness_line": 55,
+     "copy": "",
+     "witness": "O then we’ll wed,",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O then we’ll wed, and then we’ll bed,",
+     "status": "open"
+    },
+    {
+     "key": "55:how happily->",
+     "copy_line": 55,
+     "witness_line": null,
+     "copy": "how happily",
+     "witness": "",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "55:live,->bed,",
+     "copy_line": 55,
+     "witness_line": 55,
+     "copy": "live,",
+     "witness": "bed,",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "O then we’ll wed, and then we’ll bed,",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/henry-carey/sally-in-our-alley.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    56,
+    56
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:There’s ne’er a->There is no",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "There’s ne’er a",
+     "witness": "There is no",
+     "copy_text": "There’s ne’er a lady in the land",
+     "witness_text": "There is no lady in the land",
+     "status": "open"
+    },
+    {
+     "key": "6:That’s->Is",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "That’s",
+     "witness": "Is",
+     "copy_text": "That’s half so sweet as Sally;",
+     "witness_text": "Is half so sweet as Sally;",
+     "status": "open"
+    },
+    {
+     "key": "10:them;->’em;",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "them;",
+     "witness": "’em;",
+     "copy_text": "And through the streets does cry them;",
+     "witness_text": "And through the streets does cry ’em;",
+     "status": "open"
+    },
+    {
+     "key": "12:them:->’em;",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "them:",
+     "witness": "’em;",
+     "copy_text": "To such as please to buy them:",
+     "witness_text": "To such as please to buy ’em;",
+     "status": "open"
+    },
+    {
+     "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "folk can have no part In such",
+     "witness": "folks could ne’er beget So sweet",
+     "copy_text": "But sure such folk can have no part",
+     "witness_text": "But sure such folks could ne’er beget",
+     "status": "open"
+    },
+    {
+     "key": "21:long as he will,->his bellyful,",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "long as he will,",
+     "witness": "his bellyful,",
+     "copy_text": "But let him bang long as he will,",
+     "witness_text": "But let him bang his bellyful,",
+     "status": "open"
+    },
+    {
+     "key": "25:are->that’s",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "are",
+     "witness": "that’s",
+     "copy_text": "Of all the days are in the week,",
+     "witness_text": "Of all the days that’s in the week",
+     "status": "open"
+    },
+    {
+     "key": "43:and->it",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "and",
+     "witness": "it",
+     "copy_text": "I’ll hoard it up, and, box and all,",
+     "witness_text": "I’ll hoard it up, and box it all,",
+     "status": "open"
+    },
+    {
+     "key": "44:unto->it to",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "unto",
+     "witness": "it to",
+     "copy_text": "I’ll give unto my honey:",
+     "witness_text": "I’ll give it to my honey:",
+     "status": "open"
+    },
+    {
+     "key": "45:pounds,->pound,",
+     "copy_line": 45,
+     "witness_line": 45,
+     "copy": "pounds,",
+     "witness": "pound,",
+     "copy_text": "I would it were ten thousand pounds,",
+     "witness_text": "I would it were ten thousand pound,",
+     "status": "open"
+    },
+    {
+     "key": "51:she->her,",
+     "copy_line": 51,
+     "witness_line": 51,
+     "copy": "she",
+     "witness": "her,",
+     "copy_text": "And but for she I’d better be",
+     "witness_text": "And, but for her, I’d better be",
+     "status": "open"
+    },
+    {
+     "key": "54:Oh,->O,",
+     "copy_line": 54,
+     "witness_line": 54,
+     "copy": "Oh,",
+     "witness": "O,",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O, then I’ll marry Sally;",
+     "status": "open"
+    },
+    {
+     "key": "None:->O, then we’ll wed,",
+     "copy_line": null,
+     "witness_line": 55,
+     "copy": "",
+     "witness": "O, then we’ll wed,",
+     "copy_text": "Oh, then I’ll marry Sally,",
+     "witness_text": "O, then we’ll wed, and then we’ll bed -",
+     "status": "open"
+    },
+    {
+     "key": "55:how happily->",
+     "copy_line": 55,
+     "witness_line": null,
+     "copy": "how happily",
+     "witness": "",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "55:live,->bed",
+     "copy_line": 55,
+     "witness_line": 55,
+     "copy": "live,",
+     "witness": "bed",
+     "copy_text": "And then how happily we’ll live,",
+     "witness_text": "O, then we’ll wed, and then we’ll bed -",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

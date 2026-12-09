@@ -1,0 +1,16 @@
+# Copy-texts pointed in poets' Project Gutenberg books by `ebook locate` (63 works searched).
+# Anchors are source lines copied by code. Review table: first-500-medieval-renaissance-anon-pg-review.md
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/hymn-on-the-morning-of-christs-nativity"
+title = "Hymn on the Morning of Christ’s Nativity"
+title_evidence = "the Oxford Book of English Verse (1900), no. 307 (PG #66619; canon/signals/pg66619-obev.csv); the copy-text prints no heading"
+copy = "gutenberg:31706#start=It%20was%20the%20winter%20wild%2C&end=Bright-harnessed%20Angels%20sit%20in%20order%20serviceable."
+witnesses = ["gutenberg:66619#first=It%20was%20the%20winter%20wild%2C", "gutenberg:1745#first=IT%20was%20the%20Winter%20wilde%2C"]
+wikidata = "Q7091422"
+published = 1901
+pub_evidence = "by 1901: title page of the copy-text edition, PG #31706"
+lines = 242
+tier = "first-500"
+

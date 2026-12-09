@@ -23,6 +23,7 @@ from . import rights
 from .epub import BookMeta, Item, Landmark, TocEntry, write_epub, xhtml_page
 from .sources import Line, Poem, Poet, SourceError, load_poem, load_poet
 
+NL = "\n"
 INDENT_EM = 0.5  # rendered width of one leading space in the source
 HANG_EM = 2.0  # hanging indent for wrapped long lines
 
@@ -57,9 +58,37 @@ class Anthology:
         return [poem for poet in self.poets for poem in poet.poems]
 
 
-def load(root: Path, territory: str = "world") -> Anthology:
+def selected(poem: Poem, poet: Poet, sel: dict) -> bool:
+    """Selection file filter (plan §2.2): include.tier / forms / themes / poets / works."""
+    inc, exc = sel.get("include", {}), sel.get("exclude", {})
+    if inc.get("tier") and poem.tier not in inc["tier"]:
+        return False
+    if inc.get("min_level") and poem.verified < int(inc["min_level"]):
+        return False
+    if inc.get("forms") and not set(poem.forms) & set(inc["forms"]):
+        return False
+    if inc.get("themes") and not set(poem.themes) & set(inc["themes"]):
+        return False
+    if inc.get("poets") and poet.slug not in inc["poets"]:
+        return False
+    if inc.get("works") and f"{poet.slug}/{poem.slug}" not in inc["works"]:
+        return False
+    if f"{poet.slug}/{poem.slug}" in exc.get("works", []) or poet.slug in exc.get("poets", []):
+        return False
+    return True
+
+
+def load(root: Path, territory: str = "life70", selection: Path | None = None) -> Anthology:
+    territory = rights.canonical_territory(territory)
     config = tomllib.loads((root / "book.toml").read_text(encoding="utf-8"))
+    sel = tomllib.loads(selection.read_text(encoding="utf-8")) if selection else {}
+    for key in ("title", "subtitle", "slug", "description"):
+        if key in sel:
+            config[key] = sel[key]
     as_of = int(config.get("as_of", 2026))
+    traps = rights.load_traps(root / "rights_notes.toml")
+    edition_cfg = config.get("editions", {}).get(territory, {})
+    config = {**config, **edition_cfg, "territory": territory}
 
     poets: dict[str, Poet] = {}
     for f in sorted((root / "poets").glob("*.md")):
@@ -74,7 +103,22 @@ def load(root: Path, territory: str = "world") -> Anthology:
             raise SourceError(d, f"no matching poets/{d.name}.md")
         for f in sorted(d.glob("*.txt")):
             poem = load_poem(f, poet.slug)
-            ok, reason = rights.allowed(territory, poem.published, poet.died, as_of)
+            if sel and not selected(poem, poet, sel):
+                continue
+            work = rights.Work(
+                published=poem.published,
+                died=poet.died,
+                anonymous=poet.anonymous,
+                edition=poem.edition,
+                edition_year=poem.edition_year,
+                basis_published=poem.basis_published,
+                basis_editor_died=poem.basis_editor_died,
+                poet=poet.slug,
+            )
+            ok, reason = rights.allowed(territory, poem.published, poet.died, as_of, work=work, traps=traps)
+            if ok and not poem.pub_evidence.strip():
+                # a year must come from a source (a Wikidata P577, a title page): owner, 2026-12
+                ok, reason = False, "publication year has no pub_evidence"
             if ok:
                 poet.poems.append(poem)
             else:
@@ -119,25 +163,55 @@ def render_poem(poem: Poem) -> str:
         f'<section class="poem" id="{poem.anchor}" epub:type="z3998:poem">',
         f'<h3 class="poem-title">{inline(poem.title)}</h3>',
     ]
+    if poem.excerpt_of:
+        out.append(f'<p class="excerpt-of">from <i>{inline(poem.excerpt_of)}</i></p>')
+    n = poem.first_line_number
     for stanza in poem.stanzas:
         out.append('<div class="stanza">')
-        out += [f'<p class="{_indent_class(l)}">{inline(l.text)}</p>' for l in stanza]
+        for l in stanza:
+            num = ""
+            if n is not None:
+                if n % 10 == 0:
+                    num = f'<span class="lineno" aria-hidden="true">{n}</span>'
+                n += 1
+            out.append(f'<p class="{_indent_class(l)}">{inline(l.text)}{num}</p>')
         out.append("</div>")
-    if poem.published:
+    if poem.published and poem.published_exact:
         out.append(f'<p class="pub-date">{poem.published}</p>')
     out.append("</section>")
     return "\n".join(out)
 
 
 def render_poet(poet: Poet) -> str:
-    bio = "\n".join(f"<p>{inline(p)}</p>" for p in poet.bio)
-    poems = "\n\n".join(render_poem(p) for p in poet.poems)
+    from .notes import fact_line
+
+    head = [] if poet.anonymous else [f'<p class="fact-line">{escape(fact_line(poet.meta | {"name": poet.name}))}</p>']
+    if poet.bio:
+        quote = NL.join(f"<p>{inline(p)}</p>" for p in poet.bio)
+        head.append(f'<blockquote class="period-note">{NL}{quote}{NL}'
+                    f'<p class="attribution">— {escape(poet.note_author)}, {escape(poet.note_year)}</p>{NL}</blockquote>')
+    links = []
+    if poet.enwiki:
+        links.append(f'<a href="https://en.wikipedia.org/wiki/{quote_url(poet.enwiki)}">Wikipedia</a>')
+    if poet.wikisource:
+        links.append(f'<a href="https://en.wikisource.org/wiki/{quote_url(poet.wikisource)}">Wikisource</a>')
+    if poet.wikidata:
+        links.append(f'<a href="https://www.wikidata.org/wiki/{poet.wikidata}">Wikidata</a>')
+    if links:
+        head.append(f'<p class="poet-links">{" · ".join(links)}</p>')
+    poems = (NL + NL).join(render_poem(p) for p in poet.poems)
+    dates = f'<p class="poet-dates">{escape(poet.dates)}</p>{NL}' if poet.dates else ""
     return (
-        f'<section class="poet" id="poet-{poet.slug}" epub:type="chapter">\n'
-        f'<h2 class="poet-name">{escape(poet.name)}</h2>\n'
-        f'<p class="poet-dates">{escape(poet.dates)}</p>\n'
-        f'<div class="headnote">\n{bio}\n</div>\n\n{poems}\n</section>'
+        f'<section class="poet" id="poet-{poet.slug}" epub:type="chapter">{NL}'
+        f'<h2 class="poet-name">{escape(poet.name)}</h2>{NL}{dates}'
+        f'<div class="headnote">{NL}' + NL.join(head) + f'{NL}</div>{NL}{NL}{poems}{NL}</section>'
     )
+
+
+def quote_url(title: str) -> str:
+    from urllib.parse import quote
+
+    return escape(quote(title.replace(" ", "_")))
 
 
 def indent_css(poems: list[Poem]) -> str:
@@ -192,6 +266,22 @@ def build(anth: Anthology, out_dir: Path) -> Path:
     css += "\n/* generated indentation levels */\n" + indent_css(poems) + "\n"
     items.append(Item("css", "style.css", css.encode("utf-8"), "text/css", spine=False))
 
+    # Cover (optional): the image as given, never re-encoded, and a first page that shows it
+    cover_id = ""
+    if cfg.get("cover"):
+        cover_path = anth.root / cfg["cover"]
+        media = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}.get(cover_path.suffix.lower())
+        if media is None:
+            raise ValueError(f"cover must be a JPEG or PNG: {cover_path}")
+        cover_id = "cover-image"
+        href = "images/cover" + cover_path.suffix.lower()
+        items.append(Item(cover_id, href, cover_path.read_bytes(), media, spine=False, properties="cover-image"))
+        cover_body = (
+            '<section class="cover" epub:type="cover">' + NL
+            + f'<img class="cover" src="{href}" alt="{escape(title)}"/>' + NL + "</section>"
+        )
+        items.append(Item("cover", "cover.xhtml", xhtml_page("Cover", cover_body, lang)))
+
     # Title page
     editor = cfg.get("editor", "")
     title_body = (
@@ -199,6 +289,7 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         f'<h1 class="book-title">{escape(title)}</h1>\n'
         + (f'<p class="book-subtitle">{escape(subtitle)}</p>\n' if subtitle else "")
         + (f'<p class="book-editor">Edited by {escape(editor)}</p>\n' if editor else "")
+        + (f'<p class="book-edition">{escape(cfg["label"])}</p>\n' if cfg.get("label") else "")
         + f'<p class="book-count">{len(poems)} poems by {len(anth.poets)} poets</p>\n'
         "</section>"
     )
@@ -260,21 +351,27 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         "<h2>Sources and Rights</h2>",
         f"<p>{inline(cfg.get('rights', ''))}</p>",
     ]
+    src.append("<p>Each entry gives the edition the text follows and its verification level: "
+               "1, taken from a proofread transcription; 2, also agrees word for word with an independent "
+               "transcription; 3, also checked against a scan of the named edition.</p>")
     for poet in anth.poets:
         src.append(f'<h4>{escape(poet.name)}</h4>')
         for p in poet.poems:
             bits = [f"<i>{inline(p.title)}</i>"]
-            if p.source:
-                bits.append(inline(p.source))
-            if not p.verified:
-                bits.append('<span class="unverified">[text not yet verified]</span>')
-            src.append(f'<p class="source-entry">{". ".join(bits)}</p>')
+            if p.edition or p.source:
+                bits.append(inline(p.edition or p.source))
+            bits.append(f"Level {p.verified}" if p.verified else '<span class="unverified">[text not yet verified]</span>')
+            src.append(f'<p class="source-entry">{". ".join(bits)}.</p>')
+    src.append("<p>Transcriptions come from Project Gutenberg and Distributed Proofreaders, Standard Ebooks, "
+               "Wikisource and Literature in Context; facts about poets from Wikidata. Quotations in poet notes "
+               "are from J. W. Cousin, <i>A Short Biographical Dictionary of English Literature</i> (1910).</p>")
     src.append("</section>")
     items.append(Item("sources", "sources.xhtml", xhtml_page("Sources and Rights", "\n".join(src), lang)))
     toc.append(TocEntry("Sources and Rights", "sources.xhtml"))
 
     first_poet = anth.poets[0].file if anth.poets else "contents.xhtml"
-    landmarks = [
+    landmarks = [Landmark("cover", "Cover", "cover.xhtml")] if cover_id else []
+    landmarks += [
         Landmark("toc", "Contents", "contents.xhtml"),
         Landmark("bodymatter", "Start of Content", first_poet),
         Landmark("index", "Index of First Lines", "index-first-lines.xhtml"),
@@ -289,5 +386,7 @@ def build(anth: Anthology, out_dir: Path) -> Path:
         rights=cfg.get("rights", ""),
         description=cfg.get("description", ""),
         subjects=list(cfg.get("subjects", [])),
+        cover_id=cover_id,
     )
-    return write_epub(out_dir / f"{cfg.get('slug', 'anthology')}.epub", meta, items, toc, landmarks)
+    name = f"{cfg.get('slug', 'anthology')}-{cfg['territory']}.epub"
+    return write_epub(out_dir / name, meta, items, toc, landmarks)

@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/the-knight-and-the-shepherds-daughter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=There%20was%20a%20shepherd%E2%80%99s%20dochter&end=And%20the%20Queen%20of%20Scotland%E2%80%99s%20brither.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-knight-and-the-shepherds-daughter.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / Second Series. Ballads of / Mystery and Miracle and / Fyttes of Mirth / ‘Gar print me ballants weel, she said, / Gar print me ballants many.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIV",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Knight and the Shepherd's Daughter",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

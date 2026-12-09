@@ -1,0 +1,115 @@
+# Copy-texts drafted by `ebook draft` (Standard Ebooks, or Wikisource) for the romantic-18th batch; entries
+# with no copy-text found are left out (see first-500-romantic-18th-review.md and -held.txt). Anchors copied by code.
+
+[[poem]]
+poet = "william-blake"
+work_id = "william-blake/cradle-song"
+title_from = "first-line"
+copy = "wikisource:Life of William Blake (1880), Volume 2/Songs of Innocence and Songs of Experience@13302073#start=Sleep%2C%20sleep%2C%20beauty%20bright%2C&end=Then%20the%20dreadful%20light%20shall%20break."
+witnesses = ["gutenberg:66619#first=Sleep%2C%20sleep%2C%20beauty%20bright%2C", "gutenberg:2619#first=Sleep%2C%20sleep%2C%20beauty%20bright%2C"]
+tier = "first-500"
+# Wikisource Life of William Blake 2, Gilchrist.djvu (1880), page quality 4
+
+[[poem]]
+poet = "percy-bysshe-shelley"
+work_id = "percy-bysshe-shelley/to"
+copy = "wikisource:The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)/To ——. 'One word is too often profaned'@13165495#start=One%20word%20is%20too%20often%20profaned&end=From%20the%20sphere%20of%20our%20sorrow%3F"
+witnesses = ["gutenberg:66619#first=One%20word%20is%20too%20often%20profaned", "gutenberg:2620#first=One%20word%20is%20too%20often%20profaned"]
+wikidata = "Q7093404"
+tier = "first-500"
+published = 1914
+pub_evidence = "by 1914: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu"
+# Wikisource The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu (1914), page quality 3
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/ode-to-psyche"
+copy = "se:john-keats_poetry#ode-to-psyche?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=O%20Goddess%21%20hear%20these%20tuneless%20numbers%2C%20wrung"]
+wikidata = "Q7077595"
+tier = "first-500"
+published = 1819
+pub_evidence = "wikidata:Q7077595 P577"
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/last-sonnet"
+copy = "se:john-keats_poetry#the-last-sonnet?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Bright%20Star%2C%20would%20I%20were%20steadfast%20as%20thou%20art--"]
+wikidata = "Q4967513"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+
+[[poem]]
+poet = "john-keats"
+work_id = "john-keats/ode-on-melancholy"
+copy = "se:john-keats_poetry#ode-on-melancholy?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=No%2C%20no%21%20go%20not%20to%20Lethe%2C%20neither%20twist"]
+wikidata = "Q13133847"
+tier = "first-500"
+published = 1820
+pub_evidence = "wikidata:Q13133847 P577"
+
+[[poem]]
+poet = "william-collins"
+work_id = "william-collins/how-sleep-the-brave"
+copy = "wikisource:The Poetical Works of William Collins/Written in the beginning of the Year 1746@14964371#start=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest%2C&end=To%20dwell%20a%20weeping%20hermit%20there%21"
+witnesses = ["gutenberg:66619#first=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest", "gutenberg:19221#first=How%20sleep%20the%20brave%2C%20who%20sink%20to%20rest"]
+tier = "first-500"
+published = 1830
+pub_evidence = "by 1830: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Poetical_Works_of_William_Collins_%281830%29.djvu"
+# Wikisource The Poetical Works of William Collins (1830).djvu (1830), page quality 3
+
+[[poem]]
+poet = "charles-wolfe"
+work_id = "charles-wolfe/the-burial-of-sir-john-moore-after-corunna"
+copy = "wikisource:Modern reciter/The Death of Sir John Moore@15302281#start=Not%20a%20drum%20was%20heard%2C%20not%20a%20funeral%20note%2C&end=But%20left%20him%20alone%20in%20his%20glory%21"
+witnesses = ["gutenberg:66619#first=Not%20a%20drum%20was%20heard%2C%20not%20a%20funeral%20note%2C", "gutenberg:19221#first=Not%20a%20drum%20was%20heard%2C%20not%20a%20funeral%20note%2C"]
+tier = "first-500"
+published = 1829
+pub_evidence = "by 1829: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AModern_reciter.pdf"
+# Wikisource Modern reciter.pdf (1829), page quality 4
+
+[[poem]]
+poet = "robert-southey"
+work_id = "robert-southey/the-inchcape-rock"
+copy = "wikisource:Poems That Every Child Should Know/The Inchcape Rock@10603446#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell."
+witnesses = ["gutenberg:2621#first=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C"]
+wikidata = "Q16386316"
+tier = "first-500"
+published = 1904
+pub_evidence = "by 1904: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu"
+# Wikisource Poems that every child should know (ed. Burt, 1904).djvu (1904), page quality 4
+
+[[poem]]
+poet = "reginald-heber"
+work_id = "reginald-heber/brightest-and-best-of-the-sons-of-the"
+title_from = "first-line"
+copy = "wikisource:A Selection of Hymns, Used in the Parish Church, and the Church of the Holy Trinity, Ulverston/Hymn 11@10473807#start=Brightest%20and%20best%20of%20the%20sons%20of%20the%20morning%21&end=Dearer%20to%20God%20are%20the%20prayers%20of%20the%20poor."
+witnesses = ["gutenberg:2619#first=Brightest%20and%20best%20of%20the%20Sons%20of%20the%20morning%21"]
+wikidata = "Q16846606"
+tier = "first-500"
+published = 1863
+pub_evidence = "by 1863: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AA_Selection_of_Hymns_Used_in_the_Parish_Church%2C_and_the_Church_of_the_Holy_Trinity%2C_Ulverston%2C_Ed._by_R._Daniel.djvu"
+# Wikisource A Selection of Hymns Used in the Parish Church, and the Church of the Holy Trinity, Ulverston, Ed. by R. Daniel.djvu (1863), page quality 4
+
+[[poem]]
+poet = "william-cullen-bryant"
+work_id = "william-cullen-bryant/to-a-waterfowl"
+copy = "wikisource:Poems (Bryant, 1821)/To a Waterfowl@12353578#start=Whither%2C%20%E2%80%99midst%20falling%20dew%2C&end=Will%20lead%20my%20steps%20aright."
+witnesses = ["gutenberg:2621#first=Whither%2C%20midst%20falling%20dew%2C"]
+wikidata = "Q7811199"
+tier = "first-500"
+published = 1818
+pub_evidence = "wikidata:Q7811199 P577"
+# Wikisource Poems (Bryant, 1821).djvu (1821), page quality 3
+
+[[poem]]
+poet = "jonathan-swift"
+work_id = "jonathan-swift/a-description-of-a-city-shower"
+copy = "wikisource:A Description of a City Shower@15124876"
+witnesses = []
+wikidata = "Q4656399"
+tier = "first-500"
+# YEAR TO SOURCE: no first-publication year with a source (the build refuses the poem)
+# Wikisource page 'A Description of a City Shower' from the Wikidata sitelink; whole page, not checked against a scan

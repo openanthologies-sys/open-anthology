@@ -1,0 +1,41 @@
+{
+ "poem": "edwin-markham/the-man-with-the-hoe",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Man with the Hoe, and Other Poems (Markham, Pyle, 1900)/The Man with the Hoe@5007495#start=Bowed%20by%20the%20weight%20of%20centuries%20he%20leans&end=After%20the%20silence%20of%20the%20centuries%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=5007495&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "711664eb4528a5afcd7d25a0ed053f1e1e283ab437acfc79eed9155ffe5f09bd",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/edwin-markham/the-man-with-the-hoe.1.ws.html",
+  "source": "ws:The Man with the Hoe, Markham, 1900.djvu",
+  "edition": "Edwin Markham, The Man with the Hoe, and Other Poems (New York, Doubleday & McClure Co., 1900)",
+  "edition_year": 1900,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Man_with_the_Hoe,_Markham,_1900.djvu&oldid=15463287 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Man with the Hoe, Markham, 1900.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Man with the Hoe",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Man with the Hoe, Markham, 1900.djvu/29",
+   "Page:The Man with the Hoe, Markham, 1900.djvu/30",
+   "Page:The Man with the Hoe, Markham, 1900.djvu/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Man+with+the+Hoe%2C+and+Other+Poems+%28Markham%2C+Pyle%2C+1900%29%2FThe+Man+with+the+Hoe&oldid=5007495"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

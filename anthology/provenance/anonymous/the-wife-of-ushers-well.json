@@ -1,0 +1,102 @@
+{
+ "poem": "anonymous/the-wife-of-ushers-well",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20Well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-wife-of-ushers-well.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / Second Series. Ballads of / Mystery and Miracle and / Fyttes of Mirth / ‘Gar print me ballants weel, she said, / Gar print me ballants many.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIV",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Wife of Usher’s Well",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=Sat%20down%20at%20the%20bedside.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/the-wife-of-ushers-well.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    50,
+    32
+   ],
+   "identical_lines": 22,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "11:carlin->carline",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "carlin",
+     "witness": "carline",
+     "copy_text": "When word came to the carlin wife,",
+     "witness_text": "When word came to the carline wife",
+     "status": "open"
+    },
+    {
+     "key": "14:fishes->fashes",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "fishes",
+     "witness": "fashes",
+     "copy_text": "Nor fishes in the flood,",
+     "witness_text": "Nor fashes in the flood,",
+     "status": "open"
+    },
+    {
+     "key": "17:Martinmass,->Martinmas,",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Martinmass,",
+     "witness": "Martinmas,",
+     "copy_text": "It fell about the Martinmass,",
+     "witness_text": "It fell about the Martinmas,",
+     "status": "open"
+    },
+    {
+     "key": "19:carlin->carline",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "carlin",
+     "witness": "carline",
+     "copy_text": "The carlin wife’s three sons came hame,",
+     "witness_text": "The carline wife’s three sons came hame,",
+     "status": "open"
+    },
+    {
+     "key": "35:Up then crew the red, red cock, And up and crew the gray; The eldest to the youngest said, ‘’Tis time we were away.’ The cock he hadna craw’d but once, And clapp’d his wings at a’, Whan the youngest to the eldest said, ‘Brother, we must awa’. ‘The cock doth craw, the day doth daw, The channerin’ worm doth chide; Gin we be mist out o’ our place, A sair pain we maun bide. ‘Fare-ye-weel, my mother dear! Fareweel to barn and byre! And fare-ye-weel, the bonny lass That kindles my mother’s fire!’->",
+     "copy_line": 35,
+     "witness_line": null,
+     "copy": "Up then crew the red, red cock, And up and crew the gray; The eldest to the youngest said, ‘’Tis time we were away.’ The cock he hadna craw’d but once, And clapp’d his wings at a’, Whan the youngest to the eldest said, ‘Brother, we must awa’. ‘The cock doth craw, the day doth daw, The channerin’ worm doth chide; Gin we be mist out o’ our place, A sair pain we maun bide. ‘Fare-ye-weel, my mother dear! Fareweel to barn and byre! And fare-ye-weel, the bonny lass That kindles my mother’s fire!’",
+     "witness": "",
+     "copy_text": "Up then crew the red, red cock,",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,127 @@
+# Owner and planning-session overrides for the Core 100 selection, read by `ebook canon choose`.
+# Reasons in full: canon/selection-swaps.toml. Moved here from the CSV's override column on
+# 2026-12-07 so that regenerating canon/core-selection.csv cannot drop one.
+
+[[include]]
+work = "robert-burns/ae-fond-kiss"
+why = "kept, 2026-12-07"
+
+[[include]]
+work = "t-s-eliot/the-love-song-of-j-alfred-prufrock"
+why = "in for joyce-kilmer/trees, 2026-12-07"
+
+[[include]]
+work = "robert-browning/my-last-duchess"
+why = "in for eugene-field/little-boy-blue, 2026-12-07"
+
+[[include]]
+work = "lewis-carroll/jabberwocky"
+why = "in for william-miller/willie-winkie, 2026-12-07"
+
+[[include]]
+work = "william-dunbar/lament-for-the-makers"
+why = "in for robert-herrick/to-anthea-who-may-command-him-anything, 2026-12-07"
+
+[[include]]
+work = "emma-lazarus/the-new-colossus"
+why = "in for thomas-carew/the-unfading-beauty, 2026-12-07"
+
+[[include]]
+work = "william-butler-yeats/the-second-coming"
+why = "in for richard-lovelace/to-althea-from-prison, 2026-12-07"
+
+[[include]]
+work = "wilfred-owen/dulce-et-decorum-est"
+why = "in for epes-sargent/a-life-on-the-ocean-wave, 2026-12-07"
+
+[[include]]
+work = "christina-rossetti/goblin-market"
+why = "in for sarah-josepha-hale/marys-lamb, 2026-12-07"
+
+[[include]]
+work = "sara-teasdale/there-will-come-soft-rains"
+why = "in for wallace-stevens/peter-quince-at-the-clavier-i-iv, 2026-12-07"
+
+[[include]]
+work = "felicia-hemans/casabianca"
+why = "in for ralph-waldo-emerson/uriel, 2026-12-07"
+
+[[include]]
+work = "emily-dickinson/because-i-could-not-stop-for-death"
+why = "in for anne-barnard/auld-robin-gray, 2026-12-07"
+
+[[include]]
+work = "matthew-arnold/dover-beach"
+why = "in for richard-lovelace/to-lucasta-going-to-the-wars, 2026-12-07"
+
+[[include]]
+work = "paul-laurence-dunbar/we-wear-the-mask"
+why = "in for phillips-brooks/o-little-town-of-bethlehem, 2026-12-07"
+
+[[include]]
+work = "gerard-manley-hopkins/pied-beauty"
+why = "kept, 2026-12-07"
+
+[[include]]
+work = "emily-bronte/last-lines"
+why = "in for samuel-taylor-coleridge/love, 2026-12-07"
+
+[[exclude]]
+work = "richard-lovelace/to-althea-from-prison"
+why = "out for william-butler-yeats/the-second-coming, 2026-12-07"
+
+[[exclude]]
+work = "sarah-josepha-hale/marys-lamb"
+why = "out for christina-rossetti/goblin-market, 2026-12-07"
+
+[[exclude]]
+work = "ralph-waldo-emerson/uriel"
+why = "out for felicia-hemans/casabianca, 2026-12-07"
+
+[[exclude]]
+work = "phillips-brooks/o-little-town-of-bethlehem"
+why = "out for paul-laurence-dunbar/we-wear-the-mask, 2026-12-07"
+
+[[exclude]]
+work = "wallace-stevens/peter-quince-at-the-clavier-i-iv"
+why = "out for sara-teasdale/there-will-come-soft-rains, 2026-12-07"
+
+[[exclude]]
+work = "epes-sargent/a-life-on-the-ocean-wave"
+why = "out for wilfred-owen/dulce-et-decorum-est, 2026-12-07"
+
+[[exclude]]
+work = "william-miller/willie-winkie"
+why = "out for lewis-carroll/jabberwocky, 2026-12-07"
+
+[[exclude]]
+work = "robert-herrick/to-anthea-who-may-command-him-anything"
+why = "out for william-dunbar/lament-for-the-makers, 2026-12-07"
+
+[[exclude]]
+work = "richard-lovelace/to-lucasta-going-to-the-wars"
+why = "out for matthew-arnold/dover-beach, 2026-12-07"
+
+[[exclude]]
+work = "joyce-kilmer/trees"
+why = "out for t-s-eliot/the-love-song-of-j-alfred-prufrock, 2026-12-07"
+
+[[exclude]]
+work = "thomas-carew/the-unfading-beauty"
+why = "out for emma-lazarus/the-new-colossus, 2026-12-07"
+
+[[exclude]]
+work = "samuel-taylor-coleridge/love"
+why = "out for emily-bronte/last-lines, 2026-12-07"
+
+[[exclude]]
+work = "robert-frost/fire-and-ice"
+why = "left out, 2026-12-07"
+
+[[exclude]]
+work = "anne-barnard/auld-robin-gray"
+why = "out for emily-dickinson/because-i-could-not-stop-for-death, 2026-12-07"
+
+[[exclude]]
+work = "eugene-field/little-boy-blue"
+why = "out for robert-browning/my-last-duchess, 2026-12-07"

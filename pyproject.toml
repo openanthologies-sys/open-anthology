@@ -15,3 +15,6 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["ebook_workshop"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"ebook_workshop/accidentals.toml" = "ebook_workshop/accidentals.toml"

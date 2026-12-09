@@ -1,0 +1,172 @@
+{
+ "poem": "william-miller/willie-winkie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems That Every Child Should Know/Willie Winkie@14269979#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=But%20a%20kiss%20frae%20aff%20his%20rosy%20lips%20gies%20strength%20anew%20to%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14269979&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0399728dd65cfe3a41b1aab04bfddcb38268786fa2aac7bdaf212aee1ed08c73",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-miller/willie-winkie.1.ws.html",
+  "source": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "edition": "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems that every child should know (ed. Burt, 1904).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Willie Winkie",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/51",
+   "Page:Poems that every child should know (ed. Burt, 1904).djvu/52"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+That+Every+Child+Should+Know%2FWillie+Winkie&oldid=14269979"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/william-miller/willie-winkie.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    20,
+    16
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:now->noo",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "now",
+     "witness": "noo",
+     "copy_text": "“Are the weans in their bed?—for it’s now ten o’clock.”",
+     "witness_text": "“Are the weans in their bed?—for it’s noo ten o’clock.”",
+     "status": "accepted"
+    },
+    {
+     "key": "11:crowin’->crawin’",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "crowin’",
+     "witness": "crawin’",
+     "copy_text": "Rumblin’ tumblin’ roun’ about, crowin’ like a cock,",
+     "witness_text": "Rumblin’, tumblin’ roun’ about, crawin’ like a cock,",
+     "status": "accepted"
+    },
+    {
+     "key": "14:body’s->bodie’s",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "body’s",
+     "witness": "bodie’s",
+     "copy_text": "Waumblin’ aff a body’s knee like a vera eel,",
+     "witness_text": "Waumblin’ aff a bodie’s knee like a vera eel,",
+     "status": "accepted"
+    },
+    {
+     "key": "17:Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna rin his lane, That has a battle aye wi’ sleep before he’ll close an ee; But a kiss frae aff his rosy lips gies strength anew to me.->",
+     "copy_line": 17,
+     "witness_line": null,
+     "copy": "Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna rin his lane, That has a battle aye wi’ sleep before he’ll close an ee; But a kiss frae aff his rosy lips gies strength anew to me.",
+     "witness": "",
+     "copy_text": "Wearie is the mither that has a storie wean,",
+     "witness_text": "",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "difference": "14:body’s->bodie’s",
+   "category": "spelling",
+   "copy": "body’s",
+   "witness_reading": "bodie’s",
+   "copy_text": "Waumblin’ aff a body’s knee like a vera eel,",
+   "witness_text": "Waumblin’ aff a bodie’s knee like a vera eel,",
+   "proposal": "copy",
+   "reason": "spelling only: 'body’s' in the copy-text edition, 'bodie’s' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "difference": "4:now->noo",
+   "category": "variant",
+   "copy": "now",
+   "witness_reading": "noo",
+   "copy_text": "“Are the weans in their bed?—for it’s now ten o’clock.”",
+   "witness_text": "“Are the weans in their bed?—for it’s noo ten o’clock.”",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/51",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "difference": "11:crowin’->crawin’",
+   "category": "variant",
+   "copy": "crowin’",
+   "witness_reading": "crawin’",
+   "copy_text": "Rumblin’ tumblin’ roun’ about, crowin’ like a cock,",
+   "witness_text": "Rumblin’, tumblin’ roun’ about, crawin’ like a cock,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2619#start=Wee%20Willie%20Winkie%20rins%20through%20the%20town%2C&end=Hey%2C%20Willie%20Winkie%21--See%2C%20there%20he%20comes%21",
+   "difference": "17:Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna rin his lane, That has a battle aye wi’ sleep before he’ll close an ee; But a kiss frae aff his rosy lips gies strength anew to me.->",
+   "category": "variant",
+   "copy": "Wearie is the mither that has a storie wean, A wee stumpie stoussie that canna rin his lane, That has a battle aye wi’ sleep before he’ll close an ee; But a kiss frae aff his rosy lips gies strength anew to me.",
+   "witness_reading": "",
+   "copy_text": "Wearie is the mither that has a storie wean,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/52",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:2619",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

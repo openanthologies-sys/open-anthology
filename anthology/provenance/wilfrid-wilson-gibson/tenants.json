@@ -1,0 +1,89 @@
+{
+ "poem": "wilfrid-wilson-gibson/tenants",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu@365-366#start=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C&end=Within%20its%20walls%2C%20were%20sleeping%20in%20our%20bed.&title=TENANTS",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Poetry%2C+a+magazine+of+verse%2C+Volume+7+%28October+1915-March+1916%29.djvu%22+from%3D365+to%3D366+%2F%3E&title=Poetry%2C+a+magazine+of+verse%2C+Volume+7+%28October+1915-March+1916%29.djvu",
+  "sha256": "4aef1722b4ca0432078f7e4f730fe81378ce178a61812d03bfed828868e4e770",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/wilfrid-wilson-gibson/tenants.1.ws.html",
+  "source": "ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu",
+  "edition": "Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poetry,_a_magazine_of_verse,_Volume_7_(October_1915-March_1916).djvu&oldid=7063164 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tenants",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu/366"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/365"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C&end=Within%20its%20walls%2C%20were%20sleeping%20in%20our%20bed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/wilfrid-wilson-gibson/tenants.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:9546#start=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C&end=Within%20its%20walls%2C%20were%20sleeping%20in%20our%20bed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/5/4/9546/9546-8.txt",
+   "sha256": "d1d78a65e6bdbd65c0227ba52c6a692bc1758de2bb4d347df9662238c986237d",
+   "excerpt": "sources/excerpts/wilfrid-wilson-gibson/tenants.3.pg.txt",
+   "source": "pg:9546",
+   "edition": "",
+   "family": "pg:9546",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:stood,->seemed,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "stood,",
+     "witness": "seemed,",
+     "copy_text": "It stood, that over us there stole the dread",
+     "witness_text": "It seemed, that over us there stole the dread",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:65807"
+ ]
+}

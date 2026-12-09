@@ -1,0 +1,90 @@
+{
+ "poem": "felicia-hemans/casabianca",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf@5#start=The%20boy%20stood%20on%20the%20burning%20deck&end=Was%20that%20young%20faithful%20heart%21F.%20H.&title=CASABIANCA.%2A%5B1%5D",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Felicia+Hemans+in+The+Monthly+Magazine+Volume+2+1826.pdf%22+from%3D5+to%3D5+%2F%3E&title=Felicia+Hemans+in+The+Monthly+Magazine+Volume+2+1826.pdf",
+  "sha256": "2403342e265994dd66010a8590afce9e30df3493f2b0b3af94ff6c7d4f3017aa",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/felicia-hemans/casabianca.1.ws.html",
+  "source": "ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf",
+  "edition": "The Monthly Magazine, vol. 2 (London, Geo. B. Whittaker, 1826), the pages printing Felicia Hemans's poems",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Felicia_Hemans_in_The_Monthly_Magazine_Volume_2_1826.pdf&oldid=11213999 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Casabianca",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf/5"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AFelicia_Hemans_in_The_Monthly_Magazine_Volume_2_1826.pdf/5"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66785#start=The%20boy%20stood%20on%20the%20burning%20deck&end=Was%20that%20young%20faithful%20heart%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/7/8/66785/66785-0.txt",
+   "sha256": "6a27ca9bf2d6e2c764712c573a09fc2b55325f2ca1b09ad30e18f1187d18a566",
+   "excerpt": "sources/excerpts/felicia-hemans/casabianca.2.pg.txt",
+   "source": "pg:66785",
+   "edition": "",
+   "family": "pg:66785",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 20,
+   "accidental_lines": 19,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:him->he",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "him",
+     "witness": "he",
+     "copy_text": "Whence all but him had fled;",
+     "witness_text": "Whence all but he had fled;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66785#start=The%20boy%20stood%20on%20the%20burning%20deck&end=Was%20that%20young%20faithful%20heart%21",
+   "difference": "2:him->he",
+   "category": "variant",
+   "copy": "him",
+   "witness_reading": "he",
+   "copy_text": "Whence all but him had fled;",
+   "witness_text": "Whence all but he had fled;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Monthly Magazine, vol. 2 (London, Geo. B. Whittaker, 1826), the pages printing Felicia Hemans's poems",
+   "scan": "https://en.wikisource.org/wiki/Page%3AFelicia_Hemans_in_The_Monthly_Magazine_Volume_2_1826.pdf/5",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-07",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-07",
+   "rung": "a"
+  }
+ ],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:66785",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

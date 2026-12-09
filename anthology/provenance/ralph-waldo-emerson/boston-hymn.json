@@ -1,0 +1,43 @@
+{
+ "poem": "ralph-waldo-emerson/boston-hymn",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Emerson, Household Edition, 1904)/Boston Hymn@5565658#start=The%20word%20of%20the%20Lord%20by%20night&end=His%20way%20home%20to%20the%20mark.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=5565658&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5cae86883fb09d249cd105aeab70ee6e6343e369d9d2235a01d0ee6042e16daa",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/ralph-waldo-emerson/boston-hymn.1.ws.html",
+  "source": "ws:Poems, Household Edition, Emerson, 1904.djvu",
+  "edition": "Ralph Waldo Emerson, Poems (Boston and New York, Houghton, Mifflin and Company, 1904)",
+  "edition_year": 1904,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_Household_Edition,_Emerson,_1904.djvu&oldid=11211413 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, Household Edition, Emerson, 1904.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Boston Hymn",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, Household Edition, Emerson, 1904.djvu/237",
+   "Page:Poems, Household Edition, Emerson, 1904.djvu/238",
+   "Page:Poems, Household Edition, Emerson, 1904.djvu/239",
+   "Page:Poems, Household Edition, Emerson, 1904.djvu/240"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Emerson%2C+Household+Edition%2C+1904%29%2FBoston+Hymn&oldid=5565658"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

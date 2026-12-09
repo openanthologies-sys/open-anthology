@@ -1,0 +1,648 @@
+# Print editions behind each source used in the anthology, keyed as importer.source_key()
+# makes them: se:<repo>, pg:<ebook>, ws:<scan index file>, ws-page:<work>, lic:<file>.
+#
+# edition       citation of the print edition the transcription follows
+# edition_year  its year; `evidence` must show it (a title-page scan or catalog record)
+# family        transcription lineage; two sources of the same family are not independent
+# proofread     (PG only) why the transcription counts as proofread, with evidence
+#
+# Entries are written by people or agents after reading the title page; they are facts with
+# a source, not guesses. Leave a field out rather than guess it.
+
+[source."ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf"]
+edition = "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)"
+edition_year = 1826
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)"
+family = "ws:Blake Songs copy Z"
+
+[source."pg:66619"]
+edition = "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)"
+edition_year = 1931
+evidence = "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'"
+family = "pg:66619 (OBEV, Clarendon impression)"
+note = "The 1931 impression reprints the first edition of 1900 (title verso). Used as a copy-text from 2026-12-08: proofread by Distributed Proofreaders (credit in the superseded PG file); the poems' own years are sourced separately."
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')"
+
+[source."pg:19221"]
+edition = "The Golden Treasury, ed. Francis Turner Palgrave"
+family = "pg:19221 (Golden Treasury)"
+
+# ---- WP10 samples
+[source."ws:Rosalind and Helen (Shelley).djvu"]
+edition = "Percy Bysshe Shelley, Rosalind and Helen, A Modern Eclogue (1819) (London, Printed for C. and J. Ollier, 1819)"
+edition_year = 1819
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Rosalind_and_Helen_(Shelley).djvu&oldid=12914451 (Index page fields; scan of the title page linked there)"
+family = "ws:Rosalind and Helen (Shelley).djvu"
+
+[source."ws:Poems of Gerard Manley Hopkins, 1918.djvu"]
+edition = "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)"
+edition_year = 1918
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems of Gerard Manley Hopkins, 1918.djvu"
+
+[source."ws:Leaves of Grass (1882).djvu"]
+edition = "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)"
+edition_year = 1882
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+family = "ws:Leaves of Grass (1882).djvu"
+
+[source."ws:Robert Frost - Collected Poems (1930).pdf"]
+edition = "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)"
+edition_year = 1930
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)"
+family = "ws:Robert Frost - Collected Poems (1930).pdf"
+
+[source."se:william-shakespeare_poetry"]
+edition = "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition"
+edition_year = 1887
+evidence = "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)"
+family = "pg:100"
+
+[source."se:john-donne_poetry"]
+edition = "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)"
+edition_year = 1912
+evidence = "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+family = "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)"
+
+[source."se:john-keats_poetry"]
+edition = "The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition"
+edition_year = 1900
+evidence = "https://archive.org/details/completepoetical01keat (title page and copyright page 'Copyright, 1900'; named in the SE content.opf dc:source)"
+family = "se:john-keats_poetry"
+
+[source."se:walt-whitman_leaves-of-grass"]
+family = "pg:1322"
+note = "Witness only: the print edition behind PG #1322 is not named in the file; the IA scan named by SE has an unreliable catalog date."
+
+[source."pg:22403"]
+edition = "Poems of Gerard Manley Hopkins Now First Published, ed. Robert Bridges (1918)"
+family = "pg:22403"
+note = "Witness only. Produced by Lewis Jones (credits line in the PG file); not a Distributed Proofreaders production."
+
+[source."pg:29345"]
+edition = "Robert Frost, Mountain Interval (1916)"
+family = "pg:29345"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by David Starner, Katherine Ward and the Online Distributed Proofreading Team')"
+
+[source."pg:58992"]
+edition = "Modern American Poetry, ed. Louis Untermeyer"
+family = "pg:58992"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Richard Tonsing, David Starner, Stephen Hope and the Online Distributed Proofreading Team')"
+note = "Witness only: Untermeyer died 1977, so his selection and notes are not life+70 public domain."
+
+[source."pg:32373"]
+edition = "The Golden Treasury, ed. Francis Turner Palgrave"
+family = "pg:32373 (Golden Treasury)"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Sankar Viswanathan, Juliet Sutherland, and the Online Distributed Proofreading Team')"
+note = "Same anthology as PG #19221 in a different transcription; the two are not independent for poems whose text Palgrave fixed."
+
+[source."pg:15553"]
+edition = "The Golden Treasury of American Songs and Lyrics, ed. Frederic Lawrence Knowles"
+family = "pg:15553"
+proofread = "Distributed Proofreaders (PG file credits)"
+
+[source."pg:11986"]
+edition = "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)"
+edition_year = 1922
+evidence = "Project Gutenberg #11986, title page: \"1922 / Harcourt, Brace and Company,\" (canon/signal-sources.toml [printed])"
+family = "pg:11986"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Charles M. Bidwell and the Online Distributed Proofreading Team. [credit in the superseded file old/11986-8.txt]')"
+
+[source."pg:2619"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2620"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2621"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3"
+family = "pg:2619-2622 (Home Book of Verse)"
+[source."pg:2622"]
+edition = "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 4"
+family = "pg:2619-2622 (Home Book of Verse)"
+
+# Wikisource editions drafted for the Core 100 (ebook draft; Index page fields)
+
+[source."ws:Hesperides Vol 1.djvu"]
+edition = "Robert Herrick, The Hesperides & Noble Numbers, vol. Vol. 1 (London Lawrence & Bullen, 1898)"
+edition_year = 1898
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hesperides_Vol_1.djvu&oldid=15671348 (Index page fields; scan of the title page linked there)"
+family = "ws:Hesperides Vol 1.djvu"
+
+[source."ws:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu"]
+edition = "The Knickerbocker Gallery: A Testimonial to the Editor of The Knickerbocker Magazine from Its Contributors (New York, Samuel Hueston, 1855)"
+edition_year = 1855
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu&oldid=14730613 (Index page fields; scan of the title page linked there)"
+family = "ws:The-knickerbocker-gallery-(knickerbockergal00clarrich).djvu"
+
+[source."ws:Keats - Poetical Works, DeWolfe, 1884.djvu"]
+edition = "John Keats, The Poetical Works of John Keats (Boston, DeWolfe, Fiske & Company, 1884)"
+edition_year = 1884
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Keats_-_Poetical_Works,_DeWolfe,_1884.djvu&oldid=13158959 (Index page fields; scan of the title page linked there)"
+family = "ws:Keats - Poetical Works, DeWolfe, 1884.djvu"
+
+[source."ws:Poems, in two volumes (IA poemsintwovolume00word).pdf"]
+edition = "William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)"
+edition_year = 1807
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume00word).pdf&oldid=14733325 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf"
+
+[source."ws:Prometheus Unbound - Shelley.djvu"]
+edition = "Percy Bysshe Shelley, Prometheus Unbound; a lyrical drama in four acts with other poems (1820)"
+edition_year = 1820
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Prometheus_Unbound_-_Shelley.djvu&oldid=11207851 (Index page fields; scan of the title page linked there)"
+family = "ws:Prometheus Unbound - Shelley.djvu"
+
+[source."ws:Comus and other poems - Milton (1906).djvu"]
+edition = "John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)"
+edition_year = 1906
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Comus_and_other_poems_-_Milton_(1906).djvu&oldid=11215155 (Index page fields; scan of the title page linked there)"
+family = "ws:Comus and other poems - Milton (1906).djvu"
+
+[source."ws:Poems, etc. upon several occasions - Milton - 1673.djvu"]
+edition = "John Milton, Poems, &c. Upon Several Occasions (London, Thomas Dring, 1673)"
+edition_year = 1673
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_etc._upon_several_occasions_-_Milton_-_1673.djvu&oldid=13881454 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, etc. upon several occasions - Milton - 1673.djvu"
+
+[source."ws:In Other Words (1912).djvu"]
+edition = "Franklin P. Adams, In Other Words (1912) (New York, Doubleday, Page & Company, 1912)"
+edition_year = 1912
+evidence = "https://en.wikisource.org/w/index.php?title=Index:In_Other_Words_(1912).djvu&oldid=15118212 (Index page fields; scan of the title page linked there)"
+family = "ws:In Other Words (1912).djvu"
+
+[source."ws:Five excellent love songs.pdf"]
+edition = "Anonymous, Five excellent love songs (Falkirk, T. Johnston, 1811)"
+edition_year = 1811
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Five_excellent_love_songs.pdf&oldid=15717485 (Index page fields; scan of the title page linked there)"
+family = "ws:Five excellent love songs.pdf"
+
+[source."ws:Hebrew Melodies.djvu"]
+edition = "George Gordon Byron, Hebrew Melodies (London, John Murray, 1815)"
+edition_year = 1815
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hebrew_Melodies.djvu&oldid=12373802 (Index page fields; scan of the title page linked there)"
+family = "ws:Hebrew Melodies.djvu"
+
+[source."ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf"]
+edition = "Robert Browning, Bells and Pomegranates, First Series, ed. Thomas James Wise (London, Ward, Lock, 1896)"
+edition_year = 1896
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Bells_and_pomegranates,_1st_series_(IA_bellspomegranate00brow).pdf&oldid=13067109 (Index page fields; scan of the title page linked there)"
+family = "ws:Bells and pomegranates, 1st series (IA bellspomegranate00brow).pdf"
+
+[source."ws:Poems Henley.djvu"]
+edition = "William Ernest Henley, Poems (London, David Nutt, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_Henley.djvu&oldid=14705713 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems Henley.djvu"
+
+[source."ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu"]
+edition = "The Hundred Best Poems (lyrical) in the English language - second series, ed. Adam Luke Gowans (1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Hundred_Best_Poems_(lyrical)_in_the_English_language_-_second_series.djvu&oldid=13138643 (Index page fields; scan of the title page linked there)"
+family = "ws:The Hundred Best Poems (lyrical) in the English language - second series.djvu"
+
+[source."ws:Trees Kilmer.djvu"]
+edition = "Joyce Kilmer, Trees and Other Poems (George H. Doran, 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Trees_Kilmer.djvu&oldid=11210583 (Index page fields; scan of the title page linked there)"
+family = "ws:Trees Kilmer.djvu"
+
+[source."ws:Collected poems of Rupert Brooke.djvu"]
+edition = "Rupert Brooke, The Collected Poems of Rupert Brooke (New York, John Lane, 1915)"
+edition_year = 1915
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_of_Rupert_Brooke.djvu&oldid=15514346 (Index page fields; scan of the title page linked there)"
+family = "ws:Collected poems of Rupert Brooke.djvu"
+
+[source."ws:Golden Treasury of English Songs and Lyrics.djvu"]
+edition = "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)"
+edition_year = 1861
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)"
+family = "ws:Golden Treasury of English Songs and Lyrics.djvu"
+
+[source."ws:The Book of Scottish Song.djvu"]
+edition = "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)"
+edition_year = 1843
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)"
+family = "ws:The Book of Scottish Song.djvu"
+
+[source."ws:The poetical works of Thomas Campbell.djvu"]
+edition = "Thomas Campbell, The poetical works of Thomas Campbell (London, Edward Moxon, 1837)"
+edition_year = 1837
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Campbell.djvu&oldid=13400918 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Thomas Campbell.djvu"
+
+[source."ws:Binyon. For the Fallen.djvu"]
+edition = "Laurence Binyon, For the Fallen (London, The Times, 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Binyon._For_the_Fallen.djvu&oldid=11208605 (Index page fields; scan of the title page linked there)"
+family = "ws:Binyon. For the Fallen.djvu"
+
+[source."ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf"]
+edition = "Selections from the American Poets, ed. William Cullen Bryant (New York, Harper & Brothers, 1840)"
+edition_year = 1840
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Selections_from_the_American_poets_(IA_selectamerpoet00bryarich).pdf&oldid=15866042 (Index page fields; scan of the title page linked there)"
+family = "ws:Selections from the American poets (IA selectamerpoet00bryarich).pdf"
+
+[source."ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf"]
+edition = "Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)"
+edition_year = 1897
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Bells_And_Pomegranates_Second_Series_(IA_in.ernet.dli.2015.123086).pdf&oldid=16358943 (Index page fields; scan of the title page linked there)"
+family = "ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf"
+
+[source."ws:Maud, and other poems.djvu"]
+edition = "Alfred Tennyson, Maud, and other poems (London, Edward Moxon, 1855)"
+edition_year = 1855
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Maud,_and_other_poems.djvu&oldid=15399891 (Index page fields; scan of the title page linked there)"
+family = "ws:Maud, and other poems.djvu"
+
+[source."ws:Poems For Our Children (1830).djvu"]
+edition = "Sarah Josepha Buell Hale, Poems for our Children (Boston, Marsh, Capen & Lyon, 1830)"
+edition_year = 1830
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_For_Our_Children_(1830).djvu&oldid=14282411 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems For Our Children (1830).djvu"
+
+[source."ws:Poems that every child should know (ed. Burt, 1904).djvu"]
+edition = "Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_that_every_child_should_know_(ed._Burt,_1904).djvu&oldid=13682308 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems that every child should know (ed. Burt, 1904).djvu"
+
+[source."ws:The children of the night.djvu"]
+edition = "Edwin Arlington Robinson, The Children of the Night (New York, Scribner's, 1921)"
+edition_year = 1921
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+family = "ws:The children of the night.djvu"
+
+[source."ws:The University Hymn Book.djvu"]
+edition = "The University Hymn Book, ed. W.S. Milner, Rev. Alexander MacMillan &  Ernest MacMillian (music) (Oxford University Press, 1912)"
+edition_year = 1912
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_University_Hymn_Book.djvu&oldid=13594489 (Index page fields; scan of the title page linked there)"
+family = "ws:The University Hymn Book.djvu"
+
+[source."ws:Lustra.djvu"]
+edition = "Ezra Pound, Lustra (London, Elkin Matthews, 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Lustra.djvu&oldid=16358996 (Index page fields; scan of the title page linked there)"
+family = "ws:Lustra.djvu"
+
+[source."ws:Poems, Household Edition, Emerson, 1904.djvu"]
+edition = "Ralph Waldo Emerson, Poems (Boston and New York, Houghton, Mifflin and Company, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_Household_Edition,_Emerson,_1904.djvu&oldid=11211413 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, Household Edition, Emerson, 1904.djvu"
+
+[source."ws:Littell's Living Age - Volume 136.pdf"]
+edition = "Various, Littell's Living Age, vol. Volume 136, ed. Robert S. Littell (Boston, Littell & Gay, 1878)"
+edition_year = 1878
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Littell's_Living_Age_-_Volume_136.pdf&oldid=10143932 (Index page fields; scan of the title page linked there)"
+family = "ws:Littell's Living Age - Volume 136.pdf"
+
+[source."ws:The Army and Navy Hymnal.djvu"]
+edition = "H. Augustine Smith, The Army and Navy Hymnal (New York, The Century Co, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Army_and_Navy_Hymnal.djvu&oldid=13236607 (Index page fields; scan of the title page linked there)"
+family = "ws:The Army and Navy Hymnal.djvu"
+
+[source."ws:Ten favourite songs.pdf"]
+edition = "Anonymous, Ten Favourite Songs (Newton Stewart, J. M'Nairn, 1830-1837())"
+edition_year = 1830
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Ten_favourite_songs.pdf&oldid=15212705 (Index page fields; scan of the title page linked there)"
+family = "ws:Ten favourite songs.pdf"
+
+[source."ws:Poems Millay.djvu"]
+edition = "Edna St. Vincent Millay, Poems (London, Martin Secker, 1926)"
+edition_year = 1926
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_Millay.djvu&oldid=14583891 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems Millay.djvu"
+
+[source."ws:Harlem Shadows (1922).djvu"]
+edition = "Claude McKay, Harlem Shadows (New York, Harcourt, Brace and Company, 1922)"
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Harlem_Shadows_(1922).djvu&oldid=12203281 (Index page fields; scan of the title page linked there)"
+family = "ws:Harlem Shadows (1922).djvu"
+
+[source."ws:Emily Dickinson Poems - second series (1891).djvu"]
+edition = "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)"
+edition_year = 1891
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_-_second_series_(1891).djvu&oldid=13992156 (Index page fields; scan of the title page linked there)"
+family = "ws:Emily Dickinson Poems - second series (1891).djvu"
+
+[source."ws:Song book (3).pdf"]
+edition = "The Song Book No. 4 (Glasgow, 1840)"
+edition_year = 1840
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Song_book_(3).pdf&oldid=16105419 (Index page fields; scan of the title page linked there)"
+family = "ws:Song book (3).pdf"
+
+# PG editions pointed for the Core 100 (canon/imports/core-100-located-editions.toml)
+
+[source."pg:9413"]
+edition = "THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI."
+edition_year = 1856
+evidence = "PG #9413 transcribed title page (lines copied): THE POETICAL WORKS OF ALEXANDER POPE / VOL. I. / With Memoir, Critical Dissertation, and Explanatory Notes / by THE REV. GEORGE GILFILLAN / M.DCCC.LVI."
+family = "pg:9413"
+proofread = "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, David King, and Project Gutenberg Distributed Proofreaders')"
+
+[source."pg:58803"]
+edition = "THE WITCH-MAID & OTHER VERSES DOROTHEA MACKELLAR 1914 LONDON AND TORONTO J. M. DENT & SONS LTD. NEW YORK: E. P. DUTTON & CO."
+edition_year = 1914
+evidence = "PG #58803 transcribed title page (lines copied): THE WITCH-MAID / & / OTHER VERSES / DOROTHEA MACKELLAR / 1914 / LONDON AND TORONTO / J. M. DENT & SONS LTD. / NEW YORK: E. P. DUTTON _&_ CO."
+family = "pg:58803"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available b')"
+
+[source."pg:17192"]
+edition = "THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884"
+edition_year = 1884
+evidence = "PG #17192 transcribed title page (lines copied): THE RAVEN / BY / EDGAR ALLAN POE / ILLUSTRATED / BY GUSTAVE DORÉ / [Illustration] / WITH COMMENT BY EDMUND C. STEDMAN / NEW YORK / HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE / 1884"
+family = "pg:17192"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Jason Isbell, Melissa Er-Raqabi and the Online Distributed Proofreading Team at https://www.pgdp.net.')"
+
+[source."pg:59167"]
+edition = "Poems by Edna St. Vincent Millay ❦ London Martin Secker 1923"
+edition_year = 1923
+evidence = "PG #59167 transcribed title page (lines copied): Poems _by_ / Edna St. Vincent Millay / ❦ / London / Martin Secker / 1923"
+family = "pg:59167"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')"
+
+[source."pg:23684"]
+edition = "KEATS POEMS PUBLISHED IN 1820 Edited with Introduction and Notes by M. ROBERTSON Oxford At the Clarendon Press 1909"
+edition_year = 1909
+evidence = "PG #23684 transcribed title page (lines copied): KEATS / POEMS PUBLISHED IN 1820 / Edited with Introduction and Notes by / M. ROBERTSON / Oxford / At the Clarendon Press / 1909"
+family = "pg:23684"
+proofread = "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, Lisa Reigel, and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)')"
+
+[source."pg:31706"]
+edition = "The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER."
+edition_year = 1901
+evidence = "PG #31706 transcribed title page (lines copied): The Academy Series of English Classics / _MILTON_ / MINOR POEMS / L'Allegro Il Penseroso Comus / Arcades On the Nativity Lycidas / On Shakespeare At a Solemn Music Sonnets / WITH INTRODUCTION AND NOTES / BY / SAMUEL THURBER / ALLYN AND BACON / _Boston and Chicago_ / COPYRIGHT, 1901, / BY SAMUEL THURBER."
+family = "pg:31706"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Hutcheson and the Online Distributed Proofreading Team at http://www.pgdp.net')"
+
+[source."pg:27739"]
+edition = "POETICAL WORKS OF MATTHEW ARNOLD First Complete Edition printed September 1890. Reprinted November and December 1890. July 1891. POETICAL WORKS OF MATTHEW ARNOLD London MacMillan And Co. and New York 1891"
+edition_year = 1891
+evidence = "PG #27739 transcribed title page (lines copied): POETICAL WORKS OF MATTHEW ARNOLD / _First Complete Edition printed September 1890. / Reprinted November and December 1890. July 1891._ / POETICAL WORKS OF MATTHEW ARNOLD / London / MacMillan And Co. / and New York / 1891"
+family = "pg:27739"
+proofread = "Distributed Proofreaders (PG file credits: 'prepared by Clare Boothby, Carla Foust, J. C. Byers, and the Project Gutenberg Online Distributed Proofreading Team (http://www.pgdp.net)')"
+
+[source."pg:18338"]
+edition = "THE COMPLETE POEMS OF PAUL LAURENCE DUNBAR WITH THE INTRODUCTION TO \"LYRICS OF LOWLY LIFE\" BY W. D. HOWELLS NEW YORK DODD, MEAD AND COMPANY 1922"
+edition_year = 1922
+evidence = "PG #18338 transcribed title page (lines copied): THE COMPLETE POEMS / OF / PAUL LAURENCE DUNBAR / WITH THE INTRODUCTION TO / \"LYRICS OF LOWLY LIFE\" / BY / W. D. HOWELLS / NEW YORK / DODD, MEAD AND COMPANY / 1922"
+family = "pg:18338"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')"
+
+[source."pg:18500"]
+edition = "THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855"
+edition_year = 1855
+evidence = "PG #18500 transcribed title page (lines copied): THE / COMPLETE WORKS / OF / ROBERT BURNS: / CONTAINING HIS / POEMS, SONGS, AND CORRESPONDENCE. / WITH / A NEW LIFE OF THE POET, / AND / NOTICES, CRITICAL AND BIOGRAPHICAL, / BY ALLAN CUNNINGHAM. / ELEGANTLY ILLUSTRATED. / BOSTON: / PHILLIPS, SAMPSON, AND COMPANY. / NEW YORK: J.C. DERBY. / 1855"
+family = "pg:18500"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Marilynda Fraser-Cunliffe, Sankar Viswanathan, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was made using scans o')"
+
+[source."pg:58611"]
+edition = "NEW HAMPSHIRE A POEM WITH NOTES AND GRACE NOTES BY ROBERT FROST WITH WOODCUTS BY J. J. LANKES PUBLISHED BY HENRY HOLT & COMPANY : NEW YORK : MCMXXIII Copyright, 1923"
+edition_year = 1923
+evidence = "PG #58611 transcribed title page (lines copied): NEW HAMPSHIRE / A POEM WITH NOTES / AND GRACE NOTES BY / ROBERT FROST / WITH WOODCUTS / BY J. J. LANKES / PUBLISHED BY / HENRY HOLT / & COMPANY : NEW / YORK : MCMXXIII / Copyright, 1923"
+family = "pg:58611"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')"
+
+[source."pg:29090"]
+edition = "THE COMPLETE POETICAL WORKS OF SAMUEL TAYLOR COLERIDGE INCLUDING POEMS AND VERSIONS OF POEMS NOW PUBLISHED FOR THE FIRST TIME EDITED WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES BY ERNEST HARTLEY COLERIDGE M.A., HON. F.R.S.L. IN TWO VOLUMES VOL. I: POEMS [Illustration] OXFORD AT THE CLARENDON PRESS 1912"
+edition_year = 1912
+evidence = "PG #29090 transcribed title page (lines copied): THE / COMPLETE POETICAL WORKS / OF / SAMUEL TAYLOR COLERIDGE / INCLUDING / POEMS AND VERSIONS OF POEMS NOW / PUBLISHED FOR THE FIRST TIME / EDITED / WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES / BY / ERNEST HARTLEY COLERIDGE / M.A., HON. F.R.S.L. / IN TWO VOLUMES / VOL. I: POEMS / [Illustration] / OXFORD / AT THE CLARENDON PRESS / 1912"
+family = "pg:29090"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Michael Zeug, Lisa Reigel, and the Online Distributed Proofreading Team at http://www.pgdp.net')"
+
+[source."pg:27494"]
+edition = "THE PATRIOTIC POEMS OF WALT WHITMAN GARDEN CITY NEW YORK DOUBLEDAY, PAGE & COMPANY 1918"
+edition_year = 1918
+evidence = "PG #27494 transcribed title page (lines copied): THE PATRIOTIC POEMS / OF / WALT WHITMAN / GARDEN CITY NEW YORK / DOUBLEDAY, PAGE & COMPANY / 1918"
+family = "pg:27494"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by K. Nordquist, Carla Foust and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made av')"
+
+[source."ws:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf"]
+edition = "John Clare, Life and Remains of John Clare, ed. J. L. Cherry (London, Frederick Warne & Co., 1873)"
+edition_year = 1873
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Life_and_remains_of_John_Clare,_the_Northamptonshire_peasant_poet_(IA_liferemainsofjoh00clar).pdf&oldid=16063418 (Index page fields; scan of the title page linked there)"
+family = "ws:Life and remains of John Clare, the Northamptonshire peasant poet (IA liferemainsofjoh00clar).pdf"
+
+# Core 100 discovery (canon/imports/core-100-more-editions.toml) and hand-pointed scans
+
+[source."ws:Poems, in two volumes (IA poemsintwovolume01word).pdf"]
+edition = "William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)"
+edition_year = 1807
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume01word).pdf&oldid=14757468 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf"
+
+[source."ws:Taste life's glad moments (1).pdf"]
+edition = "Anonymous, Taste Life's Glad Moments (Edinburgh, 1823)"
+edition_year = 1823
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Taste_life's_glad_moments_(1).pdf&oldid=14769170 (Index page fields; scan of the title page linked there)"
+family = "ws:Taste life's glad moments (1).pdf"
+
+[source."ws:Poems by William Wordsworth (1815) Volume 1.djvu"]
+edition = "William Wordsworth, Poems, vol. I (London, Longman, Hurst, Rees, Orme, and Brown, 1815)"
+edition_year = 1815
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_by_William_Wordsworth_(1815)_Volume_1.djvu&oldid=11885526 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems by William Wordsworth (1815) Volume 1.djvu"
+
+[source."ws:The Poetical Works of William Collins (1830).djvu"]
+edition = "William Collins, The Poetical Works of William Collins (London, William Pickering, 1830)"
+edition_year = 1830
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Poetical_Works_of_William_Collins_(1830).djvu&oldid=15208564 (Index page fields; scan of the title page linked there)"
+family = "ws:The Poetical Works of William Collins (1830).djvu"
+
+[source."ws:1914 & other poems (1915).djvu"]
+edition = "Rupert Brooke, 1914 and other poems (London, Sidgwick & Jackson, 1915)"
+edition_year = 1915
+evidence = "https://en.wikisource.org/w/index.php?title=Index:1914_&_other_poems_(1915).djvu&oldid=14039795 (Index page fields; scan of the title page linked there)"
+family = "ws:1914 & other poems (1915).djvu"
+
+[source."ws:Chicago Poems.djvu"]
+edition = "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+family = "ws:Chicago Poems.djvu"
+
+[source."ws:Poems, Emerson, 1847.djvu"]
+edition = "Ralph Waldo Emerson, Poems (Boston, James Munroe and Company, 1847)"
+edition_year = 1847
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems,_Emerson,_1847.djvu&oldid=11211386 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems, Emerson, 1847.djvu"
+
+[source."ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf"]
+edition = "Thomas Hood, The Poetical Works of Thomas Hood (New York, G. P. Putnam's sons, 1873)"
+edition_year = 1873
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Thomas_Hood_..._Two_volumes_in_one_(IA_poeticalworksoft02hood).pdf&oldid=14963571 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Thomas Hood ... Two volumes in one (IA poeticalworksoft02hood).pdf"
+
+[source."ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu"]
+edition = "Poetry, a magazine of verse, Volume 7 (October 1915-March 1916), ed. Harriet Monroe (Chicago, 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poetry,_a_magazine_of_verse,_Volume_7_(October_1915-March_1916).djvu&oldid=7063164 (Index page fields; scan of the title page linked there)"
+family = "ws:Poetry, a magazine of verse, Volume 7 (October 1915-March 1916).djvu"
+
+[source."ws:Harmonium - Wallace Stevens.djvu"]
+edition = "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)"
+edition_year = 1923
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+family = "ws:Harmonium - Wallace Stevens.djvu"
+
+[source."ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu"]
+edition = "John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)"
+edition_year = 1895
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Complete_Poetical_Works_of_John_Greenleaf_Whittier_(1895).djvu&oldid=16114115 (Index page fields; scan of the title page linked there)"
+family = "ws:Complete Poetical Works of John Greenleaf Whittier (1895).djvu"
+
+[source."ws:Field Poems of Childhood.djvu"]
+edition = "Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)"
+edition_year = 1904
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Field_Poems_of_Childhood.djvu&oldid=11773101 (Index page fields; scan of the title page linked there)"
+family = "ws:Field Poems of Childhood.djvu"
+
+[source."ws:Satires of Circumstance (1915).pdf"]
+edition = "Thomas Hardy, Satires of Circumstance (London Macmillan, 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Satires_of_Circumstance_(1915).pdf&oldid=16300825 (Index page fields; scan of the title page linked there)"
+family = "ws:Satires of Circumstance (1915).pdf"
+
+[source."ws:The book of American negro poetry.djvu"]
+edition = "The Book of American Negro Poetry, ed. James Weldon Johnson (New York, Harcourt, Brace and company, 1922)"
+edition_year = 1922
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_book_of_American_negro_poetry.djvu&oldid=12168653 (Index page fields; scan of the title page linked there)"
+family = "ws:The book of American negro poetry.djvu"
+
+[source."ws:Yeats The tower.pdf"]
+edition = "William Butler Yeats, The Tower (London, Macmillan and Co., 1928)"
+edition_year = 1928
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Yeats_The_tower.pdf&oldid=14135664 (Index page fields; scan of the title page linked there)"
+family = "ws:Yeats The tower.pdf"
+
+# ---- Copy-texts re-pointed under §3.4 rules 1 and 3 (2026-12-07), and their new witnesses
+[source."ws:Breton Wither Browne.djvu"]
+edition = "Pastoral Poems (Breton); Selected Poetry (Wither); Pastoral Poetry (Browne) (Hull, J. R. Tutin, 1906)"
+edition_year = 1906
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Breton_Wither_Browne.djvu&oldid=15887195 (Index page fields; scan of the title page linked there)"
+family = "ws:Breton Wither Browne.djvu"
+
+[source."ws:Caroling Dusk.pdf"]
+edition = "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)"
+edition_year = 1927
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)"
+family = "ws:Caroling Dusk.pdf"
+
+[source."ws:Emily Dickinson Poems (1890).djvu"]
+edition = "Emily Dickinson, Poems, ed. Mabel Loomis Todd and T. W. Higginson (Boston, Roberts Brothers, 1890)"
+edition_year = 1890
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+family = "ws:Emily Dickinson Poems (1890).djvu"
+
+[source."ws:Michael Robartes and the Dancer (1920).djvu"]
+edition = "William Butler Yeats, Michael Robartes and the Dancer (Churchtown, Dundrum, The Cuala Press, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Michael_Robartes_and_the_Dancer_(1920).djvu&oldid=14361898 (Index page fields; scan of the title page linked there)"
+family = "ws:Michael Robartes and the Dancer (1920).djvu"
+
+[source."ws:Poems (Clement C. Moore).djvu"]
+edition = "Clement Clarke Moore, Poems (Bartlett & Welford, 1844)"
+edition_year = 1844
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_(Clement_C._Moore).djvu&oldid=12914394 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems (Clement C. Moore).djvu"
+
+[source."ws:The Dial (Volume 69).djvu"]
+edition = "The Dial, vol. 69 (Chicago, The Dial Publishing Company, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Dial_(Volume_69).djvu&oldid=14542128 (Index page fields; scan of the title page linked there)"
+family = "ws:The Dial (Volume 69).djvu"
+
+[source."ws:The Works of the Late Edgar Allan Poe (Volume II).djvu"]
+edition = "Edgar Allan Poe, The Works of the Late Edgar Allan Poe, vol. 2, ed. Rufus Wilmot Griswold, Nathaniel Parker Willis, James Russell Lowell (New York, Blakeman & Mason, 1859)"
+edition_year = 1859
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Works_of_the_Late_Edgar_Allan_Poe_(Volume_II).djvu&oldid=14834166 (Index page fields; scan of the title page linked there)"
+family = "ws:The Works of the Late Edgar Allan Poe (Volume II).djvu"
+
+[source."ws:The poetical works of Matthew Arnold, 1897.djvu"]
+edition = "Matthew Arnold, The Poetical Works of Matthew Arnold (Boston and New York, Thomas Y. Crowell & Company, 1897)"
+edition_year = 1897
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Matthew_Arnold,_1897.djvu&oldid=14750603 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Matthew Arnold, 1897.djvu"
+
+[source."ws:The poetical works of Robert Burns.djvu"]
+edition = "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)"
+edition_year = 1887
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)"
+family = "ws:The poetical works of Robert Burns.djvu"
+
+[source."ws:Works of Edmund Spenser - 1857.djvu"]
+edition = "Edmund Spenser, The Works of Edmund Spenser (Philadelphia, W. P. Hazard, 1857)"
+edition_year = 1857
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Works_of_Edmund_Spenser_-_1857.djvu&oldid=15544027 (Index page fields; scan of the title page linked there)"
+family = "ws:Works of Edmund Spenser - 1857.djvu"
+
+
+# ---- The New Colossus (replaces Carew, plan §3.4 rule 3)
+[source."ws:The poems of Emma Lazarus volume 1.djvu"]
+edition = "Emma Lazarus, The poems of Emma Lazarus, vol. 1 (Boston and New York, Houghton, Mifflin and company, 1889)"
+edition_year = 1889
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_poems_of_Emma_Lazarus_volume_1.djvu&oldid=9364731 (Index page fields; scan of the title page linked there)"
+family = "ws:The poems of Emma Lazarus volume 1.djvu"
+
+[source."ws:New Colossus manuscript Lazarus.jpg"]
+edition = "Emma Lazarus, autograph manuscript of The New Colossus (photograph on Wikimedia Commons, File:New Colossus manuscript Lazarus.jpg)"
+evidence = "https://en.wikisource.org/wiki/Page:New_Colossus_manuscript_Lazarus.jpg/1 (quality 4, validated against the image)"
+family = "ws:New Colossus manuscript Lazarus.jpg (autograph manuscript)"
+note = "Witness only: a manuscript, not a printed edition."
+
+# ---- 2026-12-07 swaps: six light pieces out; women and medieval floors (canon/imports/core-100-swaps2.toml)
+[source."ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu"]
+edition = "Christina Georgina Rossetti, Goblin Market and Other Poems (London & Cambridge, UK, Macmillan & Co., 1862)"
+edition_year = 1862
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Goblin_Market_and_Other_Poems_-_C_G_Rossetti_(1862,_1st_ed).djvu&oldid=16358882 (Index page fields; scan of the title page linked there)"
+family = "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu"
+
+[source."ws:Through the Looking-Glass, and What Alice Found There.djvu"]
+edition = "Lewis Carroll, Through the Looking-Glass, and What Alice Found There (London, MacMillan & Co., 1872)"
+edition_year = 1872
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Through_the_Looking-Glass,_and_What_Alice_Found_There.djvu&oldid=11209957 (Index page fields; scan of the title page linked there)"
+family = "ws:Through the Looking-Glass, and What Alice Found There.djvu"
+
+[source."ws:Poems (Owen, 1920).djvu"]
+edition = "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems (Owen, 1920).djvu"
+
+[source."ws:Lyrics of Lowly Life Dunbar (1896).djvu"]
+edition = "Paul Laurence Dunbar, Lyrics of Lowly Life (New York, Dodd, Mead and Company, 1896)"
+edition_year = 1896
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Lyrics_of_Lowly_Life_Dunbar_(1896).djvu&oldid=12319652 (Index page fields; scan of the title page linked there)"
+family = "ws:Lyrics of Lowly Life Dunbar (1896).djvu"
+
+[source."ws:Flame and Shadow.djvu"]
+edition = "Sara Teasdale, Flame and Shadow (New York, The Macmillan Company, 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Flame_and_Shadow.djvu&oldid=14900823 (Index page fields; scan of the title page linked there)"
+family = "ws:Flame and Shadow.djvu"
+
+[source."ws:The complete poems of Emily Bronte.djvu"]
+edition = "Emily Brontë, The Complete Poems of Emily Brontë, ed. Clement King Shorter (1857-1926), William Robertson Nicoll (1851-1923) (London, Hodder and Stoughton, 1908)"
+edition_year = 1908
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_complete_poems_of_Emily_Bronte.djvu&oldid=13204108 (Index page fields; scan of the title page linked there)"
+family = "ws:The complete poems of Emily Bronte.djvu"
+
+[source."ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf"]
+edition = "The Monthly Magazine, vol. 2 (London, Geo. B. Whittaker, 1826), the pages printing Felicia Hemans's poems"
+edition_year = 1826
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Felicia_Hemans_in_The_Monthly_Magazine_Volume_2_1826.pdf&oldid=11213999 (Index page fields; scan of the title page linked there)"
+family = "ws:Felicia Hemans in The Monthly Magazine Volume 2 1826.pdf"
+
+[source."ws:Poems of William Dunbar (1834) Vol 1.djvu"]
+edition = "William Dunbar, The Poems of William Dunbar, vol. I., ed. David Laing (Edinburgh, 1834)"
+edition_year = 1834
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_of_William_Dunbar_(1834)_Vol_1.djvu&oldid=13318346 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems of William Dunbar (1834) Vol 1.djvu"
+
+[source."ws:Prufrock and Other Observations (1917).djvu"]
+edition = "T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)"
+edition_year = 1917
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+family = "ws:Prufrock and Other Observations (1917).djvu"

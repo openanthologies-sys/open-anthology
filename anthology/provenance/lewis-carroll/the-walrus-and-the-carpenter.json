@@ -1,0 +1,52 @@
+{
+ "poem": "lewis-carroll/the-walrus-and-the-carpenter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Through the Looking-Glass, and What Alice Found There/Chapter IV@4024900#start=%22The%20sun%20was%20shining%20on%20the%20sea%2C&end=They%27d%20eaten%20every%20one.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4024900&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "28eee0a91169cc35d8a8ca3439a28cbaf3602f8da561bf4af61a5cca8489aeca",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/lewis-carroll/the-walrus-and-the-carpenter.1.ws.html",
+  "source": "ws:Through the Looking-Glass, and What Alice Found There.djvu",
+  "edition": "Lewis Carroll, Through the Looking-Glass, and What Alice Found There (London, MacMillan & Co., 1872)",
+  "edition_year": 1872,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Through_the_Looking-Glass,_and_What_Alice_Found_There.djvu&oldid=11209957 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Through the Looking-Glass, and What Alice Found There.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Walrus and the Carpenter",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/92",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/93",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/94",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/95",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/96",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/97",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/98",
+   "Page:Through the Looking-Glass, and What Alice Found There.djvu/99"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Through+the+Looking-Glass%2C+and+What+Alice+Found+There%2FChapter+IV&oldid=4024900"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

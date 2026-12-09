@@ -1,0 +1,38 @@
+{
+ "poem": "jonathan-swift/a-description-of-a-city-shower",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Description of a City Shower@15124876",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15124876&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cc6fa9c84357885e7873cf87ce59f79ff613d066716a8174e299bbfa9b459d61",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/jonathan-swift/a-description-of-a-city-shower.1.ws.html",
+  "source": "ws:Cyclopaedia of English Literature 1844 Volume 1 page 548.djvu",
+  "edition": "Jonathan Swift, A Description of a City Shower, A Description of the Morning, ed. John Robert Chambers (1844)",
+  "edition_year": 1844,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Cyclopaedia_of_English_Literature_1844_Volume_1_page_548.djvu&oldid=15327112 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Cyclopaedia of English Literature 1844 Volume 1 page 548.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Description of a City Shower",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Cyclopaedia of English Literature 1844 Volume 1 page 548.djvu"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Description+of+a+City+Shower&oldid=15124876"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

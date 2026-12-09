@@ -11,7 +11,7 @@ h1, h2, h3, h4 { font-weight: normal; page-break-after: avoid; }
 .titlepage { text-align: center; margin-top: 25%; }
 h1.book-title { font-size: 1.8em; margin: 0 0 0.5em; }
 p.book-subtitle { font-style: italic; margin: 0 0 2em; text-indent: 0; }
-p.book-editor, p.book-count { margin: 0.5em 0; text-indent: 0; }
+p.book-editor, p.book-count, p.book-edition { margin: 0.5em 0; text-indent: 0; }
 
 /* Parts (periods) */
 .part { text-align: center; margin-top: 30%; }
@@ -47,3 +47,16 @@ span.index-detail { font-size: 0.85em; }
 /* Sources */
 p.source-entry { margin: 0 0 0.4em; padding-left: 1.5em; text-indent: -1.5em; text-align: left; }
 span.unverified { font-size: 0.85em; }
+
+/* Poet pages: generated fact line, attributed period quotation, links */
+p.fact-line { text-indent: 0; margin: 0 0 0.8em; }
+blockquote.period-note { margin: 0 1.5em 0.8em; font-size: 0.95em; }
+blockquote.period-note p { text-indent: 0; margin: 0; }
+p.attribution { text-align: right; font-style: italic; margin-top: 0.3em; }
+p.poet-links { font-size: 0.85em; text-indent: 0; margin: 0 0 1.5em; }
+
+/* cover page: the image fills the page */
+section.cover { margin: 0; padding: 0; text-align: center; page-break-after: always; }
+img.cover { max-width: 100%; max-height: 100%; height: auto; }
+p.excerpt-of { font-size: 0.9em; margin: -0.4em 0 0.8em; text-indent: 0; }
+span.lineno { float: right; font-size: 0.75em; color: #666; margin-left: 1em; }

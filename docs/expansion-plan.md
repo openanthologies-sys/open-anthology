@@ -223,6 +223,54 @@ An **adjudication** records, for a substantive difference, which reading stands 
 An agent may draft it with a scan URL; a person accepts it in review. Confirmed transcription
 errors in a source should be reported upstream (PG errata, Wikisource edit).
 
+**Accepted by rule** (owner decision, December 2026). `ebook adjudicate draft` sorts drafts into
+five categories. Two are accepted when drafted. The provenance file records them as
+`accepted_by: "rule"` with the rule name and the date, never under a person's name:
+
+| Category | Meaning | Rule name | Who decides |
+|---|---|---|---|
+| `supported` | Another independent witness reads the copy-text's line exactly, so the difference is this witness's own reading | `independent-witness-agrees` | rule |
+| `spelling` | The same word spelled differently: equal once vowels, doubled letters, a final *e* and *s*/*z* are set aside, where one vowel group contains or reorders the other (*som*/*some*, *chaunt*/*chant*, *Langour*/*Languor*). A different consonant or vowel is a different form (*shall*/*shalt*, *hath*/*has*, *sing*/*sang*, *the*/*thy*), and so is a pair of short grammatical words (*on*/*one*) | `same-word-spelling` | rule |
+| `variant` | Any other difference in wording | `copy-text-stands` (rule 2 below) | rule, once the copy-text's rung is recorded |
+| `check-scan` | Every other witness differs from the copy-text at this point | `copy-text-stands` when the scan agrees (rule 4) | agent sorts against the scan; owner confirms probable transcription errors |
+| `version` | The witness prints another version of the poem (more than a quarter of the lines differ) | `copy-text-stands` (rule 2 below) | rule, once the copy-text's rung is recorded |
+
+**Variation is settled by rule; the owner confirms only transcription errors** (owner decision,
+December 2026, given through the planning session). The owner will confirm against a scan whether a
+transcription matches the printed page, but does not adjudicate textual or spelling variation.
+These five rules settle it:
+
+1. **Which edition is the copy-text.** Prefer, in order: (a) the latest edition of the poet's own work
+   published in the poet's lifetime; (b) for work first printed after the poet's death, the first
+   collected edition by a named editor; (c) a standard edition of the poet published by 1930
+   (Oxford, Cambridge, Globe, Aldine and the like); (d) The Oxford Book of English Verse; (e) any
+   other anthology. Song books, hymnals and school readers are never the copy-text when anything
+   higher exists. Each poem's rung is recorded in `canon/copy-text-rungs.toml`, with what was
+   searched for the rungs above it. The status report prints it.
+2. **The copy-text stands.** Once the copy-text is on the highest rung available, every `variant`
+   and `version` difference is settled in its favour by rule `copy-text-stands`: wording, spelling,
+   punctuation, stanza order and omitted stanzas alike. The witness readings stay in provenance;
+   the owner is not asked. Dialect and period spelling are never modernised.
+3. **Re-point before rule 2.** A copy-text on a low rung, or one with no scan, is moved up first,
+   and then rule 2 clears the rest. If no source on rungs (a) to (d) can be located, the poem is
+   replaced in the selection rather than left pending. Replacements are made by `override` in
+   `canon/core-selection.csv` and recorded with their reason in `canon/selection-swaps.toml`.
+4. **`check-scan` rows are the only ones for the owner.** Every witness disagrees with the
+   copy-text there, so the question is only whether the transcription matches the printed page.
+   An agent looks at each scan page first and sorts the row. If the scan agrees with the
+   transcription, the row is a true reading of the edition and rule 2 settles it, recorded with
+   `scan_checked` (the page URL). If the scan disagrees, the row goes to the owner in
+   `ebook adjudicate ui` with the agent's reading of the scan shown, given as the witness reading it
+   matches, and the owner answers yes or no. The corrected word is copied from a witness by code,
+   never typed. Rows whose copy-text has no scan cannot be sorted; rule 3 applies to those poems.
+   The agent's sorting is recorded in `canon/scan-checks.toml` (verdict, page, and for a
+   disagreement the witness reading the page prints); `adjudicate draft` applies it. An adopted
+   reading replaces the transcription's words only: the copy-text's punctuation around them stays.
+5. **No second witness.** First look in another family: a scan-backed Wikisource edition against a
+   Project Gutenberg edition, or Literature in Context. If none exists, a copy-text that is a
+   Wikisource transclusion at quality 4 on every page (validated: two proofreaders against the scan)
+   counts as level 2 on its own, recorded as `basis = "validated-scan"`.
+
 The report (`build/verification.html` and a summary in the terminal) lists only poems that need a
 human: unresolved substantive differences, poems with one source, failed locators.
 
@@ -232,7 +280,7 @@ human: unresolved substantive differences, poems with one source, failed locator
 |---|---|
 | 0 | One transcription, no proofreading known. Never ships in a release. |
 | 1 | Copy-text comes from a proofread source (Standard Ebooks, Distributed Proofreaders via PG, Wikisource quality 3 or 4). |
-| 2 | Level 1, and a second **independent** transcription agrees on every word, or every substantive difference is adjudicated. |
+| 2 | Level 1, and a second **independent** transcription agrees on every word, or every substantive difference is adjudicated. Where no independent witness exists, a Wikisource copy-text validated (quality 4) on every page counts on its own (`basis = "validated-scan"`, §3.4 rule 5). |
 | 3 | Level 2, and the text has been checked against a scan of the named edition: either the copy-text is a Wikisource transclusion at quality 4, or a person compared it with the page image and the provenance file records who, when and which image. |
 
 Independence matters. Standard Ebooks, PoetryDB and the Gutenberg Poetry Corpus mostly descend
@@ -243,7 +291,36 @@ OCR against either. The provenance file states the family of every witness.
 Release gates: nothing at level 0; core tier at level 2 or better; the Sources page prints each
 poem's level and its copy-text edition.
 
+**First release of about 500** (owner decision, 2026-12-07): the poems outside the core tier ship
+at level 1 or better (a proofread copy-text from a named edition, with a sourced year); the core
+tier stays at level 2 or better. Selection: `canon/first-500-selection.csv`, built from the core
+by `canon/first-500-overrides.toml`; edition: `selections/first-500.toml`.
+
+**Collated copy-texts** (owner request to loosen the tightest rules without risk to public-domain
+status, 2026-12-08): a copy-text with no known proofreading is level 1 when an independent
+transcription (another print edition, or another family) agrees with it on every word, or every
+substantive difference is adjudicated (`basis = "collated"`). The agreement is counted once: it
+does not also make the poem level 2. Rights rules are unchanged. Also: Project Gutenberg reissues
+dropped the producers' credit from many files; the superseded copy in the mirror's `old/`
+directory is read for a Distributed Proofreaders credit.
+
+**Named edition and year** (owner decision, December 2026). A poem ships only with a named
+copy-text edition (`edition`, `edition_year`) and a sourced first-publication year (`published`,
+`pub_evidence`). Either of these counts as the named edition:
+
+- the print edition a Project Gutenberg file names in its header or on its transcribed title page;
+- the one source a Standard Ebooks colophon gives for the poem. A collection listing several
+  scans without saying which one the poem follows does not name an edition.
+
+When no first-publication year is sourced (Wikidata P577 with a QID, or a printed imprint), the
+year on that edition's title page is used as an upper bound: `published` is that year and
+`pub_evidence` reads `by YEAR: title page of the copy-text edition, <evidence>`. The status report
+(docs/core-100-report.md) records which kind of evidence each poem's year uses.
+
 ### 3.6 Which source to prefer as copy-text
+
+The edition comes first: §3.4 rule 1 ranks editions. Among transcriptions of editions on the
+same rung, prefer:
 
 1. Standard Ebooks, when the poet is covered (cleanest structure; note its house modernizations).
 2. A scan-backed Wikisource text from a named edition at quality 3 or 4.

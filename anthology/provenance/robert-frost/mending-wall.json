@@ -1,0 +1,79 @@
+{
+ "poem": "robert-frost/mending-wall",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Collected Poems of Robert Frost (1930)/Mending Wall@16154907#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%98Good%20fences%20make%20good%20neighbours.%E2%80%99&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16154907&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d4100af08518955bf9d1f291d0ebe57eb12240b3a4aa1a93a11b78bb3bd0df9f",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/mending-wall.1.ws.html",
+  "source": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "edition": "Robert Frost, Collected Poems of Robert Frost (Henry Holt and Company, 1930)",
+  "edition_year": 1930,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Robert_Frost_-_Collected_Poems_(1930).pdf&oldid=16178392 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Robert Frost - Collected Poems (1930).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Mending Wall",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Robert Frost - Collected Poems (1930).pdf/66"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Collected+Poems+of+Robert+Frost+%281930%29%2FMending+Wall&oldid=16154907"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%9CGood%20fences%20make%20good%20neighbors.%E2%80%9D&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/robert-frost/mending-wall.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    11,
+    11
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:65807#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%9CGood%20fences%20make%20good%20neighbors.%E2%80%9D&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/robert-frost/mending-wall.3.pg.txt",
+   "source": "pg:65807",
+   "edition": "",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    11,
+    11
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:58992, pg:65807",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

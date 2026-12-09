@@ -1,0 +1,38 @@
+{
+ "poem": "emily-dickinson/im-nobody-who-are-you",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poems of Emily Dickinson/I'm nobody! Who are you?@16263658#start=I%20%E2%80%99M%20nobody%21%20Who%20are%20you%3F&end=To%20an%20admiring%20bog%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16263658&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f20ab7d4e1fc9b4e685ae0cde2cc157a72a9a4cd07565318030d6edfa05307ed",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/emily-dickinson/im-nobody-who-are-you.1.ws.html",
+  "source": "ws:The complete poems of Emily Dickinson, (IA completepoemsofe00dick 1).pdf",
+  "edition": "Emily Dickinson, The Complete Poems of Emily Dickinson (Boston, Little, Brown, and Company, 1924)",
+  "edition_year": 1924,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poems_of_Emily_Dickinson,_(IA_completepoemsofe00dick_1).pdf&oldid=16493483 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poems of Emily Dickinson, (IA completepoemsofe00dick 1).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "I’m nobody! Who are you?",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The complete poems of Emily Dickinson, (IA completepoemsofe00dick 1).pdf/37"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poems+of+Emily+Dickinson%2FI%27m+nobody%21+Who+are+you%3F&oldid=16263658"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

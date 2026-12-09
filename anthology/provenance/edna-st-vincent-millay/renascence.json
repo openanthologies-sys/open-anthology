@@ -1,0 +1,81 @@
+{
+ "poem": "edna-st-vincent-millay/renascence",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:59167#start=All%20I%20could%20see%20from%20where%20I%20stood&end=Will%20cave%20in%20on%20him%20by%20and%20by.&title=_Renascence_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/9/1/6/59167/59167-0.txt",
+  "sha256": "57f729dc620a2eebd7bc3c5da98b84079b5160703f204ca70731bb25f173ca76",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/edna-st-vincent-millay/renascence.1.pg.txt",
+  "source": "pg:59167",
+  "edition": "Poems by Edna St. Vincent Millay ❦ London Martin Secker 1923",
+  "edition_year": 1923,
+  "edition_evidence": "PG #59167 transcribed title page (lines copied): Poems _by_ / Edna St. Vincent Millay / ❦ / London / Martin Secker / 1923",
+  "family": "pg:59167",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "title": "Renascence",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:109#start=All%20I%20could%20see%20from%20where%20I%20stood&end=Will%20cave%20in%20on%20him%20by%20and%20by.&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/109/109-0.txt",
+   "sha256": "303519d6b733a5902003cf83408f3ad6af97c0bd36f1081c439f512a9e9cbfce",
+   "excerpt": "sources/excerpts/edna-st-vincent-millay/renascence.2.pg.txt",
+   "source": "pg:109",
+   "edition": "",
+   "family": "pg:109",
+   "independent": true,
+   "lines": [
+    214,
+    214
+   ],
+   "identical_lines": 204,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "134:multi-coloured,->multi-colored,",
+     "copy_line": 134,
+     "witness_line": 134,
+     "copy": "multi-coloured,",
+     "witness": "multi-colored,",
+     "copy_text": "O, multi-coloured, multiform,",
+     "witness_text": "O, multi-colored, multiform,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:109#start=All%20I%20could%20see%20from%20where%20I%20stood&end=Will%20cave%20in%20on%20him%20by%20and%20by.&occurrence=2",
+   "difference": "134:multi-coloured,->multi-colored,",
+   "category": "spelling",
+   "copy": "multi-coloured,",
+   "witness_reading": "multi-colored,",
+   "copy_text": "O, multi-coloured, multiform,",
+   "witness_text": "O, multi-colored, multiform,",
+   "proposal": "copy",
+   "reason": "spelling only: 'multi-coloured,' in the copy-text edition, 'multi-colored,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "level 2: agrees with pg:109"
+ ]
+}

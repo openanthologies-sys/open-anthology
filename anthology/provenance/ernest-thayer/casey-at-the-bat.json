@@ -1,0 +1,43 @@
+{
+ "poem": "ernest-thayer/casey-at-the-bat",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Famous Single Poems/Casey at the Bat@13794683#start=The%20outlook%20wasn%27t%20brilliant%20for%20the%20Mudville%20nine%20that%20day%3A&end=But%20there%20is%20no%20joy%20in%20Mudville%E2%80%94great%20Casey%20has%20struck%20out.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13794683&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "17f845c36ac7ba6200823355e83fecf39375ad79119d7d1ae9e41117b2844980",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/ernest-thayer/casey-at-the-bat.1.ws.html",
+  "source": "ws:Famous Single Poems (1924).djvu",
+  "edition": "Burton Egbert Stevenson, Famous Single Poems And the Controversies Which Have Raged Around Them (London, G.G. Harrap & Co. Ltd., 1924)",
+  "edition_year": 1924,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Famous_Single_Poems_(1924).djvu&oldid=12913950 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Famous Single Poems (1924).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Casey at the Bat",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Famous Single Poems (1924).djvu/113",
+   "Page:Famous Single Poems (1924).djvu/114",
+   "Page:Famous Single Poems (1924).djvu/115",
+   "Page:Famous Single Poems (1924).djvu/116"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Famous+Single+Poems%2FCasey+at+the+Bat&oldid=13794683"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

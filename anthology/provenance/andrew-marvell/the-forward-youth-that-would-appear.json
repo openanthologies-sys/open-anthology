@@ -1,0 +1,126 @@
+{
+ "poem": "andrew-marvell/the-forward-youth-that-would-appear",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@66-69#start=The%20forward%20youth%20that%20would%20appear%2C&end=A%20power%2C%20must%20it%20maintain.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D66+to%3D69+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "80c4c7c3df8335169ae6bed01827c9ffc802f97614fdd96c5e853da021738c03",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/andrew-marvell/the-forward-youth-that-would-appear.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The forward youth that would appear",
+  "title_source": "first line",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/66",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/67",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/68",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/69"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/66"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20forward%20youth%20that%20would%20appear&end=A%20power%2C%20must%20it%20maintain.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/andrew-marvell/the-forward-youth-that-would-appear.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    120,
+    120
+   ],
+   "identical_lines": 85,
+   "accidental_lines": 33,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "52:Carisbrook’s->Caresbrooke’s",
+     "copy_line": 52,
+     "witness_line": 52,
+     "copy": "Carisbrook’s",
+     "witness": "Caresbrooke’s",
+     "copy_text": "To Carisbrook’s narrow case;",
+     "witness_text": "To Caresbrooke’s narrow case;",
+     "status": "open"
+    },
+    {
+     "key": "93:does->doth",
+     "copy_line": 93,
+     "witness_line": 93,
+     "copy": "does",
+     "witness": "doth",
+     "copy_text": "She, having kill’d, no more does search",
+     "witness_text": "She, having kill’d, no more doth search",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=The%20forward%20youth%20that%20would%20appear%2C&end=A%20power%2C%20must%20it%20maintain.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/andrew-marvell/the-forward-youth-that-would-appear.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    120,
+    120
+   ],
+   "identical_lines": 114,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->he",
+     "copy_line": null,
+     "witness_line": 31,
+     "copy": "",
+     "witness": "he",
+     "copy_text": "(As if his highest plot",
+     "witness_text": "(As if he his highest plot",
+     "status": "open"
+    },
+    {
+     "key": "93:does->doth",
+     "copy_line": 93,
+     "witness_line": 93,
+     "copy": "does",
+     "witness": "doth",
+     "copy_text": "She, having kill’d, no more does search",
+     "witness_text": "She, having kill’d, no more doth search",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

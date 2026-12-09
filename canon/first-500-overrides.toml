@@ -1,0 +1,46 @@
+# Overrides for the first release of about 500 (`ebook canon choose -n 500 --out
+# canon/first-500-selection.csv --overrides canon/first-500-overrides.toml`).
+# Every work of the Core 100 is in it; the chooser fills the rest from scores and floors.
+extends = "canon/core-selection.csv"
+
+[[exclude]]
+work = "thomas-carew/the-unfading-beauty"
+why = "Owner's decision on the core (2026-12-07, canon/selection-swaps.toml): the only copy-texts print two of Carew's three stanzas under an anthologist's title, and no Carew edition is on Wikisource or Project Gutenberg. Kept out of the first 500 for the same reason."
+
+[[exclude]]
+work = "rupert-brooke/the-soldier"
+why = "The same poem as the core's rupert-brooke/v-the-soldier (both indexes list it, under different titles); its import overwrote the core file, which was restored."
+
+# Selection errors found while importing the Victorian batch (2026-12-07): not English verse, or
+# credited to the wrong person in the Wikidata data the chooser read.
+[[exclude]]
+work = "oscar-wilde/the-portrait-of-mr-w-h"
+why = "A prose story, not a poem."
+
+[[exclude]]
+work = "james-bright/the-phoenix"
+why = "The Old English poem, credited to the editor of an Anglo-Saxon reader, not its (anonymous) poet."
+
+[[exclude]]
+work = "james-bright/the-battle-of-maldon"
+why = "The Old English poem, credited to the editor of an Anglo-Saxon reader, not its (anonymous) poet."
+
+[[exclude]]
+work = "antanas-baranauskas/the-forest-of-anyksciai"
+why = "Composed in Lithuanian, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "mirza-fatali-akhundov/eastern-poem-on-the-death-of-pushkin"
+why = "Composed in Persian, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "muhammad-iqbal/lab-pe-aati-hai-dua"
+why = "Composed in Urdu, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "konstantinos-p-cavafy/kaisarion"
+why = "Composed in Greek, not English (plan §1.1: poems composed in English)."
+
+[[exclude]]
+work = "laxmi-prasad-devkota/pagal"
+why = "Composed in Nepali, not English (plan §1.1: poems composed in English)."

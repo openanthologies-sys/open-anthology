@@ -1,0 +1,30 @@
+{
+ "poem": "james-whitcomb-riley/the-raggedy-man",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9777#start=O%20The%20Raggedy%20Man%21%20He%20works%20fer%20Pa%3B&end=Raggedy%21%20Raggedy%21%20Raggedy%20Man%21&end_occurrence=4&title=THE%20RAGGEDY%20MAN",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/7/7/9777/9777.txt",
+  "sha256": "b0cebda9d5d4e6e264702d886bae21d5b4640dfc9878e0fb510664c2509ba45d",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/james-whitcomb-riley/the-raggedy-man.1.pg.txt",
+  "source": "pg:9777",
+  "edition": "James Whitcomb Riley, Riley Child-Rhymes, with Hoosier pictures by Will Vawter (copyright 1890, 1896, 1898 and 1905)",
+  "edition_year": 1905,
+  "edition_evidence": "PG #9777 transcribed title page (lines copied): RILEY / CHILD-RHYMES / James Whitcomb Riley / WITH HOOSIER PICTURES BY / Will Vawter / Copyright 1890, 1896, 1898 and 1905",
+  "family": "pg:9777",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Maria Cecilia Lim and PG Distributed Proofreaders')",
+  "title": "The Raggedy Man",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Maria Cecilia Lim and PG Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

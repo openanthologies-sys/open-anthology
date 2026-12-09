@@ -1,0 +1,114 @@
+{
+ "poem": "robert-browning/home-thoughts-from-abroad",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Bells and Pomegranates, Second Series/Home-Thoughts, from Abroad@16360991#start=Oh%2C%20to%20be%20in%20England&end=%E2%80%94Far%20brighter%20than%20this%20gaudy%20melon-flower%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16360991&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9a0cde5f25f0a26586c320a2d527bdd6dd7f47ccaabbdc09235f03d79b12c19a",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-browning/home-thoughts-from-abroad.1.ws.html",
+  "source": "ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf",
+  "edition": "Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)",
+  "edition_year": 1897,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Bells_And_Pomegranates_Second_Series_(IA_in.ernet.dli.2015.123086).pdf&oldid=16358943 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Home-Thoughts, from Abroad",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Bells And Pomegranates Second Series (IA in.ernet.dli.2015.123086).pdf/122"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Bells+and+Pomegranates%2C+Second+Series%2FHome-Thoughts%2C+from+Abroad&oldid=16360991"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=Oh%2C%20to%20be%20in%20England&end=--Far%20brighter%20than%20this%20gaudy%20melon-flower%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-browning/home-thoughts-from-abroad.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:who->whoever",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "who",
+     "witness": "whoever",
+     "copy_text": "And who wakes in England",
+     "witness_text": "And whoever wakes in England",
+     "status": "accepted"
+    },
+    {
+     "key": "17:are->look",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "are",
+     "witness": "look",
+     "copy_text": "And though the fields are rough with hoary dew,",
+     "witness_text": "And though the fields look rough with hoary dew,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=Oh%2C%20to%20be%20in%20England&end=--Far%20brighter%20than%20this%20gaudy%20melon-flower%21",
+   "difference": "3:who->whoever",
+   "category": "variant",
+   "copy": "who",
+   "witness_reading": "whoever",
+   "copy_text": "And who wakes in England",
+   "witness_text": "And whoever wakes in England",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:2621#start=Oh%2C%20to%20be%20in%20England&end=--Far%20brighter%20than%20this%20gaudy%20melon-flower%21",
+   "difference": "17:are->look",
+   "category": "variant",
+   "copy": "are",
+   "witness_reading": "look",
+   "copy_text": "And though the fields are rough with hoary dew,",
+   "witness_text": "And though the fields look rough with hoary dew,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Bells and Pomegranates, Second Series, ed. Thomas James Wise (London, Ward, Lock & Company, Ltd., 1897)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ABells_And_Pomegranates_Second_Series_%28IA_in.ernet.dli.2015.123086%29.pdf/122",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "owner",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:2621"
+ ]
+}

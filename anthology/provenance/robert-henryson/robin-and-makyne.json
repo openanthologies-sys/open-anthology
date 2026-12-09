@@ -1,0 +1,362 @@
+{
+ "poem": "robert-henryson/robin-and-makyne",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:38416#start=Robene%20sat%20on%20gud%20grene%20hill%2C&end=Amang%20the%20holtis%20hair.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/4/1/38416/38416-8.txt",
+  "sha256": "a9c05c3332529abb7cc97d14ec9f292c981cb90cf70aeb3cac7da3b74803d538",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/robert-henryson/robin-and-makyne.1.pg.txt",
+  "source": "pg:38416",
+  "edition": "ENGLISH AND SCOTTISH / BALLADS. / EDITED BY / FRANCIS JAMES CHILD. / VOLUME IV. / BOSTON: / LITTLE, BROWN AND COMPANY. / M.DCCC.LX.",
+  "edition_year": 1860,
+  "edition_evidence": "PG #38416 transcribed title page (line copied): M.DCCC.LX.",
+  "family": "pg:38416",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "title": "Robin and Makyne",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Be%20patient%20and%20previe.%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-henryson/robin-and-makyne.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    128,
+    24
+   ],
+   "identical_lines": 0,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:Robene->Robin",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "Robene",
+     "witness": "Robin",
+     "copy_text": "Robene sat on gud grene hill,",
+     "witness_text": "Robin sat on gude green hill,",
+     "status": "open"
+    },
+    {
+     "key": "1:gud grene->gude green",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "gud grene",
+     "witness": "gude green",
+     "copy_text": "Robene sat on gud grene hill,",
+     "witness_text": "Robin sat on gude green hill,",
+     "status": "open"
+    },
+    {
+     "key": "2:Keipand->Kepand",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Keipand",
+     "witness": "Kepand",
+     "copy_text": "Keipand a flok of fie:",
+     "witness_text": "Kepand a flock of fe:",
+     "status": "open"
+    },
+    {
+     "key": "2:flok->flock",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "flok",
+     "witness": "flock",
+     "copy_text": "Keipand a flok of fie:",
+     "witness_text": "Kepand a flock of fe:",
+     "status": "open"
+    },
+    {
+     "key": "2:fie:->fe:",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "fie:",
+     "witness": "fe:",
+     "copy_text": "Keipand a flok of fie:",
+     "witness_text": "Kepand a flock of fe:",
+     "status": "open"
+    },
+    {
+     "key": "4:“Robene, thow->‘Robin, thou",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "“Robene, thow",
+     "witness": "‘Robin, thou",
+     "copy_text": "“Robene, thow rew on me;",
+     "witness_text": "‘Robin, thou rew on me:",
+     "status": "open"
+    },
+    {
+     "key": "5:thé->thee",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "thé",
+     "witness": "thee",
+     "copy_text": "I haif thé luvit, lowd and still,",
+     "witness_text": "I haif thee luvit, loud and still,",
+     "status": "open"
+    },
+    {
+     "key": "5:lowd->loud",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "lowd",
+     "witness": "loud",
+     "copy_text": "I haif thé luvit, lowd and still,",
+     "witness_text": "I haif thee luvit, loud and still,",
+     "status": "open"
+    },
+    {
+     "key": "6:two->twa",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "two",
+     "witness": "twa",
+     "copy_text": "Thir yeiris two or thré;",
+     "witness_text": "Thir yeiris twa or thre;",
+     "status": "open"
+    },
+    {
+     "key": "7:thow->thou",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "thow",
+     "witness": "thou",
+     "copy_text": "My dule in dern bot gif thow dill,",
+     "witness_text": "My dule in dern bot gif thou dill,",
+     "status": "open"
+    },
+    {
+     "key": "8:Doutles bot->Doutless but",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "Doutles bot",
+     "witness": "Doutless but",
+     "copy_text": "Doutles bot dreid I dé.”",
+     "witness_text": "Doutless but dreid I de.’",
+     "status": "open"
+    },
+    {
+     "key": "9:Robene->Robin",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Robene",
+     "witness": "Robin",
+     "copy_text": "Robene answerit, “Be the rude,",
+     "witness_text": "Robin answerit ‘By the Rude",
+     "status": "open"
+    },
+    {
+     "key": "9:“Be->‘By",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "“Be",
+     "witness": "‘By",
+     "copy_text": "Robene answerit, “Be the rude,",
+     "witness_text": "Robin answerit ‘By the Rude",
+     "status": "open"
+    },
+    {
+     "key": "10:lufe->luve",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "lufe",
+     "witness": "luve",
+     "copy_text": "Na thing of lufe I knaw,",
+     "witness_text": "Na thing of luve I knaw,",
+     "status": "open"
+    },
+    {
+     "key": "11:Bot->But",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "Bot",
+     "witness": "But",
+     "copy_text": "Bot keipis my scheip undir yone wud;",
+     "witness_text": "But keipis my scheip undir yon wud:",
+     "status": "open"
+    },
+    {
+     "key": "11:yone->yon",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "yone",
+     "witness": "yon",
+     "copy_text": "Bot keipis my scheip undir yone wud;",
+     "witness_text": "But keipis my scheip undir yon wud:",
+     "status": "open"
+    },
+    {
+     "key": "12:thay->they",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "thay",
+     "witness": "they",
+     "copy_text": "Lo quhair thay raik on raw.",
+     "witness_text": "Lo, quhair they raik on raw.",
+     "status": "open"
+    },
+    {
+     "key": "13:hes->has",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "hes",
+     "witness": "has",
+     "copy_text": "Quhat hes marrit thé in thy mude,",
+     "witness_text": "Quhat has marrit thee in thy mude,",
+     "status": "open"
+    },
+    {
+     "key": "13:thé->thee",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "thé",
+     "witness": "thee",
+     "copy_text": "Quhat hes marrit thé in thy mude,",
+     "witness_text": "Quhat has marrit thee in thy mude,",
+     "status": "open"
+    },
+    {
+     "key": "14:thow schaw;->thou shaw;",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "thow schaw;",
+     "witness": "thou shaw;",
+     "copy_text": "Makyne, to me thow schaw;",
+     "witness_text": "Makyne, to me thou shaw;",
+     "status": "open"
+    },
+    {
+     "key": "15:love,->luve,",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "love,",
+     "witness": "luve,",
+     "copy_text": "Or quhat is love, or to be lude?",
+     "witness_text": "Or quhat is luve, or to be lude?",
+     "status": "open"
+    },
+    {
+     "key": "16:Faine wald->Fain wad",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "Faine wald",
+     "witness": "Fain wad",
+     "copy_text": "Faine wald I leir that law.”",
+     "witness_text": "Fain wad I leir that law.’",
+     "status": "open"
+    },
+    {
+     "key": "17:gife thow->gif thou",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "gife thow",
+     "witness": "gif thou",
+     "copy_text": "“At luvis lair gife thow will leir,",
+     "witness_text": "‘At luvis lair gif thou will leir",
+     "status": "open"
+    },
+    {
+     "key": "19:kynd, courtas,->heynd, courtass,",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "kynd, courtas,",
+     "witness": "heynd, courtass,",
+     "copy_text": "Be kynd, courtas, and fair of feir,",
+     "witness_text": "Be heynd, courtass, and fair of feir,",
+     "status": "open"
+    },
+    {
+     "key": "20:fré. Sé->free: So",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "fré. Sé",
+     "witness": "free: So",
+     "copy_text": "Wyse, hardy, and fré.",
+     "witness_text": "Wyse, hardy, and free:",
+     "status": "open"
+    },
+    {
+     "key": "21:denger->danger",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "denger",
+     "witness": "danger",
+     "copy_text": "Sé that no denger do thé deir,",
+     "witness_text": "So that no danger do thee deir",
+     "status": "open"
+    },
+    {
+     "key": "21:thé->thee",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "thé",
+     "witness": "thee",
+     "copy_text": "Sé that no denger do thé deir,",
+     "witness_text": "So that no danger do thee deir",
+     "status": "open"
+    },
+    {
+     "key": "22:thow->thou",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "thow",
+     "witness": "thou",
+     "copy_text": "Quhat dule in dern thow dré;",
+     "witness_text": "Quhat dule in dern thou dre;",
+     "status": "open"
+    },
+    {
+     "key": "23:thé->thee",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "thé",
+     "witness": "thee",
+     "copy_text": "Preiss thé with pane at all poweir,",
+     "witness_text": "Preiss thee with pain at all poweir",
+     "status": "open"
+    },
+    {
+     "key": "23:pane->pain",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "pane",
+     "witness": "pain",
+     "copy_text": "Preiss thé with pane at all poweir,",
+     "witness_text": "Preiss thee with pain at all poweir",
+     "status": "open"
+    },
+    {
+     "key": "25:Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in certaine, Quhat makis thé this wanrufe; The weddir is fair, and I am fane, My scheip gois haill aboif, And we wald play us in this plane, They wald us bayth reproif.” “Robene, tak tent unto my taill, And wirk all as I reid, And thow sall haif my hairt all haill, Eik and my madinheid. Sen God sendis bute for baill, And for murning remeid, I dern with thé bot gif I daill, Dowbtles I am bot deid.” “Makyne, to morne this ilka tyde, And ye will meit me heir; Perventure my scheip ma gang besyd, Quhyll we haif liggit full neir: Bot maugre haif I, and I byd, Fra they begin to steir; Quhat lyis on hairt I will nocht hyd; Makyne, than mak gud cheir.” “Robene, thou reivis me roiss and rest; I luve bot thé allone.” “Makyne, adew, the sone gois west, The day is neirhand gone.” “Robene, in dule I am so drest, That lufe will be my bone.” “Ga lufe, Makyne, quhair evir thou list, For leman I lue none.” “Robene, I stand in sic a style, I sicht, and that full sair.” “Makyne, I haif bene heir this quyle: At hame God gif I wair!” “My hinny, Robene, talk ane quhyle, Gif thou wilt do na mair.” “Makyne, sum uthir man begyle, For hamewart I will fair.” Robene on his wayis went, As licht as leif of tré; Makyne murnit in her intent, And trowd him nevir to sé. Robene brayd attour the bent; Than Makyne cryit on hie, “Now ma thow sing, for I am schent! Quhat alis lufe with me?” Makyne went hame withouttin faill, Full werry eftir cowth weip: Than Robene in a ful fair daill Assemblit all his scheip. Be that sum parte of Makyne’s ail Out throw his hairt cowd creip; He followit hir fast thair till assail, And till her tuke gude keep. “Abyd, abyd, thou fair Makyne, A word for ony thing; For all my luve it sall be thyne, Withouttin departing. All haill! thy harte for till haif myne, Is all my cuvating; My scheip to morn, quhill houris nyne, Will neid of no keping.” “Robene, thou hes hard soung and say, In gestis and storeis auld, The man that will not quhen he may, Sall haif nocht quhen he wald. I pray to Jesu every day, Mot eik thair cairis cauld, That first preissis with thé to play, Be firth, forrest, or fawld.” “Makyne, the nicht is soft and dry, The wedder is warme and fair, And the grene woud rycht neir us by To walk attour all quhair: Thair ma na janglour us espy, That is to lufe contrair; Thairin, Makyne, bath ye and I, Unsene we ma repair.” “Robene, that warld is all away, And quyt brocht till ane end, And nevir again thereto, perfay, Sall it be as thou wend; For of my pane thou maide it play, And all in vane I spend: As thou hes done, sa sall I say, Murne on, I think to mend.” “Makyne, the howp of all my heill, My hairt on thé is sett, And evir mair to thé be leill, Quhile I may leif but lett; Nevir to faill, as utheris faill, Quhat grace that evir I gett.” “Robene, with thé I will not deill; Adew, for thus we mett.” Makyne went hame blyth anewche, Attoure the holtis hair; Robene murnit, and Makyne lewche; Scho sang, he sichit sair: And so left him, bayth wo and wreuch, In dolour and in cair, Kepand his hird under a huche, Amang the holtis hair.->",
+     "copy_line": 25,
+     "witness_line": null,
+     "copy": "Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in certaine, Quhat makis thé this wanrufe; The weddir is fair, and I am fane, My scheip gois haill aboif, And we wald play us in this plane, They wald us bayth reproif.” “Robene, tak tent unto my taill, And wirk all as I reid, And thow sall haif my hairt all haill, Eik and my madinheid. Sen God sendis bute for baill, And for murning remeid, I dern with thé bot gif I daill, Dowbtles I am bot deid.” “Makyne, to morne this ilka tyde, And ye will meit me heir; Perventure my scheip ma gang besyd, Quhyll we haif liggit full neir: Bot maugre haif I, and I byd, Fra they begin to steir; Quhat lyis on hairt I will nocht hyd; Makyne, than mak gud cheir.” “Robene, thou reivis me roiss and rest; I luve bot thé allone.” “Makyne, adew, the sone gois west, The day is neirhand gone.” “Robene, in dule I am so drest, That lufe will be my bone.” “Ga lufe, Makyne, quhair evir thou list, For leman I lue none.” “Robene, I stand in sic a style, I sicht, and that full sair.” “Makyne, I haif bene heir this quyle: At hame God gif I wair!” “My hinny, Robene, talk ane quhyle, Gif thou wilt do na mair.” “Makyne, sum uthir man begyle, For hamewart I will fair.” Robene on his wayis went, As licht as leif of tré; Makyne murnit in her intent, And trowd him nevir to sé. Robene brayd attour the bent; Than Makyne cryit on hie, “Now ma thow sing, for I am schent! Quhat alis lufe with me?” Makyne went hame withouttin faill, Full werry eftir cowth weip: Than Robene in a ful fair daill Assemblit all his scheip. Be that sum parte of Makyne’s ail Out throw his hairt cowd creip; He followit hir fast thair till assail, And till her tuke gude keep. “Abyd, abyd, thou fair Makyne, A word for ony thing; For all my luve it sall be thyne, Withouttin departing. All haill! thy harte for till haif myne, Is all my cuvating; My scheip to morn, quhill houris nyne, Will neid of no keping.” “Robene, thou hes hard soung and say, In gestis and storeis auld, The man that will not quhen he may, Sall haif nocht quhen he wald. I pray to Jesu every day, Mot eik thair cairis cauld, That first preissis with thé to play, Be firth, forrest, or fawld.” “Makyne, the nicht is soft and dry, The wedder is warme and fair, And the grene woud rycht neir us by To walk attour all quhair: Thair ma na janglour us espy, That is to lufe contrair; Thairin, Makyne, bath ye and I, Unsene we ma repair.” “Robene, that warld is all away, And quyt brocht till ane end, And nevir again thereto, perfay, Sall it be as thou wend; For of my pane thou maide it play, And all in vane I spend: As thou hes done, sa sall I say, Murne on, I think to mend.” “Makyne, the howp of all my heill, My hairt on thé is sett, And evir mair to thé be leill, Quhile I may leif but lett; Nevir to faill, as utheris faill, Quhat grace that evir I gett.” “Robene, with thé I will not deill; Adew, for thus we mett.” Makyne went hame blyth anewche, Attoure the holtis hair; Robene murnit, and Makyne lewche; Scho sang, he sichit sair: And so left him, bayth wo and wreuch, In dolour and in cair, Kepand his hird under a huche, Amang the holtis hair.",
+     "witness": "",
+     "copy_text": "Robene answerit her agane:",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Simon Gardner, Dianna Adair, Louise Davies and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by the Digital & Multimedia Center, Michigan State University Libraries.)')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

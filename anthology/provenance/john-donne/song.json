@@ -1,0 +1,106 @@
+{
+ "poem": "john-donne/song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-donne_poetry#song-1?file=text%2Fsongs-and-sonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/text/songs-and-sonnets.xhtml",
+  "sha256": "cd3f05b63dcfc299e374eb3277ec46497d7e56fd2737f77cdf76646e8045c845",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-donne/song.1.se.xml",
+  "source": "se:john-donne_poetry",
+  "edition": "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)",
+  "edition_year": 1912,
+  "edition_evidence": "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)",
+  "family": "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Song",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/poemsofjohndonne01donn_1",
+   "https://archive.org/details/poemswithelegie00chamgoog",
+   "https://archive.org/details/poemswithelegie01chamgoog"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Go%20and%20catch%20a%20falling%20star%2C&end=False%2C%20ere%20I%20come%2C%20to%20two%20or%20three.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/john-donne/song.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    27,
+    27
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=Go%20and%20catch%20a%20falling%20star%2C&end=False%2C%20ere%20I%20come%2C%20to%20two%20or%20three.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/john-donne/song.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    27,
+    27
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:to->go",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "to",
+     "witness": "go",
+     "copy_text": "Things invisible to see,",
+     "witness_text": "Things invisible go see,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Go%20and%20catch%20a%20falling%20star%2C&end=False%2C%20ere%20I%20come%2C%20to%20two%20or%20three.",
+   "difference": "11:to->go",
+   "category": "supported",
+   "copy": "to",
+   "witness_reading": "go",
+   "copy_text": "Things invisible to see,",
+   "witness_text": "Things invisible go see,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-06",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-06"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:66619, pg:2620"
+ ]
+}

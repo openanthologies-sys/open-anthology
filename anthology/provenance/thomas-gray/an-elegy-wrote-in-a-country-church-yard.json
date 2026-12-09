@@ -1,0 +1,722 @@
+{
+ "poem": "thomas-gray/an-elegy-wrote-in-a-country-church-yard",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:An Elegy Wrote in a Country Church Yard (1751)@14973283#start=The%20Curfeu%20tolls%20the%20Knell%20of%20parting%20Day%2C&end=The%20Bosom%20of%20his%20Father%20and%20his%20God.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14973283&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "85b0e2b55238377014d23b4da95a66d1b3e960cc9163c4f38acd709d395ecc80",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/thomas-gray/an-elegy-wrote-in-a-country-church-yard.1.ws.html",
+  "source": "ws:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu",
+  "edition": "Thomas Gray, An Elegy Wrote in a Country Church Yard (London, R. Dodsley, 1751)",
+  "edition_year": 1751,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:An_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_(1751,_1st_edition).djvu&oldid=13878274 (Index page fields; scan of the title page linked there)",
+  "family": "ws:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "An Elegy Wrote in a Country Church Yard",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/5",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/6",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/7",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/8",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/9",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/10",
+   "Page:An Elegy wrote in a Country Church Yard - Gray (1751, 1st edition).djvu/11"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=An+Elegy+Wrote+in+a+Country+Church+Yard+%281751%29&oldid=14973283"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=The%20Curfew%20tolls%20the%20knell%20of%20parting%20day%2C&end=Graved%20on%20the%20stone%20beneath%20yon%20aged%20thorn%3A%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-gray/an-elegy-wrote-in-a-country-church-yard.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    129,
+    116
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 88,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:Curfeu->Curfew",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "Curfeu",
+     "witness": "Curfew",
+     "copy_text": "The _Curfeu_ tolls the Knell of parting Day,",
+     "witness_text": "The Curfew tolls the knell of parting day,",
+     "status": "open"
+    },
+    {
+     "key": "2:winds->wind",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "winds",
+     "witness": "wind",
+     "copy_text": "The lowing Herd winds slowly o’er the Lea,",
+     "witness_text": "The lowing herd wind slowly o’er the lea,",
+     "status": "open"
+    },
+    {
+     "key": "10:mopeing->moping",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "mopeing",
+     "witness": "moping",
+     "copy_text": "The mopeing Owl does to the Moon complain",
+     "witness_text": "The moping owl does to the moon complain",
+     "status": "open"
+    },
+    {
+     "key": "11:sacred->secret",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "sacred",
+     "witness": "secret",
+     "copy_text": "Of such, as wand’ring near her sacred Bow’r,",
+     "witness_text": "Of such as, wand’ring near her secret bow’r,",
+     "status": "open"
+    },
+    {
+     "key": "19:ecchoing->echoing",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "ecchoing",
+     "witness": "echoing",
+     "copy_text": "The Cock’s shrill Clarion, or the ecchoing Horn,",
+     "witness_text": "The cock’s shrill clarion, or the echoing horn,",
+     "status": "open"
+    },
+    {
+     "key": "20:wake->rouse",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "wake",
+     "witness": "rouse",
+     "copy_text": "No more shall wake them from their lowly Bed.",
+     "witness_text": "No more shall rouse them from their lowly bed.",
+     "status": "open"
+    },
+    {
+     "key": "22:Houswife->housewife",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "Houswife",
+     "witness": "housewife",
+     "copy_text": "Or busy Houswife ply her Evening Care:",
+     "witness_text": "Or busy housewife ply her evening care:",
+     "status": "open"
+    },
+    {
+     "key": "27:they->",
+     "copy_line": 27,
+     "witness_line": null,
+     "copy": "they",
+     "witness": "",
+     "copy_text": "How jocund did they they drive their Team afield!",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "37:Forgive,->Nor you,",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Forgive,",
+     "witness": "Nor you,",
+     "copy_text": "Forgive, ye Proud, th’ involuntary Fault,",
+     "witness_text": "Nor you, ye Proud, impute to These the fault,",
+     "status": "open"
+    },
+    {
+     "key": "37:th’ involuntary->impute to These the",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "th’ involuntary",
+     "witness": "impute to These the",
+     "copy_text": "Forgive, ye Proud, th’ involuntary Fault,",
+     "witness_text": "Nor you, ye Proud, impute to These the fault,",
+     "status": "open"
+    },
+    {
+     "key": "38:to these->o’er their Tomb",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "to these",
+     "witness": "o’er their Tomb",
+     "copy_text": "If Memory to these no Trophies raise,",
+     "witness_text": "If Memory o’er their Tomb no Trophies raise,",
+     "status": "open"
+    },
+    {
+     "key": "39:thro’->through",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "Where thro’ the long-drawn Isle and fretted Vault",
+     "witness_text": "Where through the long-drawn aisle and fretted vault",
+     "status": "open"
+    },
+    {
+     "key": "39:Isle->aisle",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "Isle",
+     "witness": "aisle",
+     "copy_text": "Where thro’ the long-drawn Isle and fretted Vault",
+     "witness_text": "Where through the long-drawn aisle and fretted vault",
+     "status": "open"
+    },
+    {
+     "key": "44:sooth->soothe",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "sooth",
+     "witness": "soothe",
+     "copy_text": "Or Flatt’ry sooth the dull cold Ear of Death!",
+     "witness_text": "Or Flatt’ry soothe the dull cold ear of death?",
+     "status": "open"
+    },
+    {
+     "key": "47:Reins->rod",
+     "copy_line": 47,
+     "witness_line": 47,
+     "copy": "Reins",
+     "witness": "rod",
+     "copy_text": "Hands that the Reins of Empire might have sway’d,",
+     "witness_text": "Hands, that the rod of empire might have sway’d,",
+     "status": "open"
+    },
+    {
+     "key": "48:Extacy->ecstasy",
+     "copy_line": 48,
+     "witness_line": 48,
+     "copy": "Extacy",
+     "witness": "ecstasy",
+     "copy_text": "Or wak’d to Extacy the living Lyre.",
+     "witness_text": "Or waked to ecstasy the living lyre.",
+     "status": "open"
+    },
+    {
+     "key": "64:Hist’ry->history",
+     "copy_line": 64,
+     "witness_line": 64,
+     "copy": "Hist’ry",
+     "witness": "history",
+     "copy_text": "And read their Hist’ry in a Nation’s Eyes",
+     "witness_text": "And read their history in a nation’s eyes,",
+     "status": "open"
+    },
+    {
+     "key": "65:forbad:->forbade:",
+     "copy_line": 65,
+     "witness_line": 65,
+     "copy": "forbad:",
+     "witness": "forbade:",
+     "copy_text": "Their Lot forbad: nor circumscrib’d alone",
+     "witness_text": "Their lot forbade: nor circumscribed alone",
+     "status": "open"
+    },
+    {
+     "key": "67:Forbad->Forbade",
+     "copy_line": 67,
+     "witness_line": 67,
+     "copy": "Forbad",
+     "witness": "Forbade",
+     "copy_text": "Forbad to wade through Slaughter to a Throne,",
+     "witness_text": "Forbade to wade through slaughter to a throne.",
+     "status": "open"
+    },
+    {
+     "key": "79:Rhimes->rhymes",
+     "copy_line": 79,
+     "witness_line": 79,
+     "copy": "Rhimes",
+     "witness": "rhymes",
+     "copy_text": "With uncouth Rhimes and shapeless Sculpture deck’d,",
+     "witness_text": "With uncouth rhymes and shapeless sculpture deck’d,",
+     "status": "open"
+    },
+    {
+     "key": "84:dye.->die.",
+     "copy_line": 84,
+     "witness_line": 84,
+     "copy": "dye.",
+     "witness": "die.",
+     "copy_text": "That teach the rustic Moralist to dye.",
+     "witness_text": "That teach the rustic moralist to die.",
+     "status": "open"
+    },
+    {
+     "key": "87:chearful->cheerful",
+     "copy_line": 87,
+     "witness_line": 87,
+     "copy": "chearful",
+     "witness": "cheerful",
+     "copy_text": "Left the warm Precincts of the chearful Day,",
+     "witness_text": "Left the warm precincts of the cheerful day,",
+     "status": "open"
+    },
+    {
+     "key": "92:Awake, and faithful to her->E’en in our Ashes live their",
+     "copy_line": 92,
+     "witness_line": 92,
+     "copy": "Awake, and faithful to her",
+     "witness": "E’en in our Ashes live their",
+     "copy_text": "Awake, and faithful to her wonted Fires.",
+     "witness_text": "E’en in our Ashes live their wonted Fires.",
+     "status": "open"
+    },
+    {
+     "key": "96:hidden->kindred",
+     "copy_line": 96,
+     "witness_line": 96,
+     "copy": "hidden",
+     "witness": "kindred",
+     "copy_text": "Some hidden Spirit shall inquire thy Fate,",
+     "witness_text": "Some kindred spirit shall inquire thy fate,",
+     "status": "open"
+    },
+    {
+     "key": "103:wou’d->would",
+     "copy_line": 103,
+     "witness_line": 103,
+     "copy": "wou’d",
+     "witness": "would",
+     "copy_text": "‘His listless Length at Noontide wou’d he stretch,",
+     "witness_text": "His listless length at noontide would he stretch,",
+     "status": "open"
+    },
+    {
+     "key": "105:frowning->smiling",
+     "copy_line": 105,
+     "witness_line": 105,
+     "copy": "frowning",
+     "witness": "smiling",
+     "copy_text": "‘Hard by yon Wood, now frowning as in Scorn,",
+     "witness_text": "‘Hard by yon wood, now smiling as in scorn,",
+     "status": "open"
+    },
+    {
+     "key": "106:wou’d->would",
+     "copy_line": 106,
+     "witness_line": 106,
+     "copy": "wou’d",
+     "witness": "would",
+     "copy_text": "‘Mutt’ring his wayward Fancies he wou’d rove,",
+     "witness_text": "Mutt’ring his wayward fancies he would rove,",
+     "status": "open"
+    },
+    {
+     "key": "114:thro’->through",
+     "copy_line": 114,
+     "witness_line": 114,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "‘Slow thro’ the Church-way Path we saw him born.",
+     "witness_text": "Slow through the church-way path we saw him borne.",
+     "status": "open"
+    },
+    {
+     "key": "114:born.->borne.",
+     "copy_line": 114,
+     "witness_line": 114,
+     "copy": "born.",
+     "witness": "borne.",
+     "copy_text": "‘Slow thro’ the Church-way Path we saw him born.",
+     "witness_text": "Slow through the church-way path we saw him borne.",
+     "status": "open"
+    },
+    {
+     "key": "117:The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to Fame unknown: Fair Science frown’d not on his humble Birth, And Melancholy mark’d him for her own. Large was his Bounty, and his Soul sincere, Heav’n did a Recompence as largely send: He gave to Mis’ry all he had, a Tear: He gain’d from Heav’n (’twas all he wish’d) a Friend. No farther seek his Merits to disclose, Or draw his Frailties from their dread Abode, (There they alike in trembling Hope repose) The Bosom of his Father and his God.->",
+     "copy_line": 117,
+     "witness_line": null,
+     "copy": "The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to Fame unknown: Fair Science frown’d not on his humble Birth, And Melancholy mark’d him for her own. Large was his Bounty, and his Soul sincere, Heav’n did a Recompence as largely send: He gave to Mis’ry all he had, a Tear: He gain’d from Heav’n (’twas all he wish’d) a Friend. No farther seek his Merits to disclose, Or draw his Frailties from their dread Abode, (There they alike in trembling Hope repose) The Bosom of his Father and his God.",
+     "witness": "",
+     "copy_text": "The ΕΡΙΤΑΡΗ.",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=The%20curfew%20tolls%20the%20knell%20of%20parting%20day%2C&end=Graved%20on%20the%20stone%20beneath%20yon%20aged%20thorn.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-gray/an-elegy-wrote-in-a-country-church-yard.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    129,
+    116
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 85,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "1:Curfeu->curfew",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "Curfeu",
+     "witness": "curfew",
+     "copy_text": "The _Curfeu_ tolls the Knell of parting Day,",
+     "witness_text": "The curfew tolls the knell of parting day,",
+     "status": "open"
+    },
+    {
+     "key": "2:winds->wind",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "winds",
+     "witness": "wind",
+     "copy_text": "The lowing Herd winds slowly o’er the Lea,",
+     "witness_text": "The lowing herd wind slowly o’er the lea,",
+     "status": "open"
+    },
+    {
+     "key": "3:Plow-man->ploughman",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "Plow-man",
+     "witness": "ploughman",
+     "copy_text": "The Plow-man homeward plods his weary Way,",
+     "witness_text": "The ploughman homeward plods his weary way,",
+     "status": "open"
+    },
+    {
+     "key": "10:mopeing->moping",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "mopeing",
+     "witness": "moping",
+     "copy_text": "The mopeing Owl does to the Moon complain",
+     "witness_text": "The moping owl does to the moon complain",
+     "status": "open"
+    },
+    {
+     "key": "11:sacred Bow’r,->secret bower,",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "sacred Bow’r,",
+     "witness": "secret bower,",
+     "copy_text": "Of such, as wand’ring near her sacred Bow’r,",
+     "witness_text": "Of such as, wandering near her secret bower,",
+     "status": "open"
+    },
+    {
+     "key": "19:ecchoing->echoing",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "ecchoing",
+     "witness": "echoing",
+     "copy_text": "The Cock’s shrill Clarion, or the ecchoing Horn,",
+     "witness_text": "The cock’s shrill clarion, or the echoing horn,",
+     "status": "open"
+    },
+    {
+     "key": "20:wake->rouse",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "wake",
+     "witness": "rouse",
+     "copy_text": "No more shall wake them from their lowly Bed.",
+     "witness_text": "No more shall rouse them from their lowly bed.",
+     "status": "open"
+    },
+    {
+     "key": "22:Houswife->housewife",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "Houswife",
+     "witness": "housewife",
+     "copy_text": "Or busy Houswife ply her Evening Care:",
+     "witness_text": "Or busy housewife ply her evening care:",
+     "status": "open"
+    },
+    {
+     "key": "27:they->",
+     "copy_line": 27,
+     "witness_line": null,
+     "copy": "they",
+     "witness": "",
+     "copy_text": "How jocund did they they drive their Team afield!",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "35:Awaits->Await",
+     "copy_line": 35,
+     "witness_line": 35,
+     "copy": "Awaits",
+     "witness": "Await",
+     "copy_text": "Awaits alike th’ inevitable Hour.",
+     "witness_text": "Await alike th’ inevitable hour:—",
+     "status": "open"
+    },
+    {
+     "key": "37:Forgive,->Nor you,",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "Forgive,",
+     "witness": "Nor you,",
+     "copy_text": "Forgive, ye Proud, th’ involuntary Fault,",
+     "witness_text": "Nor you, ye Proud, impute to these the fault",
+     "status": "open"
+    },
+    {
+     "key": "37:th’ involuntary->impute to these the",
+     "copy_line": 37,
+     "witness_line": 37,
+     "copy": "th’ involuntary",
+     "witness": "impute to these the",
+     "copy_text": "Forgive, ye Proud, th’ involuntary Fault,",
+     "witness_text": "Nor you, ye Proud, impute to these the fault",
+     "status": "open"
+    },
+    {
+     "key": "38:to these->o’er their tomb",
+     "copy_line": 38,
+     "witness_line": 38,
+     "copy": "to these",
+     "witness": "o’er their tomb",
+     "copy_text": "If Memory to these no Trophies raise,",
+     "witness_text": "If Memory o’er their tomb no trophies raise,",
+     "status": "open"
+    },
+    {
+     "key": "39:thro’->through",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "Where thro’ the long-drawn Isle and fretted Vault",
+     "witness_text": "Where through the long-drawn aisle and fretted vault,",
+     "status": "open"
+    },
+    {
+     "key": "39:Isle->aisle",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "Isle",
+     "witness": "aisle",
+     "copy_text": "Where thro’ the long-drawn Isle and fretted Vault",
+     "witness_text": "Where through the long-drawn aisle and fretted vault,",
+     "status": "open"
+    },
+    {
+     "key": "44:Flatt’ry sooth->Flattery soothe",
+     "copy_line": 44,
+     "witness_line": 44,
+     "copy": "Flatt’ry sooth",
+     "witness": "Flattery soothe",
+     "copy_text": "Or Flatt’ry sooth the dull cold Ear of Death!",
+     "witness_text": "Or Flattery soothe the dull cold ear of Death?",
+     "status": "open"
+    },
+    {
+     "key": "47:Reins->rod",
+     "copy_line": 47,
+     "witness_line": 47,
+     "copy": "Reins",
+     "witness": "rod",
+     "copy_text": "Hands that the Reins of Empire might have sway’d,",
+     "witness_text": "Hands, that the rod of empire might have sway’d,",
+     "status": "open"
+    },
+    {
+     "key": "48:Extacy->ecstasy",
+     "copy_line": 48,
+     "witness_line": 48,
+     "copy": "Extacy",
+     "witness": "ecstasy",
+     "copy_text": "Or wak’d to Extacy the living Lyre.",
+     "witness_text": "Or waked to ecstasy the living lyre:",
+     "status": "open"
+    },
+    {
+     "key": "64:Hist’ry->history",
+     "copy_line": 64,
+     "witness_line": 64,
+     "copy": "Hist’ry",
+     "witness": "history",
+     "copy_text": "And read their Hist’ry in a Nation’s Eyes",
+     "witness_text": "And read their history in a nation’s eyes",
+     "status": "open"
+    },
+    {
+     "key": "76:Tenor->tenour",
+     "copy_line": 76,
+     "witness_line": 76,
+     "copy": "Tenor",
+     "witness": "tenour",
+     "copy_text": "They kept the noiseless Tenor of their Way.",
+     "witness_text": "They kept the noiseless tenour of their way.",
+     "status": "open"
+    },
+    {
+     "key": "79:Rhimes->rhymes",
+     "copy_line": 79,
+     "witness_line": 79,
+     "copy": "Rhimes",
+     "witness": "rhymes",
+     "copy_text": "With uncouth Rhimes and shapeless Sculpture deck’d,",
+     "witness_text": "With uncouth rhymes and shapeless sculpture deck’d,",
+     "status": "open"
+    },
+    {
+     "key": "84:dye.->die.",
+     "copy_line": 84,
+     "witness_line": 84,
+     "copy": "dye.",
+     "witness": "die.",
+     "copy_text": "That teach the rustic Moralist to dye.",
+     "witness_text": "That teach the rustic moralist to die.",
+     "status": "open"
+    },
+    {
+     "key": "87:chearful->cheerful",
+     "copy_line": 87,
+     "witness_line": 87,
+     "copy": "chearful",
+     "witness": "cheerful",
+     "copy_text": "Left the warm Precincts of the chearful Day,",
+     "witness_text": "Left the warm precincts of the cheerful day,",
+     "status": "open"
+    },
+    {
+     "key": "92:Awake, and faithful to her->E’en in our ashes live their",
+     "copy_line": 92,
+     "witness_line": 92,
+     "copy": "Awake, and faithful to her",
+     "witness": "E’en in our ashes live their",
+     "copy_text": "Awake, and faithful to her wonted Fires.",
+     "witness_text": "E’en in our ashes live their wonted fires.",
+     "status": "open"
+    },
+    {
+     "key": "94:these->those",
+     "copy_line": 94,
+     "witness_line": 94,
+     "copy": "these",
+     "witness": "those",
+     "copy_text": "Dost in these Lines their artless Tale relate;",
+     "witness_text": "Dost in those lines their artless tale relate;",
+     "status": "open"
+    },
+    {
+     "key": "96:hidden->kindred",
+     "copy_line": 96,
+     "witness_line": 96,
+     "copy": "hidden",
+     "witness": "kindred",
+     "copy_text": "Some hidden Spirit shall inquire thy Fate,",
+     "witness_text": "Some kindred spirit shall inquire thy fate,—",
+     "status": "open"
+    },
+    {
+     "key": "103:wou’d->would",
+     "copy_line": 103,
+     "witness_line": 103,
+     "copy": "wou’d",
+     "witness": "would",
+     "copy_text": "‘His listless Length at Noontide wou’d he stretch,",
+     "witness_text": "His listless length at noon-tide would he stretch,",
+     "status": "open"
+    },
+    {
+     "key": "105:frowning->smiling",
+     "copy_line": 105,
+     "witness_line": 105,
+     "copy": "frowning",
+     "witness": "smiling",
+     "copy_text": "‘Hard by yon Wood, now frowning as in Scorn,",
+     "witness_text": "Hard by yon wood, now smiling as in scorn,",
+     "status": "open"
+    },
+    {
+     "key": "106:wou’d->would",
+     "copy_line": 106,
+     "witness_line": 106,
+     "copy": "wou’d",
+     "witness": "would",
+     "copy_text": "‘Mutt’ring his wayward Fancies he wou’d rove,",
+     "witness_text": "Muttering his wayward fancies he would rove;",
+     "status": "open"
+    },
+    {
+     "key": "110:fav’rite->favourite",
+     "copy_line": 110,
+     "witness_line": 110,
+     "copy": "fav’rite",
+     "witness": "favourite",
+     "copy_text": "‘Along the Heath, and near his fav’rite Tree;",
+     "witness_text": "Along the heath, and near his favourite tree;",
+     "status": "open"
+    },
+    {
+     "key": "114:thro’->through",
+     "copy_line": 114,
+     "witness_line": 114,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "‘Slow thro’ the Church-way Path we saw him born.",
+     "witness_text": "Slow through the church-way path we saw him borne,—",
+     "status": "open"
+    },
+    {
+     "key": "114:born.->borne,",
+     "copy_line": 114,
+     "witness_line": 114,
+     "copy": "born.",
+     "witness": "borne,",
+     "copy_text": "‘Slow thro’ the Church-way Path we saw him born.",
+     "witness_text": "Slow through the church-way path we saw him borne,—",
+     "status": "open"
+    },
+    {
+     "key": "117:The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to Fame unknown: Fair Science frown’d not on his humble Birth, And Melancholy mark’d him for her own. Large was his Bounty, and his Soul sincere, Heav’n did a Recompence as largely send: He gave to Mis’ry all he had, a Tear: He gain’d from Heav’n (’twas all he wish’d) a Friend. No farther seek his Merits to disclose, Or draw his Frailties from their dread Abode, (There they alike in trembling Hope repose) The Bosom of his Father and his God.->",
+     "copy_line": 117,
+     "witness_line": null,
+     "copy": "The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to Fame unknown: Fair Science frown’d not on his humble Birth, And Melancholy mark’d him for her own. Large was his Bounty, and his Soul sincere, Heav’n did a Recompence as largely send: He gave to Mis’ry all he had, a Tear: He gain’d from Heav’n (’twas all he wish’d) a Friend. No farther seek his Merits to disclose, Or draw his Frailties from their dread Abode, (There they alike in trembling Hope repose) The Bosom of his Father and his God.",
+     "witness": "",
+     "copy_text": "The ΕΡΙΤΑΡΗ.",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

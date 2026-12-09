@@ -1,0 +1,49 @@
+{
+ "poem": "francis-thompson/the-hound-of-heaven",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Thompson)/The Hound of Heaven@15278427#start=I%20fled%20Him%2C%20down%20the%20nights%20and%20down%20the%20days%3B&end=Thou%20dravest%20love%20from%20thee%2C%20who%20dravest%20Me.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15278427&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fdcb520bf0174186ac240d3844cc6fcd3f842049222018ab71256e1bb20b31b0",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/francis-thompson/the-hound-of-heaven.1.ws.html",
+  "source": "ws:Poems (IA poemsthomrich).pdf",
+  "edition": "Francis Thompson, Poems (London / Boston, Elkin Mathews & John Lane / Copeland & Day, 1893)",
+  "edition_year": 1893,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(IA_poemsthomrich).pdf&oldid=15279450 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (IA poemsthomrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Hound of Heaven",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   4,
+   3,
+   3,
+   4,
+   4,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems (IA poemsthomrich).pdf/60",
+   "Page:Poems (IA poemsthomrich).pdf/61",
+   "Page:Poems (IA poemsthomrich).pdf/62",
+   "Page:Poems (IA poemsthomrich).pdf/63",
+   "Page:Poems (IA poemsthomrich).pdf/64",
+   "Page:Poems (IA poemsthomrich).pdf/65",
+   "Page:Poems (IA poemsthomrich).pdf/66"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Thompson%29%2FThe+Hound+of+Heaven&oldid=15278427"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

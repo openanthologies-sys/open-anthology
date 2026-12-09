@@ -1,0 +1,142 @@
+# Selection signals (expansion plan §1.3). `ebook canon score` combines them with these weights.
+# Historical signals: membership in a period anthology (1 if the work is in it). Present-day
+# signals: log10(1 + value) / log_scale, capped at 1. Scores are advice; a person sets `tier`.
+
+[signal.pg66619-obev]
+family = "historical"
+what = "In The Oxford Book of English Verse 1250-1900, ed. Quiller-Couch (first ed. 1900)"
+source = "Project Gutenberg #66619 (mirror gutenberg.pglaf.org), indexed by ebook_workshop.canon.index_obev"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg19221-golden-treasury]
+family = "historical"
+what = "In The Golden Treasury, ed. Palgrave"
+source = "Project Gutenberg #19221, indexed by ebook_workshop.canon.index_golden_treasury"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg11986-negro-poetry]
+family = "historical"
+what = "In The Book of American Negro Poetry, ed. James Weldon Johnson (1922)"
+source = "Project Gutenberg #11986, indexed by ebook_workshop.canon.index_negro_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg58992-untermeyer]
+family = "historical"
+what = "In Modern American Poetry, ed. Untermeyer (revised edition, 1921)"
+source = "Project Gutenberg #58992, indexed by ebook_workshop.canon.index_untermeyer"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg44593-oxford-ballads]
+family = "historical"
+what = "In The Oxford Book of Ballads, ed. Quiller-Couch (1910)"
+source = "Project Gutenberg #44593 (catalog CSV), indexed by ebook_workshop.canon.index_oxford_ballads"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg65807-new-poetry]
+family = "historical"
+what = "In The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1917)"
+source = "Project Gutenberg #65807 (catalog CSV), indexed by ebook_workshop.canon.index_new_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.georgian-poetry]
+family = "historical"
+what = "In Georgian Poetry, ed. Edward Marsh, any of the five volumes (1912-1922)"
+source = "Project Gutenberg #9484, #9506, #9546, #9621, #9640 (catalog CSV), indexed by ebook_workshop.canon._georgian"
+indexes = ["pg9484-georgian-poetry-1911-12", "pg9506-georgian-poetry-1913-15", "pg9546-georgian-poetry-1916-17",
+           "pg9621-georgian-poetry-1918-19", "pg9640-georgian-poetry-1920-22"]
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.pg8820-war-poetry]
+family = "historical"
+what = "In A Treasury of War Poetry: British and American Poems of the World War 1914-1917, ed. G. H. Clarke (1917)"
+source = "Project Gutenberg #8820 (catalog CSV), indexed by ebook_workshop.canon.index_war_poetry"
+fetched = "2026-12-06"
+weight = 1.0
+
+[signal.home-book-of-verse]
+family = "historical"
+what = "In The Home Book of Verse, ed. Burton E. Stevenson (1912), the four volumes on Project Gutenberg"
+source = "Project Gutenberg #2619-#2622 (catalog CSV), indexed by ebook_workshop.canon._home_book"
+indexes = ["pg2619-home-book-of-verse", "pg2620-home-book-of-verse", "pg2621-home-book-of-verse",
+           "pg2622-home-book-of-verse"]
+fetched = "2026-12-06"
+weight = 0.5   # an omnibus of some 3,000 poems: inclusion says less than in a short anthology
+
+# Not found in the Project Gutenberg catalog (2026-12-06): Stedman's An American Anthology
+# (1900). Searched by title and by editor.
+
+[signal.wikipedia-pageviews-2025]
+family = "present"
+what = "English Wikipedia user pageviews of the poem's own article, January-December 2025"
+source = "Wikimedia REST API per-article monthly pageviews"
+fetched = "2026-12-06"
+weight = 2.0
+log_scale = 5.5   # 10^5.5 ~ 316,000 views a year scores 1
+
+[signal.wikidata-sitelinks]
+family = "present"
+what = "Number of Wikipedia language editions with an article on the poem"
+source = "Wikidata sitelinks via query.wikidata.org"
+fetched = "2026-12-06"
+weight = 1.0
+log_scale = 1.5   # ~30 language editions scores 1
+
+[signal.lic-teaching]
+family = "present"
+what = "In Literature in Context (University of Virginia), a classroom anthology in use in 2026"
+source = "github.com/LiteratureInContext/LiC-data, indexed by ebook_workshop.lic.write_index; matched by first line"
+fetched = "2026-12-06"
+weight = 0.5
+log_scale = 0.30103   # membership: log10(1 + 1) scores 1
+
+[tiers]
+# Anthology coverage is uneven (the indexed books overlap little), so membership in one counts.
+# The historical score is the weighted count of books, divided by historical_saturation and
+# capped at 1: a poem in three books scores 1. Present-day attention decides "core".
+historical_saturation = 3.0
+core_historical = 0.25
+core_present = 0.45
+strong_total = 0.5
+
+# Imprint years of the indexed books, read from each book's own title page or verso in the
+# cached Project Gutenberg text (the quoted line is the evidence). A poem printed in one of
+# them was published by that year: `ebook canon choose` uses it for US status while the poem's
+# own first-publication year is still to be sourced. It is never written into a poem.
+# Books whose PG text carries no imprint line (Golden Treasury, Oxford Book of Ballads,
+# Georgian Poetry 1911-12 and 1913-15, A Treasury of War Poetry, the Home Book of Verse) are left
+# out: a preface date or a span in the title is not an imprint. Wikidata has no P577 for any of
+# them (searched 2026-12-07).
+[printed.pg58992-untermeyer]
+year = 1921
+evidence = "Project Gutenberg #58992, title verso: \"COPYRIGHT, 1919, 1921, BY\""
+
+[printed.pg65807-new-poetry]
+year = 1920
+evidence = "Project Gutenberg #65807, title page: \"THE MACMILLAN COMPANY / 1920\"; PG note \"originally published in 1920\""
+
+[printed.pg9546-georgian-poetry-1916-17]
+year = 1917
+evidence = "Project Gutenberg #9546, title verso: \"Published November 1917\""
+
+[printed.pg11986-negro-poetry]
+year = 1922
+evidence = "Project Gutenberg #11986, title page: \"1922 / Harcourt, Brace and Company,\""
+
+[printed.pg66619-obev]
+year = 1900
+evidence = "Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+
+[printed.pg9621-georgian-poetry-1918-19]
+year = 1920
+evidence = "Project Gutenberg #9621, title page: \"EIGHTH THOUSAND / THE POETRY BOOKSHOP / ... / MCMXX\""
+
+[printed.pg9640-georgian-poetry-1920-22]
+year = 1922
+evidence = "Project Gutenberg #9640, title page: \"The Poetry Bookshop / ... / MCMXXII\""

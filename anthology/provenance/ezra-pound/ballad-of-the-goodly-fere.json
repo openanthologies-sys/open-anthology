@@ -1,0 +1,30 @@
+{
+ "poem": "ezra-pound/ballad-of-the-goodly-fere",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:65807#start=Ha%E2%80%99%20we%20lost%20the%20goodliest%20fere%20o%E2%80%99%20all&end=Sin%E2%80%99%20they%20nailed%20him%20to%20the%20tree.&title=BALLAD%20OF%20THE%20GOODLY%20FERE",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+  "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/ezra-pound/ballad-of-the-goodly-fere.1.pg.txt",
+  "source": "pg:65807",
+  "edition": "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920",
+  "edition_year": 1920,
+  "edition_evidence": "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920",
+  "family": "pg:65807",
+  "proofread": "Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "title": "Ballad of the Goodly Fere",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'This ebook (originally published in 1920) was created in honour of Distributed Proofreaders 20th Anniversary.')",
+  "not level 2: no independent witness"
+ ]
+}

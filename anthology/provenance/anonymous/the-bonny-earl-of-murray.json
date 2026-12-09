@@ -1,0 +1,252 @@
+{
+ "poem": "anonymous/the-bonny-earl-of-murray",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=_E%E2%80%99er%20she%2C%20%26c._",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-bonny-earl-of-murray.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / Second Series. Ballads of / Mystery and Miracle and / Fyttes of Mirth / ‘Gar print me ballants weel, she said, / Gar print me ballants many.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIV",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Bonny Earl of Murray",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/the-bonny-earl-of-murray.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    30,
+    24
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:Oh!->O",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "Oh!",
+     "witness": "O",
+     "copy_text": "Oh! where have you been?",
+     "witness_text": "O where hae ye been?",
+     "status": "open"
+    },
+    {
+     "key": "2:have you->hae ye",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "have you",
+     "witness": "hae ye",
+     "copy_text": "Oh! where have you been?",
+     "witness_text": "O where hae ye been?",
+     "status": "open"
+    },
+    {
+     "key": "3:have->hae",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "have",
+     "witness": "hae",
+     "copy_text": "They have slain the Earl of Murray,",
+     "witness_text": "They hae slain the Earl of Murray,",
+     "status": "open"
+    },
+    {
+     "key": "4:they lay’d->hae laid",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "they lay’d",
+     "witness": "hae laid",
+     "copy_text": "And they lay’d him on the green!",
+     "witness_text": "And hae laid him on the green.",
+     "status": "open"
+    },
+    {
+     "key": "5:They have, &c.->",
+     "copy_line": 5,
+     "witness_line": null,
+     "copy": "They have, &c.",
+     "witness": "",
+     "copy_text": "_They have, &c._",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "6:Huntly,->Huntley!",
+     "copy_line": 6,
+     "witness_line": 5,
+     "copy": "Huntly,",
+     "witness": "Huntley!",
+     "copy_text": "Now wae be to thee, Huntly,",
+     "witness_text": "Now wae be to thee, Huntley!",
+     "status": "open"
+    },
+    {
+     "key": "7:wherefore->whairfore",
+     "copy_line": 7,
+     "witness_line": 6,
+     "copy": "wherefore",
+     "witness": "whairfore",
+     "copy_text": "And wherefore did you sae?",
+     "witness_text": "And whairfore did ye sae!",
+     "status": "open"
+    },
+    {
+     "key": "7:you->ye",
+     "copy_line": 7,
+     "witness_line": 6,
+     "copy": "you",
+     "witness": "ye",
+     "copy_text": "And wherefore did you sae?",
+     "witness_text": "And whairfore did ye sae!",
+     "status": "open"
+    },
+    {
+     "key": "10:I bade, &c.->",
+     "copy_line": 10,
+     "witness_line": null,
+     "copy": "I bade, &c.",
+     "witness": "",
+     "copy_text": "_I bade, &c._",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "14:Oh!->O",
+     "copy_line": 14,
+     "witness_line": 12,
+     "copy": "Oh!",
+     "witness": "O",
+     "copy_text": "Oh! he might have been a King.",
+     "witness_text": "O he might hae been a king!",
+     "status": "open"
+    },
+    {
+     "key": "14:have->hae",
+     "copy_line": 14,
+     "witness_line": 12,
+     "copy": "have",
+     "witness": "hae",
+     "copy_text": "Oh! he might have been a King.",
+     "witness_text": "O he might hae been a king!",
+     "status": "open"
+    },
+    {
+     "key": "15:And the, &c.->",
+     "copy_line": 15,
+     "witness_line": null,
+     "copy": "And the, &c.",
+     "witness": "",
+     "copy_text": "_And the, &c._",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "20:And the, &c.->",
+     "copy_line": 20,
+     "witness_line": null,
+     "copy": "And the, &c.",
+     "witness": "",
+     "copy_text": "_And the, &c._",
+     "witness_text": "",
+     "status": "open"
+    },
+    {
+     "key": "22:glove;->gluve;",
+     "copy_line": 22,
+     "witness_line": 18,
+     "copy": "glove;",
+     "witness": "gluve;",
+     "copy_text": "And he play’d at the glove;",
+     "witness_text": "And he play’d at the gluve;",
+     "status": "open"
+    },
+    {
+     "key": "24:Oh!->O",
+     "copy_line": 24,
+     "witness_line": 20,
+     "copy": "Oh!",
+     "witness": "O",
+     "copy_text": "Oh! he was the Queen’s love.",
+     "witness_text": "O he was the Queen’s luve!",
+     "status": "open"
+    },
+    {
+     "key": "24:love. And the, &c. Oh!->luve! O",
+     "copy_line": 24,
+     "witness_line": 20,
+     "copy": "love. And the, &c. Oh!",
+     "witness": "luve! O",
+     "copy_text": "Oh! he was the Queen’s love.",
+     "witness_text": "O he was the Queen’s luve!",
+     "status": "open"
+    },
+    {
+     "key": "27:o’er->owre",
+     "copy_line": 27,
+     "witness_line": 22,
+     "copy": "o’er",
+     "witness": "owre",
+     "copy_text": "Look o’er the castle Down,",
+     "witness_text": "Look owre the Castle Downe,",
+     "status": "open"
+    },
+    {
+     "key": "27:Down, E’er->Downe, Ere",
+     "copy_line": 27,
+     "witness_line": 22,
+     "copy": "Down, E’er",
+     "witness": "Downe, Ere",
+     "copy_text": "Look o’er the castle Down,",
+     "witness_text": "Look owre the Castle Downe,",
+     "status": "open"
+    },
+    {
+     "key": "29:thro’->through",
+     "copy_line": 29,
+     "witness_line": 24,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "Come sounding thro’ the town.",
+     "witness_text": "Come sounding through the town!",
+     "status": "open"
+    },
+    {
+     "key": "30:E’er she, &c.->",
+     "copy_line": 30,
+     "witness_line": null,
+     "copy": "E’er she, &c.",
+     "witness": "",
+     "copy_text": "_E’er she, &c._",
+     "witness_text": "",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}
