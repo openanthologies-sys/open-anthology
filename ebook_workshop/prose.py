@@ -170,7 +170,9 @@ _SUMMARY_LEAD = re.compile(r"^\[(?!Footnote|Illustration|Sidenote|Transcriber)[^
 _FURNITURE = re.compile(r"^\[(?:Illustration|Transcriber|Transcriber’s|Transcriber's|Note of transcriber|Sidenote|Blank Page)\b", re.I)
 # "[Footnote: 4: text]", a PG slip for "[Footnote 4: text]", is read as note 4 (digits only).
 _FOOTNOTE_OPEN = re.compile(r"^\[?(?:Footnote|FOOTNOTE|Note)(?:\s+|:\s*(?=[0-9]{1,3}\s*:))([0-9A-Za-z*†‡§]{1,4})\s*:\s*", re.S)
-_NOTE_BRACKET = re.compile(r"^\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]\s+(?=\S)")
+# note labels: 1, A, *, or page:note (Iqbal's "[47:1]", the first note on page 47)
+_LABEL = r"[0-9]{1,3}(?::[0-9]{1,2})?|[A-Z]{1,3}|[*†‡§]"
+_NOTE_BRACKET = re.compile(r"^\[(" + _LABEL + r")\]\s+(?=\S)")
 _THOUGHT_BREAK = re.compile(r"^[\s*.·]+$")
 
 
@@ -306,7 +308,7 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False, drop_summaries: bool =
     for b in blocks:
         if b.kind in ("p", "quote", "verse", "h", "list"):
             t = b.text if b.kind != "verse" else " ".join(x for _, x in b.lines)
-            labels_in_text |= set(re.findall(r"\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", t))
+            labels_in_text |= set(re.findall(r"\[(" + _LABEL + r")\]", t))
     for i, b in enumerate(blocks):
         if b.kind in ("p", "quote", "verse"):
             text = b.text if b.kind != "verse" else " ".join(x for _, x in b.lines)
@@ -327,16 +329,25 @@ def parse_pg_prose(excerpt: str, drop_refs: bool = False, drop_summaries: bool =
     return _finish(blocks)
 
 
-_BRACKET_REF = re.compile(r"\[([0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]")
+_BRACKET_REF = re.compile(r"\[(" + _LABEL + r")\]")
 
 
 def _renumber_restarting_notes(blocks: list[Block]) -> list[Block]:
     """Notes numbered afresh in each chapter ([1], [2] … then [1] again), each printed after the
     text that refers to it: give every note and its references one running number. Excerpts whose
     note labels are all different are returned unchanged."""
+    seen = set()
+    kept = []
+    for b in blocks:  # a note printed twice, word for word (PG #41707 repeats note 80:2)
+        if b.kind == "note":
+            if (b.label, b.text) in seen:
+                continue
+            seen.add((b.label, b.text))
+        kept.append(b)
+    blocks = kept
     labels = [b.label for b in blocks if b.kind == "note"]
-    if len(labels) == len(set(labels)):
-        return blocks
+    if len(labels) == len(set(labels)) and not any(":" in l for l in labels):
+        return blocks  # page:note labels (47:1) are given running numbers too
     known = set(labels)
     n = 0
     open_: dict[str, str] = {}  # source label -> running label, until its note is seen
@@ -410,7 +421,7 @@ def _mark_refs(b: Block, labels: set[str]) -> Block:
         return b
 
     def sub(t: str) -> str:
-        t = re.sub(r"\[(?:Footnote\s+)?([0-9A-Za-z*†‡§]{1,4})\]",
+        t = re.sub(r"\[(?:Footnote\s+)?([0-9A-Za-z*†‡§]{1,4}|[0-9]{1,3}:[0-9]{1,2})\]",
                    lambda m: f"[^{m.group(1)}]" if m.group(1) in labels else m.group(0), t)
         # Reeve's Tocqueville marks notes "*a" in the running text
         t = re.sub(r"(?<!\S)\*([a-z])(?=\s)", lambda m: f"[^{m.group(1)}]" if m.group(1) in labels else m.group(0), t)
@@ -779,7 +790,7 @@ def source_words(excerpt: str, fmt: str, drop_summaries: bool = False, drop_refs
         text = "\n".join(kept)
         text = re.sub(r"\[(?:Illustration|Transcriber|Sidenote)[^\]]*\]", " ", text, flags=re.I)
         text = re.sub(r"\[Footnote(?:\s+[^:\]]+|:\s*[0-9]{1,3}\s*):", " ", text)
-        text = re.sub(r"\[(?:[0-9]{1,3}|[A-Z]{1,3}|[*†‡§])\]", " ", text)
+        text = re.sub(r"\[(?:" + _LABEL + r")\]", " ", text)
         if drop_refs:  # an edition's apparatus may number its notes into the thousands
             text = re.sub(r"\[[0-9]{4}\]", " ", text)
         return words(text.replace("_", " ").replace("--", " — "))
@@ -806,7 +817,7 @@ _LEFTOVERS = [
     (re.compile(r"\[(?:Illustration|Transcriber|Footnote)", re.I), "furniture or unparsed footnote"),
     (re.compile(r"[a-z]- [a-z]"), "line-wrap hyphen left in a word"),
     (re.compile(r"­"), "soft hyphen"),
-    (re.compile(r"(?<!\^)\[(?:[0-9]{1,3}|[A-Z]{1,3})\](?!:)"), "note reference without a note"),
+    (re.compile(r"(?<!\^)\[(?:[0-9]{1,3}(?::[0-9]{1,2})?|[A-Z]{1,3})\](?!:)"), "note reference without a note"),
 ]
 
 

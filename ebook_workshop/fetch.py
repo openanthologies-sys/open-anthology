@@ -12,6 +12,8 @@ Locators (expansion plan §3.1) name a source and a place in it::
 
     se:<repo>#<article-id>                    Standard Ebooks
     gutenberg:<ebook-id>#start=…&end=…        a span in a Project Gutenberg text, by anchor lines
+                                              (prose: ``stop=`` instead of ``end=`` ends the span
+                                              before the next heading, exclusive)
     wikisource:<page title>@<revid>           a Wikisource page at a fixed revision
     poetrydb:<author>|<first line>            PoetryDB lookup (witness only)
     lic:<Author>/<file>.xml|<first line>      Literature in Context TEI (independent witness family)
@@ -148,9 +150,16 @@ class Fetcher:
         self.sleep = sleep
         self.requests = 0
         self._last: dict[str, float] = {}
-        self.manifest: dict[str, dict] = (
-            json.loads(manifest.read_text(encoding="utf-8")) if manifest.exists() else {}
-        )
+        self.manifest: dict[str, dict] = self._read_manifest(manifest)
+
+    @staticmethod
+    def _read_manifest(path: Path) -> dict:
+        for attempt in range(50):
+            try:
+                return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+            except PermissionError:  # Windows: the file is being replaced by another process
+                time.sleep(0.1)
+        return json.loads(path.read_text(encoding="utf-8"))
 
     @staticmethod
     def cache_name(url: str) -> str:
@@ -246,7 +255,7 @@ class Fetcher:
         # merge with what other processes recorded since we loaded, then replace atomically
         with FileLock(self.manifest_path.with_suffix(".lock")):
             if self.manifest_path.exists():
-                disk = json.loads(self.manifest_path.read_text(encoding="utf-8"))
+                disk = self._read_manifest(self.manifest_path)
                 disk.update(self.manifest)
                 self.manifest = disk
             text = json.dumps(dict(sorted(self.manifest.items())), indent=1, ensure_ascii=False)
@@ -306,7 +315,7 @@ def parse_locator(text: str) -> Locator:
         if not num.isdigit():
             raise LocatorError(f"expected gutenberg:<number>#start=…&end=…, got {text!r}")
         params = dict(urllib.parse.parse_qsl(frag, keep_blank_values=True))
-        if "start" not in params or "end" not in params:
+        if "start" not in params or ("end" not in params and "stop" not in params):
             raise LocatorError(f"gutenberg locator needs start and end anchors: {text!r}")
         return Locator("gutenberg", num, "", params)
     if kind == "wikisource":
@@ -367,7 +376,7 @@ def pg_text(fetcher: Fetcher, num: str | int) -> tuple[str, str]:
         head = data[:5000].decode("ascii", "replace")
         m = re.search(r"Character set encoding:\s*([\w-]+)", head)
         enc = (m.group(1) if m else "latin-1").lower()
-        if enc in ("iso-8859-1", "iso-latin-1", "latin-1", "latin1"):
+        if enc in ("iso-8859-1", "iso-latin-1", "latin-1", "latin1", "iso"):  # "ISO Latin-1" reads as "iso"
             enc = "cp1252"  # a superset in practice: PG "Latin-1" files sometimes use cp1252 quotes
         try:
             return url, data.decode(enc)

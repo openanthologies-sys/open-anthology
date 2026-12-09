@@ -72,17 +72,24 @@ _LETTER = re.compile(r"\w", re.UNICODE)
 def _curl_line(s: str) -> str:
     out: list[str] = []
     n = len(s)
+    open_dq = 0  # double quotes opened and not yet closed
     for i, c in enumerate(s):
         prev = s[i - 1] if i else ""
         nxt = s[i + 1] if i + 1 < n else ""
         if c == '"':
             before = s[:i].rstrip()
-            if prev == " " and nxt in (" ", "\n", "") and before and before[-1] not in "([{—–-‘“":
+            if (prev == " " and nxt in (" ", "\n", "") and before and before[-1] not in "([{—–-‘“"
+                    and (open_dq > 0 or nxt != " ")):
                 # a quote set apart by spaces after words, as some editions print it
-                # ("pomp! " cries she): it closes
-                out.append("”")
+                # ("pomp! " cries she): it closes at a line's end, or when a quotation is open;
+                # otherwise it opens (we read that " he held …)
+                q = "”"
+            elif prev == " " and nxt == " " and open_dq == 0:
+                q = "“"
             else:
-                out.append("“" if prev in _DQ_OPEN_AFTER or prev == "“" else "”")
+                q = "“" if prev in _DQ_OPEN_AFTER or prev == "“" else "”"
+            open_dq = open_dq + 1 if q == "“" else max(0, open_dq - 1)
+            out.append(q)
         elif c == "'":
             if prev and (prev.isalnum()) and nxt and nxt.isalnum():
                 out.append("’")  # inside a word: o'er, e'en, water'd

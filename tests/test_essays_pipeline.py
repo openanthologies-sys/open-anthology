@@ -74,6 +74,24 @@ class ProseNormalizerTests(unittest.TestCase):
         self.assertEqual([n.label for n in blocks if n.kind == "note"], [str(i) for i in range(1, 8)])
         self.assertEqual(prose.sanity(ex, "pg-text", prose.normalize(ex, "pg-text")).problems, [])
 
+    def test_page_note_labels_become_running_notes(self):
+        # Iqbal (PG #41707) labels notes by page and number, [47:1], and prints one note twice.
+        ex = ("CHAP. III.\n\nThe playground of various forces--Manichaeism[47:1]--which furnished\n"
+              "food for thought; and the thinkers[47:2], gradually drifted on.\n\n"
+              "    [47:1] During the Period there were many who secretly\n"
+              "    held Manichaean opinions.\n\n"
+              "    [47:2] The Mu'tazilas belonged to various nationalities.\n\n"
+              "    [47:2] The Mu'tazilas belonged to various nationalities.\n")
+        body = prose.normalize(ex, "pg-text")
+        blocks = prose.parse_body(body)
+        self.assertEqual([n.label for n in blocks if n.kind == "note"], ["1", "2"])
+        self.assertNotIn("47:", body)
+
+    def test_free_standing_quote_opens_when_none_is_open(self):
+        from ebook_workshop.normalize import typography
+
+        self.assertEqual(typography('we read that " he held no office."'), "we read that “he held no office.”")
+
     def test_title_line_heading(self):
         blocks = prose.parse_body(prose.normalize(fixture("bacon-of-studies.pg.txt"), "pg-text"))
         self.assertEqual((blocks[0].kind, blocks[0].text), ("h", "Of Studies"))
