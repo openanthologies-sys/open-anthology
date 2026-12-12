@@ -12,7 +12,7 @@ witnesses = []
 wikidata = "Q2028190"
 published = 1819
 pub_evidence = "wikidata:Q2028190 P577"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+tier = "first-500"  # 869 lines whole: included on the owner's instruction (2026-12-12), modestly over 700
 
 [[poem]]
 poet = "john-dryden"
@@ -38,4 +38,4 @@ witnesses = []
 wikidata = "Q15070433"
 published = 1743
 pub_evidence = "wikidata:Q15070433 P577"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+tier = "first-500"  # 767 lines whole: included on the owner's instruction (2026-12-12), modestly over 700

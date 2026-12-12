@@ -22,8 +22,14 @@ imported; excerpts need the owner's choice before import (front matter `excerpt_
 
 On the owner's instruction, the rank-1 proposals with a proofread copy-text and at most 300 lines
 were imported: `canon/imports/first-500-excerpts.toml` (25 passages, tier first-500). Left out:
-over 300 lines (General Prologue, Wife of Bath, Piers Plowman, Paradise Lost, Rape of the Lock,
-Mazeppa), unproofread copy-texts (Gower, Dryden, Cowper, Marmion), no dated edition (Blair, The
-Earthly Paradise), Layamon (Hall's extract numbering and interleaved Otho text), and the Knight's
-Tale (held: Skeat's variant notes inside the span). The whole-poem records these passages replace
+over 300 lines (see below), unproofread copy-texts (Gower, Dryden, Cowper, Marmion), no dated edition (Blair, The
+Earthly Paradise), Layamon (Hall's extract numbering and interleaved Otho text). The whole-poem records these passages replace
 are commented out as SUPERSEDED in their batch files.
+
+Later the same day the owner asked for works modestly over the limits:
+`canon/imports/first-500-excerpts-long.toml` adds the General Prologue 1-308, the Wife of Bath's
+Tale whole (408), the Prologue of Piers Plowman (459), Paradise Lost I 1-330 (Wikisource scan of
+the 1890 Donohue & Henneberry edition, PG #26 as witness) and the Rape of the Lock whole (794).
+The Knight's Tale, held at first, came in once the normalizer dropped Skeat's apparatus. Three works
+already imported whole and parked as "standard" move to the first 500 whole: Mazeppa (869 lines,
+Wikisource, level 1), Tristram and Iseult (828, level 2) and The Grave (767, level 2).

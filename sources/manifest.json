@@ -8147,6 +8147,12 @@
   "bytes": 12296,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3753735&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "52c78cebdea330231beec97f.php",
+  "sha256": "70b0e5e7a973affe9d835eb5f4546c33ba097a29218cf74a39fe203b84c1bb5f",
+  "bytes": 74848,
+  "fetched": "2026-12-12"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3800142&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "8d96df59db55c4babb7f57fa.php",
   "sha256": "46d9eca39f391c2471064c2b10a73c57b83bd08a260d0a50b3d8a6425a1f8032",
@@ -9161,6 +9167,12 @@
   "bytes": 131373,
   "fetched": "2026-12-06"
  },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8897117&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "c82906ff1db28dc1270b6bc6.php",
+  "sha256": "0ab2f61d32367f3da9b6628808be240410a2dfdcb33499727635c54382c18c8e",
+  "bytes": 88286,
+  "fetched": "2026-12-12"
+ },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8932767&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "a9dd7340fe3555e5fe1eced3.php",
   "sha256": "69c6a5b201bb57b46fa16ee184b76974e32760647a4dff9938b528b65657effb",
@@ -9412,6 +9424,12 @@
   "sha256": "11fc845669696fae230663c02fd0c286c584477c9b0b799e54723bb4e2ccc45a",
   "bytes": 58904,
   "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9928212&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
+  "file": "cd3c2701293d268e6a336028.php",
+  "sha256": "4615218b3cefae84a5f01834989d621086b546b5b964f8cb8599d00c9d1ade4b",
+  "bytes": 149206,
+  "fetched": "2026-12-12"
  },
  "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9929528&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates": {
   "file": "32eaeb868016ddf335a33c7e.php",
@@ -17464,6 +17482,12 @@
   "sha256": "fadb6093475142a9be1af0ab0574f872db74268b3642219ede6e9571a918deeb",
   "bytes": 50,
   "fetched": "2026-12-08"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=prefixsearch&pslimit=30&pssearch=Paradise+Lost": {
+  "file": "3f5040a7d52bc7ea8485e927.php",
+  "sha256": "05acae00310c21f86d5fe13306b62aa056eb90921c00b7c786b7d140b126f38d",
+  "bytes": 1971,
+  "fetched": "2026-12-12"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&list=prefixsearch&pslimit=30&pssearch=The+Angel+in+the+House": {
   "file": "3c7e2c540822573ac44ab761.php",
@@ -29981,6 +30005,12 @@
   "bytes": 1216,
   "fetched": "2026-12-08"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AParadise+lost+by+Milton%2C+John.djvu": {
+  "file": "3a77bbeae4fc58d3955fc2da.php",
+  "sha256": "9d167f062810fe3aaf0cf734a2c5afd660b64cee8296df251c5fc9c0de93895f",
+  "bytes": 1399,
+  "fetched": "2026-12-12"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3APercy%27s+Reliques+of+Ancient+English+Poetry%2C+Volume+3%2C+1767.djvu": {
   "file": "46de30c310ceecc21363e5e2.php",
   "sha256": "7b669510d6d1ef3a29e8451608e6550304e7e0c7ddcf86a1c269d64d8611d289",
@@ -31246,6 +31276,24 @@
   "sha256": "d316894b061d0bafee6850f38bf3a8ad36b3de043aec841ea3860588ddaefc3a",
   "bytes": 450,
   "fetched": "2026-12-07"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Paradise+Lost+%281667%29%2FBook+I": {
+  "file": "e7ca6fa9f9a27e7da564972a.php",
+  "sha256": "0dbe6fba7f3506a9512114800465c6db4db3b27b6f5ff7202f613e2706412f62",
+  "bytes": 156,
+  "fetched": "2026-12-12"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Paradise+Lost+%281674%29%2FBook+I": {
+  "file": "c71f3578039d534d181866c8.php",
+  "sha256": "9ea30cb9fc316cceaba430d2168d3d51ae8356625d93277d022b61a4493f04c2",
+  "bytes": 155,
+  "fetched": "2026-12-12"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=Paradise+Lost+%281890%29%2FBook+1": {
+  "file": "37a4aa45265cbe9531e9105c.php",
+  "sha256": "df94118a95db88ad0a97ba81650e3ede424f26d68bf084351f6adc212003eb16",
+  "bytes": 151,
+  "fetched": "2026-12-12"
  },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids&titles=The+Book+of+Scottish+Song%2FThe+bonnie+House+o%27+Airly": {
   "file": "bc9dd6bf5883254bc03ef60a.php",
@@ -35129,6 +35177,18 @@
   "bytes": 952309,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/7/4/1745/old/": {
+  "file": "b94d713e9ad3c495fc35047a.bin",
+  "sha256": "c0a7888f6a9d1f913045dd79ce5ad76832c219cadfc2c8bd85a20eb8a7d7d277",
+  "bytes": 397,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/1/7/4/1745/old/pmsjm10.txt": {
+  "file": "e362c6b56ff4867826f124d4.txt",
+  "sha256": "7086bf691814e8682b5d0a4dd76d7aedc857fde39b6bed23aec734809eb1dd40",
+  "bytes": 903572,
+  "fetched": "2026-12-12"
+ },
  "https://gutenberg.pglaf.org/1/7/5/2/17520/": {
   "file": "c2e78f5cc5524bf77ab98862.bin",
   "sha256": "e28894c4aa0d975667f1a05f38191a42d02800f7930174322afb0b684b034e2d",
@@ -38242,6 +38302,18 @@
   "sha256": "69aa32ee7ab8c93993009dae41a682a019ca4beae3b50f0dc494544cc28da1ac",
   "bytes": 370490,
   "fetched": "2026-12-08"
+ },
+ "https://gutenberg.pglaf.org/4/3/6/6/43660/old/": {
+  "file": "ac64b7bed34aa50a3745813f.bin",
+  "sha256": "fe281c8ab888fdc3afbbbdccda5c5ab0c17e84c9ebeb51cddeddbcedf627968c",
+  "bytes": 860,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/4/3/6/6/43660/old/43660-8.txt": {
+  "file": "e513b7e926f497ebd2b2ed13.txt",
+  "sha256": "e64b55124ad06f892e80f07352b1d2d964e84a01abbe1d9a1c338292c1591b06",
+  "bytes": 390303,
+  "fetched": "2026-12-12"
  },
  "https://gutenberg.pglaf.org/4/3/6/6/43661/": {
   "file": "9c6af4a64f7bab115fd2555d.bin",
@@ -54989,6 +55061,12 @@
   "bytes": 239,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1757630&props=claims&languages=en&format=json": {
+  "file": "093ba496dea885c8ec8c194b.php",
+  "sha256": "19f3519ec1f707bcc1d21dec88df77448e0c8b6b21d3a151fc07d39735d556bd",
+  "bytes": 11008,
+  "fetched": "2026-12-12"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q177847%7CQ55982191%7CQ103952830%7CQ128101539&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "c1981af0ebdfa9b76d6eca84.php",
   "sha256": "9595b986120e4a700248606aa868e6a63dc763ae13403f12549253642fea0b1c",
@@ -55708,6 +55786,12 @@
   "sha256": "28dfd59eb975692a468f84185d949dda9d7cf57e8f562b9162c29dee69b58a75",
   "bytes": 20987,
   "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q23124&props=labels&languages=en&format=json": {
+  "file": "38750afb4c4f1df8c5d5f028.php",
+  "sha256": "2abf2cc84f95d33dac1fa28efcd7d9b630d00451dd36eff0a6aba62322187e41",
+  "bytes": 123,
+  "fetched": "2026-12-12"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q231603%7CQ11560575%7CQ79048213%7CQ106715750%7CQ130756785&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
   "file": "3895461c39930519dadf8a3b.php",
@@ -57844,6 +57928,12 @@
   "sha256": "bc53b651933a98330e6436b7abb4b2cde3e0733a77f8d430fec134867d379471",
   "bytes": 73967,
   "fetched": "2026-12-06"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q467672&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "df736f1e04f64a3fca408ebf.php",
+  "sha256": "eb9b3eba8bed0c20e475d38be6edf3fd06096aa811e3e4c1ae9acb4afda3bece",
+  "bytes": 79054,
+  "fetched": "2026-12-12"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4681702%7CQ137640585&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "7930bc89403d02453938a0d2.php",

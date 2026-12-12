@@ -1,0 +1,333 @@
+{
+ "poem": "john-milton/paradise-lost",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Paradise Lost (1890)/Book 1@8897117#start=Of%20Man%27s%20first%20disobedience%20and%20the%20fruit&end=Awake%21%20arise%21%20or%20be%20for%20ever%20fallen.%22330",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8897117&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0ab2f61d32367f3da9b6628808be240410a2dfdcb33499727635c54382c18c8e",
+  "retrieved": "2026-12-12",
+  "excerpt": "sources/excerpts/john-milton/paradise-lost.1.ws.html",
+  "source": "ws:Paradise lost by Milton, John.djvu",
+  "edition": "John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Paradise_lost_by_Milton,_John.djvu&oldid=16435685 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Paradise lost by Milton, John.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Book I",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Paradise lost by Milton, John.djvu/8",
+   "Page:Paradise lost by Milton, John.djvu/9",
+   "Page:Paradise lost by Milton, John.djvu/10",
+   "Page:Paradise lost by Milton, John.djvu/11",
+   "Page:Paradise lost by Milton, John.djvu/12",
+   "Page:Paradise lost by Milton, John.djvu/13",
+   "Page:Paradise lost by Milton, John.djvu/14",
+   "Page:Paradise lost by Milton, John.djvu/15",
+   "Page:Paradise lost by Milton, John.djvu/16",
+   "Page:Paradise lost by Milton, John.djvu/17",
+   "Page:Paradise lost by Milton, John.djvu/18",
+   "Page:Paradise lost by Milton, John.djvu/19",
+   "Page:Paradise lost by Milton, John.djvu/20"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+1&oldid=8897117"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:26#start=Of%20Man%E2%80%99s%20first%20disobedience%2C%20and%20the%20fruit&end=That%20o%E2%80%99er%20the%20realm%20of%20impious%20Pharaoh%20hung",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/26/26-0.txt",
+   "sha256": "8ca3f3e3ad7f1e1f3672df538f0a10b93601b2f55a01d97be0561b52971a9e80",
+   "excerpt": "sources/excerpts/john-milton/paradise-lost.2.pg.txt",
+   "source": "pg:26",
+   "edition": "",
+   "family": "pg:26",
+   "independent": true,
+   "lines": [
+    330,
+    342
+   ],
+   "identical_lines": 163,
+   "accidental_lines": 143,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "11:the->thee",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "the",
+     "witness": "thee",
+     "copy_text": "Delight the more, and Siloa’s brook that flowed",
+     "witness_text": "Delight thee more, and Siloa’s brook that flowed",
+     "status": "open"
+    },
+    {
+     "key": "13:adventrous->adventurous",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "adventrous",
+     "witness": "adventurous",
+     "copy_text": "Invoke thy aid to my adventrous song,",
+     "witness_text": "Invoke thy aid to my adventurous song,",
+     "status": "open"
+    },
+    {
+     "key": "16:rime.->rhyme.",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "rime.",
+     "witness": "rhyme.",
+     "copy_text": "Things unattempted yet in prose or rime.",
+     "witness_text": "Things unattempted yet in prose or rhyme.",
+     "status": "open"
+    },
+    {
+     "key": "24:highth->height",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "highth",
+     "witness": "height",
+     "copy_text": "That, to the highth of this great argument,",
+     "witness_text": "That, to the height of this great argument,",
+     "status": "open"
+    },
+    {
+     "key": "70:had->has",
+     "copy_line": 70,
+     "witness_line": 70,
+     "copy": "had",
+     "witness": "has",
+     "copy_text": "Such place eternal Justice had prepared.",
+     "witness_text": "Such place Eternal Justice has prepared",
+     "status": "open"
+    },
+    {
+     "key": "71:there->their",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "there",
+     "witness": "their",
+     "copy_text": "For those rebellious, here there prison ordained",
+     "witness_text": "For those rebellious; here their prison ordained",
+     "status": "open"
+    },
+    {
+     "key": "84:oh->O",
+     "copy_line": 84,
+     "witness_line": 84,
+     "copy": "oh",
+     "witness": "O",
+     "copy_text": "“If thou beest he,—but oh how fallen! how changed",
+     "witness_text": "“If thou beest he—but O how fallen! how changed",
+     "status": "open"
+    },
+    {
+     "key": "92:highth->height",
+     "copy_line": 92,
+     "witness_line": 92,
+     "copy": "highth",
+     "witness": "height",
+     "copy_text": "From what highth fallen, so much the stronger proved",
+     "witness_text": "From what height fallen: so much the stronger proved",
+     "status": "open"
+    },
+    {
+     "key": "100:contention->contentions",
+     "copy_line": 100,
+     "witness_line": 100,
+     "copy": "contention",
+     "witness": "contentions",
+     "copy_text": "And to the fierce contention brought along",
+     "witness_text": "And to the fierce contentions brought along",
+     "status": "open"
+    },
+    {
+     "key": "140:vigor->vigour",
+     "copy_line": 140,
+     "witness_line": 140,
+     "copy": "vigor",
+     "witness": "vigour",
+     "copy_text": "Invincible, and vigor soon returns,",
+     "witness_text": "Invincible, and vigour soon returns,",
+     "status": "open"
+    },
+    {
+     "key": "145:o’erpow’red->o’erpowered",
+     "copy_line": 145,
+     "witness_line": 145,
+     "copy": "o’erpow’red",
+     "witness": "o’erpowered",
+     "copy_text": "Than such could have o’erpow’red such force as ours—",
+     "witness_text": "Than such could have o’erpowered such force as ours)",
+     "status": "open"
+    },
+    {
+     "key": "180:you->yon",
+     "copy_line": 180,
+     "witness_line": 180,
+     "copy": "you",
+     "witness": "yon",
+     "copy_text": "Seest thou you dreary plain, forlorn and wild,",
+     "witness_text": "Seest thou yon dreary plain, forlorn and wild,",
+     "status": "open"
+    },
+    {
+     "key": "202:hughest->hugest",
+     "copy_line": 202,
+     "witness_line": 202,
+     "copy": "hughest",
+     "witness": "hugest",
+     "copy_text": "Created hughest that swim the ocean-stream—",
+     "witness_text": "Created hugest that swim th’ ocean-stream.",
+     "status": "open"
+    },
+    {
+     "key": "210:even->ever",
+     "copy_line": 210,
+     "witness_line": 210,
+     "copy": "even",
+     "witness": "ever",
+     "copy_text": "Chained on the burning lake, nor even thence",
+     "witness_text": "Chained on the burning lake; nor ever thence",
+     "status": "open"
+    },
+    {
+     "key": "224:in the->i’ th’",
+     "copy_line": 224,
+     "witness_line": 224,
+     "copy": "in the",
+     "witness": "i’ th’",
+     "copy_text": "In billows, leave in the midst a horrid vale.",
+     "witness_text": "In billows, leave i’ th’ midst a horrid vale.",
+     "status": "open"
+    },
+    {
+     "key": "233:Ætna,->Etna,",
+     "copy_line": 233,
+     "witness_line": 233,
+     "copy": "Ætna,",
+     "witness": "Etna,",
+     "copy_text": "Of thundering Ætna, whose conbustible",
+     "witness_text": "Of thundering Etna, whose combustible",
+     "status": "open"
+    },
+    {
+     "key": "233:conbustible->combustible",
+     "copy_line": 233,
+     "witness_line": 233,
+     "copy": "conbustible",
+     "witness": "combustible",
+     "copy_text": "Of thundering Ætna, whose conbustible",
+     "witness_text": "Of thundering Etna, whose combustible",
+     "status": "open"
+    },
+    {
+     "key": "246:sovran,->sovereign",
+     "copy_line": 246,
+     "witness_line": 246,
+     "copy": "sovran,",
+     "witness": "sovereign",
+     "copy_text": "Who now is sovran, can dispose and bid",
+     "witness_text": "Who now is sovereign can dispose and bid",
+     "status": "open"
+    },
+    {
+     "key": "247:furthest->farthest",
+     "copy_line": 247,
+     "witness_line": 247,
+     "copy": "furthest",
+     "witness": "farthest",
+     "copy_text": "What shall be right; furthest from him is best,",
+     "witness_text": "What shall be right: farthest from him is best",
+     "status": "open"
+    },
+    {
+     "key": "264:me->we",
+     "copy_line": 264,
+     "witness_line": 264,
+     "copy": "me",
+     "witness": "we",
+     "copy_text": "But wherefore let me then our faithful friends,",
+     "witness_text": "But wherefore let we then our faithful friends,",
+     "status": "open"
+    },
+    {
+     "key": "282:highth.”->height!”",
+     "copy_line": 282,
+     "witness_line": 282,
+     "copy": "highth.”",
+     "witness": "height!”",
+     "copy_text": "No wonder, fallen such a pernicious highth.”",
+     "witness_text": "No wonder, fallen such a pernicious height!”",
+     "status": "open"
+    },
+    {
+     "key": "296:marle,->marl,",
+     "copy_line": 296,
+     "witness_line": 296,
+     "copy": "marle,",
+     "witness": "marl,",
+     "copy_text": "Over the burning marle, not like those steps",
+     "witness_text": "Over the burning marl, not like those steps",
+     "status": "open"
+    },
+    {
+     "key": "304:ever-arched->over-arched",
+     "copy_line": 304,
+     "witness_line": 304,
+     "copy": "ever-arched",
+     "witness": "over-arched",
+     "copy_text": "High ever-arched embower; or scattered sedge",
+     "witness_text": "High over-arched embower; or scattered sedge",
+     "status": "open"
+    },
+    {
+     "key": "325:tilt->till",
+     "copy_line": 325,
+     "witness_line": 325,
+     "copy": "tilt",
+     "witness": "till",
+     "copy_text": "With scattered arms and ensigns—tilt anon",
+     "witness_text": "With scattered arms and ensigns, till anon",
+     "status": "open"
+    },
+    {
+     "key": "None:->They heard, and were abashed, and up they sprung Upon the wing, as when men wont to watch On duty, sleeping found by whom they dread, Rouse and bestir themselves ere well awake. Nor did they not perceive the evil plight In which they were, or the fierce pains not feel; Yet to their General’s voice they soon obeyed Innumerable. As when the potent rod Of Amram’s son, in Egypt’s evil day, Waved round the coast, up-called a pitchy cloud Of locusts, warping on the eastern wind, That o’er the realm of impious Pharaoh hung",
+     "copy_line": null,
+     "witness_line": 331,
+     "copy": "",
+     "witness": "They heard, and were abashed, and up they sprung Upon the wing, as when men wont to watch On duty, sleeping found by whom they dread, Rouse and bestir themselves ere well awake. Nor did they not perceive the evil plight In which they were, or the fierce pains not feel; Yet to their General’s voice they soon obeyed Innumerable. As when the potent rod Of Amram’s son, in Egypt’s evil day, Waved round the coast, up-called a pitchy cloud Of locusts, warping on the eastern wind, That o’er the realm of impious Pharaoh hung",
+     "copy_text": "Awake! arise! or be for ever fallen.”",
+     "witness_text": "They heard, and were abashed, and up they sprung",
+     "status": "open"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "william-langland/piers-plowman",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:43660#start=In%20a%20somer%20seson%2C%201&end=And%20seve%20sithes%20more.%5D%20459",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/3/6/6/43660/43660-0.txt",
+  "sha256": "69aa32ee7ab8c93993009dae41a682a019ca4beae3b50f0dc494544cc28da1ac",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/william-langland/piers-plowman.1.pg.txt",
+  "source": "pg:43660",
+  "edition": "Transcriber's note: A few obvious typographical errors have been corrected: they are listed at the end of the text. In this edition line numbers are displayed on every tenth line--in the printed work ",
+  "edition_year": 1887,
+  "edition_evidence": "PG #43660 transcribed title page (lines copied): Transcriber's note: A few obvious typographical errors have been corrected: / 1887.",
+  "family": "pg:43660",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Mark C. Orton, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/43660-8.txt]')",
+  "title": "Prologue",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Mark C. Orton, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/43660-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

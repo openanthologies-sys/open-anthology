@@ -138,7 +138,7 @@ witnesses = []
 wikidata = "Q7844220"
 published = 1852
 pub_evidence = "wikidata:Q7844220 P577"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+tier = "first-500"  # 828 lines whole: included on the owner's instruction (2026-12-12), modestly over 700
 
 [[poem]]
 poet = "oscar-wilde"

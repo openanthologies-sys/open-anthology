@@ -1,0 +1,30 @@
+{
+ "poem": "alexander-pope/the-rape-of-the-lock",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9800#start=What%20dire%20offence%20from%20am%27rous%20causes%20springs%2C&end=And%20%27midst%20the%20stars%20inscribe%20Belinda%27s%20name.%20150&occurrence=1",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/8/0/9800/9800-8.txt",
+  "sha256": "25956a34e528827635679d13089ead8f7fc0a39d12b2acf47e915a725eb205b2",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/alexander-pope/the-rape-of-the-lock.1.pg.txt",
+  "source": "pg:9800",
+  "edition": "Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team. THE RAPE OF THE LOCK AND OTHER POEMS BY ALEXANDER POPE EDITED WITH INTRODUCTION AND NOTES",
+  "edition_year": 1906,
+  "edition_evidence": "PG #9800 transcribed title page (lines copied): Produced by Clytie Siddall, Charles Aldarondo, Tiffany / THIS EDITION PUBLISHED 1906",
+  "family": "pg:9800",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team.')",
+  "title": "The Rape of the Lock",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team.')",
+  "not level 2: no independent witness"
+ ]
+}

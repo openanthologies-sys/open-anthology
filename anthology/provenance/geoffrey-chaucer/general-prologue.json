@@ -1,0 +1,30 @@
+{
+ "poem": "geoffrey-chaucer/general-prologue",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22120#start=Whan%20that%20Aprille%20with%20his%20shoures%20sote&end=And%20gladly%20wolde%20he%20lerne%2C%20and%20gladly%20teche.%20%28310%29",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/1/2/22120/22120-0.txt",
+  "sha256": "3aa3693310b6ee37b1d214bf07b86fde55af2b74a714eb591030e93805482349",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/geoffrey-chaucer/general-prologue.1.pg.txt",
+  "source": "pg:22120",
+  "edition": "HENRY FROWDE, M.A. PUBLISHER TO THE UNIVERSITY OF OXFORD LONDON, EDINBURGH, AND NEW YORK * * * * * THE COMPLETE WORKS OF GEOFFREY CHAUCER _EDITED, FROM NUMEROUS MANUSCRIPTS_",
+  "edition_year": 1900,
+  "edition_evidence": "PG #22120 transcribed title page (lines copied): HENRY FROWDE, M.A. / M DCCCC",
+  "family": "pg:22120",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net Revised by Richard Tonsing.')",
+  "title": "General Prologue",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net Revised by Richard Tonsing.')",
+  "not level 2: no independent witness"
+ ]
+}

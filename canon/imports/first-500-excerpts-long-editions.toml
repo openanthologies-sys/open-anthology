@@ -1,0 +1,22 @@
+# Edition records for first-500-excerpts-long.toml: title-page lines copied from the PG files.
+
+[source."pg:43660"]
+edition = "Transcriber's note: A few obvious typographical errors have been corrected: they are listed at the end of the text. In this edition line numbers are displayed on every tenth line--in the printed work "
+edition_year = 1887
+evidence = "PG #43660 transcribed title page (lines copied): Transcriber's note: A few obvious typographical errors have been corrected: / 1887."
+family = "pg:43660"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Mark C. Orton, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/43660-8.txt]')"
+
+[source."pg:20158"]
+edition = "TRANSCRIBER'S NOTES This etext contains some multi-byte characters in UTF-8 format. The original work contained a few phrases or lines of Greek text. These are shown here as UTF characters followed by"
+edition_year = 1901
+evidence = "PG #20158 transcribed title page (lines copied): TRANSCRIBER'S NOTES / 1901"
+family = "pg:20158"
+note = "No Distributed Proofreaders credit; level 1 only by collation with an independent witness (PG #42058)."
+
+# Wikisource scan index (Index page fields, printed by discover.ws_index_entry)
+[source."ws:Paradise lost by Milton, John.djvu"]
+edition = "John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)"
+edition_year = 1890
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Paradise_lost_by_Milton,_John.djvu&oldid=16435685 (Index page fields; scan of the title page linked there)"
+family = "ws:Paradise lost by Milton, John.djvu"

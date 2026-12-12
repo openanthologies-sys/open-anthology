@@ -1,0 +1,95 @@
+# Excerpts of long works (plan §1.6): passages and whole works modestly over the limits
+# (300 lines for an excerpt, 700 for a whole work), included on the owner's instruction (2026-12-12).
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/general-prologue"
+slug = "general-prologue"
+title = "General Prologue"
+title_evidence = "the work title; passage: Group A, The Prologue, ll. 1-308 (opening and portraits through the Clerk)"
+copy = "gutenberg:22120#start=Whan%20that%20Aprille%20with%20his%20shoures%20sote&end=And%20gladly%20wolde%20he%20lerne%2C%20and%20gladly%20teche.%20%28310%29"
+witnesses = []
+wikidata = "Q1090878"
+published = 1387
+pub_evidence = "wikidata:Q191663 P577 (P361 of Q1090878)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "PG #30235 Baldwin, Six Centuries of English Poetry (1892): heading 'FROM THE \"PROLOGUE TO THE CANTERBURY TALES.\"'; first 'Whan that Aprille with his schowrës swoote'; last 'And gladly wolde he lerne, and gladly teche.' (308 verse lines); archive.org englishpoetssele01warduoft Ward, The English Poets vol. 1 (1880; OCR): heading 'The Prologue to the Canterbury Tales.'; first 'Whan that Aprille with his schowres swoote'; last 'And gladly wolde he lerne, and gladly teche.' (316 verse lines)"
+first_line_number = 1
+tier = "first-500"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/the-wife-of-baths-tale"
+slug = "the-wife-of-baths-tale"
+title = "The Wife of Bath's Tale"
+title_evidence = "the work title; passage: Group D, The Tale of the Wyf of Bathe, whole (ll. 857-1264)"
+copy = "gutenberg:22120#start=In%20tholde%20dayes%20of%20the%20king%20Arthour%2C&end=God%20sende%20hem%20sone%20verray%20pestilence."
+witnesses = []
+wikidata = "Q2216658"
+published = 1387
+pub_evidence = "wikidata:Q191663 P577 (P361 of Q2216658)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "PG #12925 Carman, The World's Best Poetry vol. 10 (1904) (Poetical Quotations), under 'GENTLEMAN': quotes 'He is gentil that doth gentil dedis.' credited '_Canterbury Tales: The Wyf of Bathes Tale_. CHAUCER.' (one line; D 1170 in Skeat)"
+tier = "first-500"
+
+[[poem]]
+poet = "william-langland"
+work_id = "william-langland/piers-plowman"
+slug = "piers-plowman"
+title = "Prologue"
+title_evidence = "the section label printed in the copy-text; passage: Prologue, whole (Wright half-lines 1-459)"
+copy = "gutenberg:43660#start=In%20a%20somer%20seson%2C%201&end=And%20seve%20sithes%20more.%5D%20459"
+witnesses = []
+wikidata = "Q1757630"
+published = 1370
+pub_evidence = "wikidata:Q1757630 P571 (inception, circa 1370; no P577)"
+excerpt_of = "Piers Plowman"
+excerpt_evidence = "archive.org specimensofearly02morruoft Morris & Skeat, Specimens of Early English pt. 2 (OCR): contents list 'Piers the Plowman (Earliest Version, or A-text)' / 'Prologus .' (the A-text Prologue printed whole; body lines not quoted here: OCR); PG #9667 Gilfillan, Specimens of the Less-known British Poets vol. 1 (1860): heading 'HUMAN LIFE.'; first 'Then 'gan I to meten[1] a marvellous sweven,[2]'; last 'And some put them to pride, &c.' (12 verse lines)"
+first_line_number = 1
+tier = "first-500"
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/paradise-lost"
+slug = "paradise-lost"
+title = "Book I"
+title_evidence = "the section label printed in the copy-text (Wikisource: Paradise Lost (1890)/Book 1); passage: Book I (as printed in the copy-text), ll. 1-330"
+copy = "wikisource:Paradise Lost (1890)/Book 1@8897117#start=Of%20Man%27s%20first%20disobedience%20and%20the%20fruit&end=Awake%21%20arise%21%20or%20be%20for%20ever%20fallen.%22330"
+witnesses = ["gutenberg:26#first=Of%20Man%E2%80%99s%20first%20disobedience%2C%20and%20the%20fruit"]
+wikidata = "Q28754"
+published = 1667
+pub_evidence = "wikidata:Q28754 P577"
+excerpt_of = "Paradise Lost"
+excerpt_evidence = "archive.org englishpoetssele02warduoft Ward, The English Poets vol. 2 (1880; OCR): heading 'BOOK I. (Paradise Lost; Ward prints the whole book)'; first 'Of Man's first disobedience, and the fruit'; last 'And summons read, the great consult began.' (799 verse lines); PG #12759 Carman, The World's Best Poetry vol. 4 (1904): heading 'BOOK I. THE POET'S THEME.'; first 'Of man's first disobedience and the fruit'; last 'And justify the ways of God to men.' (26 verse lines); PG #32262 Alden, English Verse (1903): heading 'Paradise Lost (scansion specimen, ll. 1-10)'; first 'Of man's first disobedienc"
+first_line_number = 1
+tier = "first-500"
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/the-rape-of-the-lock"
+slug = "the-rape-of-the-lock"
+title = "The Rape of the Lock"
+title_evidence = "the work title; passage: Whole poem, Cantos I-V"
+copy = "gutenberg:9800#start=What%20dire%20offence%20from%20am%27rous%20causes%20springs%2C&end=And%20%27midst%20the%20stars%20inscribe%20Belinda%27s%20name.%20150&occurrence=1"
+witnesses = []
+wikidata = "Q1823920"
+published = 1712
+pub_evidence = "wikidata:Q1823920 P577"
+# printed whole in: "PG #10161 Bernbaum, English Poets of the Eighteenth Century (1918): heading 'THE RAPE OF THE LOCK / AN HEROI-COMICAL POEM / CANTO II (Cantos II and III)'; first 'The sun first rises o'er the purpled main,'; last 'What wonder then, fair nymph! thy hairs should feel,' (318 verse lines); archive.org englishpoetssele03warduoft Ward, The English Poets vol. 3 (1880; OCR): heading 'The Rape of the Lock. CANTO II. (Cantos II and III)'; first 'The sun first rises o'er the purpled main.'; last 'The conqu'ring force of unresisted steel ?' (319 verse lines)"
+first_line_number = 1
+tier = "first-500"
+
+# [[poem]] NOT USED: Mazeppa comes in whole from Wikisource (first-500-romantic-18th-r2-standard.toml, level 1); this PG #20158 copy has no proofreading credit and its witness (PG #42058) differs in 3 places
+# poet = "lord-byron"
+# work_id = "lord-byron/mazeppa"
+# slug = "mazeppa"
+# title = "Mazeppa"
+# title_evidence = "the work title; passage: Whole poem (Mazeppa, divisions I-XX)"
+# copy = "gutenberg:20158#start=%27Twas%20after%20dread%20Pultowa%27s%20day%2C%5B248%5D&end=The%20King%20had%20been%20an%20hour%20asleep%21"
+# witnesses = ["gutenberg:42058#first=%27Twas%20after%20dread%20Pultowa%27s%20day%2C"]
+# wikidata = "Q2028190"
+# published = 1819
+# pub_evidence = "wikidata:Q2028190 P577"
+# # printed whole in: "PG #42058 Fuess & Sanborn, English Narrative Poems (1909): heading 'MAZEPPA (printed whole, 20 numbered divisions)'; first ''Twas after dread Pultowa's[124] day,'; last 'The king had been an hour asleep.' (877 verse lines)"
+# tier = "first-500"
+

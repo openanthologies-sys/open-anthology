@@ -124,13 +124,39 @@ def typography(text: str) -> str:
 
 # ---------------------------------------------------------------- formats
 
-_LINE_NUMBER = re.compile(r"\s{4,}[_(]?\d{1,4}[_)]?\s*$")  # margin line numbers: "   _70", Skeat's "   (180)"
+_LINE_NUMBER = re.compile(r"\s{4,}[_(]?\d{1,4}[_)]?(?: ?[a-d])?\s*$")  # margin numbers: "   _70", "   (180)", "   252 b"
 _LINE_NUMBER_NEAR = re.compile(r"(?<=\S)\s{2,3}(\d{1,4})\s*$")  # "council,  100": only a multiple of five
 _FOLIO = re.compile(r"\s{4,}Fol\.\s*\d+\s*[ab]?\s*$")  # Jamieson's manuscript folios: "   Fol. 123 b"
 _TRIPLET_BRACE = re.compile(r"\s+\}\s*$")  # the brace that marks a triplet (Pope): "display  }"
 _STANZA_NUMBER = re.compile(r"^(\s*)\d{1,4}\.\s+(?=[^\d\s])")  # Skeat's Troilus: "22. But though ..."
 _PG_CROSSREF = re.compile(r"^\s*\[\d+:\s*T\.\s*[\d\-–]+\.?\]\s*$")  # Skeat's "[32: T. 1067-1103.]"
-_PG_PAGE = re.compile(r"^\s*\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?\s*$", re.I)
+_PG_PAGE = re.compile(r"^\s*(?:\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?|\{\d{1,4}\})\s*$", re.I)  # also Wright's "{2}"
+# Skeat's apparatus of manuscript readings, set as a block at each page's foot:
+# "HEADING. _From_ E.   1. E. hise; _rest_ his.   8. Hl. halfe; ..."
+_SIGLUM = re.compile(r"(?<!\w)(?:E|Hn|Hl|Cm|Cp|Pt|Ln)\.(?=\s)")
+# a block opens with a line number (or HEADING.) and a siglum: "958. Hn. Cp. Hl. trusted; ..."
+_APPARATUS_START = re.compile(r"^\s*(?:\d{1,4}\.|HEADING\.)\s+(?:_[^_\n]+_\s+)?(?:E|Hn|Hl|Cm|Cp|Pt|Ln)\.\s")
+_SIDENOTE_END = re.compile(r"\s{4,}=[^=\n]{1,40}=\s*$")  # Skeat's bold side-notes: "   =Knight.="
+
+
+def _drop_apparatus(text: str) -> str:
+    """Remove Skeat's variant-reading blocks with the blank line before them, so the verse on either
+    side of a page's foot joins up again."""
+    blocks = re.split(r"(\n[ \t]*\n)", text)
+    out, skip_sep = [], False
+    for blk in blocks:
+        if skip_sep and not blk.strip():
+            out.append("\n")  # the blank line after it: keep only the line break
+            skip_sep = False
+            continue
+        skip_sep = False
+        if _APPARATUS_START.match(blk.lstrip("\n")) and _SIGLUM.search(blk):
+            if out and not out[-1].strip():
+                out.pop()  # the blank line before it
+            skip_sep = True
+            continue
+        out.append(blk)
+    return "".join(out)
 _PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
 # footnote anchors: key-stane[107], brig;^1, and Coleridge/Prothero's Byron: men;[hf], bell;[3.B.], and
 # well[hi] at a line's end (an editor's supplied letters, mod[er], stand inside the line)
@@ -168,12 +194,12 @@ def parse_pg_text(excerpt: str) -> Parsed:
     stanzas: list[list[VLine]] = []
     cur: list[VLine] = []
     raw_lines = []
-    excerpt = _drop_editorial_blocks(excerpt.replace("\r\n", "\n"))
+    excerpt = _drop_apparatus(_drop_editorial_blocks(excerpt.replace("\r\n", "\n")))
     for raw in excerpt.split("\n"):
         raw = raw.expandtabs(8).rstrip()
         if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw) or _PG_CROSSREF.match(raw):
             continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry."); a cross-reference
-        raw = _LINE_NUMBER.sub("", _FOLIO.sub("", raw))
+        raw = _LINE_NUMBER.sub("", _FOLIO.sub("", _SIDENOTE_END.sub("", raw)))
         raw = _LINE_NUMBER_NEAR.sub(lambda m: "" if int(m.group(1)) % 5 == 0 else m.group(0), raw)
         raw = _STANZA_NUMBER.sub(r"\1", _TRIPLET_BRACE.sub("", raw))
         raw = _PG_NOTE_MARK.sub("", raw).rstrip()

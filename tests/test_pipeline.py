@@ -261,6 +261,24 @@ class NormalizeTests(unittest.TestCase):
             "His heart more truly knew that peal too well", "O my swete mod[er], before all other",
             "And fair Venus [goddesse] also,"])
 
+    def test_skeat_apparatus_and_side_notes_dropped(self):
+        # Skeat's variant readings at a page's foot go, with the blank line before them, so the
+        # verse joins up; his bold side-notes and lettered line numbers go; Wright's {2} goes.
+        raw = ("  The holy blisful martir for to seke,\n"
+               "  That hem hath holpen, whan that they were seke.\n\n"
+               "    HEADING. _From_ E.   1. E. hise; _rest_ his.   8. Hl. halfe; _rest_\n"
+               "    half.   9. Hl. fowles; Pt. Ln. foules; E. Hn. foweles.\n\n"
+               "  A KNIGHT ther was, and that a worthy man,             =Knight.=\n"
+               "  [And yaf a certeyn ferme for the graunt;                   252 b\n\n"
+               "    958. Hn. Cp. Hl. trusted; Cm. trostid; E. triste.   959. Cm. preyede;\n"
+               "    Hl. prayed; Hn. preyed; E. preyde.\n\n"
+               "  {2}\n"
+               "  It sweyed so murye.\n")
+        self.assertEqual(normalize.normalize(raw, "pg-text"),
+                         "The holy blisful martir for to seke,\nThat hem hath holpen, whan that they were seke.\n"
+                         "A KNIGHT ther was, and that a worthy man,\n[And yaf a certeyn ferme for the graunt;\n"
+                         "It sweyed so murye.\n")
+
     def test_footnote_anchors_and_glosses_dropped(self):
         body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
                                    "     drumlie] miry.\n", "pg-text")

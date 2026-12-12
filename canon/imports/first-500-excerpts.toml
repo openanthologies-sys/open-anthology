@@ -1,21 +1,21 @@
 # Excerpts of long works (plan §1.6): rank-1 passages from canon/excerpts/proposals-*.toml
 # with a proofread copy-text and at most 300 lines, imported on the owner's instruction (2026-12-12).
 
-# [[poem]] HELD: Skeat's variant-reading notes ("Hl. on hire. 1039. E. Hl. fyner; ...") sit inside the span; the normalizer cannot yet tell them from verse
-# poet = "geoffrey-chaucer"
-# work_id = "geoffrey-chaucer/the-knights-tale"
-# slug = "the-knights-tale"
-# title = "The Knight's Tale"
-# title_evidence = "the work title; passage: Group A, The Knightes Tale, ll. 1033-1122 (Emelye in the garden; Palamon and Arcite see her from the prison)"
-# copy = "gutenberg:22120#start=This%20passeth%20yeer%20by%20yeer%2C%20and%20day%20by%20day%2C&end=I%20nam%20but%20deed%3B%20ther%20nis%20namore%20to%20seye.%E2%80%99"
-# witnesses = []
-# wikidata = "Q2260441"
-# published = 1387
-# pub_evidence = "wikidata:Q191663 P577 (P361 of Q2260441)"
-# excerpt_of = "The Canterbury Tales"
-# excerpt_evidence = "archive.org englishpoetssele01warduoft Ward, The English Poets vol. 1 (1880; OCR): heading '[Palatnon and Arcitc first see Emelye from the prison window.]'; first 'This passeth yeer by yeer, and day by day,'; last 'I nam but ' deed ; ther nys no more to seye.'' (90 verse lines); PG #11618 Beers, From Chaucer to Tennyson (1890): heading 'EMELIE IN THE GARDEN.'; first 'Thus passeth yere by yere, and day by day,'; last 'And as an angel hevenlich she song.' (23 verse lines)"
-# first_line_number = 1033
-# tier = "first-500"
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/the-knights-tale"
+slug = "the-knights-tale"
+title = "The Knight's Tale"
+title_evidence = "the work title; passage: Group A, The Knightes Tale, ll. 1033-1122 (Emelye in the garden; Palamon and Arcite see her from the prison)"
+copy = "gutenberg:22120#start=This%20passeth%20yeer%20by%20yeer%2C%20and%20day%20by%20day%2C&end=I%20nam%20but%20deed%3B%20ther%20nis%20namore%20to%20seye.%E2%80%99"
+witnesses = []
+wikidata = "Q2260441"
+published = 1387
+pub_evidence = "wikidata:Q191663 P577 (P361 of Q2260441)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "archive.org englishpoetssele01warduoft Ward, The English Poets vol. 1 (1880; OCR): heading '[Palatnon and Arcitc first see Emelye from the prison window.]'; first 'This passeth yeer by yeer, and day by day,'; last 'I nam but ' deed ; ther nys no more to seye.'' (90 verse lines); PG #11618 Beers, From Chaucer to Tennyson (1890): heading 'EMELIE IN THE GARDEN.'; first 'Thus passeth yere by yere, and day by day,'; last 'And as an angel hevenlich she song.' (23 verse lines)"
+first_line_number = 1033
+tier = "first-500"
 
 [[poem]]
 poet = "geoffrey-chaucer"
