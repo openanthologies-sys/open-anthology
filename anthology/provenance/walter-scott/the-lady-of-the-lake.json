@@ -1,0 +1,30 @@
+{
+ "poem": "walter-scott/the-lady-of-the-lake",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:28287#start=He%20is%20gone%20on%20the%20mountain%2C%20370&end=Thou%20art%20gone%2C%20and%20forever%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/8/2/8/28287/28287-8.txt",
+  "sha256": "486cc068e60ae307740ff5c27d89027b1b89335b457bd121f0ba981326f50715",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/walter-scott/the-lady-of-the-lake.1.pg.txt",
+  "source": "pg:28287",
+  "edition": "Produced by Brian Sogard, storm and the Online Distributed Proofreading Team at https://www.pgdp.net [Transcriber's Notes: Obvious mistakes and punctuation errors have been corrected, but inconsistent",
+  "edition_year": 1919,
+  "edition_evidence": "PG #28287 transcribed title page (lines copied): Produced by Brian Sogard, storm and the Online Distributed / Copyright 1899, 1919",
+  "family": "pg:28287",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Brian Sogard, storm and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "Coronach",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Brian Sogard, storm and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

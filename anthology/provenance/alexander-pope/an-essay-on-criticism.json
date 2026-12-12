@@ -1,0 +1,30 @@
+{
+ "poem": "alexander-pope/an-essay-on-criticism",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9800#start=Some%20to%20_Conceit_%20alone%20their%20taste%20confine%2C&end=And%20each%20exalted%20stanza%20teems%20with%20thought%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/8/0/9800/9800-8.txt",
+  "sha256": "25956a34e528827635679d13089ead8f7fc0a39d12b2acf47e915a725eb205b2",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/alexander-pope/an-essay-on-criticism.1.pg.txt",
+  "source": "pg:9800",
+  "edition": "Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team. THE RAPE OF THE LOCK AND OTHER POEMS BY ALEXANDER POPE EDITED WITH INTRODUCTION AND NOTES",
+  "edition_year": 1906,
+  "edition_evidence": "PG #9800 transcribed title page (lines copied): Produced by Clytie Siddall, Charles Aldarondo, Tiffany / THIS EDITION PUBLISHED 1906",
+  "family": "pg:9800",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team.')",
+  "title": "Part II",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Clytie Siddall, Charles Aldarondo, Tiffany Vergon and the Online Distributed Proofreading Team.')",
+  "not level 2: no independent witness"
+ ]
+}

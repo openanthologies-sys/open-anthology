@@ -1,0 +1,30 @@
+{
+ "poem": "christopher-marlowe/hero-and-leander",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:21262#start=On%20Hellespont%2C%20guilty%20of%20true%20love%27s%20blood%2C&end=And%20laid%20his%20childish%20head%20upon%20her%20breast%2C",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/1/2/6/21262/21262-0.txt",
+  "sha256": "773a3b62ef709eeb4992d3cf90b5efd05aa6d021ce4b1e670b057d8c8b718683",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/christopher-marlowe/hero-and-leander.1.pg.txt",
+  "source": "pg:21262",
+  "edition": "Produced by Jonathan Ingram, Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/C",
+  "edition_year": 1885,
+  "edition_evidence": "PG #21262 transcribed title page (lines copied): Produced by Jonathan Ingram, Leonard Johnson and the Online / MDCCCLXXXV",
+  "family": "pg:21262",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "First Sestiad",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "not level 2: no independent witness"
+ ]
+}

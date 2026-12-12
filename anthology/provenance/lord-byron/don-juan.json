@@ -1,0 +1,30 @@
+{
+ "poem": "lord-byron/don-juan",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:18762#start=The%20Isles%20of%20Greece%2C%20the%20Isles%20of%20Greece%21&end=Dash%20down%20yon%20cup%20of%20Samian%20wine%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/8/7/6/18762/18762-0.txt",
+  "sha256": "78b5562d86e785cfdb9a7116b10797ead2539e54211aacdafa17126fa7289eef",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/lord-byron/don-juan.1.pg.txt",
+  "source": "pg:18762",
+  "edition": "Produced by Jonathan Ingram, David Cortesi and the Online Distributed Proofreading Team at http://www.pgdp.net THE WORKS OF LORD BYRON. A NEW, REVISED AND ENLARGED EDITION, WITH ILLUSTRATIONS. Poetry.",
+  "edition_year": 1903,
+  "edition_evidence": "PG #18762 transcribed title page (lines copied): Produced by Jonathan Ingram, David Cortesi and the Online / 1903.",
+  "family": "pg:18762",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David Cortesi and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "The Isles of Greece",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David Cortesi and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

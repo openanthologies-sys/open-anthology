@@ -1,4 +1,4 @@
-# Excerpts for long works (resumed 2026-12-12; awaiting the owner's choices)
+# Excerpts for long works
 
 Research into which passages of long works to print as excerpts (plan §1.6). Paused by the owner
 on 2026-12-08 and resumed on 2026-12-12: early part 91 records (85 proposed, 6 draft), late part
@@ -17,3 +17,13 @@ Resume notes with per-work state and next steps: `work/excerpt-research-early.md
 and `work/excerpt-research-late.md`. Nothing here is
 imported; excerpts need the owner's choice before import (front matter `excerpt_of`,
 `first_line_number`, `excerpt_evidence`).
+
+## Imported (2026-12-12)
+
+On the owner's instruction, the rank-1 proposals with a proofread copy-text and at most 300 lines
+were imported: `canon/imports/first-500-excerpts.toml` (25 passages, tier first-500). Left out:
+over 300 lines (General Prologue, Wife of Bath, Piers Plowman, Paradise Lost, Rape of the Lock,
+Mazeppa), unproofread copy-texts (Gower, Dryden, Cowper, Marmion), no dated edition (Blair, The
+Earthly Paradise), Layamon (Hall's extract numbering and interleaved Otho text), and the Knight's
+Tale (held: Skeat's variant notes inside the span). The whole-poem records these passages replace
+are commented out as SUPERSEDED in their batch files.

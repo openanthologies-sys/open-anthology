@@ -102,23 +102,23 @@ witnesses = []
 wikidata = "Q2914734"
 tier = "first-500"
 
-[[poem]]
-poet = "matthew-arnold"
-work_id = "matthew-arnold/sohrab-and-rustum"
-copy = "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea."
-witnesses = []
-wikidata = "Q7554817"
-published = 1853
-pub_evidence = "wikidata:Q7554817 P577"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+# [[poem]] SUPERSEDED: the excerpt in first-500-excerpts.toml replaces the whole poem (plan §1.6)
+# poet = "matthew-arnold"
+# work_id = "matthew-arnold/sohrab-and-rustum"
+# copy = "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea."
+# witnesses = []
+# wikidata = "Q7554817"
+# published = 1853
+# pub_evidence = "wikidata:Q7554817 P577"
+# tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
 
-[[poem]]
-poet = "james-thomson"
-work_id = "james-thomson/city-of-dreadful-night"
-copy = "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Lo%2C%20thus%2C%20as%20prostrate%2C%20%22In%20the%20dust%20I%20write&end=And%20confirmation%20of%20the%20old%20despair."
-witnesses = []
-wikidata = "Q5123657"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+# [[poem]] SUPERSEDED: the excerpt in first-500-excerpts.toml replaces the whole poem (plan §1.6)
+# poet = "james-thomson"
+# work_id = "james-thomson/city-of-dreadful-night"
+# copy = "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Lo%2C%20thus%2C%20as%20prostrate%2C%20%22In%20the%20dust%20I%20write&end=And%20confirmation%20of%20the%20old%20despair."
+# witnesses = []
+# wikidata = "Q5123657"
+# tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
 
 [[poem]]
 poet = "matthew-arnold"
@@ -301,13 +301,13 @@ witnesses = []
 wikidata = "Q96378770"
 tier = "first-500"
 
-[[poem]]
-poet = "james-russell-lowell"
-work_id = "james-russell-lowell/a-fable-for-critics"
-copy = "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared."
-witnesses = []
-wikidata = "Q4656626"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+# [[poem]] SUPERSEDED: the excerpt in first-500-excerpts.toml replaces the whole poem (plan §1.6)
+# poet = "james-russell-lowell"
+# work_id = "james-russell-lowell/a-fable-for-critics"
+# copy = "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared."
+# witnesses = []
+# wikidata = "Q4656626"
+# tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
 
 [[poem]]
 poet = "dante-gabriel-rossetti"
@@ -435,15 +435,15 @@ published = 1847
 pub_evidence = "wikidata:Q16934242 P577"
 tier = "first-500"
 
-[[poem]]
-poet = "walt-whitman"
-work_id = "walt-whitman/song-of-myself"
-copy = "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you."
-witnesses = []
-wikidata = "Q3490350"
-published = 1855
-pub_evidence = "wikidata:Q3490350 P577"
-tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
+# [[poem]] SUPERSEDED: the excerpt in first-500-excerpts.toml replaces the whole poem (plan §1.6)
+# poet = "walt-whitman"
+# work_id = "walt-whitman/song-of-myself"
+# copy = "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you."
+# witnesses = []
+# wikidata = "Q3490350"
+# published = 1855
+# pub_evidence = "wikidata:Q3490350 P577"
+# tier = "standard"  # over 700 lines: waits for an excerpt the owner names (plan §1.6)
 
 [[poem]]
 poet = "walt-whitman"

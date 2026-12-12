@@ -237,6 +237,30 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(normalize.typography('" Keep, he said " and went'), "“Keep, he said” and went")
         self.assertEqual(normalize.typography('beside the door! "'), "beside the door!”")
 
+    def test_edition_furniture_dropped(self):
+        # Skeat's line numbers in parentheses, stanza numbers and cross-references; Jamieson's folios;
+        # Pope's triplet braces; Longfellow's numbers two spaces off; Byron's lettered note anchors.
+        # An editor's supplied letters or words in brackets stay.
+        raw = ("  22. But though that Grekes hem of Troye shetten,\n"
+               "  For with the rose colour stroof hir hewe,                  (180)\n"
+               "  [32: T. 1067-1103.]\n"
+               "  Rycht suth it is, a martyr was Wallace,                     Fol. 123 b\n"
+               "  These sparks with awkward vanity display  }\n"
+               "  What the fine gentleman wore yesterday;   }                     330\n"
+               "  Meanwhile the choleric Captain strode away to the council,  100\n"
+               "  The lamps shone o'er fair women and brave men;[hf]\n"
+               "  And all went merry as a marriage bell;[3.B.]\n"
+               "  His heart more truly knew that peal too well[hi]\n"
+               "  O my swete mod[er], before all other\n"
+               "  And fair Venus [goddesse] also,\n")
+        self.assertEqual(normalize.normalize(raw, "pg-text").split("\n")[:11], [
+            "But though that Grekes hem of Troye shetten,", "For with the rose colour stroof hir hewe,",
+            "Rycht suth it is, a martyr was Wallace,", "These sparks with awkward vanity display",
+            "What the fine gentleman wore yesterday;", "Meanwhile the choleric Captain strode away to the council,",
+            "The lamps shone o’er fair women and brave men;", "And all went merry as a marriage bell;",
+            "His heart more truly knew that peal too well", "O my swete mod[er], before all other",
+            "And fair Venus [goddesse] also,"])
+
     def test_footnote_anchors_and_glosses_dropped(self):
         body = normalize.normalize("    And win the key-stane[107] of the brig;^1\n      That nipt my flower sae early!\n"
                                    "     drumlie] miry.\n", "pg-text")

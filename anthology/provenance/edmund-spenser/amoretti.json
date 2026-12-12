@@ -1,0 +1,30 @@
+{
+ "poem": "edmund-spenser/amoretti",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:10602#start=Fresh%20Spring%2C%20the%20herald%20of%20loves%20mighty%20king%2C&end=For%20none%20can%20call%20againe%20the%20passed%20time.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/0/6/0/10602/10602-0.txt",
+  "sha256": "48a0dacb4ccd3776a2aa0425b207153b26e97ebbd2607dee3ce69309911f35c6",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/edmund-spenser/amoretti.1.pg.txt",
+  "source": "pg:10602",
+  "edition": "THE POETICAL WORKS OF EDMUND SPENSER VOLUME V. M.DCCC.LX.",
+  "edition_year": 1860,
+  "edition_evidence": "PG #10602 transcribed title page (lines copied): THE / M.DCCC.LX.",
+  "family": "pg:10602",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Joshua Hutchinson, Carol David and PG Distributed Proofreaders [credit in the superseded file old/10602-0.txt]')",
+  "title": "Sonnet LXX",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Joshua Hutchinson, Carol David and PG Distributed Proofreaders [credit in the superseded file old/10602-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

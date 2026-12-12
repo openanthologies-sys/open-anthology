@@ -143,6 +143,18 @@
   "enwiki": "Ben Jonson",
   "wikisource": "Author:Ben Jonson"
  },
+ "blind-harry": {
+  "name": "Blind Harry",
+  "sort_name": "Harry, Blind",
+  "born": 1440,
+  "died": 1492,
+  "wikidata": "Q1984048",
+  "description": "Scottish author of the poem The Wallace",
+  "birthplace": "",
+  "deathplace": "",
+  "enwiki": "Blind Harry",
+  "wikisource": "Author:Blind Harry"
+ },
  "bret-harte": {
   "name": "Bret Harte",
   "sort_name": "Harte, Bret",
@@ -299,6 +311,18 @@
   "enwiki": "Countee Cullen",
   "wikisource": "Author:Countee Cullen"
  },
+ "coventry-patmore": {
+  "name": "Coventry Patmore",
+  "sort_name": "Patmore, Coventry",
+  "born": 1823,
+  "died": 1896,
+  "wikidata": "Q716197",
+  "description": "English poet (1823–1896)",
+  "birthplace": "London Borough of Redbridge",
+  "deathplace": "Walhampton",
+  "enwiki": "Coventry Patmore",
+  "wikisource": "Author:Coventry Kersey Dighton Patmore"
+ },
  "d-h-lawrence": {
   "name": "D. H. Lawrence",
   "sort_name": "Lawrence, D. H.",
@@ -419,6 +443,18 @@
   "enwiki": "Edward Lear",
   "wikisource": "Author:Edward Lear"
  },
+ "edward-young": {
+  "name": "Edward Young",
+  "sort_name": "Young, Edward",
+  "born": 1683,
+  "died": 1765,
+  "wikidata": "Q507699",
+  "description": "English poet (1683–1765)",
+  "birthplace": "Upham",
+  "deathplace": "Welwyn",
+  "enwiki": "Edward Young",
+  "wikisource": "Author:Edward Young"
+ },
  "edwin-arlington-robinson": {
   "name": "Edwin Arlington Robinson",
   "sort_name": "Robinson, Edwin Arlington",
@@ -442,6 +478,18 @@
   "deathplace": "Staten Island",
   "enwiki": "Edwin Markham",
   "wikisource": "Author:Edwin Markham"
+ },
+ "elizabeth-barrett-browning": {
+  "name": "Elizabeth Barrett Browning",
+  "sort_name": "Browning, Elizabeth Barrett",
+  "born": 1806,
+  "died": 1861,
+  "wikidata": "Q228494",
+  "description": "English poet (1806–1861)",
+  "birthplace": "Coxhoe Hall",
+  "deathplace": "Florence",
+  "enwiki": "Elizabeth Barrett Browning",
+  "wikisource": "Author:Elizabeth Barrett Browning"
  },
  "emily-bronte": {
   "name": "Emily Brontë",
@@ -586,6 +634,18 @@
   "deathplace": "Carmel-by-the-Sea",
   "enwiki": "Gelett Burgess",
   "wikisource": "Author:Frank Gelett Burgess"
+ },
+ "geoffrey-chaucer": {
+  "name": "Geoffrey Chaucer",
+  "sort_name": "Chaucer, Geoffrey",
+  "born": 1343,
+  "died": 1400,
+  "wikidata": "Q5683",
+  "description": "14th century English poet and author (1343–1400)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Geoffrey Chaucer",
+  "wikisource": "Author:Geoffrey Chaucer"
  },
  "george-herbert": {
   "name": "George Herbert",
@@ -1612,6 +1672,18 @@
   "deathplace": "London",
   "enwiki": "Walter Raleigh",
   "wikisource": "Author:Walter Raleigh (1554-1618)"
+ },
+ "walter-scott": {
+  "name": "Walter Scott",
+  "sort_name": "Scott, Walter",
+  "born": 1771,
+  "died": 1832,
+  "wikidata": "Q79025",
+  "description": "Scottish novelist, poet and playwright (1771–1832)",
+  "birthplace": "Edinburgh",
+  "deathplace": "Abbotsford House",
+  "enwiki": "Walter Scott",
+  "wikisource": "Author:Walter Scott"
  },
  "wilfred-owen": {
   "name": "Wilfred Owen",

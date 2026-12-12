@@ -1,0 +1,30 @@
+{
+ "poem": "blind-harry/the-actes-and-deidis-of-the-illustre-and",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:49580#start=On%20Wednysday%20the%20fals%20Sotheroun%20furth%20brocht%2C%201305&end=To%20lestand%20blyss%2C%20we%20trow%2C%20for%20euirmayr.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/9/5/8/49580/49580-0.txt",
+  "sha256": "db699f2182a2703c7cd413488188540f51d1550c97307b42aa3e4b33e76553b9",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/blind-harry/the-actes-and-deidis-of-the-illustre-and.1.pg.txt",
+  "source": "pg:49580",
+  "edition": "Transcriber's Note Italics are indicated by _underscores_, and superscript by caret symbols, e.g. \"S^r William\". THE BRUCE; AND WALLACE; PUBLISHED FROM TWO ANCIENT MANUSCRIPTS,",
+  "edition_year": 1869,
+  "edition_evidence": "PG #49580 transcribed title page (lines copied): Transcriber's Note / 1869.",
+  "family": "pg:49580",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Henry Flower and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/49580-0.txt]')",
+  "title": "Buke Eleuenth",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Henry Flower and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/49580-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

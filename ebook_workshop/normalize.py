@@ -124,10 +124,17 @@ def typography(text: str) -> str:
 
 # ---------------------------------------------------------------- formats
 
-_LINE_NUMBER = re.compile(r"\s{4,}_?\d{1,4}_?\s*$")  # margin line numbers, italic ones too ("   _70")
+_LINE_NUMBER = re.compile(r"\s{4,}[_(]?\d{1,4}[_)]?\s*$")  # margin line numbers: "   _70", Skeat's "   (180)"
+_LINE_NUMBER_NEAR = re.compile(r"(?<=\S)\s{2,3}(\d{1,4})\s*$")  # "council,  100": only a multiple of five
+_FOLIO = re.compile(r"\s{4,}Fol\.\s*\d+\s*[ab]?\s*$")  # Jamieson's manuscript folios: "   Fol. 123 b"
+_TRIPLET_BRACE = re.compile(r"\s+\}\s*$")  # the brace that marks a triplet (Pope): "display  }"
+_STANZA_NUMBER = re.compile(r"^(\s*)\d{1,4}\.\s+(?=[^\d\s])")  # Skeat's Troilus: "22. But though ..."
+_PG_CROSSREF = re.compile(r"^\s*\[\d+:\s*T\.\s*[\d\-–]+\.?\]\s*$")  # Skeat's "[32: T. 1067-1103.]"
 _PG_PAGE = re.compile(r"^\s*\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?\s*$", re.I)
 _PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
-_PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|\^\d{1,3}(?!\d)")  # footnote anchors: key-stane[107], brig;^1
+# footnote anchors: key-stane[107], brig;^1, and Coleridge/Prothero's Byron: men;[hf], bell;[3.B.], and
+# well[hi] at a line's end (an editor's supplied letters, mod[er], stand inside the line)
+_PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|\^\d{1,3}(?!\d)|(?<=[^\w\s])\[[a-z]{1,3}\]|(?<=\w)\[[a-z]{2,3}\](?=\s*$)|\[\d{1,2}\.[A-Z]\.\]")
 
 
 _PG_EDITORIAL = re.compile(r"\[(?:Footnote|Illustration|Sidenote|Transcriber['’]s Note)\b", re.I)
@@ -164,9 +171,12 @@ def parse_pg_text(excerpt: str) -> Parsed:
     excerpt = _drop_editorial_blocks(excerpt.replace("\r\n", "\n"))
     for raw in excerpt.split("\n"):
         raw = raw.expandtabs(8).rstrip()
-        if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw):
-            continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry.")
-        raw = _PG_NOTE_MARK.sub("", _LINE_NUMBER.sub("", raw)).rstrip()
+        if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw) or _PG_CROSSREF.match(raw):
+            continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry."); a cross-reference
+        raw = _LINE_NUMBER.sub("", _FOLIO.sub("", raw))
+        raw = _LINE_NUMBER_NEAR.sub(lambda m: "" if int(m.group(1)) % 5 == 0 else m.group(0), raw)
+        raw = _STANZA_NUMBER.sub(r"\1", _TRIPLET_BRACE.sub("", raw))
+        raw = _PG_NOTE_MARK.sub("", raw).rstrip()
         raw_lines.append(raw)
     nonblank = [l for l in raw_lines if l.strip()]
     base = min((len(l) - len(l.lstrip(" ")) for l in nonblank), default=0)

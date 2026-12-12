@@ -29621,6 +29621,12 @@
   "bytes": 924,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3AAurora+Leigh+a+Poem.djvu": {
+  "file": "3331900e3d19d6c0a491fa07.php",
+  "sha256": "48b78684943718b9621eade73f3367974341aab544652bfe868e299f3aa97c28",
+  "bytes": 1401,
+  "fetched": "2026-12-12"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=ids%7Ccontent&rvslots=main&titles=Index%3ABallads+and+Barrack-Room+Ballads+%281892%29.djvu": {
   "file": "751e3a452e90831b06eb17da.php",
   "sha256": "068a9f3f3a58d1921c9900754ce8b979bc8a3e376eadfbb4f3dfeff661f8585d",
@@ -38129,6 +38135,18 @@
   "bytes": 1509243,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/4/3/0/8/43089/old/": {
+  "file": "d16e0753ba4cc2f5b17e213c.bin",
+  "sha256": "55ab80b46de3e5d76de1e7339232b2bbc962e399313928cf7aca2d78bb941ffc",
+  "bytes": 860,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/4/3/0/8/43089/old/43089-8.txt": {
+  "file": "c223f402717ca245c2b11776.txt",
+  "sha256": "25a7736f1c70f8b9a9d05dfb226184a0c8af99a4007275e0d527b74bbbf1f0ed",
+  "bytes": 1527147,
+  "fetched": "2026-12-12"
+ },
  "https://gutenberg.pglaf.org/4/3/0/9/43098/": {
   "file": "0ab4c5a4345883ec38b9904c.bin",
   "sha256": "2f16c160d1175f609fe9ed243085794276b27499d4528af4c25bbd722bddf31b",
@@ -38393,6 +38411,18 @@
   "bytes": 1323720,
   "fetched": "2026-12-08"
  },
+ "https://gutenberg.pglaf.org/4/4/8/3/44833/old/": {
+  "file": "92106c8132f419d8879b7d86.bin",
+  "sha256": "8375aa132a9d0a2e894e3213561e520fed9d663205b738a136ac3e16563f5b21",
+  "bytes": 860,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/4/4/8/3/44833/old/44833-8.txt": {
+  "file": "4315a8034197c47b5d062758.txt",
+  "sha256": "ea60074b88d020d275ed29476af36c0b9b9a0eebba6d2abde95f7c41208d6620",
+  "bytes": 1342868,
+  "fetched": "2026-12-12"
+ },
  "https://gutenberg.pglaf.org/4/4/8/6/44867/": {
   "file": "0663c1060a4576b971be2738.bin",
   "sha256": "19d985b80ce7023a1942fcd1fa234dc950c0ffeed9fe269977fe7c9c0d96d041",
@@ -38446,6 +38476,18 @@
   "sha256": "22cc49102dc875345cbecebb7fa683407ae4de228158cee6482c14de49cd391f",
   "bytes": 1380072,
   "fetched": "2026-12-08"
+ },
+ "https://gutenberg.pglaf.org/4/5/0/2/45027/old/": {
+  "file": "3d991e1787ea31a06fef56a7.bin",
+  "sha256": "1dd961a538304eb43740d05af8cd83a75300f78c31a370701a956f07ba4e6c1c",
+  "bytes": 860,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/4/5/0/2/45027/old/45027-8.txt": {
+  "file": "eda1f68873b1ad550adf4385.txt",
+  "sha256": "f78324b7d398b6d18b2d6e6247e9b14aeff6b3297044beaa732dfbb890ffa104",
+  "bytes": 1398357,
+  "fetched": "2026-12-12"
  },
  "https://gutenberg.pglaf.org/4/5/0/4500/": {
   "file": "e757a407e6439defc4a349f8.bin",
@@ -53777,6 +53819,12 @@
   "bytes": 364,
   "fetched": "2026-12-07"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1245187%7CQ19082839&props=claims&languages=en&format=json": {
+  "file": "2bcada3a3f8548211f90b0da.php",
+  "sha256": "5cc16862c9b0c6dcb720059292b213b0bbef7704ea41e86e04b7dbaf198fcf3b",
+  "bytes": 34680,
+  "fetched": "2026-12-12"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1246878&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "becc4a5e7a485f00edff024d.php",
   "sha256": "2ffdb59e871448e6717cec7a1558c04960d79c556f875b266b7dfb91fc974035",
@@ -55918,6 +55966,12 @@
   "sha256": "5241037cdb253c123afc6165ac35736421c79ab28b3cde8191fb654a1855b8f7",
   "bytes": 74575,
   "fetched": "2026-12-07"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2527101%7CQ7712294&props=claims&languages=en&format=json": {
+  "file": "5f3b0c0d377bef6a709e0612.php",
+  "sha256": "b82d9360924a6e6941155dbb55fc1d6fba34a0a9bf7408f88f95899d88c5c525",
+  "bytes": 16362,
+  "fetched": "2026-12-12"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2528274%7CQ2776897%7CQ3203988%7CQ3884099%7CQ8030728%7CQ18356278%7CQ19086175%7CQ58335967%7CQ59644156%7CQ140262583&props=labels%7Cdescriptions%7Cclaims&languages=en&format=json": {
   "file": "3f34344ee8f83de3ed6bacc9.php",
@@ -58433,6 +58487,12 @@
   "bytes": 215547,
   "fetched": "2026-12-06"
  },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q5683%7CQ79025%7CQ228494%7CQ507699%7CQ716197%7CQ1984048&props=labels%7Cdescriptions%7Cclaims%7Csitelinks&languages=en&format=json": {
+  "file": "36055d68842b73c3a0386f31.php",
+  "sha256": "ab72ecbe8a47dd467d391351c0180dec4b55b15c494f32c6043c255abb169c3b",
+  "bytes": 909230,
+  "fetched": "2026-12-12"
+ },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q570071&props=claims%7Cdescriptions%7Clabels&languages=en&format=json": {
   "file": "4bec3a84062a355290cd30ef.php",
   "sha256": "6466b15d7c7eb1bef58f07769fda4cc304f50a0af3519e5f5b154b88d6f9f4be",
@@ -59728,6 +59788,12 @@
   "sha256": "b24e92c70edc06203f7f9e3aaa7cc6e7c78bfa27909910df31b0ff376fcf11c8",
   "bytes": 206,
   "fetched": "2026-12-08"
+ },
+ "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84%7CQ2044%7CQ23436%7CQ208955%7CQ246076%7CQ255750%7CQ1972764%7CQ7961900%7CQ114682119&props=labels&languages=en&format=json": {
+  "file": "8260687f1f2e7844ec37dce6.php",
+  "sha256": "b4006f8870418c820bbfdd968093a2db3b8c9943bbabaedd70fc3b062e1bf628",
+  "bytes": 894,
+  "fetched": "2026-12-12"
  },
  "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q84%7CQ23311%7CQ124110%7CQ1006232&props=labels&languages=en&format=json": {
   "file": "1d3bf61e9858ab7f6851ebc1.php",

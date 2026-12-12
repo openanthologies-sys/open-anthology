@@ -1,0 +1,41 @@
+{
+ "poem": "elizabeth-barrett-browning/aurora-leigh",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Aurora Leigh/First Book@4622082#start=I%20had%20found%20the%20secret%20of%20a%20garret-room&end=And%20that%E2%80%99s%20the%20measure%20of%20an%20angel%2C%20says",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4622082&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "26fe4dbde2f4c797e2365da11df1217ad560697de20ae7ee341787fe0c9d379c",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/elizabeth-barrett-browning/aurora-leigh.1.ws.html",
+  "source": "ws:Aurora Leigh a Poem.djvu",
+  "edition": "Elizabeth Barrett Browning, Aurora Leigh (London, Chapman and Hall, 1857)",
+  "edition_year": 1857,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Aurora_Leigh_a_Poem.djvu&oldid=13522344 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Aurora Leigh a Poem.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "First Book",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Aurora Leigh a Poem.djvu/39",
+   "Page:Aurora Leigh a Poem.djvu/40",
+   "Page:Aurora Leigh a Poem.djvu/41"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Aurora+Leigh%2FFirst+Book&oldid=4622082"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

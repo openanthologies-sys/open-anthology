@@ -1,0 +1,30 @@
+{
+ "poem": "henry-wadsworth-longfellow/the-courtship-of-miles-standish",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:54414#start=Meanwhile%20the%20choleric%20Captain%20strode%20wrathfully%20away%20to%20the%20council%2C%20%20100&end=Winding%20his%20sinuous%20way%20in%20the%20dark%20to%20the%20depths%20of%20the%20forest.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/4/4/1/54414/54414-0.txt",
+  "sha256": "c9b5365de2f75ab5f09ead3b42dbdfd2267936700df1e66c9ac0b07005fcdcc8",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/henry-wadsworth-longfellow/the-courtship-of-miles-standish.1.pg.txt",
+  "source": "pg:54414",
+  "edition": "[Illustration: HENRY WADSWORTH LONGFELLOW.] [Illustration: Clad in doublet and hose, and book of Cordovan leather, Strode, with a martial air, Miles Standish the Puritan Captain.] Courtship _of_ Miles",
+  "edition_year": 1905,
+  "edition_evidence": "PG #54414 transcribed title page (lines copied): [Illustration: HENRY WADSWORTH LONGFELLOW.] / Copyright, 1905.",
+  "family": "pg:54414",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net [credit in the superseded file old/54414-0.txt]')",
+  "title": "John Alden",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net [credit in the superseded file old/54414-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "geoffrey-chaucer/the-house-of-fame",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:45027#start=But%20er%20I%20bere%20thee%20moche%20ferre%2C%20600&end=To%20Cupido%2C%20the%20reccheles%21%20%28160%29",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/5/0/2/45027/45027-0.txt",
+  "sha256": "22cc49102dc875345cbecebb7fa683407ae4de228158cee6482c14de49cd391f",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/geoffrey-chaucer/the-house-of-fame.1.pg.txt",
+  "source": "pg:45027",
+  "edition": "Transcriber's note: Text enclosed by underscores is in italics (_italics_). [=a] signifies \"a with macron\"; [)a] \"a with breve\"; and so forth. [gh] represents yogh, [*e] the schwa. A carat character i",
+  "edition_year": 1900,
+  "edition_evidence": "PG #45027 transcribed title page (lines copied): Transcriber's note: Text enclosed by underscores is in italics (_italics_). / M DCCCC",
+  "family": "pg:45027",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net [credit in the superseded file old/45027-8.txt]')",
+  "title": "Book II",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net [credit in the superseded file old/45027-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -163,7 +163,9 @@ def render_poem(poem: Poem) -> str:
         f'<section class="poem" id="{poem.anchor}" epub:type="z3998:poem">',
         f'<h3 class="poem-title">{inline(poem.title)}</h3>',
     ]
-    if poem.excerpt_of:
+    if poem.excerpt_of and poem.excerpt_of == poem.title:  # a passage with no section label of its own
+        out.append('<p class="excerpt-of">an excerpt</p>')
+    elif poem.excerpt_of:
         out.append(f'<p class="excerpt-of">from <i>{inline(poem.excerpt_of)}</i></p>')
     n = poem.first_line_number
     for stanza in poem.stanzas:

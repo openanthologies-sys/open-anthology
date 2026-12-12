@@ -1,0 +1,30 @@
+{
+ "poem": "edward-young/the-complaint-or-night-thoughts-on-life-death",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:33156#start=How%20poor%2C%20how%20rich%2C%20how%20abject%2C%20how%20august%2C&end=Legions%20of%20angels%20can%27t%20confine%20me%20there.%2090",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/3/1/5/33156/33156-8.txt",
+  "sha256": "8045055eb6db9ec0bacb5afad90a8f3b86043ff96c8618f94954b8d32eaabc18",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/edward-young/the-complaint-or-night-thoughts-on-life-death.1.pg.txt",
+  "source": "pg:33156",
+  "edition": "Produced by Delphine Lettau, Stephen Hutcheson, and the Online Distributed Proofreading Team at http://www.pgdp.net YOUNG'S NIGHT THOUGHTS. YOUNG'S NIGHT THOUGHTS. _With Life, Critical Dissertation, a",
+  "edition_year": 1853,
+  "edition_evidence": "PG #33156 transcribed title page (lines copied): Produced by Delphine Lettau, Stephen Hutcheson, and the / M.DCCC.LIII.",
+  "family": "pg:33156",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Delphine Lettau, Stephen Hutcheson, and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Night First",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Delphine Lettau, Stephen Hutcheson, and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

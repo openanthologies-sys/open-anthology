@@ -1,0 +1,30 @@
+{
+ "poem": "lord-byron/childe-harolds-pilgrimage",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25340#start=There%20was%20a%20sound%20of%20revelry%20by%20night%2C%5B290%5D&end=Rider%20and%20horse%2C--friend%2C--foe%2C--in%20one%20red%20burial%20blent%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/3/4/25340/25340-0.txt",
+  "sha256": "d5c6b3640990b5b1a84a90d7e1da381f16009dc6f1b10ae4998250393135e4db",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/lord-byron/childe-harolds-pilgrimage.1.pg.txt",
+  "source": "pg:25340",
+  "edition": "Produced by Jonathan Ingram, David Cortesi, and the Online Distributed Proofreaders Team at https://www.pgdp.net TRANSCRIBER'S NOTES This etext contains characters from the Latin-1 set plus the follow",
+  "edition_year": 1899,
+  "edition_evidence": "PG #25340 transcribed title page (lines copied): Produced by Jonathan Ingram, David Cortesi, and the Online / 1899.",
+  "family": "pg:25340",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David Cortesi, and the Online Distributed Proofreaders Team at https://www.pgdp.net')",
+  "title": "Canto III",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David Cortesi, and the Online Distributed Proofreaders Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "john-henry-newman/the-dream-of-gerontius",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:48927#start=O%20loving%20wisdom%20of%20our%20God%21&end=Should%20teach%20His%20brethren%20and%20inspire",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/8/9/2/48927/48927-0.txt",
+  "sha256": "a29309c46c3c0322e380eefd92c89354f7c9677d5ffaaf566391f8b3558c24a7",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/john-henry-newman/the-dream-of-gerontius.1.pg.txt",
+  "source": "pg:48927",
+  "edition": "[Illustration: JOHN HENRY NEWMAN From a drawing by G. Richmond in the possession of H. E. Wilberforce, Esq. [By permission.]] THE DREAM OF GERONTIUS BY CARDINAL NEWMAN _WITH INTRODUCTION AND NOTES_",
+  "edition_year": 1910,
+  "edition_evidence": "PG #48927 transcribed title page (lines copied): [Illustration: JOHN HENRY NEWMAN / 1910",
+  "family": "pg:48927",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Andrew Sly, Christopher Wright, Al Haines and the Online Distributed Proofreading Team [credit in the superseded file old/48927-0.txt]')",
+  "title": "Fifth Choir of Angelicals",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Andrew Sly, Christopher Wright, Al Haines and the Online Distributed Proofreading Team [credit in the superseded file old/48927-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

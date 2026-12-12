@@ -132,3 +132,6 @@ class ExcerptTests(unittest.TestCase):
         whole = anthology.render_poem(Poem(slug="y", poet="p", title="Whole", stanzas=stanzas))
         self.assertNotIn("lineno", whole)
         self.assertNotIn("excerpt-of", whole)
+        same = anthology.render_poem(Poem(slug="z", poet="p", title="A Long Test Work", stanzas=stanzas,
+                                          excerpt_of="A Long Test Work"))
+        self.assertIn('<p class="excerpt-of">an excerpt</p>', same)

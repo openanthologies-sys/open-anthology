@@ -1,0 +1,53 @@
+{
+ "poem": "henry-wadsworth-longfellow/the-song-of-hiawatha",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Song of Hiawatha (1855).djvu@11-330#start=By%20the%20shores%20of%20Gitche%20Gumee%2C&end=As%20he%20bore%20the%20red%20deer%20homeward%2C",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Song+of+Hiawatha+%281855%29.djvu%22+from%3D11+to%3D330+%2F%3E&title=Song+of+Hiawatha+%281855%29.djvu",
+  "sha256": "127b7598054a0e7b4e97a3c8f342fb4a9a5d1b2f78c1c61ae3160f0b88d91b7b",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/henry-wadsworth-longfellow/the-song-of-hiawatha.1.ws.html",
+  "source": "ws:Song of Hiawatha (1855).djvu",
+  "edition": "Henry Wadsworth Longfellow, The Song of Hiawatha (Boston, Ticknor and Fields, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Song_of_Hiawatha_(1855).djvu&oldid=11379456 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Song of Hiawatha (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Hiawatha's Childhood",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Song of Hiawatha (1855).djvu/49",
+   "Page:Song of Hiawatha (1855).djvu/50",
+   "Page:Song of Hiawatha (1855).djvu/51",
+   "Page:Song of Hiawatha (1855).djvu/52",
+   "Page:Song of Hiawatha (1855).djvu/53",
+   "Page:Song of Hiawatha (1855).djvu/54",
+   "Page:Song of Hiawatha (1855).djvu/55",
+   "Page:Song of Hiawatha (1855).djvu/56",
+   "Page:Song of Hiawatha (1855).djvu/57"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3ASong_of_Hiawatha_%281855%29.djvu/11"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}
