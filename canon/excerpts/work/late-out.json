@@ -1,0 +1,1185 @@
+[
+ {
+  "work_id": "walt-whitman/song-of-myself",
+  "rank": 1,
+  "w0": 895,
+  "w1": 926,
+  "spec": "anthology/poems/walt-whitman/song-of-myself.txt",
+  "copy_base": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you.",
+  "lines": 32,
+  "first": "Would you hear of an old-time sea-fight?",
+  "last": "Toward twelve there in the beams of the moon they surrender to us.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 895,
+  "work_total": 1343,
+  "source_labels": [
+   "33",
+   "34",
+   "35"
+  ],
+  "labels_in": [],
+  "label_after": [
+   "36"
+  ],
+  "copy": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=Would%20you%20hear%20of%20an%20old-time%20sea-fight%3F&end=Toward%20twelve%20there%20in%20the%20beams%20of%20the%20moon%20they%20surrender%20to%20us.",
+  "verified_lines": 32,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/68",
+   "Page:Leaves of Grass (1882).djvu/69"
+  ]
+ },
+ {
+  "work_id": "walt-whitman/song-of-myself",
+  "rank": 2,
+  "w0": 100,
+  "w1": 130,
+  "spec": "anthology/poems/walt-whitman/song-of-myself.txt",
+  "copy_base": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you.",
+  "lines": 31,
+  "first": "How could I answer the child? I do not know what it is any more than he.",
+  "last": "And to die is different from what any one supposed, and luckier.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 100,
+  "work_total": 1343,
+  "source_labels": [
+   "4",
+   "5",
+   "6"
+  ],
+  "labels_in": [],
+  "label_after": [
+   "7"
+  ],
+  "copy": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=How%20could%20I%20answer%20the%20child%3F%20I%20do%20not%20know%20what%20it%20is%20any%20more%20than%20he.&end=And%20to%20die%20is%20different%20from%20what%20any%20one%20supposed%2C%20and%20luckier.",
+  "verified_lines": 31,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/39",
+   "Page:Leaves of Grass (1882).djvu/40"
+  ]
+ },
+ {
+  "work_id": "walt-whitman/song-of-myself",
+  "rank": 3,
+  "w0": 1,
+  "w1": 37,
+  "spec": "anthology/poems/walt-whitman/song-of-myself.txt",
+  "copy_base": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=1&end=I%20stop%20somewhere%20waiting%20for%20you.",
+  "lines": 37,
+  "first": "I celebrate myself, and sing myself,",
+  "last": "You shall listen to all sides and filter them from your self.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1,
+  "work_total": 1343,
+  "source_labels": [
+   "→",
+   "SONG OF MYSELF.",
+   "1"
+  ],
+  "labels_in": [
+   "2"
+  ],
+  "label_after": [
+   "3"
+  ],
+  "copy": "wikisource:Leaves of Grass (1882)/Song of Myself@15821178#start=I%20celebrate%20myself%2C%20and%20sing%20myself%2C&end=You%20shall%20listen%20to%20all%20sides%20and%20filter%20them%20from%20your%20self.",
+  "verified_lines": 37,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/35",
+   "Page:Leaves of Grass (1882).djvu/36"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/evangeline",
+  "rank": 1,
+  "w0": 524,
+  "w1": 665,
+  "spec": "anthology/poems/henry-wadsworth-longfellow/evangeline.txt",
+  "copy_base": "wspages:Evangeline 1847.djvu@9-170#start=PART%20THE%20FIRST.&end=Speaks%2C%20and%20in%20accents%20disconsolate%20answers%20the%20wail%20of%20the%20forest.&end_occurrence=2",
+  "lines": 142,
+  "first": "Four times the sun had risen and set; and now on the fifth day",
+  "last": "Leaving behind them the dead on the shore, and the village in ruins.",
+  "heads_before": [
+   "PART THE FIRST."
+  ],
+  "heads_in": [],
+  "first_in_section": 524,
+  "work_total": 1399,
+  "source_labels": [
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "labels_in": [],
+  "label_after": [
+   "PART THE SECOND."
+  ],
+  "copy": "wspages:Evangeline 1847.djvu@9-170#start=Four%20times%20the%20sun%20had%20risen%20and%20set%3B%20and%20now%20on%20the%20fifth%20day&end=Leaving%20behind%20them%20the%20dead%20on%20the%20shore%2C%20and%20the%20village%20in%20ruins.",
+  "verified_lines": 142,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:Evangeline 1847.djvu/71",
+   "Page:Evangeline 1847.djvu/72",
+   "Page:Evangeline 1847.djvu/73",
+   "Page:Evangeline 1847.djvu/74",
+   "Page:Evangeline 1847.djvu/75",
+   "Page:Evangeline 1847.djvu/76",
+   "Page:Evangeline 1847.djvu/77",
+   "Page:Evangeline 1847.djvu/78",
+   "Page:Evangeline 1847.djvu/79",
+   "Page:Evangeline 1847.djvu/80",
+   "Page:Evangeline 1847.djvu/81",
+   "Page:Evangeline 1847.djvu/82",
+   "Page:Evangeline 1847.djvu/83",
+   "Page:Evangeline 1847.djvu/84",
+   "Page:Evangeline 1847.djvu/85",
+   "Page:Evangeline 1847.djvu/86"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/evangeline",
+  "rank": 2,
+  "w0": 808,
+  "w1": 887,
+  "spec": "anthology/poems/henry-wadsworth-longfellow/evangeline.txt",
+  "copy_base": "wspages:Evangeline 1847.djvu@9-170#start=PART%20THE%20FIRST.&end=Speaks%2C%20and%20in%20accents%20disconsolate%20answers%20the%20wail%20of%20the%20forest.&end_occurrence=2",
+  "lines": 80,
+  "first": "Water-lilies in myriads rocked on the slight undulations",
+  "last": "Sounds of a horn they heard, and the distant lowing of cattle.",
+  "heads_before": [
+   "PART THE FIRST.",
+   "PART THE SECOND."
+  ],
+  "heads_in": [],
+  "first_in_section": 143,
+  "work_total": 1399,
+  "source_labels": [
+   "PART THE SECOND.",
+   "I.",
+   "II."
+  ],
+  "labels_in": [],
+  "label_after": [
+   "III."
+  ],
+  "copy": "wspages:Evangeline 1847.djvu@9-170#start=Water-lilies%20in%20myriads%20rocked%20on%20the%20slight%20undulations&end=Sounds%20of%20a%20horn%20they%20heard%2C%20and%20the%20distant%20lowing%20of%20cattle.",
+  "verified_lines": 80,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:Evangeline 1847.djvu/104",
+   "Page:Evangeline 1847.djvu/105",
+   "Page:Evangeline 1847.djvu/106",
+   "Page:Evangeline 1847.djvu/107",
+   "Page:Evangeline 1847.djvu/108",
+   "Page:Evangeline 1847.djvu/109",
+   "Page:Evangeline 1847.djvu/110",
+   "Page:Evangeline 1847.djvu/111",
+   "Page:Evangeline 1847.djvu/112"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/evangeline",
+  "rank": 3,
+  "w0": 1298,
+  "w1": 1380,
+  "spec": "anthology/poems/henry-wadsworth-longfellow/evangeline.txt",
+  "copy_base": "wspages:Evangeline 1847.djvu@9-170#start=PART%20THE%20FIRST.&end=Speaks%2C%20and%20in%20accents%20disconsolate%20answers%20the%20wail%20of%20the%20forest.&end_occurrence=2",
+  "lines": 83,
+  "first": "Then it came to pass that a pestilence fell on the city,",
+  "last": "Meekly she bowed her own, and murmured, “Father, I thank thee!”",
+  "heads_before": [
+   "PART THE FIRST.",
+   "PART THE SECOND."
+  ],
+  "heads_in": [],
+  "first_in_section": 633,
+  "work_total": 1399,
+  "source_labels": [
+   "III.",
+   "IV.",
+   "V."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:Evangeline 1847.djvu@9-170#start=Then%20it%20came%20to%20pass%20that%20a%20pestilence%20fell%20on%20the%20city%2C&end=Meekly%20she%20bowed%20her%20own%2C%20and%20murmured%2C%20%E2%80%9CFather%2C%20I%20thank%20thee%21%E2%80%9D",
+  "verified_lines": 83,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:Evangeline 1847.djvu/157",
+   "Page:Evangeline 1847.djvu/158",
+   "Page:Evangeline 1847.djvu/159",
+   "Page:Evangeline 1847.djvu/160",
+   "Page:Evangeline 1847.djvu/161",
+   "Page:Evangeline 1847.djvu/162",
+   "Page:Evangeline 1847.djvu/163",
+   "Page:Evangeline 1847.djvu/164",
+   "Page:Evangeline 1847.djvu/165",
+   "Page:Evangeline 1847.djvu/166"
+  ]
+ },
+ {
+  "work_id": "john-greenleaf-whittier/snow-bound-a-winter-idyl",
+  "rank": 1,
+  "w0": 1,
+  "w1": 65,
+  "start_text": "HE sun that brief December day",
+  "spec": "anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt",
+  "copy_base": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=The%20benediction%20of%20the%20air.",
+  "lines": 65,
+  "first": "THE sun that brief December day",
+  "last": "Of Pisa’s leaning miracle.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1,
+  "work_total": 759,
+  "source_labels": [
+   "THIS POEM IS DEDICATED",
+   "BY THE AUTHOR.",
+   "SNOW-BOUND."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=Of%20Pisa%27s%20leaning%20miracle.",
+  "verified_lines": 65,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Snow-Bound (1866).djvu/21",
+   "Page:Snow-Bound (1866).djvu/22",
+   "Page:Snow-Bound (1866).djvu/23",
+   "Page:Snow-Bound (1866).djvu/24",
+   "Page:Snow-Bound (1866).djvu/25"
+  ]
+ },
+ {
+  "work_id": "john-greenleaf-whittier/snow-bound-a-winter-idyl",
+  "rank": 2,
+  "w0": 155,
+  "w1": 211,
+  "spec": "anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt",
+  "copy_base": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=The%20benediction%20of%20the%20air.",
+  "lines": 57,
+  "first": "Shut in from all the world without,",
+  "last": "And Love can never lose its own!",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 155,
+  "work_total": 759,
+  "source_labels": [
+   "THIS POEM IS DEDICATED",
+   "BY THE AUTHOR.",
+   "SNOW-BOUND."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=Shut%20in%20from%20all%20the%20world%20without%2C&end=And%20Love%20can%20never%20lose%20its%20own%21",
+  "verified_lines": 57,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Snow-Bound (1866).djvu/30",
+   "Page:Snow-Bound (1866).djvu/31",
+   "Page:Snow-Bound (1866).djvu/32",
+   "Page:Snow-Bound (1866).djvu/33"
+  ]
+ },
+ {
+  "work_id": "john-greenleaf-whittier/snow-bound-a-winter-idyl",
+  "rank": 3,
+  "w0": 392,
+  "w1": 437,
+  "spec": "anthology/poems/john-greenleaf-whittier/snow-bound-a-winter-idyl.txt",
+  "copy_base": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=The%20benediction%20of%20the%20air.",
+  "lines": 46,
+  "first": "As one who held herself a part",
+  "last": "The welcome of thy beckoning hand?",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 392,
+  "work_total": 759,
+  "source_labels": [
+   "THIS POEM IS DEDICATED",
+   "BY THE AUTHOR.",
+   "SNOW-BOUND."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=As%20one%20who%20held%20herself%20a%20part&end=The%20welcome%20of%20thy%20beckoning%20hand%3F",
+  "verified_lines": 46,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Snow-Bound (1866).djvu/43",
+   "Page:Snow-Bound (1866).djvu/44",
+   "Page:Snow-Bound (1866).djvu/45",
+   "Page:Snow-Bound (1866).djvu/46"
+  ]
+ },
+ {
+  "work_id": "matthew-arnold/sohrab-and-rustum",
+  "rank": 1,
+  "w0": 448,
+  "w1": 526,
+  "spec": "anthology/poems/matthew-arnold/sohrab-and-rustum.txt",
+  "copy_base": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea.",
+  "lines": 79,
+  "first": "He ceased; but while he spake, Rustum had risen,",
+  "last": "And Sohrab wounded on the bloody sand.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 448,
+  "work_total": 892,
+  "source_labels": [
+   "NARRATIVE POEMS.",
+   "SOHRAB AND RUSTUM.5",
+   "AN EPISODE."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=He%20ceased%3B%20but%20while%20he%20spake%2C%20Rustum%20had%20risen%2C&end=And%20Sohrab%20wounded%20on%20the%20bloody%20sand.",
+  "verified_lines": 79,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/112",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/113",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/114"
+  ]
+ },
+ {
+  "work_id": "matthew-arnold/sohrab-and-rustum",
+  "rank": 2,
+  "w0": 875,
+  "w1": 892,
+  "spec": "anthology/poems/matthew-arnold/sohrab-and-rustum.txt",
+  "copy_base": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea.",
+  "lines": 18,
+  "first": "But the majestic river floated on,",
+  "last": "Emerge, and shine upon the Aral Sea.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 875,
+  "work_total": 892,
+  "source_labels": [
+   "NARRATIVE POEMS.",
+   "SOHRAB AND RUSTUM.5",
+   "AN EPISODE."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=But%20the%20majestic%20river%20floated%20on%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea.",
+  "verified_lines": 18,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/125"
+  ]
+ },
+ {
+  "work_id": "matthew-arnold/sohrab-and-rustum",
+  "rank": 3,
+  "w0": 470,
+  "w1": 892,
+  "spec": "anthology/poems/matthew-arnold/sohrab-and-rustum.txt",
+  "copy_base": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=And%20the%20first%20gray%20of%20morning%20filled%20the%20east%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea.",
+  "lines": 423,
+  "first": "He spoke; and Sohrab kindled at his taunts,",
+  "last": "Emerge, and shine upon the Aral Sea.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 470,
+  "work_total": 892,
+  "source_labels": [
+   "NARRATIVE POEMS.",
+   "SOHRAB AND RUSTUM.5",
+   "AN EPISODE."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:The poetical works of Matthew Arnold/Sohrab and Rustum@4817962#start=He%20spoke%3B%20and%20Sohrab%20kindled%20at%20his%20taunts%2C&end=Emerge%2C%20and%20shine%20upon%20the%20Aral%20Sea.",
+  "verified_lines": 423,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/113",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/114",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/115",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/116",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/117",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/118",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/119",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/120",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/121",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/122",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/123",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/124",
+   "Page:The poetical works of Matthew Arnold, 1897.djvu/125"
+  ]
+ },
+ {
+  "work_id": "james-russell-lowell/a-fable-for-the-critics",
+  "rank": 1,
+  "w0": 524,
+  "w1": 590,
+  "spec": "anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt",
+  "copy_base": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared.",
+  "lines": 67,
+  "first": "“There comes Emerson first, whose rich words, every one,",
+  "last": "E. sits in a mystery calm and intense,",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 524,
+  "work_total": 1804,
+  "source_labels": [
+   "←",
+   "→"
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=%22There%20comes%20Emerson%20first%2C%20whose%20rich%20words%2C%20every%20one%2C&end=E.%20sits%20in%20a%20mystery%20calm%20and%20intense%2C",
+  "verified_lines": 67,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/34",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/35",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/36",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/37"
+  ]
+ },
+ {
+  "work_id": "james-russell-lowell/a-fable-for-the-critics",
+  "rank": 2,
+  "w0": 1294,
+  "w1": 1333,
+  "spec": "anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt",
+  "copy_base": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared.",
+  "lines": 40,
+  "first": "“There comes Poe with his Raven, like Barnaby Rudge,",
+  "last": "As quiet and chaste as the author’s own life.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1294,
+  "work_total": 1804,
+  "source_labels": [
+   "←",
+   "→"
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=%22There%20comes%20Poe%20with%20his%20Raven%2C%20like%20Barnaby%20Rudge%2C&end=As%20quiet%20and%20chaste%20as%20the%20author%27s%20own%20life.",
+  "verified_lines": 40,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/65",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/66",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/67"
+  ]
+ },
+ {
+  "work_id": "james-russell-lowell/a-fable-for-the-critics",
+  "rank": 3,
+  "w0": 872,
+  "w1": 911,
+  "spec": "anthology/poems/james-russell-lowell/a-fable-for-the-critics.txt",
+  "copy_base": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=Ph%C5%93bus%2C%20sitting%20one%20day%20in%20a%20laurel-tree%27s%20shade%2C&end=I%2C%20too%2C%20snatched%20my%20notes%20and%20forthwith%20disappeared.",
+  "lines": 40,
+  "first": "“There is Whittier, whose swelling and vehement heart",
+  "last": "When to look but a protest in silence was brave;",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 872,
+  "work_total": 1804,
+  "source_labels": [
+   "←",
+   "→"
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:A Fable for Critics/A Fable for the Critics@12478683#start=%22There%20is%20Whittier%2C%20whose%20swelling%20and%20vehement%20heart&end=When%20to%20look%20but%20a%20protest%20in%20silence%20was%20brave%3B",
+  "verified_lines": 40,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/48",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/49",
+   "Page:A fable for critics - or, better ... A glance at a few of our literary progenies ... (IA fableforcritics00loweiala).pdf/50"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-song-of-hiawatha",
+  "rank": 1,
+  "w0": 646,
+  "w1": 807,
+  "spec": "body:canon/excerpts/work/hiawatha.txt",
+  "copy_base": "wspages:Song of Hiawatha (1855).djvu@11-330#start=Should%20you%20ask%20me%2C%20whence%20these%20stories%3F&end=To%20the%20land%20of%20the%20Hereafter%21",
+  "lines": 162,
+  "first": "By the shores of Gitche Gumee,",
+  "last": "As he bore the red deer homeward,",
+  "heads_before": [
+   "THE PEACE-PIPE.",
+   "THE FOUR WINDS.",
+   "HIAWATHA’S CHILDHOOD."
+  ],
+  "heads_in": [],
+  "first_in_section": 64,
+  "work_total": 5414,
+  "source_labels": [
+   "THE FOUR WINDS.",
+   "III.",
+   "HIAWATHA'S CHILDHOOD."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:Song of Hiawatha (1855).djvu@11-330#start=By%20the%20shores%20of%20Gitche%20Gumee%2C&end=As%20he%20bore%20the%20red%20deer%20homeward%2C",
+  "verified_lines": 162,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Song of Hiawatha (1855).djvu/49",
+   "Page:Song of Hiawatha (1855).djvu/50",
+   "Page:Song of Hiawatha (1855).djvu/51",
+   "Page:Song of Hiawatha (1855).djvu/52",
+   "Page:Song of Hiawatha (1855).djvu/53",
+   "Page:Song of Hiawatha (1855).djvu/54",
+   "Page:Song of Hiawatha (1855).djvu/55",
+   "Page:Song of Hiawatha (1855).djvu/56",
+   "Page:Song of Hiawatha (1855).djvu/57"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-song-of-hiawatha",
+  "rank": 2,
+  "w0": 4833,
+  "w1": 4937,
+  "spec": "body:canon/excerpts/work/hiawatha.txt",
+  "copy_base": "wspages:Song of Hiawatha (1855).djvu@11-330#start=Should%20you%20ask%20me%2C%20whence%20these%20stories%3F&end=To%20the%20land%20of%20the%20Hereafter%21",
+  "lines": 105,
+  "first": "All day long roved Hiawatha",
+  "last": "To the Land of the Hereafter!”",
+  "heads_before": [
+   "THE DEATH OF KWASIND.",
+   "THE GHOSTS.",
+   "THE FAMINE."
+  ],
+  "heads_in": [],
+  "first_in_section": 76,
+  "work_total": 5414,
+  "source_labels": [
+   "THE GHOSTS.",
+   "XX.",
+   "THE FAMINE."
+  ],
+  "labels_in": [],
+  "label_after": [
+   "XXI."
+  ],
+  "copy": "wspages:Song of Hiawatha (1855).djvu@11-330#start=All%20day%20long%20roved%20Hiawatha&end=To%20the%20Land%20of%20the%20Hereafter%21%22",
+  "verified_lines": 105,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Song of Hiawatha (1855).djvu/276",
+   "Page:Song of Hiawatha (1855).djvu/277",
+   "Page:Song of Hiawatha (1855).djvu/278",
+   "Page:Song of Hiawatha (1855).djvu/279",
+   "Page:Song of Hiawatha (1855).djvu/280",
+   "Page:Song of Hiawatha (1855).djvu/281"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-song-of-hiawatha",
+  "rank": 3,
+  "w0": 1582,
+  "w1": 1693,
+  "spec": "body:canon/excerpts/work/hiawatha.txt",
+  "copy_base": "wspages:Song of Hiawatha (1855).djvu@11-330#start=Should%20you%20ask%20me%2C%20whence%20these%20stories%3F&end=To%20the%20land%20of%20the%20Hereafter%21",
+  "lines": 112,
+  "first": "“Give me of your bark, O Birch-Tree!",
+  "last": "Veered to right or left at pleasure.",
+  "heads_before": [
+   "HIAWATHA’S FASTING.",
+   "HIAWATHA’S FRIENDS.",
+   "HIAWATHA’S SAILING."
+  ],
+  "heads_in": [],
+  "first_in_section": 1,
+  "work_total": 5414,
+  "source_labels": [
+   "HIAWATHA'S FRIENDS.",
+   "VII.",
+   "HIAWATHA'S SAILING."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:Song of Hiawatha (1855).djvu@11-330#start=%22Give%20me%20of%20your%20bark%2C%20O%20Birch-Tree%21&end=Veered%20to%20right%20or%20left%20at%20pleasure.",
+  "verified_lines": 112,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Song of Hiawatha (1855).djvu/100",
+   "Page:Song of Hiawatha (1855).djvu/101",
+   "Page:Song of Hiawatha (1855).djvu/102",
+   "Page:Song of Hiawatha (1855).djvu/103",
+   "Page:Song of Hiawatha (1855).djvu/104",
+   "Page:Song of Hiawatha (1855).djvu/105"
+  ]
+ },
+ {
+  "work_id": "elizabeth-barrett-browning/aurora-leigh",
+  "rank": 1,
+  "w0": 850,
+  "w1": 889,
+  "spec": "pg:56621:94:11858",
+  "copy_base": "wikisource:Aurora Leigh/First Book@4622082",
+  "lines": 40,
+  "first": "I had found the secret of a garret-room",
+  "last": "And that’s the measure of an angel, says",
+  "heads_before": [
+   "FIRST BOOK."
+  ],
+  "heads_in": [],
+  "first_in_section": 850,
+  "work_total": 11372,
+  "source_labels": [
+   "→",
+   "AURORA LEIGH.",
+   "FIRST BOOK."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Aurora Leigh/First Book@4622082#start=I%20had%20found%20the%20secret%20of%20a%20garret-room&end=And%20that%E2%80%99s%20the%20measure%20of%20an%20angel%2C%20says",
+  "verified_lines": 40,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Aurora Leigh a Poem.djvu/39",
+   "Page:Aurora Leigh a Poem.djvu/40",
+   "Page:Aurora Leigh a Poem.djvu/41"
+  ]
+ },
+ {
+  "work_id": "elizabeth-barrett-browning/aurora-leigh",
+  "rank": 2,
+  "w0": 29,
+  "w1": 63,
+  "spec": "pg:56621:94:11858",
+  "copy_base": "wikisource:Aurora Leigh/First Book@4622082",
+  "lines": 35,
+  "first": "I write. My mother was a Florentine,",
+  "last": "And not as wisely, since less foolishly;",
+  "heads_before": [
+   "FIRST BOOK."
+  ],
+  "heads_in": [],
+  "first_in_section": 29,
+  "work_total": 11372,
+  "source_labels": [
+   "→",
+   "AURORA LEIGH.",
+   "FIRST BOOK."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Aurora Leigh/First Book@4622082#start=I%20write.My%20mother%20was%20a%20Florentine%2C&end=And%20not%20as%20wisely%2C%20since%20less%20foolishly%3B",
+  "verified_lines": 35,
+  "verified_match": true,
+  "quality": 4,
+  "scan_pages": [
+   "Page:Aurora Leigh a Poem.djvu/11",
+   "Page:Aurora Leigh a Poem.djvu/12"
+  ]
+ },
+ {
+  "work_id": "elizabeth-barrett-browning/aurora-leigh",
+  "rank": 3,
+  "w0": 997,
+  "w1": 1054,
+  "spec": "pg:56621:94:11858",
+  "copy_base": "wikisource:Aurora Leigh/First Book@4622082",
+  "lines": 58,
+  "first": "And so, like most young poets, in a flush",
+  "last": "With less complacence.",
+  "heads_before": [
+   "FIRST BOOK."
+  ],
+  "heads_in": [],
+  "first_in_section": 997,
+  "work_total": 11372,
+  "source_labels": [
+   "→",
+   "AURORA LEIGH.",
+   "FIRST BOOK."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:Aurora Leigh/First Book@4622082#start=And%20so%2C%20like%20most%20young%20poets%2C%20in%20a%20flush&end=With%20less%20complacence.",
+  "verified_lines": 58,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:Aurora Leigh a Poem.djvu/44",
+   "Page:Aurora Leigh a Poem.djvu/45",
+   "Page:Aurora Leigh a Poem.djvu/46"
+  ]
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-courtship-of-miles-standish",
+  "rank": 1,
+  "w0": 438,
+  "w1": 481,
+  "spec": "pg:54414:35:1460",
+  "copy_base": "pg:54414",
+  "strip_nums": true,
+  "lines": 44,
+  "first": "Meanwhile the choleric Captain strode wrathfully away to the council,  100",
+  "last": "Winding his sinuous way in the dark to the depths of the forest.",
+  "heads_before": [
+   "THE LOVER’S ERRAND.",
+   "IV.",
+   "JOHN ALDEN."
+  ],
+  "heads_in": [],
+  "first_in_section": 100,
+  "work_total": 1020,
+  "numeral": "IV.",
+  "numeral_title": "JOHN ALDEN.",
+  "copy": "gutenberg:54414#start=Meanwhile%20the%20choleric%20Captain%20strode%20wrathfully%20away%20to%20the%20council%2C%20%20100&end=Winding%20his%20sinuous%20way%20in%20the%20dark%20to%20the%20depths%20of%20the%20forest.",
+  "verified_lines": 44,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-courtship-of-miles-standish",
+  "rank": 2,
+  "w0": 725,
+  "w1": 820,
+  "spec": "pg:54414:35:1460",
+  "copy_base": "pg:54414",
+  "strip_nums": true,
+  "lines": 96,
+  "first": "Meanwhile the stalwart Miles Standish was marching steadily northward,",
+  "last": "All who beheld it rejoiced, and praised the Lord, and took courage.",
+  "heads_before": [
+   "PRISCILLA.",
+   "VII.",
+   "THE MARCH OF MILES STANDISH."
+  ],
+  "heads_in": [],
+  "first_in_section": 1,
+  "work_total": 1020,
+  "numeral": "VII.",
+  "numeral_title": "THE MARCH OF MILES STANDISH.",
+  "copy": "gutenberg:54414#start=Meanwhile%20the%20stalwart%20Miles%20Standish%20was%20marching%20steadily%20northward%2C&end=All%20who%20beheld%20it%20rejoiced%2C%20and%20praised%20the%20Lord%2C%20and%20took%20courage.",
+  "verified_lines": 96,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "henry-wadsworth-longfellow/the-courtship-of-miles-standish",
+  "rank": 3,
+  "w0": 934,
+  "w1": 1020,
+  "spec": "pg:54414:35:1460",
+  "copy_base": "pg:54414",
+  "strip_nums": true,
+  "lines": 87,
+  "first": "This was the wedding morn of Priscilla the Puritan maiden.",
+  "last": "So through the Plymouth woods passed onward the bridal procession.",
+  "heads_before": [
+   "THE SPINNING WHEEL.",
+   "IX.",
+   "THE WEDDING DAY."
+  ],
+  "heads_in": [],
+  "first_in_section": 7,
+  "work_total": 1020,
+  "numeral": "IX.",
+  "numeral_title": "THE WEDDING DAY.",
+  "copy": "gutenberg:54414#start=This%20was%20the%20wedding%20morn%20of%20Priscilla%20the%20Puritan%20maiden.&end=So%20through%20the%20Plymouth%20woods%20passed%20onward%20the%20bridal%20procession.",
+  "verified_lines": 87,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "arthur-hugh-clough/the-bothie-of-tober-na-vuolich",
+  "rank": 1,
+  "w0": 549,
+  "w1": 613,
+  "spec": "anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt",
+  "copy_base": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=I.&end=And%20the%20Antipodes%20too%20have%20a%20Bothie%20of%20Taper-na-fuosich.",
+  "lines": 65,
+  "first": "There is a stream, I name not its name, lest inquisitive tourist",
+  "last": "Seated on slab by the margin, the Piper, the Cloud-compeller.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 549,
+  "work_total": 1941,
+  "source_labels": [
+   "I.",
+   "II.",
+   "III."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=There%20is%20a%20stream%2C%20I%20name%20not%20its%20name%2C%20lest%20inquisitive%20tourist&end=Seated%20on%20slab%20by%20the%20margin%2C%20the%20Piper%2C%20the%20Cloud-compeller.",
+  "verified_lines": 65,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/24",
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/25"
+  ]
+ },
+ {
+  "work_id": "arthur-hugh-clough/the-bothie-of-tober-na-vuolich",
+  "rank": 2,
+  "w0": 1726,
+  "w1": 1783,
+  "spec": "anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt",
+  "copy_base": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=I.&end=And%20the%20Antipodes%20too%20have%20a%20Bothie%20of%20Taper-na-fuosich.",
+  "lines": 58,
+  "first": "What I said at Balloch has truth in it; only distorted.",
+  "last": "Let us to Providence trust, and abide and work in our stations.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1726,
+  "work_total": 1941,
+  "source_labels": [
+   "VII.",
+   "VIII.",
+   "IX."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=What%20I%20said%20at%20Balloch%20has%20truth%20in%20it%3B%20only%20distorted.&end=Let%20us%20to%20Providence%20trust%2C%20and%20abide%20and%20work%20in%20our%20stations.",
+  "verified_lines": 58,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/54",
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/55",
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/56"
+  ]
+ },
+ {
+  "work_id": "arthur-hugh-clough/the-bothie-of-tober-na-vuolich",
+  "rank": 3,
+  "w0": 1822,
+  "w1": 1847,
+  "spec": "anthology/poems/arthur-hugh-clough/the-bothie-of-tober-na-vuolich.txt",
+  "copy_base": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=I.&end=And%20the%20Antipodes%20too%20have%20a%20Bothie%20of%20Taper-na-fuosich.",
+  "lines": 26,
+  "first": "But as the light of day enters some populous city,",
+  "last": "Seems reaccepted, resumed to Primal Nature and Beauty:—",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1822,
+  "work_total": 1941,
+  "source_labels": [
+   "VII.",
+   "VIII.",
+   "IX."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:The Bothie of Toper-na-fuosich - Clough (1848).pdf@6-61#start=But%20as%20the%20light%20of%20day%20enters%20some%20populous%20city%2C&end=Seems%20reaccepted%2C%20resumed%20to%20Primal%20Nature%20and%20Beauty%3A%E2%80%94",
+  "verified_lines": 26,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The Bothie of Toper-na-fuosich - Clough (1848).pdf/57"
+  ]
+ },
+ {
+  "work_id": "james-thomson/city-of-dreadful-night",
+  "rank": 1,
+  "w0": 1040,
+  "w1": 1123,
+  "spec": "anthology/poems/james-thomson/the-city-of-dreadful-night.txt",
+  "copy_base": "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Lo%2C%20thus%2C%20as%20prostrate%2C%20%22In%20the%20dust%20I%20write&end=And%20confirmation%20of%20the%20old%20despair.",
+  "lines": 84,
+  "first": "Anear the centre of that northern crest",
+  "last": "And confirmation of the old despair.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1040,
+  "work_total": 1123,
+  "source_labels": [
+   "XIX.",
+   "XX.",
+   "XXI."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Anear%20the%20centre%20of%20that%20northern%20crest&end=And%20confirmation%20of%20the%20old%20despair.",
+  "verified_lines": 84,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/65",
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/66",
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/67",
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/68",
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/69"
+  ]
+ },
+ {
+  "work_id": "james-thomson/city-of-dreadful-night",
+  "rank": 2,
+  "w0": 43,
+  "w1": 49,
+  "spec": "anthology/poems/james-thomson/the-city-of-dreadful-night.txt",
+  "copy_base": "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=Lo%2C%20thus%2C%20as%20prostrate%2C%20%22In%20the%20dust%20I%20write&end=And%20confirmation%20of%20the%20old%20despair.",
+  "lines": 7,
+  "first": "The City is of Night; perchance of Death",
+  "last": "For it dissolveth in the daylight fair.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 43,
+  "work_total": 1123,
+  "source_labels": [
+   "CITY OF DREADFUL NIGHT.",
+   "1870; 1874.",
+   "I."
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wikisource:The City of Dreadful Night and other poems/The City of Dreadful Night@14967572#start=The%20City%20is%20of%20Night%3B%20perchance%20of%20Death&end=For%20it%20dissolveth%20in%20the%20daylight%20fair.",
+  "verified_lines": 7,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/17",
+   "Page:The city of dreadful night - and other poems (IA cityofdreadfulni00thomrich).pdf/18"
+  ]
+ },
+ {
+  "work_id": "g-k-chesterton/the-ballad-of-the-white-horse",
+  "rank": 1,
+  "w0": 2443,
+  "w1": 2589,
+  "spec": "anthology/poems/g-k-chesterton/the-ballad-of-the-white-horse.txt",
+  "copy_base": "wspages:The ballad of the White Horse (IA balladofwhitehor00ches).pdf@25-156#start=Before%20the%20gods%20that%20made%20the%20gods&end=And%20the%20King%20took%20London%20Town.&occurrence=1&title=THE%20BALLAD%20OF%20THE%20WHITE%20HORSE",
+  "lines": 147,
+  "first": "Far northward and far westward,",
+  "last": "And the King took London Town.",
+  "heads_before": [
+   "BOOK Ⅷ",
+   "THE SCOURING OF THE HORSE",
+   "THE SCOURING OF THE HORSE"
+  ],
+  "heads_in": [],
+  "first_in_section": 225,
+  "work_total": 2589,
+  "source_labels": [
+   "BOOK Ⅷ",
+   "THE SCOURING OF THE HORSE",
+   "THE SCOURING OF THE HORSE"
+  ],
+  "labels_in": [],
+  "label_after": [],
+  "copy": "wspages:The ballad of the White Horse (IA balladofwhitehor00ches).pdf@25-156#start=Far%20northward%20and%20far%20westward%2C&end=And%20the%20King%20took%20London%20Town.",
+  "verified_lines": 147,
+  "verified_match": true,
+  "quality": 3,
+  "scan_pages": [
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/150",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/151",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/152",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/153",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/154",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/155",
+   "Page:The ballad of the White Horse (IA balladofwhitehor00ches).pdf/156"
+  ]
+ },
+ {
+  "work_id": "coventry-patmore/the-angel-in-the-house",
+  "rank": 1,
+  "w0": 3573,
+  "w1": 3604,
+  "spec": "pg:4099:230:5190",
+  "copy_base": "pg:4099",
+  "copy_pg": "66619",
+  "lines": 32,
+  "first": "WHY, having won her, do I woo?",
+  "last": "She’s not and never can be mine.",
+  "heads_before": [
+   "CANTO XII.",
+   "PRELUDES.",
+   "I."
+  ],
+  "heads_in": [],
+  "first_in_section": 2,
+  "work_total": 3785,
+  "numeral": "I.",
+  "numeral_title": "",
+  "copy": "gutenberg:66619#start=Why%2C%20having%20won%20her%2C%20do%20I%20woo%3F&end=She%E2%80%99s%20not%20and%20never%20can%20be%20mine.",
+  "verified_lines": 32,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "coventry-patmore/the-angel-in-the-house",
+  "rank": 2,
+  "w0": 560,
+  "w1": 632,
+  "spec": "pg:4099:230:5190",
+  "copy_base": "pg:4099",
+  "lines": 73,
+  "first": "LO, when the Lord made North and South",
+  "last": "To profit so by Eden’s blame.",
+  "heads_before": [
+   "CANTO IV.",
+   "PRELUDES.",
+   "I."
+  ],
+  "heads_in": [
+   "II."
+  ],
+  "first_in_section": 2,
+  "work_total": 3785,
+  "numeral": "I.",
+  "numeral_title": "",
+  "copy": "gutenberg:4099#start=LO%2C%20when%20the%20Lord%20made%20North%20and%20South&end=To%20profit%20so%20by%20Eden%E2%80%99s%20blame.",
+  "verified_lines": 73,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "coventry-patmore/the-angel-in-the-house",
+  "rank": 3,
+  "w0": 932,
+  "w1": 999,
+  "spec": "pg:4099:230:5190",
+  "copy_base": "pg:4099",
+  "lines": 68,
+  "first": "The Ladies rose.  I held the door,",
+  "last": "A vague, faint augury of despair.",
+  "heads_before": [
+   "IV.",
+   "THE DEAN.",
+   "1"
+  ],
+  "heads_in": [
+   "2",
+   "3",
+   "4"
+  ],
+  "first_in_section": 1,
+  "work_total": 3785,
+  "numeral": "IV.",
+  "numeral_title": "",
+  "copy": "gutenberg:4099#start=The%20Ladies%20rose.%20%20I%20held%20the%20door%2C&end=A%20vague%2C%20faint%20augury%20of%20despair.",
+  "verified_lines": 68,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "john-masefield/the-everlasting-mercy",
+  "rank": 1,
+  "w0": 266,
+  "w1": 333,
+  "spec": "pg:41467:88:1888",
+  "copy_base": "pg:41467",
+  "lines": 68,
+  "first": "The moonlight shone on Cabbage Walk,",
+  "last": "Who’d some day pass that way to burial.",
+  "heads_before": [
+   "THE EVERLASTING MERCY"
+  ],
+  "heads_in": [],
+  "first_in_section": 266,
+  "work_total": 1690,
+  "copy": "gutenberg:41467#start=The%20moonlight%20shone%20on%20Cabbage%20Walk%2C&end=Who%E2%80%99d%20some%20day%20pass%20that%20way%20to%20burial.",
+  "verified_lines": 68,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "john-masefield/the-everlasting-mercy",
+  "rank": 2,
+  "w0": 1671,
+  "w1": 1690,
+  "spec": "pg:41467:88:1888",
+  "copy_base": "pg:41467",
+  "copy_pg": "61286",
+  "lines": 20,
+  "first": "How swift the summer goes,",
+  "last": "That I may flower to men.",
+  "heads_before": [
+   "THE EVERLASTING MERCY"
+  ],
+  "heads_in": [],
+  "first_in_section": 1671,
+  "work_total": 1690,
+  "copy": "gutenberg:61286#start=How%20swift%20the%20summer%20goes%2C&end=That%20I%20may%20flower%20to%20men.",
+  "verified_lines": 20,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "john-henry-newman/the-dream-of-gerontius",
+  "rank": 1,
+  "w0": 806,
+  "w1": 824,
+  "spec": "pg:48927:708:1897",
+  "copy_base": "pg:48927",
+  "lines": 19,
+  "first": "O loving wisdom of our God!",
+  "last": "Should teach His brethren and inspire",
+  "heads_before": [
+   "FOURTH CHOIR OF ANGELICALS",
+   "ANGEL",
+   "FIFTH CHOIR OF ANGELICALS"
+  ],
+  "heads_in": [],
+  "first_in_section": 5,
+  "work_total": 923,
+  "copy": "gutenberg:48927#start=O%20loving%20wisdom%20of%20our%20God%21&end=Should%20teach%20His%20brethren%20and%20inspire",
+  "verified_lines": 19,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ },
+ {
+  "work_id": "william-morris/the-earthly-paradise",
+  "rank": 1,
+  "w0": 1,
+  "w1": 42,
+  "spec": "pg:35227:2476:2522",
+  "copy_base": "pg:35227",
+  "lines": 42,
+  "first": "Of Heaven or Hell I have no power to sing,",
+  "last": "Not the poor singer of an empty day.",
+  "heads_before": [],
+  "heads_in": [],
+  "first_in_section": 1,
+  "work_total": 42,
+  "copy": "gutenberg:35227#start=Of%20Heaven%20or%20Hell%20I%20have%20no%20power%20to%20sing%2C&end=Not%20the%20poor%20singer%20of%20an%20empty%20day.",
+  "verified_lines": 42,
+  "verified_match": true,
+  "quality": null,
+  "scan_pages": null
+ }
+]

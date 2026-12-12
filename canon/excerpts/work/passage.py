@@ -3,7 +3,7 @@ import os
 import sys, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pathlib import Path
-from match import key, HEAD, f, anth_lines
+from match import key, HEAD, f, anth_lines, drop_illus
 from ebook_workshop.fetch import pg_text, parse_locator, Locator
 from ebook_workshop.extract import pg_body, extract, ws_lines_with_offsets, _plain, ws_parse, ws_pages_url
 from ebook_workshop.normalize import normalize
@@ -18,6 +18,7 @@ def wlines(spec):
         R = Path(spec[5:]).read_text(encoding="utf-8").split("\n"); rng = range(len(R))
     else:
         p = Path(spec); _, body = split_front_matter(p.read_text(encoding="utf-8"), p); R = body.split("\n"); rng = range(len(R))
+    R = drop_illus(R) if "illus" in spec or spec.startswith("pg:54414") else R
     out = []; v = 0
     for i in rng:
         s = R[i].strip()
@@ -48,6 +49,10 @@ def sub_ws(base, first, last, focc, locc):
     if after.index(b) > 0: p["end_occurrence"] = str(after.index(b) + 1)
     i = ch.index(a)
     labels = [c[0] for c in ch[:i] if HEAD.match(c[0].replace("_", "")) and len(c[0]) < 60 and not c[0].isdigit() or c[0].strip().isdigit()]
+    j = ch.index(b)
+    inl = [c[0] for c in ch[i:j + 1] if (HEAD.match(c[0].replace("_", "")) and len(c[0]) < 60) or c[0].strip().isdigit()]
+    after = [c[0] for c in ch[j + 1:j + 6] if (HEAD.match(c[0].replace("_", "")) and len(c[0]) < 60) or c[0].strip().isdigit()][:1]
+    sub_ws.extra = (inl, after)
     return str(Locator(loc.kind, loc.source, loc.place, p)), labels[-3:]
 
 def sub_pg(num, si, ei):
@@ -60,8 +65,21 @@ def sub_pg(num, si, ei):
     if ends.index(ei) > 0: p["end_occurrence"] = str(ends.index(ei) + 1)
     return str(Locator("gutenberg", str(num), "", p))
 
+def sub_pg_other(num, W, k0, k1):
+    """locator in another PG text (num) for work lines W[k0]..W[k1] (numbered in a different text): anchors found by key, occurrence-matched"""
+    _, t = pg_text(f, num); L = pg_body(t)
+    keys = [key(l) for l in L]
+    fk, lk = key(W[k0][0]), key(W[k1][0])
+    focc = sum(1 for s, v, i in W[:k0 + 1] if key(s) == fk)
+    locc = sum(1 for s, v, i in W[k0:k1 + 1] if key(s) == lk)
+    fs = [i for i, k in enumerate(keys) if k == fk]; si = fs[focc - 1]
+    es = [i for i, k in enumerate(keys) if k == lk and i >= si]; ei = es[locc - 1]
+    return sub_pg(num, si, ei)
+
 def verify(locstr):
     ex = extract(locstr, f); body = normalize(ex.text, ex.fmt); lines, _ = verse_lines(body)
+    if "54414" in locstr:
+        lines = [l for l in drop_illus(lines) if l.strip()]
     q = ex.meta.get("page_qualities")
     return lines, (min(q) if q else None), ex.meta.get("scan_pages")
 
@@ -77,21 +95,26 @@ def run(p):
     r = dict(p)
     r.update(lines=p["w1"] - p["w0"] + 1, first=W[k0][0], last=W[k1][0], heads_before=heads_before[-3:],
              heads_in=heads_in, first_in_section=first_in_section, work_total=max(v for _, v, _ in W if v))
+    rom = [k for k in range(k0) if W[k][1] is None and re.fullmatch(r"[IVXLC]+\.?", W[k][0])]
+    if rom: r["numeral"] = W[rom[-1]][0]; r["numeral_title"] = (W[rom[-1] + 1][0] if W[rom[-1] + 1][1] is None else "")
     cb = p.get("copy_base", "")
     loc = ""
     try:
-        if cb.startswith("pg:"):
+        if p.get("copy_pg"):
+            loc = sub_pg_other(p["copy_pg"], W, k0, k1)
+        elif cb.startswith("pg:"):
             loc = sub_pg(cb[3:], W[k0][2], W[k1][2])
         elif cb:
             # occurrence of the first/last line's key, counted from the copy span start (work order = source order)
             ks = p.get("copy_from_k", 0)  # work-line index where the copy base starts
             focc = sum(1 for s, v, i in W[ks:k0 + 1] if key(s) == key(W[k0][0]))
             locc = sum(1 for s, v, i in W[ks:k1 + 1] if key(s) == key(W[k1][0]))
-            loc, labels = sub_ws(cb, W[k0][0], W[k1][0], focc, locc)
-            r["source_labels"] = labels
+            loc, labels = sub_ws(cb, p.get('start_text', W[k0][0]), W[k1][0], focc, locc)
+            r["source_labels"] = labels; r["labels_in"], r["label_after"] = sub_ws.extra
         if loc:
             lines, q, pages = verify(loc)
-            exp = [key(s) for s, v, i in W[k0:k1 + 1]]
+            exp = [key(s) for s, v, i in W[k0:k1 + 1] if v]
+            if p.get("strip_nums"): lines = [re.sub(r"\s+\d{1,4}$", "", s) for s in lines]
             got = [key(s) for s in lines]
             r.update(copy=loc, verified_lines=len(lines), verified_match=(got == exp), quality=q, scan_pages=pages)
             if got != exp:

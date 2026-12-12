@@ -20,7 +20,7 @@ for r in recs:
         out.append(f"{k} = {q(v) if not isinstance(v, bool) else str(v).lower()}")
     out.append("")
 (H.parent / "proposals-early.toml").write_text("\n".join(out), encoding="utf-8", newline="\n")
-md = ["# Excerpt proposals, early works: review table (INCOMPLETE: research paused)", "",
+md = ["# Excerpt proposals, early works: review table", "",
       "Generated from proposals-early.toml. Evidence = number of period anthologies/editions printing the passage.", "",
       "| work | rank | passage | lines | first line no. | evidence | copy-text | status |", "|---|---|---|---|---|---|---|---|"]
 for r in recs:
@@ -32,6 +32,10 @@ md += ["", "## Print whole (already imported whole; non-blank lines counted by c
        "- samuel-taylor-coleridge/christabel: 677 non-blank lines incl. part headings (Wikisource 1816 scan copy).",
        "- geoffrey-chaucer/the-wife-of-baths-tale: the tale proper is 408 lines (Skeat D 857-1264): proposed whole above.", "",
        "## General Prologue", "", "It exists in works.csv as geoffrey-chaucer/general-prologue (Q1090878). Proposals above.", "",
-       "## Not yet researched", "", "See the resume note excerpt-research-early.md (side-session notes): Amoretti onward."]
+       "## Print whole: decisions for the owner", "",
+       "- alexander-pope/the-rape-of-the-lock: whole poem is 794 lines (over the 700 cap); the anthologies print Cantos II-III (320 lines): proposed as rank 1.",
+       "- lord-byron/mazeppa: whole poem 869 lines; Fuess & Sanborn print it whole.", "",
+       "## Not researched", "",
+       "Hudibras (PG #4937), Wroth, Lanier, Poly-Olbion; Paradise Regained; Essay on Man Epistles II-IV (no DP numbered copy-text); Don Juan other cantos. See the resume note excerpt-research-early.md."]
 (H.parent / "proposals-early.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
 print(len(recs), "records")

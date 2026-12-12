@@ -27719,6 +27719,30 @@
   "bytes": 690,
   "fetched": "2026-12-07"
  },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content%7Cids&rvslots=main&titles=Index%3AAurora+Leigh+a+Poem.djvu": {
+  "file": "e22bee4ec671bcd6ef254a34.php",
+  "sha256": "48b78684943718b9621eade73f3367974341aab544652bfe868e299f3aa97c28",
+  "bytes": 1401,
+  "fetched": "2026-12-12"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content%7Cids&rvslots=main&titles=Index%3AEvangeline+1847.djvu": {
+  "file": "3282f539154ab576f958a90f.php",
+  "sha256": "e3b8a734c9942bf6dceb76362d4a0c57ef910fd21bd296fe40baff4ee3287728",
+  "bytes": 888,
+  "fetched": "2026-12-12"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content%7Cids&rvslots=main&titles=Index%3ASnow-Bound+%281866%29.djvu": {
+  "file": "c85c721776e815d99323b36e.php",
+  "sha256": "4854117246de704cadf0a427d80a1f5b1f113b326f730a7869b5d4ef80f2b488",
+  "bytes": 862,
+  "fetched": "2026-12-12"
+ },
+ "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content%7Cids&rvslots=main&titles=Index%3ASong+of+Hiawatha+%281855%29.djvu": {
+  "file": "d614b9acd7bdf0b0a1a481c8.php",
+  "sha256": "d1eab19a54c3e3ca24ee2e258755a5bd838338caa7af1227f909453bfd197764",
+  "bytes": 935,
+  "fetched": "2026-12-12"
+ },
  "https://en.wikisource.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&rvprop=content&rvslots=main&titles=Index%3A1914+%26+other+poems+%281915%29.djvu": {
   "file": "a009e9eddf2297585afa4495.php",
   "sha256": "7c83e242311ff3f08009cb2dc76a6d56b3ea8034da23719800a4ab45c19e8d69",
@@ -33965,6 +33989,24 @@
   "bytes": 189638,
   "fetched": "2026-12-06"
  },
+ "https://gutenberg.pglaf.org/1/19/old/": {
+  "file": "e4348980bbe77c5dfad8641a.bin",
+  "sha256": "770081ae587f752b0757bf50f3ec5a5ba97971d180867202e418e5bdca35d3f1",
+  "bytes": 1317,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/1/19/old/19.txt": {
+  "file": "7f342ab3e6c4800dab434842.txt",
+  "sha256": "d97e3f6975a0324142be350abd851d924c67f8a9be12f4a1e7659e90644a3e6c",
+  "bytes": 214334,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/1/19/old/hisong12.txt": {
+  "file": "d9a19790496967b1c8de08cd.txt",
+  "sha256": "f95c312641e6cae147225f4a16bd0fa0b4c570f36d000e0f1978e1b37358ae41",
+  "bytes": 210177,
+  "fetched": "2026-12-12"
+ },
  "https://gutenberg.pglaf.org/1/2/0/2/12025/": {
   "file": "e41287a1485ac03d856611a6.bin",
   "sha256": "a49065f40e92b8d8fb3709ca1ba987a79cff6ee3ccdf1037a3fddd7b80e32a6b",
@@ -36880,6 +36922,18 @@
   "sha256": "75c5f704269e2403891fc59d6a8c7f8add5741b0ee839c432926c44ea6b529cf",
   "bytes": 302180,
   "fetched": "2026-12-06"
+ },
+ "https://gutenberg.pglaf.org/3/0/7/9/30795/old/": {
+  "file": "ff1a7a45858a7ec8e96df243.bin",
+  "sha256": "561a8ce9d86d3fec70d1979ef6c32a4c8d2042e770ea2a96f6ebc1e5231a9a06",
+  "bytes": 631,
+  "fetched": "2026-12-12"
+ },
+ "https://gutenberg.pglaf.org/3/0/7/9/30795/old/30795-8.txt": {
+  "file": "029b9dd77cef793a85a2e0bc.txt",
+  "sha256": "ca308f1ebc8765e8cae0b56b783b6688792a396c16784181c12e19ca1642048f",
+  "bytes": 302484,
+  "fetched": "2026-12-12"
  },
  "https://gutenberg.pglaf.org/3/0/8/4/30842/": {
   "file": "3b99e8f723f3491e23fcbbd6.bin",

@@ -18,14 +18,13 @@ for b in ANTH:
     idx[b]={}
     for i,l in enumerate(L(b)):
         z=norm(l)
-        if len(z)>12: idx[b].setdefault(z[:28],[]).append(i+1)
+        if len(z)>12: idx[b].setdefault(z[:20],[]).append(i+1)
 hits=collections.defaultdict(list)
 for num,a,z in son:
-    key=norm(X[a-1])[:28]
+    key=norm(X[a-1])[:20]
     for b in ANTH:
-        cands=[(k,v) for k,v in idx[b].items() if k[:20]==key[:20] or difflib.SequenceMatcher(None,k,key).ratio()>0.85] if True else []
-        for k,v in cands:
-            hits[num].append((b,v[0]))
+        v=idx[b].get(key)
+        if v: hits[num].append((b,v[0]))
 import json
 json.dump({'son':son,'hits':hits},open('amoretti.json','w'))
 for num,a,z in son:

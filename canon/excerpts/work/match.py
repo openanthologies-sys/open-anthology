@@ -13,6 +13,19 @@ def key(s):
     s = re.sub(r"\[\d+\]|\s{2,}\d{1,4}\s*$|\*", "", s.replace("_", ""))
     return word_chars(s).casefold()
 
+def drop_illus(L):
+    """blank out '[Illustration ...]' blocks (possibly several lines, closing at a line ending in ']')"""
+    out = []; inb = False
+    for l in L:
+        s = l.strip()
+        if not inb and s.startswith("[Illustration"):
+            inb = not s.endswith("]"); out.append(""); continue
+        if inb:
+            if s.endswith("]"): inb = False
+            out.append(""); continue
+        out.append(l)
+    return out
+
 def work_lines(spec):
     """spec: poem file path, or pg:<n>:<start-line-index>:<end-line-index> (body indices)"""
     if spec.startswith("pg:"):
@@ -22,6 +35,7 @@ def work_lines(spec):
         L = Path(spec[5:]).read_text(encoding="utf-8").split(chr(10))
     else:
         p = Path(spec); _, body = split_front_matter(p.read_text(encoding="utf-8"), p); L = body.split("\n")
+    L = drop_illus(L)
     out = []; v = 0
     for l in L:
         s = l.strip()
