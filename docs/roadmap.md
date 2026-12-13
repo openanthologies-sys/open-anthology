@@ -111,8 +111,8 @@ records life+70 status but does not yet build that edition.
   (`canon/core-selection-unmet.txt`).
 - **Titles.** Several poems carry a first line, a section heading or an editor's title in place of
   the familiar one.
-- **Going public.** The repository stays private until the owner judges that the anthology's scale
-  matches its title. Public scaffolding (licences, issue forms, release workflow) is in
+- **Going public.** Owner's decision (2026-12-13): the repository goes public on a separate GitHub
+  account the owner creates. Public scaffolding (licences, issue forms, release workflow) is in
   `docs/expansion-plan.md` and is not built.
 
 ## 6. Shared pipeline

@@ -119,8 +119,8 @@ INTERPRETATIONS = [
      "`drop_summaries = true`, and the word-count check then leaves them out of the source count too."),
     ("Repeated evidence lines", "Where the year's line recurs on a page (an author page listing several "
      "works of one year), `occurrence` names which match is the evidence, as for copy-text anchors."),
-    ("EPUBCheck","Run with EPUBCHECK_JAR set to the installed jar (registry path "
-     "C:\\Users\\owner\\AppData\\Local\\Programs\\epubcheck\\epubcheck-5.4.0\\epubcheck.jar)."),
+    ("EPUBCheck","Run with EPUBCHECK_JAR set to the installed jar "
+     "(EPUBCheck 5.4.0)."),
 ]
 
 

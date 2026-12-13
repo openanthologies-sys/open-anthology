@@ -16,8 +16,8 @@ reading now. The owner's brief:
   worth reconsidering.
 - Translations are welcome without a quota, as long as the translation is good and itself public
   domain.
-- The book is **mostly for the owner's own reading**. It is a private build. Nothing here is a
-  public release.
+- The book is **mostly for the owner's own reading**. Owner's decision (2026-12-13): it may be
+  public with the poetry repo.
 
 "Essay" is read broadly: essays, lectures, speeches, letters, pamphlets, dialogues, and
 self-contained chapters. Fiction, verse and scripture are out. Working title: *One Hundred Essays*
@@ -27,7 +27,7 @@ self-contained chapters. Fiction, verse and scripture are out. Working title: *O
 
 | # | Decision |
 |---|---|
-| E1 | Private build for one reader. No remote, push, release or account. Same rule as `CLAUDE.md`. |
+| E1 | Built for one reader; public with the repo (owner, 2026-12-13). No agent creates a remote, pushes, releases or opens an account. Same rule as `CLAUDE.md`. |
 | E2 | **Rights gate: public domain in the US** as of the build year (published by 1930 in 2026; by 1931 from 1 Jan 2027). For a translation, the *translation* must also pass. Record `life70` status per work but do not gate on it. |
 | E3 | **Machines copy.** Essay text enters only by locator through fetch, extract and normalize, exactly as poems do. Never type, recall, complete or correct text. |
 | E4 | **Shipping gate is level 1**: one proofread source (Project Gutenberg, Standard Ebooks, or Wikisource at proofread quality 3 or 4). A second witness is collated when one is cheap to find and the result is *reported*, not required. This is looser than the poetry gate on purpose; see §6. |
@@ -280,7 +280,7 @@ tried in the report, and leave a floor unmet before stretching a rule.
   scan-backed Wikisource; if none exists, the work drops out rather than being typed.
 - **Known source facts** are in `docs/expansion-research.md` §1. Reuse `fetch.py` and its cache. The
   Core 100 worktree has a 477 MB cache at
-  `C:\Users\owner\Documents\code\ebook-workshop\.claude\worktrees\core-100-560850\sources\cache`
+  `sources/cache` of the poetry worktree
   with `sources/manifest.json`; copying it into the new worktree saves refetching the catalog and
   the Wikidata calls. Read it; do not write to that worktree.
 - **Rights data per work**: `published` (first publication year, with a source ID), author death

@@ -266,18 +266,13 @@ def serve(by: str, port: int = 8765, open_browser: bool = True) -> None:
 
 
 def default_by() -> str:
-    import subprocess
-
-    try:
-        name = subprocess.run(["git", "config", "user.name"], cwd=REPO, capture_output=True, text=True).stdout.strip()
-    except OSError:
-        name = ""
-    return f"{name} (owner)" if name else ""
+    """Decisions are recorded as the owner's role, not a personal name (the repository is public)."""
+    return "owner"
 
 
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    p.add_argument("--by", default=default_by(), help="name recorded with each decision (default: git user.name)")
+    p.add_argument("--by", default=default_by(), help="who is recorded with each decision (default: owner)")
     p.add_argument("--port", type=int, default=8765)
     p.add_argument("--no-browser", action="store_true")
     a = p.parse_args(argv)

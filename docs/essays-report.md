@@ -441,7 +441,7 @@ Each place the plan left a call open, and the call made. No rule in plan §9 was
 - **Short pieces.** Pieces under 1,000 words that are whole (Mozi's Love One Another, the Fire Sermon, Liang's Liberty, Nabuco's address) are kept but not counted as essays: the book has 100 essays plus these, and each counts as half a work toward the coverage floors and ceilings (choices.toml `[[short]]`).
 - **Page furniture in older editions.** The normalizer drops page marks with a full stop ("[Page 9.]"), folio sidenotes inside a line or across two ("[Sidenote: Fol. 291.]"), and, with `drop_refs`, an edition's four-digit note references; Gutenberg's `=bold=` run-in headings are set in italic. A translator's bracketed marginal summaries (Sachau's Al-Biruni) are dropped only where the locator says `drop_summaries = true`, and the word-count check then leaves them out of the source count too.
 - **Repeated evidence lines.** Where the year's line recurs on a page (an author page listing several works of one year), `occurrence` names which match is the evidence, as for copy-text anchors.
-- **EPUBCheck.** Run with EPUBCHECK_JAR set to the installed jar (registry path C:\Users\owner\AppData\Local\Programs\epubcheck\epubcheck-5.4.0\epubcheck.jar).
+- **EPUBCheck.** Run with EPUBCHECK_JAR set to the installed jar (EPUBCheck 5.4.0).
 
 ## Gaps hunted
 

@@ -27,7 +27,7 @@ Each has a default the implementing agents should assume until told otherwise.
 
 | # | Question | Default |
 |---|---|---|
-| D1 | Repository name, GitHub account, and when to make it public | Keep one repo (builder and anthology together). **Owner's decision, 6 December 2026: when the repo is pushed it stays private until the anthology's scale matches its title**; the title promises a broad anthology, and a 100-poem book under that name would overclaim. The owner decides when that point is reached. **No agent creates a remote, pushes, or publishes anything without the owner saying so.** |
+| D1 | Repository name, GitHub account, and when to make it public | Keep one repo (builder and anthology together). **Owner's decision, 6 December 2026: when the repo is pushed it stays private until the anthology's scale matches its title**; the title promises a broad anthology, and a 100-poem book under that name would overclaim. The owner decides when that point is reached. **Owner's decision, 13 December 2026: the repo will be public, on a separate GitHub account the owner creates; decisions are recorded as `owner`.** **No agent creates a remote, pushes, or publishes anything without the owner saying so.** |
 | D2 | Licence for the project's own contribution (selection, metadata, generated notes) | CC0 1.0, as Standard Ebooks and Wikidata use. The poems themselves are public domain and carry no licence. |
 | D3 | Licence for the code | MIT |
 | D4 | Poet notes | Wikidata fact line for everyone; a short attributed quotation from a PD reference work where a good one exists; no free-written headnotes. Existing headnotes are deleted. |

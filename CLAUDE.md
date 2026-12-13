@@ -11,5 +11,5 @@ Read `docs/expansion-plan.md` before starting work; it has the work packages and
 - Run: `python -m ebook_workshop build --check`; tests: `python -m unittest`.
 - Output target is EPUB 3 + NCX. Kindle conversion happens downstream (Send to Kindle or Calibre AZW3).
 - Fetch politely: serial, cached, at least 2 s apart per host; Project Gutenberg from a mirror and the catalog CSV, never by crawling gutenberg.org.
-- Don't create a remote, push, publish a release or open an account. Those are the owner's decisions. When the repo is pushed it stays private until the owner judges the anthology's scale matches its title; never make it public or publish a release on your own.
+- Don't create a remote, push, publish a release or open an account. Those are the owner's decisions. Owner's decision (2026-12-13): this repo (poems and the essays book) will be public, hosted on a separate GitHub account the owner creates; the owner makes that switch, never an agent. Record decisions as `owner`, never a personal name, and keep local paths and personal details out of tracked files. Work kept private lives in a separate private clone, not here; don't mention it in tracked files.
 - The cover is `anthology/cover.jpg`, exported from `covers/cover-d-ring.svg` by `covers/export_cover.ps1` (regenerate the SVGs with `python covers/make_covers.py`).
