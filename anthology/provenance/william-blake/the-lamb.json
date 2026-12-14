@@ -2,7 +2,7 @@
  "poem": "william-blake/the-lamb",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Lamb@13310592#start=Little%20Lamb%20who%20made%20thee&end=Little%20Lamb%20God%20bless%20thee.&occurrence=2",
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Lamb@13310592#start=Little%20Lamb%20who%20made%20thee&end=Little%20Lamb%20God%20bless%20thee.&occurrence=1",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13310592&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "dba830360e1854d0facc2fb7e96b71403a201ce296da91405a6e728360820f0b",
@@ -26,7 +26,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:2619#start=Little%20Lamb%2C%20who%20made%20thee%3F&end=Little%20Lamb%2C%20God%20bless%20thee.&occurrence=2",
+   "locator": "gutenberg:2619#start=Little%20Lamb%2C%20who%20made%20thee%3F&end=Little%20Lamb%2C%20God%20bless%20thee.&occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
    "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
@@ -36,19 +36,78 @@
    "family": "pg:2619-2622 (Home Book of Verse)",
    "independent": true,
    "lines": [
-    12,
-    12
+    20,
+    20
    ],
-   "identical_lines": 0,
-   "accidental_lines": 12,
+   "identical_lines": 2,
+   "accidental_lines": 16,
    "stanza_breaks_differ": false,
-   "substantive": [],
+   "substantive": [
+    {
+     "key": "3:bid->bade",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "bid",
+     "witness": "bade",
+     "copy_text": "Gave thee life & bid thee feed,",
+     "witness_text": "Gave thee life, and bade thee feed",
+     "status": "accepted"
+    },
+    {
+     "key": "6:wooly->woolly,",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "wooly",
+     "witness": "woolly,",
+     "copy_text": "Softest clothing wooly bright;",
+     "witness_text": "Softest clothing, woolly, bright;",
+     "status": "accepted"
+    }
+   ],
    "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Little%20Lamb%2C%20who%20made%20thee%3F&end=Little%20Lamb%2C%20God%20bless%20thee.&occurrence=1",
+   "difference": "6:wooly->woolly,",
+   "category": "spelling",
+   "copy": "wooly",
+   "witness_reading": "woolly,",
+   "copy_text": "Softest clothing wooly bright;",
+   "witness_text": "Softest clothing, woolly, bright;",
+   "proposal": "copy",
+   "reason": "spelling only: 'wooly' in the copy-text edition, 'woolly,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:2619#start=Little%20Lamb%2C%20who%20made%20thee%3F&end=Little%20Lamb%2C%20God%20bless%20thee.&occurrence=1",
+   "difference": "3:bid->bade",
+   "category": "variant",
+   "copy": "bid",
+   "witness_reading": "bade",
+   "copy_text": "Gave thee life & bid thee feed,",
+   "witness_text": "Gave thee life, and bade thee feed",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-13",
+   "rung": "a"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [

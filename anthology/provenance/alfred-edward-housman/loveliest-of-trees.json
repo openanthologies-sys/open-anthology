@@ -1,0 +1,40 @@
+{
+ "poem": "alfred-edward-housman/loveliest-of-trees",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Shropshire Lad/Loveliest of trees, the cherry now@14462196#start=Loveliest%20of%20trees%2C%20the%20cherry%20now&end=To%20see%20the%20cherry%20hung%20with%20snow.&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14462196&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e8f2269c1b2f83f47594d518d5598ba7fa752d3234f12c661c90ef9c78c8e300",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-edward-housman/loveliest-of-trees.1.ws.html",
+  "source": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "edition": "A. E. Housman, A Shropshire Lad (New York, John Lane Company, 1906)",
+  "edition_year": 1906,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Shropshire_lad_(IA_shropshirelad00hous).pdf&oldid=15555558 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Loveliest of trees, the cherry now",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/17",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/18"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Shropshire+Lad%2FLoveliest+of+trees%2C+the+cherry+now&oldid=14462196"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

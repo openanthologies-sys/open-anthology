@@ -1,0 +1,37 @@
+{
+ "poem": "walt-whitman/i-hear-america-singing",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Inscriptions/I Hear America Singing@15820627#start=I%20hear%20America%20singing%2C%20the%20varied%20carols%20I%20hear%2C&end=Singing%20with%20open%20mouths%20their%20strong%20melodious%20songs.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15820627&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c4559d5e6c1a7e441c398fdd7f4a14c362ce912936615c2120a828891048a154",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walt-whitman/i-hear-america-singing.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "I Hear America Singing",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/21"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FInscriptions%2FI+Hear+America+Singing&oldid=15820627"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

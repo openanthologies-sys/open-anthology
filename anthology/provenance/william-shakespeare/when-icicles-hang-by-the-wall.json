@@ -16,6 +16,10 @@
   "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
   "title": "Winter",
   "title_source": "editor",
+  "outside_span": {
+   "before": 16,
+   "after": 0
+  },
   "page_qualities": [
    4
   ],
@@ -51,7 +55,7 @@
      "witness": "nipp’d,",
      "copy_text": "When blood is nipt, and way’s be foul,",
      "witness_text": "When blood is nipp’d, and ways be foul,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:Tu-whit to-whoo,->To-whit! To-who!",
@@ -61,7 +65,7 @@
      "witness": "To-whit! To-who!",
      "copy_text": "Tu-whit to-whoo, a merry note",
      "witness_text": "To-whit!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:Marion’s->Marian’s",
@@ -71,7 +75,7 @@
      "witness": "Marian’s",
      "copy_text": "And Marion’s nose looks red and raw;",
      "witness_text": "And Marian’s nose looks red and raw,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:Then->When",
@@ -81,7 +85,7 @@
      "witness": "When",
      "copy_text": "Then roasted crabs hiss in the bowl,",
      "witness_text": "When roasted crabs hiss in the bowl,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:And->Then",
@@ -91,7 +95,7 @@
      "witness": "Then",
      "copy_text": "And nightly sings the staring owl",
      "witness_text": "Then nightly sings the staring owl,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:tu-whoo,->To-who!",
@@ -101,7 +105,7 @@
      "witness": "To-who!",
      "copy_text": "To-whit tu-whoo, a merry note,",
      "witness_text": "To-who!—a merry note,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:heel->keel",
@@ -111,7 +115,7 @@
      "witness": "keel",
      "copy_text": "While greasy Joan doth heel the pot.",
      "witness_text": "While greasy Joan doth keel the pot.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -142,7 +146,7 @@
      "witness": "Tuwhoo!",
      "copy_text": "Then nightly sings the staring owl,",
      "witness_text": "Tuwhoo!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:to-whoo,->Tuwhoo!",
@@ -152,7 +156,7 @@
      "witness": "Tuwhoo!",
      "copy_text": "Tu-whit to-whoo, a merry note",
      "witness_text": "Tuwhit! Tuwhoo! A merry note!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:aloud->around",
@@ -162,7 +166,7 @@
      "witness": "around",
      "copy_text": "When all aloud the wind doth blow,",
      "witness_text": "When all around the wind doth blow,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:Marion’s->Marian’s",
@@ -172,7 +176,7 @@
      "witness": "Marian’s",
      "copy_text": "And Marion’s nose looks red and raw;",
      "witness_text": "And Marian’s nose looks red and raw:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:Then->When",
@@ -182,7 +186,7 @@
      "witness": "When",
      "copy_text": "Then roasted crabs hiss in the bowl,",
      "witness_text": "When roasted crabs hiss in the bowl—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:And->Then",
@@ -192,7 +196,7 @@
      "witness": "Then",
      "copy_text": "And nightly sings the staring owl",
      "witness_text": "Then nightly sings the staring owl",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:To-whit->Tuwhoo! Tuwhit!",
@@ -202,7 +206,7 @@
      "witness": "Tuwhoo! Tuwhit!",
      "copy_text": "To-whit tu-whoo, a merry note,",
      "witness_text": "Tuwhoo!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:heel->keel",
@@ -212,7 +216,7 @@
      "witness": "keel",
      "copy_text": "While greasy Joan doth heel the pot.",
      "witness_text": "While greasy Joan doth keel the pot.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -220,7 +224,233 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "5:nipt,->nipp’d,",
+   "category": "version",
+   "copy": "nipt,",
+   "witness_reading": "nipp’d,",
+   "copy_text": "When blood is nipt, and way’s be foul,",
+   "witness_text": "When blood is nipp’d, and ways be foul,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "7:Tu-whit to-whoo,->To-whit! To-who!",
+   "category": "version",
+   "copy": "Tu-whit to-whoo,",
+   "witness_reading": "To-whit! To-who!",
+   "copy_text": "Tu-whit to-whoo, a merry note",
+   "witness_text": "To-whit!",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "12:Marion’s->Marian’s",
+   "category": "version",
+   "copy": "Marion’s",
+   "witness_reading": "Marian’s",
+   "copy_text": "And Marion’s nose looks red and raw;",
+   "witness_text": "And Marian’s nose looks red and raw,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "13:Then->When",
+   "category": "version",
+   "copy": "Then",
+   "witness_reading": "When",
+   "copy_text": "Then roasted crabs hiss in the bowl,",
+   "witness_text": "When roasted crabs hiss in the bowl,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "14:And->Then",
+   "category": "version",
+   "copy": "And",
+   "witness_reading": "Then",
+   "copy_text": "And nightly sings the staring owl",
+   "witness_text": "Then nightly sings the staring owl,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "15:tu-whoo,->To-who!",
+   "category": "version",
+   "copy": "tu-whoo,",
+   "witness_reading": "To-who!",
+   "copy_text": "To-whit tu-whoo, a merry note,",
+   "witness_text": "To-who!—a merry note,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20icicles%20hang%20by%20the%20wall%2C&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&end_occurrence=2",
+   "difference": "16:heel->keel",
+   "category": "version",
+   "copy": "heel",
+   "witness_reading": "keel",
+   "copy_text": "While greasy Joan doth heel the pot.",
+   "witness_text": "While greasy Joan doth keel the pot.",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "None:->Tuwhoo!",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "Tuwhoo!",
+   "copy_text": "Then nightly sings the staring owl,",
+   "witness_text": "Tuwhoo!",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "7:to-whoo,->Tuwhoo!",
+   "category": "version",
+   "copy": "to-whoo,",
+   "witness_reading": "Tuwhoo!",
+   "copy_text": "Tu-whit to-whoo, a merry note",
+   "witness_text": "Tuwhit! Tuwhoo! A merry note!",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "9:aloud->around",
+   "category": "version",
+   "copy": "aloud",
+   "witness_reading": "around",
+   "copy_text": "When all aloud the wind doth blow,",
+   "witness_text": "When all around the wind doth blow,",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "12:Marion’s->Marian’s",
+   "category": "version",
+   "copy": "Marion’s",
+   "witness_reading": "Marian’s",
+   "copy_text": "And Marion’s nose looks red and raw;",
+   "witness_text": "And Marian’s nose looks red and raw:",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "13:Then->When",
+   "category": "version",
+   "copy": "Then",
+   "witness_reading": "When",
+   "copy_text": "Then roasted crabs hiss in the bowl,",
+   "witness_text": "When roasted crabs hiss in the bowl—",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "14:And->Then",
+   "category": "version",
+   "copy": "And",
+   "witness_reading": "Then",
+   "copy_text": "And nightly sings the staring owl",
+   "witness_text": "Then nightly sings the staring owl",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "15:To-whit->Tuwhoo! Tuwhit!",
+   "category": "version",
+   "copy": "To-whit",
+   "witness_reading": "Tuwhoo! Tuwhit!",
+   "copy_text": "To-whit tu-whoo, a merry note,",
+   "witness_text": "Tuwhoo!",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20icicles%20hang%20by%20the%20wall&end=While%20greasy%20Joan%20doth%20keel%20the%20pot.&occurrence=1&end_occurrence=2",
+   "difference": "16:heel->keel",
+   "category": "version",
+   "copy": "heel",
+   "witness_reading": "keel",
+   "copy_text": "While greasy Joan doth heel the pot.",
+   "witness_text": "While greasy Joan doth keel the pot.",
+   "proposal": null,
+   "reason": "this witness differs in 7 of 16 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

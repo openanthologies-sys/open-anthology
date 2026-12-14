@@ -1,0 +1,41 @@
+{
+ "poem": "edward-thomas/old-man",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:edward-thomas_poetry#old-man?file=text%2Fpoetry.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/edward-thomas_poetry/master/src/epub/text/poetry.xhtml",
+  "sha256": "7006abd56286bcff711c32174197fcb8239f95bc07f4c52afe8a26b36af59cce",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/old-man.1.se.xml",
+  "source": "se:edward-thomas_poetry",
+  "edition": "Edward Thomas, Poetry (Standard Ebooks), text of Poems (1917) and Last Poems (1918) as transcribed in PG #22423 and #22732 and corrected by Standard Ebooks",
+  "edition_year": 1918,
+  "edition_evidence": "https://github.com/standardebooks/edward-thomas_poetry (content.opf dc:source lists https://www.gutenberg.org/ebooks/22423 and https://www.gutenberg.org/ebooks/22732 and two Google Books editions); the later of the two PG title pages is 1918",
+  "family": "se:edward-thomas_poetry",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Old Man",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/22423",
+   "https://www.gutenberg.org/ebooks/22732",
+   "https://www.google.com/books/edition/Collected_Poems/LMsEAQAAIAAJ",
+   "https://www.google.com/books/edition/Two_Poems/3ycPAAAAQAAJ"
+  ]
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:22732#first=OLD%20Man%2C%20or%20Lad%27s-love%2C--in%20the%20name%20there%27s",
+   "error": "PG #22732: no poem starting like \"OLD Man, or Lad's-love,--in the name there's\""
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: no independent witness"
+ ]
+}

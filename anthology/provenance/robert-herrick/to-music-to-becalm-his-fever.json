@@ -1,0 +1,78 @@
+{
+ "poem": "robert-herrick/to-music-to-becalm-his-fever",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Charm%20me%20asleep%20and%20melt%20me%20so&end=For%20heaven.&title=227.%20TO%20MUSIC%2C%20TO%20BECALM%20HIS%20FEVER.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/to-music-to-becalm-his-fever.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "To Music, to Becalm His Fever",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Charm%20me%20asleep%2C%20and%20melt%20me%20so&end=For%20Heaven.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/to-music-to-becalm-his-fever.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    33,
+    33
+   ],
+   "identical_lines": 25,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "23:a->the",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "a",
+     "witness": "the",
+     "copy_text": "Fall on me like a silent dew,",
+     "witness_text": "Fall on me like the silent dew,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Charm%20me%20asleep%2C%20and%20melt%20me%20so&end=For%20Heaven.",
+   "difference": "23:a->the",
+   "category": "variant",
+   "copy": "a",
+   "witness_reading": "the",
+   "copy_text": "Fall on me like a silent dew,",
+   "witness_text": "Fall on me like the silent dew,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

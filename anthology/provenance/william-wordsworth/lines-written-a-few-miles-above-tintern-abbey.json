@@ -1,0 +1,56 @@
+{
+ "poem": "william-wordsworth/lines-written-a-few-miles-above-tintern-abbey",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lyrical Ballads (1798)/Lines written a few miles above Tintern Abbey@13392282#start=Five%20years%20have%20passed%3B%20five%20summers%2C%20with%20the%20length&end=More%20dear%2C%20both%20for%20themselves%2C%20and%20for%20thy%20sake.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13392282&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "df9e2b564cb6ff4c3127b679d693c014e88d074ffc3d8bc90a454a95980c54fd",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/lines-written-a-few-miles-above-tintern-abbey.1.ws.html",
+  "source": "ws:Lyrical Ballads (Coleridge).djvu",
+  "edition": "William Wordsworth and Samuel Taylor Coleridge, Lyrical Ballads, with a few other poems (London, J. & A. Arch, 1798)",
+  "edition_year": 1798,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrical_Ballads_(Coleridge).djvu&oldid=13397243 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrical Ballads (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Lines Written a Few Miles above Tintern Abbey",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Lyrical Ballads (Coleridge).djvu/221",
+   "Page:Lyrical Ballads (Coleridge).djvu/222",
+   "Page:Lyrical Ballads (Coleridge).djvu/223",
+   "Page:Lyrical Ballads (Coleridge).djvu/224",
+   "Page:Lyrical Ballads (Coleridge).djvu/225",
+   "Page:Lyrical Ballads (Coleridge).djvu/226",
+   "Page:Lyrical Ballads (Coleridge).djvu/227",
+   "Page:Lyrical Ballads (Coleridge).djvu/228",
+   "Page:Lyrical Ballads (Coleridge).djvu/229",
+   "Page:Lyrical Ballads (Coleridge).djvu/230"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lyrical+Ballads+%281798%29%2FLines+written+a+few+miles+above+Tintern+Abbey&oldid=13392282"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

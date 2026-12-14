@@ -26,7 +26,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20sae%20was%20pu%E2%80%99d%20or%E2%80%99%20noon.",
+   "locator": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -37,11 +37,11 @@
    "independent": true,
    "lines": [
     20,
-    20
+    24
    ],
    "identical_lines": 6,
    "accidental_lines": 6,
-   "stanza_breaks_differ": false,
+   "stanza_breaks_differ": true,
    "substantive": [
     {
      "key": "1:bonie->bonnie",
@@ -51,7 +51,7 @@
      "witness": "bonnie",
      "copy_text": "Ye flowery banks o’ bonie Doon,",
      "witness_text": "Ye flowery banks o’ bonnie Doon,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "5:bonie->bonnie",
@@ -61,7 +61,7 @@
      "witness": "bonnie",
      "copy_text": "Thou’ll break my heart, thou bonie bird,",
      "witness_text": "Thou’ll break my heart, thou bonnie bird,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "9:Thou’lt->Thou’ll",
@@ -71,7 +71,7 @@
      "witness": "Thou’ll",
      "copy_text": "Thou’lt break my heart, thou bonie bird,",
      "witness_text": "Thou’ll break my heart, thou bonnie bird,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:bonie->bonnie",
@@ -81,7 +81,7 @@
      "witness": "bonnie",
      "copy_text": "Thou’lt break my heart, thou bonie bird,",
      "witness_text": "Thou’ll break my heart, thou bonnie bird,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:bonie->bonnie",
@@ -91,7 +91,7 @@
      "witness": "bonnie",
      "copy_text": "Aft hae I rov’d by bonie Doon,",
      "witness_text": "Aft hae I roved by bonnie Doon,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "15:love,->luve,",
@@ -101,37 +101,37 @@
      "witness": "luve,",
      "copy_text": "And ilka bird sang o’ its love,",
      "witness_text": "And ilka bird sang o’ its luve,",
-     "status": "open"
+     "status": "drafted"
     },
     {
-     "key": "18:Frae off its thorny tree;->Upon a morn in June;",
+     "key": "18:Frae off->Upon a morn in June; And sae I flourish’d on the morn, And sae was pu’d or’ noon. Wi’ lightsome heart I pu’d a rose Upon",
      "copy_line": 18,
      "witness_line": 18,
-     "copy": "Frae off its thorny tree;",
-     "witness": "Upon a morn in June;",
+     "copy": "Frae off",
+     "witness": "Upon a morn in June; And sae I flourish’d on the morn, And sae was pu’d or’ noon. Wi’ lightsome heart I pu’d a rose Upon",
      "copy_text": "Frae off its thorny tree;",
      "witness_text": "Upon a morn in June;",
-     "status": "open"
+     "status": "drafted"
     },
     {
-     "key": "19:my fause luver staw my rose, But left->sae I flourish’d on",
+     "key": "19:And->But",
      "copy_line": 19,
-     "witness_line": 19,
-     "copy": "my fause luver staw my rose, But left",
-     "witness": "sae I flourish’d on",
+     "witness_line": 23,
+     "copy": "And",
+     "witness": "But",
      "copy_text": "And my fause luver staw my rose,",
-     "witness_text": "And sae I flourish’d on the morn,",
-     "status": "open"
+     "witness_text": "But my fause luver staw my rose,",
+     "status": "drafted"
     },
     {
-     "key": "20:thorn wi’ me.->morn, And sae was pu’d or’ noon.",
+     "key": "20:But->And",
      "copy_line": 20,
-     "witness_line": 19,
-     "copy": "thorn wi’ me.",
-     "witness": "morn, And sae was pu’d or’ noon.",
+     "witness_line": 24,
+     "copy": "But",
+     "witness": "And",
      "copy_text": "But left the thorn wi’ me.",
-     "witness_text": "And sae I flourish’d on the morn,",
-     "status": "open"
+     "witness_text": "And left the thorn wi’ me.",
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -139,7 +139,155 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "1:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Ye flowery banks o’ bonie Doon,",
+   "witness_text": "Ye flowery banks o’ bonnie Doon,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "5:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Thou’ll break my heart, thou bonie bird,",
+   "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "9:Thou’lt->Thou’ll",
+   "category": "variant",
+   "copy": "Thou’lt",
+   "witness_reading": "Thou’ll",
+   "copy_text": "Thou’lt break my heart, thou bonie bird,",
+   "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "9:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Thou’lt break my heart, thou bonie bird,",
+   "witness_text": "Thou’ll break my heart, thou bonnie bird,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "13:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Aft hae I rov’d by bonie Doon,",
+   "witness_text": "Aft hae I roved by bonnie Doon,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "15:love,->luve,",
+   "category": "variant",
+   "copy": "love,",
+   "witness_reading": "luve,",
+   "copy_text": "And ilka bird sang o’ its love,",
+   "witness_text": "And ilka bird sang o’ its luve,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "18:Frae off->Upon a morn in June; And sae I flourish’d on the morn, And sae was pu’d or’ noon. Wi’ lightsome heart I pu’d a rose Upon",
+   "category": "variant",
+   "copy": "Frae off",
+   "witness_reading": "Upon a morn in June; And sae I flourish’d on the morn, And sae was pu’d or’ noon. Wi’ lightsome heart I pu’d a rose Upon",
+   "copy_text": "Frae off its thorny tree;",
+   "witness_text": "Upon a morn in June;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "19:And->But",
+   "category": "variant",
+   "copy": "And",
+   "witness_reading": "But",
+   "copy_text": "And my fause luver staw my rose,",
+   "witness_text": "But my fause luver staw my rose,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20flowery%20banks%20o%E2%80%99%20bonnie%20Doon%2C&end=And%20left%20the%20thorn%20wi%E2%80%99%20me.",
+   "difference": "20:But->And",
+   "category": "variant",
+   "copy": "But",
+   "witness_reading": "And",
+   "copy_text": "But left the thorn wi’ me.",
+   "witness_text": "And left the thorn wi’ me.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FThe+Banks+o%27+Doon+%282%29&oldid=14229692",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

@@ -1,0 +1,30 @@
+{
+ "poem": "duncan-campbell-scott/off-riviere-du-loup",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:52898#start=O%20ship%20incoming%20from%20the%20sea&end=Soft%20blowing%20from%20the%20pleasant%20plain.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/2/8/9/52898/52898-0.txt",
+  "sha256": "c9ce75883ab19cc5cde3b28a885a24cab22e6c81694c25e2daebd34d94f60aa7",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/duncan-campbell-scott/off-riviere-du-loup.1.pg.txt",
+  "source": "pg:52898",
+  "edition": "Duncan Campbell Scott, The Magic House and Other Poems (London, Methuen and Co., 1893)",
+  "edition_year": 1893,
+  "edition_evidence": "PG #52898 transcribed title page (lines copied): METHUEN AND CO. / LONDON / 1893",
+  "family": "pg:52898",
+  "proofread": "Distributed Proofreaders (credit in the superseded file old/52898-0.txt: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Off Rivière du Loup",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (credit in the superseded file old/52898-0.txt: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

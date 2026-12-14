@@ -1,0 +1,124 @@
+{
+ "poem": "william-butler-yeats/when-you-are-old",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:38877#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep%2C&end=And%20hid%20his%20face%20amid%20a%20crowd%20of%20stars.&title=WHEN%20YOU%20ARE%20OLD",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/8/7/38877/38877-0.txt",
+  "sha256": "940de7fd86bb034a797a64bfada566a45bbea4150cf6dd1cba3c947841bce01f",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/when-you-are-old.1.pg.txt",
+  "source": "pg:38877",
+  "edition": "W. B. Yeats, Poems (Every Irishman's Library; the date is the latest year on the title-page list)",
+  "edition_year": 1920,
+  "edition_evidence": "PG #38877 transcribed title page (lines copied): POEMS / EVERY IRISHMAN'S LIBRARY / _Cr. 8vo., cloth, 3s. 6d. net each. With Frontispieces._ / LIST OF VOLUMES / 1. Thomas Davis. SELECTIONS FROM HIS PROSE / AND POETRY. Edited by T.W. ROLLESTON, / M.A. (Dublin). / 2. Wild Sports of the West. By W.H. MAXWELL. / Edited by the EARL OF DUNRAVEN. / 3. Legends of Saints and Sinners from the",
+  "family": "pg:38877",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Irma Špehar, Rory OConor and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "When You Are Old",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep&end=And%20hid%20his%20face%20amid%20a%20crowd%20of%20stars.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-butler-yeats/when-you-are-old.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "6:will->with",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "will",
+     "witness": "with",
+     "copy_text": "And loved your beauty will love false or true;",
+     "witness_text": "And loved your beauty with love false or true;",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep%2C&end=William%20Butler%20Yeats%20%5B1865-",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/william-butler-yeats/when-you-are-old.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "6:will->with",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "will",
+     "witness": "with",
+     "copy_text": "And loved your beauty will love false or true;",
+     "witness_text": "And loved your beauty with love false or true;",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep&end=And%20hid%20his%20face%20amid%20a%20crowd%20of%20stars.",
+   "difference": "6:will->with",
+   "category": "check-scan",
+   "copy": "will",
+   "witness_reading": "with",
+   "copy_text": "And loved your beauty will love false or true;",
+   "witness_text": "And loved your beauty with love false or true;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep%2C&end=William%20Butler%20Yeats%20%5B1865-",
+   "difference": "6:will->with",
+   "category": "check-scan",
+   "copy": "will",
+   "witness_reading": "with",
+   "copy_text": "And loved your beauty will love false or true;",
+   "witness_text": "And loved your beauty with love false or true;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Irma Špehar, Rory OConor and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

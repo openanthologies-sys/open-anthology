@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/robin-hood-and-the-potter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:28744#start=In%20summer%2C%20when%20the%20leav%C3%ABs%20spring%2C&end=And%20save%20all%20good%20yeomanry%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/8/7/4/28744/28744-0.txt",
+  "sha256": "d9bfb5dd0216ae1d9ed9f1dfc28dec709b7b0c086e78608fd6d64ccc98d8b8d5",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/robin-hood-and-the-potter.1.pg.txt",
+  "source": "pg:28744",
+  "edition": "Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)",
+  "edition_year": 1912,
+  "edition_evidence": "PG #28744 transcribed title page (line copied): London. MCMXII",
+  "family": "pg:28744",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "Robin Hood and the Potter",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

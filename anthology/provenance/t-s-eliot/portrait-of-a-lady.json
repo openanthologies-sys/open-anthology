@@ -63,7 +63,7 @@
      "witness": "should",
      "copy_text": "What life is, you who hold it in your hands”;",
      "witness_text": "What life is, you should hold it in your hands”;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->quite",
@@ -73,7 +73,7 @@
      "witness": "quite",
      "copy_text": "Doubtful, for a while",
      "witness_text": "Doubtful, for quite a while",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -81,7 +81,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1567#start=Among%20the%20smoke%20and%20fog%20of%20a%20December%20afternoon&end=And%20should%20I%20have%20the%20right%20to%20smile%3F",
+   "difference": "45:who->should",
+   "category": "variant",
+   "copy": "who",
+   "witness_reading": "should",
+   "copy_text": "What life is, you who hold it in your hands”;",
+   "witness_text": "What life is, you should hold it in your hands”;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1567#start=Among%20the%20smoke%20and%20fog%20of%20a%20December%20afternoon&end=And%20should%20I%20have%20the%20right%20to%20smile%3F",
+   "difference": "None:->quite",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "quite",
+   "copy_text": "Doubtful, for a while",
+   "witness_text": "Doubtful, for quite a while",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

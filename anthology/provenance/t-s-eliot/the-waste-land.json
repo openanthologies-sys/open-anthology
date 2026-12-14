@@ -131,7 +131,7 @@
      "witness": "",
      "copy_text": "I. The Burial of the Dead",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:Od’->Oed’",
@@ -141,7 +141,7 @@
      "witness": "Oed’",
      "copy_text": "Od’ und leer das Meer.",
      "witness_text": "Oed’ und leer das Meer.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "78:II. A Game of Chess->",
@@ -151,7 +151,7 @@
      "witness": "",
      "copy_text": "II. A Game of Chess",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "163:alright,->all right,",
@@ -161,7 +161,7 @@
      "witness": "all right,",
      "copy_text": "The chemist said it would be alright, but I’ve never been the same.",
      "witness_text": "The chemist said it would be all right, but I’ve never been the same.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "175:III. The Fire Sermon->",
@@ -171,7 +171,7 @@
      "witness": "",
      "copy_text": "III. The Fire Sermon",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "258:smoothes->smooths",
@@ -181,7 +181,7 @@
      "witness": "smooths",
      "copy_text": "She smoothes her hair with automatic hand,",
      "witness_text": "She smooths her hair with automatic hand,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "315:IV. Death by Water->",
@@ -191,7 +191,7 @@
      "witness": "",
      "copy_text": "IV. Death by Water",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "326:V. What the Thunder Said->",
@@ -201,7 +201,7 @@
      "witness": "",
      "copy_text": "V. What the Thunder Said",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -209,7 +209,134 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "1:I. The Burial of the Dead->",
+   "category": "variant",
+   "copy": "I. The Burial of the Dead",
+   "witness_reading": "",
+   "copy_text": "I. The Burial of the Dead",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/11",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "43:Od’->Oed’",
+   "category": "spelling",
+   "copy": "Od’",
+   "witness_reading": "Oed’",
+   "copy_text": "Od’ und leer das Meer.",
+   "witness_text": "Oed’ und leer das Meer.",
+   "proposal": "copy",
+   "reason": "spelling only: 'Od’' in the copy-text edition, 'Oed’' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/14",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "78:II. A Game of Chess->",
+   "category": "variant",
+   "copy": "II. A Game of Chess",
+   "witness_reading": "",
+   "copy_text": "II. A Game of Chess",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/19",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "163:alright,->all right,",
+   "category": "variant",
+   "copy": "alright,",
+   "witness_reading": "all right,",
+   "copy_text": "The chemist said it would be alright, but I’ve never been the same.",
+   "witness_text": "The chemist said it would be all right, but I’ve never been the same.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/27",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "175:III. The Fire Sermon->",
+   "category": "variant",
+   "copy": "III. The Fire Sermon",
+   "witness_reading": "",
+   "copy_text": "III. The Fire Sermon",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/29",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "258:smoothes->smooths",
+   "category": "spelling",
+   "copy": "smoothes",
+   "witness_reading": "smooths",
+   "copy_text": "She smoothes her hair with automatic hand,",
+   "witness_text": "She smooths her hair with automatic hand,",
+   "proposal": "copy",
+   "reason": "spelling only: 'smoothes' in the copy-text edition, 'smooths' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "315:IV. Death by Water->",
+   "category": "variant",
+   "copy": "IV. Death by Water",
+   "witness_reading": "",
+   "copy_text": "IV. Death by Water",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/41",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "se:t-s-eliot_poetry#the-waste-land?file=text%2Fpoetry.xhtml",
+   "difference": "326:V. What the Thunder Said->",
+   "category": "variant",
+   "copy": "V. What the Thunder Said",
+   "witness_reading": "",
+   "copy_text": "V. What the Thunder Said",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

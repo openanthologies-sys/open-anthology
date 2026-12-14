@@ -1,0 +1,30 @@
+{
+ "poem": "robert-bloomfield/the-fakenham-ghost",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9093#start=The%20Lawns%20were%20dry%20in%20Euston%20Park%3B&end=Perhaps%2C%20was%20just%20as%20true.&title=THE%20FAKENHAM%20GHOST.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/0/9/9093/9093.txt",
+  "sha256": "ba5fe5091697b27c61a1081d288b25fd96016aade18761639af22401c26018ac",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-bloomfield/the-fakenham-ghost.1.pg.txt",
+  "source": "pg:9093",
+  "edition": "Robert Bloomfield, Rural Tales, Ballads, and Songs (1802)",
+  "edition_year": 1802,
+  "edition_evidence": "PG #9093 transcribed title page (lines copied): Produced by Jonathan Ingram, Charles Bidwell and Distributed / 1802",
+  "family": "pg:9093",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Charles Bidwell and Distributed Proofreaders')",
+  "title": "The Fakenham Ghost",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Charles Bidwell and Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

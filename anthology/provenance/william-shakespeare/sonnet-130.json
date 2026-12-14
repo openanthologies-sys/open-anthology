@@ -1,0 +1,85 @@
+{
+ "poem": "william-shakespeare/sonnet-130",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:william-shakespeare_poetry#sonnet-130?file=text%2Fsonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml",
+  "sha256": "96eff6fd4b0d05f7ccfba4d33a8b75e2aa1f8834442e43fd9a05097101f588fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-shakespeare/sonnet-130.1.se.xml",
+  "source": "se:william-shakespeare_poetry",
+  "edition": "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+  "edition_year": 1887,
+  "edition_evidence": "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)",
+  "family": "pg:100",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Sonnet 130",
+  "title_source": "editor",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/100",
+   "https://catalog.hathitrust.org/Record/004135080"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=My%20mistress%27%20eyes%20are%20nothing%20like%20the%20sun%3B&end=Buy%20terms%20divine%20in%20selling%20hours%20of%20dross%3B",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-130.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    14,
+    25
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->Poor soul, the centre of my sinful earth, Pressed by these rebel powers that thee array, Why dost thou pine within and suffer dearth, Painting thy outward walls so costly gay? Why so large cost, having so short a lease, Dost thou upon thy fading mansion spend? Shall worms, inheritors of this excess, Eat up thy charge? Is this thy body’s end? Then, soul, live thou upon thy servant’s loss, And let that pine to aggravate thy store; Buy terms divine in selling hours of dross;",
+     "copy_line": null,
+     "witness_line": 15,
+     "copy": "",
+     "witness": "Poor soul, the centre of my sinful earth, Pressed by these rebel powers that thee array, Why dost thou pine within and suffer dearth, Painting thy outward walls so costly gay? Why so large cost, having so short a lease, Dost thou upon thy fading mansion spend? Shall worms, inheritors of this excess, Eat up thy charge? Is this thy body’s end? Then, soul, live thou upon thy servant’s loss, And let that pine to aggravate thy store; Buy terms divine in selling hours of dross;",
+     "copy_text": "As any she belied with false compare.",
+     "witness_text": "Poor soul, the centre of my sinful earth,",
+     "status": "drafted"
+    }
+   ],
+   "span_cut": {
+    "after": 3
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=My%20mistress%27%20eyes%20are%20nothing%20like%20the%20sun%3B&end=Buy%20terms%20divine%20in%20selling%20hours%20of%20dross%3B",
+   "difference": "None:->Poor soul, the centre of my sinful earth, Pressed by these rebel powers that thee array, Why dost thou pine within and suffer dearth, Painting thy outward walls so costly gay? Why so large cost, having so short a lease, Dost thou upon thy fading mansion spend? Shall worms, inheritors of this excess, Eat up thy charge? Is this thy body’s end? Then, soul, live thou upon thy servant’s loss, And let that pine to aggravate thy store; Buy terms divine in selling hours of dross;",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Poor soul, the centre of my sinful earth, Pressed by these rebel powers that thee array, Why dost thou pine within and suffer dearth, Painting thy outward walls so costly gay? Why so large cost, having so short a lease, Dost thou upon thy fading mansion spend? Shall worms, inheritors of this excess, Eat up thy charge? Is this thy body’s end? Then, soul, live thou upon thy servant’s loss, And let that pine to aggravate thy store; Buy terms divine in selling hours of dross;",
+   "copy_text": "As any she belied with false compare.",
+   "witness_text": "Poor soul, the centre of my sinful earth,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

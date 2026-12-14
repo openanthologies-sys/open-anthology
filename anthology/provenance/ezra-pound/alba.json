@@ -1,0 +1,30 @@
+{
+ "poem": "ezra-pound/alba",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:55564#start=As%20cool%20as%20the%20pale%20wet%20leaves&end=She%20lay%20beside%20me%20in%20the%20dawn.&title=Alba",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/5/5/6/55564/55564-0.txt",
+  "sha256": "9c4a85d159aed91456d3646524c6aa3e552b9d9106cdb600c103a681f4dab3f0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ezra-pound/alba.1.pg.txt",
+  "source": "pg:55564",
+  "edition": "Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #55564 transcribed title page (lines copied): LUSTRA OF EZRA POUND / [Illustration: / _From photo portrait by Alvin Langdon Coburn._ / EZRA POUND.] / LUSTRA / OF / EZRA POUND / _Definition_--“LUSTRUM: an offering for the sins of the whole / people, made by the censors at the expiration of their / five years of office.”",
+  "family": "pg:55564",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "title": "Alba",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

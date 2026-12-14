@@ -1,0 +1,497 @@
+# New-poets batch (selection-leads Part 1.2): copy-texts pointed by code (anchors are source lines); see leads-new-poets-held.txt.
+
+[[poem]]
+poet = "thomas-wyatt"
+work_id = "thomas-wyatt/to-his-lute"
+slug = "to-his-lute"
+copy = "gutenberg:66619#start=My%20lute%2C%20awake%21%20perform%20the%20last&end=My%20lute%2C%20be%20still%2C%20for%20I%20have%20done.&end_occurrence=2&title=_38._%20_To%20His%20Lute_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 40
+tier = "standard"
+
+[[poem]]
+poet = "thomas-wyatt"
+work_id = "thomas-wyatt/they-flee-from-me"
+slug = "they-flee-from-me"
+copy = "gutenberg:66619#start=They%20flee%20from%20me%20that%20sometime%20did%20me%20seek%2C&end=%E2%80%98_How%20like%20you%20this%3F_%E2%80%99--what%20hath%20she%20now%20deserv%C3%A8d%3F&title=_37._%20_Vixi%20Puellis%20Nuper%20Idoneus%20..._"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 21
+tier = "standard"
+
+[[poem]]
+poet = "henry-howard-earl-of-surrey"
+work_id = "henry-howard-earl-of-surrey/the-soote-season"
+slug = "the-soote-season"
+title_from = "first-line"
+copy = "gutenberg:66619#start=The%20soote%20season%2C%20that%20bud%20and%20bloom%20forth%20brings%2C&end=Each%20care%20decays%2C%20and%20yet%20my%20sorrow%20springs."
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 15
+tier = "standard"
+
+[[poem]]
+poet = "thomas-campion"
+work_id = "thomas-campion/there-is-a-garden-in-her-face"
+slug = "there-is-a-garden-in-her-face"
+copy = "gutenberg:66619#start=There%20is%20a%20garden%20in%20her%20face&end=Till%20%E2%80%98Cherry-ripe%E2%80%99%20themselves%20do%20cry.&end_occurrence=3&title=_168._%20_Cherry-Ripe_"
+witnesses = ["gutenberg:2620#first=There%20is%20a%20garden%20in%20her%20face", "gutenberg:19221#first=There%20is%20a%20garden%20in%20her%20face"]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 18
+tier = "standard"
+
+[[poem]]
+poet = "thomas-campion"
+work_id = "thomas-campion/never-weather-beaten-sail"
+slug = "never-weather-beaten-sail"
+copy = "gutenberg:66619#start=Never%20weather-beaten%20sail%20more%20willing%20bent%20to%20shore%2C&end=O%20come%20quickly%2C%20glorious%20Lord%2C%20and%20raise%20my%20sprite%20to%20Thee%21&title=_176._%20_O%20come%20quickly%21_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 8
+tier = "standard"
+
+[[poem]]
+poet = "thomas-campion"
+work_id = "thomas-campion/rose-cheeked-laura"
+slug = "rose-cheeked-laura"
+copy = "gutenberg:66619#start=Rose-cheek%E2%80%99d%20_Laura_%2C%20come%3B&end=selves%20eternal.&title=_169._%20_Laura_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 16
+tier = "standard"
+
+[[poem]]
+poet = "robert-southwell"
+work_id = "robert-southwell/the-burning-babe"
+slug = "the-burning-babe"
+copy = "gutenberg:66619#start=As%20I%20in%20hoary%20winter%E2%80%99s%20night&end=That%20it%20was%20Christmas%20Day.&title=_109._%20_The%20Burning%20Babe_"
+witnesses = ["gutenberg:2619#first=As%20I%20in%20hoary%20winter%E2%80%99s%20night"]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 32
+tier = "standard"
+
+[[poem]]
+poet = "samuel-daniel"
+work_id = "samuel-daniel/love-is-a-sickness"
+slug = "love-is-a-sickness"
+copy = "gutenberg:66619#start=LOVE%20is%20a%20sickness%20full%20of%20woes%2C&end=Heigh%20ho%21&end_occurrence=2&title=_111._%20_Love%20is%20a%20Sickness_"
+witnesses = ["gutenberg:2620#first=LOVE%20is%20a%20sickness%20full%20of%20woes%2C"]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 16
+tier = "standard"
+
+[[poem]]
+poet = "thomas-traherne"
+work_id = "thomas-traherne/news"
+slug = "news"
+copy = "gutenberg:61586#start=News%20from%20a%20foreign%20country%20came%2C&end=A%20small%20and%20little%20thing%21&title=ON%20NEWS"
+witnesses = ["gutenberg:66619#first=News%20from%20a%20foreign%20country%20came%2C"]
+published = 1906
+pub_evidence = "by 1906: title page of the copy-text edition, PG #61586"
+lines = 59
+tier = "first-500"
+
+[[poem]]
+poet = "thomas-traherne"
+work_id = "thomas-traherne/wonder"
+slug = "wonder"
+copy = "gutenberg:61586#start=How%20like%20an%20Angel%20came%20I%20down%21&end=When%20I%20was%20born.&title=WONDER"
+witnesses = []
+published = 1906
+pub_evidence = "by 1906: title page of the copy-text edition, PG #61586"
+lines = 71
+tier = "first-500-life70"
+
+[[poem]]
+poet = "thomas-traherne"
+work_id = "thomas-traherne/the-salutation"
+slug = "the-salutation"
+copy = "gutenberg:61586#start=These%20little%20limbs%2C&end=That%20strangest%20is%20of%20all%2C%20yet%20brought%20to%20pass.&title=THE%20SALUTATION"
+witnesses = []
+published = 1906
+pub_evidence = "by 1906: title page of the copy-text edition, PG #61586"
+lines = 48
+tier = "first-500-life70"
+
+[[poem]]
+poet = "aphra-behn"
+work_id = "aphra-behn/love-armed"
+slug = "love-armed"
+title_from = "first-line"
+copy = "gutenberg:45777#start=Love%20in%20Fantastique%20Triumph%20satt%2C&end=Whilst%20thine%20the%20Victor%20is%2C%20and%20free."
+witnesses = ["gutenberg:66619#first=Love%20in%20Fantastique%20Triumph%20satt%2C", "gutenberg:2620#first=Love%20in%20Fantastique%20Triumph%20satt%2C"]
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, PG #45777"
+lines = 16
+tier = "first-500"
+
+[[poem]]
+poet = "john-wilmot-2nd-earl-of-rochester"
+work_id = "john-wilmot-2nd-earl-of-rochester/upon-nothing"
+slug = "upon-nothing"
+title_from = "first-line"
+copy = "gutenberg:44891#start=_Nothing%21_%20thou%20elder%20Brother%20ev%27n%20to%20Shade%2C&end=Flow%20swiftly%20into%20thee%2C%20and%20in%20thee%20ever%20end."
+witnesses = []
+published = 1718
+pub_evidence = "by 1718: title page of the copy-text edition, PG #44891"
+lines = 67
+tier = "first-500"
+
+[[poem]]
+poet = "john-wilmot-2nd-earl-of-rochester"
+work_id = "john-wilmot-2nd-earl-of-rochester/the-disabled-debauchee"
+slug = "the-disabled-debauchee"
+title_from = "first-line"
+copy = "gutenberg:44891#start=As%20some%20brave%20Admiral%20in%20former%20War&end=And%20being%20good%20for%20nothing%20else%20be%20wise."
+witnesses = []
+published = 1718
+pub_evidence = "by 1718: title page of the copy-text edition, PG #44891"
+lines = 54
+tier = "first-500-life70"
+
+[[poem]]
+poet = "john-wilmot-2nd-earl-of-rochester"
+work_id = "john-wilmot-2nd-earl-of-rochester/love-and-life"
+slug = "love-and-life"
+copy = "gutenberg:66619#start=All%20my%20past%20life%20is%20mine%20no%20more%3B&end=%E2%80%99Tis%20all%20that%20Heaven%20allows.&title=_414._%20_Love%20and%20Life_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 15
+tier = "standard"
+
+[[poem]]
+poet = "anna-laetitia-barbauld"
+work_id = "anna-laetitia-barbauld/life"
+slug = "life"
+copy = "gutenberg:66619#start=Life%21%20I%20know%20not%20what%20thou%20art%2C&end=Bid%20me%20Good-morning%21&title=_474._%20_Life_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 30
+tier = "standard"
+
+[[poem]]
+poet = "anna-laetitia-barbauld"
+work_id = "anna-laetitia-barbauld/a-prayer-for-indifference"
+slug = "a-prayer-for-indifference"
+copy = "gutenberg:66619#start=I%20ask%20no%20kind%20return%20of%20love%2C&end=Beyond%20is%20agony.&title=_475._%20_Prayer%20for%20Indifference_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 12
+tier = "standard"
+
+[[poem]]
+poet = "walter-savage-landor"
+work_id = "walter-savage-landor/rose-aylmer"
+slug = "rose-aylmer"
+copy = "gutenberg:66619#start=Ah%2C%20what%20avails%20the%20sceptred%20race%21&end=I%20consecrate%20to%20thee.&title=_558._%20_Rose%20Aylmer_"
+witnesses = ["gutenberg:2620#first=Ah%2C%20what%20avails%20the%20sceptred%20race%21"]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 8
+tier = "standard"
+
+[[poem]]
+poet = "walter-savage-landor"
+work_id = "walter-savage-landor/i-strove-with-none"
+slug = "i-strove-with-none"
+copy = "gutenberg:66619#start=I%20strove%20with%20none%2C%20for%20none%20was%20worth%20my%20strife.&end=It%20sinks%2C%20and%20I%20am%20ready%20to%20depart.&title=_576._%20_Finis_"
+witnesses = ["gutenberg:21628#first=I%20strove%20with%20none%2C%20for%20none%20was%20worth%20my%20strife."]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 4
+tier = "standard"
+
+[[poem]]
+poet = "walter-savage-landor"
+work_id = "walter-savage-landor/past-ruined-ilion"
+slug = "past-ruined-ilion"
+copy = "gutenberg:66619#start=Past%20ruin%E2%80%99d%20Ilion%20Helen%20lives%2C&end=These%20many%20summers%20you%20and%20me.&title=_561._%20_Verse_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 8
+tier = "standard"
+
+[[poem]]
+poet = "thomas-lovell-beddoes"
+work_id = "thomas-lovell-beddoes/dream-pedlary"
+slug = "dream-pedlary"
+copy = "gutenberg:66619#start=If%20there%20were%20dreams%20to%20sell%2C&end=This%20would%20I%20buy.&occurrence=1&title=_667._%20_Dream-Pedlary_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 19
+tier = "standard"
+
+[[poem]]
+poet = "thomas-lovell-beddoes"
+work_id = "thomas-lovell-beddoes/wolframs-dirge"
+slug = "wolframs-dirge"
+copy = "gutenberg:66619#start=If%20thou%20wilt%20ease%20thine%20heart&end=In%20eastern%20sky.&end_occurrence=2&title=_666._%20_Wolfram%E2%80%99s%20Dirge_"
+witnesses = []
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 18
+tier = "standard"
+
+[[poem]]
+poet = "william-barnes"
+work_id = "william-barnes/the-wife-a-lost"
+slug = "the-wife-a-lost"
+copy = "gutenberg:21785#start=Since%20I%20noo%20mwore%20do%20zee%20your%20fe%C3%A4ce%2C&end=To%20come%20vor%20evermwore.&title=THE%20WIFE%20A-LOST."
+witnesses = ["gutenberg:66619#first=Since%20I%20noo%20mwore%20do%20zee%20your%20fe%C3%A4ce%2C"]
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #21785"
+lines = 32
+tier = "first-500"
+
+[[poem]]
+poet = "william-morris"
+work_id = "william-morris/the-nymphs-song-to-hylas"
+slug = "the-nymphs-song-to-hylas"
+copy = "gutenberg:66619#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.&title=_802._%20_The%20Nymph%E2%80%99s%20Song%20to%20Hylas_"
+witnesses = ["gutenberg:2620#first=I%20know%20a%20little%20garden-close"]
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619"
+lines = 32
+tier = "standard"
+
+[[poem]]
+poet = "william-morris"
+work_id = "william-morris/praise-of-my-lady"
+slug = "praise-of-my-lady"
+copy = "gutenberg:22650#start=My%20lady%20seems%20of%20ivory&end=_Beata%20mea%20Domina%21_&end_occurrence=18&title=PRAISE%20OF%20MY%20LADY"
+witnesses = ["gutenberg:2620#first=My%20lady%20seems%20of%20ivory"]
+published = 1908
+pub_evidence = "by 1908: title page of the copy-text edition, PG #22650"
+lines = 88
+tier = "first-500"
+
+[[poem]]
+poet = "william-morris"
+work_id = "william-morris/the-haystack-in-the-floods"
+slug = "the-haystack-in-the-floods"
+copy = "gutenberg:22650#start=Had%20she%20come%20all%20the%20way%20for%20this%2C&end=Beside%20the%20haystack%20in%20the%20floods.&end_occurrence=2&title=THE%20HAYSTACK%20IN%20THE%20FLOODS"
+witnesses = []
+published = 1908
+pub_evidence = "by 1908: title page of the copy-text edition, PG #22650"
+lines = 166
+tier = "first-500-life70"
+
+[[poem]]
+poet = "philip-freneau"
+work_id = "philip-freneau/the-indian-burying-ground"
+slug = "the-indian-burying-ground"
+copy = "gutenberg:38529#start=In%20spite%20of%20all%20the%20learned%20have%20said%2C&end=To%20shadows%20and%20delusions%20here.&title=THE%20INDIAN%20BURYING%20GROUND%5B363%5D"
+witnesses = []
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #38529"
+lines = 57
+tier = "first-500-life70"
+
+[[poem]]
+poet = "philip-freneau"
+work_id = "philip-freneau/the-wild-honey-suckle"
+slug = "the-wild-honey-suckle"
+copy = "gutenberg:38529#start=Fair%20flower%2C%20that%20dost%20so%20comely%20grow%2C&end=The%20frail%20duration%20of%20a%20flower.&title=THE%20WILD%20HONEY%20SUCKLE%5B320%5D"
+witnesses = []
+published = 1786
+pub_evidence = "1786: first printed in the Freeman's Journal, 2 August 1786, per the editor's note in PG #38529 (Pattee, ed., The Poems of Philip Freneau, vol. 2, 1903)"
+lines = 24
+tier = "first-500"
+
+[[poem]]
+poet = "isaac-rosenberg"
+work_id = "isaac-rosenberg/break-of-day-in-the-trenches"
+slug = "break-of-day-in-the-trenches"
+copy = "gutenberg:66889#start=The%20darkness%20crumbles%20away%E2%80%94&end=Just%20a%20little%20white%20with%20the%20dust.&title=BREAK%20OF%20DAY%20IN%20THE%20TRENCHES"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #66889"
+lines = 27
+tier = "first-500"
+
+[[poem]]
+poet = "isaac-rosenberg"
+work_id = "isaac-rosenberg/returning-we-hear-the-larks"
+slug = "returning-we-hear-the-larks"
+copy = "gutenberg:66889#start=Sombre%20the%20night%20is%3A&end=Or%20her%20kisses%20where%20a%20serpent%20hides.&title=RETURNING%2C%20WE%20HEAR%20THE%20LARKS"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #66889"
+lines = 16
+tier = "standard"
+
+[[poem]]
+poet = "isaac-rosenberg"
+work_id = "isaac-rosenberg/dead-mans-dump"
+slug = "dead-mans-dump"
+copy = "gutenberg:66889#start=The%20plunging%20limbers%20over%20the%20shattered%20track&end=And%20our%20wheels%20grazed%20his%20dead%20face.&title=DEAD%20MAN%E2%80%99S%20DUMP"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #66889"
+lines = 79
+tier = "standard"
+
+[[poem]]
+poet = "isaac-rosenberg"
+work_id = "isaac-rosenberg/louse-hunting"
+slug = "louse-hunting"
+copy = "gutenberg:66889#start=Nudes%2C%20stark%20and%20glistening%2C&end=Blown%20from%20Sleep%E2%80%99s%20trumpet.&title=LOUSE%20HUNTING"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #66889"
+lines = 26
+tier = "standard"
+
+[[poem]]
+poet = "john-masefield"
+work_id = "john-masefield/cargoes"
+slug = "cargoes"
+copy = "gutenberg:61286#start=Quinquireme%20of%20Nineveh%20from%20distant%20Ophir&end=Firewood%2C%20iron-ware%2C%20and%20cheap%20tin%20trays.&title=CARGOES"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #61286"
+lines = 15
+tier = "first-500"
+
+[[poem]]
+poet = "alfred-noyes"
+work_id = "alfred-noyes/the-highwayman"
+slug = "the-highwayman"
+title = "The Highwayman"
+title_evidence = "the work title; PG #30501 prints it as the heading THE HIGHWAYMAN above PART ONE"
+copy = "gutenberg:30501#start=The%20wind%20was%20a%20torrent%20of%20darkness%20among%20the%20gusty%20trees%2C&end=Plaiting%20a%20dark%20red%20love-knot%20into%20her%20long%20black%20hair._&title=PART%20ONE"
+witnesses = []
+published = 1913
+pub_evidence = "by 1913: title page of the copy-text edition, PG #30501"
+lines = 133
+tier = "first-500"
+
+[[poem]]
+poet = "alan-seeger"
+work_id = "alan-seeger/i-have-a-rendezvous-with-death"
+slug = "i-have-a-rendezvous-with-death"
+title_from = "first-line"
+copy = "gutenberg:617#start=I%20have%20a%20rendezvous%20with%20Death&end=I%20shall%20not%20fail%20that%20rendezvous.&occurrence=1"
+witnesses = ["gutenberg:8820#first=I%20have%20a%20rendezvous%20with%20Death"]
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #617"
+lines = 24
+tier = "first-500"
+
+[[poem]]
+poet = "charles-sorley"
+work_id = "charles-sorley/when-you-see-millions-of-the-mouthless-dead"
+slug = "when-you-see-millions-of-the-mouthless-dead"
+title_from = "first-line"
+copy = "gutenberg:67791#start=When%20you%20see%20millions%20of%20the%20mouthless%20dead&end=Great%20death%20has%20made%20all%20his%20for%20evermore."
+witnesses = []
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #67791"
+lines = 14
+tier = "first-500"
+
+[[poem]]
+poet = "amy-lawrence-lowell"
+work_id = "amy-lawrence-lowell/patterns"
+slug = "patterns"
+title = "Patterns"
+title_evidence = "the poem's heading in the copy-text (PG #841, line 474, above the first line; also its table of contents)"
+copy = "gutenberg:841#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20%20What%20are%20patterns%20for%3F"
+witnesses = ["gutenberg:2620#first=I%20walk%20down%20the%20garden%20paths%2C", "gutenberg:65807#first=I%20walk%20down%20the%20garden%20paths%2C"]
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #841"
+lines = 108
+tier = "first-500"
+
+[[poem]]
+poet = "elinor-wylie"
+work_id = "elinor-wylie/velvet-shoes"
+slug = "velvet-shoes"
+copy = "gutenberg:6682#start=Let%20us%20walk%20in%20the%20white%20snow&end=We%20shall%20walk%20in%20the%20snow.&title=VELVET%20SHOES"
+witnesses = []
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, PG #6682"
+lines = 20
+tier = "first-500"
+
+[[poem]]
+poet = "jean-toomer"
+work_id = "jean-toomer/reapers"
+slug = "reapers"
+copy = "gutenberg:60093#start=Black%20reapers%20with%20the%20sound%20of%20steel%20on%20stones&end=Blood-stained%2C%20continue%20cutting%20weeds%20and%20shade.&title=REAPERS"
+witnesses = []
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60093"
+lines = 8
+tier = "first-500"
+
+[[poem]]
+poet = "jean-toomer"
+work_id = "jean-toomer/song-of-the-son"
+slug = "song-of-the-son"
+copy = "gutenberg:60093#start=Pour%20O%20pour%20that%20parting%20soul%20in%20song%2C&end=Caroling%20softly%20souls%20of%20slavery.&title=SONG%20OF%20THE%20SON"
+witnesses = []
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60093"
+lines = 23
+tier = "standard"
+
+[[poem]]
+poet = "james-weldon-johnson"
+work_id = "james-weldon-johnson/o-black-and-unknown-bards"
+slug = "o-black-and-unknown-bards"
+copy = "gutenberg:17884#start=O%20black%20and%20unknown%20bards%20of%20long%20ago%2C&end=You%20sang%20a%20race%20from%20wood%20and%20stone%20to%20Christ.&title=O%20BLACK%20AND%20UNKNOWN%20BARDS"
+witnesses = []
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, PG #17884"
+lines = 48
+tier = "first-500"
+
+[[poem]]
+poet = "samuel-daniel"
+work_id = "samuel-daniel/care-charmer-sleep"
+slug = "care-charmer-sleep"
+title_from = "first-line"
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@37-38#start=Care-charmer%20Sleep%2C%20son%20of%20the%20sable%20Night%2C&end=And%20never%20wake%20to%20feel%20the%20day%E2%80%99s%20disdain."
+witnesses = ["gutenberg:19221#first=Care-charmer%20Sleep%2C%20son%20of%20the%20sable%20Night%2C"]
+published = 1861
+pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
+tier = "first-500"
+
+[[poem]]
+poet = "john-masefield"
+work_id = "john-masefield/sea-fever"
+slug = "sea-fever"
+copy = "gutenberg:52761#start=I%20must%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=And%20quiet%20sleep%20and%20a%20sweet%20dream%20when%20the%20long%20trick%E2%80%99s%20over.&title=SEA-FEVER"
+witnesses = ["gutenberg:2621#first=I%20must%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C"]
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, PG #52761"
+lines = 13
+tier = "standard"
+
+
+[[poem]]
+poet = "anne-finch"
+work_id = "anne-finch/a-nocturnal-reverie"
+slug = "a-nocturnal-reverie"
+title = "A Nocturnal Reverie"
+title_evidence = "the Wikisource page title 'Poems and Extracts/A Nocturnal Reverie' (the copy-text page)"
+copy = "wikisource:Poems and Extracts/A Nocturnal Reverie@6226087#start=In%20such%20a%20night%20when%20every%20louder%20wind&end=Our%20pleasures%2C%20seldom%20reach%27d%2C%20again%20pursued."
+witnesses = []
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_and_extracts_-_Wordsworth.djvu"
+tier = "first-500"

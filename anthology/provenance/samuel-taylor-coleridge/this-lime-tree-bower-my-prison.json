@@ -1,0 +1,45 @@
+{
+ "poem": "samuel-taylor-coleridge/this-lime-tree-bower-my-prison",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sibylline Leaves (Coleridge)/This Lime Tree Bower My Prison@10272927#start=Well%2C%20they%20are%20gone%2C%20and%20here%20must%20I%20remain%2C&end=No%20Sound%20is%20dissonant%20which%20tells%20of%20Life.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10272927&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6e4e9634d1939a3fd9c07a2c8f2d80d7b88a0bad00ff227becff0de89fd6524d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/this-lime-tree-bower-my-prison.1.ws.html",
+  "source": "ws:Sibylline Leaves (Coleridge).djvu",
+  "edition": "Samuel Taylor Coleridge, Sibylline Leaves: a collection of poems (London, Rest Fenner, 1817)",
+  "edition_year": 1817,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sibylline_Leaves_(Coleridge).djvu&oldid=11215874 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sibylline Leaves (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "This Lime Tree Bower My Prison",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Sibylline Leaves (Coleridge).djvu/211",
+   "Page:Sibylline Leaves (Coleridge).djvu/212",
+   "Page:Sibylline Leaves (Coleridge).djvu/213",
+   "Page:Sibylline Leaves (Coleridge).djvu/214",
+   "Page:Sibylline Leaves (Coleridge).djvu/215"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sibylline+Leaves+%28Coleridge%29%2FThis+Lime+Tree+Bower+My+Prison&oldid=10272927"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

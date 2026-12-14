@@ -1,0 +1,30 @@
+{
+ "poem": "philip-freneau/the-indian-burying-ground",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:38529#start=In%20spite%20of%20all%20the%20learned%20have%20said%2C&end=To%20shadows%20and%20delusions%20here.&title=THE%20INDIAN%20BURYING%20GROUND%5B363%5D",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/8/5/2/38529/38529-8.txt",
+  "sha256": "8de290f9e39a5c494ea18dafb2dcd5d34c0d12b00d680f4d14be869c1c487036",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/philip-freneau/the-indian-burying-ground.1.pg.txt",
+  "source": "pg:38529",
+  "edition": "Philip Morin Freneau, The Poems of Philip Freneau, Poet of the American Revolution. Volume 2 (of 3), ed. Fred Lewis Pattee (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #38529 transcribed title page (lines copied): Produced by David Starner, Stephen Hope and the Online / 1903",
+  "family": "pg:38529",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by David Starner, Stephen Hope and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from scanned images of public domain material from the Google Print project.)')",
+  "title": "The Indian Burying Ground",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by David Starner, Stephen Hope and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from scanned images of public domain material from the Google Print project.)')",
+  "not level 2: no independent witness"
+ ]
+}

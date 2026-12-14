@@ -1,0 +1,30 @@
+{
+ "poem": "jonathan-swift/a-description-of-the-morning",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:14353#start=Now%20hardly%20here%20and%20there%20an%20hackney-coach&end=And%20schoolboys%20lag%20with%20satchels%20in%20their%20hands.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/3/5/14353/14353-0.txt",
+  "sha256": "10af2a7d63db02db0d22b02a679dcaa5383f51effee0714d4e731ac488497948",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/jonathan-swift/a-description-of-the-morning.1.pg.txt",
+  "source": "pg:14353",
+  "edition": "The Poems of Jonathan Swift, D.D., ed. William Ernst Browning, vol. 1 (London, G. Bell and Sons, 1910)",
+  "edition_year": 1910,
+  "edition_evidence": "PG #14353 transcribed title page (line copied): 1910",
+  "family": "pg:14353",
+  "proofread": "Distributed Proofreaders (credit in the superseded file old/14353-8.txt: 'prepared by Clare Boothby, G. Graustein, and the Project Gutenberg Online Distributed Proofreading Team')",
+  "title": "A Description of the Morning",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (credit in the superseded file old/14353-8.txt: 'prepared by Clare Boothby, G. Graustein, and the Project Gutenberg Online Distributed Proofreading Team')",
+  "not level 2: no independent witness"
+ ]
+}

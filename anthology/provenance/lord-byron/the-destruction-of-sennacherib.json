@@ -1,0 +1,42 @@
+{
+ "poem": "lord-byron/the-destruction-of-sennacherib",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Hebrew Melodies (Byron, 1815)/The destruction of Semnacherib@12357085#start=I.&end=Hath%20melted%20like%20snow%20in%20the%20glance%20of%20the%20Lord%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12357085&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "736a59cac967a2de8f36af5f5d2606f0bb22b1857cdd8ca680734fe2129f1d5c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/lord-byron/the-destruction-of-sennacherib.1.ws.html",
+  "source": "ws:Hebrew Melodies.djvu",
+  "edition": "George Gordon Byron, Hebrew Melodies (London, John Murray, 1815)",
+  "edition_year": 1815,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Hebrew_Melodies.djvu&oldid=12373802 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Hebrew Melodies.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Destruction of Sennacherib",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Hebrew Melodies.djvu/58",
+   "Page:Hebrew Melodies.djvu/59",
+   "Page:Hebrew Melodies.djvu/60"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Hebrew+Melodies+%28Byron%2C+1815%29%2FThe+destruction+of+Semnacherib&oldid=12357085"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

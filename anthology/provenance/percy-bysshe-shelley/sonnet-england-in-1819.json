@@ -1,0 +1,37 @@
+{
+ "poem": "percy-bysshe-shelley/sonnet-england-in-1819",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)/Sonnet: England in 1819@13980469#start=An%20old%2C%20mad%2C%20blind%2C%20despised%2C%20and%20dying%20king%2C%E2%80%94&end=Burst%2C%20to%20illumine%20our%20tempestuous%20day.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13980469&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1bdc46b6cee4fcd75dd59b7250960c5222fab2e44eed6821dc5349e9e69f44ce",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/percy-bysshe-shelley/sonnet-england-in-1819.1.ws.html",
+  "source": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "edition": "Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)",
+  "edition_year": 1914,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poetical_works_of_Percy_Bysshe_Shelley,_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu&oldid=16092108 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Sonnet: England in 1819",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/600"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FSonnet%3A+England+in+1819&oldid=13980469"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "robert-bloomfield/the-horkey",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:9094#start=What%20gossips%20prattled%20in%20the%20sun%2C&end=--And%20so%20he%27ll%20serve%20us%20all.&title=THE%20HORKEY.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/0/9/9094/9094-8.txt",
+  "sha256": "647a71c83548b4f9761e678e8563d05d821ec5a33b449f1fb6c0fef619baf45a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-bloomfield/the-horkey.1.pg.txt",
+  "source": "pg:9094",
+  "edition": "Robert Bloomfield, Wild Flowers; or, Pastoral and Local Poetry (1806)",
+  "edition_year": 1806,
+  "edition_evidence": "PG #9094 transcribed title page (lines copied): Produced by Jonathan Ingram, Charles Bidwell and Distributed / 1806.",
+  "family": "pg:9094",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Charles Bidwell and Distributed Proofreaders')",
+  "title": "The Horkey",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Charles Bidwell and Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -48,7 +48,7 @@
      "witness": "full",
      "copy_text": "Hold like rich garners the full-ripen’d grain;",
      "witness_text": "Hold like full garners the full-ripen’d grain;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "7:think->feel",
@@ -58,10 +58,10 @@
      "witness": "feel",
      "copy_text": "And think that I may never live to trace",
      "witness_text": "And feel that I may never live to trace",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.&occurrence=1",
@@ -89,19 +89,74 @@
      "witness": "fairy",
      "copy_text": "Never have relish in the faery power",
      "witness_text": "Never have relish in the fairy power",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.",
+   "difference": "4:rich->full",
+   "category": "supported",
+   "copy": "rich",
+   "witness_reading": "full",
+   "copy_text": "Hold like rich garners the full-ripen’d grain;",
+   "witness_text": "Hold like full garners the full-ripen’d grain;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.",
+   "difference": "7:think->feel",
+   "category": "supported",
+   "copy": "think",
+   "witness_reading": "feel",
+   "copy_text": "And think that I may never live to trace",
+   "witness_text": "And feel that I may never live to trace",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=When%20I%20have%20fears%20that%20I%20may%20cease%20to%20be&end=Till%20Love%20and%20Fame%20to%20nothingness%20do%20sink.&occurrence=1",
+   "difference": "11:faery->fairy",
+   "category": "supported",
+   "copy": "faery",
+   "witness_reading": "fairy",
+   "copy_text": "Never have relish in the faery power",
+   "witness_text": "Never have relish in the fairy power",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Standard Ebooks production (proofread against page scans)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

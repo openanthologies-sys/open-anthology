@@ -1,0 +1,30 @@
+{
+ "poem": "charles-g-d-roberts/tantramar-revisited",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:6956#start=Summers%20and%20summers%20have%20come%2C%20and%20gone%20with%20the%20flight%20of%20the%20swallow%3B&end=Spy%20at%20their%20task%20even%20here%20the%20hands%20of%20chance%20and%20change.&title=THE%20TANTRAMAR%20REVISITED.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/9/5/6956/6956.txt",
+  "sha256": "3a003d41e76d5296b9eaba6bcdbecdd505ba1e32770ee8f5f6a56684b8284cd1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charles-g-d-roberts/tantramar-revisited.1.pg.txt",
+  "source": "pg:6956",
+  "edition": "Charles G. D. Roberts, In Divers Tones (Boston, D. Lothrop Company, 1886)",
+  "edition_year": 1886,
+  "edition_evidence": "PG #6956 title page prints no year; the year from the Wikisource author page https://en.wikisource.org/wiki/Author:Charles_George_Douglas_Roberts, which lists In Divers Tones (1886)",
+  "family": "pg:6956",
+  "proofread": "Distributed Proofreaders (PG file credits: 'produced by John Williams, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team.')",
+  "title": "The Tantramar Revisited",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'produced by John Williams, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team.')",
+  "not level 2: no independent witness"
+ ]
+}

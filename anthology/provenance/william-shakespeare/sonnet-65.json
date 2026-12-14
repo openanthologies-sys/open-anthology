@@ -1,0 +1,82 @@
+{
+ "poem": "william-shakespeare/sonnet-65",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:william-shakespeare_poetry#sonnet-65?file=text%2Fsonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml",
+  "sha256": "96eff6fd4b0d05f7ccfba4d33a8b75e2aa1f8834442e43fd9a05097101f588fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-shakespeare/sonnet-65.1.se.xml",
+  "source": "se:william-shakespeare_poetry",
+  "edition": "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+  "edition_year": 1887,
+  "edition_evidence": "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)",
+  "family": "pg:100",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Sonnet 65",
+  "title_source": "editor",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/100",
+   "https://catalog.hathitrust.org/Record/004135080"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Since%20brass%2C%20nor%20stone%2C%20nor%20earth%2C%20nor%20boundless%20sea%2C&end=That%20in%20black%20ink%20my%20love%20may%20still%20shine%20bright.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-65.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "6:wrackful->wreckful",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "wrackful",
+     "witness": "wreckful",
+     "copy_text": "Against the wrackful siege of battering days,",
+     "witness_text": "Against the wreckful siege of battering days,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Since%20brass%2C%20nor%20stone%2C%20nor%20earth%2C%20nor%20boundless%20sea%2C&end=That%20in%20black%20ink%20my%20love%20may%20still%20shine%20bright.",
+   "difference": "6:wrackful->wreckful",
+   "category": "variant",
+   "copy": "wrackful",
+   "witness_reading": "wreckful",
+   "copy_text": "Against the wrackful siege of battering days,",
+   "witness_text": "Against the wreckful siege of battering days,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

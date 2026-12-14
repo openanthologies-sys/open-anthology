@@ -1,0 +1,59 @@
+{
+ "poem": "edward-thomas/liberty",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/Liberty@15826155#start=The%20last%20light%20has%20gone%20out%20of%20the%20world%2C%20except&end=And%20this%20moon%20that%20leaves%20me%20dark%20within%20the%20door.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15826155&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "70bd08377786c96af10a94bb311384c0ad3539e371755ee6bb93ad6001f400f8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/liberty.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Liberty",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/56"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FLiberty&oldid=15826155"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=THE%20last%20light%20has%20gone%20out%20of%20the%20world%2C%20except&end=And%20this%20moon%20that%20leaves%20me%20dark%20within%20the%20door.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/liberty.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    27,
+    27
+   ],
+   "identical_lines": 26,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:22423",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

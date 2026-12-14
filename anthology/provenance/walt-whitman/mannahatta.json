@@ -1,0 +1,39 @@
+{
+ "poem": "walt-whitman/mannahatta",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/From Noon to Starry Night/Mannahatta@15832182#start=I%20was%20asking%20for%20something%20specific%20and%20perfect%20for%20my%20city%2C&end=City%20nested%20in%20bays%21%20my%20city%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15832182&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4e3be57137d1a02e65bcfbdc357af643e5017d4c19c26e211465ea4e9b4f8a5d",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/walt-whitman/mannahatta.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Mannahatta",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/366",
+   "Page:Leaves of Grass (1882).djvu/367"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FFrom+Noon+to+Starry+Night%2FMannahatta&oldid=15832182"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

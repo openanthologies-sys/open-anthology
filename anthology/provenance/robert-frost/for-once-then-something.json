@@ -1,0 +1,51 @@
+{
+ "poem": "robert-frost/for-once-then-something",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:58611#start=Others%20taunt%20me%20with%20having%20knelt%20at%20well-curbs&end=Truth%3F%20A%20pebble%20of%20quartz%3F%20For%20once%2C%20then%2C%20something.&title=FOR%20ONCE%2C%20THEN%2C%20SOMETHING",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/8/6/1/58611/58611-0.txt",
+  "sha256": "23b0f7e44f4202cfed67ef41ce12b9b188ed09dab1745c4162fd152f996a214d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/for-once-then-something.1.pg.txt",
+  "source": "pg:58611",
+  "edition": "Robert Frost, New Hampshire, A Poem; with Notes and Grace Notes (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #58611 transcribed title page (lines copied): NEW HAMPSHIRE / A POEM WITH NOTES / AND GRACE NOTES BY / ROBERT FROST / WITH WOODCUTS / BY J. J. LANKES / PUBLISHED BY / HENRY HOLT / & COMPANY : NEW / YORK : MCMXXIII / Copyright, 1923",
+  "family": "pg:58611",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')",
+  "title": "For Once, Then, Something",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:78327#start=Others%20taunt%20me%20with%20having%20knelt%20at%20well-curbs&end=Truth%3F%20A%20pebble%20of%20quartz%3F%20For%20once%2C%20then%2C%20something.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+   "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+   "excerpt": "sources/excerpts/robert-frost/for-once-then-something.2.pg.txt",
+   "source": "pg:78327",
+   "edition": "Robert Frost, Collected poems of Robert Frost (1930)",
+   "family": "pg:78327",
+   "independent": true,
+   "lines": [
+    15,
+    15
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')",
+  "level 2: agrees with pg:78327"
+ ]
+}

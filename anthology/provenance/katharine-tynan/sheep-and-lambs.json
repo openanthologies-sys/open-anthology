@@ -1,0 +1,137 @@
+{
+ "poem": "katharine-tynan/sheep-and-lambs",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Tynan)/Sheep and Lambs@14216302#start=All%20in%20the%20April%20evening%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14216302&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "51f28bca18c31505333fdae11a4c8342a8755f89c7528f6e9165025428ec50ee",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/katharine-tynan/sheep-and-lambs.1.ws.html",
+  "source": "ws:Poems Tynan.djvu",
+  "edition": "Katharine Tynan, Poems (London, Lawrence and Bullen, 1901)",
+  "edition_year": 1901,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_Tynan.djvu&oldid=14216727 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems Tynan.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Sheep and Lambs",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems Tynan.djvu/115",
+   "Page:Poems Tynan.djvu/116"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Tynan%29%2FSheep+and+Lambs&oldid=14216302"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=All%20in%20the%20April%20morning%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/katharine-tynan/sheep-and-lambs.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "1:evening,->morning,",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "evening,",
+     "witness": "morning,",
+     "copy_text": "All in the April evening,",
+     "witness_text": "All in the April morning,",
+     "status": "drafted"
+    },
+    {
+     "key": "7:the->an",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "the",
+     "witness": "an",
+     "copy_text": "All in the April evening",
+     "witness_text": "All in an April evening",
+     "status": "drafted"
+    },
+    {
+     "key": "17:But->Rest",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "But",
+     "witness": "Rest",
+     "copy_text": "But for the Lamb of God,",
+     "witness_text": "Rest for the Lamb of God",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=All%20in%20the%20April%20morning%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.",
+   "difference": "1:evening,->morning,",
+   "category": "variant",
+   "copy": "evening,",
+   "witness_reading": "morning,",
+   "copy_text": "All in the April evening,",
+   "witness_text": "All in the April morning,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Katharine Tynan, Poems (London, Lawrence and Bullen, 1901)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=All%20in%20the%20April%20morning%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.",
+   "difference": "7:the->an",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "an",
+   "copy_text": "All in the April evening",
+   "witness_text": "All in an April evening",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Katharine Tynan, Poems (London, Lawrence and Bullen, 1901)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=All%20in%20the%20April%20morning%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.",
+   "difference": "17:But->Rest",
+   "category": "variant",
+   "copy": "But",
+   "witness_reading": "Rest",
+   "copy_text": "But for the Lamb of God,",
+   "witness_text": "Rest for the Lamb of God",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Katharine Tynan, Poems (London, Lawrence and Bullen, 1901)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

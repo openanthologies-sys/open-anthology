@@ -16,6 +16,10 @@
   "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
   "title": "The Walrus and the Carpenter",
   "title_source": "editor",
+  "outside_span": {
+   "before": 0,
+   "after": 1
+  },
   "page_qualities": [
    4,
    4,

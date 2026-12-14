@@ -53,7 +53,7 @@
      "witness": "blasts",
      "copy_text": "By sudden blast or slow decline",
      "witness_text": "By sudden blasts or slow decline",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:try’d->tried",
@@ -63,7 +63,7 @@
      "witness": "tried",
      "copy_text": "Well try’d through many a varying year,",
      "witness_text": "Well tried through many a varying year,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:Levett->Levet",
@@ -73,7 +73,7 @@
      "witness": "Levet",
      "copy_text": "See Levett to the grave descend;",
      "witness_text": "See Levet to the grave descend,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "15:vigorous->vig’rous",
@@ -83,7 +83,7 @@
      "witness": "vig’rous",
      "copy_text": "His vigorous remedy display’d",
      "witness_text": "His vig’rous remedy display’d",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "17:caverns->cavern",
@@ -93,7 +93,7 @@
      "witness": "cavern",
      "copy_text": "In Misery’s darkest caverns known,",
      "witness_text": "In Misery’s darkest cavern known,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "18:ready help->useful care",
@@ -103,7 +103,7 @@
      "witness": "useful care",
      "copy_text": "His ready help was ever nigh,",
      "witness_text": "His useful care was ever nigh,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:gains->gain",
@@ -113,7 +113,7 @@
      "witness": "gain",
      "copy_text": "No petty gains disdain’d by pride;",
      "witness_text": "No petty gain disdain’d by pride;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:supply’d.->supplied.",
@@ -123,7 +123,7 @@
      "witness": "supplied.",
      "copy_text": "The toil of every day supply’d.",
      "witness_text": "The toil of every day supplied.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "28:His->The",
@@ -133,7 +133,7 @@
      "witness": "The",
      "copy_text": "His single talent well employ’d.",
      "witness_text": "The single talent well employ’d.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "33:throbs of->",
@@ -143,7 +143,7 @@
      "witness": "",
      "copy_text": "Then, with no throbs of fiery pain,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->throbbing",
@@ -153,7 +153,7 @@
      "witness": "throbbing",
      "copy_text": "Then, with no throbs of fiery pain,",
      "witness_text": "Then with no fiery throbbing pain,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -161,7 +161,185 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "3:blast->blasts",
+   "category": "variant",
+   "copy": "blast",
+   "witness_reading": "blasts",
+   "copy_text": "By sudden blast or slow decline",
+   "witness_text": "By sudden blasts or slow decline",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "5:try’d->tried",
+   "category": "spelling",
+   "copy": "try’d",
+   "witness_reading": "tried",
+   "copy_text": "Well try’d through many a varying year,",
+   "witness_text": "Well tried through many a varying year,",
+   "proposal": "copy",
+   "reason": "spelling only: 'try’d' in the copy-text edition, 'tried' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "6:Levett->Levet",
+   "category": "spelling",
+   "copy": "Levett",
+   "witness_reading": "Levet",
+   "copy_text": "See Levett to the grave descend;",
+   "witness_text": "See Levet to the grave descend,",
+   "proposal": "copy",
+   "reason": "spelling only: 'Levett' in the copy-text edition, 'Levet' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "15:vigorous->vig’rous",
+   "category": "spelling",
+   "copy": "vigorous",
+   "witness_reading": "vig’rous",
+   "copy_text": "His vigorous remedy display’d",
+   "witness_text": "His vig’rous remedy display’d",
+   "proposal": "copy",
+   "reason": "spelling only: 'vigorous' in the copy-text edition, 'vig’rous' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "17:caverns->cavern",
+   "category": "variant",
+   "copy": "caverns",
+   "witness_reading": "cavern",
+   "copy_text": "In Misery’s darkest caverns known,",
+   "witness_text": "In Misery’s darkest cavern known,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "18:ready help->useful care",
+   "category": "variant",
+   "copy": "ready help",
+   "witness_reading": "useful care",
+   "copy_text": "His ready help was ever nigh,",
+   "witness_text": "His useful care was ever nigh,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "22:gains->gain",
+   "category": "variant",
+   "copy": "gains",
+   "witness_reading": "gain",
+   "copy_text": "No petty gains disdain’d by pride;",
+   "witness_text": "No petty gain disdain’d by pride;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "24:supply’d.->supplied.",
+   "category": "spelling",
+   "copy": "supply’d.",
+   "witness_reading": "supplied.",
+   "copy_text": "The toil of every day supply’d.",
+   "witness_text": "The toil of every day supplied.",
+   "proposal": "copy",
+   "reason": "spelling only: 'supply’d.' in the copy-text edition, 'supplied.' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "28:His->The",
+   "category": "variant",
+   "copy": "His",
+   "witness_reading": "The",
+   "copy_text": "His single talent well employ’d.",
+   "witness_text": "The single talent well employ’d.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "33:throbs of->",
+   "category": "variant",
+   "copy": "throbs of",
+   "witness_reading": "",
+   "copy_text": "Then, with no throbs of fiery pain,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Condemn%E2%80%99d%20to%20Hope%E2%80%99s%20delusive%20mine%2C&end=And%20freed%20his%20soul%20the%20nearest%20way.",
+   "difference": "None:->throbbing",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "throbbing",
+   "copy_text": "Then, with no throbs of fiery pain,",
+   "witness_text": "Then with no fiery throbbing pain,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

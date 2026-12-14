@@ -1,0 +1,51 @@
+{
+ "poem": "d-h-lawrence/piano",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22726#start=Softly%2C%20in%20the%20dusk%2C%20a%20woman%20is%20singing%20to%20me%3B&end=child%20for%20the%20past.&title=PIANO",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/7/2/22726/22726-8.txt",
+  "sha256": "cd44dfff7faff9e433eee7c7f2dddcb318c2a455afb747118e253a49b81c6e44",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/d-h-lawrence/piano.1.pg.txt",
+  "source": "pg:22726",
+  "edition": "D. H. Lawrence, New Poems (1918)",
+  "edition_year": 1918,
+  "edition_evidence": "PG #22726 transcribed title page (lines copied): Produced by Lewis Jones / D.H. Lawrence (1918) _New Poems_ / NEW POEMS / POEMS BY THE SAME AUTHOR / LOVE POEMS AND OTHERS / AMORES / LOOK, WE HAVE COME THROUGH / FIRST PUBLISHED, OCTOBER, 1918 / NEW EDITION (RESET), AUGUST, 1919 / New Poems",
+  "family": "pg:22726",
+  "proofread": "",
+  "title": "Piano",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:26785#start=Softly%2C%20in%20the%20dusk%2C%20a%20woman%20is%20singing%20to%20me%3B&end=Down%20in%20the%20flood%20of%20remembrance%2C%20I%20weep%20like%20a%20child%20for%20the%20past.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/7/8/26785/26785-8.txt",
+   "sha256": "f25e6baf575a9d0dac50ac9ced940dd88d8586eb81fccf2c1e4f0f32764caef3",
+   "excerpt": "sources/excerpts/d-h-lawrence/piano.2.pg.txt",
+   "source": "pg:26785",
+   "edition": "",
+   "family": "pg:26785",
+   "independent": true,
+   "lines": [
+    18,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:26785)"
+ ]
+}

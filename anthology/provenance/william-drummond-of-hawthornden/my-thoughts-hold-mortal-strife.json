@@ -51,7 +51,7 @@
      "witness": "monarchise:",
      "copy_text": "Oft call that prince which here doth monarchize:",
      "witness_text": "Oft call that prince which here doth monarchise:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "7:surprize,->surprise.",
@@ -61,10 +61,10 @@
      "witness": "surprise.",
      "copy_text": "Who caitiffs scorns, and doth the blest surprize,",
      "witness_text": "Who caitiffs scorns, and doth the blest surprise.",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come.",
@@ -92,7 +92,7 @@
      "witness": "monarchise:",
      "copy_text": "Oft call that prince which here doth monarchize:",
      "witness_text": "Oft call that prince which here doth monarchise:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "7:surprize,->surprise,",
@@ -102,19 +102,93 @@
      "witness": "surprise,",
      "copy_text": "Who caitiffs scorns, and doth the blest surprize,",
      "witness_text": "Who caitiffs scorns, and doth the blest surprise,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come.",
+   "difference": "5:monarchize:->monarchise:",
+   "category": "spelling",
+   "copy": "monarchize:",
+   "witness_reading": "monarchise:",
+   "copy_text": "Oft call that prince which here doth monarchize:",
+   "witness_text": "Oft call that prince which here doth monarchise:",
+   "proposal": "copy",
+   "reason": "spelling only: 'monarchize:' in the copy-text edition, 'monarchise:' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come.",
+   "difference": "7:surprize,->surprise.",
+   "category": "spelling",
+   "copy": "surprize,",
+   "witness_reading": "surprise.",
+   "copy_text": "Who caitiffs scorns, and doth the blest surprize,",
+   "witness_text": "Who caitiffs scorns, and doth the blest surprise.",
+   "proposal": "copy",
+   "reason": "spelling only: 'surprize,' in the copy-text edition, 'surprise.' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come.",
+   "difference": "5:monarchize:->monarchise:",
+   "category": "spelling",
+   "copy": "monarchize:",
+   "witness_reading": "monarchise:",
+   "copy_text": "Oft call that prince which here doth monarchize:",
+   "witness_text": "Oft call that prince which here doth monarchise:",
+   "proposal": "copy",
+   "reason": "spelling only: 'monarchize:' in the copy-text edition, 'monarchise:' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=My%20thoughts%20hold%20mortal%20strife%3B&end=Disdains%20to%20crop%20a%20weed%2C%20and%20will%20not%20come.",
+   "difference": "7:surprize,->surprise,",
+   "category": "spelling",
+   "copy": "surprize,",
+   "witness_reading": "surprise,",
+   "copy_text": "Who caitiffs scorns, and doth the blest surprize,",
+   "witness_text": "Who caitiffs scorns, and doth the blest surprise,",
+   "proposal": "copy",
+   "reason": "spelling only: 'surprize,' in the copy-text edition, 'surprise,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

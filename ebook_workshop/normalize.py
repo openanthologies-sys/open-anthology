@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 
-VERSION = "2"
+VERSION = "3"
 
 XHTML_NS = "http://www.w3.org/1999/xhtml"
 EPUB_NS = "http://www.idpf.org/2007/ops"
@@ -135,7 +135,7 @@ _PG_PAGE = re.compile(r"^\s*(?:\{?\[?(?:Pg|Page|p\.)\s*\d+\]?\}?|\{\d{1,4}\})\s*
 # "HEADING. _From_ E.   1. E. hise; _rest_ his.   8. Hl. halfe; ..."
 _SIGLUM = re.compile(r"(?<!\w)(?:E|Hn|Hl|Cm|Cp|Pt|Ln)\.(?=\s)")
 # a block opens with a line number (or HEADING.) and a siglum: "958. Hn. Cp. Hl. trusted; ..."
-_APPARATUS_START = re.compile(r"^\s*(?:\d{1,4}\.|HEADING\.)\s+(?:_[^_\n]+_\s+)?(?:E|Hn|Hl|Cm|Cp|Pt|Ln)\.\s")
+_APPARATUS_START = re.compile(r"^\s*(?:\d{1,4}[.:]|HEADING[.;])\s+(?:_[^_\n]+_\s+)?(?:E|Hn|Hl|Cm|Cp|Pt|Ln)\.\s")
 _SIDENOTE_END = re.compile(r"\s{4,}=[^=\n]{1,40}=\s*$")  # Skeat's bold side-notes: "   =Knight.="
 
 
@@ -150,17 +150,25 @@ def _drop_apparatus(text: str) -> str:
             skip_sep = False
             continue
         skip_sep = False
-        if _APPARATUS_START.match(blk.lstrip("\n")) and _SIGLUM.search(blk):
+        cont = (_SIGLUM.search(blk) and re.search(r"\b\d{3,5}(?:, \d{1,2})?[.,:]\s", blk)
+                and re.search(r"\w\]\s|_rest[_ ]|_om\.|_All_|_only\._|Tyrwhitt", blk)
+                and blk.strip().count("\n") < 6)  # "a] E. Pt. the. 4079. E. o; _rest om._ \u2026"
+        if (_APPARATUS_START.match(blk.lstrip("\n")) and _SIGLUM.search(blk)) or cont:
             if out and not out[-1].strip():
                 out.pop()  # the blank line before it
             skip_sep = True
             continue
         out.append(blk)
     return "".join(out)
-_PG_GLOSS = re.compile(r"^\s*[^\s\[\]][^\[\]]{0,40}\] \S[^\[\]]*$")
+# one gloss or several on a line: "drumlie] miry." and OBEV's "_23._ makeles] matchless. ches] chose."
+_PG_GLOSS = re.compile(r"^\s*(?:_\d{1,4}\._\s+)?[^\s\[\]][^\[\]]{0,40}\] \S[^\[]*$")
+# a footnote body set as its own paragraph: "[A] \u201cThe North American Indians bury their dead\u2026"
+_PG_FOOTNOTE_BODY = re.compile(r"^\s*\[(?:[A-Z]|\d{1,3})\]\s+\S")
+# Skeat's right-margin reference to Tyrwhitt's numbering: "\u2026hir weye.        [T. 12902." / "[T. _om._"
+_TYRWHITT = re.compile(r"\s{2,}\[T\.\s*(?:_om\._|\d[\d\-\u2013]*\.?)\]?\s*$")
 # footnote anchors: key-stane[107], brig;^1, and Coleridge/Prothero's Byron: men;[hf], bell;[3.B.], and
 # well[hi] at a line's end (an editor's supplied letters, mod[er], stand inside the line)
-_PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|\^\d{1,3}(?!\d)|(?<=[^\w\s])\[[a-z]{1,3}\]|(?<=\w)\[[a-z]{2,3}\](?=\s*$)|\[\d{1,2}\.[A-Z]\.\]")
+_PG_NOTE_MARK = re.compile(r"\[[A-Z]?\d{1,4}\]|(?<=\S)\[[A-Z]\](?=[\s,.;:!?\u2019\u201d)]|$)|\^\d{1,3}(?!\d)|(?<=[^\w\s])\[[a-z]{1,3}\]|(?<=\w)\[[a-z]{2,3}\](?=\s*$)|\[\d{1,2}\.[A-Z]\.\]")
 
 
 _PG_EDITORIAL = re.compile(r"\[(?:Footnote|Illustration|Sidenote|Transcriber['’]s Note)\b", re.I)
@@ -190,16 +198,33 @@ def _drop_editorial_blocks(text: str) -> str:
     return "".join(out)
 
 
+def _drop_footnote_bodies(text: str) -> str:
+    """A paragraph that opens with a footnote key ("[A] ...", "[12] ...") is the note's text, not verse."""
+    blocks = re.split(r"(\n[ \t]*\n)", text)
+    out, skip_sep = [], False
+    for blk in blocks:
+        if skip_sep and not blk.strip():
+            skip_sep = False
+            continue
+        skip_sep = False
+        if _PG_FOOTNOTE_BODY.match(blk.lstrip("\n")):
+            skip_sep = True
+            continue
+        out.append(blk)
+    return "".join(out)
+
+
 def parse_pg_text(excerpt: str) -> Parsed:
     stanzas: list[list[VLine]] = []
     cur: list[VLine] = []
     raw_lines = []
     excerpt = _drop_apparatus(_drop_editorial_blocks(excerpt.replace("\r\n", "\n")))
+    excerpt = _drop_footnote_bodies(excerpt)
     for raw in excerpt.split("\n"):
         raw = raw.expandtabs(8).rstrip()
         if _PG_PAGE.match(raw) or _PG_GLOSS.match(raw) or _PG_CROSSREF.match(raw):
             continue  # page furniture; a footnote gloss (OBEV: "drumlie] miry."); a cross-reference
-        raw = _LINE_NUMBER.sub("", _FOLIO.sub("", _SIDENOTE_END.sub("", raw)))
+        raw = _LINE_NUMBER.sub("", _FOLIO.sub("", _SIDENOTE_END.sub("", _TYRWHITT.sub("", raw))))
         raw = _LINE_NUMBER_NEAR.sub(lambda m: "" if int(m.group(1)) % 5 == 0 else m.group(0), raw)
         raw = _STANZA_NUMBER.sub(r"\1", _TRIPLET_BRACE.sub("", raw))
         raw = _PG_NOTE_MARK.sub("", raw).rstrip()
@@ -427,7 +452,27 @@ class _WSParser(HTMLParser):
         self.end_stanza()
 
 
+_WS_EMPTY_P = re.compile(r"<p\b[^>]*>\s*(?:<br\s*/?>\s*)+</p>")
+_WS_P = re.compile(r"<p\b[^>]*>(.*?)</p>", re.S)
+
+
+def _ws_line_paragraphs(excerpt: str) -> str:
+    """Some scan pages set each verse line as its own <p> and mark a stanza break with an empty
+    <p><br /></p> (The Hunting of the Snark, 1876). Where a page does that throughout (empty
+    paragraphs present, and nearly every other paragraph a single line), a one-line paragraph is a
+    line and only the empty paragraph is a stanza break. Other pages are left as they are."""
+    paras = [m.group(1) for m in _WS_P.finditer(excerpt)]
+    empty = len(_WS_EMPTY_P.findall(excerpt))
+    full = [x for x in paras if re.sub(r"<[^>]+>|\s", "", x)]
+    single = [x for x in full if not re.search(r"<br\b", x)]
+    if not empty or len(full) < 8 or len(single) < 0.9 * len(full) or len(full) < 2 * empty:
+        return excerpt
+    excerpt = _WS_EMPTY_P.sub("<br /><br />", excerpt)
+    return _WS_P.sub(lambda m: m.group(1) + ("<br />" if re.sub(r"<[^>]+>|\s", "", m.group(1)) else ""), excerpt)
+
+
 def parse_ws_html(excerpt: str) -> Parsed:
+    excerpt = _ws_line_paragraphs(excerpt)
     # a signature set off by a gap at the end of the last line ("…faithful heart!{{gap}}F. H.") is not verse
     excerpt = re.sub(r'<span class="wst-gap[^"]*"[^>]*></span>\s*(?:[A-Z]\.\s*){1,3}(?=\s*(?:<|$))', "", excerpt)
     p = _WSParser()
@@ -483,15 +528,24 @@ def parse(excerpt: str, fmt: str) -> Parsed:
     if fmt == "lic-xml":
         from .lic import parse_lic_xml  # lic imports this module
 
-        return _drop_section_numbers(parse_lic_xml(excerpt))
+        return _structure(parse_lic_xml(excerpt))
     try:
         parser = PARSERS[fmt]
     except KeyError:
         raise ValueError(f"unknown excerpt format {fmt!r}") from None
-    return _drop_section_numbers(parser(excerpt))
+    return _structure(parser(excerpt))
 
 
-_SECTION_NUMBER = re.compile(r"^_?(?:[IVXLC]+|\d{1,3})\.?_?$")
+def _structure(p: Parsed) -> Parsed:
+    """What is verse and what is the page's apparatus (section and stanza numbers, margin marks,
+    a speaker's label), and how an opening word set in capitals reads: decided here, before
+    typography, which never changes a letter."""
+    p = _drop_section_numbers(p)
+    p.stanzas = _first_line_caps(_stanza_numerals(_margin_marks(p.stanzas)))
+    return p
+
+
+_SECTION_NUMBER = re.compile(r"^_?(?:[IVXLC]+|\d{1,3})\.?_?(?:\s+_[A-Z][^_]{0,30}_\.?)?$")
 
 
 def _drop_section_numbers(p: Parsed) -> Parsed:
@@ -520,6 +574,86 @@ def normalize(excerpt: str, fmt: str) -> str:
     parsed = parse(excerpt, fmt)
     stanzas = [[VLine(typography(l.text), l.indent) for l in s] for s in parsed.stanzas]
     return render(stanzas)
+
+
+# A brace that marks a triplet, left at a line's end or start: "way, }", "   }He is not now".
+_BRACE_END = re.compile(r"\s*\}\s*$")
+_BRACE_START = re.compile(r"^\}\s*")
+# A margin line number run into the line it numbers ("315And save", "20Walk upon"): a multiple of five.
+_GLUED_NUMBER = re.compile(r"^(\d{1,4})(?=[A-Z\u201c\u2018(])")
+
+
+def _margin_marks(stanzas: list[list[VLine]]) -> list[list[VLine]]:
+    for s in stanzas:
+        for l in s:
+            t = _BRACE_END.sub("", l.text)
+            if _BRACE_START.match(t):
+                t, l.indent = _BRACE_START.sub("", t), 0  # the indent placed the brace, not the line
+            m = _GLUED_NUMBER.match(t)
+            if m and int(m.group(1)) % 5 == 0:
+                t = t[m.end():]
+            l.text = t
+    return [s for s in stanzas if any(l.text for l in s)]
+
+
+_NUMERAL_HEAD = re.compile(r"^(\d{1,3}|[ivxl]{1,6}|[IVXL]{1,6})(\.?)\s+(?=\S)")
+_ROMAN_VALUES = {"i": 1, "v": 5, "x": 10, "l": 50}
+
+
+def _numeral_value(s: str) -> int | None:
+    if s.isdigit():
+        return int(s)
+    s = s.lower()
+    total = 0
+    for a, b in zip(s, s[1:] + " "):
+        v = _ROMAN_VALUES[a]
+        total += -v if _ROMAN_VALUES.get(b, 0) > v else v
+    return total
+
+
+def _stanza_numerals(stanzas: list[list[VLine]]) -> list[list[VLine]]:
+    """Stanza numbers printed at the head of each stanza's first line ("1 Happy the man",
+    "i. With blackest moss", "2 Amazing grace") are numbering, not verse. Only a run that counts
+    up by one from stanza to stanza, over most of the poem's stanzas, is taken for numbering."""
+    if len(stanzas) < 2:
+        return stanzas
+    heads = [_NUMERAL_HEAD.match(s[0].text) for s in stanzas]
+    vals = [(i, _numeral_value(m.group(1))) for i, m in enumerate(heads) if m]
+    if len(vals) < 2 or len(vals) < 0.6 * len(stanzas):
+        return stanzas
+    if any(b[1] != a[1] + 1 for a, b in zip(vals, vals[1:])):
+        return stanzas
+    if all(not heads[i].group(2) for i, _ in vals) and any(not heads[i].group(1).isdigit() for i, _ in vals):
+        return stanzas  # roman without a full stop: "I wander", "I saw": not numbers
+    for i, _ in vals:
+        stanzas[i][0].text = stanzas[i][0].text[heads[i].end():]
+    return stanzas
+
+
+# A first word set in capitals or small capitals, with or without a drop capital: "SWeet day",
+# "UPON the Forest-side", "RAZORS pain you;", "A SINGLE flow\u2019r". The source prints the opening
+# word that way as typography; the word itself is capitalised only at its first letter.
+_DROP_CAP = re.compile(r"^(\W*)([A-Z])([A-Z]+)(?=[a-z])")
+_CAPS_WORD = re.compile(r"^(\W*)([A-Z])([A-Z\u2019'\-]+)(?=[,;:.!?\u2019\u201d'\x22]*\s+(?:[a-z(\u2018\u201c'\x22]|[A-Z][a-z]))")
+# a speaker's name set before a song taken from a play: "_Ami._ Under the greenwood tree", "[_Clo_.] O mistress"
+_SPEAKER = re.compile(r"^(?:\[_[A-Z][a-z]{1,8}_\.\]|_[A-Z][a-z]{1,8}\._)\s+(?=\S)")
+_CAPS_SECOND = re.compile(r"^(\W*[AI]\s+)([A-Z])([A-Z\u2019'\-]+)(?=[,;:.!?\u2019\u201d]*\s+[a-z(\u2018\u201c])")
+
+
+def _first_line_caps(stanzas: list[list[VLine]]) -> list[list[VLine]]:
+    if not stanzas or not stanzas[0]:
+        return stanzas
+    l = stanzas[0][0]
+    l.text = opening_caps(_SPEAKER.sub("", l.text))
+    return stanzas
+
+
+def opening_caps(t: str) -> str:
+    """An opening word set in capitals or with a drop capital ("SWeet", "THE grass", "I MUST"),
+    read in sentence case. The essays book applies it to a work's first paragraph."""
+    t = _DROP_CAP.sub(lambda m: m.group(1) + m.group(2) + m.group(3).lower(), t)
+    t = _CAPS_WORD.sub(lambda m: m.group(1) + m.group(2) + m.group(3).lower(), t)
+    return _CAPS_SECOND.sub(lambda m: m.group(1) + m.group(2).lower() + m.group(3).lower(), t)
 
 
 # ---------------------------------------------------------------- emendations
@@ -573,12 +707,23 @@ def clean_title(raw: str) -> str:
     t = re.sub(r"[*†‡]+", "", t)  # note marks: "CASABIANCA.*"
     t = " ".join(t.split()).rstrip(".,;:").strip()
     if t.isupper() and not _ROMAN.match(t):
-        words = t.lower().split(" ")
+        words = t.split(" ")
         out = []
         for i, w in enumerate(words):
-            if i and w in _SMALL:
+            after_stop = i and out[-1].endswith((".", ":", "?", "!"))
+            if _ROMAN.match(w.strip("().,;:")):  # "III. THE DEAD": a section number stays in capitals
                 out.append(w)
-            else:
-                out.append(re.sub(r"^([^\w]*)(\w)", lambda m: m.group(1) + m.group(2).upper(), w))
+                continue
+            w = w.lower()
+            if i and w in _SMALL and not after_stop:
+                out.append(w)
+                continue
+            w = re.sub(r"^([^\w]*)(\w)", lambda m: m.group(1) + m.group(2).upper(), w)
+            # an elided article: "L'ALLEGRO" -> "L'Allegro", "MORTE D'ARTHUR" -> "Morte d'Arthur"
+            m = re.match(r"^([^\w]*)([LlDd])(['’])(\w)(\w+)", w)
+            if m:
+                art = m.group(2).upper() if (i == 0 or m.group(2) in "Ll") else m.group(2).lower()
+                w = m.group(1) + art + m.group(3) + m.group(4).upper() + w[m.end(4):]
+            out.append(w)
         t = " ".join(out)
     return typography(t)

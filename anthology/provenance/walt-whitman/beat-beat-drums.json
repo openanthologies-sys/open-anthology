@@ -1,0 +1,37 @@
+{
+ "poem": "walt-whitman/beat-beat-drums",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Drum-Taps/Beat! Beat! Drums!@15822260#start=Beat%21%20beat%21%20drums%21%E2%80%94blow%21%20bugles%21%20blow%21&end=So%20strong%20you%20thump%20O%20terrible%20drums%E2%80%94so%20loud%20you%20bugles%20blow.&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15822260&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "279a8769feaeb22e987bbd8263749a32807c9100cc395fa4511d3bf3759cc498",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walt-whitman/beat-beat-drums.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Beat! Beat! Drums!",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/228"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FDrum-Taps%2FBeat%21+Beat%21+Drums%21&oldid=15822260"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

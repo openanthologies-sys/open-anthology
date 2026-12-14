@@ -1,0 +1,136 @@
+# Edition records for leads2-new-poets.toml (title-page lines copied from the PG files / Wikisource Index pages).
+
+[source."pg:69249"]
+edition = "Frances E. Watkins Harper, Sketches of Southern Life (Philadelphia, Ferguson Bros. & Co., 1891)"
+edition_year = 1891
+evidence = "PG #69249 transcribed title page (lines copied): SKETCHES / OF / SOUTHERN LIFE. / BY / FRANCES E. WATKINS HARPER. / PHILADELPHIA: / FERGUSON BROS. & CO., Printers No. 15 North Seventh Street. / 1891."
+family = "pg:69249"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.)')"
+
+[source."pg:46858"]
+edition = "George Crabbe, Poems, ed. A. W. Ward, vol. 1 (Cambridge English Classics; Cambridge University Press, 1905)"
+edition_year = 1905
+evidence = "PG #46858 transcribed title page (lines copied): GEORGE CRABBE / POEMS / EDITED BY / ADOLPHUS WILLIAM WARD, / Litt.D., Hon. LL.D., F.B.A. / Master of Peterhouse / Volume I / Cambridge: / at the University Press / 1905"
+family = "pg:46858"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Heike Leichsenring and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Million Book Project)', credit kept in the superseded file old/46858-8.txt)"
+
+[source."ws:Poems (Edward Thomas, 1917).djvu"]
+edition = "Edward Thomas, Poems (London, Selwyn & Blount, 1917)"
+edition_year = 1917
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems (Edward Thomas, 1917).djvu"
+
+
+[source."se:edgar-lee-masters_spoon-river-anthology"]
+edition = "Edgar Lee Masters, Spoon River Anthology (New York, The Macmillan Company, 1915; the 1916 printing scanned by the Internet Archive), as corrected by Standard Ebooks"
+edition_year = 1916
+evidence = "https://archive.org/details/spoonriveranthol021mast (Internet Archive record: publisher New York, The Macmillan company; date 1916; named in the SE content.opf dc:source)"
+family = "se:edgar-lee-masters_spoon-river-anthology"
+
+[source."se:phillis-wheatley_poems-on-various-subjects-religious-and-moral"]
+edition = "Phillis Wheatley, Poems on Various Subjects, Religious and Moral (London, A. Bell, 1773), as corrected by Standard Ebooks"
+edition_year = 1773
+evidence = "https://archive.org/details/poemsonvarioussu273whea (Internet Archive record: London, printed for A. Bell; date 1773; named in the SE content.opf dc:source)"
+family = "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral (SE text; the PG #409 transcription is another family)"
+
+[source."pg:22732"]
+edition = "Edward Thomas, Last Poems (London, Selwyn & Blount, 1918)"
+edition_year = 1918
+evidence = "PG #22732 transcribed title page (lines copied): Edward Thomas (1918) _Last Poems_ / LAST POEMS / By / EDWARD THOMAS / LONDON: / SELWYN & BLOUNT, / 12, YORK BUILDINGS, ADELPHI, W.C. 2."
+family = "pg:22732"
+
+[source."se:edward-thomas_poetry"]
+edition = "Edward Thomas, Poetry (Standard Ebooks), text of Poems (1917) and Last Poems (1918) as transcribed in PG #22423 and #22732 and corrected by Standard Ebooks"
+edition_year = 1918
+evidence = "https://github.com/standardebooks/edward-thomas_poetry (content.opf dc:source lists https://www.gutenberg.org/ebooks/22423 and https://www.gutenberg.org/ebooks/22732 and two Google Books editions); the later of the two PG title pages is 1918"
+family = "se:edward-thomas_poetry"
+
+[source."pg:1021"]
+edition = "Vachel Lindsay, The Congo and Other Poems (New York, Macmillan, September 1914), as transcribed in PG #1021 from a reprint"
+edition_year = 1914
+evidence = "PG #1021 transcriber's note (lines copied): [This electronic text was transcribed from a reprint of the original edition, which was first published in New York, in September, 1914."
+family = "pg:1021"
+
+[source."pg:40786"]
+edition = "Stephen Crane, The Black Riders and Other Lines (Copeland & Day; privately reprinted by courtesy of Small, Maynard & Company, 1905)"
+edition_year = 1905
+evidence = "PG #40786 transcribed title page (lines copied): THE BLACK RIDERS AND / OTHER LINES / BY STEPHEN CRANE / PRIVATELY REPRINTED / BY COURTESY OF SMALL, / MAYNARD & COMPANY / Copyright, 1905, by Copeland & Day"
+family = "pg:40786"
+
+[source."pg:46856"]
+edition = "Minor Poets of the Caroline Period, vol. 3, ed. George Saintsbury (Oxford, Clarendon Press, 1921)"
+edition_year = 1921
+evidence = "PG #46856 transcribed title page (lines copied): MINOR POETS OF THE CAROLINE PERIOD / VOL. III CONTAINING / JOHN CLEVELAND · THOMAS STANLEY / HENRY KING · THOMAS FLATMAN / NATHANIEL WHITING / EDITED BY / GEORGE SAINTSBURY, M.A. (the 1921 imprint is the only year printed in the file's front matter)"
+family = "pg:46856"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by David Starner, Lesley Halamek, Stephen Rowland and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)', credit kept in the superseded file old/46856-8.txt)"
+
+[source."pg:8497"]
+edition = "The Poems and Prose of Ernest Dowson, with a Memoir by Arthur Symons (New York, Modern Library, 1919; a 1922 reprint also exists)"
+edition_year = 1922
+evidence = "PG #8497 title page (lines copied): THE POEMS AND PROSE / OF / ERNEST DOWSON / with a MEMOIR by ARTHUR SYMONS; the file prints no imprint year. Internet Archive catalog records of the same title: https://archive.org/details/poemsandproseofe00dowsuoft (New York: Modern Library, 1919) and https://archive.org/details/poemsproseoferne0000unse_j2c3 (1922): the latest is taken as the upper bound"
+family = "pg:8497"
+proofread = "Distributed Proofreaders (PG file credit: 'Produced by the Online Distributed Proofreading Team')"
+
+[source."ws:Hymns of the Marshes.djvu"]
+edition = "Sidney Lanier, Hymns of the Marshes (New York, Charles Scribner's Sons, 1912)"
+edition_year = 1912
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Hymns_of_the_Marshes.djvu&oldid=11214544 (Index page fields; scan of the title page linked there)"
+family = "ws:Hymns of the Marshes.djvu"
+
+
+[source."ws:Battle Hymn of the Republic.jpg"]
+edition = "Julia Ward Howe, 'Battle Hymn of the Republic', The Atlantic Monthly, 1862 (Wikisource page scan Battle Hymn of the Republic.jpg)"
+edition_year = 1862
+evidence = "https://en.wikisource.org/wiki/The_Atlantic_Monthly/Battle_Hymn_of_the_Republic (page header: The Atlantic Monthly (1862), Battle Hymn of the Republic by Julia Ward Howe); first-publication year also wikidata:Q583210 P577 = 1862"
+family = "ws:Battle Hymn of the Republic.jpg"
+
+[source."ws:The Farmer's Bride (New Edition).djvu"]
+edition = "Charlotte Mew, The Farmer's Bride (London, The Poetry Bookshop, 1921)"
+edition_year = 1921
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Farmer's_Bride_(New_Edition).djvu&oldid=11919677 (Index page fields; scan of the title page linked there)"
+family = "ws:The Farmer's Bride (New Edition).djvu"
+
+
+[source."ws:Battle-Pieces and Aspects of the War.djvu"]
+edition = "Herman Melville, Battle-Pieces and Aspects of the War (Harper & Brothers, 1866)"
+edition_year = 1866
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Battle-Pieces_and_Aspects_of_the_War.djvu&oldid=9655542 (Index page fields; scan of the title page linked there)"
+family = "ws:Battle-Pieces and Aspects of the War.djvu"
+
+
+
+[source."ws:Elegiac Sonnets 1.pdf"]
+edition = "Charlotte Turner Smith, Elegiac Sonnets, and Other Poems, vol. I. (London, T. Cadell, Jun. and W. Davies, 1800)"
+edition_year = 1800
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Elegiac_Sonnets_1.pdf&oldid=14856243 (Index page fields; scan of the title page linked there)"
+family = "ws:Elegiac Sonnets 1.pdf"
+
+
+[source."ws:Enough Rope - Parker - 1926.djvu"]
+edition = "Dorothy Parker, Enough Rope: Poems (New York, H. Liveright, 1926)"
+edition_year = 1926
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Enough_Rope_-_Parker_-_1926.djvu&oldid=13801804 (Index page fields; scan of the title page linked there)"
+family = "ws:Enough Rope - Parker - 1926.djvu"
+
+
+[source."ws:Poems of Anne Countess of Winchilsea 1903.djvu"]
+edition = "Anne, Countess of Winchilsea, The Poems of Anne Countess of Winchilsea: from the original edition of 1713 and from unpublished manuscripts, ed. Myra Reynolds (Chicago, University of Chicago Press, 1903)"
+edition_year = 1903
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Anne_Countess_of_Winchilsea_1903.djvu&oldid=15801443 (Index page fields; scan of the title page linked there)"
+family = "ws:Poems of Anne Countess of Winchilsea 1903.djvu"
+
+
+[source."ws:The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf"]
+edition = "William Henry Davies, The Collected Poems of William H. Davies (New York, A. A. Knopf, 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_collected_poems_of_William_H._Davies_(IA_collectedpoemsof00davi).pdf&oldid=16121527 (Index page fields; scan of the title page linked there)"
+family = "ws:The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf"
+
+
+[source."ws:Collected poems of Flecker.djvu"]
+edition = "James Elroy Flecker, The collected poems of James Elroy Flecker, ed. J. C. Squire (New York, Doubleday, Page & Co., 1916)"
+edition_year = 1916
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_of_Flecker.djvu&oldid=13273248 (Index page fields; scan of the title page linked there)"
+family = "ws:Collected poems of Flecker.djvu"
+
+

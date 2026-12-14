@@ -1,0 +1,41 @@
+{
+ "poem": "rudyard-kipling/gentlemen-rankers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Ballads and Barrack-Room Ballads/Gentlemen-Rankers@12477941#start=To%20the%20legion%20of%20the%20lost%20ones%2C%20to%20the%20cohort%20of%20the%20damned%2C&end=Baa%21%20Yah%21%20Bah%21&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12477941&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "16754857b07a71641f9d51a9352bbc00feaa2000c6208ce9597bc953f83adde4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/rudyard-kipling/gentlemen-rankers.1.ws.html",
+  "source": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "edition": "Rudyard Kipling, Ballads and Barrack-Room Ballads (New York and London, Macmillan and Co., 1892)",
+  "edition_year": 1892,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Ballads_and_Barrack-Room_Ballads_(1892).djvu&oldid=12476892 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Gentlemen-Rankers",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/215",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/216",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/217"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Ballads+and+Barrack-Room+Ballads%2FGentlemen-Rankers&oldid=12477941"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

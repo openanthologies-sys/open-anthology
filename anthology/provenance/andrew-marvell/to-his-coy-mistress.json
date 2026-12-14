@@ -53,7 +53,7 @@
      "witness": "than",
      "copy_text": "Vaster then Empires, and more slow.",
      "witness_text": "Vaster than empires, and more slow;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:alwaies->always",
@@ -63,7 +63,7 @@
      "witness": "always",
      "copy_text": "But at my back I alwaies hear",
      "witness_text": "But at my back I always hear",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "22:Charriot->chariot",
@@ -73,7 +73,7 @@
      "witness": "chariot",
      "copy_text": "Times winged Charriot hurrying near:",
      "witness_text": "Time’s winged chariot hurrying near;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "23:lye->lie",
@@ -83,7 +83,7 @@
      "witness": "lie",
      "copy_text": "And yonder all before us lye",
      "witness_text": "And yonder all before us lie",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "27:ecchoing->echoing",
@@ -93,7 +93,7 @@
      "witness": "echoing",
      "copy_text": "My ecchoing Song: then Worms shall try",
      "witness_text": "My echoing song: then worms shall try",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "33:hew->hue",
@@ -103,7 +103,7 @@
      "witness": "hue",
      "copy_text": "Now therefore, while the youthful hew",
      "witness_text": "Now therefore, while the youthful hue",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "34:glew,->dew,",
@@ -113,7 +113,7 @@
      "witness": "dew,",
      "copy_text": "Sits on thy skin like morning glew,",
      "witness_text": "Sits on thy skin like morning dew,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "38:am’rous->amorous",
@@ -123,7 +123,7 @@
      "witness": "amorous",
      "copy_text": "And now, like am’rous birds of prey,",
      "witness_text": "And now, like amorous birds of prey,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -154,7 +154,7 @@
      "witness": "than",
      "copy_text": "Vaster then Empires, and more slow.",
      "witness_text": "Vaster than empires, and more slow;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:alwaies->always",
@@ -164,7 +164,7 @@
      "witness": "always",
      "copy_text": "But at my back I alwaies hear",
      "witness_text": "But at my back I always hear",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "22:Charriot->chariot",
@@ -174,7 +174,7 @@
      "witness": "chariot",
      "copy_text": "Times winged Charriot hurrying near:",
      "witness_text": "Time’s winged chariot hurrying near;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "23:lye->lie",
@@ -184,7 +184,7 @@
      "witness": "lie",
      "copy_text": "And yonder all before us lye",
      "witness_text": "And yonder all before us lie",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "27:ecchoing->echoing",
@@ -194,7 +194,7 @@
      "witness": "echoing",
      "copy_text": "My ecchoing Song: then Worms shall try",
      "witness_text": "My echoing song: then worms shall try",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "33:hew->hue",
@@ -204,7 +204,7 @@
      "witness": "hue",
      "copy_text": "Now therefore, while the youthful hew",
      "witness_text": "Now therefore, while the youthful hue",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "34:glew,->dew,",
@@ -214,7 +214,7 @@
      "witness": "dew,",
      "copy_text": "Sits on thy skin like morning glew,",
      "witness_text": "Sits on thy skin like morning dew,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "38:am’rous->amorous",
@@ -224,7 +224,7 @@
      "witness": "amorous",
      "copy_text": "And now, like am’rous birds of prey,",
      "witness_text": "And now, like amorous birds of prey,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "44:Thorough->Through",
@@ -234,7 +234,7 @@
      "witness": "Through",
      "copy_text": "Thorough the Iron gates of Life.",
      "witness_text": "Through the iron gates of life:",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -242,7 +242,302 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "12:then->than",
+   "category": "check-scan",
+   "copy": "then",
+   "witness_reading": "than",
+   "copy_text": "Vaster then Empires, and more slow.",
+   "witness_text": "Vaster than empires, and more slow;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "21:alwaies->always",
+   "category": "spelling",
+   "copy": "alwaies",
+   "witness_reading": "always",
+   "copy_text": "But at my back I alwaies hear",
+   "witness_text": "But at my back I always hear",
+   "proposal": "copy",
+   "reason": "spelling only: 'alwaies' in the copy-text edition, 'always' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "22:Charriot->chariot",
+   "category": "spelling",
+   "copy": "Charriot",
+   "witness_reading": "chariot",
+   "copy_text": "Times winged Charriot hurrying near:",
+   "witness_text": "Time’s winged chariot hurrying near;",
+   "proposal": "copy",
+   "reason": "spelling only: 'Charriot' in the copy-text edition, 'chariot' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "23:lye->lie",
+   "category": "spelling",
+   "copy": "lye",
+   "witness_reading": "lie",
+   "copy_text": "And yonder all before us lye",
+   "witness_text": "And yonder all before us lie",
+   "proposal": "copy",
+   "reason": "spelling only: 'lye' in the copy-text edition, 'lie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "27:ecchoing->echoing",
+   "category": "spelling",
+   "copy": "ecchoing",
+   "witness_reading": "echoing",
+   "copy_text": "My ecchoing Song: then Worms shall try",
+   "witness_text": "My echoing song: then worms shall try",
+   "proposal": "copy",
+   "reason": "spelling only: 'ecchoing' in the copy-text edition, 'echoing' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "33:hew->hue",
+   "category": "spelling",
+   "copy": "hew",
+   "witness_reading": "hue",
+   "copy_text": "Now therefore, while the youthful hew",
+   "witness_text": "Now therefore, while the youthful hue",
+   "proposal": "copy",
+   "reason": "spelling only: 'hew' in the copy-text edition, 'hue' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "34:glew,->dew,",
+   "category": "check-scan",
+   "copy": "glew,",
+   "witness_reading": "dew,",
+   "copy_text": "Sits on thy skin like morning glew,",
+   "witness_text": "Sits on thy skin like morning dew,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "38:am’rous->amorous",
+   "category": "spelling",
+   "copy": "am’rous",
+   "witness_reading": "amorous",
+   "copy_text": "And now, like am’rous birds of prey,",
+   "witness_text": "And now, like amorous birds of prey,",
+   "proposal": "copy",
+   "reason": "spelling only: 'am’rous' in the copy-text edition, 'amorous' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "12:then->than",
+   "category": "check-scan",
+   "copy": "then",
+   "witness_reading": "than",
+   "copy_text": "Vaster then Empires, and more slow.",
+   "witness_text": "Vaster than empires, and more slow;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "21:alwaies->always",
+   "category": "spelling",
+   "copy": "alwaies",
+   "witness_reading": "always",
+   "copy_text": "But at my back I alwaies hear",
+   "witness_text": "But at my back I always hear",
+   "proposal": "copy",
+   "reason": "spelling only: 'alwaies' in the copy-text edition, 'always' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "22:Charriot->chariot",
+   "category": "spelling",
+   "copy": "Charriot",
+   "witness_reading": "chariot",
+   "copy_text": "Times winged Charriot hurrying near:",
+   "witness_text": "Time’s winged chariot hurrying near;",
+   "proposal": "copy",
+   "reason": "spelling only: 'Charriot' in the copy-text edition, 'chariot' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "23:lye->lie",
+   "category": "spelling",
+   "copy": "lye",
+   "witness_reading": "lie",
+   "copy_text": "And yonder all before us lye",
+   "witness_text": "And yonder all before us lie",
+   "proposal": "copy",
+   "reason": "spelling only: 'lye' in the copy-text edition, 'lie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "27:ecchoing->echoing",
+   "category": "spelling",
+   "copy": "ecchoing",
+   "witness_reading": "echoing",
+   "copy_text": "My ecchoing Song: then Worms shall try",
+   "witness_text": "My echoing song: then worms shall try",
+   "proposal": "copy",
+   "reason": "spelling only: 'ecchoing' in the copy-text edition, 'echoing' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "33:hew->hue",
+   "category": "spelling",
+   "copy": "hew",
+   "witness_reading": "hue",
+   "copy_text": "Now therefore, while the youthful hew",
+   "witness_text": "Now therefore, while the youthful hue",
+   "proposal": "copy",
+   "reason": "spelling only: 'hew' in the copy-text edition, 'hue' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "34:glew,->dew,",
+   "category": "check-scan",
+   "copy": "glew,",
+   "witness_reading": "dew,",
+   "copy_text": "Sits on thy skin like morning glew,",
+   "witness_text": "Sits on thy skin like morning dew,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "38:am’rous->amorous",
+   "category": "spelling",
+   "copy": "am’rous",
+   "witness_reading": "amorous",
+   "copy_text": "And now, like am’rous birds of prey,",
+   "witness_text": "And now, like amorous birds of prey,",
+   "proposal": "copy",
+   "reason": "spelling only: 'am’rous' in the copy-text edition, 'amorous' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Had%20we%20but%20world%20enough%2C%20and%20time%2C&end=Stand%20still%2C%20yet%20we%20will%20make%20him%20run.",
+   "difference": "44:Thorough->Through",
+   "category": "supported",
+   "copy": "Thorough",
+   "witness_reading": "Through",
+   "copy_text": "Thorough the Iron gates of Life.",
+   "witness_text": "Through the iron gates of life:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

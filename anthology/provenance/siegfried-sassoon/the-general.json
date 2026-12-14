@@ -1,0 +1,124 @@
+{
+ "poem": "siegfried-sassoon/the-general",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:14757#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=As%20they%20slogged%20up%20to%20Arras%20with%20rifle%20and%20pack.&title=THE%20GENERAL",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/7/5/14757/14757-0.txt",
+  "sha256": "a8595dc2c6da1fec58a448bd2637e3cd4e95103319300e06b9b5474d74a6c8ee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/siegfried-sassoon/the-general.1.pg.txt",
+  "source": "pg:14757",
+  "edition": "Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+  "edition_year": 1919,
+  "edition_evidence": "PG #14757 transcribed title page (lines copied): THE WAR POEMS OF SIEGFRIED SASSOON / 1919 / LONDON: WILLIAM HEINEMANN / Dans la trêve désolée de cette matinée, ces hommes qui avaient été / tenaillés par la fatigue, fouettés par la pluie, bouleversés par toute / une nuit de tonnerre, ces rescapés des volcans et de l'inondation / entrevoyaient à quel point la guerre, aussi hideuse au moral qu'au / physique, non seulement viole le bon sens, avilit",
+  "family": "pg:14757",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "title": "The General",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:8930#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=But%20he%20did%20for%20them%20both%20by%20his%20plan%20of%20attack.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/9/3/8930/8930-8.txt",
+   "sha256": "d4ba7111b1d0d14080d5bce429724bd796f330562b6182cd0bbb88e4f284dab3",
+   "excerpt": "sources/excerpts/siegfried-sassoon/the-general.2.pg.txt",
+   "source": "pg:8930",
+   "edition": "",
+   "family": "pg:8930",
+   "independent": true,
+   "lines": [
+    6,
+    8
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->But he did for them both by his plan of attack.",
+     "copy_line": null,
+     "witness_line": 8,
+     "copy": "",
+     "witness": "But he did for them both by his plan of attack.",
+     "copy_text": "As they slogged up to Arras with rifle and pack.",
+     "witness_text": "But he did for them both by his plan of attack.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:45199#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=But%20he%20did%20for%20them%20both%20by%20his%20plan%20of%20attack.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/5/1/9/45199/45199-0.txt",
+   "sha256": "729ba39a26cdd0ac61499c7bc365b1df5447d50dd7788102d929c616eace0dd1",
+   "excerpt": "sources/excerpts/siegfried-sassoon/the-general.3.pg.txt",
+   "source": "pg:45199",
+   "edition": "",
+   "family": "pg:45199",
+   "independent": true,
+   "lines": [
+    6,
+    8
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->But he did for them both by his plan of attack.",
+     "copy_line": null,
+     "witness_line": 8,
+     "copy": "",
+     "witness": "But he did for them both by his plan of attack.",
+     "copy_text": "As they slogged up to Arras with rifle and pack.",
+     "witness_text": "But he did for them both by his plan of attack.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:8930#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=But%20he%20did%20for%20them%20both%20by%20his%20plan%20of%20attack.",
+   "difference": "None:->But he did for them both by his plan of attack.",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "But he did for them both by his plan of attack.",
+   "copy_text": "As they slogged up to Arras with rifle and pack.",
+   "witness_text": "But he did for them both by his plan of attack.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:45199#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=But%20he%20did%20for%20them%20both%20by%20his%20plan%20of%20attack.",
+   "difference": "None:->But he did for them both by his plan of attack.",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "But he did for them both by his plan of attack.",
+   "copy_text": "As they slogged up to Arras with rifle and pack.",
+   "witness_text": "But he did for them both by his plan of attack.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

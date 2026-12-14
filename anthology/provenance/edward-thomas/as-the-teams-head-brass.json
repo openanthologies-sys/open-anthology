@@ -1,0 +1,87 @@
+{
+ "poem": "edward-thomas/as-the-teams-head-brass",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/As the team's head-brass@15825811#start=As%20the%20team%27s%20head-brass%20flashed%20out%20on%20the%20turn&end=After%20the%20ploughshare%20and%20the%20stumbling%20team.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15825811&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7818f70983a054f3a182b0756c25e8cb404b70036e2a80c8d30b5ddef8831c2d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/as-the-teams-head-brass.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "As the team’s head-brass",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/21",
+   "Page:Poems (Edward Thomas, 1917).djvu/22"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FAs+the+team%27s+head-brass&oldid=15825811"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=As%20the%20team%27s%20head-brass%20flashed%20out%20on%20the%20turn&end=After%20the%20ploughshare%20and%20the%20stumbling%20team.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/as-the-teams-head-brass.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    37,
+    39
+   ],
+   "identical_lines": 34,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "24:a->",
+     "copy_line": 24,
+     "witness_line": null,
+     "copy": "a",
+     "witness": "",
+     "copy_text": "From here?” “Yes.” “Many lost?” “Yes: a good few.",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:22423#start=As%20the%20team%27s%20head-brass%20flashed%20out%20on%20the%20turn&end=After%20the%20ploughshare%20and%20the%20stumbling%20team.",
+   "difference": "24:a->",
+   "category": "variant",
+   "copy": "a",
+   "witness_reading": "",
+   "copy_text": "From here?” “Yes.” “Many lost?” “Yes: a good few.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Edward_Thomas%2C_1917%29.djvu/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

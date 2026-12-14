@@ -1,0 +1,51 @@
+{
+ "poem": "robert-browning/a-grammarians-funeral",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Men and Women (Browning)/Volume 2/A Grammarian's Funeral@14745165#start=Let%20us%20begin%20and%20carry%20up%20this%20corpse%2C&end=Living%20and%20dying.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14745165&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5fb2cf1be959ebda51a509e983f20769efc7de1e3de9945fc5dd86c1b91278ab",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-browning/a-grammarians-funeral.1.ws.html",
+  "source": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "edition": "Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Men_and_Women,_Volume_2_-_Browning_(1855).djvu&oldid=14786355 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Grammarian’s Funeral",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/218",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/219",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/220",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/221",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/222",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/223",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/224",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/225"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Men+and+Women+%28Browning%29%2FVolume+2%2FA+Grammarian%27s+Funeral&oldid=14745165"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

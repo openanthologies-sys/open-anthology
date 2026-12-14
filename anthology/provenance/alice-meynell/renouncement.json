@@ -1,0 +1,206 @@
+{
+ "poem": "alice-meynell/renouncement",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Poems (Meynell, 1921)/Renouncement@4523581#start=I%20MUST%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gathered%20to%20thy%20heart.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4523581&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cd54b9ed197a6f7a42dbc8c933623e0fc84635667df6711d4897e18da7307278",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alice-meynell/renouncement.1.ws.html",
+  "source": "ws:Poems, Meynell, 1921.djvu",
+  "edition": "Alice Meynell, Poems (London, Burns Oates & Washbourne Ltd., 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_Meynell,_1921.djvu&oldid=11210599 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, Meynell, 1921.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Renouncement",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, Meynell, 1921.djvu/50"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Meynell%2C+1921%29%2FRenouncement&oldid=4523581"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gather%E2%80%99d%20to%20thy%20heart.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/alice-meynell/renouncement.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "2:thought->love",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "thought",
+     "witness": "love",
+     "copy_text": "I shun the thought that lurks in all delight—",
+     "witness_text": "I shun the love that lurks in all delight—",
+     "status": "drafted"
+    },
+    {
+     "key": "3:thought->love",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "thought",
+     "witness": "love",
+     "copy_text": "The thought of thee—and in the blue Heaven’s height,",
+     "witness_text": "The love of thee—and in the blue heaven’s height,",
+     "status": "drafted"
+    },
+    {
+     "key": "4:sweetest->dearest",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "sweetest",
+     "witness": "dearest",
+     "copy_text": "And in the sweetest passage of a song.",
+     "witness_text": "And in the dearest passage of a song.",
+     "status": "drafted"
+    },
+    {
+     "key": "5:fairest->sweetest",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "fairest",
+     "witness": "sweetest",
+     "copy_text": "Oh, just beyond the fairest thoughts that throng",
+     "witness_text": "Oh, just beyond the sweetest thoughts that throng",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gathered%20to%20thy%20heart.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/alice-meynell/renouncement.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:sweetest->dearest",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "sweetest",
+     "witness": "dearest",
+     "copy_text": "And in the sweetest passage of a song.",
+     "witness_text": "And in the dearest passage of a song.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gather%E2%80%99d%20to%20thy%20heart.",
+   "difference": "2:thought->love",
+   "category": "version",
+   "copy": "thought",
+   "witness_reading": "love",
+   "copy_text": "I shun the thought that lurks in all delight—",
+   "witness_text": "I shun the love that lurks in all delight—",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 14 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gather%E2%80%99d%20to%20thy%20heart.",
+   "difference": "3:thought->love",
+   "category": "version",
+   "copy": "thought",
+   "witness_reading": "love",
+   "copy_text": "The thought of thee—and in the blue Heaven’s height,",
+   "witness_text": "The love of thee—and in the blue heaven’s height,",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 14 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gather%E2%80%99d%20to%20thy%20heart.",
+   "difference": "4:sweetest->dearest",
+   "category": "version",
+   "copy": "sweetest",
+   "witness_reading": "dearest",
+   "copy_text": "And in the sweetest passage of a song.",
+   "witness_text": "And in the dearest passage of a song.",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 14 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gather%E2%80%99d%20to%20thy%20heart.",
+   "difference": "5:fairest->sweetest",
+   "category": "version",
+   "copy": "fairest",
+   "witness_reading": "sweetest",
+   "copy_text": "Oh, just beyond the fairest thoughts that throng",
+   "witness_text": "Oh, just beyond the sweetest thoughts that throng",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 14 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20must%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gathered%20to%20thy%20heart.",
+   "difference": "4:sweetest->dearest",
+   "category": "check-scan",
+   "copy": "sweetest",
+   "witness_reading": "dearest",
+   "copy_text": "And in the sweetest passage of a song.",
+   "witness_text": "And in the dearest passage of a song.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

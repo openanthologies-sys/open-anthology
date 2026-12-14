@@ -1,0 +1,30 @@
+{
+ "poem": "amy-levy/a-minor-poet",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:57022#start=%E2%80%9C_What%20should%20such%20fellows%20as%20I%20do%2C_&end=Too%20heavy%20is%20the%20load.%20I%20fling%20it%20down.&title=_A%20Minor%20Poet._",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/7/0/2/57022/57022-0.txt",
+  "sha256": "fb8943b5867fac7d23771eafd03dadbfdb03bab4f6bb8b9e9672c3138c156e9d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/amy-levy/a-minor-poet.1.pg.txt",
+  "source": "pg:57022",
+  "edition": "Amy Levy, A Minor Poet, and Other Verse (1891)",
+  "edition_year": 1891,
+  "edition_evidence": "PG #57022 transcribed title page (lines copied): Produced by Chuck Greif, MWS and the Online Distributed",
+  "family": "pg:57022",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "A Minor Poet",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

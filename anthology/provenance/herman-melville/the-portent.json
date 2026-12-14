@@ -1,0 +1,38 @@
+{
+ "poem": "herman-melville/the-portent",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Battle-Pieces and Aspects of the War/The Portent@9655574#start=Hanging%20from%20the%20beam%2C&end=The%20meteor%20of%20the%20war.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9655574&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a182410e57c36c2379f5aee49d98b6f8da83e065d52c633c174652bc6b1d3517",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/herman-melville/the-portent.1.ws.html",
+  "source": "ws:Battle-Pieces and Aspects of the War.djvu",
+  "edition": "Herman Melville, Battle-Pieces and Aspects of the War (Harper & Brothers, 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Battle-Pieces_and_Aspects_of_the_War.djvu&oldid=9655542 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Battle-Pieces and Aspects of the War.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Portent",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Battle-Pieces and Aspects of the War.djvu/19"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Battle-Pieces+and+Aspects+of+the+War%2FThe+Portent&oldid=9655574"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

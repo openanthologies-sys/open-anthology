@@ -1,0 +1,39 @@
+{
+ "poem": "robert-burns/address-to-the-deil",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/Address to the Deil@14257006#start=O%20Thou%21%20whatever%20title%20suit%20thee%2C&end=Ev%27n%20for%20your%20sake%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14257006&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1f4419c4b1414d882087a853e3f0b054f9a31bf1edc12eb9b88002eba5194dc6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-burns/address-to-the-deil.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Address to the Deil",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/79",
+   "Page:The poetical works of Robert Burns.djvu/80"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FAddress+to+the+Deil&oldid=14257006"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

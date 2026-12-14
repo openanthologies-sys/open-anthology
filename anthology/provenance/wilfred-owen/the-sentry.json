@@ -1,0 +1,185 @@
+{
+ "poem": "wilfred-owen/the-sentry",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/The Sentry@9729753#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20But%20ours%20had%20long%20died%20out.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9729753&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2f29e5529400e5fa43ffa3e89bd321296e582ec7c2c988b7b079f8e2551a29b5",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/the-sentry.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Sentry",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/36"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FThe+Sentry&oldid=9729753"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/the-sentry.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "Wilfred Owen and Siegfried Sassoon, Poems (1920)",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    37,
+    37
+   ],
+   "identical_lines": 28,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:waist-high and->waist high, that",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "waist-high and",
+     "witness": "waist high, that",
+     "copy_text": "Kept slush waist-high and rising hour by hour,",
+     "witness_text": "Kept slush waist high, that rising hour by hour,",
+     "status": "drafted"
+    },
+    {
+     "key": "8:from->of",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "from",
+     "witness": "of",
+     "copy_text": "With fumes from whizz-bangs, and the smell of men",
+     "witness_text": "With fumes of whizz-bangs, and the smell of men",
+     "status": "drafted"
+    },
+    {
+     "key": "15:sploshing->splashing",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "sploshing",
+     "witness": "splashing",
+     "copy_text": "And sploshing in the flood, deluging muck—",
+     "witness_text": "And splashing in the flood, deluging muck—",
+     "status": "drafted"
+    },
+    {
+     "key": "18:dead,->killed,",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "dead,",
+     "witness": "killed,",
+     "copy_text": "We dredged him up, for dead, until he whined.",
+     "witness_text": "We dredged him up, for killed, until he whined",
+     "status": "drafted"
+    },
+    {
+     "key": "22:they’d->he’d",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "they’d",
+     "witness": "he’d",
+     "copy_text": "He was not blind; in time they’d get all right.",
+     "witness_text": "He was not blind; in time he’d get all right.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "difference": "5:waist-high and->waist high, that",
+   "category": "variant",
+   "copy": "waist-high and",
+   "witness_reading": "waist high, that",
+   "copy_text": "Kept slush waist-high and rising hour by hour,",
+   "witness_text": "Kept slush waist high, that rising hour by hour,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "difference": "8:from->of",
+   "category": "variant",
+   "copy": "from",
+   "witness_reading": "of",
+   "copy_text": "With fumes from whizz-bangs, and the smell of men",
+   "witness_text": "With fumes of whizz-bangs, and the smell of men",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "difference": "15:sploshing->splashing",
+   "category": "variant",
+   "copy": "sploshing",
+   "witness_reading": "splashing",
+   "copy_text": "And sploshing in the flood, deluging muck—",
+   "witness_text": "And splashing in the flood, deluging muck—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "difference": "18:dead,->killed,",
+   "category": "variant",
+   "copy": "dead,",
+   "witness_reading": "killed,",
+   "copy_text": "We dredged him up, for dead, until he whined.",
+   "witness_text": "We dredged him up, for killed, until he whined",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20%20But%20ours%20had%20long%20died%20out.",
+   "difference": "22:they’d->he’d",
+   "category": "variant",
+   "copy": "they’d",
+   "witness_reading": "he’d",
+   "copy_text": "He was not blind; in time they’d get all right.",
+   "witness_text": "He was not blind; in time he’d get all right.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

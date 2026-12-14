@@ -1,0 +1,30 @@
+{
+ "poem": "paul-laurence-dunbar/when-malindy-sings",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:18338#start=G%27way%20an%27%20quit%20dat%20noise%2C%20Miss%20Lucy--&end=Ez%20Malindy%20sings.&title=WHEN%20MALINDY%20SINGS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/8/3/3/18338/18338-8.txt",
+  "sha256": "89771d42cd18853c2cba92af47aac394152881d0c5ec500776e5c362122f7327",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/paul-laurence-dunbar/when-malindy-sings.1.pg.txt",
+  "source": "pg:18338",
+  "edition": "Paul Laurence Dunbar, The Complete Poems of Paul Laurence Dunbar (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #18338 transcribed title page (lines copied): THE COMPLETE POEMS / OF / PAUL LAURENCE DUNBAR / WITH THE INTRODUCTION TO / \"LYRICS OF LOWLY LIFE\" / BY / W. D. HOWELLS / NEW YORK / DODD, MEAD AND COMPANY / 1922",
+  "family": "pg:18338",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "When Malindy Sings",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

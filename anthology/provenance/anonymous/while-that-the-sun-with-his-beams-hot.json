@@ -53,7 +53,7 @@
      "witness": "your",
      "copy_text": "I was your heart, your soul, and treasure;",
      "witness_text": "I was your heart, your soul, your treasure;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "32:your->my",
@@ -63,7 +63,7 @@
      "witness": "my",
      "copy_text": "For all your love was past and done",
      "witness_text": "For all my love was pass’d and done",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "32:past->pass’d",
@@ -73,10 +73,10 @@
      "witness": "pass’d",
      "copy_text": "For all your love was past and done",
      "witness_text": "For all my love was pass’d and done",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&occurrence=1&end_occurrence=4",
@@ -101,11 +101,66 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4",
+   "difference": "11:and->your",
+   "category": "supported",
+   "copy": "and",
+   "witness_reading": "your",
+   "copy_text": "I was your heart, your soul, and treasure;",
+   "witness_text": "I was your heart, your soul, your treasure;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/40",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4",
+   "difference": "32:your->my",
+   "category": "supported",
+   "copy": "your",
+   "witness_reading": "my",
+   "copy_text": "For all your love was past and done",
+   "witness_text": "For all my love was pass’d and done",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/41",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=While%20that%20the%20sun%20with%20his%20beams%20hot&end=Your%20mind%20is%20light%2C%20soon%20lost%20for%20new%20love.&end_occurrence=4",
+   "difference": "32:past->pass’d",
+   "category": "supported",
+   "copy": "past",
+   "witness_reading": "pass’d",
+   "copy_text": "For all your love was past and done",
+   "witness_text": "For all my love was pass’d and done",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/41",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

@@ -1,0 +1,87 @@
+{
+ "poem": "samuel-daniel/care-charmer-sleep",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@37-38#start=Care-charmer%20Sleep%2C%20son%20of%20the%20sable%20Night%2C&end=And%20never%20wake%20to%20feel%20the%20day%E2%80%99s%20disdain.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D37+to%3D38+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
+  "sha256": "0445e05220d21e297cc9e4287aa4ea90bf96521a370e980f62479ecd72a5145d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-daniel/care-charmer-sleep.1.ws.html",
+  "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+  "edition_year": 1861,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Golden_Treasury_of_English_Songs_and_Lyrics.djvu&oldid=13407747 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Golden Treasury of English Songs and Lyrics.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Care-charmer Sleep, son of the sable Night",
+  "title_source": "first line",
+  "page_qualities": [
+   3,
+   4
+  ],
+  "scan_pages": [
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/37",
+   "Page:Golden Treasury of English Songs and Lyrics.djvu/38"
+  ],
+  "page_url": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/37"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Care-charmer%20Sleep%2C%20son%20of%20the%20sable%20Night%2C&end=And%20never%20wake%20to%20feel%20the%20day%27s%20disdain.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/samuel-daniel/care-charmer-sleep.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:languish,->anguish,",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "languish,",
+     "witness": "anguish,",
+     "copy_text": "Relieve my languish, and restore the light;",
+     "witness_text": "Relieve my anguish, and restore the light;",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Care-charmer%20Sleep%2C%20son%20of%20the%20sable%20Night%2C&end=And%20never%20wake%20to%20feel%20the%20day%27s%20disdain.",
+   "difference": "3:languish,->anguish,",
+   "category": "variant",
+   "copy": "languish,",
+   "witness_reading": "anguish,",
+   "copy_text": "Relieve my languish, and restore the light;",
+   "witness_text": "Relieve my anguish, and restore the light;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/37",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

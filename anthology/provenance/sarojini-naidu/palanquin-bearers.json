@@ -1,0 +1,38 @@
+{
+ "poem": "sarojini-naidu/palanquin-bearers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Golden Threshold/Folk Songs/Palanquin-Bearers@4846647#start=Lightly%2C%20O%20lightly%20we%20bear%20her%20along%2C&end=We%20bear%20her%20along%20like%20a%20pearl%20on%20a%20string.&end_occurrence=2&title=PALANQUIN-BEARERS",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4846647&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7d7cec1131489473ac19fc20795dad03fe43bf36e219c7c646715c231e661b45",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/sarojini-naidu/palanquin-bearers.1.ws.html",
+  "source": "ws:The Golden Threshold.djvu",
+  "edition": "Sarojini Naidu, The Golden Threshold (William Heinemann, 1905)",
+  "edition_year": 1905,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Golden_Threshold.djvu&oldid=11211026 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Golden Threshold.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Palanquin-bearers",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The Golden Threshold.djvu/37"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Golden+Threshold%2FFolk+Songs%2FPalanquin-Bearers&oldid=4846647"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

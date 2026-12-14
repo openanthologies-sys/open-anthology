@@ -1,0 +1,38 @@
+{
+ "poem": "langston-hughes/lenox-avenue-midnight",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Weary Blues (collection)/Lenox Avenue: Midnight@14864368#start=The%20rhythm%20of%20life&end=And%20the%20gods%20are%20laughing%20at%20us.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14864368&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0a6320d4383b1089073d1bd185f3fc867a8ee8419c2e9a03e283fa01c19c2933",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/langston-hughes/lenox-avenue-midnight.1.ws.html",
+  "source": "ws:The weary blues - 1926.djvu",
+  "edition": "Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The weary blues - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Lenox Avenue: Midnight",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The weary blues - 1926.djvu/46"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FLenox+Avenue%3A+Midnight&oldid=14864368"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

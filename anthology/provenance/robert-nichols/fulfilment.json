@@ -1,6 +1,6 @@
 {
  "poem": "robert-nichols/fulfilment",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:The Muse in Arms/Loving and Living@14775274#start=WAS%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%20my%20joy%2C%20my%20grief%2C%20my%20love%20are%20thine%21&title=Fulfilment",
   "format": "ws-html",
@@ -34,15 +34,15 @@
    "sha256": "d1d78a65e6bdbd65c0227ba52c6a692bc1758de2bb4d347df9662238c986237d",
    "excerpt": "sources/excerpts/robert-nichols/fulfilment.2.pg.txt",
    "source": "pg:9546",
-   "edition": "",
+   "edition": "Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
    "family": "pg:9546",
    "independent": true,
    "lines": [
     20,
     20
    ],
-   "identical_lines": 8,
-   "accidental_lines": 4,
+   "identical_lines": 9,
+   "accidental_lines": 3,
    "stanza_breaks_differ": false,
    "substantive": [
     {
@@ -53,7 +53,7 @@
      "witness": "yet",
      "copy_text": "Was there grief once? Grief still is mine.",
      "witness_text": "Was there grief once? grief yet is mine.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->grief, more",
@@ -63,7 +63,7 @@
      "witness": "grief, more",
      "copy_text": "More joy, more grief than love of thee and thine.",
      "witness_text": "More grief, more joy, than love of thee and thine.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:more grief->",
@@ -73,7 +73,7 @@
      "witness": "",
      "copy_text": "More joy, more grief than love of thee and thine.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:brothers->",
@@ -83,7 +83,7 @@
      "witness": "",
      "copy_text": "As whose children, brothers we are and one.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:and->brethren:",
@@ -93,7 +93,7 @@
      "witness": "brethren:",
      "copy_text": "As whose children, brothers we are and one.",
      "witness_text": "As whose children we are brethren: one.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:and->",
@@ -103,7 +103,7 @@
      "witness": "",
      "copy_text": "To shatter limbs! pulp, tear, and blast",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:rude->rough",
@@ -113,7 +113,7 @@
      "witness": "rough",
      "copy_text": "Belovèd soldiers who love rude life and breath",
      "witness_text": "Beloved soldiers who love rough life and breath",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:black,->mouth",
@@ -123,7 +123,7 @@
      "witness": "mouth",
      "copy_text": "Oped, black, gushing mouth, fallen head,",
      "witness_text": "Oped mouth gushing, fallen head,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:mouth,->",
@@ -133,7 +133,7 @@
      "witness": "",
      "copy_text": "Oped, black, gushing mouth, fallen head,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:Failing->Lessening",
@@ -143,7 +143,7 @@
      "witness": "Lessening",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:held->",
@@ -153,7 +153,7 @@
      "witness": "",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->clammed,",
@@ -163,7 +163,7 @@
      "witness": "clammed,",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "18:still->yet",
@@ -173,13 +173,13 @@
      "witness": "yet",
      "copy_text": "Was there grief once? Grief still is mine.",
      "witness_text": "Was there grief once? grief yet is mine.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1",
+   "locator": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/8/8/2/8820/8820-8.txt",
    "sha256": "232b21d4b5ed633d627f88e231557617fbc3c65b60147c94ed98f8c39067ed4b",
@@ -192,8 +192,8 @@
     20,
     20
    ],
-   "identical_lines": 8,
-   "accidental_lines": 4,
+   "identical_lines": 9,
+   "accidental_lines": 3,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -204,7 +204,7 @@
      "witness": "yet",
      "copy_text": "Was there grief once? Grief still is mine.",
      "witness_text": "Was there grief once? Grief yet is mine.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->grief, more",
@@ -214,7 +214,7 @@
      "witness": "grief, more",
      "copy_text": "More joy, more grief than love of thee and thine.",
      "witness_text": "More grief, more joy, than love of thee and thine.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:more grief->",
@@ -224,7 +224,7 @@
      "witness": "",
      "copy_text": "More joy, more grief than love of thee and thine.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:brothers->",
@@ -234,7 +234,7 @@
      "witness": "",
      "copy_text": "As whose children, brothers we are and one.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:and->brethren:",
@@ -244,7 +244,7 @@
      "witness": "brethren:",
      "copy_text": "As whose children, brothers we are and one.",
      "witness_text": "As whose children we are brethren: one.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:and->",
@@ -254,7 +254,7 @@
      "witness": "",
      "copy_text": "To shatter limbs! pulp, tear, and blast",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:rude->rough",
@@ -264,7 +264,7 @@
      "witness": "rough",
      "copy_text": "Belovèd soldiers who love rude life and breath",
      "witness_text": "Belovèd soldiers who love rough life and breath",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:black,->mouth",
@@ -274,7 +274,7 @@
      "witness": "mouth",
      "copy_text": "Oped, black, gushing mouth, fallen head,",
      "witness_text": "Oped mouth gushing, fallen head,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:mouth,->",
@@ -284,7 +284,7 @@
      "witness": "",
      "copy_text": "Oped, black, gushing mouth, fallen head,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:Failing->Lessening",
@@ -294,7 +294,7 @@
      "witness": "Lessening",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:held->",
@@ -304,7 +304,7 @@
      "witness": "",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->clammed",
@@ -314,7 +314,7 @@
      "witness": "clammed",
      "copy_text": "Failing pressure of a held hand shrunk and stony,",
      "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "18:still->yet",
@@ -324,7 +324,7 @@
      "witness": "yet",
      "copy_text": "Was there grief once? Grief still is mine.",
      "witness_text": "Was there grief once? Grief yet is mine.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -332,7 +332,398 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "2:still->yet",
+   "category": "version",
+   "copy": "still",
+   "witness_reading": "yet",
+   "copy_text": "Was there grief once? Grief still is mine.",
+   "witness_text": "Was there grief once? grief yet is mine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "None:->grief, more",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "grief, more",
+   "copy_text": "More joy, more grief than love of thee and thine.",
+   "witness_text": "More grief, more joy, than love of thee and thine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "4:more grief->",
+   "category": "version",
+   "copy": "more grief",
+   "witness_reading": "",
+   "copy_text": "More joy, more grief than love of thee and thine.",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "8:brothers->",
+   "category": "version",
+   "copy": "brothers",
+   "witness_reading": "",
+   "copy_text": "As whose children, brothers we are and one.",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "8:and->brethren:",
+   "category": "version",
+   "copy": "and",
+   "witness_reading": "brethren:",
+   "copy_text": "As whose children, brothers we are and one.",
+   "witness_text": "As whose children we are brethren: one.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "10:and->",
+   "category": "version",
+   "copy": "and",
+   "witness_reading": "",
+   "copy_text": "To shatter limbs! pulp, tear, and blast",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "11:rude->rough",
+   "category": "version",
+   "copy": "rude",
+   "witness_reading": "rough",
+   "copy_text": "Belovèd soldiers who love rude life and breath",
+   "witness_text": "Beloved soldiers who love rough life and breath",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "14:black,->mouth",
+   "category": "version",
+   "copy": "black,",
+   "witness_reading": "mouth",
+   "copy_text": "Oped, black, gushing mouth, fallen head,",
+   "witness_text": "Oped mouth gushing, fallen head,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "14:mouth,->",
+   "category": "version",
+   "copy": "mouth,",
+   "witness_reading": "",
+   "copy_text": "Oped, black, gushing mouth, fallen head,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "15:Failing->Lessening",
+   "category": "version",
+   "copy": "Failing",
+   "witness_reading": "Lessening",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "15:held->",
+   "category": "version",
+   "copy": "held",
+   "witness_reading": "",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "None:->clammed,",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "clammed,",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "Lessening pressure of a hand shrunk, clammed, and stony!",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9546#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=All%2C%20all%2C%20my%20joy%2C%20my%20grief%2C%20my%20love%2C%20are%20thine%21&occurrence=1",
+   "difference": "18:still->yet",
+   "category": "version",
+   "copy": "still",
+   "witness_reading": "yet",
+   "copy_text": "Was there grief once? Grief still is mine.",
+   "witness_text": "Was there grief once? grief yet is mine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "2:still->yet",
+   "category": "version",
+   "copy": "still",
+   "witness_reading": "yet",
+   "copy_text": "Was there grief once? Grief still is mine.",
+   "witness_text": "Was there grief once? Grief yet is mine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "None:->grief, more",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "grief, more",
+   "copy_text": "More joy, more grief than love of thee and thine.",
+   "witness_text": "More grief, more joy, than love of thee and thine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "4:more grief->",
+   "category": "version",
+   "copy": "more grief",
+   "witness_reading": "",
+   "copy_text": "More joy, more grief than love of thee and thine.",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "8:brothers->",
+   "category": "version",
+   "copy": "brothers",
+   "witness_reading": "",
+   "copy_text": "As whose children, brothers we are and one.",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "8:and->brethren:",
+   "category": "version",
+   "copy": "and",
+   "witness_reading": "brethren:",
+   "copy_text": "As whose children, brothers we are and one.",
+   "witness_text": "As whose children we are brethren: one.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "10:and->",
+   "category": "version",
+   "copy": "and",
+   "witness_reading": "",
+   "copy_text": "To shatter limbs! pulp, tear, and blast",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "11:rude->rough",
+   "category": "version",
+   "copy": "rude",
+   "witness_reading": "rough",
+   "copy_text": "Belovèd soldiers who love rude life and breath",
+   "witness_text": "Belovèd soldiers who love rough life and breath",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "14:black,->mouth",
+   "category": "version",
+   "copy": "black,",
+   "witness_reading": "mouth",
+   "copy_text": "Oped, black, gushing mouth, fallen head,",
+   "witness_text": "Oped mouth gushing, fallen head,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "14:mouth,->",
+   "category": "version",
+   "copy": "mouth,",
+   "witness_reading": "",
+   "copy_text": "Oped, black, gushing mouth, fallen head,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "15:Failing->Lessening",
+   "category": "version",
+   "copy": "Failing",
+   "witness_reading": "Lessening",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "15:held->",
+   "category": "version",
+   "copy": "held",
+   "witness_reading": "",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "None:->clammed",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "clammed",
+   "copy_text": "Failing pressure of a held hand shrunk and stony,",
+   "witness_text": "Lessening pressure of a hand, shrunk, clammed and stony!",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Was%20there%20love%20once%3F%20I%20have%20forgotten%20her.&end=_Robert%20Nichols_&occurrence=1&end_occurrence=1",
+   "difference": "18:still->yet",
+   "category": "version",
+   "copy": "still",
+   "witness_reading": "yet",
+   "copy_text": "Was there grief once? Grief still is mine.",
+   "witness_text": "Was there grief once? Grief yet is mine.",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

@@ -16,6 +16,10 @@
   "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
   "title": "Sally in our Alley",
   "title_source": "editor",
+  "outside_span": {
+   "before": 1,
+   "after": 0
+  },
   "page_qualities": [
    4,
    4
@@ -53,7 +57,7 @@
      "witness": "There is no",
      "copy_text": "There’s ne’er a lady in the land",
      "witness_text": "There is no lady in the land",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:That’s->Is",
@@ -63,7 +67,7 @@
      "witness": "Is",
      "copy_text": "That’s half so sweet as Sally;",
      "witness_text": "Is half so sweet as Sally;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:them;->’em;",
@@ -73,7 +77,7 @@
      "witness": "’em;",
      "copy_text": "And through the streets does cry them;",
      "witness_text": "And through the streets does cry ’em;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:them:->’em:",
@@ -83,7 +87,7 @@
      "witness": "’em:",
      "copy_text": "To such as please to buy them:",
      "witness_text": "To such as please to buy ’em:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
@@ -93,7 +97,7 @@
      "witness": "folks could ne’er beget So sweet",
      "copy_text": "But sure such folk can have no part",
      "witness_text": "But sure such folks could ne’er beget",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:long as he will,->his bellyful,",
@@ -103,7 +107,7 @@
      "witness": "his bellyful,",
      "copy_text": "But let him bang long as he will,",
      "witness_text": "But let him bang his bellyful,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:are->that’s",
@@ -113,7 +117,7 @@
      "witness": "that’s",
      "copy_text": "Of all the days are in the week,",
      "witness_text": "Of all the days that’s in the week",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:and->it",
@@ -123,7 +127,7 @@
      "witness": "it",
      "copy_text": "I’ll hoard it up, and, box and all,",
      "witness_text": "I’ll hoard it up, and box it all,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:unto->it to",
@@ -133,7 +137,7 @@
      "witness": "it to",
      "copy_text": "I’ll give unto my honey:",
      "witness_text": "I’ll give it to my honey:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:pounds,->pound,",
@@ -143,7 +147,7 @@
      "witness": "pound,",
      "copy_text": "I would it were ten thousand pounds,",
      "witness_text": "I would it were ten thousand pound,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "51:she->her,",
@@ -153,7 +157,7 @@
      "witness": "her,",
      "copy_text": "And but for she I’d better be",
      "witness_text": "And, but for her, I’d better be",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "54:Oh,->O,",
@@ -163,7 +167,7 @@
      "witness": "O,",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O, then I’ll marry Sally;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->O, then we’ll wed,",
@@ -173,7 +177,7 @@
      "witness": "O, then we’ll wed,",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O, then we’ll wed, and then we’ll bed—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:how happily->",
@@ -183,7 +187,7 @@
      "witness": "",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:live,->bed",
@@ -193,7 +197,7 @@
      "witness": "bed",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "O, then we’ll wed, and then we’ll bed—",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -224,7 +228,7 @@
      "witness": "There is no",
      "copy_text": "There’s ne’er a lady in the land",
      "witness_text": "There is no lady in the land",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:That’s->Is",
@@ -234,7 +238,7 @@
      "witness": "Is",
      "copy_text": "That’s half so sweet as Sally;",
      "witness_text": "Is half so sweet as Sally;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:them;->’em;",
@@ -244,7 +248,7 @@
      "witness": "’em;",
      "copy_text": "And through the streets does cry them;",
      "witness_text": "And through the streets does cry ’em;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:them:->’em;",
@@ -254,7 +258,7 @@
      "witness": "’em;",
      "copy_text": "To such as please to buy them:",
      "witness_text": "To such as please to buy ’em;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
@@ -264,7 +268,7 @@
      "witness": "folks could ne’er beget So sweet",
      "copy_text": "But sure such folk can have no part",
      "witness_text": "But sure such folks could ne’er beget",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:long as he will,->his bellyful,",
@@ -274,7 +278,7 @@
      "witness": "his bellyful,",
      "copy_text": "But let him bang long as he will,",
      "witness_text": "But let him bang his bellyful,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:are->that’s",
@@ -284,7 +288,7 @@
      "witness": "that’s",
      "copy_text": "Of all the days are in the week,",
      "witness_text": "Of all the days that’s in the week",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:and->it",
@@ -294,7 +298,7 @@
      "witness": "it",
      "copy_text": "I’ll hoard it up, and, box and all,",
      "witness_text": "I’ll hoard it up, and box it all,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:unto->it to",
@@ -304,7 +308,7 @@
      "witness": "it to",
      "copy_text": "I’ll give unto my honey:",
      "witness_text": "I’ll give it to my honey:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:pounds,->pound,",
@@ -314,7 +318,7 @@
      "witness": "pound,",
      "copy_text": "I would it were ten thousand pounds,",
      "witness_text": "I would it were ten thousand pound,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "51:she->her,",
@@ -324,7 +328,7 @@
      "witness": "her,",
      "copy_text": "And but for she I’d better be",
      "witness_text": "And, but for her, I’d better be",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "54:Oh,->O",
@@ -334,7 +338,7 @@
      "witness": "O",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O then I’ll marry Sally,—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->O then we’ll wed,",
@@ -344,7 +348,7 @@
      "witness": "O then we’ll wed,",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O then we’ll wed, and then we’ll bed,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:how happily->",
@@ -354,7 +358,7 @@
      "witness": "",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:live,->bed,",
@@ -364,7 +368,7 @@
      "witness": "bed,",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "O then we’ll wed, and then we’ll bed,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -395,7 +399,7 @@
      "witness": "There is no",
      "copy_text": "There’s ne’er a lady in the land",
      "witness_text": "There is no lady in the land",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:That’s->Is",
@@ -405,7 +409,7 @@
      "witness": "Is",
      "copy_text": "That’s half so sweet as Sally;",
      "witness_text": "Is half so sweet as Sally;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:them;->’em;",
@@ -415,7 +419,7 @@
      "witness": "’em;",
      "copy_text": "And through the streets does cry them;",
      "witness_text": "And through the streets does cry ’em;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "12:them:->’em;",
@@ -425,7 +429,7 @@
      "witness": "’em;",
      "copy_text": "To such as please to buy them:",
      "witness_text": "To such as please to buy ’em;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:folk can have no part In such->folks could ne’er beget So sweet",
@@ -435,7 +439,7 @@
      "witness": "folks could ne’er beget So sweet",
      "copy_text": "But sure such folk can have no part",
      "witness_text": "But sure such folks could ne’er beget",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:long as he will,->his bellyful,",
@@ -445,7 +449,7 @@
      "witness": "his bellyful,",
      "copy_text": "But let him bang long as he will,",
      "witness_text": "But let him bang his bellyful,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:are->that’s",
@@ -455,7 +459,7 @@
      "witness": "that’s",
      "copy_text": "Of all the days are in the week,",
      "witness_text": "Of all the days that’s in the week",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:and->it",
@@ -465,7 +469,7 @@
      "witness": "it",
      "copy_text": "I’ll hoard it up, and, box and all,",
      "witness_text": "I’ll hoard it up, and box it all,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:unto->it to",
@@ -475,7 +479,7 @@
      "witness": "it to",
      "copy_text": "I’ll give unto my honey:",
      "witness_text": "I’ll give it to my honey:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:pounds,->pound,",
@@ -485,7 +489,7 @@
      "witness": "pound,",
      "copy_text": "I would it were ten thousand pounds,",
      "witness_text": "I would it were ten thousand pound,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "51:she->her,",
@@ -495,7 +499,7 @@
      "witness": "her,",
      "copy_text": "And but for she I’d better be",
      "witness_text": "And, but for her, I’d better be",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "54:Oh,->O,",
@@ -505,7 +509,7 @@
      "witness": "O,",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O, then I’ll marry Sally;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->O, then we’ll wed,",
@@ -515,7 +519,7 @@
      "witness": "O, then we’ll wed,",
      "copy_text": "Oh, then I’ll marry Sally,",
      "witness_text": "O, then we’ll wed, and then we’ll bed -",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:how happily->",
@@ -525,7 +529,7 @@
      "witness": "",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:live,->bed",
@@ -535,7 +539,7 @@
      "witness": "bed",
      "copy_text": "And then how happily we’ll live,",
      "witness_text": "O, then we’ll wed, and then we’ll bed -",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -543,7 +547,683 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "5:There’s ne’er a->There is no",
+   "category": "check-scan",
+   "copy": "There’s ne’er a",
+   "witness_reading": "There is no",
+   "copy_text": "There’s ne’er a lady in the land",
+   "witness_text": "There is no lady in the land",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "6:That’s->Is",
+   "category": "check-scan",
+   "copy": "That’s",
+   "witness_reading": "Is",
+   "copy_text": "That’s half so sweet as Sally;",
+   "witness_text": "Is half so sweet as Sally;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "10:them;->’em;",
+   "category": "check-scan",
+   "copy": "them;",
+   "witness_reading": "’em;",
+   "copy_text": "And through the streets does cry them;",
+   "witness_text": "And through the streets does cry ’em;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "12:them:->’em:",
+   "category": "variant",
+   "copy": "them:",
+   "witness_reading": "’em:",
+   "copy_text": "To such as please to buy them:",
+   "witness_text": "To such as please to buy ’em:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "13:folk can have no part In such->folks could ne’er beget So sweet",
+   "category": "check-scan",
+   "copy": "folk can have no part In such",
+   "witness_reading": "folks could ne’er beget So sweet",
+   "copy_text": "But sure such folk can have no part",
+   "witness_text": "But sure such folks could ne’er beget",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "21:long as he will,->his bellyful,",
+   "category": "check-scan",
+   "copy": "long as he will,",
+   "witness_reading": "his bellyful,",
+   "copy_text": "But let him bang long as he will,",
+   "witness_text": "But let him bang his bellyful,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "25:are->that’s",
+   "category": "check-scan",
+   "copy": "are",
+   "witness_reading": "that’s",
+   "copy_text": "Of all the days are in the week,",
+   "witness_text": "Of all the days that’s in the week",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "43:and->it",
+   "category": "check-scan",
+   "copy": "and",
+   "witness_reading": "it",
+   "copy_text": "I’ll hoard it up, and, box and all,",
+   "witness_text": "I’ll hoard it up, and box it all,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "44:unto->it to",
+   "category": "check-scan",
+   "copy": "unto",
+   "witness_reading": "it to",
+   "copy_text": "I’ll give unto my honey:",
+   "witness_text": "I’ll give it to my honey:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "45:pounds,->pound,",
+   "category": "check-scan",
+   "copy": "pounds,",
+   "witness_reading": "pound,",
+   "copy_text": "I would it were ten thousand pounds,",
+   "witness_text": "I would it were ten thousand pound,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "51:she->her,",
+   "category": "check-scan",
+   "copy": "she",
+   "witness_reading": "her,",
+   "copy_text": "And but for she I’d better be",
+   "witness_text": "And, but for her, I’d better be",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "54:Oh,->O,",
+   "category": "variant",
+   "copy": "Oh,",
+   "witness_reading": "O,",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O, then I’ll marry Sally;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "None:->O, then we’ll wed,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "O, then we’ll wed,",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O, then we’ll wed, and then we’ll bed—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "55:how happily->",
+   "category": "check-scan",
+   "copy": "how happily",
+   "witness_reading": "",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "55:live,->bed",
+   "category": "variant",
+   "copy": "live,",
+   "witness_reading": "bed",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "O, then we’ll wed, and then we’ll bed—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "5:There’s ne’er a->There is no",
+   "category": "check-scan",
+   "copy": "There’s ne’er a",
+   "witness_reading": "There is no",
+   "copy_text": "There’s ne’er a lady in the land",
+   "witness_text": "There is no lady in the land",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "6:That’s->Is",
+   "category": "check-scan",
+   "copy": "That’s",
+   "witness_reading": "Is",
+   "copy_text": "That’s half so sweet as Sally;",
+   "witness_text": "Is half so sweet as Sally;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "10:them;->’em;",
+   "category": "check-scan",
+   "copy": "them;",
+   "witness_reading": "’em;",
+   "copy_text": "And through the streets does cry them;",
+   "witness_text": "And through the streets does cry ’em;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "12:them:->’em;",
+   "category": "variant",
+   "copy": "them:",
+   "witness_reading": "’em;",
+   "copy_text": "To such as please to buy them:",
+   "witness_text": "To such as please to buy ’em;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "13:folk can have no part In such->folks could ne’er beget So sweet",
+   "category": "check-scan",
+   "copy": "folk can have no part In such",
+   "witness_reading": "folks could ne’er beget So sweet",
+   "copy_text": "But sure such folk can have no part",
+   "witness_text": "But sure such folks could ne’er beget",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "21:long as he will,->his bellyful,",
+   "category": "check-scan",
+   "copy": "long as he will,",
+   "witness_reading": "his bellyful,",
+   "copy_text": "But let him bang long as he will,",
+   "witness_text": "But let him bang his bellyful,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "25:are->that’s",
+   "category": "check-scan",
+   "copy": "are",
+   "witness_reading": "that’s",
+   "copy_text": "Of all the days are in the week,",
+   "witness_text": "Of all the days that’s in the week",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "43:and->it",
+   "category": "check-scan",
+   "copy": "and",
+   "witness_reading": "it",
+   "copy_text": "I’ll hoard it up, and, box and all,",
+   "witness_text": "I’ll hoard it up, and box it all,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "44:unto->it to",
+   "category": "check-scan",
+   "copy": "unto",
+   "witness_reading": "it to",
+   "copy_text": "I’ll give unto my honey:",
+   "witness_text": "I’ll give it to my honey:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "45:pounds,->pound,",
+   "category": "check-scan",
+   "copy": "pounds,",
+   "witness_reading": "pound,",
+   "copy_text": "I would it were ten thousand pounds,",
+   "witness_text": "I would it were ten thousand pound,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "51:she->her,",
+   "category": "check-scan",
+   "copy": "she",
+   "witness_reading": "her,",
+   "copy_text": "And but for she I’d better be",
+   "witness_text": "And, but for her, I’d better be",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "54:Oh,->O",
+   "category": "variant",
+   "copy": "Oh,",
+   "witness_reading": "O",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O then I’ll marry Sally,—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "None:->O then we’ll wed,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "O then we’ll wed,",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O then we’ll wed, and then we’ll bed,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "55:how happily->",
+   "category": "check-scan",
+   "copy": "how happily",
+   "witness_reading": "",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21&occurrence=1",
+   "difference": "55:live,->bed,",
+   "category": "variant",
+   "copy": "live,",
+   "witness_reading": "bed,",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "O then we’ll wed, and then we’ll bed,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "5:There’s ne’er a->There is no",
+   "category": "check-scan",
+   "copy": "There’s ne’er a",
+   "witness_reading": "There is no",
+   "copy_text": "There’s ne’er a lady in the land",
+   "witness_text": "There is no lady in the land",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "6:That’s->Is",
+   "category": "check-scan",
+   "copy": "That’s",
+   "witness_reading": "Is",
+   "copy_text": "That’s half so sweet as Sally;",
+   "witness_text": "Is half so sweet as Sally;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "10:them;->’em;",
+   "category": "check-scan",
+   "copy": "them;",
+   "witness_reading": "’em;",
+   "copy_text": "And through the streets does cry them;",
+   "witness_text": "And through the streets does cry ’em;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "12:them:->’em;",
+   "category": "variant",
+   "copy": "them:",
+   "witness_reading": "’em;",
+   "copy_text": "To such as please to buy them:",
+   "witness_text": "To such as please to buy ’em;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "13:folk can have no part In such->folks could ne’er beget So sweet",
+   "category": "check-scan",
+   "copy": "folk can have no part In such",
+   "witness_reading": "folks could ne’er beget So sweet",
+   "copy_text": "But sure such folk can have no part",
+   "witness_text": "But sure such folks could ne’er beget",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "21:long as he will,->his bellyful,",
+   "category": "check-scan",
+   "copy": "long as he will,",
+   "witness_reading": "his bellyful,",
+   "copy_text": "But let him bang long as he will,",
+   "witness_text": "But let him bang his bellyful,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "25:are->that’s",
+   "category": "check-scan",
+   "copy": "are",
+   "witness_reading": "that’s",
+   "copy_text": "Of all the days are in the week,",
+   "witness_text": "Of all the days that’s in the week",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "43:and->it",
+   "category": "check-scan",
+   "copy": "and",
+   "witness_reading": "it",
+   "copy_text": "I’ll hoard it up, and, box and all,",
+   "witness_text": "I’ll hoard it up, and box it all,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "44:unto->it to",
+   "category": "check-scan",
+   "copy": "unto",
+   "witness_reading": "it to",
+   "copy_text": "I’ll give unto my honey:",
+   "witness_text": "I’ll give it to my honey:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "45:pounds,->pound,",
+   "category": "check-scan",
+   "copy": "pounds,",
+   "witness_reading": "pound,",
+   "copy_text": "I would it were ten thousand pounds,",
+   "witness_text": "I would it were ten thousand pound,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "51:she->her,",
+   "category": "check-scan",
+   "copy": "she",
+   "witness_reading": "her,",
+   "copy_text": "And but for she I’d better be",
+   "witness_text": "And, but for her, I’d better be",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "54:Oh,->O,",
+   "category": "variant",
+   "copy": "Oh,",
+   "witness_reading": "O,",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O, then I’ll marry Sally;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "None:->O, then we’ll wed,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "O, then we’ll wed,",
+   "copy_text": "Oh, then I’ll marry Sally,",
+   "witness_text": "O, then we’ll wed, and then we’ll bed -",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "55:how happily->",
+   "category": "check-scan",
+   "copy": "how happily",
+   "witness_reading": "",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Of%20all%20the%20girls%20that%20are%20so%20smart&end=But%20not%20in%20our%20alley%21",
+   "difference": "55:live,->bed",
+   "category": "variant",
+   "copy": "live,",
+   "witness_reading": "bed",
+   "copy_text": "And then how happily we’ll live,",
+   "witness_text": "O, then we’ll wed, and then we’ll bed -",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Henry Carey, Sally in our Alley (New York, White and Allen, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

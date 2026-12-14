@@ -1,0 +1,20 @@
+Held from canon/imports/leads-american-modern.toml (work id | locator tried | reason). No poem, provenance or excerpt files were left behind.
+
+henry-wadsworth-longfellow/divina-commedia | gutenberg:1365 sonnet span | span ran into the following Agassiz poem; sonnet I only was wanted
+henry-wadsworth-longfellow/the-village-blacksmith | gutenberg:1365 | the copy-text has transcription errors ("bear the bellows"); the DP witnesses (pg:15553 has no edition_year record in sources/editions.toml, pg:9080 has no title-page year) cannot serve as copy-text
+henry-wadsworth-longfellow/the-jewish-cemetery-at-newport | gutenberg:1365 | level 0: non-proofread copy-text, no agreeing independent witness found
+henry-wadsworth-longfellow/the-cross-of-snow | gutenberg:1365 | level 0: same
+wallace-stevens/sunday-morning | Harmonium | duplicate of tracked anthology/poems/wallace-stevens/complacencies-of-the-peignoir-and-late.txt
+wallace-stevens/bantams-in-pine-woods | wikisource:Harmonium (Stevens)/Bantams in Pine-Woods | the WS transcription gives the first line as "chieftain Iffucan..." (drop-cap lost); an agent may not correct text
+ezra-pound/portrait-dune-femme | gutenberg:39783 | level 0: no DP-credited or scan-backed source found, no agreeing witness
+ezra-pound/the-seafarer | gutenberg:50155 | level 0: the only witness disagrees ("Tomb hideth trouble" vs "The blade is laid low"); open difference
+t-s-eliot/the-hollow-men | wikisource:Poems (Eliot, 1926)/The Hollow Men | WS page begins with the date "1925", the Kurtz epigraph and a duplicated title; start anchor cannot be placed on the poem without dropping the epigraphs
+d-h-lawrence/gloire-de-dijon | gutenberg:23394 | PG file is not DP-credited and no witness; Wikisource Look! We Have Come Through page not reached
+robert-frost/the-hill-wife | gutenberg:29345 / 78327 | the work is five parts; the locator took only part I (Loneliness)
+robert-frost/an-old-mans-winter-night | gutenberg:78327 | level 0: three open differences against witnesses
+robert-frost/acquainted-with-the-night | gutenberg:78327 | level 0: no Wikisource mainspace page for Collected Poems (1930) and no agreeing witness
+robert-frost/once-by-the-pacific | gutenberg:78327 | level 0: same
+edwin-arlington-robinson/for-a-dead-lady | gutenberg | The Town Down the River has no Wikisource pages; level 0
+edgar-allan-poe/* (ulalume, the-bells, the-city-in-the-sea, eldorado, israfel, sonnet-to-science, the-sleeper, eulalie, lenore, the-conqueror-worm, dream-land, for-annie, to-one-in-paradise, the-valley-of-unrest, romance, to-my-mother, the-coliseum, fairy-land) | wikisource:The Works of the Late Edgar Allan Poe (1859)/Volume 2/<title> | the pages carry navigation/disambiguation text ("For works with similar titles, see", back arrows, footnote lines) that the spans start or end on; held pending a fix to the WS header handling. Leads exist for all.
+Walt Whitman Song of Myself, Crossing Brooklyn Ferry, Lilacs (numbered sections) | not attempted | inline section numerals are a known unfixed fault
+E. E. Cummings, William Carlos Williams | not attempted | typography untested (hold). Sources seen: WS index "E. E. Cummings - Tulips and Chimneys.pdf" and "Spring and all - William Carlos Williams.djvu" (both in the editions records).

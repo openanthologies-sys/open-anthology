@@ -1,0 +1,307 @@
+{
+ "poem": "henry-wadsworth-longfellow/my-lost-youth",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%E2%80%99&end_occurrence=10",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/henry-wadsworth-longfellow/my-lost-youth.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "My Lost Youth",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1365#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=10",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/3/6/1365/1365-0.txt",
+   "sha256": "3a287516cfd9c35cbfaf02ab8b5305a37bbbf29980f9048c672ac531caeba67d",
+   "excerpt": "sources/excerpts/henry-wadsworth-longfellow/my-lost-youth.2.pg.txt",
+   "source": "pg:1365",
+   "edition": "Henry Wadsworth Longfellow, The Complete Poetical Works of Henry Wadsworth Longfellow (1902)",
+   "family": "pg:1365",
+   "independent": true,
+   "lines": [
+    90,
+    90
+   ],
+   "identical_lines": 60,
+   "accidental_lines": 27,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "13:Hesperides->Hersperides",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Hesperides",
+     "witness": "Hersperides",
+     "copy_text": "And islands that were the Hesperides",
+     "witness_text": "And islands that were the Hersperides",
+     "status": "accepted"
+    },
+    {
+     "key": "39:sea-captains,->captains,",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "sea-captains,",
+     "witness": "captains,",
+     "copy_text": "And the dead sea-captains, as they lay",
+     "witness_text": "And the dead captains, as they lay",
+     "status": "drafted"
+    },
+    {
+     "key": "50:neighbourhoods.->neighborhoods.",
+     "copy_line": 50,
+     "witness_line": 50,
+     "copy": "neighbourhoods.",
+     "witness": "neighborhoods.",
+     "copy_text": "In quiet neighbourhoods.",
+     "witness_text": "In quiet neighborhoods.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:78406#start=Often%20I%20think%20of%20the%20beautiful%20town&end=buried%20side%20by%20side%20in%20the%20cemetery%20on%20Mountjoy.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/4/0/78406/78406-0.txt",
+   "sha256": "367736723b1a83cfc099f128948f1a9d884bdde689f8b29057a682fda55917ad",
+   "excerpt": "sources/excerpts/henry-wadsworth-longfellow/my-lost-youth.3.pg.txt",
+   "source": "pg:78406",
+   "edition": "Henry Wadsworth Longfellow, The poetical works of Henry Wadsworth Longfellow (1889)",
+   "family": "pg:78406",
+   "independent": true,
+   "lines": [
+    90,
+    93
+   ],
+   "identical_lines": 62,
+   "accidental_lines": 26,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "39:sea-captains,->captains,",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "sea-captains,",
+     "witness": "captains,",
+     "copy_text": "And the dead sea-captains, as they lay",
+     "witness_text": "And the dead captains, as they lay",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->This was the engagement between the Enterprise and Boxer off the harbour of Portland, in which both Captains were slain. They were buried side by side in the cemetery on Mountjoy.",
+     "copy_line": null,
+     "witness_line": 91,
+     "copy": "",
+     "witness": "This was the engagement between the Enterprise and Boxer off the harbour of Portland, in which both Captains were slain. They were buried side by side in the cemetery on Mountjoy.",
+     "copy_text": "And the thoughts of youth are long, long thoughts.’",
+     "witness_text": "This was the engagement between the _Enterprise_ and _Boxer_, off",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=8",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/henry-wadsworth-longfellow/my-lost-youth.4.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    90,
+    90
+   ],
+   "identical_lines": 61,
+   "accidental_lines": 26,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "39:sea-captains,->captains,",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "sea-captains,",
+     "witness": "captains,",
+     "copy_text": "And the dead sea-captains, as they lay",
+     "witness_text": "And the dead captains, as they lay",
+     "status": "drafted"
+    },
+    {
+     "key": "50:neighbourhoods.->neighborhoods.",
+     "copy_line": 50,
+     "witness_line": 50,
+     "copy": "neighbourhoods.",
+     "witness": "neighborhoods.",
+     "copy_text": "In quiet neighbourhoods.",
+     "witness_text": "In quiet neighborhoods.",
+     "status": "accepted"
+    },
+    {
+     "key": "73:now->",
+     "copy_line": 73,
+     "witness_line": null,
+     "copy": "now",
+     "witness": "",
+     "copy_text": "Strange to me now are the forms I meet",
+     "witness_text": "",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1365#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=10",
+   "difference": "13:Hesperides->Hersperides",
+   "category": "supported",
+   "copy": "Hesperides",
+   "witness_reading": "Hersperides",
+   "copy_text": "And islands that were the Hesperides",
+   "witness_text": "And islands that were the Hersperides",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:78406, gutenberg:2619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1365#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=10",
+   "difference": "39:sea-captains,->captains,",
+   "category": "check-scan",
+   "copy": "sea-captains,",
+   "witness_reading": "captains,",
+   "copy_text": "And the dead sea-captains, as they lay",
+   "witness_text": "And the dead captains, as they lay",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1365#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=10",
+   "difference": "50:neighbourhoods.->neighborhoods.",
+   "category": "supported",
+   "copy": "neighbourhoods.",
+   "witness_reading": "neighborhoods.",
+   "copy_text": "In quiet neighbourhoods.",
+   "witness_text": "In quiet neighborhoods.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:78406",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:78406#start=Often%20I%20think%20of%20the%20beautiful%20town&end=buried%20side%20by%20side%20in%20the%20cemetery%20on%20Mountjoy.",
+   "difference": "39:sea-captains,->captains,",
+   "category": "check-scan",
+   "copy": "sea-captains,",
+   "witness_reading": "captains,",
+   "copy_text": "And the dead sea-captains, as they lay",
+   "witness_text": "And the dead captains, as they lay",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:78406#start=Often%20I%20think%20of%20the%20beautiful%20town&end=buried%20side%20by%20side%20in%20the%20cemetery%20on%20Mountjoy.",
+   "difference": "None:->This was the engagement between the Enterprise and Boxer off the harbour of Portland, in which both Captains were slain. They were buried side by side in the cemetery on Mountjoy.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "This was the engagement between the Enterprise and Boxer off the harbour of Portland, in which both Captains were slain. They were buried side by side in the cemetery on Mountjoy.",
+   "copy_text": "And the thoughts of youth are long, long thoughts.’",
+   "witness_text": "This was the engagement between the _Enterprise_ and _Boxer_, off",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=8",
+   "difference": "39:sea-captains,->captains,",
+   "category": "check-scan",
+   "copy": "sea-captains,",
+   "witness_reading": "captains,",
+   "copy_text": "And the dead sea-captains, as they lay",
+   "witness_text": "And the dead captains, as they lay",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=8",
+   "difference": "50:neighbourhoods.->neighborhoods.",
+   "category": "supported",
+   "copy": "neighbourhoods.",
+   "witness_reading": "neighborhoods.",
+   "copy_text": "In quiet neighbourhoods.",
+   "witness_text": "In quiet neighborhoods.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:78406",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%22&end_occurrence=8",
+   "difference": "73:now->",
+   "category": "supported",
+   "copy": "now",
+   "witness_reading": "",
+   "copy_text": "Strange to me now are the forms I meet",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1365, gutenberg:78406",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

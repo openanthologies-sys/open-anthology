@@ -53,7 +53,7 @@
      "witness": "news",
      "copy_text": "_I got my views from the Chinese plate!_)",
      "witness_text": "I got my news from the Chinese plate!)",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:the->",
@@ -63,7 +63,7 @@
      "witness": "",
      "copy_text": "They found no trace of the dog or cat;",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "31:the->that",
@@ -73,7 +73,7 @@
      "witness": "that",
      "copy_text": "That burglars stole the pair away!",
      "witness_text": "That burglars stole that pair away!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:the->",
@@ -83,7 +83,7 @@
      "witness": "",
      "copy_text": "But the truth about the cat and the pup",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -91,7 +91,68 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=The%20gingham%20dog%20and%20the%20calico%20cat&end=And%20that%20is%20how%20I%20came%20to%20know.%29",
+   "difference": "27:views->news",
+   "category": "variant",
+   "copy": "views",
+   "witness_reading": "news",
+   "copy_text": "_I got my views from the Chinese plate!_)",
+   "witness_text": "I got my news from the Chinese plate!)",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=The%20gingham%20dog%20and%20the%20calico%20cat&end=And%20that%20is%20how%20I%20came%20to%20know.%29",
+   "difference": "29:the->",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "",
+   "copy_text": "They found no trace of the dog or cat;",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=The%20gingham%20dog%20and%20the%20calico%20cat&end=And%20that%20is%20how%20I%20came%20to%20know.%29",
+   "difference": "31:the->that",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "that",
+   "copy_text": "That burglars stole the pair away!",
+   "witness_text": "That burglars stole that pair away!",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=The%20gingham%20dog%20and%20the%20calico%20cat&end=And%20that%20is%20how%20I%20came%20to%20know.%29",
+   "difference": "32:the->",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "",
+   "copy_text": "But the truth about the cat and the pup",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

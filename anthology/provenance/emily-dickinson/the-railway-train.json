@@ -1,12 +1,12 @@
 {
  "poem": "emily-dickinson/the-railway-train",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Poems: Second Series (Dickinson)/The Railway Train@15378342#start=I%20LIKE%20to%20see%20it%20lap%20the%20miles%2C&end=At%20its%20own%20stable%20door.",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378342&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "d1ee1095ba98f26ac32bacb57e09e14b7e0632afc0f59bc6790f7a98dfda756c",
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/emily-dickinson/the-railway-train.1.ws.html",
   "source": "ws:Emily Dickinson Poems - second series (1891).djvu",
   "edition": "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)",
@@ -39,8 +39,8 @@
     16,
     16
    ],
-   "identical_lines": 15,
-   "accidental_lines": 1,
+   "identical_lines": 16,
+   "accidental_lines": 0,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true

@@ -1,0 +1,43 @@
+{
+ "poem": "john-clare/the-nightingales-nest",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Rural Muse/The Nightingale's Nest@15720458#start=Up%20this%20green%20woodland-ride%20let%27s%20softly%20rove%2C&end=As%20the%20old%20woodland%27s%20legacy%20of%20song.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15720458&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "771e51f466a2a21ada89b8d2afe1fd2f6959f252fa8e89370bf84ca948ee7942",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/john-clare/the-nightingales-nest.1.ws.html",
+  "source": "ws:The rural muse, poems by John Clare.pdf",
+  "edition": "John Clare, The Rural Muse (London, 1835)",
+  "edition_year": 1835,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_rural_muse,_poems_by_John_Clare.pdf&oldid=15713999 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The rural muse, poems by John Clare.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Nightingale’s Nest",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The rural muse, poems by John Clare.pdf/42",
+   "Page:The rural muse, poems by John Clare.pdf/43",
+   "Page:The rural muse, poems by John Clare.pdf/44",
+   "Page:The rural muse, poems by John Clare.pdf/45"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Rural+Muse%2FThe+Nightingale%27s+Nest&oldid=15720458"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

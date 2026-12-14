@@ -1,0 +1,42 @@
+{
+ "poem": "william-blake/nurses-song-songs-of-experience",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Experience/Nurse's Song@16427516#start=When%20the%20voices%20of%20children%20are%20heard%20on%20the%20green&end=And%20your%20winter%20and%20night%20in%20disguise.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427516&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "29d76e048aaedba2ba8c52bd3d037416a6daa7e0614fd66793a93d5270eb64e5",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-blake/nurses-song-songs-of-experience.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Nurse's Song (Songs of Experience)",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/38"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FNurse%27s+Song&oldid=16427516"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:2619#first=When%20the%20voices%20of%20children%20are%20heard%20on%20the%20green",
+   "error": "PG #2619: no poem starting like 'When the voices of children are heard on the green'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

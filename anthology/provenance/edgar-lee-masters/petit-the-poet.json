@@ -1,0 +1,55 @@
+{
+ "poem": "edgar-lee-masters/petit-the-poet",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:edgar-lee-masters_spoon-river-anthology#petit-the-poet?file=text%2Fspoon-river-anthology.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/edgar-lee-masters_spoon-river-anthology/master/src/epub/text/spoon-river-anthology.xhtml",
+  "sha256": "357df859aec36a3b30ac6aa2c47d077484fb1039ade955fb72ba22afe2558724",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edgar-lee-masters/petit-the-poet.1.se.xml",
+  "source": "se:edgar-lee-masters_spoon-river-anthology",
+  "edition": "Edgar Lee Masters, Spoon River Anthology (New York, The Macmillan Company, 1915; the 1916 printing scanned by the Internet Archive), as corrected by Standard Ebooks",
+  "edition_year": 1916,
+  "edition_evidence": "https://archive.org/details/spoonriveranthol021mast (Internet Archive record: publisher New York, The Macmillan company; date 1916; named in the SE content.opf dc:source)",
+  "family": "se:edgar-lee-masters_spoon-river-anthology",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Petit, the Poet",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://web.archive.org/web/20080723131115/http://spoonriveranthology.net/spoon/river/originalOrder/",
+   "https://archive.org/details/spoonriveranthol021mast"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=Seeds%20in%20a%20dry%20pod%2C%20tick%2C%20tick%2C%20tick%2C&end=While%20Homer%20and%20Whitman%20roared%20in%20the%20pines%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/edgar-lee-masters/petit-the-poet.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:58992"
+ ]
+}

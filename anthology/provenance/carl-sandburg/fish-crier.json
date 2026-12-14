@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/fish-crier",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Fish Crier@10083642#start=I%20know%20a%20Jew%20fish%20crier%20down%20on%20Maxwell%20Street%20with%20a%20voice%20like%20a%20north%20wind%20blowing%20over%20corn%20stubble%20in%20January.&end=His%20face%20is%20that%20of%20a%20man%20terribly%20glad%20to%20be%20selling%20fish%2C%20terribly%20glad%20that%20God%20made%20fish%2C%20and%20customers%20to%20whom%20he%20may%20call%20his%20wares%20from%20a%20pushcart.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10083642&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9cbfc706510b09ffac5155d364758a890c5b348b6082fae232836afb86d5ec77",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/fish-crier.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Fish Crier",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/36"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FFish+Crier&oldid=10083642"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

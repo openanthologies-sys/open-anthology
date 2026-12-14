@@ -1,0 +1,30 @@
+{
+ "poem": "william-butler-yeats/the-song-of-wandering-aengus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:32233#start=I%20went%20out%20to%20the%20hazel%20wood%2C&end=The%20golden%20apples%20of%20the%20sun.&title=THE%20SONG%20OF%20WANDERING%20AENGUS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/2/2/3/32233/32233-8.txt",
+  "sha256": "f008a30daeeaf63a4605de03e4b91a4091b5eae4cd4f46e0c6414a4030ae458e",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/the-song-of-wandering-aengus.1.pg.txt",
+  "source": "pg:32233",
+  "edition": "W. B. Yeats, The Wind Among the Reeds (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #32233 transcribed title page (lines copied): Produced by Meredith Bach and the Online Distributed / Proofreading Team at https://www.pgdp.net (This file was / produced from images generously made available by The / Internet Archive/American Libraries.) / The Wind Among the Reeds / _The_ WIND AMONG / THE REEDS / _By_ / WILLIAM BUTLER YEATS / LONDON · ELKIN MATHEWS",
+  "family": "pg:32233",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "The Song of Wandering Aengus",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

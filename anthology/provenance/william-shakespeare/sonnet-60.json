@@ -1,0 +1,105 @@
+{
+ "poem": "william-shakespeare/sonnet-60",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:william-shakespeare_poetry#sonnet-60?file=text%2Fsonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml",
+  "sha256": "96eff6fd4b0d05f7ccfba4d33a8b75e2aa1f8834442e43fd9a05097101f588fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-shakespeare/sonnet-60.1.se.xml",
+  "source": "se:william-shakespeare_poetry",
+  "edition": "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+  "edition_year": 1887,
+  "edition_evidence": "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)",
+  "family": "pg:100",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Sonnet 60",
+  "title_source": "editor",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/100",
+   "https://catalog.hathitrust.org/Record/004135080"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Like%20as%20the%20waves%20make%20towards%20the%20pebbled%20shore&end=Praising%20Thy%20worth%2C%20despite%20his%20cruel%20hand.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-60.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 6,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=Like%20as%20the%20waves%20make%20towards%20the%20pebbled%20shore%2C&end=Do%20not%20so%20much%20as%20my%20poor%20name%20rehearse%2C",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-60.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    14,
+    25
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->No longer mourn for me when I am dead, Than you shall hear the surly, sullen bell Give warning to the world that I am fled From this vile world, with vilest worms to dwell: Nay, if you read this line, remember not The hand that writ it; for I love you so, That I in your sweet thoughts would be forgot, If thinking on me then should make you woe. O, if (I say) you look upon this verse, When I perhaps compounded am with clay, Do not so much as my poor name rehearse,",
+     "copy_line": null,
+     "witness_line": 15,
+     "copy": "",
+     "witness": "No longer mourn for me when I am dead, Than you shall hear the surly, sullen bell Give warning to the world that I am fled From this vile world, with vilest worms to dwell: Nay, if you read this line, remember not The hand that writ it; for I love you so, That I in your sweet thoughts would be forgot, If thinking on me then should make you woe. O, if (I say) you look upon this verse, When I perhaps compounded am with clay, Do not so much as my poor name rehearse,",
+     "copy_text": "Praising thy worth, despite his cruel hand.",
+     "witness_text": "No longer mourn for me when I am dead,",
+     "status": "drafted"
+    }
+   ],
+   "span_cut": {
+    "after": 3
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Like%20as%20the%20waves%20make%20towards%20the%20pebbled%20shore%2C&end=Do%20not%20so%20much%20as%20my%20poor%20name%20rehearse%2C",
+   "difference": "None:->No longer mourn for me when I am dead, Than you shall hear the surly, sullen bell Give warning to the world that I am fled From this vile world, with vilest worms to dwell: Nay, if you read this line, remember not The hand that writ it; for I love you so, That I in your sweet thoughts would be forgot, If thinking on me then should make you woe. O, if (I say) you look upon this verse, When I perhaps compounded am with clay, Do not so much as my poor name rehearse,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "No longer mourn for me when I am dead, Than you shall hear the surly, sullen bell Give warning to the world that I am fled From this vile world, with vilest worms to dwell: Nay, if you read this line, remember not The hand that writ it; for I love you so, That I in your sweet thoughts would be forgot, If thinking on me then should make you woe. O, if (I say) you look upon this verse, When I perhaps compounded am with clay, Do not so much as my poor name rehearse,",
+   "copy_text": "Praising thy worth, despite his cruel hand.",
+   "witness_text": "No longer mourn for me when I am dead,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:19221"
+ ]
+}

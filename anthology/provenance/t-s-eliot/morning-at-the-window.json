@@ -1,0 +1,71 @@
+{
+ "poem": "t-s-eliot/morning-at-the-window",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:1459#start=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C&end=And%20vanishes%20along%20the%20level%20of%20the%20roofs.&title=Morning%20at%20the%20Window",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/5/1459/1459-0.txt",
+  "sha256": "df90391c3117b14f8d0b7dcd8f6f40aef2abacd38cecc201e1aa84451bc42ce1",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/t-s-eliot/morning-at-the-window.1.pg.txt",
+  "source": "pg:1459",
+  "edition": "T. S. Eliot, Prufrock and Other Observations (1917)",
+  "edition_year": 1917,
+  "edition_evidence": "wikidata:Q3924786 P577 (Prufrock and Other Observations); PG #1459 prints no title-page year",
+  "family": "pg:1459",
+  "proofread": "",
+  "title": "Morning at the Window",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1567#start=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C&end=And%20vanishes%20along%20the%20level%20of%20the%20roofs.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/5/6/1567/1567-0.txt",
+   "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
+   "excerpt": "sources/excerpts/t-s-eliot/morning-at-the-window.2.pg.txt",
+   "source": "pg:1567",
+   "edition": "T. S. Eliot, Poems (1920)",
+   "family": "pg:1567",
+   "independent": true,
+   "lines": [
+    9,
+    9
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:58992#start=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C&end=And%20vanishes%20along%20the%20level%20of%20the%20roofs.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/t-s-eliot/morning-at-the-window.3.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    9,
+    9
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:1567, pg:58992)"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "poem": "julia-ward-howe/battle-hymn-of-the-republic",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Atlantic Monthly/Battle Hymn of the Republic@13848003#start=Mine%20eyes%20have%20seen%20the%20glory%20of%20the%20coming%20of%20the%20Lord%3A&end=While%20God%20is%20marching%20on.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13848003&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d8a396f6b6a18c38bfaea52f3563ccebc7c776819c941cb85881cf70e00ed847",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/julia-ward-howe/battle-hymn-of-the-republic.1.ws.html",
+  "source": "ws:Battle Hymn of the Republic.jpg",
+  "edition": "Julia Ward Howe, 'Battle Hymn of the Republic', The Atlantic Monthly, 1862 (Wikisource page scan Battle Hymn of the Republic.jpg)",
+  "edition_year": 1862,
+  "edition_evidence": "https://en.wikisource.org/wiki/The_Atlantic_Monthly/Battle_Hymn_of_the_Republic (page header: The Atlantic Monthly (1862), Battle Hymn of the Republic by Julia Ward Howe); first-publication year also wikidata:Q583210 P577 = 1862",
+  "family": "ws:Battle Hymn of the Republic.jpg",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Battle Hymn of the Republic",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Battle Hymn of the Republic.jpg"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Atlantic+Monthly%2FBattle+Hymn+of+the+Republic&oldid=13848003"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

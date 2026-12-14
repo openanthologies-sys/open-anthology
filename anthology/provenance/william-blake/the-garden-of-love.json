@@ -1,0 +1,37 @@
+{
+ "poem": "william-blake/the-garden-of-love",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Experience/The Garden of Love@16427536#start=I%20went%20to%20the%20Garden%20of%20Love%2C&end=And%20binding%20with%20briars%20my%20joys%20%26%20desires.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427536&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "852bd135f1c9b17d9ecfb8ca5a3a81f854a3d1cab3183f3342a743870e8b1504",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-blake/the-garden-of-love.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Garden of Love",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/44"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Experience%2FThe+Garden+of+Love&oldid=16427536"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

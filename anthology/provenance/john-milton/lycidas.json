@@ -16,6 +16,10 @@
   "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
   "title": "Lycidas",
   "title_source": "source heading",
+  "outside_span": {
+   "before": 4,
+   "after": 0
+  },
   "page_qualities": [
    4,
    4,
@@ -50,7 +54,7 @@
     193
    ],
    "identical_lines": 177,
-   "accidental_lines": 11,
+   "accidental_lines": 12,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -84,16 +88,6 @@
      "status": "accepted"
     },
     {
-     "key": "127:contagian->contagion",
-     "copy_line": 127,
-     "witness_line": 127,
-     "copy": "contagian",
-     "witness": "contagion",
-     "copy_text": "Rot inwardly and foul contagian spread:",
-     "witness_text": "Rot inwardly, and foul contagion spread:",
-     "status": "accepted"
-    },
-    {
      "key": "155:they->thy",
      "copy_line": 155,
      "witness_line": 155,
@@ -121,7 +115,7 @@
     193
    ],
    "identical_lines": 27,
-   "accidental_lines": 102,
+   "accidental_lines": 103,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -552,16 +546,6 @@
      "witness": "faithful",
      "copy_text": "That to the faithfull Herdmans art belongs!",
      "witness_text": "That to the faithful herdman’s art belongs!",
-     "status": "accepted"
-    },
-    {
-     "key": "127:contagian->contagion",
-     "copy_line": 127,
-     "witness_line": 127,
-     "copy": "contagian",
-     "witness": "contagion",
-     "copy_text": "Rot inwardly and foul contagian spread:",
-     "witness_text": "Rot inwardly, and foul contagion spread:",
      "status": "accepted"
     },
     {

@@ -1,0 +1,41 @@
+{
+ "poem": "samuel-taylor-coleridge/the-eolian-harp",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sibylline Leaves (Coleridge)/The Eolian Harp@10272894#start=My%20pensive%20Sara%21%20thy%20soft%20cheek%20reclined&end=Peace%2C%20and%20this%20Cot%2C%20and%20Thee%2C%20heart-honor%27d%20Maid%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10272894&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c1603a4cf27b10692ee3e45c1e1780cc46f348040117b876f5f7631cc0eed315",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/the-eolian-harp.1.ws.html",
+  "source": "ws:Sibylline Leaves (Coleridge).djvu",
+  "edition": "Samuel Taylor Coleridge, Sibylline Leaves: a collection of poems (London, Rest Fenner, 1817)",
+  "edition_year": 1817,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sibylline_Leaves_(Coleridge).djvu&oldid=11215874 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sibylline Leaves (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Eolian Harp",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Sibylline Leaves (Coleridge).djvu/197",
+   "Page:Sibylline Leaves (Coleridge).djvu/198",
+   "Page:Sibylline Leaves (Coleridge).djvu/199"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sibylline+Leaves+%28Coleridge%29%2FThe+Eolian+Harp&oldid=10272894"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

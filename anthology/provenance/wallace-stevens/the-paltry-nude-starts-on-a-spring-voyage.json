@@ -1,0 +1,40 @@
+{
+ "poem": "wallace-stevens/the-paltry-nude-starts-on-a-spring-voyage",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/The Paltry Nude Starts on a Spring Voyage@13706540#start=But%20not%20on%20a%20shell%2C%20she%20starts%2C&end=Upon%20her%20irretrievable%20way.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13706540&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4f3884e959e36e2d0ea3f3920a6c87c63f9a30b9f37a031aba66a4d23a22a6a4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wallace-stevens/the-paltry-nude-starts-on-a-spring-voyage.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Paltry Nude Starts on a Spring Voyage",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/16",
+   "Page:Harmonium - Wallace Stevens.djvu/17"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FThe+Paltry+Nude+Starts+on+a+Spring+Voyage&oldid=13706540"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

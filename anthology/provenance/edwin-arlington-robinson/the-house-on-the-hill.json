@@ -1,0 +1,59 @@
+{
+ "poem": "edwin-arlington-robinson/the-house-on-the-hill",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Children of the Night (1921)/The House on the Hill@10801957#start=They%20are%20all%20gone%20away%2C&end=Public%20domainPublic%20domainfalsefalse&occurrence=1",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10801957&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6c032652f5540768432c74e54dc570c61cf3a5c8f9cc09cb1312b530c121991e",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/edwin-arlington-robinson/the-house-on-the-hill.1.ws.html",
+  "source": "ws:The children of the night.djvu",
+  "edition": "Edwin Arlington Robinson, The Children of the Night (New York, Scribner's, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The children of the night.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The House on the Hill",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The children of the night.djvu/40"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Children+of+the+Night+%281921%29%2FThe+House+on+the+Hill&oldid=10801957"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:313#start=They%20are%20all%20gone%20away%2C&end=There%20is%20nothing%20more%20to%20say.&occurrence=1&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/3/1/313/313.txt",
+   "sha256": "551505d339fbce4c94baa7e952f7398828d9cef1e6a360c8c503112d108a5ca0",
+   "excerpt": "sources/excerpts/edwin-arlington-robinson/the-house-on-the-hill.2.pg.txt",
+   "source": "pg:313",
+   "edition": "Edwin Arlington Robinson, Children of the Night (1905)",
+   "family": "pg:313",
+   "independent": true,
+   "lines": [
+    19,
+    19
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:313",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

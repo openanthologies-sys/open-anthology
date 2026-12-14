@@ -1,0 +1,143 @@
+{
+ "poem": "william-wordsworth/to-a-highland-girl",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 2/To a Highland Girl@14699465#start=Sweet%20Highland%20Girl%2C%20a%20very%20shower&end=And%20Thee%2C%20the%20Spirit%20of%20them%20all%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14699465&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4858d2dc792cfb53f29c241814f02a0aa252daedd1068bbffe2cb7d94c5eee1c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/to-a-highland-girl.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume00word).pdf&oldid=14733325 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "To a Highland Girl",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/35",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/36",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/37",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/38",
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2FTo+a+Highland+Girl&oldid=14699465"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Sweet%20Highland%20Girl%2C%20a%20very%20shower&end=And%20Thee%2C%20the%20spirit%20of%20them%20all%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-wordsworth/to-a-highland-girl.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    76,
+    78
+   ],
+   "identical_lines": 45,
+   "accidental_lines": 28,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "15:Yet, dream and->But, O fair Creature! in the light Of common day, so heavenly bright, I bless Thee,",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "Yet, dream and",
+     "witness": "But, O fair Creature! in the light Of common day, so heavenly bright, I bless Thee,",
+     "copy_text": "Yet, dream and vision as thou art,",
+     "witness_text": "But, O fair Creature! in the light",
+     "status": "drafted"
+    },
+    {
+     "key": "33:Sweet looks,->Soft smiles,",
+     "copy_line": 33,
+     "witness_line": 35,
+     "copy": "Sweet looks,",
+     "witness": "Soft smiles,",
+     "copy_text": "Sweet looks, by human kindness bred!",
+     "witness_text": "Soft smiles, by human kindness bred;",
+     "status": "drafted"
+    },
+    {
+     "key": "63:recompence.->recompense.",
+     "copy_line": 63,
+     "witness_line": 65,
+     "copy": "recompence.",
+     "witness": "recompense.",
+     "copy_text": "I bear away my recompence.",
+     "witness_text": "I bear away my recompense.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Sweet%20Highland%20Girl%2C%20a%20very%20shower&end=And%20Thee%2C%20the%20spirit%20of%20them%20all%21&occurrence=1",
+   "difference": "15:Yet, dream and->But, O fair Creature! in the light Of common day, so heavenly bright, I bless Thee,",
+   "category": "variant",
+   "copy": "Yet, dream and",
+   "witness_reading": "But, O fair Creature! in the light Of common day, so heavenly bright, I bless Thee,",
+   "copy_text": "Yet, dream and vision as thou art,",
+   "witness_text": "But, O fair Creature! in the light",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/36",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Sweet%20Highland%20Girl%2C%20a%20very%20shower&end=And%20Thee%2C%20the%20spirit%20of%20them%20all%21&occurrence=1",
+   "difference": "33:Sweet looks,->Soft smiles,",
+   "category": "variant",
+   "copy": "Sweet looks,",
+   "witness_reading": "Soft smiles,",
+   "copy_text": "Sweet looks, by human kindness bred!",
+   "witness_text": "Soft smiles, by human kindness bred;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/37",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Sweet%20Highland%20Girl%2C%20a%20very%20shower&end=And%20Thee%2C%20the%20spirit%20of%20them%20all%21&occurrence=1",
+   "difference": "63:recompence.->recompense.",
+   "category": "variant",
+   "copy": "recompence.",
+   "witness_reading": "recompense.",
+   "copy_text": "I bear away my recompence.",
+   "witness_text": "I bear away my recompense.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/38",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

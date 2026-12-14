@@ -1,0 +1,39 @@
+{
+ "poem": "francis-ledwidge/soliloquy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poems of Francis Ledwidge/Last Songs/Soliloquy@6070165#start=When%20I%20was%20young%20I%20had%20a%20care&end=A%20little%20grave%20that%20has%20no%20name.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6070165&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d60f32c1f18b57b1933f0cf918fe50553e83243d5f14302b70c5893d9dfe7ee8",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/francis-ledwidge/soliloquy.1.ws.html",
+  "source": "ws:The Complete Poems of Francis Ledwidge, 1919.djvu",
+  "edition": "Francis Ledwidge, The Complete Poems of Francis Ledwidge (London, Herbert Jenkins Limited, 1919)",
+  "edition_year": 1919,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Complete_Poems_of_Francis_Ledwidge,_1919.djvu&oldid=11211873 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Complete Poems of Francis Ledwidge, 1919.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Soliloquy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Complete Poems of Francis Ledwidge, 1919.djvu/265",
+   "Page:The Complete Poems of Francis Ledwidge, 1919.djvu/266"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poems+of+Francis+Ledwidge%2FLast+Songs%2FSoliloquy&oldid=6070165"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

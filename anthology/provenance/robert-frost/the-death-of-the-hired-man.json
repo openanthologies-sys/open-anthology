@@ -1,0 +1,291 @@
+{
+ "poem": "robert-frost/the-death-of-the-hired-man",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:robert-frost_north-of-boston#the-death-of-the-hired-man?file=text%2Fnorth-of-boston.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/robert-frost_north-of-boston/master/src/epub/text/north-of-boston.xhtml",
+  "sha256": "808bf3373c060b8c3e142f7808d08f079d0ebeb8a9346eaa4f698c780b3becba",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-frost/the-death-of-the-hired-man.1.se.xml",
+  "source": "se:robert-frost_north-of-boston",
+  "edition": "Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks",
+  "edition_year": 1915,
+  "edition_evidence": "https://archive.org/metadata/northboston00frosgoog (Internet Archive record: title North of Boston, date 1915; named in the SE content.opf dc:source)",
+  "family": "se:robert-frost_north-of-boston (SE text; the PG #3026 transcription is another family)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "The Death of the Hired Man",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/3026",
+   "https://archive.org/details/northboston00frosgoog"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+   "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+   "excerpt": "sources/excerpts/robert-frost/the-death-of-the-hired-man.2.pg.txt",
+   "source": "pg:78327",
+   "edition": "Robert Frost, Collected poems of Robert Frost (1930)",
+   "family": "pg:78327",
+   "independent": true,
+   "lines": [
+    175,
+    175
+   ],
+   "identical_lines": 108,
+   "accidental_lines": 61,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "87:him.->",
+     "copy_line": 87,
+     "witness_line": null,
+     "copy": "him.",
+     "witness": "",
+     "copy_text": "Which showed how much good school had ever done him.",
+     "witness_text": "",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->it",
+     "copy_line": null,
+     "witness_line": 108,
+     "copy": "",
+     "witness": "it",
+     "copy_text": "Its light poured softly in her lap. She saw",
+     "witness_text": "Its light poured softly in her lap. She saw it",
+     "status": "drafted"
+    },
+    {
+     "key": "112:the->some",
+     "copy_line": 112,
+     "witness_line": 112,
+     "copy": "the",
+     "witness": "some",
+     "copy_text": "As if she played unheard the tenderness",
+     "witness_text": "As if she played unheard some tenderness",
+     "status": "accepted"
+    },
+    {
+     "key": "142:he’d->he",
+     "copy_line": 142,
+     "witness_line": 142,
+     "copy": "he’d",
+     "witness": "he",
+     "copy_text": "If he’d had any pride in claiming kin",
+     "witness_text": "If he had any pride in claiming kin",
+     "status": "accepted"
+    },
+    {
+     "key": "151:anyone.->anybody. Worthless though he is,",
+     "copy_line": 151,
+     "witness_line": 151,
+     "copy": "anyone.",
+     "witness": "anybody. Worthless though he is,",
+     "copy_text": "As anyone. He won’t be made ashamed",
+     "witness_text": "As anybody. Worthless though he is,",
+     "status": "accepted"
+    },
+    {
+     "key": "152:worthless though he is.”->",
+     "copy_line": 152,
+     "witness_line": null,
+     "copy": "worthless though he is.”",
+     "witness": "",
+     "copy_text": "To please his brother, worthless though he is.”",
+     "witness_text": "",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:3026#start=MARY%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%22Dead%2C%22%20was%20all%20he%20answered.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/3/0/2/3026/3026-8.txt",
+   "sha256": "e279af8cf93eeb522276c75ce9f3e333d58b9d2bf07cc63407f1b0406b69ed6e",
+   "excerpt": "sources/excerpts/robert-frost/the-death-of-the-hired-man.3.pg.txt",
+   "source": "pg:3026",
+   "edition": "",
+   "family": "pg:3026",
+   "independent": true,
+   "lines": [
+    175,
+    175
+   ],
+   "identical_lines": 171,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:58992#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%9CDead%2C%E2%80%9D%20was%20all%20he%20answered.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/robert-frost/the-death-of-the-hired-man.4.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    175,
+    175
+   ],
+   "identical_lines": 171,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "96:big->",
+     "copy_line": 96,
+     "witness_line": null,
+     "copy": "big",
+     "witness": "",
+     "copy_text": "He takes it out in bunches like big birds’ nests.",
+     "witness_text": "",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "87:him.->",
+   "category": "supported",
+   "copy": "him.",
+   "witness_reading": "",
+   "copy_text": "Which showed how much good school had ever done him.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:3026, gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "None:->it",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "it",
+   "copy_text": "Its light poured softly in her lap. She saw",
+   "witness_text": "Its light poured softly in her lap. She saw it",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "112:the->some",
+   "category": "supported",
+   "copy": "the",
+   "witness_reading": "some",
+   "copy_text": "As if she played unheard the tenderness",
+   "witness_text": "As if she played unheard some tenderness",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:3026, gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "142:he’d->he",
+   "category": "supported",
+   "copy": "he’d",
+   "witness_reading": "he",
+   "copy_text": "If he’d had any pride in claiming kin",
+   "witness_text": "If he had any pride in claiming kin",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:3026, gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "151:anyone.->anybody. Worthless though he is,",
+   "category": "supported",
+   "copy": "anyone.",
+   "witness_reading": "anybody. Worthless though he is,",
+   "copy_text": "As anyone. He won’t be made ashamed",
+   "witness_text": "As anybody. Worthless though he is,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:3026, gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:78327#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%98Dead%2C%E2%80%99%20was%20all%20he%20answered.",
+   "difference": "152:worthless though he is.”->",
+   "category": "supported",
+   "copy": "worthless though he is.”",
+   "witness_reading": "",
+   "copy_text": "To please his brother, worthless though he is.”",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:3026, gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:58992#start=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table&end=%E2%80%9CDead%2C%E2%80%9D%20was%20all%20he%20answered.",
+   "difference": "96:big->",
+   "category": "supported",
+   "copy": "big",
+   "witness_reading": "",
+   "copy_text": "He takes it out in bunches like big birds’ nests.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:78327, gutenberg:3026",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:3026, pg:58992"
+ ]
+}

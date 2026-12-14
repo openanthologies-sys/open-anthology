@@ -1,0 +1,30 @@
+{
+ "poem": "duncan-campbell-scott/the-onondaga-madonna",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:53445#start=She%20stands%20full-throated%20and%20with%20careless%20pose%2C&end=He%20draws%20his%20heavy%20brows%20and%20will%20not%20rest.&title=THE%20ONONDAGA%20MADONNA.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/3/4/4/53445/53445-0.txt",
+  "sha256": "200cb6ce8a3757da7696a392bf95bd26037af208696937dc7dc0ae483aab30f0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/duncan-campbell-scott/the-onondaga-madonna.1.pg.txt",
+  "source": "pg:53445",
+  "edition": "Duncan Campbell Scott, Labor and the Angel (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #53445 transcribed title page (lines copied): Note: Images of the original pages are available through / Copyright, 1898, by Copeland and Day",
+  "family": "pg:53445",
+  "proofread": "Distributed Proofreaders (PG file credits: 'prepared by Larry B. Harrison and the Online Distributed Proofreading Team (http://www.pgdp.net) from page images generously made available by Internet Archive (https://archive.org) [credit in the superseded file old/53445-0.txt]')",
+  "title": "The Onondaga Madonna",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'prepared by Larry B. Harrison and the Online Distributed Proofreading Team (http://www.pgdp.net) from page images generously made available by Internet Archive (https://archive.org) [credit in the superseded file old/53445-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

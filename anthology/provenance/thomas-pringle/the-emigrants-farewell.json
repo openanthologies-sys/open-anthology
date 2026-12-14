@@ -1,0 +1,40 @@
+{
+ "poem": "thomas-pringle/the-emigrants-farewell",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Treasury of South African Poetry and Verse/Thomas Pringle@6735255#start=%22Our%20native%20land%E2%80%94our%20native%20vale%E2%80%94&end=And%20Scotland%27s%20mountains%20blue%21%22&occurrence=1&title=THE%20EMIGRANT%27S%20FAREWELL.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6735255&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "ce8f44f635c97e056c3bb706606973fe710ea22af8f9a636c9091db59c6a0ef3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/thomas-pringle/the-emigrants-farewell.1.ws.html",
+  "source": "ws:A Treasury of South African Poetry.djvu",
+  "edition": "A Treasury of South African Poetry and Verse, ed. Edward Heath Crouch (London, Walter Scott Publishing Company, 1907)",
+  "edition_year": 1907,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Treasury_of_South_African_Poetry.djvu&oldid=11209756 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Treasury of South African Poetry.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Emigrant’s Farewell",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Treasury of South African Poetry.djvu/173",
+   "Page:A Treasury of South African Poetry.djvu/174"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Treasury+of+South+African+Poetry+and+Verse%2FThomas+Pringle&oldid=6735255"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "poem": "charlotte-turner-smith/to-the-moon",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Elegiac Sonnets, and Other Poems, Volume 1, The Ninth Edition/Sonnet IV@15230478#start=QUEEN%20of%20the%20silver%20bow%21%E2%80%94by%20thy%20pale%20beam%2C&end=Poor%20wearied%20pilgrim%E2%80%94%E2%80%94in%20this%20toiling%20scene%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15230478&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6830d6cf0379eb03d1c218f4a0e8612edd9b26658805f72adff8c984d2264369",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charlotte-turner-smith/to-the-moon.1.ws.html",
+  "source": "ws:Elegiac Sonnets 1.pdf",
+  "edition": "Charlotte Turner Smith, Elegiac Sonnets, and Other Poems, vol. I. (London, T. Cadell, Jun. and W. Davies, 1800)",
+  "edition_year": 1800,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Elegiac_Sonnets_1.pdf&oldid=14856243 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Elegiac Sonnets 1.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To the Moon",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Elegiac Sonnets 1.pdf/25"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Elegiac+Sonnets%2C+and+Other+Poems%2C+Volume+1%2C+The+Ninth+Edition%2FSonnet+IV&oldid=15230478"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "poem": "claude-mckay/after-the-winter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves&end=And%20ferns%20that%20never%20fade.&title=AFTER%20THE%20WINTER",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/after-the-winter.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "After the Winter",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves%2C&end=O%20love--O%20nut-brown%20maid%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/after-the-winter.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "7:to->the",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "to",
+     "witness": "the",
+     "copy_text": "Where bamboos spire to shafted grove",
+     "witness_text": "Where bamboos spire the shafted grove",
+     "status": "drafted"
+    },
+    {
+     "key": "13:cottage there->lonely nest",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "cottage there",
+     "witness": "lonely nest",
+     "copy_text": "And we will build a cottage there",
+     "witness_text": "And we will build a lonely nest",
+     "status": "drafted"
+    },
+    {
+     "key": "15:With black-ribbed blue-bells blowing near,->",
+     "copy_line": 15,
+     "witness_line": null,
+     "copy": "With black-ribbed blue-bells blowing near,",
+     "witness": "",
+     "copy_text": "With black-ribbed blue-bells blowing near,",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "16:ferns that never fade.->there forever will we rest, O love O nut-brown maid!",
+     "copy_line": 16,
+     "witness_line": 15,
+     "copy": "ferns that never fade.",
+     "witness": "there forever will we rest, O love O nut-brown maid!",
+     "copy_text": "And ferns that never fade.",
+     "witness_text": "And there forever will we rest,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves%2C&end=O%20love--O%20nut-brown%20maid%21",
+   "difference": "7:to->the",
+   "category": "variant",
+   "copy": "to",
+   "witness_reading": "the",
+   "copy_text": "Where bamboos spire to shafted grove",
+   "witness_text": "Where bamboos spire the shafted grove",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves%2C&end=O%20love--O%20nut-brown%20maid%21",
+   "difference": "13:cottage there->lonely nest",
+   "category": "variant",
+   "copy": "cottage there",
+   "witness_reading": "lonely nest",
+   "copy_text": "And we will build a cottage there",
+   "witness_text": "And we will build a lonely nest",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves%2C&end=O%20love--O%20nut-brown%20maid%21",
+   "difference": "15:With black-ribbed blue-bells blowing near,->",
+   "category": "variant",
+   "copy": "With black-ribbed blue-bells blowing near,",
+   "witness_reading": "",
+   "copy_text": "With black-ribbed blue-bells blowing near,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves%2C&end=O%20love--O%20nut-brown%20maid%21",
+   "difference": "16:ferns that never fade.->there forever will we rest, O love O nut-brown maid!",
+   "category": "variant",
+   "copy": "ferns that never fade.",
+   "witness_reading": "there forever will we rest, O love O nut-brown maid!",
+   "copy_text": "And ferns that never fade.",
+   "witness_text": "And there forever will we rest,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

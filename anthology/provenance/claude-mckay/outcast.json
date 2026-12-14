@@ -1,0 +1,30 @@
+{
+ "poem": "claude-mckay/outcast",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=For%20the%20dim%20regions%20whence%20my%20fathers%20came&end=Under%20the%20white%20man%E2%80%99s%20menace%2C%20out%20of%20time.&title=OUTCAST",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/outcast.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "Outcast",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

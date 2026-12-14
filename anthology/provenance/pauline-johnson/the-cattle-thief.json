@@ -1,0 +1,30 @@
+{
+ "poem": "pauline-johnson/the-cattle-thief",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:52988#start=They%20were%20coming%20across%20the%20prairie%2C%20they%20were%20galloping%20hard%20and%20fast%3B&end=And%20blame%20if%20you%20dare%2C%20the%20hunger%20that%20_drove_%20him%20to%20be%20a%20thief.%E2%80%9D&title=THE%20CATTLE%20THIEF",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/2/9/8/52988/52988-0.txt",
+  "sha256": "20070c29587955b8de1c5f086f467f6616180f8efb86b6263aec7aa9f1a0bef6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/pauline-johnson/the-cattle-thief.1.pg.txt",
+  "source": "pg:52988",
+  "edition": "E. Pauline Johnson, The White Wampum (1895)",
+  "edition_year": 1895,
+  "edition_evidence": "PG #52988 transcribed title page (lines copied): THE WHITE WAMPUM / LONDON: _John Lane 1895_",
+  "family": "pg:52988",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/52988-0.txt]')",
+  "title": "The Cattle Thief",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/52988-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

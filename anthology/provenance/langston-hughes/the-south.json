@@ -1,0 +1,38 @@
+{
+ "poem": "langston-hughes/the-south",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Weary Blues (collection)/The South@14864406#start=The%20lazy%2C%20laughing%20South&end=May%20escape%20the%20spell%20of%20the%20South.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14864406&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "31c227d3cb7958ce5af1fa7d82cbe71ed5c8edda24d5c7b1c019ec50efbf0eb5",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/langston-hughes/the-south.1.ws.html",
+  "source": "ws:The weary blues - 1926.djvu",
+  "edition": "Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The weary blues - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The South",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The weary blues - 1926.djvu/61"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FThe+South&oldid=14864406"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

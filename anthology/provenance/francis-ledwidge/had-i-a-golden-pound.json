@@ -1,0 +1,37 @@
+{
+ "poem": "francis-ledwidge/had-i-a-golden-pound",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poems of Francis Ledwidge/Last Songs/Had I a Golden Pound@6070190#start=Had%20I%20a%20golden%20pound%20to%20spend%2C&end=Had%20I%20a%20golden%20pound%20to%20spend.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6070190&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fac0ef487b0979b0a325cd95392a8f4fb038dd17067074c64c442d7157b06bf0",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/francis-ledwidge/had-i-a-golden-pound.1.ws.html",
+  "source": "ws:The Complete Poems of Francis Ledwidge, 1919.djvu",
+  "edition": "Francis Ledwidge, The Complete Poems of Francis Ledwidge (London, Herbert Jenkins Limited, 1919)",
+  "edition_year": 1919,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Complete_Poems_of_Francis_Ledwidge,_1919.djvu&oldid=11211873 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Complete Poems of Francis Ledwidge, 1919.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Had I a Golden Pound",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Complete Poems of Francis Ledwidge, 1919.djvu/276"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poems+of+Francis+Ledwidge%2FLast+Songs%2FHad+I+a+Golden+Pound&oldid=6070190"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

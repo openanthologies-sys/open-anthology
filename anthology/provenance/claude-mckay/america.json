@@ -1,0 +1,30 @@
+{
+ "poem": "claude-mckay/america",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=Although%20she%20feeds%20me%20bread%20of%20bitterness%2C&end=Like%20priceless%20treasures%20sinking%20in%20the%20sand.&title=AMERICA",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/america.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "America",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

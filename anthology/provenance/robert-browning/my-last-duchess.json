@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "locator": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/1/6/3/7/16376/16376-8.txt",
    "sha256": "48bf4760cbf53a7ff872167208d7639e709c7e1ad76e0cfff1b0037828bda3a3",
@@ -119,16 +119,11 @@
    "agrees": true
   }
  ],
- "failed_witnesses": [
-  {
-   "locator": "gutenberg:2620#first=Ferrara",
-   "error": "PG #2620: no poem starting like 'Ferrara'"
-  }
- ],
+ "failed_witnesses": [],
  "emendations": [],
  "adjudications": [
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "None:->°3",
    "category": "variant",
    "copy": "",
@@ -147,7 +142,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "36:could->to",
    "category": "variant",
    "copy": "could",
@@ -166,7 +161,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "42:that->then",
    "category": "variant",
    "copy": "that",
@@ -185,7 +180,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "42:chuse->choose",
    "category": "variant",
    "copy": "chuse",
@@ -204,7 +199,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "None:->°46",
    "category": "variant",
    "copy": "",
@@ -223,7 +218,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "54:tho’,->though,",
    "category": "variant",
    "copy": "tho’,",
@@ -242,7 +237,7 @@
    "rung": "a"
   },
   {
-   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A",
+   "witness": "gutenberg:16376#start=That%27s%20my%20last%20Duchess%20painted%20on%20the%20wall%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=1",
    "difference": "None:->°56",
    "category": "variant",
    "copy": "",

@@ -1,0 +1,78 @@
+{
+ "poem": "robert-herrick/the-mad-maids-song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Good-morrow%20to%20the%20day%20so%20fair%2C&end=That%20I%20shall%20never%20find%20him.&title=412.%20THE%20MAD%20MAID%27S%20SONG.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/the-mad-maids-song.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "The Mad Maid’s Song",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Good-morrow%20to%20the%20day%20so%20fair%2C&end=That%20I%20shall%20never%20find%20him%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/the-mad-maids-song.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    28,
+    28
+   ],
+   "identical_lines": 21,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "15:th’ave->they’ve",
+     "copy_line": 15,
+     "witness_line": 15,
+     "copy": "th’ave",
+     "witness": "they’ve",
+     "copy_text": "Nay, now I think th’ave made his grave",
+     "witness_text": "Nay, now I think they’ve made his grave",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Good-morrow%20to%20the%20day%20so%20fair%2C&end=That%20I%20shall%20never%20find%20him%21",
+   "difference": "15:th’ave->they’ve",
+   "category": "variant",
+   "copy": "th’ave",
+   "witness_reading": "they’ve",
+   "copy_text": "Nay, now I think th’ave made his grave",
+   "witness_text": "Nay, now I think they’ve made his grave",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

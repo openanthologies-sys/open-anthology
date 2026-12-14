@@ -1,0 +1,157 @@
+{
+ "poem": "amy-lawrence-lowell/patterns",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:841#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20%20What%20are%20patterns%20for%3F",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/8/4/841/841.txt",
+  "sha256": "8eacb1a95aab03fc9edba8b3125ecdd410c635bd83ba4c35ce6b3975326175ce",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/amy-lawrence-lowell/patterns.1.pg.txt",
+  "source": "pg:841",
+  "edition": "Amy Lowell, Men, Women and Ghosts (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #841 transcribed title page (lines copied): Produced by Alan Light",
+  "family": "pg:841",
+  "proofread": "",
+  "title": "Patterns",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20%20What%20are%20patterns%20for%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/amy-lawrence-lowell/patterns.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    108,
+    107
+   ],
+   "identical_lines": 100,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:65807#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20What%20are%20patterns%20for%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/amy-lawrence-lowell/patterns.3.pg.txt",
+   "source": "pg:65807",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    108,
+    108
+   ],
+   "identical_lines": 98,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "46:sword-hilt->sword hilt",
+     "copy_line": 46,
+     "witness_line": 46,
+     "copy": "sword-hilt",
+     "witness": "sword hilt",
+     "copy_text": "I should see the sun flashing from his sword-hilt and the buckles",
+     "witness_text": "I should see the sun flashing from his sword hilt and the buckles on his",
+     "status": "accepted"
+    },
+    {
+     "key": "59:sifts->shifts",
+     "copy_line": 59,
+     "witness_line": 59,
+     "copy": "sifts",
+     "witness": "shifts",
+     "copy_text": "For the sun sifts through the shade.",
+     "witness_text": "For the sun shifts through the shade.",
+     "status": "accepted"
+    },
+    {
+     "key": "73:paths,->pat",
+     "copy_line": 73,
+     "witness_line": 73,
+     "copy": "paths,",
+     "witness": "pat",
+     "copy_text": "Up and down the patterned paths,",
+     "witness_text": "Up and down the patterned pat",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20What%20are%20patterns%20for%3F",
+   "difference": "46:sword-hilt->sword hilt",
+   "category": "supported",
+   "copy": "sword-hilt",
+   "witness_reading": "sword hilt",
+   "copy_text": "I should see the sun flashing from his sword-hilt and the buckles",
+   "witness_text": "I should see the sun flashing from his sword hilt and the buckles on his",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:65807#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20What%20are%20patterns%20for%3F",
+   "difference": "59:sifts->shifts",
+   "category": "supported",
+   "copy": "sifts",
+   "witness_reading": "shifts",
+   "copy_text": "For the sun sifts through the shade.",
+   "witness_text": "For the sun shifts through the shade.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:65807#start=I%20walk%20down%20the%20garden%20paths%2C&end=Christ%21%20What%20are%20patterns%20for%3F",
+   "difference": "73:paths,->pat",
+   "category": "supported",
+   "copy": "paths,",
+   "witness_reading": "pat",
+   "copy_text": "Up and down the patterned paths,",
+   "witness_text": "Up and down the patterned pat",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:2620, pg:65807)"
+ ]
+}

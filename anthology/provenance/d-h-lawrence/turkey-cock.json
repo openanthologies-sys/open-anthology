@@ -1,0 +1,30 @@
+{
+ "poem": "d-h-lawrence/turkey-cock",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:60337#start=You%20ruffled%20black%20blossom%2C&end=Dross-jabot%3F&title=TURKEY-COCK",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/0/3/3/60337/60337-0.txt",
+  "sha256": "32a08b362718ac78709fd25913675fd0d869ceb43ff097980302e3165d6a5b0a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/d-h-lawrence/turkey-cock.1.pg.txt",
+  "source": "pg:60337",
+  "edition": "D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #60337 transcribed title page (lines copied): BIRDS, BEASTS AND / FLOWERS / _By the same Author_ / The Lost Girl / Women in Love / Aaron’s Rod / The Ladybird / Kangaroo / Sea and Sardinia / New Poems",
+  "family": "pg:60337",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/60337-0.txt]')",
+  "title": "Turkey-cock",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/60337-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

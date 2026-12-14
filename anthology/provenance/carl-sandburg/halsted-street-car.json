@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/halsted-street-car",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Halsted Street Car@10077360#start=Come%20you%2C%20cartoonists%2C&end=Empty%20of%20dreams.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10077360&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "54784903cbe98000ac7afb45d1a7dfca4abf0a716c551d5f7187814d82c543f6",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/halsted-street-car.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Halsted Street Car",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/29"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FHalsted+Street+Car&oldid=10077360"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

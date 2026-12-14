@@ -55,7 +55,7 @@
      "witness": "holy",
      "copy_text": "The Abbot of Aberbrothok",
      "witness_text": "The holy Abbot of Aberbrothok",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:round,->around,",
@@ -65,7 +65,7 @@
      "witness": "around,",
      "copy_text": "The sea-birds screamed as they wheeled round,",
      "witness_text": "The sea-birds screamed as they wheeled around,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:dark spot->darker speck",
@@ -75,7 +75,7 @@
      "witness": "darker speck",
      "copy_text": "A dark spot on the ocean green;",
      "witness_text": "A darker speck on the ocean green;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:he->",
@@ -85,7 +85,7 @@
      "witness": "",
      "copy_text": "And he cut the Bell from the Inchcape float.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "40:Won’t->Will not",
@@ -95,7 +95,7 @@
      "witness": "Will not",
      "copy_text": "Won’t bless the Abbot of Aberbrothok.”",
      "witness_text": "Will not bless the Abbot of Aberbrothok.”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "42:sea->seas",
@@ -105,7 +105,7 @@
      "witness": "seas",
      "copy_text": "He scoured the sea for many a day;",
      "witness_text": "He scoured the seas for many a day;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:o’erspread->o’erspreads",
@@ -115,7 +115,7 @@
      "witness": "o’erspreads",
      "copy_text": "So thick a haze o’erspread the sky,",
      "witness_text": "So thick a haze o’erspreads the sky",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "51:brighter->lighter",
@@ -125,7 +125,7 @@
      "witness": "lighter",
      "copy_text": "Quoth Sir Ralph, “It will be brighter soon,",
      "witness_text": "Quoth Sir Ralph, “It will be lighter soon,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "53:broken->breakers",
@@ -135,7 +135,7 @@
      "witness": "breakers",
      "copy_text": "“Canst hear,” said one, “the broken roar?",
      "witness_text": "“Canst hear,” said one, “the breakers roar?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->yonder,",
@@ -145,7 +145,7 @@
      "witness": "yonder,",
      "copy_text": "For methinks we should be near the shore.”",
      "witness_text": "For yonder, methinks, should be the shore.”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "54:we->",
@@ -155,7 +155,7 @@
      "witness": "",
      "copy_text": "For methinks we should be near the shore.”",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "54:near->",
@@ -165,7 +165,7 @@
      "witness": "",
      "copy_text": "For methinks we should be near the shore.”",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "56:I->we",
@@ -175,7 +175,7 @@
      "witness": "we",
      "copy_text": "But I wish I could hear the Inchcape Bell.”",
      "witness_text": "But I wish we could hear the Inchcape Bell.”",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "62:curst->cursed",
@@ -185,7 +185,7 @@
      "witness": "cursed",
      "copy_text": "He curst himself in his despair:",
      "witness_text": "He cursed himself in his despair.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "66:could the Rover->he seemed to",
@@ -195,7 +195,7 @@
      "witness": "he seemed to",
      "copy_text": "One dreadful sound could the Rover hear,—",
      "witness_text": "One dreadful sound he seemed to hear,—",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -203,7 +203,233 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "None:->holy",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "holy",
+   "copy_text": "The Abbot of Aberbrothok",
+   "witness_text": "The holy Abbot of Aberbrothok",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/183",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "19:round,->around,",
+   "category": "variant",
+   "copy": "round,",
+   "witness_reading": "around,",
+   "copy_text": "The sea-birds screamed as they wheeled round,",
+   "witness_text": "The sea-birds screamed as they wheeled around,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/183",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "22:dark spot->darker speck",
+   "category": "variant",
+   "copy": "dark spot",
+   "witness_reading": "darker speck",
+   "copy_text": "A dark spot on the ocean green;",
+   "witness_text": "A darker speck on the ocean green;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "36:he->",
+   "category": "variant",
+   "copy": "he",
+   "witness_reading": "",
+   "copy_text": "And he cut the Bell from the Inchcape float.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "40:Won’t->Will not",
+   "category": "variant",
+   "copy": "Won’t",
+   "witness_reading": "Will not",
+   "copy_text": "Won’t bless the Abbot of Aberbrothok.”",
+   "witness_text": "Will not bless the Abbot of Aberbrothok.”",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "42:sea->seas",
+   "category": "variant",
+   "copy": "sea",
+   "witness_reading": "seas",
+   "copy_text": "He scoured the sea for many a day;",
+   "witness_text": "He scoured the seas for many a day;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "45:o’erspread->o’erspreads",
+   "category": "variant",
+   "copy": "o’erspread",
+   "witness_reading": "o’erspreads",
+   "copy_text": "So thick a haze o’erspread the sky,",
+   "witness_text": "So thick a haze o’erspreads the sky",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "51:brighter->lighter",
+   "category": "variant",
+   "copy": "brighter",
+   "witness_reading": "lighter",
+   "copy_text": "Quoth Sir Ralph, “It will be brighter soon,",
+   "witness_text": "Quoth Sir Ralph, “It will be lighter soon,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "53:broken->breakers",
+   "category": "variant",
+   "copy": "broken",
+   "witness_reading": "breakers",
+   "copy_text": "“Canst hear,” said one, “the broken roar?",
+   "witness_text": "“Canst hear,” said one, “the breakers roar?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "None:->yonder,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "yonder,",
+   "copy_text": "For methinks we should be near the shore.”",
+   "witness_text": "For yonder, methinks, should be the shore.”",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "54:we->",
+   "category": "variant",
+   "copy": "we",
+   "witness_reading": "",
+   "copy_text": "For methinks we should be near the shore.”",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "54:near->",
+   "category": "variant",
+   "copy": "near",
+   "witness_reading": "",
+   "copy_text": "For methinks we should be near the shore.”",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "56:I->we",
+   "category": "variant",
+   "copy": "I",
+   "witness_reading": "we",
+   "copy_text": "But I wish I could hear the Inchcape Bell.”",
+   "witness_text": "But I wish we could hear the Inchcape Bell.”",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "62:curst->cursed",
+   "category": "variant",
+   "copy": "curst",
+   "witness_reading": "cursed",
+   "copy_text": "He curst himself in his despair:",
+   "witness_text": "He cursed himself in his despair.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=No%20stir%20in%20the%20air%2C%20no%20stir%20in%20the%20sea%2C&end=The%20Devil%20below%20was%20ringing%20his%20knell.",
+   "difference": "66:could the Rover->he seemed to",
+   "category": "variant",
+   "copy": "could the Rover",
+   "witness_reading": "he seemed to",
+   "copy_text": "One dreadful sound could the Rover hear,—",
+   "witness_text": "One dreadful sound he seemed to hear,—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

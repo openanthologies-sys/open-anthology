@@ -51,7 +51,7 @@
      "witness": "than man",
      "copy_text": "Which he more harmless found than man, and mild.",
      "witness_text": "Which he than man more harmless found and mild.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:than man,->",
@@ -61,7 +61,7 @@
      "witness": "",
      "copy_text": "Which he more harmless found than man, and mild.",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "5:there->young",
@@ -71,7 +71,7 @@
      "witness": "young",
      "copy_text": "His food was locusts, and what there doth spring,",
      "witness_text": "His food was locusts, and what young doth spring",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "14:flinty->marble",
@@ -81,7 +81,7 @@
      "witness": "marble",
      "copy_text": "Rung from their flinty caves, Repent! Repent!",
      "witness_text": "Rung from their marble caves ‘Repent! Repent!’",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -109,7 +109,77 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C&end=Rung%20from%20their%20marble%20caves%20%E2%80%98Repent%21%20Repent%21%E2%80%99",
+   "difference": "None:->than man",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "than man",
+   "copy_text": "Which he more harmless found than man, and mild.",
+   "witness_text": "Which he than man more harmless found and mild.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/56",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C&end=Rung%20from%20their%20marble%20caves%20%E2%80%98Repent%21%20Repent%21%E2%80%99",
+   "difference": "4:than man,->",
+   "category": "supported",
+   "copy": "than man,",
+   "witness_reading": "",
+   "copy_text": "Which he more harmless found than man, and mild.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/56",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C&end=Rung%20from%20their%20marble%20caves%20%E2%80%98Repent%21%20Repent%21%E2%80%99",
+   "difference": "5:there->young",
+   "category": "supported",
+   "copy": "there",
+   "witness_reading": "young",
+   "copy_text": "His food was locusts, and what there doth spring,",
+   "witness_text": "His food was locusts, and what young doth spring",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/56",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20last%20and%20greatest%20Herald%20of%20Heaven%E2%80%99s%20King%2C&end=Rung%20from%20their%20marble%20caves%20%E2%80%98Repent%21%20Repent%21%E2%80%99",
+   "difference": "14:flinty->marble",
+   "category": "supported",
+   "copy": "flinty",
+   "witness_reading": "marble",
+   "copy_text": "Rung from their flinty caves, Repent! Repent!",
+   "witness_text": "Rung from their marble caves ‘Repent! Repent!’",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/w/index.php?title=The+Golden+Treasury+of+English+Songs+and+Lyrics%2FBook+1%2FPoem+61&oldid=11581473",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 3,
  "level_reasons": [

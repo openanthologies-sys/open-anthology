@@ -1,0 +1,30 @@
+{
+ "poem": "charles-sorley/when-you-see-millions-of-the-mouthless-dead",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:67791#start=When%20you%20see%20millions%20of%20the%20mouthless%20dead&end=Great%20death%20has%20made%20all%20his%20for%20evermore.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/7/7/9/67791/67791-0.txt",
+  "sha256": "258c04dbfd931228e5e5e2e76d8941f3dfa3eb20d79f9232e79f9675e6be4987",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charles-sorley/when-you-see-millions-of-the-mouthless-dead.1.pg.txt",
+  "source": "pg:67791",
+  "edition": "Charles Hamilton Sorley, Marlborough, and Other Poems (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #67791 transcribed title page (lines copied): Marlborough / 1916",
+  "family": "pg:67791",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: D A Alexander, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by University of California libraries) [credit in the superseded file old/67791-0.txt]')",
+  "title": "When you see millions of the mouthless dead",
+  "title_source": "first line"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: D A Alexander, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by University of California libraries) [credit in the superseded file old/67791-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

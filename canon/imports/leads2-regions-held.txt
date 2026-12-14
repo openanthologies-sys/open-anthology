@@ -1,0 +1,28 @@
+# Leads batch 2, regions and voices (Part 2.1: labouring-class, Indigenous North America, Black poets, Canada, Australia and New Zealand, South Asia, Caribbean, Africa): works tried or pointed but held. One per entry: work id, what was tried, reason.
+
+## Found on a scan-backed page but held
+
+george-moses-horton/on-liberty-and-slavery (first line "Alas! and am I born for this")
+  tried: wikisource:Memoir and Poems of Phillis Wheatley/On Liberty and Slavery@11887498 (index: Memoir and poems of Phillis Wheatley, 1838, quality 4), found by ebook_workshop.draft.ws_draft
+  reason: the 1838 volume prints it among Wheatley's pieces and the page is attributed to Wheatley; Horton's authorship needs a source (not found); attribution trap. Not imported.
+
+angelina-weld-grimke/hushed-by-the-hands-of-sleep : wikisource:Caroling Dusk/Hushed by the Hands of Sleep@14866207 (q3). Opens with a dedication line "(To Dr. ...)" and has parts I and II; the span stops at the numeral "II". Needs a two-part locator (span_ok for the dedication); held.
+sterling-brown/odyssey-of-big-boy : wikisource:Caroling Dusk/Odyssey of Big Boy@14883197 (q4). The span stops after 37 chunks inside the poem (a stanza break read as an end); dialect verse; held for a person to set the end anchor.
+georgia-douglas-johnson/i-want-to-die-while-you-love-me : wikisource:Caroling Dusk/I Want to Die While You Love Me@14876877. The page carries the preceding poem ("Recessional") and the title equals the first line, so the heading search picked the wrong start; needs a start_idx locator by hand.
+duncan-campbell-scott/off-riviere-du-loup : gutenberg:52898 (The Magic House, 1893, DP). The book numbers every fifth verse line in a gutter column ("O ship incoming from the sea,   48"); held (inline numerals fault).
+
+## No copy-text found
+
+adam-lindsay-gordon/the-sick-stockrider : Wikisource "The Sick Stockrider" (1869) has no scan backing (no page quality); PG #258 has no DP credit (A. Light, Linda Bowser). No Index page found for Bush Ballads (1870).
+archibald-lampman/heat : no Wikisource scan page found (ws_draft: none); Among the Millet (PG #12413) has no plain-text file on the mirror.
+duncan-campbell-scott/the-forsaken : not in PG #22717, #52898 or #53445 by title; no Wikisource page found. Canadian Singers and Their Songs (1919) prints only untitled autograph fragments by Scott and Roberts.
+john-shaw-neilson/the-orange-tree : Wikisource page "The Orange Tree" (1921) exists but has no scan backing (no page quality); not imported.
+christopher-brennan, c-j-dennis (PG #4730: "anonymous Project Gutenberg volunteer", level 0), blanche-baughan: nothing scan-backed or DP-credited found.
+henry-louis-vivian-derozio (Harp of India, To India), sri-aurobindo, manmohan-ghose, michael-madhusudan-dutt: no Wikisource page or DP text found by title or first line.
+tagore/gitanjali : done (no. 35 only). PG #7164 credits individual volunteers, not DP, and the first-line search did not find no. 35 in it.
+alexander-posey, john-rollin-ridge/mount-shasta, zitkala-sa (verse): no Wikisource or DP text found. PG #10376 is Zitkala-Sa's prose.
+jane-johnston-schoolcraft: not attempted beyond the search; trap kept. Only what Henry Schoolcraft printed in the 19th century may enter; PG #56368 (Alhalla, 1843, DP) and #35152 are his books and no poem of hers was located in them by title.
+james-monroe-whitfield/america, george-moses-horton (Hope of Liberty, 1829): no text found (Wikisource search found no page).
+claude-mckay (Songs of Jamaica, Constab Ballads), egbert-martin, thomas-macdermot (Tom Redcam), una-marson: no scan-backed or DP text found. McKay's Harlem Shadows poems are in another batch (leads-american-modern.toml).
+roy-campbell, william-plomer, francis-carey-slater, kingsley-fairbridge: nothing found on Wikisource or in PG by 1930 (Crouch's Treasury of 1907 predates them).
+stephen-duck, mary-collier, mary-leapor, ann-yearsley, thomas-cooper, joseph-skipsey, ellen-johnston, janet-hamilton: no Wikisource page with their verse (searches return only DNB entries) and no single-author PG volume; Skipsey's "Mother Wept" is in The Home Book of Verse (#2619) only, and that PG volume has no edition record usable as a copy-text.

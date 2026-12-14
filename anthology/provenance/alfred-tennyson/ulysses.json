@@ -1,0 +1,43 @@
+{
+ "poem": "alfred-tennyson/ulysses",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Tennyson, 1843)/Volume 2/Ulysses@11744782#start=It%20little%20profits%20that%20an%20idle%20king%2C&end=To%20strive%2C%20to%20seek%2C%20to%20find%2C%20and%20not%20to%20yield.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11744782&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1c4a49ae24010f645fdc2174bdc005b78e5e2e019e755afaabda2dbf879899e8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-tennyson/ulysses.1.ws.html",
+  "source": "ws:Poems - Tennyson (1843) - Volume 2 of 2.djvu",
+  "edition": "Alfred Tennyson, Poems, vol. 2 (London, Edward Moxon, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_-_Tennyson_(1843)_-_Volume_2_of_2.djvu&oldid=11759423 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems - Tennyson (1843) - Volume 2 of 2.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Ulysses",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems - Tennyson (1843) - Volume 2 of 2.djvu/100",
+   "Page:Poems - Tennyson (1843) - Volume 2 of 2.djvu/101",
+   "Page:Poems - Tennyson (1843) - Volume 2 of 2.djvu/102",
+   "Page:Poems - Tennyson (1843) - Volume 2 of 2.djvu/103"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Tennyson%2C+1843%29%2FVolume+2%2FUlysses&oldid=11744782"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

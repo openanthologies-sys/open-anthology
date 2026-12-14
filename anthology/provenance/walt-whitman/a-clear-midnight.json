@@ -1,0 +1,37 @@
+{
+ "poem": "walt-whitman/a-clear-midnight",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/From Noon to Starry Night/A Clear Midnight@15822780#start=This%20is%20thy%20hour%20O%20Soul%2C%20thy%20free%20flight%20into%20the%20wordless%2C&end=Night%2C%20sleep%2C%20death%20and%20the%20stars.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15822780&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3b30cc49ab0d456791023917e255baf9b5ba7add68c55e81fd6fc66f762f9641",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/walt-whitman/a-clear-midnight.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Clear Midnight",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/375"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FFrom+Noon+to+Starry+Night%2FA+Clear+Midnight&oldid=15822780"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

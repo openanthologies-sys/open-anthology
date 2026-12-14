@@ -1,0 +1,164 @@
+{
+ "poem": "thomas-gray/hymn-to-adversity",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:thomas-gray_poetry#hymn-to-adversity?file=text%2Fpoetry.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/thomas-gray_poetry/master/src/epub/text/poetry.xhtml",
+  "sha256": "5795610535ac76875db7c1b927bc70d9e46b3ad2b9f6f09952918f9530e8cc96",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-gray/hymn-to-adversity.1.se.xml",
+  "source": "se:thomas-gray_poetry",
+  "edition": "Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition",
+  "edition_year": 1891,
+  "edition_evidence": "https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata: title 'The poetical works of Thomas Gray', date 1891; named in the SE content.opf dc:source)",
+  "family": "se:thomas-gray_poetry",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Hymn to Adversity",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/worksofthomasgra00grayiala",
+   "https://archive.org/details/worksofthomasgra0001unse",
+   "https://catalog.hathitrust.org/Record/000592287",
+   "https://www.thomasgray.org/texts/diglib/primary/BrJ_1891",
+   "https://www.thomasgray.org/texts/poems/lobt",
+   "https://www.thomasgray.org/texts/poems/lods"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Daughter%20of%20Jove%2C%20relentless%20power%2C&end=What%20others%20are%20to%20feel%2C%20and%20know%20myself%20a%20Man.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-gray/hymn-to-adversity.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    48,
+    46
+   ],
+   "identical_lines": 28,
+   "accidental_lines": 15,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "12:bad->bade",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "bad",
+     "witness": "bade",
+     "copy_text": "And bad to form her infant mind.",
+     "witness_text": "And bade to form her infant mind.",
+     "status": "accepted"
+    },
+    {
+     "key": "25:Wisdom in sable garb arrayed, Immersed in rapturous thought profound,->",
+     "copy_line": 25,
+     "witness_line": null,
+     "copy": "Wisdom in sable garb arrayed, Immersed in rapturous thought profound,",
+     "witness": "",
+     "copy_text": "Wisdom in sable garb arrayed,",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "36:Nor->Not",
+     "copy_line": 36,
+     "witness_line": 34,
+     "copy": "Nor",
+     "witness": "Not",
+     "copy_text": "Nor circled with the vengeful band",
+     "witness_text": "Not circled with the vengeful band",
+     "status": "drafted"
+    },
+    {
+     "key": "41:oh->O",
+     "copy_line": 41,
+     "witness_line": 39,
+     "copy": "oh",
+     "witness": "O",
+     "copy_text": "Thy form benign, oh Goddess, wear,",
+     "witness_text": "Thy form benign, O Goddess, wear,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Daughter%20of%20Jove%2C%20relentless%20power%2C&end=What%20others%20are%20to%20feel%2C%20and%20know%20myself%20a%20Man.",
+   "difference": "12:bad->bade",
+   "category": "spelling",
+   "copy": "bad",
+   "witness_reading": "bade",
+   "copy_text": "And bad to form her infant mind.",
+   "witness_text": "And bade to form her infant mind.",
+   "proposal": "copy",
+   "reason": "spelling only: 'bad' in the copy-text edition, 'bade' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Daughter%20of%20Jove%2C%20relentless%20power%2C&end=What%20others%20are%20to%20feel%2C%20and%20know%20myself%20a%20Man.",
+   "difference": "25:Wisdom in sable garb arrayed, Immersed in rapturous thought profound,->",
+   "category": "variant",
+   "copy": "Wisdom in sable garb arrayed, Immersed in rapturous thought profound,",
+   "witness_reading": "",
+   "copy_text": "Wisdom in sable garb arrayed,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Daughter%20of%20Jove%2C%20relentless%20power%2C&end=What%20others%20are%20to%20feel%2C%20and%20know%20myself%20a%20Man.",
+   "difference": "36:Nor->Not",
+   "category": "variant",
+   "copy": "Nor",
+   "witness_reading": "Not",
+   "copy_text": "Nor circled with the vengeful band",
+   "witness_text": "Not circled with the vengeful band",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Daughter%20of%20Jove%2C%20relentless%20power%2C&end=What%20others%20are%20to%20feel%2C%20and%20know%20myself%20a%20Man.",
+   "difference": "41:oh->O",
+   "category": "variant",
+   "copy": "oh",
+   "witness_reading": "O",
+   "copy_text": "Thy form benign, oh Goddess, wear,",
+   "witness_text": "Thy form benign, O Goddess, wear,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

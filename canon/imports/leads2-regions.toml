@@ -1,0 +1,355 @@
+# Leads batch 2, regions and voices (selection-leads Part 2.1). Anchors are source lines copied by code.
+[[poem]]
+poet = "toru-dutt"
+work_id = "toru-dutt/sita"
+slug = "sita"
+copy = "gutenberg:23245#start=Three%20happy%20children%20in%20a%20darkened%20room%21&end=Gather%2C%20ah%20me%21%20as%20erst%20at%20eventide%3F&title=S%C3%8ETA."
+witnesses = []
+tier = "standard"
+published = 1885
+pub_evidence = "by 1885: title page of the copy-text edition, PG #23245"
+
+[[poem]]
+poet = "katherine-mansfield"
+work_id = "katherine-mansfield/very-early-spring"
+slug = "very-early-spring"
+copy = "gutenberg:59276#start=The%20fields%20are%20snowbound%20no%20longer%3B&end=And%20the%20flags%20of%20tenderest%20green%20bend%20and%20quiver.&title=VERY%20EARLY%20SPRING"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition ('First published 1923'), PG #59276"
+
+[[poem]]
+poet = "katherine-mansfield"
+work_id = "katherine-mansfield/the-sea-child"
+slug = "the-sea-child"
+copy = "gutenberg:59276#start=Into%20the%20world%20you%20sent%20her%2C%20mother%2C&end=And%20a%20handful%20of%20sifting%20sand.&title=THE%20SEA%20CHILD"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition ('First published 1923'), PG #59276"
+
+[[poem]]
+poet = "ebenezer-elliott"
+work_id = "ebenezer-elliott/battle-song"
+slug = "battle-song"
+title = "Battle Song"
+title_evidence = "the heading printed in the copy-text (PG #66619, no. 587)"
+copy = "gutenberg:66619#start=Day%2C%20like%20our%20souls%2C%20is%20fiercely%20dark%3B&end=Or%20find%20a%20grave."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition (first edition), PG #66619"
+
+[[poem]]
+poet = "ebenezer-elliott"
+work_id = "ebenezer-elliott/plaint"
+slug = "plaint"
+title = "Plaint"
+title_evidence = "the heading printed in the copy-text (PG #66619, no. 588)"
+copy = "gutenberg:66619#start=Dark%2C%20deep%2C%20and%20cold%20the%20current%20flows&end=That%20God%20is%20All%2C%20His%20shadow%20shows."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition (first edition), PG #66619"
+
+
+[[poem]]
+poet = "sarojini-naidu"
+work_id = "sarojini-naidu/palanquin-bearers"
+slug = "palanquin-bearers"
+copy = "wikisource:The Golden Threshold/Folk Songs/Palanquin-Bearers@4846647#start=Lightly%2C%20O%20lightly%20we%20bear%20her%20along%2C&end=We%20bear%20her%20along%20like%20a%20pearl%20on%20a%20string.&end_occurrence=2&title=PALANQUIN-BEARERS"
+witnesses = []
+tier = "first-500"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Golden_Threshold.djvu"
+# Wikisource The Golden Threshold.djvu (1905), page quality 4
+
+[[poem]]
+poet = "sarojini-naidu"
+work_id = "sarojini-naidu/indian-weavers"
+slug = "indian-weavers"
+copy = "wikisource:The Golden Threshold/Folk Songs/Indian Weavers@4846648#start=Weavers%2C%20weaving%20at%20break%20of%20day%2C&end=We%20weave%20a%20dead%20man%27s%20funeral%20shroud.&title=INDIAN%20WEAVERS"
+witnesses = []
+tier = "standard"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Golden_Threshold.djvu"
+# Wikisource The Golden Threshold.djvu (1905), page quality 3
+
+[[poem]]
+poet = "henry-lawson"
+work_id = "henry-lawson/faces-in-the-street"
+slug = "faces-in-the-street"
+copy = "wikisource:In the Days When the World was Wide and Other Verses/Faces in the Street@16015909#start=They%20lie%2C%20the%20men%20who%20tell%20us%20in%20a%20loud%20decisive%20tone&end=In%20that%20pent%20track%20of%20living%20death%E2%80%94the%20city%27s%20cruel%20street.&title=FACES%20IN%20THE%20STREET"
+witnesses = []
+tier = "first-500-life70"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AIn_the_days_when_the_world_was_wide%2C_and_other_verses_%28IA_indayswhenworldw00lawsiala%29.pdf"
+# Wikisource In the days when the world was wide, and other verses (IA indayswhenworldw00lawsiala).pdf (1903), page quality 3
+
+[[poem]]
+poet = "henry-lawson"
+work_id = "henry-lawson/andys-gone-with-cattle"
+slug = "andys-gone-with-cattle"
+copy = "wikisource:In the Days When the World was Wide and Other Verses/Andy's Gone With Cattle@16151857#start=Our%20Andy%27s%20gone%20to%20battle%20row&end=God%20grant%20%27twill%20bring%20us%20Andy.&title=ANDY%27S%20GONE%20WITH%20CATTLE"
+witnesses = []
+tier = "first-500"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AIn_the_days_when_the_world_was_wide%2C_and_other_verses_%28IA_indayswhenworldw00lawsiala%29.pdf"
+# Wikisource In the days when the world was wide, and other verses (IA indayswhenworldw00lawsiala).pdf (1903), page quality 3
+
+[[poem]]
+poet = "henry-kendall"
+work_id = "henry-kendall/bell-birds"
+slug = "bell-birds"
+copy = "wikisource:The Poems of Henry Kendall/Bell-Birds@9529234#start=By%20channels%20of%20coolness%20the%20echoes%20are%20calling%2C&end=With%20glimpses%20of%20creeks%20and%20a%20vision%20of%20mosses.&title=BELL-BIRDS"
+witnesses = []
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Poems_of_Henry_Kendall_%281920%29.djvu"
+# Wikisource The Poems of Henry Kendall (1920).djvu (1920), page quality 3
+
+[[poem]]
+poet = "alice-dunbar-nelson"
+work_id = "alice-dunbar-nelson/i-sit-and-sew"
+slug = "i-sit-and-sew"
+copy = "wikisource:Caroling Dusk/I Sit and Sew@14876557#start=I%20sit%20and%20sew%E2%80%94a%20useless%20task%20it%20seems%2C&end=It%20stifles%20me%E2%80%94God%2C%20must%20I%20sit%20and%20sew%3F&title=I%20SIT%20AND%20SEW"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+[[poem]]
+poet = "gwendolyn-bennett"
+work_id = "gwendolyn-bennett/hatred"
+slug = "hatred"
+copy = "wikisource:Caroling Dusk/Hatred@14888280#start=I%20shall%20hate%20you&end=My%20hatred.&title=HATRED"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 4
+
+[[poem]]
+poet = "helene-johnson"
+work_id = "helene-johnson/sonnet-to-a-negro-in-harlem"
+slug = "sonnet-to-a-negro-in-harlem"
+copy = "wikisource:Caroling Dusk/Sonnet to a Negro in Harlem@14896534#start=You%20are%20disdainful%20and%20magnificent%E2%80%94&end=You%20are%20too%20splendid%20for%20this%20city%20street%21&title=SONNET%20TO%20A%20NEGRO%20IN%20HARLEM"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 4
+
+[[poem]]
+poet = "pauline-johnson"
+work_id = "pauline-johnson/the-corn-husker"
+slug = "the-corn-husker"
+copy = "wikisource:Flint and Feather (1914)/Part 2/The Corn Husker@14491726#start=Hard%20by%20the%20Indian%20lodges%2C%20where%20the%20bush&end=Like%20the%20dead%20husks%20that%20rustle%20through%20her%20hands.&title=THE%20CORN%20HUSKER"
+witnesses = []
+tier = "standard"
+published = 1914
+pub_evidence = "by 1914: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AFlint_and_Feather_%281914%29.djvu"
+# Wikisource Flint and Feather (1914).djvu (1914), page quality 4
+
+
+[[poem]]
+poet = "rabindranath-tagore"
+work_id = "rabindranath-tagore/gitanjali-35"
+slug = "gitanjali-35"
+title_from = "first-line"
+copy = "wikisource:Gitanjali/35@4671292#start=Where%20the%20mind%20is%20without%20fear%20and%20the%20head%20is%20held%20high%3B&end=Into%20that%20heaven%20of%20freedom%2C%20my%20Father%2C%20let%20my%20country%20awake."
+witnesses = []
+tier = "first-500"
+published = 1913
+pub_evidence = "by 1913: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGitanjali.djvu"
+# Wikisource Gitanjali.djvu (1913), page quality 4
+
+[[poem]]
+poet = "thomas-pringle"
+work_id = "thomas-pringle/afar-in-the-desert"
+slug = "afar-in-the-desert"
+copy = "wikisource:A Treasury of South African Poetry and Verse/Thomas Pringle@6735255#start=Afar%20in%20the%20desert%20I%20love%20to%20ride%2C&end=Saying%2C%20%22Man%20is%20distant%2C%20but%20God%20is%20near%21%22&occurrence=1&title=AFAR%20IN%20THE%20DESERT."
+witnesses = ["gutenberg:2621#first=Afar%20in%20the%20desert%20I%20love%20to%20ride%2C"]
+tier = "first-500"
+published = 1907
+pub_evidence = "by 1907: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AA_Treasury_of_South_African_Poetry.djvu"
+# Wikisource A Treasury of South African Poetry.djvu (1907), page quality 4
+
+[[poem]]
+poet = "thomas-pringle"
+work_id = "thomas-pringle/the-emigrants-farewell"
+slug = "the-emigrants-farewell"
+copy = "wikisource:A Treasury of South African Poetry and Verse/Thomas Pringle@6735255#start=%22Our%20native%20land%E2%80%94our%20native%20vale%E2%80%94&end=And%20Scotland%27s%20mountains%20blue%21%22&occurrence=1&title=THE%20EMIGRANT%27S%20FAREWELL."
+witnesses = []
+tier = "first-500-life70"
+published = 1907
+pub_evidence = "by 1907: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AA_Treasury_of_South_African_Poetry.djvu"
+# Wikisource A Treasury of South African Poetry.djvu (1907), page quality 4
+
+[[poem]]
+poet = "marjorie-pickthall"
+work_id = "marjorie-pickthall/on-a-violet-leaf-from-keats-grave"
+slug = "on-a-violet-leaf-from-keats-grave"
+title = "On a Violet Leaf from Keats' Grave"
+title_evidence = "the title as printed on the Wikisource page heading (autograph poem, Canadian Singers and Their Songs, 1919)"
+copy = "wikisource:Canadian Singers and Their Songs/Marjorie Pickthall@9876364#start=After%20the%20sharp%20salt%20kiss%2C&end=His%20nightingale%21"
+witnesses = []
+tier = "first-500"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACanadian_Singers_and_Their_Songs.djvu"
+# Wikisource Canadian Singers and Their Songs.djvu (1919), page quality 4
+
+[[poem]]
+poet = "angelina-weld-grimke"
+work_id = "angelina-weld-grimke/tenebris"
+slug = "tenebris"
+copy = "wikisource:Caroling Dusk/Tenebris@14868867#start=There%20is%20a%20tree%2C%20by%20day%2C&end=Or%20is%20it%20a%20shadow%3F&title=TENEBRIS"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+[[poem]]
+poet = "arna-bontemps"
+work_id = "arna-bontemps/a-black-man-talks-of-reaping"
+slug = "a-black-man-talks-of-reaping"
+copy = "wikisource:Caroling Dusk/A Black Man Talks of Reaping@14889575#start=I%20have%20sown%20beside%20all%20waters%20in%20my%20day.&end=They%20have%20not%20sown%2C%20and%20feed%20on%20bitter%20fruit.&title=A%20BLACK%20MAN%20TALKS%20OF%20REAPING"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 4
+
+[[poem]]
+poet = "arna-bontemps"
+work_id = "arna-bontemps/nocturne-at-bethesda"
+slug = "nocturne-at-bethesda"
+copy = "wikisource:Caroling Dusk/Nocturne at Bethesda@14889655#start=I%20thought%20I%20saw%20an%20angel%20flying%20low%2C&end=You%20are%20sad.%20It%20is%20the%20same%20with%20me.&title=NOCTURNE%20AT%20BETHESDA"
+witnesses = []
+tier = "standard"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+[[poem]]
+poet = "waring-cuney"
+work_id = "waring-cuney/no-images"
+slug = "no-images"
+copy = "wikisource:Caroling Dusk/No Images@14895917#start=She%20does%20not%20know&end=And%20dish%20water%20gives%20back%20no%20images.&title=NO%20IMAGES"
+witnesses = []
+tier = "first-500"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+[[poem]]
+poet = "helene-johnson"
+work_id = "helene-johnson/bottled"
+slug = "bottled"
+copy = "wikisource:Caroling Dusk/Bottled@14898312#start=Upstairs%20on%20the%20third%20floor&end=Gee%2C%20that%20poor%20shine%21&title=BOTTLED"
+witnesses = []
+tier = "standard"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+
+[[poem]]
+poet = "anne-spencer"
+work_id = "anne-spencer/lines-to-a-nasturtium"
+slug = "lines-to-a-nasturtium"
+copy = "wikisource:Caroling Dusk/Lines to a Nasturtium@14872297#start=Flame-flower%2C%20Day-torch%2C%20Mauna%20Loa%2C&end=Beating%2C%20beating.&title=LINES%20TO%20A%20NASTURTIUM"
+witnesses = []
+tier = "standard"
+published = 1927
+pub_evidence = "by 1927: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACaroling_Dusk.pdf"
+# Wikisource Caroling Dusk.pdf (1927), page quality 3
+
+[[poem]]
+poet = "charles-g-d-roberts"
+work_id = "charles-g-d-roberts/tantramar-revisited"
+slug = "tantramar-revisited"
+copy = "gutenberg:6956#start=Summers%20and%20summers%20have%20come%2C%20and%20gone%20with%20the%20flight%20of%20the%20swallow%3B&end=Spy%20at%20their%20task%20even%20here%20the%20hands%20of%20chance%20and%20change.&title=THE%20TANTRAMAR%20REVISITED."
+witnesses = []
+tier = "standard"
+published = 1886
+pub_evidence = "by 1886: In Divers Tones (1886), as listed on the Wikisource author page https://en.wikisource.org/wiki/Author:Charles_George_Douglas_Roberts; the poem is in that volume (PG #6956)"
+
+[[poem]]
+poet = "isabella-valancy-crawford"
+work_id = "isabella-valancy-crawford/the-canoe"
+slug = "the-canoe"
+copy = "gutenberg:6815#start=My%20masters%20twain%20made%20me%20a%20bed&end=As%20white%20locks%20of%20tall%20waterfalls.&title=THE%20CANOE."
+witnesses = []
+tier = "first-500"
+published = 1884
+pub_evidence = "by 1884: Old Spookses' Pass, Malcolm's Katie, and Other Poems (Toronto, James Bain & Son, 1884), per the scan-backed Wikisource page Isabella Valancy Crawford (1924)/Bibliography; the poem is in that volume (PG #6815)"
+
+[[poem]]
+poet = "toru-dutt"
+work_id = "toru-dutt/lakshman"
+slug = "lakshman"
+copy = "gutenberg:23245#start=%22Hark%21%20Lakshman%21%20Hark%2C%20again%20that%20cry%21&end=As%20out%20he%20strode%20with%20dauntless%20air.&title=LAKSHMAN."
+witnesses = []
+tier = "standard"
+published = 1885
+pub_evidence = "by 1885: title page of the copy-text edition, PG #23245"
+
+[[poem]]
+poet = "henry-kendall"
+work_id = "henry-kendall/beyond-kerguelen"
+slug = "beyond-kerguelen"
+copy = "wikisource:The Poems of Henry Kendall/Beyond Kerguelen@15276302#start=Down%20in%20the%20South%2C%20by%20the%20waste%20without%20sail%20on%20it%2C&end=Moans%20in%20the%20south%20by%20the%20ghost%20of%20a%20sea.&title=BEYOND%20KERGUELEN"
+witnesses = []
+tier = "first-500-life70"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Poems_of_Henry_Kendall_%281920%29.djvu"
+# Wikisource The Poems of Henry Kendall (1920).djvu (1920), page quality 3
+
+[[poem]]
+poet = "henry-lawson"
+work_id = "henry-lawson/the-roaring-days"
+slug = "the-roaring-days"
+copy = "wikisource:In the Days When the World was Wide and Other Verses/The Roaring Days@16015925#start=The%20night%20too%20quickly%20passes&end=Is%20tethered%20to%20the%20world.&title=THE%20ROARING%20DAYS"
+witnesses = []
+tier = "first-500-life70"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AIn_the_days_when_the_world_was_wide%2C_and_other_verses_%28IA_indayswhenworldw00lawsiala%29.pdf"
+# Wikisource In the days when the world was wide, and other verses (IA indayswhenworldw00lawsiala).pdf (1903), page quality 3
+
+[[poem]]
+poet = "sarojini-naidu"
+work_id = "sarojini-naidu/coromandel-fishers"
+slug = "coromandel-fishers"
+copy = "wikisource:The Golden Threshold/Folk Songs/Coromandel Fishers@4846650#start=Rise%2C%20brothers%2C%20rise%2C%20the%20wakening%20skies%20pray%20to%20the%20morning%20lights&end=Row%2C%20brothers%2C%20row%20to%20the%20blue%20of%20the%20verge%2C%20where%20the%20low%20sky%20mates%20with%20the%20sea.&title=COROMANDEL%20FISHERS"
+witnesses = []
+tier = "standard"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Golden_Threshold.djvu"
+# Wikisource The Golden Threshold.djvu (1905), page quality 3
+
+[[poem]]
+poet = "henry-kendall"
+work_id = "henry-kendall/mooni"
+slug = "mooni"
+copy = "wikisource:The Poems of Henry Kendall/Mooni@15276311#start=Ah%2C%20to%20be%20by%20Mooni%20now%2C&end=Just%20to%20be%20where%20Mooni%20is%3F&title=MOONI"
+witnesses = []
+tier = "first-500-life70"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Poems_of_Henry_Kendall_%281920%29.djvu"
+# Wikisource The Poems of Henry Kendall (1920).djvu (1920), page quality 3
+
+[[poem]]
+poet = "sarojini-naidu"
+work_id = "sarojini-naidu/wandering-singers"
+slug = "wandering-singers"
+copy = "wikisource:The Golden Threshold/Folk Songs/Wandering Singers@4846646#start=Where%20the%20voice%20of%20the%20wind%20calls%20our%20wandering%20feet%2C&end=The%20voice%20of%20the%20wind%20is%20the%20voice%20of%20our%20fate.&title=WANDERING%20SINGERS"
+witnesses = []
+tier = "standard"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Golden_Threshold.djvu"
+# Wikisource The Golden Threshold.djvu (1905), page quality 3
+

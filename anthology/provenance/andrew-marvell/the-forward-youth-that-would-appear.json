@@ -57,7 +57,7 @@
      "witness": "Caresbrooke’s",
      "copy_text": "To Carisbrook’s narrow case;",
      "witness_text": "To Caresbrooke’s narrow case;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "93:does->doth",
@@ -67,7 +67,7 @@
      "witness": "doth",
      "copy_text": "She, having kill’d, no more does search",
      "witness_text": "She, having kill’d, no more doth search",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -98,7 +98,7 @@
      "witness": "he",
      "copy_text": "(As if his highest plot",
      "witness_text": "(As if he his highest plot",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "93:does->doth",
@@ -108,7 +108,7 @@
      "witness": "doth",
      "copy_text": "She, having kill’d, no more does search",
      "witness_text": "She, having kill’d, no more doth search",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -116,7 +116,71 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20forward%20youth%20that%20would%20appear&end=A%20power%2C%20must%20it%20maintain.",
+   "difference": "52:Carisbrook’s->Caresbrooke’s",
+   "category": "supported",
+   "copy": "Carisbrook’s",
+   "witness_reading": "Caresbrooke’s",
+   "copy_text": "To Carisbrook’s narrow case;",
+   "witness_text": "To Caresbrooke’s narrow case;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/67",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20forward%20youth%20that%20would%20appear&end=A%20power%2C%20must%20it%20maintain.",
+   "difference": "93:does->doth",
+   "category": "check-scan",
+   "copy": "does",
+   "witness_reading": "doth",
+   "copy_text": "She, having kill’d, no more does search",
+   "witness_text": "She, having kill’d, no more doth search",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/69",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=The%20forward%20youth%20that%20would%20appear%2C&end=A%20power%2C%20must%20it%20maintain.",
+   "difference": "None:->he",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "he",
+   "copy_text": "(As if his highest plot",
+   "witness_text": "(As if he his highest plot",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/67",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=The%20forward%20youth%20that%20would%20appear%2C&end=A%20power%2C%20must%20it%20maintain.",
+   "difference": "93:does->doth",
+   "category": "check-scan",
+   "copy": "does",
+   "witness_reading": "doth",
+   "copy_text": "She, having kill’d, no more does search",
+   "witness_text": "She, having kill’d, no more doth search",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/69",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

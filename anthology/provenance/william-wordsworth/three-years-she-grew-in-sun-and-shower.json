@@ -1,0 +1,50 @@
+{
+ "poem": "william-wordsworth/three-years-she-grew-in-sun-and-shower",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lyrical Ballads (1800)/Volume 2/Three years she grew in sun and shower@9398752#start=Three%20years%20she%20grew%20in%20sun%20and%20shower%2C&end=And%20never%20more%20will%20be.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9398752&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c989bd3bde469b6d003e85ffc19a76cca353ba825b606764fab1779fe0159f12",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/three-years-she-grew-in-sun-and-shower.1.ws.html",
+  "source": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "edition": "William Wordsworth, Lyrical Ballads, vol. II (London, Biggs and Co. Bristol, 1800)",
+  "edition_year": 1800,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrical_ballads,_Volume_2,_Wordsworth,_1800.djvu&oldid=11249990 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Three years she grew in sun and shower",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/144",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/145",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/146"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lyrical+Ballads+%281800%29%2FVolume+2%2FThree+years+she+grew+in+sun+and+shower&oldid=9398752"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=Then%20Nature%20said%2C%20%22A%20lovelier%20flower",
+   "error": "PG #66619: no poem starting like 'Then Nature said, \"A lovelier flower'"
+  },
+  {
+   "locator": "gutenberg:19221#first=Then%20Nature%20said%2C%20%22A%20lovelier%20flower",
+   "error": "PG #19221: no poem starting like 'Then Nature said, \"A lovelier flower'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

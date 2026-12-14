@@ -266,7 +266,7 @@ def _relevel(poem_path: Path, prov: dict) -> int:
         for d in w["substantive"]:
             if (w["locator"], d["key"]) in accepted:
                 d["status"] = "accepted"
-        w["agrees"] = all((w["locator"], d.key()) in accepted for d in col.substantive)
+        w["agrees"] = all((w["locator"], d.key()) in accepted for d in col.substantive) and not w.get("span_cut")
     level, why = compute_level(prov)
     prov["level"], prov["level_reasons"] = level, why
     paths.provenance.write_bytes((json.dumps(prov, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))

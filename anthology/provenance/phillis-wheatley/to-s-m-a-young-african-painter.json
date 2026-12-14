@@ -1,0 +1,59 @@
+{
+ "poem": "phillis-wheatley/to-s-m-a-young-african-painter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral#to-s-m-a-young-african-painter-on-seeing-his-works?file=text%2Fpoems-on-various-subjects-religious-and-moral.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/phillis-wheatley_poems-on-various-subjects-religious-and-moral/master/src/epub/text/poems-on-various-subjects-religious-and-moral.xhtml",
+  "sha256": "7cd2a503347966433ca1e0750330481e8d3a04c3dbd66cf562df7bd93daa2938",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/phillis-wheatley/to-s-m-a-young-african-painter.1.se.xml",
+  "source": "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral",
+  "edition": "Phillis Wheatley, Poems on Various Subjects, Religious and Moral (London, A. Bell, 1773), as corrected by Standard Ebooks",
+  "edition_year": 1773,
+  "edition_evidence": "https://archive.org/details/poemsonvarioussu273whea (Internet Archive record: London, printed for A. Bell; date 1773; named in the SE content.opf dc:source)",
+  "family": "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral (SE text; the PG #409 transcription is another family)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "To S. M. A Young African Painter, on Seeing His Works",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/409",
+   "https://archive.org/details/poemsonvarioussu273whea",
+   "https://archive.org/details/poemsofphilliswh00whea_1"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:409#start=TO%20show%20the%20lab%27ring%20bosom%27s%20deep%20intent%2C&end=Now%20seals%20the%20fair%20creation%20from%20my%20sight.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/0/409/409.txt",
+   "sha256": "34cbb4e9ebf98cab7d6d713ed480cded4a80603847b35f58ff8e3d8f8a066698",
+   "excerpt": "sources/excerpts/phillis-wheatley/to-s-m-a-young-african-painter.2.pg.txt",
+   "source": "pg:409",
+   "edition": "",
+   "family": "pg:409",
+   "independent": true,
+   "lines": [
+    34,
+    34
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "span_cut": {
+    "before": 1
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

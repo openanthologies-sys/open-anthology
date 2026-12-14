@@ -1,0 +1,30 @@
+{
+ "poem": "charles-g-d-roberts/the-potato-harvest",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:57102#start=A%20high%20bare%20field%2C%20brown%20from%20the%20plough%2C%20and%20borne&end=Lumbers%20the%20wain%3B%20and%20day%20fades%20out%20like%20smoke.&title=_THE%20POTATO%20HARVEST_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/7/1/0/57102/57102-0.txt",
+  "sha256": "c8a23cafe4046ce4c4fb0926b2f47014580153ea71b1c8fcb422903c1d7b88a4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charles-g-d-roberts/the-potato-harvest.1.pg.txt",
+  "source": "pg:57102",
+  "edition": "Charles G. D. Roberts, Songs of the Common Day, and, Ave!: An Ode for the Shelley Centenary (1893)",
+  "edition_year": 1893,
+  "edition_evidence": "PG #57102 transcribed title page (lines copied): Produced by Larry B. Harrison, Chuck Greif and the Online / 1893",
+  "family": "pg:57102",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "title": "The Potato Harvest",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "not level 2: no independent witness"
+ ]
+}

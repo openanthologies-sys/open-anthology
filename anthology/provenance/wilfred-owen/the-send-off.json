@@ -1,0 +1,59 @@
+{
+ "poem": "wilfred-owen/the-send-off",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/The Send-off@3741194#start=Down%20the%20close%2C%20darkening%20lanes%20they%20sang%20their%20way&end=Up%20half-known%20roads.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3741194&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a9aa5ef75d50e06413973234aa7247af343e89ee50cbbb1c3fd806f3fec24fa6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/the-send-off.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Send-off",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/32"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FThe+Send-off&oldid=3741194"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=Down%20the%20close%2C%20darkening%20lanes%20they%20sang%20their%20way&end=Up%20half-known%20roads.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/the-send-off.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "Wilfred Owen and Siegfried Sassoon, Poems (1920)",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:1034",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

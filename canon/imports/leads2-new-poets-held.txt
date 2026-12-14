@@ -1,0 +1,66 @@
+# selection-leads Part 1.2, second pass (leads2): leads held, not imported. One per entry: work id, locator tried, reason.
+
+vachel-lindsay/abraham-lincoln-walks-at-midnight
+  copy tried = gutenberg:1021 (The Congo and Other Poems; "transcribed from a reprint of the original edition", no Distributed Proofreaders credit), witness gutenberg:58992 (Untermeyer 1919)
+  reason: level 0. The witness disagrees on two words ("thinks on men" / "thinks of men"; "The league of sober folk" / "A league of sober folk"), so the PG-reprint text cannot be confirmed; needs a scan of the 1914 first edition. Files removed. (Also in leads-new-poets.toml, never imported.)
+
+vachel-lindsay/general-william-booth-enters-into-heaven
+  copy tried = gutenberg:424 (1916 reprint; "Produced by A. Light and L. Bowser")
+  reason: the PG volunteer re-lays the italic stage directions as capitals and 5/10-space indents (typography that is part of the poem); no DP credit. Not imported.
+
+chidiock-tichborne/elegy
+  copy tried = wikisource:Tichborne's Elegy (1585)@13932950 (not scan-backed: no page quality), witness gutenberg:2619
+  reason: level 0, 12 substantive differences from the Home Book of Verse text; the Wikisource page prints one paragraph per line. Files removed. No scan-backed copy of Verses of Prayse and Joye (1586) found.
+
+edward-thomas/(Old Man by SE; others imported)
+  reason: nothing held. Poems (1917) pages on Wikisource are scan-backed (quality 4). "Words" held: the Wikisource page ends with "THE END" and the end anchor needs a person's choice of last verse line.
+
+james-thomson-1700-1748/rule-britannia
+  copy tried = wikisource:The Works of James Thomson/Rule, Britannia!@1873514
+  reason: the page has no proofread scan pages (no page quality), so it cannot count as a scan-backed copy. Better rung (Alfred: A Masque, 1740) exists as LiC file Thomson/thomson-rule.xml but ebook_workshop.lic.poem_spans finds no <div type="poem"> in it (extractor fault), so it cannot be pointed. Golden Treasury (PG #19221) copy would be an anthology (rung e) with Palgrave's text.
+
+herman-melville/the-house-top
+  copy tried = wikisource:Battle-Pieces and Aspects of the War/The House-top
+  reason: one page of the span is quality 1 (the last chunk is a stray arrow). Not imported.
+herman-melville/sheridan-at-cedar-creek
+  copy tried = wikisource:Battle-Pieces and Aspects of the War/Sheridan at Cedar Creek@(quality 3)
+  reason: the Wikisource transcription has "Who lead, and noblys ave," (a misspelling of the 1866 line; scan needed). Imported at level 1 and removed.
+herman-melville/the-temeraire
+  reason: first line key did not match the Wikisource page (search key from memory is wrong or differs); not pursued.
+herman-melville (other Battle-Pieces)
+  reason: Shiloh, The March into Virginia, The Portent, Malvern Hill, A Utilitarian View of the Monitor's Fight imported; the rest not reached.
+
+w-h-davies/leisure
+  copy tried = wikisource:The Collected Poems of William H. Davies/Leisure (quality 4 pages, Knopf 1916)
+  reason: imported at level 2, then removed: the Wikisource transcription reads "We have ne time to stand and stare." and "No time ta wait till her mouth can" (typos in a quality-4 page; no independent witness could flag them). Needs a scan check. "The Kingfisher" from the same book imported.
+
+sidney-lanier/the-song-of-the-chattahoochee
+  copy tried = wikisource:Poems of Sidney Lanier/The Song of the Chattahoochee; PG #579 prints no edition year
+  reason: Wikisource page has no scan pages (no quality). The Marshes of Glynn (Hymns of the Marshes, scan-backed) imported.
+
+charlotte-turner-smith/to-sleep
+  copy tried = wikisource:Elegiac Sonnets ... Volume 1, The Ninth Edition/Sonnet XLV
+  reason: first-line key from memory does not match (Sonnet XLV is "On Leaving a Part of Sussex"); the numbering differs; not pursued.
+
+frances-ellen-watkins-harper (The Slave Mother; The Slave Auction; Bury Me in a Free Land)
+  copy tried = Standard Ebooks frances-ellen-watkins-harper_poetry (articles the-slave-mother, the-slave-auction, bury-me-in-a-free-land); PG #679 and #69248 do not print them
+  reason: SE's book is a compilation of about ten sources (1854 to 1901) with no per-poem source, so no edition year can be given; no Wikidata P577 found. "Learning to Read" imported from PG #69249 (Sketches of Southern Life, DP).
+
+anne-bradstreet (all five), katherine-philips (both), lady-mary-wortley-montagu (both), anne-finch/the-introduction, anna-laetitia-barbauld (Rights of Woman, Washing-Day, Life, To a Little Invisible Being), henry-king: none
+  reason: no scan-backed Wikisource page or DP-credited PG file located. Wikisource has "Anne Bradstreet and her time" (prose), "The Works of Anna Laetitia Barbauld/Volume 1" (not poem pages), no Philips or Montagu poem pages. LiC has Bradstreet (1678), Philips (1667), Montagu (1747), Thomson files, but poem_spans finds no <div type="poem"> in them (extractor fault), and the poems are in no indexed anthology as witness. "The Introduction" on Wikisource is the prose introduction of the Reynolds edition, not the poem.
+
+hart-crane (all), adelaide-crapsey (all), flecker/to-a-poet-a-thousand-years-hence, flecker/the-golden-journey-to-samarkand
+  reason: Hart Crane: PG #77837 (no DP credit, no witness; no Wikisource scan found). Crapsey: PG #63010 no DP credit; New Poetry layout differs (first-line key "Listen." too short). Flecker: Wikisource has "The collected poems of James Elroy Flecker" pages (Gates of Damascus and The Dying Patriot imported); the two named were not pointed.
+
+stephen-crane (In the desert; A man said to the universe; Do not weep, maiden, for war is kind)
+  copy tried = gutenberg:40786 / 9870, no DP credit, no witness in the indexed anthologies. "I saw a man pursuing the horizon" imported (level 1, collated with Untermeyer).
+
+george-crabbe/the-village-book-i
+  copy tried = gutenberg:46858 (Ward 1905, DP), 346 lines
+  reason: not imported (not reached; the 1783 first edition on Wikisource, wspages:The Village - Crabbe (1783).djvu pages 7-29, is the better copy-text for Book I). "Peter Grimes" imported (375 lines, whole Letter XXII).
+
+marianne-moore, gertrude-stein, mina-loy, w-h-auden, edward-fitzgerald/rubaiyat
+  reason: held as instructed (typography; translation cap).
+
+dorothy-parker/resume, dorothy-parker/unfortunate-coincidence
+  reason: not held; imported here from Wikisource (Enough Rope, 1926 scan, quality 4). The same two work ids are in leads-new-poets.toml (PG #68353, level 0, never imported): that batch must drop them or it will overwrite these files.

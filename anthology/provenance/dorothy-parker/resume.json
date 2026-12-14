@@ -1,0 +1,38 @@
+{
+ "poem": "dorothy-parker/resume",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Enough Rope/Résumé@12398370#start=RAZORS%20pain%20you%3B&end=You%20might%20as%20well%20live.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12398370&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5ec90fc7e634808bce5e4d541bedb177f71bd8193b84a2f2bcf2b138d17c834f",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/dorothy-parker/resume.1.ws.html",
+  "source": "ws:Enough Rope - Parker - 1926.djvu",
+  "edition": "Dorothy Parker, Enough Rope: Poems (New York, H. Liveright, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Enough_Rope_-_Parker_-_1926.djvu&oldid=13801804 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Enough Rope - Parker - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Résumé",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Enough Rope - Parker - 1926.djvu/65"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Enough+Rope%2FR%C3%A9sum%C3%A9&oldid=12398370"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

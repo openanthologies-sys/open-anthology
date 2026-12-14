@@ -1,0 +1,59 @@
+{
+ "poem": "wilfred-owen/futility",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Futility@3740824#start=Move%20him%20into%20the%20sun%E2%80%94&end=To%20break%20earth%27s%20sleep%20at%20all%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3740824&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f64c7c9b22dc6c633d197db80fbb970b6a85950d2292afccb12aa1a863e55ebb",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/futility.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Futility",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/45"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FFutility&oldid=3740824"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=Move%20him%20into%20the%20sun--&end=To%20break%20earth%27s%20sleep%20at%20all%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/futility.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "Wilfred Owen and Siegfried Sassoon, Poems (1920)",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:1034",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

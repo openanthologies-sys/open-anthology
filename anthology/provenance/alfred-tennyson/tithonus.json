@@ -1,0 +1,45 @@
+{
+ "poem": "alfred-tennyson/tithonus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Enoch Arden, etc/Tithonus@12330814#start=The%20woods%20decay%2C%20the%20woods%20decay%20and%20fall%2C&end=And%20thee%20returning%20on%20thy%20silver%20wheels.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12330814&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a56a0e4f97714cfce433e0676c15e0eb9a970103f6d6b2e32e5ce2525f3dfb65",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-tennyson/tithonus.1.ws.html",
+  "source": "ws:Enoch Arden, etc - Tennyson - 1864.djvu",
+  "edition": "Alfred Tennyson, Enoch Arden, etc. (London, Edward Moxon, 1864)",
+  "edition_year": 1864,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Enoch_Arden,_etc_-_Tennyson_-_1864.djvu&oldid=12330817 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Enoch Arden, etc - Tennyson - 1864.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tithonus",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Enoch Arden, etc - Tennyson - 1864.djvu/155",
+   "Page:Enoch Arden, etc - Tennyson - 1864.djvu/156",
+   "Page:Enoch Arden, etc - Tennyson - 1864.djvu/157",
+   "Page:Enoch Arden, etc - Tennyson - 1864.djvu/158",
+   "Page:Enoch Arden, etc - Tennyson - 1864.djvu/159"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Enoch+Arden%2C+etc%2FTithonus&oldid=12330814"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

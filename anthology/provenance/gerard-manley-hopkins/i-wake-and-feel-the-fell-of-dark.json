@@ -1,0 +1,38 @@
+{
+ "poem": "gerard-manley-hopkins/i-wake-and-feel-the-fell-of-dark",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Gerard Manley Hopkins/I wake and feel the fell of dark, not day@6593218#start=I%20wake%20and%20feel%20the%20fell%20of%20dark%2C%20not%20day.&end=As%20I%20am%20mine%2C%20their%20sweating%20selves%3B%20but%20worse.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593218&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f10f4d00b7fb57f2b4ef6a17772e03510ec37f1a9e4c3327b02cdf681e6a7524",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/gerard-manley-hopkins/i-wake-and-feel-the-fell-of-dark.1.ws.html",
+  "source": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "edition": "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "I wake and feel the fell of dark, not day",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/82"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Gerard+Manley+Hopkins%2FI+wake+and+feel+the+fell+of+dark%2C+not+day&oldid=6593218"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

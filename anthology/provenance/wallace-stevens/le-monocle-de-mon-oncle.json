@@ -1,0 +1,53 @@
+{
+ "poem": "wallace-stevens/le-monocle-de-mon-oncle",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/Le Monocle de Mon Oncle@13709255#start=I&end=That%20fluttering%20things%20have%20so%20distinct%20a%20shade.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13709255&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "8f665d03b881ab06e2aec6f7818651ea267fedf64027fe6255e73ed17d22d071",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wallace-stevens/le-monocle-de-mon-oncle.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Le Monocle de Mon Oncle",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/26",
+   "Page:Harmonium - Wallace Stevens.djvu/27",
+   "Page:Harmonium - Wallace Stevens.djvu/28",
+   "Page:Harmonium - Wallace Stevens.djvu/29",
+   "Page:Harmonium - Wallace Stevens.djvu/30",
+   "Page:Harmonium - Wallace Stevens.djvu/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FLe+Monocle+de+Mon+Oncle&oldid=13709255"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:78743#first=Like%20a%20dull%20scholar%2C%20I%20behold%2C%20in%20love%2C",
+   "error": "PG #78743: no poem starting like 'Like a dull scholar, I behold, in love,'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

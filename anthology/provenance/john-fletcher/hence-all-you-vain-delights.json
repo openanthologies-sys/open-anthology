@@ -51,7 +51,7 @@
      "witness": "naught",
      "copy_text": "There’s nought in this life sweet",
      "witness_text": "There’s naught in this life sweet,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:man->men",
@@ -61,7 +61,7 @@
      "witness": "men",
      "copy_text": "If man were wise to see’t,",
      "witness_text": "If men were wise to see’t,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:sigh->sight",
@@ -71,7 +71,7 @@
      "witness": "sight",
      "copy_text": "A sigh that piercing mortifies,",
      "witness_text": "A sight that piercing mortifies,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -102,7 +102,7 @@
      "witness": "naught",
      "copy_text": "There’s nought in this life sweet",
      "witness_text": "There’s naught in this life sweet",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:man->men",
@@ -112,7 +112,7 @@
      "witness": "men",
      "copy_text": "If man were wise to see’t,",
      "witness_text": "If men were wise to see’t,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -120,7 +120,86 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "difference": "4:nought->naught",
+   "category": "check-scan",
+   "copy": "nought",
+   "witness_reading": "naught",
+   "copy_text": "There’s nought in this life sweet",
+   "witness_text": "There’s naught in this life sweet,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "difference": "5:man->men",
+   "category": "check-scan",
+   "copy": "man",
+   "witness_reading": "men",
+   "copy_text": "If man were wise to see’t,",
+   "witness_text": "If men were wise to see’t,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%E2%80%99s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "difference": "9:sigh->sight",
+   "category": "supported",
+   "copy": "sigh",
+   "witness_reading": "sight",
+   "copy_text": "A sigh that piercing mortifies,",
+   "witness_text": "A sight that piercing mortifies,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%27s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "difference": "4:nought->naught",
+   "category": "check-scan",
+   "copy": "nought",
+   "witness_reading": "naught",
+   "copy_text": "There’s nought in this life sweet",
+   "witness_text": "There’s naught in this life sweet",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Hence%2C%20all%20you%20vain%20delights%2C&end=Nothing%27s%20so%20dainty%20sweet%20as%20lovely%20melancholy.",
+   "difference": "5:man->men",
+   "category": "check-scan",
+   "copy": "man",
+   "witness_reading": "men",
+   "copy_text": "If man were wise to see’t,",
+   "witness_text": "If men were wise to see’t,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

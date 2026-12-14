@@ -1,0 +1,37 @@
+{
+ "poem": "alfred-tennyson/in-memoriam-027",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:In Memoriam (Tennyson)/Canto 27@11698901#start=I%20envy%20not%20in%20any%20moods&end=Than%20never%20to%20have%20loved%20at%20all.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11698901&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b0a419b7c220db31b2ca4e9d7174a32badff1fc3b157ffe23f4e79d207af72b7",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-tennyson/in-memoriam-027.1.ws.html",
+  "source": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "edition": "Alfred Tennyson, In Memoriam (London, Edward Moxon, 1850)",
+  "edition_year": 1850,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:In_memoriam_(IA_inmemoriam00tennrich).pdf&oldid=11762772 (Index page fields; scan of the title page linked there)",
+  "family": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "XXVII",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:In memoriam (IA inmemoriam00tennrich).pdf/64"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=In+Memoriam+%28Tennyson%29%2FCanto+27&oldid=11698901"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

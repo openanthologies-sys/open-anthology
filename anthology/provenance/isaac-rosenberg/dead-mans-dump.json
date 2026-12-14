@@ -1,0 +1,30 @@
+{
+ "poem": "isaac-rosenberg/dead-mans-dump",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66889#start=The%20plunging%20limbers%20over%20the%20shattered%20track&end=And%20our%20wheels%20grazed%20his%20dead%20face.&title=DEAD%20MAN%E2%80%99S%20DUMP",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/8/8/66889/66889-0.txt",
+  "sha256": "a74f70030dc0e78fe1d950013bba84abc85e838b8b5b8e176388f8b5dd7e1c62",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/isaac-rosenberg/dead-mans-dump.1.pg.txt",
+  "source": "pg:66889",
+  "edition": "Isaac Rosenberg, Poems by Isaac Rosenberg, ed. Gordon Bottomley (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #66889 transcribed title page (lines copied): POEMS BY / [Illustration: 1922]",
+  "family": "pg:66889",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/66889-0.txt]')",
+  "title": "Dead Man’s Dump",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/66889-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

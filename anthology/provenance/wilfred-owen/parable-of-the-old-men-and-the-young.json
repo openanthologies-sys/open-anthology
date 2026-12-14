@@ -1,0 +1,38 @@
+{
+ "poem": "wilfred-owen/parable-of-the-old-men-and-the-young",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Parable of the Old Men and the Young@10339790#start=So%20Abram%20rose%2C%20and%20clave%20the%20wood%2C%20and%20went%2C&end=But%20the%20old%20man%20would%20not%20so%2C%20but%20slew%20his%20son.%20.%20.%20.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10339790&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e083a0d65a00571ac11ea597581a6309b1b2967b5835384a4e7fff8382bfc5d3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/parable-of-the-old-men-and-the-young.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Parable of the Old Men and the Young",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/29"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FParable+of+the+Old+Men+and+the+Young&oldid=10339790"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

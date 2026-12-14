@@ -1,0 +1,78 @@
+{
+ "poem": "ezra-pound/the-return",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:50782#start=See%2C%20they%20return%3B%20ah%2C%20see%20the%20tentative&title=THE%20RETURN&end=pallid%20the%20leash-men%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/0/7/8/50782/50782-0.txt",
+  "sha256": "1eb242e3b3cca5493d6a9b2fb4567df40d43c7915f8c1be83bfcf48081985035",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ezra-pound/the-return.1.pg.txt",
+  "source": "pg:50782",
+  "edition": "Des Imagistes: An Anthology (New York, Albert and Charles Boni, 1914)",
+  "edition_year": 1914,
+  "edition_evidence": "PG #50782 transcribed title page (lines copied): DES IMAGISTES / AN ANTHOLOGY / NEW YORK / ALBERT AND CHARLES BONI / 96 FIFTH AVENUE / 1914 / Copyright, 1914 / By / Albert and Charles Boni",
+  "family": "pg:50782",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jana Srna, Elizabeth Oscanyan and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/50782-0.txt]')",
+  "title": "The Return",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=See%2C%20they%20return%3B%20ah%2C%20see%20the%20tentative&end=pallid%20the%20leash-men%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/ezra-pound/the-return.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 16,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "12:the->that",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "the",
+     "witness": "that",
+     "copy_text": "Gods of the winged shoe!",
+     "witness_text": "Gods of that wingèd shoe!",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=See%2C%20they%20return%3B%20ah%2C%20see%20the%20tentative&end=pallid%20the%20leash-men%21",
+   "difference": "12:the->that",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "that",
+   "copy_text": "Gods of the winged shoe!",
+   "witness_text": "Gods of that wingèd shoe!",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Des Imagistes: An Anthology (New York, Albert and Charles Boni, 1914)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jana Srna, Elizabeth Oscanyan and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/50782-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

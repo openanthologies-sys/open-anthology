@@ -9,7 +9,7 @@
   "retrieved": "2026-12-08",
   "excerpt": "sources/excerpts/robert-henryson/robin-and-makyne.1.pg.txt",
   "source": "pg:38416",
-  "edition": "ENGLISH AND SCOTTISH / BALLADS. / EDITED BY / FRANCIS JAMES CHILD. / VOLUME IV. / BOSTON: / LITTLE, BROWN AND COMPANY. / M.DCCC.LX.",
+  "edition": "English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
   "edition_year": 1860,
   "edition_evidence": "PG #38416 transcribed title page (line copied): M.DCCC.LX.",
   "family": "pg:38416",
@@ -19,7 +19,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Be%20patient%20and%20previe.%E2%80%99",
+   "locator": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -44,7 +44,7 @@
      "witness": "Robin",
      "copy_text": "Robene sat on gud grene hill,",
      "witness_text": "Robin sat on gude green hill,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "1:gud grene->gude green",
@@ -54,7 +54,7 @@
      "witness": "gude green",
      "copy_text": "Robene sat on gud grene hill,",
      "witness_text": "Robin sat on gude green hill,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "2:Keipand->Kepand",
@@ -64,7 +64,7 @@
      "witness": "Kepand",
      "copy_text": "Keipand a flok of fie:",
      "witness_text": "Kepand a flock of fe:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "2:flok->flock",
@@ -74,7 +74,7 @@
      "witness": "flock",
      "copy_text": "Keipand a flok of fie:",
      "witness_text": "Kepand a flock of fe:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "2:fie:->fe:",
@@ -84,7 +84,7 @@
      "witness": "fe:",
      "copy_text": "Keipand a flok of fie:",
      "witness_text": "Kepand a flock of fe:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "4:“Robene, thow->‘Robin, thou",
@@ -94,7 +94,7 @@
      "witness": "‘Robin, thou",
      "copy_text": "“Robene, thow rew on me;",
      "witness_text": "‘Robin, thou rew on me:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:thé->thee",
@@ -104,7 +104,7 @@
      "witness": "thee",
      "copy_text": "I haif thé luvit, lowd and still,",
      "witness_text": "I haif thee luvit, loud and still,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:lowd->loud",
@@ -114,7 +114,7 @@
      "witness": "loud",
      "copy_text": "I haif thé luvit, lowd and still,",
      "witness_text": "I haif thee luvit, loud and still,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:two->twa",
@@ -124,7 +124,7 @@
      "witness": "twa",
      "copy_text": "Thir yeiris two or thré;",
      "witness_text": "Thir yeiris twa or thre;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:thow->thou",
@@ -134,7 +134,7 @@
      "witness": "thou",
      "copy_text": "My dule in dern bot gif thow dill,",
      "witness_text": "My dule in dern bot gif thou dill,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "8:Doutles bot->Doutless but",
@@ -144,7 +144,7 @@
      "witness": "Doutless but",
      "copy_text": "Doutles bot dreid I dé.”",
      "witness_text": "Doutless but dreid I de.’",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:Robene->Robin",
@@ -154,7 +154,7 @@
      "witness": "Robin",
      "copy_text": "Robene answerit, “Be the rude,",
      "witness_text": "Robin answerit ‘By the Rude",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "9:“Be->‘By",
@@ -164,7 +164,7 @@
      "witness": "‘By",
      "copy_text": "Robene answerit, “Be the rude,",
      "witness_text": "Robin answerit ‘By the Rude",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:lufe->luve",
@@ -174,7 +174,7 @@
      "witness": "luve",
      "copy_text": "Na thing of lufe I knaw,",
      "witness_text": "Na thing of luve I knaw,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:Bot->But",
@@ -184,7 +184,7 @@
      "witness": "But",
      "copy_text": "Bot keipis my scheip undir yone wud;",
      "witness_text": "But keipis my scheip undir yon wud:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:yone->yon",
@@ -194,7 +194,7 @@
      "witness": "yon",
      "copy_text": "Bot keipis my scheip undir yone wud;",
      "witness_text": "But keipis my scheip undir yon wud:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "12:thay->they",
@@ -204,7 +204,7 @@
      "witness": "they",
      "copy_text": "Lo quhair thay raik on raw.",
      "witness_text": "Lo, quhair they raik on raw.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:hes->has",
@@ -214,7 +214,7 @@
      "witness": "has",
      "copy_text": "Quhat hes marrit thé in thy mude,",
      "witness_text": "Quhat has marrit thee in thy mude,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "13:thé->thee",
@@ -224,7 +224,7 @@
      "witness": "thee",
      "copy_text": "Quhat hes marrit thé in thy mude,",
      "witness_text": "Quhat has marrit thee in thy mude,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:thow schaw;->thou shaw;",
@@ -234,7 +234,7 @@
      "witness": "thou shaw;",
      "copy_text": "Makyne, to me thow schaw;",
      "witness_text": "Makyne, to me thou shaw;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:love,->luve,",
@@ -244,7 +244,7 @@
      "witness": "luve,",
      "copy_text": "Or quhat is love, or to be lude?",
      "witness_text": "Or quhat is luve, or to be lude?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:Faine wald->Fain wad",
@@ -254,7 +254,7 @@
      "witness": "Fain wad",
      "copy_text": "Faine wald I leir that law.”",
      "witness_text": "Fain wad I leir that law.’",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:gife thow->gif thou",
@@ -264,7 +264,7 @@
      "witness": "gif thou",
      "copy_text": "“At luvis lair gife thow will leir,",
      "witness_text": "‘At luvis lair gif thou will leir",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "19:kynd, courtas,->heynd, courtass,",
@@ -274,7 +274,7 @@
      "witness": "heynd, courtass,",
      "copy_text": "Be kynd, courtas, and fair of feir,",
      "witness_text": "Be heynd, courtass, and fair of feir,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:fré. Sé->free: So",
@@ -284,7 +284,7 @@
      "witness": "free: So",
      "copy_text": "Wyse, hardy, and fré.",
      "witness_text": "Wyse, hardy, and free:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:denger->danger",
@@ -294,7 +294,7 @@
      "witness": "danger",
      "copy_text": "Sé that no denger do thé deir,",
      "witness_text": "So that no danger do thee deir",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "21:thé->thee",
@@ -304,7 +304,7 @@
      "witness": "thee",
      "copy_text": "Sé that no denger do thé deir,",
      "witness_text": "So that no danger do thee deir",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:thow->thou",
@@ -314,7 +314,7 @@
      "witness": "thou",
      "copy_text": "Quhat dule in dern thow dré;",
      "witness_text": "Quhat dule in dern thou dre;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "23:thé->thee",
@@ -324,7 +324,7 @@
      "witness": "thee",
      "copy_text": "Preiss thé with pane at all poweir,",
      "witness_text": "Preiss thee with pain at all poweir",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:pane->pain",
@@ -334,7 +334,7 @@
      "witness": "pain",
      "copy_text": "Preiss thé with pane at all poweir,",
      "witness_text": "Preiss thee with pain at all poweir",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "25:Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in certaine, Quhat makis thé this wanrufe; The weddir is fair, and I am fane, My scheip gois haill aboif, And we wald play us in this plane, They wald us bayth reproif.” “Robene, tak tent unto my taill, And wirk all as I reid, And thow sall haif my hairt all haill, Eik and my madinheid. Sen God sendis bute for baill, And for murning remeid, I dern with thé bot gif I daill, Dowbtles I am bot deid.” “Makyne, to morne this ilka tyde, And ye will meit me heir; Perventure my scheip ma gang besyd, Quhyll we haif liggit full neir: Bot maugre haif I, and I byd, Fra they begin to steir; Quhat lyis on hairt I will nocht hyd; Makyne, than mak gud cheir.” “Robene, thou reivis me roiss and rest; I luve bot thé allone.” “Makyne, adew, the sone gois west, The day is neirhand gone.” “Robene, in dule I am so drest, That lufe will be my bone.” “Ga lufe, Makyne, quhair evir thou list, For leman I lue none.” “Robene, I stand in sic a style, I sicht, and that full sair.” “Makyne, I haif bene heir this quyle: At hame God gif I wair!” “My hinny, Robene, talk ane quhyle, Gif thou wilt do na mair.” “Makyne, sum uthir man begyle, For hamewart I will fair.” Robene on his wayis went, As licht as leif of tré; Makyne murnit in her intent, And trowd him nevir to sé. Robene brayd attour the bent; Than Makyne cryit on hie, “Now ma thow sing, for I am schent! Quhat alis lufe with me?” Makyne went hame withouttin faill, Full werry eftir cowth weip: Than Robene in a ful fair daill Assemblit all his scheip. Be that sum parte of Makyne’s ail Out throw his hairt cowd creip; He followit hir fast thair till assail, And till her tuke gude keep. “Abyd, abyd, thou fair Makyne, A word for ony thing; For all my luve it sall be thyne, Withouttin departing. All haill! thy harte for till haif myne, Is all my cuvating; My scheip to morn, quhill houris nyne, Will neid of no keping.” “Robene, thou hes hard soung and say, In gestis and storeis auld, The man that will not quhen he may, Sall haif nocht quhen he wald. I pray to Jesu every day, Mot eik thair cairis cauld, That first preissis with thé to play, Be firth, forrest, or fawld.” “Makyne, the nicht is soft and dry, The wedder is warme and fair, And the grene woud rycht neir us by To walk attour all quhair: Thair ma na janglour us espy, That is to lufe contrair; Thairin, Makyne, bath ye and I, Unsene we ma repair.” “Robene, that warld is all away, And quyt brocht till ane end, And nevir again thereto, perfay, Sall it be as thou wend; For of my pane thou maide it play, And all in vane I spend: As thou hes done, sa sall I say, Murne on, I think to mend.” “Makyne, the howp of all my heill, My hairt on thé is sett, And evir mair to thé be leill, Quhile I may leif but lett; Nevir to faill, as utheris faill, Quhat grace that evir I gett.” “Robene, with thé I will not deill; Adew, for thus we mett.” Makyne went hame blyth anewche, Attoure the holtis hair; Robene murnit, and Makyne lewche; Scho sang, he sichit sair: And so left him, bayth wo and wreuch, In dolour and in cair, Kepand his hird under a huche, Amang the holtis hair.->",
@@ -344,7 +344,7 @@
      "witness": "",
      "copy_text": "Robene answerit her agane:",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -352,7 +352,500 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "1:Robene->Robin",
+   "category": "variant",
+   "copy": "Robene",
+   "witness_reading": "Robin",
+   "copy_text": "Robene sat on gud grene hill,",
+   "witness_text": "Robin sat on gude green hill,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "1:gud grene->gude green",
+   "category": "spelling",
+   "copy": "gud grene",
+   "witness_reading": "gude green",
+   "copy_text": "Robene sat on gud grene hill,",
+   "witness_text": "Robin sat on gude green hill,",
+   "proposal": "copy",
+   "reason": "spelling only: 'gud grene' in the copy-text edition, 'gude green' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "2:Keipand->Kepand",
+   "category": "spelling",
+   "copy": "Keipand",
+   "witness_reading": "Kepand",
+   "copy_text": "Keipand a flok of fie:",
+   "witness_text": "Kepand a flock of fe:",
+   "proposal": "copy",
+   "reason": "spelling only: 'Keipand' in the copy-text edition, 'Kepand' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "2:flok->flock",
+   "category": "variant",
+   "copy": "flok",
+   "witness_reading": "flock",
+   "copy_text": "Keipand a flok of fie:",
+   "witness_text": "Kepand a flock of fe:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "2:fie:->fe:",
+   "category": "spelling",
+   "copy": "fie:",
+   "witness_reading": "fe:",
+   "copy_text": "Keipand a flok of fie:",
+   "witness_text": "Kepand a flock of fe:",
+   "proposal": "copy",
+   "reason": "spelling only: 'fie:' in the copy-text edition, 'fe:' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "4:“Robene, thow->‘Robin, thou",
+   "category": "variant",
+   "copy": "“Robene, thow",
+   "witness_reading": "‘Robin, thou",
+   "copy_text": "“Robene, thow rew on me;",
+   "witness_text": "‘Robin, thou rew on me:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "5:thé->thee",
+   "category": "variant",
+   "copy": "thé",
+   "witness_reading": "thee",
+   "copy_text": "I haif thé luvit, lowd and still,",
+   "witness_text": "I haif thee luvit, loud and still,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "5:lowd->loud",
+   "category": "spelling",
+   "copy": "lowd",
+   "witness_reading": "loud",
+   "copy_text": "I haif thé luvit, lowd and still,",
+   "witness_text": "I haif thee luvit, loud and still,",
+   "proposal": "copy",
+   "reason": "spelling only: 'lowd' in the copy-text edition, 'loud' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "6:two->twa",
+   "category": "variant",
+   "copy": "two",
+   "witness_reading": "twa",
+   "copy_text": "Thir yeiris two or thré;",
+   "witness_text": "Thir yeiris twa or thre;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "7:thow->thou",
+   "category": "spelling",
+   "copy": "thow",
+   "witness_reading": "thou",
+   "copy_text": "My dule in dern bot gif thow dill,",
+   "witness_text": "My dule in dern bot gif thou dill,",
+   "proposal": "copy",
+   "reason": "spelling only: 'thow' in the copy-text edition, 'thou' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "8:Doutles bot->Doutless but",
+   "category": "variant",
+   "copy": "Doutles bot",
+   "witness_reading": "Doutless but",
+   "copy_text": "Doutles bot dreid I dé.”",
+   "witness_text": "Doutless but dreid I de.’",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "9:Robene->Robin",
+   "category": "variant",
+   "copy": "Robene",
+   "witness_reading": "Robin",
+   "copy_text": "Robene answerit, “Be the rude,",
+   "witness_text": "Robin answerit ‘By the Rude",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "9:“Be->‘By",
+   "category": "variant",
+   "copy": "“Be",
+   "witness_reading": "‘By",
+   "copy_text": "Robene answerit, “Be the rude,",
+   "witness_text": "Robin answerit ‘By the Rude",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "10:lufe->luve",
+   "category": "variant",
+   "copy": "lufe",
+   "witness_reading": "luve",
+   "copy_text": "Na thing of lufe I knaw,",
+   "witness_text": "Na thing of luve I knaw,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "11:Bot->But",
+   "category": "variant",
+   "copy": "Bot",
+   "witness_reading": "But",
+   "copy_text": "Bot keipis my scheip undir yone wud;",
+   "witness_text": "But keipis my scheip undir yon wud:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "11:yone->yon",
+   "category": "spelling",
+   "copy": "yone",
+   "witness_reading": "yon",
+   "copy_text": "Bot keipis my scheip undir yone wud;",
+   "witness_text": "But keipis my scheip undir yon wud:",
+   "proposal": "copy",
+   "reason": "spelling only: 'yone' in the copy-text edition, 'yon' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "12:thay->they",
+   "category": "variant",
+   "copy": "thay",
+   "witness_reading": "they",
+   "copy_text": "Lo quhair thay raik on raw.",
+   "witness_text": "Lo, quhair they raik on raw.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "13:hes->has",
+   "category": "variant",
+   "copy": "hes",
+   "witness_reading": "has",
+   "copy_text": "Quhat hes marrit thé in thy mude,",
+   "witness_text": "Quhat has marrit thee in thy mude,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "13:thé->thee",
+   "category": "variant",
+   "copy": "thé",
+   "witness_reading": "thee",
+   "copy_text": "Quhat hes marrit thé in thy mude,",
+   "witness_text": "Quhat has marrit thee in thy mude,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "14:thow schaw;->thou shaw;",
+   "category": "variant",
+   "copy": "thow schaw;",
+   "witness_reading": "thou shaw;",
+   "copy_text": "Makyne, to me thow schaw;",
+   "witness_text": "Makyne, to me thou shaw;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "15:love,->luve,",
+   "category": "variant",
+   "copy": "love,",
+   "witness_reading": "luve,",
+   "copy_text": "Or quhat is love, or to be lude?",
+   "witness_text": "Or quhat is luve, or to be lude?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "16:Faine wald->Fain wad",
+   "category": "variant",
+   "copy": "Faine wald",
+   "witness_reading": "Fain wad",
+   "copy_text": "Faine wald I leir that law.”",
+   "witness_text": "Fain wad I leir that law.’",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "17:gife thow->gif thou",
+   "category": "spelling",
+   "copy": "gife thow",
+   "witness_reading": "gif thou",
+   "copy_text": "“At luvis lair gife thow will leir,",
+   "witness_text": "‘At luvis lair gif thou will leir",
+   "proposal": "copy",
+   "reason": "spelling only: 'gife thow' in the copy-text edition, 'gif thou' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "19:kynd, courtas,->heynd, courtass,",
+   "category": "variant",
+   "copy": "kynd, courtas,",
+   "witness_reading": "heynd, courtass,",
+   "copy_text": "Be kynd, courtas, and fair of feir,",
+   "witness_text": "Be heynd, courtass, and fair of feir,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "20:fré. Sé->free: So",
+   "category": "variant",
+   "copy": "fré. Sé",
+   "witness_reading": "free: So",
+   "copy_text": "Wyse, hardy, and fré.",
+   "witness_text": "Wyse, hardy, and free:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "21:denger->danger",
+   "category": "variant",
+   "copy": "denger",
+   "witness_reading": "danger",
+   "copy_text": "Sé that no denger do thé deir,",
+   "witness_text": "So that no danger do thee deir",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "21:thé->thee",
+   "category": "variant",
+   "copy": "thé",
+   "witness_reading": "thee",
+   "copy_text": "Sé that no denger do thé deir,",
+   "witness_text": "So that no danger do thee deir",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "22:thow->thou",
+   "category": "spelling",
+   "copy": "thow",
+   "witness_reading": "thou",
+   "copy_text": "Quhat dule in dern thow dré;",
+   "witness_text": "Quhat dule in dern thou dre;",
+   "proposal": "copy",
+   "reason": "spelling only: 'thow' in the copy-text edition, 'thou' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "23:thé->thee",
+   "category": "variant",
+   "copy": "thé",
+   "witness_reading": "thee",
+   "copy_text": "Preiss thé with pane at all poweir,",
+   "witness_text": "Preiss thee with pain at all poweir",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "23:pane->pain",
+   "category": "spelling",
+   "copy": "pane",
+   "witness_reading": "pain",
+   "copy_text": "Preiss thé with pane at all poweir,",
+   "witness_text": "Preiss thee with pain at all poweir",
+   "proposal": "copy",
+   "reason": "spelling only: 'pane' in the copy-text edition, 'pain' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Robin%20sat%20on%20gude%20green%20hill%2C&end=Amangis%20the%20holttis%20hair.",
+   "difference": "25:Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in certaine, Quhat makis thé this wanrufe; The weddir is fair, and I am fane, My scheip gois haill aboif, And we wald play us in this plane, They wald us bayth reproif.” “Robene, tak tent unto my taill, And wirk all as I reid, And thow sall haif my hairt all haill, Eik and my madinheid. Sen God sendis bute for baill, And for murning remeid, I dern with thé bot gif I daill, Dowbtles I am bot deid.” “Makyne, to morne this ilka tyde, And ye will meit me heir; Perventure my scheip ma gang besyd, Quhyll we haif liggit full neir: Bot maugre haif I, and I byd, Fra they begin to steir; Quhat lyis on hairt I will nocht hyd; Makyne, than mak gud cheir.” “Robene, thou reivis me roiss and rest; I luve bot thé allone.” “Makyne, adew, the sone gois west, The day is neirhand gone.” “Robene, in dule I am so drest, That lufe will be my bone.” “Ga lufe, Makyne, quhair evir thou list, For leman I lue none.” “Robene, I stand in sic a style, I sicht, and that full sair.” “Makyne, I haif bene heir this quyle: At hame God gif I wair!” “My hinny, Robene, talk ane quhyle, Gif thou wilt do na mair.” “Makyne, sum uthir man begyle, For hamewart I will fair.” Robene on his wayis went, As licht as leif of tré; Makyne murnit in her intent, And trowd him nevir to sé. Robene brayd attour the bent; Than Makyne cryit on hie, “Now ma thow sing, for I am schent! Quhat alis lufe with me?” Makyne went hame withouttin faill, Full werry eftir cowth weip: Than Robene in a ful fair daill Assemblit all his scheip. Be that sum parte of Makyne’s ail Out throw his hairt cowd creip; He followit hir fast thair till assail, And till her tuke gude keep. “Abyd, abyd, thou fair Makyne, A word for ony thing; For all my luve it sall be thyne, Withouttin departing. All haill! thy harte for till haif myne, Is all my cuvating; My scheip to morn, quhill houris nyne, Will neid of no keping.” “Robene, thou hes hard soung and say, In gestis and storeis auld, The man that will not quhen he may, Sall haif nocht quhen he wald. I pray to Jesu every day, Mot eik thair cairis cauld, That first preissis with thé to play, Be firth, forrest, or fawld.” “Makyne, the nicht is soft and dry, The wedder is warme and fair, And the grene woud rycht neir us by To walk attour all quhair: Thair ma na janglour us espy, That is to lufe contrair; Thairin, Makyne, bath ye and I, Unsene we ma repair.” “Robene, that warld is all away, And quyt brocht till ane end, And nevir again thereto, perfay, Sall it be as thou wend; For of my pane thou maide it play, And all in vane I spend: As thou hes done, sa sall I say, Murne on, I think to mend.” “Makyne, the howp of all my heill, My hairt on thé is sett, And evir mair to thé be leill, Quhile I may leif but lett; Nevir to faill, as utheris faill, Quhat grace that evir I gett.” “Robene, with thé I will not deill; Adew, for thus we mett.” Makyne went hame blyth anewche, Attoure the holtis hair; Robene murnit, and Makyne lewche; Scho sang, he sichit sair: And so left him, bayth wo and wreuch, In dolour and in cair, Kepand his hird under a huche, Amang the holtis hair.->",
+   "category": "variant",
+   "copy": "Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in certaine, Quhat makis thé this wanrufe; The weddir is fair, and I am fane, My scheip gois haill aboif, And we wald play us in this plane, They wald us bayth reproif.” “Robene, tak tent unto my taill, And wirk all as I reid, And thow sall haif my hairt all haill, Eik and my madinheid. Sen God sendis bute for baill, And for murning remeid, I dern with thé bot gif I daill, Dowbtles I am bot deid.” “Makyne, to morne this ilka tyde, And ye will meit me heir; Perventure my scheip ma gang besyd, Quhyll we haif liggit full neir: Bot maugre haif I, and I byd, Fra they begin to steir; Quhat lyis on hairt I will nocht hyd; Makyne, than mak gud cheir.” “Robene, thou reivis me roiss and rest; I luve bot thé allone.” “Makyne, adew, the sone gois west, The day is neirhand gone.” “Robene, in dule I am so drest, That lufe will be my bone.” “Ga lufe, Makyne, quhair evir thou list, For leman I lue none.” “Robene, I stand in sic a style, I sicht, and that full sair.” “Makyne, I haif bene heir this quyle: At hame God gif I wair!” “My hinny, Robene, talk ane quhyle, Gif thou wilt do na mair.” “Makyne, sum uthir man begyle, For hamewart I will fair.” Robene on his wayis went, As licht as leif of tré; Makyne murnit in her intent, And trowd him nevir to sé. Robene brayd attour the bent; Than Makyne cryit on hie, “Now ma thow sing, for I am schent! Quhat alis lufe with me?” Makyne went hame withouttin faill, Full werry eftir cowth weip: Than Robene in a ful fair daill Assemblit all his scheip. Be that sum parte of Makyne’s ail Out throw his hairt cowd creip; He followit hir fast thair till assail, And till her tuke gude keep. “Abyd, abyd, thou fair Makyne, A word for ony thing; For all my luve it sall be thyne, Withouttin departing. All haill! thy harte for till haif myne, Is all my cuvating; My scheip to morn, quhill houris nyne, Will neid of no keping.” “Robene, thou hes hard soung and say, In gestis and storeis auld, The man that will not quhen he may, Sall haif nocht quhen he wald. I pray to Jesu every day, Mot eik thair cairis cauld, That first preissis with thé to play, Be firth, forrest, or fawld.” “Makyne, the nicht is soft and dry, The wedder is warme and fair, And the grene woud rycht neir us by To walk attour all quhair: Thair ma na janglour us espy, That is to lufe contrair; Thairin, Makyne, bath ye and I, Unsene we ma repair.” “Robene, that warld is all away, And quyt brocht till ane end, And nevir again thereto, perfay, Sall it be as thou wend; For of my pane thou maide it play, And all in vane I spend: As thou hes done, sa sall I say, Murne on, I think to mend.” “Makyne, the howp of all my heill, My hairt on thé is sett, And evir mair to thé be leill, Quhile I may leif but lett; Nevir to faill, as utheris faill, Quhat grace that evir I gett.” “Robene, with thé I will not deill; Adew, for thus we mett.” Makyne went hame blyth anewche, Attoure the holtis hair; Robene murnit, and Makyne lewche; Scho sang, he sichit sair: And so left him, bayth wo and wreuch, In dolour and in cair, Kepand his hird under a huche, Amang the holtis hair.",
+   "witness_reading": "",
+   "copy_text": "Robene answerit her agane:",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

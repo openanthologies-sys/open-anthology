@@ -1,0 +1,157 @@
+{
+ "poem": "siegfried-sassoon/counter-attack",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:14757#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.&title=COUNTER-ATTACK",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/7/5/14757/14757-0.txt",
+  "sha256": "a8595dc2c6da1fec58a448bd2637e3cd4e95103319300e06b9b5474d74a6c8ee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/siegfried-sassoon/counter-attack.1.pg.txt",
+  "source": "pg:14757",
+  "edition": "Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+  "edition_year": 1919,
+  "edition_evidence": "PG #14757 transcribed title page (lines copied): THE WAR POEMS OF SIEGFRIED SASSOON / 1919 / LONDON: WILLIAM HEINEMANN / Dans la trêve désolée de cette matinée, ces hommes qui avaient été / tenaillés par la fatigue, fouettés par la pluie, bouleversés par toute / une nuit de tonnerre, ces rescapés des volcans et de l'inondation / entrevoyaient à quel point la guerre, aussi hideuse au moral qu'au / physique, non seulement viole le bon sens, avilit",
+  "family": "pg:14757",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "title": "Counter-attack",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:8930#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/9/3/8930/8930-8.txt",
+   "sha256": "d4ba7111b1d0d14080d5bce429724bd796f330562b6182cd0bbb88e4f284dab3",
+   "excerpt": "sources/excerpts/siegfried-sassoon/counter-attack.2.pg.txt",
+   "source": "pg:8930",
+   "edition": "",
+   "family": "pg:8930",
+   "independent": true,
+   "lines": [
+    39,
+    39
+   ],
+   "identical_lines": 34,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:45199#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/5/1/9/45199/45199-0.txt",
+   "sha256": "729ba39a26cdd0ac61499c7bc365b1df5447d50dd7788102d929c616eace0dd1",
+   "excerpt": "sources/excerpts/siegfried-sassoon/counter-attack.3.pg.txt",
+   "source": "pg:45199",
+   "edition": "",
+   "family": "pg:45199",
+   "independent": true,
+   "lines": [
+    39,
+    39
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "3:and->ind",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "and",
+     "witness": "ind",
+     "copy_text": "Pallid, unshaved and thirsty, blind with smoke.",
+     "witness_text": "Pallid, unshaved ind thirsty, blind with smoke.",
+     "status": "accepted"
+    },
+    {
+     "key": "4:right->light",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "right",
+     "witness": "light",
+     "copy_text": "Things seemed all right at first. We held their line,",
+     "witness_text": "Things seemed all light at first. We held their line,",
+     "status": "accepted"
+    },
+    {
+     "key": "10:sand-bags->and bags",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "sand-bags",
+     "witness": "and bags",
+     "copy_text": "Wallowed like trodden sand-bags loosely filled;",
+     "witness_text": "Wallowed like trodden and bags loosely filled;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:45199#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.",
+   "difference": "3:and->ind",
+   "category": "supported",
+   "copy": "and",
+   "witness_reading": "ind",
+   "copy_text": "Pallid, unshaved and thirsty, blind with smoke.",
+   "witness_text": "Pallid, unshaved ind thirsty, blind with smoke.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:8930",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:45199#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.",
+   "difference": "4:right->light",
+   "category": "supported",
+   "copy": "right",
+   "witness_reading": "light",
+   "copy_text": "Things seemed all right at first. We held their line,",
+   "witness_text": "Things seemed all light at first. We held their line,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:8930",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:45199#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.",
+   "difference": "10:sand-bags->and bags",
+   "category": "supported",
+   "copy": "sand-bags",
+   "witness_reading": "and bags",
+   "copy_text": "Wallowed like trodden sand-bags loosely filled;",
+   "witness_text": "Wallowed like trodden and bags loosely filled;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:8930",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "level 2: agrees with pg:8930, pg:45199"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "poem": "emily-dickinson/theres-a-certain-slant-of-light",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Dickinson)/There's a certain slant of light@13819542#start=There%27s%20a%20certain%20slant%20of%20light%2C&end=On%20the%20look%20of%20death.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13819542&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5ce37870485947bd8d48b60cc2ea54f3c0acc71c27d74f9a3faeae97d26058ad",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/emily-dickinson/theres-a-certain-slant-of-light.1.ws.html",
+  "source": "ws:Emily Dickinson Poems (1890).djvu",
+  "edition": "Emily Dickinson, Poems, ed. Mabel Loomis Todd and T. W. Higginson (Boston, Roberts Brothers, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Emily Dickinson Poems (1890).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "There’s a certain slant of light",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Emily Dickinson Poems (1890).djvu/114"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Dickinson%29%2FThere%27s+a+certain+slant+of+light&oldid=13819542"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

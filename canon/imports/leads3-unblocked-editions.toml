@@ -1,0 +1,14 @@
+# Edition records for leads3-unblocked.toml (sources not already recorded elsewhere).
+
+[source."ws:As You Like It (1919) Yale.djvu"]
+edition = "William Shakespeare, As You Like It, ed. Jack Randall Crawford (New Haven, Yale University Press, 1919)"
+edition_year = 1919
+evidence = "https://en.wikisource.org/w/index.php?title=Index:As_You_Like_It_(1919)_Yale.djvu&oldid=12367100 (Index page fields: Editor, Publisher, Address, Year)"
+family = "ws:As You Like It (1919) Yale.djvu"
+
+[source."pg:52898"]
+edition = "Duncan Campbell Scott, The Magic House and Other Poems (London, Methuen and Co., 1893)"
+edition_year = 1893
+evidence = "PG #52898 transcribed title page (lines copied): METHUEN AND CO. / LONDON / 1893"
+family = "pg:52898"
+proofread = "Distributed Proofreaders (credit in the superseded file old/52898-0.txt: 'Produced by Larry B. Harrison, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net')"

@@ -1,0 +1,51 @@
+{
+ "poem": "henry-wadsworth-longfellow/the-arrow-and-the-song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:1365#start=I%20shot%20an%20arrow%20into%20the%20air%2C&end=I%20found%20again%20in%20the%20heart%20of%20a%20friend.&title=THE%20ARROW%20AND%20THE%20SONG",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/3/6/1365/1365-0.txt",
+  "sha256": "3a287516cfd9c35cbfaf02ab8b5305a37bbbf29980f9048c672ac531caeba67d",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/henry-wadsworth-longfellow/the-arrow-and-the-song.1.pg.txt",
+  "source": "pg:1365",
+  "edition": "Henry Wadsworth Longfellow, The Complete Poetical Works of Henry Wadsworth Longfellow (1902)",
+  "edition_year": 1902,
+  "edition_evidence": "PG #1365 transcribed title page (lines copied): THE COMPLETE POETICAL WORKS OF HENRY WADSWORTH COMPLETE WORKS OF LONGFELLOW / (From the PUBLISHER’S NOTE: “The present Household Edition of Mr. / Longfellow’s Poetical Writings . . . contains all his original / verse that he wished to preserve, and all his translations except / the Divina Commedia. The poems are printed as nearly as possible / in chronological order . . . Boston, Autumn, 1902.” Ho",
+  "family": "pg:1365",
+  "proofread": "",
+  "title": "The Arrow and the Song",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:78406#start=I%20shot%20an%20arrow%20into%20the%20air%2C&end=I%20found%20again%20in%20the%20heart%20of%20a%20friend.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/4/0/78406/78406-0.txt",
+   "sha256": "367736723b1a83cfc099f128948f1a9d884bdde689f8b29057a682fda55917ad",
+   "excerpt": "sources/excerpts/henry-wadsworth-longfellow/the-arrow-and-the-song.2.pg.txt",
+   "source": "pg:78406",
+   "edition": "Henry Wadsworth Longfellow, The poetical works of Henry Wadsworth Longfellow (1889)",
+   "family": "pg:78406",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:78406)"
+ ]
+}

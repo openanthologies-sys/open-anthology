@@ -1,0 +1,42 @@
+{
+ "poem": "anne-finch/a-nocturnal-reverie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems and Extracts/A Nocturnal Reverie@6226087#start=In%20such%20a%20night%20when%20every%20louder%20wind&end=Our%20pleasures%2C%20seldom%20reach%27d%2C%20again%20pursued.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6226087&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "00aee574b2ef456aa18653469f9223fae0d896626cec1146e0e8f55d244e3c70",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anne-finch/a-nocturnal-reverie.1.ws.html",
+  "source": "ws:Poems and extracts - Wordsworth.djvu",
+  "edition": "William Wordsworth, Poems and Extracts (London, Henry Frowde, 1905)",
+  "edition_year": 1905,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_and_extracts_-_Wordsworth.djvu&oldid=16448948 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems and extracts - Wordsworth.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Nocturnal Reverie",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems and extracts - Wordsworth.djvu/33",
+   "Page:Poems and extracts - Wordsworth.djvu/34",
+   "Page:Poems and extracts - Wordsworth.djvu/35"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+and+Extracts%2FA+Nocturnal+Reverie&oldid=6226087"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

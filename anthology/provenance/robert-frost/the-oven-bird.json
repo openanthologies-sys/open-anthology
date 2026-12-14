@@ -1,0 +1,71 @@
+{
+ "poem": "robert-frost/the-oven-bird",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:78327#start=There%20is%20a%20singer%20everyone%20has%20heard%2C&end=Is%20what%20to%20make%20of%20a%20diminished%20thing.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+  "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/the-oven-bird.1.pg.txt",
+  "source": "pg:78327",
+  "edition": "Robert Frost, Collected poems of Robert Frost (1930)",
+  "edition_year": 1930,
+  "edition_evidence": "PG #78327 transcribed title page (lines copied): [Illustration: Robert Frost] / COLLECTED POEMS OF ROBERT FROST / [Illustration] / NEW YORK / HENRY HOLT AND COMPANY / _Fourth Printing_ / Copyright 1930 by Henry Holt and Company, Inc / Manufactured in the United States of America",
+  "family": "pg:78327",
+  "proofread": "",
+  "title": "The Oven Bird",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:29345#start=There%20is%20a%20singer%20everyone%20has%20heard%2C&end=Is%20what%20to%20make%20of%20a%20diminished%20thing.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/9/3/4/29345/29345-8.txt",
+   "sha256": "33074c7a9c0d4e8d90b36542c31224e3d8489899be44fcf4c066ace0b98de20c",
+   "excerpt": "sources/excerpts/robert-frost/the-oven-bird.2.pg.txt",
+   "source": "pg:29345",
+   "edition": "Robert Frost, Mountain Interval (1916)",
+   "family": "pg:29345",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:59824#start=There%20is%20a%20singer%20everyone%20has%20heard%2C&end=Is%20what%20to%20make%20of%20a%20diminished%20thing.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/9/8/2/59824/59824-0.txt",
+   "sha256": "9464fef58e701ddba51095c0263794833e30d7825053a5e238770b80afed18fd",
+   "excerpt": "sources/excerpts/robert-frost/the-oven-bird.3.pg.txt",
+   "source": "pg:59824",
+   "edition": "",
+   "family": "pg:59824",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:29345, pg:59824)"
+ ]
+}

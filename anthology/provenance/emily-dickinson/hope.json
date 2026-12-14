@@ -1,12 +1,12 @@
 {
  "poem": "emily-dickinson/hope",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Poems: Second Series (Dickinson)/Hope@15378282#start=HOPE%20is%20the%20thing%20with%20feathers&end=It%20asked%20a%20crumb%20of%20me.",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378282&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "121bdc0b2002d0109ed2a32f78d969cd8177c0754b6fda7d62fa28975524218e",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/emily-dickinson/hope.1.ws.html",
   "source": "ws:Emily Dickinson Poems - second series (1891).djvu",
   "edition": "Emily Dickinson, Poems: Second Series, ed. T. W. Higginson and Mabel Loomis Todd (Boston, Roberts Brothers, 1891)",

@@ -1,0 +1,55 @@
+{
+ "poem": "alfred-tennyson/the-lotos-eaters",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Tennyson, 1843)/Volume 1/The Lotos Eaters@11706735#start=%22Courage%21%22%20he%20said%2C%20and%20pointed%20toward%20the%20land%2C&end=Oh%20rest%20ye%2C%20brother%20mariners%2C%20we%20will%20not%20wander%20more.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11706735&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "62bebaffd375eaf49a9d3d65d2bc727c24eb8795163572c4f95475fe0c71cf10",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-tennyson/the-lotos-eaters.1.ws.html",
+  "source": "ws:Poems - Tennyson (1843) - Volume 1 of 2.djvu",
+  "edition": "Alfred Tennyson, Poems, vol. 1 (London, Edward Moxon, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_-_Tennyson_(1843)_-_Volume_1_of_2.djvu&oldid=11731832 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems - Tennyson (1843) - Volume 1 of 2.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Lotos Eaters",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/185",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/186",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/187",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/188",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/189",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/190",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/191",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/192",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/193",
+   "Page:Poems - Tennyson (1843) - Volume 1 of 2.djvu/194"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Tennyson%2C+1843%29%2FVolume+1%2FThe+Lotos+Eaters&oldid=11706735"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "poem": "james-hogg/a-boys-song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Book of Scottish Song/A Boy's Song@13763155#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%27s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13763155&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6edfd7403d2555bc17a0a1c406620b1e826b1fe2e6ef76a2a70bc37fe2ddb65c",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/james-hogg/a-boys-song.1.ws.html",
+  "source": "ws:The Book of Scottish Song.djvu",
+  "edition": "The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)",
+  "edition_year": 1843,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Book_of_Scottish_Song.djvu&oldid=13754415 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Book of Scottish Song.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Boy’s Song",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The Book of Scottish Song.djvu/233"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Book+of+Scottish+Song%2FA+Boy%27s+Song&oldid=13763155"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%E2%80%99s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/james-hogg/a-boys-song.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:trace->track",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "trace",
+     "witness": "track",
+     "copy_text": "There to trace the homeward bee,",
+     "witness_text": "There to track the homeward bee,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2619#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%27s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/james-hogg/a-boys-song.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "11:trace->track",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "trace",
+     "witness": "track",
+     "copy_text": "There to trace the homeward bee,",
+     "witness_text": "There to track the homeward bee,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%E2%80%99s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5",
+   "difference": "11:trace->track",
+   "category": "check-scan",
+   "copy": "trace",
+   "witness_reading": "track",
+   "copy_text": "There to trace the homeward bee,",
+   "witness_text": "There to track the homeward bee,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Book_of_Scottish_Song.djvu/233",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%27s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5",
+   "difference": "11:trace->track",
+   "category": "check-scan",
+   "copy": "trace",
+   "witness_reading": "track",
+   "copy_text": "There to trace the homeward bee,",
+   "witness_text": "There to track the homeward bee,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Book_of_Scottish_Song.djvu/233",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "poem": "andrew-marvell/the-coronet",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/The Coronet@15467877#start=When%20for%20the%20Thorns%20with%20which%20I%20long%2C%20too%20long%2C&end=May%20crown%20thy%20Feet%2C%20that%20could%20not%20crown%20thy%20Head.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15467877&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "47fc7633b841f89fe7328e064f1b027d08561a9edd9c5a8d6b8cfa8a8d06671c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/andrew-marvell/the-coronet.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Coronet",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/13",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/14"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FThe+Coronet&oldid=15467877"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=When%20for%20the%20Thorns%20with%20which%20I%20long%2C%20too%20long%2C",
+   "error": "PG #66619: no poem starting like 'When for the Thorns with which I long, too long,'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

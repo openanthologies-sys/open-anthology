@@ -1,0 +1,216 @@
+{
+ "poem": "robert-burns/to-mary-in-heaven",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/To Mary in Heaven@14781738#start=Thou%20lingering%20star%2C%20with%20less%27ning%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14781738&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0029f9dd8858018ac967be95df139746c178b9b1e7acfee26f05de5720aea0f9",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-burns/to-mary-in-heaven.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To Mary in Heaven",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/335"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FTo+Mary+in+Heaven&oldid=14781738"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-burns/to-mary-in-heaven.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "20:am’rous->amorous",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "am’rous",
+     "witness": "amorous",
+     "copy_text": "Twin’d am’rous round the raptur’d scene.",
+     "witness_text": "Twined amorous round the raptured scene;",
+     "status": "accepted"
+    },
+    {
+     "key": "23:too,->soon,",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "too,",
+     "witness": "soon,",
+     "copy_text": "Till too, too soon, the glowing west",
+     "witness_text": "Till soon, too soon, the glowing west",
+     "status": "drafted"
+    },
+    {
+     "key": "25:mem’ry->memory",
+     "copy_line": 25,
+     "witness_line": 25,
+     "copy": "mem’ry",
+     "witness": "memory",
+     "copy_text": "Still o’er these scenes my mem’ry wakes,",
+     "witness_text": "Still o’er these scenes my memory wakes,",
+     "status": "accepted"
+    },
+    {
+     "key": "27:deeper->stronger",
+     "copy_line": 27,
+     "witness_line": 27,
+     "copy": "deeper",
+     "witness": "stronger",
+     "copy_text": "Time but the impression deeper makes,",
+     "witness_text": "Time but the impression stronger makes,",
+     "status": "drafted"
+    },
+    {
+     "key": "30:blissful->",
+     "copy_line": 30,
+     "witness_line": null,
+     "copy": "blissful",
+     "witness": "",
+     "copy_text": "Where is thy blissful place of rest?",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->blissful",
+     "copy_line": null,
+     "witness_line": 30,
+     "copy": "",
+     "witness": "blissful",
+     "copy_text": "Where is thy blissful place of rest?",
+     "witness_text": "Where is thy place of blissful rest?",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "20:am’rous->amorous",
+   "category": "spelling",
+   "copy": "am’rous",
+   "witness_reading": "amorous",
+   "copy_text": "Twin’d am’rous round the raptur’d scene.",
+   "witness_text": "Twined amorous round the raptured scene;",
+   "proposal": "copy",
+   "reason": "spelling only: 'am’rous' in the copy-text edition, 'amorous' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "23:too,->soon,",
+   "category": "variant",
+   "copy": "too,",
+   "witness_reading": "soon,",
+   "copy_text": "Till too, too soon, the glowing west",
+   "witness_text": "Till soon, too soon, the glowing west",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "25:mem’ry->memory",
+   "category": "spelling",
+   "copy": "mem’ry",
+   "witness_reading": "memory",
+   "copy_text": "Still o’er these scenes my mem’ry wakes,",
+   "witness_text": "Still o’er these scenes my memory wakes,",
+   "proposal": "copy",
+   "reason": "spelling only: 'mem’ry' in the copy-text edition, 'memory' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "27:deeper->stronger",
+   "category": "variant",
+   "copy": "deeper",
+   "witness_reading": "stronger",
+   "copy_text": "Time but the impression deeper makes,",
+   "witness_text": "Time but the impression stronger makes,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "30:blissful->",
+   "category": "variant",
+   "copy": "blissful",
+   "witness_reading": "",
+   "copy_text": "Where is thy blissful place of rest?",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Thou%20lingering%20star%2C%20with%20lessening%20ray%2C&end=Hear%27st%20thou%20the%20groans%20that%20rend%20his%20breast%3F&end_occurrence=2",
+   "difference": "None:->blissful",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "blissful",
+   "copy_text": "Where is thy blissful place of rest?",
+   "witness_text": "Where is thy place of blissful rest?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

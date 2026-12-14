@@ -1,0 +1,81 @@
+{
+ "poem": "walter-savage-landor/rose-aylmer",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=Ah%2C%20what%20avails%20the%20sceptred%20race%21&end=I%20consecrate%20to%20thee.&title=_558._%20_Rose%20Aylmer_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walter-savage-landor/rose-aylmer.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "Rose Aylmer",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Ah%2C%20what%20avails%20the%20sceptered%20race%21&end=I%20consecrate%20to%20thee.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/walter-savage-landor/rose-aylmer.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    8,
+    8
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "1:sceptred->sceptered",
+     "copy_line": 1,
+     "witness_line": 1,
+     "copy": "sceptred",
+     "witness": "sceptered",
+     "copy_text": "Ah, what avails the sceptred race!",
+     "witness_text": "Ah, what avails the sceptered race!",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Ah%2C%20what%20avails%20the%20sceptered%20race%21&end=I%20consecrate%20to%20thee.",
+   "difference": "1:sceptred->sceptered",
+   "category": "spelling",
+   "copy": "sceptred",
+   "witness_reading": "sceptered",
+   "copy_text": "Ah, what avails the sceptred race!",
+   "witness_text": "Ah, what avails the sceptered race!",
+   "proposal": "copy",
+   "reason": "spelling only: 'sceptred' in the copy-text edition, 'sceptered' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:2620"
+ ]
+}

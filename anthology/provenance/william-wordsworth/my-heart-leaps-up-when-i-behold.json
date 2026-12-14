@@ -1,0 +1,46 @@
+{
+ "poem": "william-wordsworth/my-heart-leaps-up-when-i-behold",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 2/'My heart leaps up when I behold'@14700532#start=My%20heart%20leaps%20up%20when%20I%20behold&end=Bound%20each%20to%20each%20by%20natural%20piety.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14700532&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1bad1c67eda603c567ee7ef57401cdc3478d0b0a9a0e2fb139ed9fb1d4a93ecf",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/my-heart-leaps-up-when-i-behold.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume00word).pdf&oldid=14733325 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume00word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "‘My heart leaps up when I behold’",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume00word).pdf/56"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+2%2F%27My+heart+leaps+up+when+I+behold%27&oldid=14700532"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=A%20Rainbow%20in%20the%20sky%3A",
+   "error": "PG #66619: no poem starting like 'A Rainbow in the sky:'"
+  },
+  {
+   "locator": "gutenberg:19221#first=A%20Rainbow%20in%20the%20sky%3A",
+   "error": "PG #19221: no poem starting like 'A Rainbow in the sky:'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

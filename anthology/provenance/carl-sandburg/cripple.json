@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/cripple",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Cripple@10087988#start=Once%20when%20I%20saw%20a%20cripple&end=The%20clear%20silent%20processionals%20of%20stars.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10087988&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d01bae0d95b6e0803fb8a292a2bd0750fea683ecb890923f9080f806bed5b558",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/cripple.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Cripple",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/49"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FCripple&oldid=10087988"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

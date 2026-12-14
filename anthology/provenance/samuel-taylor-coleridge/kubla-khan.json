@@ -1,6 +1,6 @@
 {
  "poem": "samuel-taylor-coleridge/kubla-khan",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:The Hundred Best Poems (lyrical) in the English language - second series/Kubla Khan@13108596#start=IN%20Xanadu%20did%20Kubla%20Khan&end=And%20drunk%20the%20milk%20of%20Paradise.",
   "format": "ws-html",
@@ -43,8 +43,8 @@
     54,
     54
    ],
-   "identical_lines": 46,
-   "accidental_lines": 7,
+   "identical_lines": 47,
+   "accidental_lines": 6,
    "stanza_breaks_differ": true,
    "substantive": [
     {

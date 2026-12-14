@@ -1,0 +1,30 @@
+{
+ "poem": "george-crabbe/peter-grimes",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:46858#start=Old%20Peter%20Grimes%20made%20fishing%20his%20employ%3B%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%7D&end=%22Again%20they%20come%2C%22%20and%20mutter%27d%20as%20he%20died.&title=_PETER%20GRIMES._",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/6/8/5/46858/46858-0.txt",
+  "sha256": "c04692b578641b49e2e928f7286674796b5e2cc7953991297f7b0da01fd97c4e",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/george-crabbe/peter-grimes.1.pg.txt",
+  "source": "pg:46858",
+  "edition": "George Crabbe, Poems, ed. A. W. Ward, vol. 1 (Cambridge English Classics; Cambridge University Press, 1905)",
+  "edition_year": 1905,
+  "edition_evidence": "PG #46858 transcribed title page (lines copied): GEORGE CRABBE / POEMS / EDITED BY / ADOLPHUS WILLIAM WARD, / Litt.D., Hon. LL.D., F.B.A. / Master of Peterhouse / Volume I / Cambridge: / at the University Press / 1905",
+  "family": "pg:46858",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Heike Leichsenring and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Million Book Project)', credit kept in the superseded file old/46858-8.txt)",
+  "title": "Peter Grimes",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Heike Leichsenring and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Million Book Project)', credit kept in the superseded file old/46858-8.txt)",
+  "not level 2: no independent witness"
+ ]
+}

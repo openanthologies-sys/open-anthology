@@ -47,6 +47,34 @@ def catalog(fetcher: Fetcher) -> list[dict]:
     return list(csv.DictReader(io.StringIO(fetcher.get_text(PG_CATALOG))))
 
 
+def catalog_person(entry: str) -> str:
+    """'Brooke, Rupert, 1887-1915 [Editor]' -> 'Rupert Brooke'."""
+    entry = re.sub(r"\s*\[[^\]]*\]\s*$", "", entry.strip())
+    entry = re.sub(r"\s*\([^)]*\)", "", entry)  # 'Skeat, Walter W. (Walter William)'
+    parts = [x.strip() for x in entry.split(",")]
+    parts = [x for x in parts if x and not re.match(r"^(\d|BCE|active|-|Sir$|Baron|Lord$|Lady$|Dame$|Earl|Viscount)", x)]
+    if len(parts) >= 2:
+        if parts[1].endswith(" " + parts[0]):  # 'Byron, George Gordon Byron, Baron'
+            return parts[1]
+        return " ".join(parts[1:] + parts[:1])
+    return parts[0] if parts else ""
+
+
+def edition_citation(row: dict, year: int | str) -> str:
+    """A short citation of a PG book's print edition from its catalog record and title-page year:
+    'Rupert Brooke, 1914, and Other Poems (1915)'. Used instead of the raw title-page lines."""
+    authors = [a for a in row.get("Authors", "").split(";") if a.strip()]
+    main = [a for a in authors if not re.search(r"\[(Editor|Translator|Illustrator|Contributor|Commentator)", a)]
+    eds = [a for a in authors if "[Editor" in a]
+    title = " ".join(row.get("Title", "").split())
+    title = re.sub(r"\s*\$[a-z]\s*", ": ", title)
+    names = " and ".join(catalog_person(a) for a in main[:2])
+    out = f"{names}, {title}" if names else title
+    if eds:
+        out += ", ed. " + " and ".join(catalog_person(a) for a in eds[:2])
+    return f"{out} ({year})" if year else out
+
+
 def poet_books(cat: list[dict], name: str, born: str, died: str, title: str = "", limit: int = 8) -> list[dict]:
     """The poet's English verse books in the catalog: author entry 'Surname, Forename, born-died'
     as an author (not editor or contributor); collected editions first."""
@@ -338,7 +366,9 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
         todo.append({"work_id": wid, "title": w["title"], "first_line": fl, "name": p.get("name", ""),
                      "born": p.get("born", ""), "died": p.get("died", ""),
                      "anthologies": w.get("anthologies", "")})
-    found = locate(fetcher, todo)
+    cat = catalog(fetcher)
+    cat_by_id = {r["Text#"]: r for r in cat}
+    found = locate(fetcher, todo, cat)
     pages = {b: title_page(fetcher, b) for b in sorted({h.ebook for h in found})}
     by: dict[str, list[Found]] = {}
     for h in found:
@@ -401,8 +431,10 @@ def write_batch(fetcher: Fetcher, work_ids: list[str], out, tier: str = "", skip
             head = tp.get("lines", [])
             y = tp["years"][-1]
             yl = [l for l in head if str(y) in l][:1]
+            row = cat_by_id.get(str(n))
+            ed = edition_citation(row, y) if row else ' '.join(head[:8])[:200]
             ED += [f'[source."pg:{n}"]',
-                   f"edition = {json.dumps(' '.join(head[:8])[:200], ensure_ascii=False)}",
+                   f"edition = {json.dumps(ed, ensure_ascii=False)}",
                    f"edition_year = {y}",
                    f"evidence = {json.dumps(f'PG #{n} transcribed title page (lines copied): ' + ' / '.join(head[:1] + yl), ensure_ascii=False)}",
                    f'family = "pg:{n}"']

@@ -1,0 +1,35 @@
+{
+ "poem": "john-donne/the-relic",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-donne_poetry#the-relic?file=text%2Fsongs-and-sonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/text/songs-and-sonnets.xhtml",
+  "sha256": "cd3f05b63dcfc299e374eb3277ec46497d7e56fd2737f77cdf76646e8045c845",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-donne/the-relic.1.se.xml",
+  "source": "se:john-donne_poetry",
+  "edition": "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)",
+  "edition_year": 1912,
+  "edition_evidence": "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)",
+  "family": "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "The Relic",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/poemsofjohndonne01donn_1",
+   "https://archive.org/details/poemswithelegie00chamgoog",
+   "https://archive.org/details/poemswithelegie01chamgoog"
+  ]
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: no independent witness"
+ ]
+}

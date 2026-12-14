@@ -1,0 +1,101 @@
+{
+ "poem": "bliss-carman/a-vagabond-song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:18007#start=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--&end=She%20calls%20and%20calls%20each%20vagabond%20by%20name.&title=A%20VAGABOND%20SONG.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/8/0/0/18007/18007-8.txt",
+  "sha256": "3f560767048598549b132567d2846523b7840889e30366c82f0f44a26f2e9306",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/bliss-carman/a-vagabond-song.1.pg.txt",
+  "source": "pg:18007",
+  "edition": "Bliss Carman and Richard Hovey, More Songs From Vagabondia (1896)",
+  "edition_year": 1896,
+  "edition_evidence": "PG #18007 transcribed title page (lines copied): Produced by Thierry Alberto, Paul Motsuk and the Online",
+  "family": "pg:18007",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Paul Motsuk and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions (www.canadiana.org))')",
+  "title": "A Vagabond Song",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--&end=She%20calls%20and%20calls%20each%20vagabond%20by%20name.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/bliss-carman/a-vagabond-song.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:gypsy->gipsy",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "gypsy",
+     "witness": "gipsy",
+     "copy_text": "There is something in October sets the gypsy blood astir;",
+     "witness_text": "There is something in October sets the gipsy blood astir;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:58992#start=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood%E2%80%94&end=She%20calls%20and%20calls%20each%20vagabond%20by%20name.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/bliss-carman/a-vagabond-song.3.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--&end=She%20calls%20and%20calls%20each%20vagabond%20by%20name.",
+   "difference": "9:gypsy->gipsy",
+   "category": "supported",
+   "copy": "gypsy",
+   "witness_reading": "gipsy",
+   "copy_text": "There is something in October sets the gypsy blood astir;",
+   "witness_text": "There is something in October sets the gipsy blood astir;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:58992",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Paul Motsuk and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions (www.canadiana.org))')",
+  "level 2: agrees with pg:2621, pg:58992"
+ ]
+}

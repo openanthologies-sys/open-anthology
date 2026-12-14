@@ -1,0 +1,38 @@
+{
+ "poem": "t-s-eliot/aunt-helen",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Prufrock and Other Observations/Aunt Helen@14646179#start=Miss%20Helen%20Slingsby%20was%20my%20maiden%20aunt%2C&end=Who%20had%20always%20been%20so%20careful%20while%20her%20mistress%20lived.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14646179&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b04ad35cb3e8699180d14961f9c980402484f25b329ace3bb0b8a7cf2ec77c80",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/t-s-eliot/aunt-helen.1.ws.html",
+  "source": "ws:Prufrock and Other Observations (1917).djvu",
+  "edition": "T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Prufrock and Other Observations (1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Aunt Helen",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Prufrock and Other Observations (1917).djvu/35"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Prufrock+and+Other+Observations%2FAunt+Helen&oldid=14646179"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

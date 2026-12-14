@@ -1,0 +1,85 @@
+{
+ "poem": "langston-hughes/mother-to-son",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Weary Blues (collection)/Mother to Son@14887865#start=Well%2C%20son%2C%20I%27ll%20tell%20you%3A&end=And%20life%20for%20me%20ain%27t%20been%20no%20crystal%20stair.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14887865&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9f60e6dae1f6bb4874469effdb565daaaed718a6bd4690ab76df972b3bccec03",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/langston-hughes/mother-to-son.1.ws.html",
+  "source": "ws:The weary blues - 1926.djvu",
+  "edition": "Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The weary blues - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Mother to Son",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The weary blues - 1926.djvu/114"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FMother+to+Son&oldid=14887865"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:74745#start=Well%2C%20son%2C%20I%E2%80%99ll%20tell%20you%3A&end=And%20life%20for%20me%20ain%E2%80%99t%20been%20no%20crystal%20stair.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/4/7/4/74745/74745-0.txt",
+   "sha256": "25bbfb1fd38cc6a9066c50ebd0c13ad1afcaff904ea19366af3764d60a3d184b",
+   "excerpt": "sources/excerpts/langston-hughes/mother-to-son.2.pg.txt",
+   "source": "pg:74745",
+   "edition": "Langston Hughes and Carl Van Vechten, The weary blues (1926)",
+   "family": "pg:74745",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:a-climbin’->a-cimbin’",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "a-climbin’",
+     "witness": "a-cimbin’",
+     "copy_text": "I’se been a-climbin’ on,",
+     "witness_text": "I’se been a-cimbin’ on,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:74745#start=Well%2C%20son%2C%20I%E2%80%99ll%20tell%20you%3A&end=And%20life%20for%20me%20ain%E2%80%99t%20been%20no%20crystal%20stair.",
+   "difference": "9:a-climbin’->a-cimbin’",
+   "category": "variant",
+   "copy": "a-climbin’",
+   "witness_reading": "a-cimbin’",
+   "copy_text": "I’se been a-climbin’ on,",
+   "witness_text": "I’se been a-cimbin’ on,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_weary_blues_-_1926.djvu/114",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,2567 @@
+# Leads Part 1.1, American and modern poets: copy-texts from Project Gutenberg books, located by `ebook_workshop.locate.find_in_book` (first-line match); anchors copied by code.
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-wild-swans-at-coole"
+work_id = "william-butler-yeats/the-wild-swans-at-coole"
+copy = "gutenberg:32491#start=The%20trees%20are%20in%20their%20autumn%20beauty%2C&end=To%20find%20they%20have%20flown%20away%3F&title=THE%20WILD%20SWANS%20AT%20COOLE"
+witnesses = []
+tier = "first-500"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #32491"
+lines = 30
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "when-you-are-old"
+work_id = "william-butler-yeats/when-you-are-old"
+copy = "gutenberg:38877#start=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep%2C&end=And%20hid%20his%20face%20amid%20a%20crowd%20of%20stars.&title=WHEN%20YOU%20ARE%20OLD"
+witnesses = ["gutenberg:66619#first=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep", "gutenberg:2620#first=When%20you%20are%20old%20and%20gray%20and%20full%20of%20sleep%2C"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #38877"
+lines = 12
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "an-irish-airman-foresees-his-death"
+work_id = "william-butler-yeats/an-irish-airman-foresees-his-death"
+copy = "gutenberg:32491#start=I%20know%20that%20I%20shall%20meet%20my%20fate&end=In%20balance%20with%20this%20life%2C%20this%20death.&title=AN%20IRISH%20AIRMAN%20FORESEES%20HIS%20DEATH"
+witnesses = []
+tier = "first-500"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #32491"
+lines = 16
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "no-second-troy"
+work_id = "william-butler-yeats/no-second-troy"
+copy = "gutenberg:30488#start=Why%20should%20I%20blame%20her%20that%20she%20filled%20my%20days&end=Was%20there%20another%20Troy%20for%20her%20to%20burn%3F&title=NO%20SECOND%20TROY"
+witnesses = []
+tier = "standard"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #30488"
+lines = 12
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-song-of-wandering-aengus"
+work_id = "william-butler-yeats/the-song-of-wandering-aengus"
+copy = "gutenberg:32233#start=I%20went%20out%20to%20the%20hazel%20wood%2C&end=The%20golden%20apples%20of%20the%20sun.&title=THE%20SONG%20OF%20WANDERING%20AENGUS"
+witnesses = []
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #32233"
+lines = 24
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "adams-curse"
+work_id = "william-butler-yeats/adams-curse"
+copy = "gutenberg:30652#start=We%20sat%20together%20at%20one%20summer%27s%20end&end=As%20weary%20hearted%20as%20that%20hollow%20moon.&title=ADAM%27S%20CURSE."
+witnesses = []
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #30652"
+lines = 39
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "he-wishes-for-the-cloths-of-heaven"
+work_id = "william-butler-yeats/he-wishes-for-the-cloths-of-heaven"
+copy = "gutenberg:32233#start=Had%20I%20the%20heavens%27%20embroidered%20cloths%2C&end=Tread%20softly%20because%20you%20tread%20on%20my%20dreams.&title=AEDH%20WISHES%20FOR%20THE%20CLOTHS%20OF%20HEAVEN"
+witnesses = []
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #32233"
+lines = 8
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "september-1913"
+work_id = "william-butler-yeats/september-1913"
+copy = "gutenberg:36865#start=What%20need%20you%2C%20being%20come%20to%20sense%2C&end=They%27re%20with%20O%27Leary%20in%20the%20grave.&title=SEPTEMBER%201913"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #36865"
+lines = 32
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-stolen-child"
+work_id = "william-butler-yeats/the-stolen-child"
+copy = "gutenberg:38877#start=Where%20dips%20the%20rocky%20highland&end=From%20a%20world%20more%20full%20of%20weeping%20than%20he%20can%20understand._&title=THE%20STOLEN%20CHILD"
+witnesses = []
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #38877"
+lines = 53
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "down-by-the-salley-gardens"
+work_id = "william-butler-yeats/down-by-the-salley-gardens"
+copy = "gutenberg:38877#start=Down%20by%20the%20salley%20gardens%20my%20love%20and%20I%20did%20meet%3B&end=But%20I%20was%20young%20and%20foolish%2C%20and%20now%20am%20full%20of%20tears.&title=DOWN%20BY%20THE%20SALLEY%20GARDENS"
+witnesses = ["gutenberg:2620#first=Down%20by%20the%20salley%20gardens%20my%20love%20and%20I%20did%20meet%3B"]
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, PG #38877"
+lines = 8
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-cold-heaven"
+work_id = "william-butler-yeats/the-cold-heaven"
+copy = "gutenberg:36865#start=Suddenly%20I%20saw%20the%20cold%20and%20rook-delighting%20Heaven&end=By%20the%20injustice%20of%20the%20skies%20for%20punishment%3F&title=THE%20COLD%20HEAVEN"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #36865"
+lines = 12
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-fisherman"
+work_id = "william-butler-yeats/the-fisherman"
+copy = "gutenberg:32491#start=Although%20I%20can%20see%20him%20still%2C&end=And%20passionate%20as%20the%20dawn.%27&title=THE%20FISHERMAN"
+witnesses = []
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #32491"
+lines = 40
+
+[[poem]]
+poet = "william-butler-yeats"
+slug = "the-fiddler-of-dooney"
+work_id = "william-butler-yeats/the-fiddler-of-dooney"
+copy = "gutenberg:32233#start=When%20I%20play%20on%20my%20fiddle%20in%20Dooney%2C&end=And%20dance%20like%20a%20wave%20of%20the%20sea.&title=THE%20FIDDLER%20OF%20DOONEY"
+witnesses = []
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #32233"
+lines = 20
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+slug = "the-snow-storm"
+work_id = "ralph-waldo-emerson/the-snow-storm"
+copy = "gutenberg:12843#start=Announced%20by%20all%20the%20trumpets%20of%20the%20sky%2C&end=The%20frolic%20architecture%20of%20the%20snow.&title=THE%20SNOW-STORM"
+witnesses = []
+tier = "standard"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #12843"
+lines = 28
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+slug = "hamatreya"
+work_id = "ralph-waldo-emerson/hamatreya"
+copy = "gutenberg:12843#start=Bulkeley%2C%20Hunt%2C%20Willard%2C%20Hosmer%2C%20Meriam%2C%20Flint%2C&end=Like%20lust%20in%20the%20chill%20of%20the%20grave.&title=HAMATREYA"
+witnesses = []
+tier = "standard"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #12843"
+lines = 64
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+slug = "each-and-all"
+work_id = "ralph-waldo-emerson/each-and-all"
+copy = "gutenberg:12843#start=Little%20thinks%2C%20in%20the%20field%2C%20yon%20red-cloaked%20clown&end=I%20yielded%20myself%20to%20the%20perfect%20whole.&occurrence=1&title=EACH%20AND%20ALL"
+witnesses = []
+tier = "standard"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #12843"
+lines = 51
+
+[[poem]]
+poet = "ralph-waldo-emerson"
+slug = "the-problem"
+work_id = "ralph-waldo-emerson/the-problem"
+copy = "gutenberg:12843#start=I%20like%20a%20church%3B%20I%20like%20a%20cowl%3B&end=I%20would%20not%20the%20good%20bishop%20be.&title=THE%20PROBLEM"
+witnesses = []
+tier = "standard"
+published = 1911
+pub_evidence = "by 1911: title page of the copy-text edition, PG #12843"
+lines = 72
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+slug = "my-lost-youth"
+work_id = "henry-wadsworth-longfellow/my-lost-youth"
+copy = "gutenberg:66619#start=Often%20I%20think%20of%20the%20beautiful%20town&end=And%20the%20thoughts%20of%20youth%20are%20long%2C%20long%20thoughts.%E2%80%99&end_occurrence=10"
+witnesses = ["gutenberg:1365#first=Often%20I%20think%20of%20the%20beautiful%20town", "gutenberg:78406#first=Often%20I%20think%20of%20the%20beautiful%20town", "gutenberg:2619#first=Often%20I%20think%20of%20the%20beautiful%20town"]
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #66619 (first edition of 1900, impression of 1931)"
+lines = 90
+title = "My Lost Youth"
+title_evidence = "the Oxford Book of English Verse (PG #66619) heads the poem 'My Lost Youth' (no. 689)"
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+slug = "the-tide-rises-the-tide-falls"
+work_id = "henry-wadsworth-longfellow/the-tide-rises-the-tide-falls"
+copy = "gutenberg:1365#start=The%20tide%20rises%2C%20the%20tide%20falls%2C&end=And%20the%20tide%20rises%2C%20the%20tide%20falls.&end_occurrence=3&title=THE%20TIDE%20RISES%2C%20THE%20TIDE%20FALLS"
+witnesses = ["gutenberg:15553#first=The%20tide%20rises%2C%20the%20tide%20falls%2C"]
+tier = "standard"
+published = 1902
+pub_evidence = "by 1902: title page of the copy-text edition, PG #1365"
+lines = 15
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+slug = "the-wreck-of-the-hesperus"
+work_id = "henry-wadsworth-longfellow/the-wreck-of-the-hesperus"
+copy = "gutenberg:13830#start=It%20was%20the%20schooner%20Hesperus&end=On%20the%20reef%20of%20Norman%27s%20Woe%21"
+witnesses = ["gutenberg:78406#first=It%20was%20the%20schooner%20_Hesperus_%2C", "gutenberg:15553#first=It%20was%20the%20schooner%20Hesperus%2C", "gutenberg:9080#first=It%20was%20the%20schooner%20Hesperus%2C"]
+tier = "standard"
+published = 1889
+pub_evidence = "by 1889: title page of the copy-text edition, PG #13830"
+lines = 88
+title = "The Wreck of the Hesperus"
+title_evidence = "the title page of the copy-text volume (PG #13830) is 'THE WRECK OF THE HESPERUS'"
+
+[[poem]]
+poet = "henry-wadsworth-longfellow"
+slug = "the-arrow-and-the-song"
+work_id = "henry-wadsworth-longfellow/the-arrow-and-the-song"
+copy = "gutenberg:1365#start=I%20shot%20an%20arrow%20into%20the%20air%2C&end=I%20found%20again%20in%20the%20heart%20of%20a%20friend.&title=THE%20ARROW%20AND%20THE%20SONG"
+witnesses = ["gutenberg:78406#first=I%20shot%20an%20arrow%20into%20the%20air%2C"]
+tier = "standard"
+published = 1902
+pub_evidence = "by 1902: title page of the copy-text edition, PG #1365"
+lines = 12
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "when-malindy-sings"
+work_id = "paul-laurence-dunbar/when-malindy-sings"
+copy = "gutenberg:18338#start=G%27way%20an%27%20quit%20dat%20noise%2C%20Miss%20Lucy--&end=Ez%20Malindy%20sings.&title=WHEN%20MALINDY%20SINGS"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 72
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "a-negro-love-song"
+work_id = "paul-laurence-dunbar/a-negro-love-song"
+copy = "gutenberg:18338#start=Seen%20my%20lady%20home%20las%27%20night%2C&end=Jump%20back%2C%20honey%2C%20jump%20back.&end_occurrence=9&title=A%20NEGRO%20LOVE%20SONG"
+witnesses = ["gutenberg:11986#first=Seen%20my%20lady%20home%20las%27%20night%2C"]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 24
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "the-poet"
+work_id = "paul-laurence-dunbar/the-poet"
+copy = "gutenberg:18338#start=He%20sang%20of%20life%2C%20serenely%20sweet%2C&end=A%20jingle%20in%20a%20broken%20tongue.&title=THE%20POET"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 8
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "frederick-douglass"
+work_id = "paul-laurence-dunbar/frederick-douglass"
+copy = "gutenberg:18338#start=A%20hush%20is%20over%20all%20the%20teeming%20lists%2C&end=She%20stretches%20out%20her%20bleeding%20hands%20to%20God%21&title=FREDERICK%20DOUGLASS"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 62
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "life"
+work_id = "paul-laurence-dunbar/life"
+copy = "gutenberg:18338#start=A%20crust%20of%20bread%20and%20a%20corner%20to%20sleep%20in%2C&end=And%20that%20is%20life%21&end_occurrence=2&title=LIFE"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 10
+
+[[poem]]
+poet = "paul-laurence-dunbar"
+slug = "the-colored-soldiers"
+work_id = "paul-laurence-dunbar/the-colored-soldiers"
+copy = "gutenberg:18338#start=If%20the%20muse%20were%20mine%20to%20tempt%20it&end=Who%20fought%20for%20Uncle%20Sam%21&end_occurrence=2&title=THE%20COLORED%20SOLDIERS"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #18338"
+lines = 80
+
+[[poem]]
+poet = "claude-mckay"
+slug = "america"
+work_id = "claude-mckay/america"
+copy = "gutenberg:64989#start=Although%20she%20feeds%20me%20bread%20of%20bitterness%2C&end=Like%20priceless%20treasures%20sinking%20in%20the%20sand.&title=AMERICA"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+lines = 14
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-tropics-in-new-york"
+work_id = "claude-mckay/the-tropics-in-new-york"
+copy = "gutenberg:64989#start=Bananas%20ripe%20and%20green%2C%20and%20ginger-root%2C&end=I%20turned%20aside%20and%20bowed%20my%20head%20and%20wept.&title=THE%20TROPICS%20IN%20NEW%20YORK"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+lines = 12
+
+[[poem]]
+poet = "claude-mckay"
+slug = "outcast"
+work_id = "claude-mckay/outcast"
+copy = "gutenberg:64989#start=For%20the%20dim%20regions%20whence%20my%20fathers%20came&end=Under%20the%20white%20man%E2%80%99s%20menace%2C%20out%20of%20time.&title=OUTCAST"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+lines = 14
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-white-city"
+work_id = "claude-mckay/the-white-city"
+copy = "gutenberg:64989#start=I%20will%20not%20toy%20with%20it%20nor%20bend%20an%20inch.&end=Are%20sweet%20like%20wanton%20loves%20because%20I%20hate.&title=THE%20WHITE%20CITY"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+lines = 14
+
+[[poem]]
+poet = "claude-mckay"
+slug = "baptism"
+work_id = "claude-mckay/baptism"
+copy = "gutenberg:64989#start=Into%20the%20furnace%20let%20me%20go%20alone%3B&end=A%20stronger%20soul%20within%20a%20finer%20frame.&title=BAPTISM"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+lines = 14
+
+[[poem]]
+poet = "countee-cullen"
+slug = "yet-do-i-marvel"
+work_id = "countee-cullen/yet-do-i-marvel"
+copy = "gutenberg:70543#start=I%20doubt%20not%20God%20is%20good%2C%20well-meaning%2C%20kind%2C&end=To%20make%20a%20poet%20black%2C%20and%20bid%20him%20sing%21&title=_Yet%20Do%20I%20Marvel_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+lines = 14
+
+[[poem]]
+poet = "langston-hughes"
+slug = "the-negro-speaks-of-rivers"
+work_id = "langston-hughes/the-negro-speaks-of-rivers"
+copy = "wikisource:The Weary Blues (collection)/The Negro Speaks of Rivers@14887774#start=I%27ve%20known%20rivers%3A&end=My%20soul%20has%20grown%20deep%20like%20the%20rivers.&occurrence=1&end_occurrence=2"
+witnesses = ["gutenberg:74745#first=I%E2%80%99ve%20known%20rivers%3A"]
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "mother-to-son"
+work_id = "langston-hughes/mother-to-son"
+copy = "wikisource:The Weary Blues (collection)/Mother to Son@14887865#start=Well%2C%20son%2C%20I%27ll%20tell%20you%3A&end=And%20life%20for%20me%20ain%27t%20been%20no%20crystal%20stair."
+witnesses = ["gutenberg:74745#first=Well%2C%20son%2C%20I%E2%80%99ll%20tell%20you%3A"]
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "dream-variations"
+work_id = "langston-hughes/dream-variations"
+copy = "wikisource:The Weary Blues (collection)/Dream Variation@14887764#start=To%20fling%20my%20arms%20wide&end=Black%20like%20me.&occurrence=1"
+witnesses = ["gutenberg:74745#first=To%20fling%20my%20arms%20wide"]
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "jazzonia"
+work_id = "langston-hughes/jazzonia"
+copy = "wikisource:The Weary Blues (collection)/Jazzonia@14864365#start=Oh%2C%20silver%20tree%21&end=Six%20long-headed%20jazzers%20play.&end_occurrence=2"
+witnesses = ["gutenberg:74745#first=Oh%2C%20silver%20tree%21"]
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "robert-frost"
+slug = "home-burial"
+work_id = "robert-frost/home-burial"
+copy = "se:robert-frost_north-of-boston#home-burial?file=text/north-of-boston.xhtml"
+witnesses = ["gutenberg:78327#first=He%20saw%20her%20from%20the%20bottom%20of%20the%20stairs", "gutenberg:3026#first=HE%20saw%20her%20from%20the%20bottom%20of%20the%20stairs"]
+tier = "standard"
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, https://archive.org/metadata/northboston00frosgoog (Internet Archive record: date 1915)"
+
+[[poem]]
+poet = "robert-frost"
+slug = "out-out"
+work_id = "robert-frost/out-out"
+copy = "gutenberg:78327#start=The%20buzz-saw%20snarled%20and%20rattled%20in%20the%20yard&end=Were%20not%20the%20one%20dead%2C%20turned%20to%20their%20affairs."
+witnesses = ["gutenberg:29345#first=The%20buzz-saw%20snarled%20and%20rattled%20in%20the%20yard", "gutenberg:59824#first=The%20buzz-saw%20snarled%20and%20rattled%20in%20the%20yard"]
+tier = "first-500"
+published = 1930
+pub_evidence = "by 1930: title page of the copy-text edition, PG #78327"
+lines = 34
+title = "“Out, Out—”"
+title_evidence = "the heading printed in the copy-text (Collected Poems of Robert Frost, 1930), PG #78327"
+
+[[poem]]
+poet = "robert-frost"
+slug = "nothing-gold-can-stay"
+work_id = "robert-frost/nothing-gold-can-stay"
+copy = "gutenberg:58611#start=Nature%E2%80%99s%20first%20green%20is%20gold%2C&end=Nothing%20gold%20can%20stay.&title=NOTHING%20GOLD%20CAN%20STAY"
+witnesses = ["gutenberg:78327#first=Nature%E2%80%99s%20first%20green%20is%20gold%2C"]
+tier = "first-500"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #58611"
+lines = 8
+
+[[poem]]
+poet = "robert-frost"
+slug = "the-oven-bird"
+work_id = "robert-frost/the-oven-bird"
+copy = "gutenberg:78327#start=There%20is%20a%20singer%20everyone%20has%20heard%2C&end=Is%20what%20to%20make%20of%20a%20diminished%20thing."
+witnesses = ["gutenberg:29345#first=There%20is%20a%20singer%20everyone%20has%20heard%2C", "gutenberg:59824#first=There%20is%20a%20singer%20everyone%20has%20heard%2C"]
+tier = "first-500"
+published = 1930
+pub_evidence = "by 1930: title page of the copy-text edition, PG #78327"
+lines = 14
+title = "The Oven Bird"
+title_evidence = "the heading printed in the copy-text (Collected Poems of Robert Frost, 1930), PG #78327"
+
+[[poem]]
+poet = "robert-frost"
+slug = "the-wood-pile"
+work_id = "robert-frost/the-wood-pile"
+copy = "gutenberg:78327#start=Out%20walking%20in%20the%20frozen%20swamp%20one%20grey%20day%2C&end=With%20the%20slow%20smokeless%20burning%20of%20decay.&title=_The%20Wood-Pile_"
+witnesses = ["gutenberg:3026#first=OUT%20walking%20in%20the%20frozen%20swamp%20one%20grey%20day", "gutenberg:59824#first=Out%20walking%20in%20the%20frozen%20swamp%20one%20gray%20day"]
+tier = "standard"
+published = 1930
+pub_evidence = "by 1930: title page of the copy-text edition, PG #78327"
+lines = 40
+
+[[poem]]
+poet = "robert-frost"
+slug = "dust-of-snow"
+work_id = "robert-frost/dust-of-snow"
+copy = "gutenberg:58611#start=The%20way%20a%20crow&end=Of%20a%20day%20I%20had%20rued.&title=DUST%20OF%20SNOW"
+witnesses = ["gutenberg:78327#first=The%20way%20a%20crow"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #58611"
+lines = 8
+
+[[poem]]
+poet = "robert-frost"
+slug = "for-once-then-something"
+work_id = "robert-frost/for-once-then-something"
+copy = "gutenberg:58611#start=Others%20taunt%20me%20with%20having%20knelt%20at%20well-curbs&end=Truth%3F%20A%20pebble%20of%20quartz%3F%20For%20once%2C%20then%2C%20something.&title=FOR%20ONCE%2C%20THEN%2C%20SOMETHING"
+witnesses = ["gutenberg:78327#first=Others%20taunt%20me%20with%20having%20knelt%20at%20well-curbs"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #58611"
+lines = 15
+
+[[poem]]
+poet = "robert-frost"
+slug = "the-pasture"
+work_id = "robert-frost/the-pasture"
+copy = "gutenberg:78327#start=I%E2%80%99m%20going%20out%20to%20clean%20the%20pasture%20spring%3B&end=I%20sha%E2%80%99n%E2%80%99t%20be%20gone%20long.--You%20come%20too.&end_occurrence=2&title=_The%20Pasture_"
+witnesses = ["gutenberg:3026#first=I%27M%20going%20out%20to%20clean%20the%20pasture%20spring%3B", "gutenberg:59824#first=I%27m%20going%20out%20to%20clean%20the%20pasture%20spring%3B"]
+tier = "standard"
+published = 1930
+pub_evidence = "by 1930: title page of the copy-text edition, PG #78327"
+lines = 8
+
+[[poem]]
+poet = "robert-frost"
+slug = "two-look-at-two"
+work_id = "robert-frost/two-look-at-two"
+copy = "gutenberg:58611#start=Love%20and%20forgetting%20might%20have%20carried%20them&end=Had%20made%20them%20certain%20earth%20returned%20their%20love.&title=TWO%20LOOK%20AT%20TWO"
+witnesses = ["gutenberg:78327#first=Love%20and%20forgetting%20might%20have%20carried%20them"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #58611"
+lines = 42
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "preludes"
+work_id = "t-s-eliot/preludes"
+title = "Preludes"
+title_evidence = "the work title as printed in the copy-text volume; the copy-text heads the poem 'I'"
+copy = "gutenberg:1459#start=The%20winter%20evening%20settles%20down&end=Gathering%20fuel%20in%20vacant%20lots."
+witnesses = ["gutenberg:1567#first=The%20winter%20evening%20settles%20down", "gutenberg:58992#first=The%20winter%20evening%20settles%20down"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: wikidata:Q3924786 P577 (Prufrock and Other Observations); PG #1459 prints no title-page year"
+lines = 57
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "gerontion"
+work_id = "t-s-eliot/gerontion"
+copy = "wikisource:Poems (Eliot, 1920)/Gerontion@14644813#start=Thou%20hast%20nor%20youth%20nor%20age&end=Thoughts%20of%20a%20dry%20brain%20in%20a%20dry%20season."
+witnesses = ["gutenberg:1567#first=Thou%20hast%20nor%20youth%20nor%20age"]
+tier = "first-500"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "rhapsody-on-a-windy-night"
+work_id = "t-s-eliot/rhapsody-on-a-windy-night"
+copy = "wikisource:Prufrock and Other Observations/Rhapsody on a Windy Night@14646176#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife."
+witnesses = ["gutenberg:1459#first=Twelve%20o%E2%80%99clock.", "gutenberg:1567#first=Twelve%20o%27clock."]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "la-figlia-che-piange"
+work_id = "t-s-eliot/la-figlia-che-piange"
+copy = "wikisource:Prufrock and Other Observations/La Figlia Che Piange@14646446#start=Stand%20on%20the%20highest%20pavement%20of%20the%20stair%E2%80%94&end=The%20troubled%20midnight%20and%20the%20noon%27s%20repose."
+witnesses = ["gutenberg:1567#first=Stand%20on%20the%20highest%20pavement%20of%20the%20stair--"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "morning-at-the-window"
+work_id = "t-s-eliot/morning-at-the-window"
+copy = "gutenberg:1459#start=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C&end=And%20vanishes%20along%20the%20level%20of%20the%20roofs.&title=Morning%20at%20the%20Window"
+witnesses = ["gutenberg:1567#first=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C", "gutenberg:58992#first=They%20are%20rattling%20breakfast%20plates%20in%20basement%20kitchens%2C"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: wikidata:Q3924786 P577 (Prufrock and Other Observations); PG #1459 prints no title-page year"
+lines = 9
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "sweeney-among-the-nightingales"
+work_id = "t-s-eliot/sweeney-among-the-nightingales"
+copy = "wikisource:Poems (Eliot, 1920)/Sweeney Among the Nightingales@14646076#start=%E1%BD%A4%CE%BC%CE%BF%CE%B9%2C%20%CF%80%CE%AD%CF%80%CE%BB%CE%B7%CE%B3%CE%BC%CE%B1%CE%B9%20%CE%BA%CE%B1%CE%B9%CF%81%CE%AF%CE%B1%CE%BD%20%CF%80%CE%BB%CE%B7%CE%B3%E1%BD%B4%CE%BD%20%E1%BC%94%CF%83%CF%89.&end=To%20stain%20the%20stiff%20dishonoured%20shroud."
+witnesses = ["gutenberg:1567#first=Apeneck%20Sweeney%20spreads%20his%20knees"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-river-merchants-wife-a-letter"
+work_id = "ezra-pound/the-river-merchants-wife-a-letter"
+copy = "gutenberg:55564#start=While%20my%20hair%20was%20still%20cut%20straight%20across%20my%20forehead&end=As%20far%20as%20Cho-fu-Sa."
+witnesses = ["gutenberg:65807#first=While%20my%20hair%20was%20still%20cut%20straight%20across%20my%20forehead"]
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+title = "The River-Merchant’s Wife: A Letter"
+title_evidence = "the heading printed in the copy-text (Lustra, 1916), 'The River-Merchant’s Wife: a Letter'"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-return"
+work_id = "ezra-pound/the-return"
+copy = "gutenberg:50782#start=See%2C%20they%20return%3B%20ah%2C%20see%20the%20tentative&title=THE%20RETURN&end=pallid%20the%20leash-men%21"
+witnesses = ["gutenberg:65807#first=See%2C%20they%20return%3B%20ah%2C%20see%20the%20tentative"]
+tier = "standard"
+published = 1914
+pub_evidence = "by 1914: title page of the copy-text edition, PG #50782"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-garden"
+work_id = "ezra-pound/the-garden"
+title = "The Garden"
+title_evidence = "the work title as printed in the copy-text volume; the copy-text heads the poem 'Samain.'"
+copy = "gutenberg:55564#start=Like%20a%20skein%20of%20loose%20silk%20blown%20against%20a%20wall&end=will%20commit%20that%20indiscretion."
+witnesses = ["gutenberg:65807#first=Like%20a%20skein%20of%20loose%20silk%20blown%20against%20a%20wall"]
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+lines = 12
+
+[[poem]]
+poet = "ezra-pound"
+slug = "a-pact"
+work_id = "ezra-pound/a-pact"
+copy = "gutenberg:55564#start=I%20make%20a%20pact%20with%20you%2C%20Walt%20Whitman--&end=Let%20there%20be%20commerce%20between%20us.&title=A%20Pact"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+lines = 9
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "anecdote-of-the-jar"
+work_id = "wallace-stevens/anecdote-of-the-jar"
+copy = "wikisource:Harmonium (Stevens)/Anecdote of the Jar@13726137#start=I%20placed%20a%20jar%20in%20Tennessee%2C&end=Like%20nothing%20else%20in%20Tennessee."
+witnesses = ["gutenberg:78743#first=I%20placed%20a%20jar%20in%20Tennessee%2C"]
+tier = "first-500"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "disillusionment-of-ten-oclock"
+work_id = "wallace-stevens/disillusionment-of-ten-oclock"
+copy = "wikisource:Harmonium (Stevens)/Disillusionment of Ten O'clock@13724205#start=The%20houses%20are%20haunted&end=In%20red%20weather."
+witnesses = ["gutenberg:78743#first=The%20houses%20are%20haunted"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "le-monocle-de-mon-oncle"
+work_id = "wallace-stevens/le-monocle-de-mon-oncle"
+copy = "wikisource:Harmonium (Stevens)/Le Monocle de Mon Oncle@13709255#start=I&end=That%20fluttering%20things%20have%20so%20distinct%20a%20shade."
+witnesses = ["gutenberg:78743#first=Like%20a%20dull%20scholar%2C%20I%20behold%2C%20in%20love%2C"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "tea-at-the-palaz-of-hoon"
+work_id = "wallace-stevens/tea-at-the-palaz-of-hoon"
+copy = "wikisource:Harmonium (Stevens)/Tea at the Palaz of Hoon@13724201#start=Not%20less%20because%20in%20purple%20I%20descended&end=And%20there%20I%20found%20myself%20more%20truly%20and%20more%20strange."
+witnesses = ["gutenberg:78743#first=Not%20less%20because%20in%20purple%20I%20descended"]
+tier = "first-500"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "the-plot-against-the-giant"
+work_id = "wallace-stevens/the-plot-against-the-giant"
+copy = "wikisource:Harmonium (Stevens)/The Plot against the Giant@13706545#start=First%20Girl&end=It%20will%20undo%20him."
+witnesses = ["gutenberg:78743#first=_First%20Girl_"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "earthy-anecdote"
+work_id = "wallace-stevens/earthy-anecdote"
+copy = "wikisource:Harmonium (Stevens)/Earthy Anecdote@13724019#start=Every%20time%20the%20bucks%20went%20clattering&end=And%20slept."
+witnesses = ["gutenberg:78743#first=Every%20time%20the%20bucks%20went%20clattering"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "luke-havergal"
+work_id = "edwin-arlington-robinson/luke-havergal"
+copy = "wikisource:The Children of the Night (1921)/Luke Havergal@11248698#start=Go%20to%20the%20western%20gate%2C%20Luke%20Havergal%2C%E2%80%94&end=Luke%20Havergal.&end_occurrence=2"
+witnesses = ["gutenberg:313#first=Go%20to%20the%20western%20gate%2C%20Luke%20Havergal%2C%20--"]
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "the-house-on-the-hill"
+work_id = "edwin-arlington-robinson/the-house-on-the-hill"
+copy = "wikisource:The Children of the Night (1921)/The House on the Hill@10801957#start=They%20are%20all%20gone%20away%2C&end=Public%20domainPublic%20domainfalsefalse&occurrence=1"
+witnesses = ["gutenberg:313#first=They%20are%20all%20gone%20away%2C"]
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "futility"
+work_id = "wilfred-owen/futility"
+copy = "wikisource:Poems by Wilfred Owen/Futility@3740824#start=Move%20him%20into%20the%20sun%E2%80%94&end=To%20break%20earth%27s%20sleep%20at%20all%3F"
+witnesses = ["gutenberg:1034#first=Move%20him%20into%20the%20sun--"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "exposure"
+work_id = "wilfred-owen/exposure"
+copy = "wikisource:Poems by Wilfred Owen/Exposure@3740823#start=I&end=But%20nothing%20happens.&end_occurrence=4"
+witnesses = ["gutenberg:1034#first=Our%20brains%20ache%2C%20in%20the%20merciless%20iced%20east%20winds%20that%20knife%20us%20.%20.%20."]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "insensibility"
+work_id = "wilfred-owen/insensibility"
+copy = "wikisource:Poems by Wilfred Owen/Insensibility@3741121#start=I&end=The%20eternal%20reciprocity%20of%20tears."
+witnesses = ["gutenberg:1034#first=Happy%20are%20men%20who%20yet%20before%20they%20are%20killed"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "spring-offensive"
+work_id = "wilfred-owen/spring-offensive"
+copy = "wikisource:Poems by Wilfred Owen/Spring Offensive@3740825#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20not%20they%20of%20comrades%20that%20went%20under%3F"
+witnesses = ["gutenberg:1034#first=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "the-send-off"
+work_id = "wilfred-owen/the-send-off"
+copy = "wikisource:Poems by Wilfred Owen/The Send-off@3741194#start=Down%20the%20close%2C%20darkening%20lanes%20they%20sang%20their%20way&end=Up%20half-known%20roads."
+witnesses = ["gutenberg:1034#first=Down%20the%20close%2C%20darkening%20lanes%20they%20sang%20their%20way"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "greater-love"
+work_id = "wilfred-owen/greater-love"
+copy = "wikisource:Poems by Wilfred Owen/Greater Love@3740821#start=Red%20lips%20are%20not%20so%20red&end=Weep%2C%20you%20may%20weep%2C%20for%20you%20may%20touch%20them%20not."
+witnesses = ["gutenberg:1034#first=Red%20lips%20are%20not%20so%20red"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "the-sentry"
+work_id = "wilfred-owen/the-sentry"
+copy = "wikisource:Poems by Wilfred Owen/The Sentry@9729753#start=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C&end=%22I%20see%20your%20lights%21%22%20But%20ours%20had%20long%20died%20out."
+witnesses = ["gutenberg:1034#first=We%27d%20found%20an%20old%20Boche%20dug-out%2C%20and%20he%20knew%2C"]
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "base-details"
+work_id = "siegfried-sassoon/base-details"
+copy = "gutenberg:14757#start=If%20I%20were%20fierce%2C%20and%20bald%2C%20and%20short%20of%20breath%2C&end=I%27d%20toddle%20safely%20home%20and%20die--in%20bed.&title=BASE%20DETAILS"
+witnesses = ["gutenberg:8930#first=If%20I%20were%20fierce%2C%20and%20bald%2C%20and%20short%20of%20breath%2C", "gutenberg:45199#first=If%20I%20were%20fierce%2C%20and%20bald%2C%20and%20short%20of%20breath%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 10
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "glory-of-women"
+work_id = "siegfried-sassoon/glory-of-women"
+copy = "gutenberg:14757#start=You%20love%20us%20when%20we%27re%20heroes%2C%20home%20on%20leave%2C&end=His%20face%20is%20trodden%20deeper%20in%20the%20mud._&title=GLORY%20OF%20WOMEN"
+witnesses = ["gutenberg:8930#first=You%20love%20us%20when%20we%27re%20heroes%2C%20home%20on%20leave%2C", "gutenberg:45199#first=You%20love%20us%20when%20we%27re%20heroes%2C%20home%20on%20leave%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 14
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "attack"
+work_id = "siegfried-sassoon/attack"
+copy = "gutenberg:14757#start=At%20dawn%20the%20ridge%20emerges%20massed%20and%20dun&end=Flounders%20in%20mud.%20O%20Jesu%2C%20make%20it%20stop%21&title=ATTACK"
+witnesses = ["gutenberg:8930#first=At%20dawn%20the%20ridge%20emerges%20massed%20and%20dun", "gutenberg:45199#first=At%20dawn%20the%20ridge%20emerges%20massed%20and%20dun"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 13
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "counter-attack"
+work_id = "siegfried-sassoon/counter-attack"
+copy = "gutenberg:14757#start=We%27d%20gained%20our%20first%20objective%20hours%20before&end=Bleeding%20to%20death.%20The%20counter-attack%20had%20failed.&title=COUNTER-ATTACK"
+witnesses = ["gutenberg:8930#first=We%27d%20gained%20our%20first%20objective%20hours%20before", "gutenberg:45199#first=We%27d%20gained%20our%20first%20objective%20hours%20before"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 39
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "the-rear-guard"
+work_id = "siegfried-sassoon/the-rear-guard"
+title = "The Rear-Guard"
+title_evidence = "the work title as printed in the copy-text volume; the copy-text heads the poem '(Hindenburg Line, April 1917.)'"
+copy = "gutenberg:14757#start=Groping%20along%20the%20tunnel%2C%20step%20by%20step%2C&end=Unloading%20hell%20behind%20him%20step%20by%20step."
+witnesses = ["gutenberg:8930#first=Groping%20along%20the%20tunnel%2C%20step%20by%20step%2C", "gutenberg:45199#first=Groping%20along%20the%20tunnel%2C%20step%20by%20step%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 25
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "the-hero"
+work_id = "siegfried-sassoon/the-hero"
+copy = "gutenberg:14757#start=%22Jack%20fell%20as%20he%27d%20have%20wished%2C%22%20the%20Mother%20said%2C&end=Except%20that%20lonely%20woman%20with%20white%20hair.&title=THE%20HERO"
+witnesses = ["gutenberg:45199#first=%22Jack%20fell%20as%20he%27d%20have%20wished%2C%22%20the%20Mother%20said%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 18
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "dreamers"
+work_id = "siegfried-sassoon/dreamers"
+copy = "gutenberg:14757#start=Soldiers%20are%20citizens%20of%20death%27s%20gray%20land%2C&end=And%20going%20to%20the%20office%20in%20the%20train.&title=DREAMERS"
+witnesses = ["gutenberg:45199#first=Soldiers%20are%20citizens%20of%20death%27s%20gray%20land%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 14
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "aftermath"
+work_id = "siegfried-sassoon/aftermath"
+copy = "gutenberg:14757#start=_Have%20you%20forgotten%20yet%3F..._&end=Look%20up%2C%20and%20swear%20by%20the%20green%20of%20the%20Spring%20that%20you%27ll%20never%20forget._&title=AFTERMATH"
+witnesses = ["gutenberg:45199#first=_Have%20you%20forgotten%20yet%3F_..."]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+lines = 23
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "piano"
+work_id = "d-h-lawrence/piano"
+copy = "gutenberg:22726#start=Softly%2C%20in%20the%20dusk%2C%20a%20woman%20is%20singing%20to%20me%3B&end=child%20for%20the%20past.&title=PIANO"
+witnesses = ["gutenberg:26785#first=Softly%2C%20in%20the%20dusk%2C%20a%20woman%20is%20singing%20to%20me%3B"]
+tier = "standard"
+published = 1918
+pub_evidence = "by 1918: title page of the copy-text edition, PG #22726"
+lines = 18
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "snake"
+work_id = "d-h-lawrence/snake"
+copy = "gutenberg:60337#start=A%20snake%20came%20to%20my%20water-trough&title=SNAKE&end=A%20pettiness."
+witnesses = ["gutenberg:9640#first=A%20snake%20came%20to%20my%20water-trough"]
+tier = "first-500-life70"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 79
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "bat"
+work_id = "d-h-lawrence/bat"
+copy = "gutenberg:60337#start=At%20evening%2C%20sitting%20on%20this%20terrace%2C&end=Not%20for%20me%21&title=BAT"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 44
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "humming-bird"
+work_id = "d-h-lawrence/humming-bird"
+copy = "gutenberg:60337#start=I%20can%20imagine%2C%20in%20some%20otherworld&title=HUMMING-BIRD&end=Luckily%20for%20us."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 17
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "medlars-and-sorb-apples"
+work_id = "d-h-lawrence/medlars-and-sorb-apples"
+copy = "gutenberg:60337#start=I%20love%20you%2C%20rotten%2C&title=MEDLARS%20AND%20SORB-APPLES&end=Intoxication%20of%20final%20loneliness."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 56
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "tortoise-shout"
+work_id = "d-h-lawrence/tortoise-shout"
+copy = "gutenberg:60337#start=I%20thought%20he%20was%20dumb%2C&end=That%20which%20is%20in%20part%2C%20finding%20its%20whole%20again%20throughout%20the%20universe.&title=TORTOISE%20SHOUT"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 95
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "the-mosquito"
+work_id = "d-h-lawrence/the-mosquito"
+copy = "gutenberg:60337#start=When%20did%20you%20start%20your%20tricks&title=THE%20MOSQUITO&end=Queer%2C%20what%20a%20dim%20dark%20smudge%20you%20have%20disappeared%20into%21"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+lines = 74
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "first-fig"
+work_id = "edna-st-vincent-millay/first-fig"
+title = "First Fig"
+title_evidence = "the title printed in A Few Figs from Thistles (PG #4399, 1920): 'First Fig'; the copy-text prints the numeral 'I'"
+copy = "gutenberg:59167#start=My%20candle%20burns%20at%20both%20ends%3B&end=It%20gives%20a%20lovely%20light%21"
+witnesses = ["gutenberg:4399#first=My%20candle%20burns%20at%20both%20ends%3B"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "recuerdo"
+work_id = "edna-st-vincent-millay/recuerdo"
+copy = "gutenberg:59167#start=We%20were%20very%20tired%2C%20we%20were%20very%20merry--&end=And%20we%20gave%20her%20all%20our%20money%20but%20our%20subway%20fares.&occurrence=1&title=_Recuerdo_"
+witnesses = ["gutenberg:4399#first=We%20were%20very%20tired%2C%20we%20were%20very%20merry--"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "spring"
+work_id = "edna-st-vincent-millay/spring"
+copy = "gutenberg:59167#start=To%20what%20purpose%2C%20April%2C%20do%20you%20return%20again%3F&end=Comes%20like%20an%20idiot%2C%20babbling%20and%20strewing%20flowers.&title=_Spring_"
+witnesses = ["gutenberg:1247#first=To%20what%20purpose%2C%20April%2C%20do%20you%20return%20again%3F"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "city-trees"
+work_id = "edna-st-vincent-millay/city-trees"
+copy = "gutenberg:59167#start=The%20trees%20along%20this%20city%20street%2C&end=I%20know%20what%20sound%20is%20there.&title=_City%20Trees_"
+witnesses = ["gutenberg:1247#first=The%20trees%20along%20this%20city%20street%2C"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "passer-mortuus-est"
+work_id = "edna-st-vincent-millay/passer-mortuus-est"
+copy = "gutenberg:59167#start=Death%20devours%20all%20lovely%20things%3B&end=Now%20that%20love%20is%20perished%3F&title=_Passer%20Mortuus%20Est_"
+witnesses = ["gutenberg:1247#first=Death%20devours%20all%20lovely%20things%3B"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "elegy-before-death"
+work_id = "edna-st-vincent-millay/elegy-before-death"
+copy = "gutenberg:59167#start=There%20will%20be%20rose%20and%20rhododendron&end=Only%20the%20grace%20from%20simple%20stone%21&title=_Elegy%20before%20Death_"
+witnesses = ["gutenberg:1247#first=There%20will%20be%20rose%20and%20rhododendron"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "afternoon-on-a-hill"
+work_id = "edna-st-vincent-millay/afternoon-on-a-hill"
+copy = "gutenberg:59167#start=I%20will%20be%20the%20gladdest%20thing&end=And%20then%20start%20down.&title=_Afternoon%20on%20a%20Hill_"
+witnesses = ["gutenberg:109#first=I%20will%20be%20the%20gladdest%20thing"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "ashes-of-life"
+work_id = "edna-st-vincent-millay/ashes-of-life"
+copy = "gutenberg:59167#start=Love%20has%20gone%20and%20left%20me%20and%20the%20days%20are%20all%20alike%3B&end=There%E2%80%99s%20this%20little%20street%20and%20this%20little%20house.&title=_Ashes%20of%20Life_"
+witnesses = ["gutenberg:109#first=Love%20has%20gone%20and%20left%20me%20and%20the%20days%20are%20all%20alike%3B"]
+tier = "first-500"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "travel"
+work_id = "edna-st-vincent-millay/travel"
+copy = "gutenberg:59167#start=The%20railroad%20track%20is%20miles%20away%2C&end=No%20matter%20where%20it%E2%80%99s%20going.&title=_Travel_"
+witnesses = ["gutenberg:1247#first=The%20railroad%20track%20is%20miles%20away%2C"]
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "edna-st-vincent-millay"
+slug = "the-shroud"
+work_id = "edna-st-vincent-millay/the-shroud"
+copy = "gutenberg:59167#start=Death%2C%20I%20say%2C%20my%20heart%20is%20bowed&end=Good%20as%20any%20other%21&occurrence=1&end_occurrence=2&title=_The%20Shroud_"
+witnesses = ["gutenberg:109#first=Death%2C%20I%20say%2C%20my%20heart%20is%20bowed"]
+tier = "first-500-life70"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59167 (Martin Secker, London, 1923)"
+
+[[poem]]
+poet = "robert-frost"
+slug = "the-death-of-the-hired-man"
+work_id = "robert-frost/the-death-of-the-hired-man"
+copy = "se:robert-frost_north-of-boston#the-death-of-the-hired-man?file=text/north-of-boston.xhtml"
+witnesses = ["gutenberg:78327#first=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table", "gutenberg:3026#first=MARY%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table", "gutenberg:58992#first=Mary%20sat%20musing%20on%20the%20lamp-flame%20at%20the%20table"]
+tier = "first-500"
+published = 1915
+pub_evidence = "by 1915: title page of the copy-text edition, https://archive.org/metadata/northboston00frosgoog (Internet Archive record: date 1915)"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-harlem-dancer"
+work_id = "claude-mckay/the-harlem-dancer"
+copy = "gutenberg:64989#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.&title=THE%20HARLEM%20DANCER"
+witnesses = ["gutenberg:11986#first=Applauding%20youths%20laughed%20with%20young%20prostitutes", "gutenberg:60003#first=Applauding%20youths%20laughed%20with%20young%20prostitutes"]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-lynching"
+work_id = "claude-mckay/the-lynching"
+copy = "gutenberg:64989#start=His%20Spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=Danced%20round%20the%20dreadful%20thing%20in%20fiendish%20glee.&title=THE%20LYNCHING"
+witnesses = ["gutenberg:11986#first=His%20Spirit%20in%20smoke%20ascended%20to%20high%20heaven.", "gutenberg:60003#first=His%20Spirit%20in%20smoke%20ascended%20to%20high%20heaven."]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "harlem-shadows"
+work_id = "claude-mckay/harlem-shadows"
+copy = "gutenberg:64989#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.&title=HARLEM%20SHADOWS"
+witnesses = ["gutenberg:11986#first=I%20hear%20the%20halting%20footsteps%20of%20a%20lass"]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "flame-heart"
+work_id = "claude-mckay/flame-heart"
+copy = "gutenberg:64989#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%E2%80%99s%20red%20in%20warm%20December.&title=FLAME-HEART"
+witnesses = ["gutenberg:11986#first=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C"]
+tier = "first-500-life70"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-barrier"
+work_id = "claude-mckay/the-barrier"
+copy = "gutenberg:64989#start=I%20must%20not%20gaze%20at%20them%20although&end=You%E2%80%99re%20fair%20and%20I%20am%20dark.&title=THE%20BARRIER"
+witnesses = ["gutenberg:11986#first=I%20must%20not%20gaze%20at%20them%20although"]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "after-the-winter"
+work_id = "claude-mckay/after-the-winter"
+copy = "gutenberg:64989#start=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves&end=And%20ferns%20that%20never%20fade.&title=AFTER%20THE%20WINTER"
+witnesses = ["gutenberg:11986#first=Some%20day%2C%20when%20trees%20have%20shed%20their%20leaves"]
+tier = "first-500-life70"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "africa"
+work_id = "claude-mckay/africa"
+copy = "gutenberg:64989#start=The%20sun%20sought%20thy%20dim%20bed%20and%20brought%20forth%20light%2C&end=Of%20all%20the%20mighty%20nations%20of%20the%20sun.&title=AFRICA"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "enslaved"
+work_id = "claude-mckay/enslaved"
+copy = "gutenberg:64989#start=Oh%20when%20I%20think%20of%20my%20long-suffering%20race%2C&end=To%20liberate%20my%20people%20from%20its%20yoke%21&title=ENSLAVED"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-tired-worker"
+work_id = "claude-mckay/the-tired-worker"
+copy = "gutenberg:64989#start=O%20whisper%2C%20O%20my%20soul%21%20The%20afternoon&end=No%21%20Once%20again%20the%20harsh%2C%20the%20ugly%20city.&title=THE%20TIRED%20WORKER"
+witnesses = ["gutenberg:11986#first=O%20whisper%2C%20O%20my%20soul%21%20The%20afternoon"]
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "birds-of-prey"
+work_id = "claude-mckay/birds-of-prey"
+copy = "gutenberg:64989#start=Their%20shadow%20dims%20the%20sunshine%20of%20our%20day%2C&end=And%20stuff%20our%20gory%20hearts%20into%20their%20maws.&title=BIRDS%20OF%20PREY"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "claude-mckay"
+slug = "the-easter-flower"
+work_id = "claude-mckay/the-easter-flower"
+copy = "gutenberg:64989#start=Far%20from%20this%20foreign%20Easter%20damp%20and%20chilly&end=Yielding%20my%20heart%20unto%20its%20perfumed%20power.&title=THE%20EASTER%20FLOWER"
+witnesses = []
+tier = "standard"
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #64989"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "heritage"
+work_id = "countee-cullen/heritage"
+copy = "gutenberg:70543#start=What%20is%20Africa%20to%20me%3A&end=They%20and%20I%20are%20civilized._&title=_Heritage_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+span_ok = "dedication line printed under the heading, not part of the verse"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "tableau"
+work_id = "countee-cullen/tableau"
+copy = "gutenberg:70543#start=Locked%20arm%20in%20arm%20they%20cross%20the%20way%2C&end=Should%20blaze%20the%20path%20of%20thunder.&title=_Tableau_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+span_ok = "dedication line printed under the heading, not part of the verse"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "pagan-prayer"
+work_id = "countee-cullen/pagan-prayer"
+copy = "gutenberg:70543#start=Not%20for%20myself%20I%20make%20this%20prayer%2C&end=This%20pagan%20heart.%20Amen.&title=_Pagan%20Prayer_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "for-a-lady-i-know"
+work_id = "countee-cullen/for-a-lady-i-know"
+copy = "gutenberg:70543#start=She%20even%20thinks%20that%20up%20in%20heaven&end=To%20do%20celestial%20chores.&title=_For%20a%20Lady%20I%20Know_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "the-shroud-of-color"
+work_id = "countee-cullen/the-shroud-of-color"
+copy = "gutenberg:70543#start=%E2%80%9CLord%2C%20being%20dark%2C%E2%80%9D%20I%20said%2C%20%E2%80%9CI%20cannot%20bear&end=My%20sight%20was%20clear%3B%20I%20looked%20and%20saw%20the%20rising%20sun.&title=_The%20Shroud%20of%20Color_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+span_ok = "dedication line printed under the heading, not part of the verse"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "fruit-of-the-flower"
+work_id = "countee-cullen/fruit-of-the-flower"
+copy = "gutenberg:70543#start=My%20father%20is%20a%20quiet%20man&end=That%20flushes%20this%20wild%20fruit%3F&title=_Fruit%20of%20the%20Flower_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "wisdom-cometh-with-the-years"
+work_id = "countee-cullen/wisdom-cometh-with-the-years"
+copy = "gutenberg:70543#start=Now%20I%20am%20young%20and%20credulous%2C&end=The%20barren%20days%20come%2C%20too.&title=_Wisdom%20Cometh%20With%20the%20Years_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "brown-boy-to-brown-girl"
+work_id = "countee-cullen/brown-boy-to-brown-girl"
+copy = "gutenberg:70543#start=%E2%80%9CAs%20surely%20as%20I%20hold%20your%20hand%20in%20mine%2C&end=And%20felt%20my%20heart%20forebear%2C%20my%20pulse%20grow%20still.%E2%80%9D&title=_Brown%20Boy%20to%20Brown%20Girl_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+span_ok = "dedication line printed under the heading, not part of the verse"
+
+[[poem]]
+poet = "countee-cullen"
+slug = "a-song-of-praise"
+work_id = "countee-cullen/a-song-of-praise"
+copy = "gutenberg:70543#start=You%20have%20not%20heard%20my%20love%E2%80%99s%20dark%20throat%2C&end=Discovers%20one%20as%20fair.&title=_A%20Song%20of%20Praise_"
+witnesses = []
+tier = "standard"
+published = 1925
+pub_evidence = "by 1925: title page of the copy-text edition, PG #70543"
+span_ok = "dedication line printed under the heading, not part of the verse"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "the-general"
+work_id = "siegfried-sassoon/the-general"
+copy = "gutenberg:14757#start=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said&end=As%20they%20slogged%20up%20to%20Arras%20with%20rifle%20and%20pack.&title=THE%20GENERAL"
+witnesses = ["gutenberg:8930#first=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said", "gutenberg:45199#first=%22Good-morning%3B%20good-morning%21%22%20the%20General%20said"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "everyone-sang"
+work_id = "siegfried-sassoon/everyone-sang"
+copy = "gutenberg:14757#start=Everyone%20suddenly%20burst%20out%20singing%3B&title=EVERYONE%20SANG&end=Was%20a%20bird%3B%20and%20the%20song%20was%20wordless%3B%20the%20singing%20will%20never%20be%20done."
+witnesses = ["gutenberg:45199#first=Everyone%20suddenly%20burst%20out%20singing%3B"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "does-it-matter"
+work_id = "siegfried-sassoon/does-it-matter"
+copy = "gutenberg:14757#start=Does%20it%20matter%3F--losing%20your%20legs%3F...&end=And%20no%20one%20will%20worry%20a%20bit.&title=DOES%20IT%20MATTER%3F"
+witnesses = ["gutenberg:8930#first=Does%20it%20matter%3F--losing%20your%20legs%3F...", "gutenberg:45199#first=Does%20it%20matter%3F--losing%20your%20legs%3F..."]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "survivors"
+work_id = "siegfried-sassoon/survivors"
+copy = "gutenberg:14757#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&title=SURVIVORS&end=Children%2C%20with%20eyes%20that%20hate%20you%2C%20broken%20and%20mad."
+witnesses = ["gutenberg:8930#first=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain", "gutenberg:45199#first=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "blighters"
+work_id = "siegfried-sassoon/blighters"
+copy = "gutenberg:14757#start=The%20house%20is%20crammed%3A%20tier%20beyond%20tier%20they%20grin&end=To%20mock%20the%20riddled%20corpses%20round%20Bapaume.&title=%22BLIGHTERS%22"
+witnesses = ["gutenberg:45199#first=The%20house%20is%20crammed%3A%20tier%20beyond%20tier%20they%20grin"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "to-any-dead-officer"
+work_id = "siegfried-sassoon/to-any-dead-officer"
+copy = "gutenberg:14757#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=It%27s%20night%2C%20and%20then%20it%27s%20not%20worth%20while%20to%20wake%21%29&title=TO%20ANY%20DEAD%20OFFICER"
+witnesses = ["gutenberg:8930#first=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C", "gutenberg:45199#first=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "the-dug-out"
+work_id = "siegfried-sassoon/the-dug-out"
+copy = "gutenberg:14757#start=Why%20do%20you%20lie%20with%20your%20legs%20ungainly%20huddled%2C&end=And%20when%20you%20sleep%20you%20remind%20me%20of%20the%20dead._&title=THE%20DUG-OUT"
+witnesses = ["gutenberg:45199#first=Why%20do%20you%20lie%20with%20your%20legs%20ungainly%20huddled%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "lamentations"
+work_id = "siegfried-sassoon/lamentations"
+copy = "gutenberg:14757#start=I%20found%20him%20in%20a%20guard-room%20at%20the%20Base.&end=Such%20men%20have%20lost%20all%20patriotic%20feeling.&title=LAMENTATIONS"
+witnesses = ["gutenberg:8930#first=I%20found%20him%20in%20a%20guard-room%20at%20the%20Base.", "gutenberg:45199#first=I%20found%20him%20in%20a%20guard-room%20at%20the%20Base."]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "a-working-party"
+work_id = "siegfried-sassoon/a-working-party"
+copy = "gutenberg:14757#start=Three%20hours%20ago%20he%20blundered%20up%20the%20trench%2C&end=His%20startled%20life%20with%20lead%2C%20and%20all%20went%20out.&title=A%20WORKING%20PARTY"
+witnesses = ["gutenberg:45199#first=Three%20hours%20ago%20he%20blundered%20up%20the%20trench%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "fight-to-a-finish"
+work_id = "siegfried-sassoon/fight-to-a-finish"
+copy = "gutenberg:14757#start=The%20boys%20came%20back.%20Bands%20played%20and%20flags%20were%20flying%2C&end=At%20last%20the%20boys%20had%20found%20a%20cushy%20job.&title=FIGHT%20TO%20A%20FINISH"
+witnesses = ["gutenberg:8930#first=The%20boys%20came%20back.%20Bands%20played%20and%20flags%20were%20flying%2C", "gutenberg:45199#first=The%20boys%20came%20back.%20Bands%20played%20and%20flags%20were%20flying%2C"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "repression-of-war-experience"
+work_id = "siegfried-sassoon/repression-of-war-experience"
+copy = "gutenberg:14757#start=Now%20light%20the%20candles%3B%20one%3B%20two%3B%20there%27s%20a%20moth%3B&end=Who%20wore%20their%20bodies%20out%20with%20nasty%20sins.&title=REPRESSION%20OF%20WAR%20EXPERIENCE"
+witnesses = ["gutenberg:8930#first=Now%20light%20the%20candles%3B%20one%3B%20two%3B%20there%27s%20a%20moth%3B", "gutenberg:45199#first=Now%20light%20the%20candles%3B%20one%3B%20two%3B%20there%27s%20a%20moth%3B"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "banishment"
+work_id = "siegfried-sassoon/banishment"
+copy = "gutenberg:14757#start=I%20am%20banished%20from%20the%20patient%20men%20who%20fight.&end=And%20in%20their%20tortured%20eyes%20I%20stand%20forgiven.&title=BANISHMENT"
+witnesses = ["gutenberg:8930#first=I%20am%20banished%20from%20the%20patient%20men%20who%20fight.", "gutenberg:45199#first=I%20am%20banished%20from%20the%20patient%20men%20who%20fight."]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "siegfried-sassoon"
+slug = "prelude-the-troops"
+work_id = "siegfried-sassoon/prelude-the-troops"
+copy = "gutenberg:14757#start=Dim%2C%20gradual%20thinning%20of%20the%20shapeless%20gloom&end=The%20legions%20who%20have%20suffered%20and%20are%20dust.&title=PRELUDE%3A%20THE%20TROOPS"
+witnesses = ["gutenberg:8930#first=Dim%2C%20gradual%20thinning%20of%20the%20shapeless%20gloom", "gutenberg:45199#first=Dim%2C%20gradual%20thinning%20of%20the%20shapeless%20gloom"]
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, PG #14757"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "salutation"
+work_id = "ezra-pound/salutation"
+copy = "gutenberg:55564#start=O%20generation%20of%20the%20thoroughly%20smug&end=and%20do%20not%20even%20own%20clothing.&title=Salutation"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-encounter"
+work_id = "ezra-pound/the-encounter"
+copy = "gutenberg:55564#start=All%20the%20while%20they%20were%20talking%20the%20new%20morality&end=Of%20a%20Japanese%20paper%20napkin.&title=The%20Encounter"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "alba"
+work_id = "ezra-pound/alba"
+copy = "gutenberg:55564#start=As%20cool%20as%20the%20pale%20wet%20leaves&end=She%20lay%20beside%20me%20in%20the%20dawn.&title=Alba"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "tsai-chih"
+work_id = "ezra-pound/tsai-chih"
+copy = "gutenberg:55564#start=The%20petals%20fall%20in%20the%20fountain%2C&end=Their%20ochre%20clings%20to%20the%20stone.&title=Ts%E2%80%99ai%20Chi%E2%80%99h"
+witnesses = ["gutenberg:50782#first=The%20petals%20fall%20in%20the%20fountain%2C"]
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-coming-of-war-actaeon"
+work_id = "ezra-pound/the-coming-of-war-actaeon"
+copy = "gutenberg:55564#start=An%20image%20of%20Lethe%2C&end=The%20silent%20cort%C3%A8ge.&title=The%20Coming%20of%20War%3A%20Actaeon"
+witnesses = ["gutenberg:65807#first=An%20image%20of%20Lethe%2C"]
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "the-bath-tub"
+work_id = "ezra-pound/the-bath-tub"
+copy = "gutenberg:55564#start=As%20a%20bathtub%20lined%20with%20white%20porcelain%2C&end=O%20my%20much%20praised%20but-not-altogether-satisfactory%20lady.&title=The%20Bath%20Tub"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "ezra-pound"
+slug = "tenzone"
+work_id = "ezra-pound/tenzone"
+copy = "gutenberg:55564#start=Will%20people%20accept%20them%3F&end=in%20the%20darkness.&title=Tenzone"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, PG #55564"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "baby-tortoise"
+work_id = "d-h-lawrence/baby-tortoise"
+copy = "gutenberg:60337#start=The%20first%20day%20to%20heave%20your%20feet%20little%20by%20little%20from%20the%20shell%2C&end=Invincible%20fore-runner.&title=Baby%20tortoise%21"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "pomegranate"
+work_id = "d-h-lawrence/pomegranate"
+copy = "gutenberg:60337#start=You%20tell%20me%20I%20am%20wrong.&end=It%20is%20so%20lovely%2C%20dawn-kaleidoscopic%20within%20the%20crack.&title=POMEGRANATE"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "peach"
+work_id = "d-h-lawrence/peach"
+copy = "gutenberg:60337#start=Would%20you%20like%20to%20throw%20a%20stone%20at%20me%3F&end=Here%2C%20you%20can%20have%20my%20peach%20stone.&title=PEACH"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "fish"
+work_id = "d-h-lawrence/fish"
+copy = "gutenberg:60337#start=Fish%2C%20oh%20Fish%2C&end=And%20in%20the%20end.&title=FISH"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "bare-almond-trees"
+work_id = "d-h-lawrence/bare-almond-trees"
+copy = "gutenberg:60337#start=Wet%20almond-trees%2C%20in%20the%20rain%2C&end=Of%20uneatable%20soft%20green%21&title=BARE%20ALMOND-TREES"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "cypresses"
+work_id = "d-h-lawrence/cypresses"
+copy = "gutenberg:60337#start=Tuscan%20cypresses%2C&end=And%20mechanical%20America%20Montezuma%20still.&occurrence=1&title=CYPRESSES"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "turkey-cock"
+work_id = "d-h-lawrence/turkey-cock"
+copy = "gutenberg:60337#start=You%20ruffled%20black%20blossom%2C&end=Dross-jabot%3F&title=TURKEY-COCK"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "sicilian-cyclamens"
+work_id = "d-h-lawrence/sicilian-cyclamens"
+copy = "gutenberg:60337#start=When%20he%20pushed%20his%20bush%20of%20black%20hair%20off%20his%20brow%3A&end=Erechtheion%20marbles.&title=SICILIAN%20CYCLAMENS"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "tropic"
+work_id = "d-h-lawrence/tropic"
+copy = "gutenberg:60337#start=Sun%2C%20dark%20sun&end=Compared%20to%20the%20flood%20of%20black%20heat%20that%20rolls%20upward%20past%20my%20eyes%3F&title=TROPIC"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "figs"
+work_id = "d-h-lawrence/figs"
+copy = "gutenberg:60337#start=The%20proper%20way%20to%20eat%20a%20fig%2C%20in%20society%2C&end=And%20bursten%20figs%20won%E2%80%99t%20keep%3F&title=FIGS"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #60337"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "cherry-robbers"
+work_id = "d-h-lawrence/cherry-robbers"
+copy = "gutenberg:54058#start=Under%20the%20long%2C%20dark%20boughs%2C%20like%20jewels%20red&end=If%20she%20has%20any%20tears.&title=CHERRY%20ROBBERS"
+witnesses = []
+tier = "standard"
+published = 1913
+pub_evidence = "by 1913: title page of the copy-text edition, PG #54058"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "dog-tired"
+work_id = "d-h-lawrence/dog-tired"
+copy = "gutenberg:54058#start=If%20she%20would%20come%20to%20me%20here%2C&end=This%20ache%20was%20shed.&title=DOG-TIRED"
+witnesses = []
+tier = "standard"
+published = 1913
+pub_evidence = "by 1913: title page of the copy-text edition, PG #54058"
+
+[[poem]]
+poet = "d-h-lawrence"
+slug = "reminder"
+work_id = "d-h-lawrence/reminder"
+copy = "gutenberg:54058#start=Do%20you%20remember&end=Your%20pride%2C%20through%20being%20lonely%3F&title=REMINDER"
+witnesses = ["gutenberg:58992#first=Do%20you%20remember", "gutenberg:65807#first=Do%20you%20remember", "gutenberg:1166#first=Do%20you%20remember"]
+tier = "standard"
+published = 1913
+pub_evidence = "by 1913: title page of the copy-text edition, PG #54058"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "aunt-helen"
+work_id = "t-s-eliot/aunt-helen"
+copy = "wikisource:Prufrock and Other Observations/Aunt Helen@14646179#start=Miss%20Helen%20Slingsby%20was%20my%20maiden%20aunt%2C&end=Who%20had%20always%20been%20so%20careful%20while%20her%20mistress%20lived."
+witnesses = []
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "cousin-nancy"
+work_id = "t-s-eliot/cousin-nancy"
+copy = "wikisource:Prufrock and Other Observations/Cousin Nancy@14646180#start=Miss%20Nancy%20Ellicot&end=The%20army%20of%20unalterable%20law."
+witnesses = []
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "the-boston-evening-transcript"
+work_id = "t-s-eliot/the-boston-evening-transcript"
+copy = "wikisource:Prufrock and Other Observations/The Boston Evening Transcript@14646374#start=The%20readers%20of%20the%20Boston%20Evening%20Transcript&end=And%20I%20say%2C%20%22Cousin%20Harriet%2C%20here%20is%20the%20Boston%20Evening%20Transcript.%22"
+witnesses = []
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "mr-apollinax"
+work_id = "t-s-eliot/mr-apollinax"
+copy = "wikisource:Prufrock and Other Observations/Mr. Apollinax@14646181#start=When%20Mr.%20Apollinax%20visited%20the%20United%20States&end=I%20remember%20a%20slice%20of%20lemon%2C%20and%20a%20bitten%20macaroon."
+witnesses = []
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "whispers-of-immortality"
+work_id = "t-s-eliot/whispers-of-immortality"
+copy = "wikisource:Poems (Eliot, 1920)/Whispers of Immortality@14646069#start=Webster%20was%20much%20possessed%20by%20death&end=To%20keep%20our%20metaphysics%20warm."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "the-hippopotamus"
+work_id = "t-s-eliot/the-hippopotamus"
+copy = "wikisource:Poems (Eliot, 1920)/The Hippopotamus@14646065#start=Similiter%20et%20omnes%20revereantur%20Diaconos%2C%20ut%20mandatum%20Jesu%20Christi%3B%20et%20Episcopum%2C%20ut%20Jesum%20Christum%2C%20existentem%20filium%20Patris%3B%20Presbyteros%20autem%2C%20ut%20concilium%20Dei%20et%20conjunctionem%20Apostolorum.%20Sine%20his%20Ecclesia%20non%20vocatur%3B%20de%20quibus%20suadeo%20vos%20sic%20habeo.&end=Wrapt%20in%20the%20old%20miasmal%20mist."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)"
+
+[[poem]]
+poet = "t-s-eliot"
+slug = "burbank-with-a-baedeker-bleistein-with-a-cigar"
+work_id = "t-s-eliot/burbank-with-a-baedeker-bleistein-with-a-cigar"
+copy = "wikisource:Poems (Eliot, 1920)/Burbank with a Baedeker: Bleistein with a Cigar@14644828#start=Tra-la-la-la-la-la-laire%E2%80%94nil%20nisi%20divinum%20stabile%20est%3B%20caetera%20fumus%E2%80%94the%20gondola%20stopped%2C%20the%20old%20palace%20was%20there%2C%20how%20charming%20its%20grey%20and%20pink%E2%80%94goats%20and%20monkeys%2C%20with%20such%20hair%20too%21%E2%80%94so%20the%20countess%20passed%20on%20until%20she%20came%20through%20the%20little%20park%2C%20where%20Niobe%20presented%20her%20with%20a%20cabinet%2C%20and%20so%20departed.&end=Time%27s%20ruins%2C%20and%20the%20seven%20laws."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "disabled"
+work_id = "wilfred-owen/disabled"
+copy = "wikisource:Poems by Wilfred Owen/Disabled@3741125#start=He%20sat%20in%20a%20wheeled%20chair%2C%20waiting%20for%20dark%2C&end=And%20put%20him%20into%20bed%3F%20Why%20don%27t%20they%20come%3F"
+witnesses = ["gutenberg:1034#first=He%20sat%20in%20a%20wheeled%20chair%2C%20waiting%20for%20dark%2C"]
+tier = "first-500-life70"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "strange-meeting"
+work_id = "wilfred-owen/strange-meeting"
+copy = "wikisource:Poems by Wilfred Owen/Strange Meeting@15076884#start=It%20seemed%20that%20out%20of%20the%20battle%20I%20escaped&end=Let%20us%20sleep%20now%20.%20.%20.%22"
+span_ok = "the 1920 edition prints the editor's note on the unfinished poem, an earlier draft ('Another Version') and an alternative line after the poem's last line; they are not the poem"
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "a-terre"
+work_id = "wilfred-owen/a-terre"
+copy = "wikisource:Poems by Wilfred Owen/A Terre@3741111#start=Sit%20on%20the%20bed%3B%20I%27m%20blind%2C%20and%20three%20parts%20shell.&end=To%20do%20without%20what%20blood%20remained%20these%20wounds."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "arms-and-the-boy"
+work_id = "wilfred-owen/arms-and-the-boy"
+copy = "wikisource:Poems by Wilfred Owen/Arms and the Boy@3740822#start=Let%20the%20boy%20try%20along%20this%20bayonet-blade&end=Nor%20antlers%20through%20the%20thickness%20of%20his%20curls."
+witnesses = []
+tier = "first-500-life70"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "mental-cases"
+work_id = "wilfred-owen/mental-cases"
+copy = "wikisource:Poems by Wilfred Owen/Mental Cases@3741144#start=Who%20are%20these%3F%20Why%20sit%20they%20here%20in%20twilight%3F&end=Pawing%20us%20who%20dealt%20them%20war%20and%20madness."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "parable-of-the-old-men-and-the-young"
+work_id = "wilfred-owen/parable-of-the-old-men-and-the-young"
+copy = "wikisource:Poems by Wilfred Owen/Parable of the Old Men and the Young@10339790#start=So%20Abram%20rose%2C%20and%20clave%20the%20wood%2C%20and%20went%2C&end=But%20the%20old%20man%20would%20not%20so%2C%20but%20slew%20his%20son.%20.%20.%20."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "apologia-pro-poemate-meo"
+work_id = "wilfred-owen/apologia-pro-poemate-meo"
+copy = "wikisource:Poems by Wilfred Owen/Apologia pro Poemate Meo@3741128#start=I%2C%20too%2C%20saw%20God%20through%20mud%2C%E2%80%94&end=Your%20tears%3A%20You%20are%20not%20worth%20their%20merriment."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "s-i-w"
+work_id = "wilfred-owen/s-i-w"
+copy = "wikisource:Poems by Wilfred Owen/S. I. W.@3741154#start=%22I%20will%20to%20the%20King%2C&end=And%20truthfully%20wrote%20the%20Mother%2C%20%22Tim%20died%20smiling.%22"
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "the-dead-beat"
+work_id = "wilfred-owen/the-dead-beat"
+copy = "wikisource:Poems by Wilfred Owen/The Dead-Beat@3741150#start=He%20dropped%2C%E2%80%94more%20sullenly%20than%20wearily%2C&end=%22That%20scum%20you%20sent%20last%20night%20soon%20died.%20Hooray%21%22"
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "the-chances"
+work_id = "wilfred-owen/the-chances"
+copy = "wikisource:Poems by Wilfred Owen/The Chances@3741148#start=I%20mind%20as%20%27ow%20the%20night%20before%20that%20show&end=The%20ruddy%20lot%20all%20rolled%20in%20one.%20Jim%27s%20mad."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "smile-smile-smile"
+work_id = "wilfred-owen/smile-smile-smile"
+copy = "wikisource:Poems by Wilfred Owen/Smile, Smile, Smile@3741203#start=Head%20to%20limp%20head%2C%20the%20sunk-eyed%20wounded%20scanned&end=Say%3A%20How%20they%20smile%21%20They%27re%20happy%20now%2C%20poor%20things."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "conscious"
+work_id = "wilfred-owen/conscious"
+copy = "wikisource:Poems by Wilfred Owen/Conscious@3741202#start=His%20fingers%20wake%2C%20and%20flutter%20up%20the%20bed.&end=No%20time%20to%20dream%2C%20and%20ask%E2%80%94he%20knows%20not%20what."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "the-show"
+work_id = "wilfred-owen/the-show"
+copy = "wikisource:Poems by Wilfred Owen/The Show@13720803#start=My%20soul%20looked%20down%20from%20a%20vague%20height%20with%20Death%2C&end=And%20the%20fresh-severed%20head%20of%20it%2C%20my%20head."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wilfred-owen"
+slug = "wild-with-all-regrets"
+work_id = "wilfred-owen/wild-with-all-regrets"
+copy = "wikisource:Poems by Wilfred Owen/Wild with all Regrets@3793970#start=To%20Siegfried%20Sassoon&end=To%20do%20without%20what%20blood%20remained%20me%20from%20my%20wound."
+witnesses = []
+tier = "standard"
+published = 1920
+pub_evidence = "by 1920: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)"
+span_ok = "dedication line printed under the title, not part of the verse"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "domination-of-black"
+work_id = "wallace-stevens/domination-of-black"
+copy = "wikisource:Harmonium (Stevens)/Domination of Black@13706817#start=At%20night%2C%20by%20the%20fire%2C&end=And%20I%20remembered%20the%20cry%20of%20the%20peacocks.&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "infanta-marina"
+work_id = "wallace-stevens/infanta-marina"
+copy = "wikisource:Harmonium (Stevens)/Infanta Marina@13706796#start=Her%20terrace%20was%20the%20sand&end=And%20uttered%20their%20subsiding%20sound."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "the-worms-at-heavens-gate"
+work_id = "wallace-stevens/the-worms-at-heavens-gate"
+copy = "wikisource:Harmonium (Stevens)/The Worms at Heaven's Gate@13723377#start=Out%20of%20the%20tomb%2C%20we%20bring%20Badroulbadour%2C&end=Out%20of%20the%20tomb%20we%20bring%20Badroulbadour."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "a-high-toned-old-christian-woman"
+work_id = "wallace-stevens/a-high-toned-old-christian-woman"
+copy = "wikisource:Harmonium (Stevens)/A High-Toned Old Christian Woman@13724194#start=Poetry%20is%20the%20supreme%20fiction%2C%20madame.&end=Wink%20as%20they%20will.%20Wink%20most%20when%20widows%20wince."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "to-the-one-of-fictive-music"
+work_id = "wallace-stevens/to-the-one-of-fictive-music"
+copy = "wikisource:Harmonium (Stevens)/To the One of Fictive Music@13726152#start=Sister%20and%20mother%20and%20diviner%20love%2C&end=The%20imagination%20that%20we%20spurned%20and%20crave."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "hibiscus-on-the-sleeping-shores"
+work_id = "wallace-stevens/hibiscus-on-the-sleeping-shores"
+copy = "wikisource:Harmonium (Stevens)/Hibiscus on the Sleeping Shores@13722863#start=I%20say%20now%2C%20Fernando%2C%20that%20on%20that%20day&end=And%20roamed%20there%20all%20the%20stupid%20afternoon."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "gubbinal"
+work_id = "wallace-stevens/gubbinal"
+copy = "wikisource:Harmonium (Stevens)/Gubbinal@13726149#start=That%20strange%20flower%2C%20the%20sun%2C&end=And%20the%20people%20are%20sad.&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "wallace-stevens"
+slug = "the-paltry-nude-starts-on-a-spring-voyage"
+work_id = "wallace-stevens/the-paltry-nude-starts-on-a-spring-voyage"
+copy = "wikisource:Harmonium (Stevens)/The Paltry Nude Starts on a Spring Voyage@13706540#start=But%20not%20on%20a%20shell%2C%20she%20starts%2C&end=Upon%20her%20irretrievable%20way."
+witnesses = []
+tier = "standard"
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "aunt-sues-stories"
+work_id = "langston-hughes/aunt-sues-stories"
+copy = "wikisource:The Weary Blues (collection)/Aunt Sue's Stories@14864350#start=Aunt%20Sue%20has%20a%20head%20full%20of%20stories.&end=Listening%20to%20Aunt%20Sue%27s%20stories."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "cabaret"
+work_id = "langston-hughes/cabaret"
+copy = "wikisource:The Weary Blues (collection)/Cabaret@14864353#start=Does%20a%20jazz-band%20ever%20sob%3F&end=When%20the%20little%20dawn%20was%20grey."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "harlem-night-song"
+work_id = "langston-hughes/harlem-night-song"
+copy = "wikisource:The Weary Blues (collection)/Harlem Night Song@14864363#start=Come%2C&end=Singing.&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "lenox-avenue-midnight"
+work_id = "langston-hughes/lenox-avenue-midnight"
+copy = "wikisource:The Weary Blues (collection)/Lenox Avenue: Midnight@14864368#start=The%20rhythm%20of%20life&end=And%20the%20gods%20are%20laughing%20at%20us."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "suicides-note"
+work_id = "langston-hughes/suicides-note"
+copy = "wikisource:The Weary Blues (collection)/Suicide's Note@14887844#start=The%20calm%2C&end=Asked%20me%20for%20a%20kiss."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "the-south"
+work_id = "langston-hughes/the-south"
+copy = "wikisource:The Weary Blues (collection)/The South@14864406#start=The%20lazy%2C%20laughing%20South&end=May%20escape%20the%20spell%20of%20the%20South."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "danse-africaine"
+work_id = "langston-hughes/danse-africaine"
+copy = "wikisource:The Weary Blues (collection)/Danse Africaine@14864356#start=The%20low%20beating%20of%20the%20tom-toms%2C&end=Stirs%20your%20blood.&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "fantasy-in-purple"
+work_id = "langston-hughes/fantasy-in-purple"
+copy = "wikisource:The Weary Blues (collection)/Fantasy in Purple@14887744#start=Beat%20the%20drums%20of%20tragedy%20for%20me.&end=where%20I%20go."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "when-sue-wears-red"
+work_id = "langston-hughes/when-sue-wears-red"
+copy = "wikisource:The Weary Blues (collection)/When Sue Wears Red@14864415#start=When%20Susanna%20Jones%20wears%20red&end=Jesus%21&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "song-for-a-banjo-dance"
+work_id = "langston-hughes/song-for-a-banjo-dance"
+copy = "wikisource:The Weary Blues (collection)/Song for a Banjo Dance@14864398#start=Shake%20your%20brown%20feet%2C%20honey%2C&end=Might%20never%20rise%20no%20mo%27.&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "to-midnight-nan-at-leroys"
+work_id = "langston-hughes/to-midnight-nan-at-leroys"
+copy = "wikisource:The Weary Blues (collection)/To Midnight Nan at Leroy's@14864409#start=Strut%20and%20wiggle%2C&end=Be%20your%20man.&occurrence=1"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "langston-hughes"
+slug = "the-dream-keeper"
+work_id = "langston-hughes/the-dream-keeper"
+copy = "wikisource:The Weary Blues (collection)/The Dream Keeper@14864403#start=Bring%20me%20all%20of%20your%20dreams%2C&end=Of%20the%20world."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "cliff-klingenhagen"
+work_id = "edwin-arlington-robinson/cliff-klingenhagen"
+copy = "wikisource:The Children of the Night (1921)/Cliff Klingenhagen@9671133#start=Cliff%20Klingenhagen%20had%20me%20in%20to%20dine&end=As%20happy%20as%20Cliff%20Klingenhagen%20is."
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "john-evereldown"
+work_id = "edwin-arlington-robinson/john-evereldown"
+copy = "wikisource:The Children of the Night (1921)/John Evereldown@11248664#start=%22Where%20are%20you%20going%20to-night%2C%20to-night%2C%E2%80%94&end=And%20that%27s%20why%20I%27m%20going%20to%20Tilbury%20Town.%22"
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "aaron-stark"
+work_id = "edwin-arlington-robinson/aaron-stark"
+copy = "wikisource:The Children of the Night (1921)/Aaron Stark@11250183#start=Withal%20a%20meagre%20man%20was%20Aaron%20Stark%2C%E2%80%94&end=And%20then%20%28and%20only%20then%29%20did%20Aaron%20laugh."
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "credo"
+work_id = "edwin-arlington-robinson/credo"
+copy = "wikisource:The Children of the Night (1921)/Credo@11250589#start=I%20cannot%20find%20my%20way%3A%20there%20is%20no%20star&end=I%20feel%20the%20coming%20glory%20of%20the%20Light%21"
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "edwin-arlington-robinson"
+slug = "calvary"
+work_id = "edwin-arlington-robinson/calvary"
+copy = "wikisource:The Children of the Night (1921)/Calvary@11248766#start=Friendless%20and%20faint%2C%20with%20martyred%20steps%20and%20slow%2C&end=Are%20we%20to%20keep%20Christ%20writhing%20on%20the%20cross%21"
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "i-hear-america-singing"
+work_id = "walt-whitman/i-hear-america-singing"
+copy = "wikisource:Leaves of Grass (1882)/Inscriptions/I Hear America Singing@15820627#start=I%20hear%20America%20singing%2C%20the%20varied%20carols%20I%20hear%2C&end=Singing%20with%20open%20mouths%20their%20strong%20melodious%20songs."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "when-i-heard-the-learnd-astronomer"
+work_id = "walt-whitman/when-i-heard-the-learnd-astronomer"
+copy = "wikisource:Leaves of Grass (1882)/By the Roadside/When I Heard the Learn'd Astronomer@10396431#start=When%20I%20heard%20the%20learn%27d%20astronomer%2C&end=Look%27d%20up%20in%20perfect%20silence%20at%20the%20stars."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "i-sit-and-look-out"
+work_id = "walt-whitman/i-sit-and-look-out"
+copy = "wikisource:Leaves of Grass (1882)/By the Roadside/I Sit and Look Out@15794740#start=I%20sit%20and%20look%20out%20upon%20all%20the%20sorrows%20of%20the%20world%2C%20and%20upon%20all%20oppression%20and%20shame%2C&end=See%2C%20hear%2C%20and%20am%20silent."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "the-dalliance-of-the-eagles"
+work_id = "walt-whitman/the-dalliance-of-the-eagles"
+copy = "wikisource:Leaves of Grass (1882)/By the Roadside/The Dalliance of the Eagles@10396472#start=Skirting%20the%20river%20road%2C%20%28my%20forenoon%20walk%2C%20my%20rest%2C%29&end=She%20hers%2C%20he%20his%2C%20pursuing."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "o-me-o-life"
+work_id = "walt-whitman/o-me-o-life"
+copy = "wikisource:Leaves of Grass (1882)/By the Roadside/O Me! O Life!@10396457#start=O%20me%21%20O%20life%21%20of%20the%20questions%20of%20these%20recurring%2C&end=That%20the%20powerful%20play%20goes%20on%2C%20and%20you%20may%20contribute%20a%20verse."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "out-of-the-cradle-endlessly-rocking"
+work_id = "walt-whitman/out-of-the-cradle-endlessly-rocking"
+copy = "wikisource:Leaves of Grass (1882)/Sea-Drift/Out of the Cradle Endlessly Rocking@15821353#start=Out%20of%20the%20cradle%20endlessly%20rocking%2C&end=The%20sea%20whisper%27d%20me."
+witnesses = []
+tier = "first-500"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "beat-beat-drums"
+work_id = "walt-whitman/beat-beat-drums"
+copy = "wikisource:Leaves of Grass (1882)/Drum-Taps/Beat! Beat! Drums!@15822260#start=Beat%21%20beat%21%20drums%21%E2%80%94blow%21%20bugles%21%20blow%21&end=So%20strong%20you%20thump%20O%20terrible%20drums%E2%80%94so%20loud%20you%20bugles%20blow.&occurrence=1"
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "cavalry-crossing-a-ford"
+work_id = "walt-whitman/cavalry-crossing-a-ford"
+copy = "wikisource:Leaves of Grass (1882)/Drum-Taps/Cavalry Crossing a Ford@15822325#start=A%20line%20in%20long%20array%20where%20they%20wind%20betwixt%20green%20islands%2C&end=The%20guidon%20flags%20flutter%20gayly%20in%20the%20wind."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "dirge-for-two-veterans"
+work_id = "walt-whitman/dirge-for-two-veterans"
+copy = "wikisource:Leaves of Grass (1882)/Drum-Taps/Dirge for Two Veterans@15822393#start=The%20last%20sunbeam&end=My%20heart%20gives%20you%20love."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "come-up-from-the-fields-father"
+work_id = "walt-whitman/come-up-from-the-fields-father"
+copy = "wikisource:Leaves of Grass (1882)/Drum-Taps/Come Up from the Fields Father@15822342#start=Come%20up%20from%20the%20fields%20father%2C%20here%27s%20a%20letter%20from%20our%20Pete%2C&end=To%20follow%2C%20to%20seek%2C%20to%20be%20with%20her%20dear%20dead%20son."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "pioneers-o-pioneers"
+work_id = "walt-whitman/pioneers-o-pioneers"
+copy = "wikisource:Leaves of Grass (1882)/Birds of Passage/Pioneers! O Pioneers!@9850101#start=Come%20my%20tan-faced%20children%2C&end=Pioneers%21%20O%20pioneers%21&end_occurrence=26"
+witnesses = []
+tier = "first-500"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "a-clear-midnight"
+work_id = "walt-whitman/a-clear-midnight"
+copy = "wikisource:Leaves of Grass (1882)/From Noon to Starry Night/A Clear Midnight@15822780#start=This%20is%20thy%20hour%20O%20Soul%2C%20thy%20free%20flight%20into%20the%20wordless%2C&end=Night%2C%20sleep%2C%20death%20and%20the%20stars."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "mannahatta"
+work_id = "walt-whitman/mannahatta"
+copy = "wikisource:Leaves of Grass (1882)/From Noon to Starry Night/Mannahatta@15832182#start=I%20was%20asking%20for%20something%20specific%20and%20perfect%20for%20my%20city%2C&end=City%20nested%20in%20bays%21%20my%20city%21"
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "to-a-locomotive-in-winter"
+work_id = "walt-whitman/to-a-locomotive-in-winter"
+copy = "wikisource:Leaves of Grass (1882)/From Noon to Starry Night/To A Locomotive in Winter@15822731#start=Thee%20for%20my%20recitative%2C&end=To%20the%20free%20skies%20unpent%20and%20glad%20and%20strong."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "facing-west-from-californias-shores"
+work_id = "walt-whitman/facing-west-from-californias-shores"
+copy = "wikisource:Leaves of Grass (1882)/Children of Adam/Facing West from California's Shores@7032359#start=Facing%20west%20from%20California%27s%20shores%2C&end=And%20why%20is%20it%20yet%20unfound%3F%29"
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "there-was-a-child-went-forth"
+work_id = "walt-whitman/there-was-a-child-went-forth"
+copy = "wikisource:Leaves of Grass (1882)/Autumn Rivulets/There was a Child Went Forth@15822508#start=There%20was%20a%20child%20went%20forth%20every%20day%2C&end=These%20became%20part%20of%20that%20child%20who%20went%20forth%20every%20day%2C%20and%20who%20now%20goes%2C%20and%20will%20always%20go%20forth%20every%20day."
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "walt-whitman"
+slug = "miracles"
+work_id = "walt-whitman/miracles"
+copy = "wikisource:Leaves of Grass (1882)/Autumn Rivulets/Miracles@15822566#start=Why%2C%20who%20makes%20much%20of%20a%20miracle%3F&end=What%20stranger%20miracles%20are%20there%3F"
+witnesses = []
+tier = "standard"
+published = 1882
+pub_evidence = "by 1882: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "i-taste-a-liquor-never-brewed"
+work_id = "emily-dickinson/i-taste-a-liquor-never-brewed"
+copy = "wikisource:Poems (Dickinson)/I taste a liquor never brewed@13818941#start=XX.&end=Leaning%20against%20the%20sun%21"
+witnesses = []
+tier = "first-500"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "safe-in-their-alabaster-chambers"
+work_id = "emily-dickinson/safe-in-their-alabaster-chambers"
+copy = "wikisource:Poems (Dickinson)/Safe in their alabaster chambers@13820237#start=IV.&end=Soundless%20as%20dots%20on%20a%20disk%20of%20snow."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "i-died-for-beauty-but-was-scarce"
+work_id = "emily-dickinson/i-died-for-beauty-but-was-scarce"
+copy = "wikisource:Poems (Dickinson)/I died for beauty, but was scarce@13820284#start=X.&end=And%20covered%20up%20our%20names."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "if-i-can-stop-one-heart-from-breaking"
+work_id = "emily-dickinson/if-i-can-stop-one-heart-from-breaking"
+copy = "wikisource:Poems (Dickinson)/If I can stop one heart from breaking@13820589#start=VI.&end=I%20shall%20not%20live%20in%20vain."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "a-book"
+work_id = "emily-dickinson/a-book"
+copy = "wikisource:Poems (Dickinson)/A Book@15378103#start=HE%20ate%20and%20drank%20the%20precious%20words%2C&end=A%20loosened%20spirit%20brings%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "i-never-saw-a-moor"
+work_id = "emily-dickinson/i-never-saw-a-moor"
+copy = "wikisource:Poems (Dickinson)/I never saw a moor@13820321#start=I%20never%20saw%20a%20moor%2C&end=As%20if%20the%20chart%20were%20given."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "much-madness-is-divinest-sense"
+work_id = "emily-dickinson/much-madness-is-divinest-sense"
+copy = "wikisource:Poems (Dickinson)/Much madness is divinest sense@13818901#start=XI.&end=And%20handled%20with%20a%20chain."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "theres-a-certain-slant-of-light"
+work_id = "emily-dickinson/theres-a-certain-slant-of-light"
+copy = "wikisource:Poems (Dickinson)/There's a certain slant of light@13819542#start=There%27s%20a%20certain%20slant%20of%20light%2C&end=On%20the%20look%20of%20death."
+witnesses = []
+tier = "first-500"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-brain-within-its-groove"
+work_id = "emily-dickinson/the-brain-within-its-groove"
+copy = "wikisource:Poems (Dickinson)/The brain within its groove@13792138#start=The%20brain%20within%20its%20groove&end=And%20blotted%20out%20the%20mills%21&occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-bustle-in-a-house"
+work_id = "emily-dickinson/the-bustle-in-a-house"
+copy = "wikisource:Poems (Dickinson)/The bustle in a house@13820343#start=The%20bustle%20in%20a%20house&end=Until%20eternity.&occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "a-wounded-deer-leaps-highest"
+work_id = "emily-dickinson/a-wounded-deer-leaps-highest"
+copy = "wikisource:Poems (Dickinson)/A wounded deer leaps highest@13820588#start=A%20wounded%20deer%20leaps%20highest%2C&end=And%20%22You%27re%20hurt%22%20exclaim%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-lonely-house"
+work_id = "emily-dickinson/the-lonely-house"
+copy = "wikisource:Poems (Dickinson)/The Lonely House@13818917#start=I%20know%20some%20lonely%20houses%20off%20the%20road&end=Fancy%20the%20sunrise%20left%20the%20door%20ajar%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "presentiment-is-that-long-shadow"
+work_id = "emily-dickinson/presentiment-is-that-long-shadow"
+copy = "wikisource:Poems (Dickinson)/Presentiment is that long shadow@13819394#start=Presentiment%20is%20that%20long%20shadow%20on%20the%20lawn&end=That%20darkness%20is%20about%20to%20pass."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-funeral"
+work_id = "emily-dickinson/the-funeral"
+copy = "wikisource:Poems (Dickinson)/The Funeral@15378051#start=That%20short%2C%20potential%20stir&end=Had%20he%20the%20power%20to%20spurn%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-grass"
+work_id = "emily-dickinson/the-grass"
+copy = "wikisource:Poems (Dickinson)/The Grass@15378061#start=THE%20grass%20so%20little%20has%20to%20do%2C%E2%80%94&end=I%20wish%20I%20were%20the%20hay%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-secret"
+work_id = "emily-dickinson/the-secret"
+copy = "wikisource:Poems (Dickinson)/The Secret@15378115#start=Some%20things%20that%20fly%20there%20be%2C%E2%80%94&end=How%20still%20the%20riddle%20lies%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-sea-of-sunset"
+work_id = "emily-dickinson/the-sea-of-sunset"
+copy = "wikisource:Poems (Dickinson)/The Sea of Sunset@13819332#start=This%20is%20the%20land%20the%20sunset%20washes%2C&end=Dip%2C%20and%20vanish%20with%20fairy%20sails."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-wind"
+work_id = "emily-dickinson/the-wind"
+copy = "wikisource:Poems (Dickinson)/The Wind@15378056#start=Of%20all%20the%20sounds%20despatched%20abroad%2C&end=In%20seamless%20company."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "the-hemlock"
+work_id = "emily-dickinson/the-hemlock"
+copy = "wikisource:Poems (Dickinson)/The Hemlock@13819499#start=I%20think%20the%20hemlock%20likes%20to%20stand&end=And%20Dnieper%20wrestlers%20run."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "almost"
+work_id = "emily-dickinson/almost"
+copy = "wikisource:Poems (Dickinson)/Almost!@13820584#start=Within%20my%20reach%21&end=That%20passed%2C%20an%20hour%20ago."
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "emily-dickinson"
+slug = "suspense"
+work_id = "emily-dickinson/suspense"
+copy = "wikisource:Poems (Dickinson)/Suspense@15378097#start=Elysium%20is%20as%20far%20as%20to&end=The%20opening%20of%20a%20door%21"
+witnesses = []
+tier = "standard"
+published = 1890
+pub_evidence = "by 1890: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "i-am-the-people-the-mob"
+work_id = "carl-sandburg/i-am-the-people-the-mob"
+copy = "wikisource:Chicago Poems/I Am the People, the Mob@10101704#start=I%20am%20the%20people%E2%80%94the%20mob%E2%80%94the%20crowd%E2%80%94the%20mass.&end=The%20mob%E2%80%94the%20crowd%E2%80%94the%20mass%E2%80%94will%20arrive%20then."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "fish-crier"
+work_id = "carl-sandburg/fish-crier"
+copy = "wikisource:Chicago Poems/Fish Crier@10083642#start=I%20know%20a%20Jew%20fish%20crier%20down%20on%20Maxwell%20Street%20with%20a%20voice%20like%20a%20north%20wind%20blowing%20over%20corn%20stubble%20in%20January.&end=His%20face%20is%20that%20of%20a%20man%20terribly%20glad%20to%20be%20selling%20fish%2C%20terribly%20glad%20that%20God%20made%20fish%2C%20and%20customers%20to%20whom%20he%20may%20call%20his%20wares%20from%20a%20pushcart."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "halsted-street-car"
+work_id = "carl-sandburg/halsted-street-car"
+copy = "wikisource:Chicago Poems/Halsted Street Car@10077360#start=Come%20you%2C%20cartoonists%2C&end=Empty%20of%20dreams."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "buttons"
+work_id = "carl-sandburg/buttons"
+copy = "wikisource:Chicago Poems/Buttons@10099954#start=I%20have%20been%20watching%20the%20war%20map%20slammed%20up%20for%20advertising%20in%20front%20of%20the%20newspaper%20office.&end=Who%20would%20guess%20what%20it%20cost%20to%20move%20two%20buttons%20one%20inch%20on%20the%20war%20map%20here%20in%20front%20of%20the%20newspaper%20office%20where%20the%20freckle-faced%20young%20man%20is%20laughing%20to%20us%3F"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "limited"
+work_id = "carl-sandburg/limited"
+copy = "wikisource:Chicago Poems/Limited@10088001#start=I%20am%20riding%20on%20a%20limited%20express%2C%20one%20of%20the%20crack%20trains%20of%20the%20nation.&end=I%20ask%20a%20man%20in%20the%20smoker%20where%20he%20is%20going%20and%20he%20answers%3A%20%22Omaha.%22"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "gone"
+work_id = "carl-sandburg/gone"
+copy = "wikisource:Chicago Poems/Gone@10101659#start=Everybody%20loved%20Chick%20Lorimer%20in%20our%20town.&end=Nobody%20knows%20where%20she%E2%80%99s%20gone."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "child-of-the-romans"
+work_id = "carl-sandburg/child-of-the-romans"
+copy = "wikisource:Chicago Poems/Child of the Romans@10083937#start=The%20dago%20shovelman%20sits%20by%20the%20railroad%20track&end=Standing%20slender%20on%20the%20tables%20in%20the%20dining%20cars."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "under-a-telephone-pole"
+work_id = "carl-sandburg/under-a-telephone-pole"
+copy = "wikisource:Chicago Poems/Under a Telephone Pole@10101703#start=I%20am%20a%20copper%20wire%20slung%20in%20the%20air%2C&end=A%20copper%20wire."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "mamie"
+work_id = "carl-sandburg/mamie"
+copy = "wikisource:Chicago Poems/Mamie@12882508#start=Mamie%20beat%20her%20head%20against%20the%20bars%20of%20a%20little%20Indiana%20town%20and%20dreamed%20of%20romance%20and%20big%20things%20off%20somewhere%20the%20way%20the%20railroad%20trains%20all%20ran.&end=that%20never%20go%20smash."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "jan-kubelik"
+work_id = "carl-sandburg/jan-kubelik"
+copy = "wikisource:Chicago Poems/Jan Kubelik@10099936#start=Your%20bow%20swept%20over%20a%20string%2C%20and%20a%20long%20low%20note%20quivered%20to%20the%20air.&end=%28All%20the%20girls%20in%20Bohemia%20are%20laughing%20on%20a%20Sunday%20afternoon%20in%20the%20hills%20with%20their%20lovers.%29"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "cripple"
+work_id = "carl-sandburg/cripple"
+copy = "wikisource:Chicago Poems/Cripple@10087988#start=Once%20when%20I%20saw%20a%20cripple&end=The%20clear%20silent%20processionals%20of%20stars."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "dynamiter"
+work_id = "carl-sandburg/dynamiter"
+copy = "wikisource:Chicago Poems/Dynamiter@10088008#start=I%20sat%20with%20a%20dynamiter%20at%20supper%20in%20a%20German%20saloon%20eating%20steak%20and%20onions.&end=Only%20I%20always%20remember%20him%20as%20a%20lover%20of%20life%2C%20a%20lover%20of%20children%2C%20a%20lover%20of%20all%20free%2C%20reckless%20laughter%20everywhere%E2%80%94lover%20of%20red%20hearts%20and%20red%20blood%20the%20world%20over."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "mill-doors"
+work_id = "carl-sandburg/mill-doors"
+copy = "wikisource:Chicago Poems/Mill-Doors@10077362#start=You%20never%20come%20back.&end=You%20never%20come%20back.&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "carl-sandburg"
+slug = "skyscraper"
+work_id = "carl-sandburg/skyscraper"
+copy = "wikisource:Chicago Poems/Skyscraper@10088166#start=By%20day%20the%20skyscraper%20looms%20in%20the%20smoke%20and%20sun%20and%20has%20a%20soul.&end=By%20night%20the%20skyscraper%20looms%20in%20the%20smoke%20and%20the%20stars%20and%20has%20a%20soul."
+witnesses = []
+tier = "standard"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)"
+

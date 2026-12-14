@@ -1,0 +1,37 @@
+{
+ "poem": "alfred-tennyson/in-memoriam-106",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:In Memoriam (Tennyson)/Canto 106@11748293#start=I%20will%20not%20shut%20me%20from%20my%20kind%2C&end=Whatever%20wisdom%20sleep%20with%20thee.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11748293&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3130f9e0d9e49c65968181181d2c40f5be201ecd4f78bcc75924132d65e7b9bc",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/alfred-tennyson/in-memoriam-106.1.ws.html",
+  "source": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "edition": "Alfred Tennyson, In Memoriam (London, Edward Moxon, 1850)",
+  "edition_year": 1850,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:In_memoriam_(IA_inmemoriam00tennrich).pdf&oldid=11762772 (Index page fields; scan of the title page linked there)",
+  "family": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "CVI",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:In memoriam (IA inmemoriam00tennrich).pdf/186"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=In+Memoriam+%28Tennyson%29%2FCanto+106&oldid=11748293"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

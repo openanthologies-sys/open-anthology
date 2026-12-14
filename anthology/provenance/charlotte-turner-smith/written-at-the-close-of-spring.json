@@ -1,0 +1,38 @@
+{
+ "poem": "charlotte-turner-smith/written-at-the-close-of-spring",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Elegiac Sonnets, and Other Poems, Volume 1, The Ninth Edition/Sonnet II@10276264#start=THE%20garlands%20fade%20that%20Spring%20so%20lately%20wove%2C&end=Ah%21%20why%20has%20happiness%E2%80%94%E2%80%94no%20second%20Spring%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10276264&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "029090c70cf19b5e6519f2c90e69687484194fbff250191267a9ac47cc737d9e",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charlotte-turner-smith/written-at-the-close-of-spring.1.ws.html",
+  "source": "ws:Elegiac Sonnets 1.pdf",
+  "edition": "Charlotte Turner Smith, Elegiac Sonnets, and Other Poems, vol. I. (London, T. Cadell, Jun. and W. Davies, 1800)",
+  "edition_year": 1800,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Elegiac_Sonnets_1.pdf&oldid=14856243 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Elegiac Sonnets 1.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Written at the Close of Spring",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Elegiac Sonnets 1.pdf/22"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Elegiac+Sonnets%2C+and+Other+Poems%2C+Volume+1%2C+The+Ninth+Edition%2FSonnet+II&oldid=10276264"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

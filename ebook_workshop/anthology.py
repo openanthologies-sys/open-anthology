@@ -82,6 +82,10 @@ def load(root: Path, territory: str = "life70", selection: Path | None = None) -
     territory = rights.canonical_territory(territory)
     config = tomllib.loads((root / "book.toml").read_text(encoding="utf-8"))
     sel = tomllib.loads(selection.read_text(encoding="utf-8")) if selection else {}
+    # a selection may widen or narrow its filter for one territory (`[territories.life70.include]`)
+    sel_t = sel.get("territories", {}).get(territory, {})
+    if sel_t.get("include"):
+        sel = {**sel, "include": {**sel.get("include", {}), **sel_t["include"]}}
     for key in ("title", "subtitle", "slug", "description"):
         if key in sel:
             config[key] = sel[key]
@@ -116,6 +120,9 @@ def load(root: Path, territory: str = "life70", selection: Path | None = None) -
                 poet=poet.slug,
             )
             ok, reason = rights.allowed(territory, poem.published, poet.died, as_of, work=work, traps=traps)
+            held = next((h for h in config.get("held_editions", []) if h["match"] in poem.edition), None)
+            if ok and held:
+                ok, reason = False, f"copy-text edition held by the owner: {held['reason']}"
             if ok and not poem.pub_evidence.strip():
                 # a year must come from a source (a Wikidata P577, a title page): owner, 2026-12
                 ok, reason = False, "publication year has no pub_evidence"
@@ -161,9 +168,9 @@ def _indent_class(line: Line) -> str:
 def render_poem(poem: Poem) -> str:
     out = [
         f'<section class="poem" id="{poem.anchor}" epub:type="z3998:poem">',
-        f'<h3 class="poem-title">{inline(poem.title)}</h3>',
+        f'<h3 class="poem-title">{inline(poem.display_title)}</h3>',
     ]
-    if poem.excerpt_of and poem.excerpt_of == poem.title:  # a passage with no section label of its own
+    if poem.excerpt_of and (poem.excerpt_of == poem.title or poem.labelled_excerpt):  # title names the work
         out.append('<p class="excerpt-of">an excerpt</p>')
     elif poem.excerpt_of:
         out.append(f'<p class="excerpt-of">from <i>{inline(poem.excerpt_of)}</i></p>')
@@ -330,14 +337,14 @@ def build(anth: Anthology, out_dir: Path) -> Path:
                 TocEntry(
                     poet.name,
                     poet.file,
-                    [TocEntry(p.title, f"{poet.file}#{p.anchor}") for p in poet.poems],
+                    [TocEntry(p.display_title.replace("_", ""), f"{poet.file}#{p.anchor}") for p in poet.poems],
                 )
             )
         toc.append(part_entry)
 
     # Indexes
     first_lines = [(p.first_line, poet.name, f"{poet.file}#{p.anchor}") for poet in anth.poets for p in poet.poems]
-    titles = [(p.title, poet.name, f"{poet.file}#{p.anchor}") for poet in anth.poets for p in poet.poems]
+    titles = [(p.display_title, poet.name, f"{poet.file}#{p.anchor}") for poet in anth.poets for p in poet.poems]
     poet_idx = [(poet.sort_name, poet.dates, poet.file) for poet in anth.poets]
     for ident, href, label, entries in (
         ("idx-first", "index-first-lines.xhtml", "Index of First Lines", first_lines),
@@ -359,7 +366,7 @@ def build(anth: Anthology, out_dir: Path) -> Path:
     for poet in anth.poets:
         src.append(f'<h4>{escape(poet.name)}</h4>')
         for p in poet.poems:
-            bits = [f"<i>{inline(p.title)}</i>"]
+            bits = [f"<i>{inline(p.display_title)}</i>"]
             if p.edition or p.source:
                 bits.append(inline(p.edition or p.source))
             bits.append(f"Level {p.verified}" if p.verified else '<span class="unverified">[text not yet verified]</span>')

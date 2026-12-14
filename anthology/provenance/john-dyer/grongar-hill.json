@@ -1,0 +1,45 @@
+{
+ "poem": "john-dyer/grongar-hill",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poems of John Dyer/Grongar Hill@10444320#start=Silent%20Nymph%21%20with%20curious%20eye%2C&end=Within%20the%20groves%20of%20Grongar%20Hill.&title=GRONGAR%20HILL",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10444320&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bd9d15e371da76f13c92a896c15a0c0b3b0e00bd981ed67e9b0b93430f2a3081",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-dyer/grongar-hill.1.ws.html",
+  "source": "ws:The Poems of John Dyer (1903).djvu",
+  "edition": "John Dyer, The Poems of John Dyer, ed. Edward Thomas (London, T. F. Unwin, 1903)",
+  "edition_year": 1903,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Poems_of_John_Dyer_(1903).djvu&oldid=16114409 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Poems of John Dyer (1903).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Grongar Hill",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Poems of John Dyer (1903).djvu/21",
+   "Page:The Poems of John Dyer (1903).djvu/22",
+   "Page:The Poems of John Dyer (1903).djvu/23",
+   "Page:The Poems of John Dyer (1903).djvu/24",
+   "Page:The Poems of John Dyer (1903).djvu/25"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poems+of+John+Dyer%2FGrongar+Hill&oldid=10444320"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "poem": "t-s-eliot/sweeney-among-the-nightingales",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Eliot, 1920)/Sweeney Among the Nightingales@14646076#start=%E1%BD%A4%CE%BC%CE%BF%CE%B9%2C%20%CF%80%CE%AD%CF%80%CE%BB%CE%B7%CE%B3%CE%BC%CE%B1%CE%B9%20%CE%BA%CE%B1%CE%B9%CF%81%CE%AF%CE%B1%CE%BD%20%CF%80%CE%BB%CE%B7%CE%B3%E1%BD%B4%CE%BD%20%E1%BC%94%CF%83%CF%89.&end=To%20stain%20the%20stiff%20dishonoured%20shroud.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14646076&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "dfc152d357e4e185048cc54e067725c2123cf40a9be287dfc0f012534fae5429",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/t-s-eliot/sweeney-among-the-nightingales.1.ws.html",
+  "source": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "edition": "T. S. Eliot, Poems (New York, Alfred A. Knopf, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)",
+  "family": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Sweeney Among the Nightingales",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:T. S. Eliot - Poems, 1920.djvu/35",
+   "Page:T. S. Eliot - Poems, 1920.djvu/36"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Eliot%2C+1920%29%2FSweeney+Among+the+Nightingales&oldid=14646076"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:1567#first=Apeneck%20Sweeney%20spreads%20his%20knees",
+   "error": "PG #1567: no poem starting like 'Apeneck Sweeney spreads his knees'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

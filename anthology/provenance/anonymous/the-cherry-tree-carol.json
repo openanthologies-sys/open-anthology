@@ -1,0 +1,181 @@
+{
+ "poem": "anonymous/the-cherry-tree-carol",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christened.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/the-cherry-tree-carol.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Cherry-Tree Carol",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
+   "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
+   "excerpt": "sources/excerpts/anonymous/the-cherry-tree-carol.2.pg.txt",
+   "source": "pg:44593",
+   "edition": "",
+   "family": "pg:44593",
+   "independent": true,
+   "lines": [
+    69,
+    61
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 24,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "18:most->so",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "most",
+     "witness": "so",
+     "copy_text": "With words most unkind:",
+     "witness_text": "With words so unkind,",
+     "status": "drafted"
+    },
+    {
+     "key": "20:got->brought",
+     "copy_line": 20,
+     "witness_line": 20,
+     "copy": "got",
+     "witness": "brought",
+     "copy_text": "That got thee with child.’",
+     "witness_text": "That brought thee with child.’",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->‘O eat your cherries, Mary, O eat your cherries now; O eat your cherries, Mary, That grow upon the bough.’",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "‘O eat your cherries, Mary, O eat your cherries now; O eat your cherries, Mary, That grow upon the bough.’",
+     "copy_text": "And be not cast down.’",
+     "witness_text": "‘O eat your cherries, Mary,",
+     "status": "drafted"
+    },
+    {
+     "key": "37:Then Mary took her babe, And sat him on her knee, Saying, ‘My dear son, tell me What this world will be.’ ‘O I shall be as dead, mother, As the stones in the wall; O the stones in the streets, mother, Shall mourn for me all. ‘Upon Easter-day, mother, My uprising shall be; O the sun and the moon, mother, Shall both rise with me.’->ii",
+     "copy_line": 37,
+     "witness_line": 41,
+     "copy": "Then Mary took her babe, And sat him on her knee, Saying, ‘My dear son, tell me What this world will be.’ ‘O I shall be as dead, mother, As the stones in the wall; O the stones in the streets, mother, Shall mourn for me all. ‘Upon Easter-day, mother, My uprising shall be; O the sun and the moon, mother, Shall both rise with me.’",
+     "witness": "ii",
+     "copy_text": "Then Mary took her babe,",
+     "witness_text": "_ii_",
+     "status": "drafted"
+    },
+    {
+     "key": "61:wear->were",
+     "copy_line": 61,
+     "witness_line": 53,
+     "copy": "wear",
+     "witness": "were",
+     "copy_text": "As wear babies all.",
+     "witness_text": "As were babies all.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "difference": "18:most->so",
+   "category": "variant",
+   "copy": "most",
+   "witness_reading": "so",
+   "copy_text": "With words most unkind:",
+   "witness_text": "With words so unkind,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "difference": "20:got->brought",
+   "category": "variant",
+   "copy": "got",
+   "witness_reading": "brought",
+   "copy_text": "That got thee with child.’",
+   "witness_text": "That brought thee with child.’",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "difference": "None:->‘O eat your cherries, Mary, O eat your cherries now; O eat your cherries, Mary, That grow upon the bough.’",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "‘O eat your cherries, Mary, O eat your cherries now; O eat your cherries, Mary, That grow upon the bough.’",
+   "copy_text": "And be not cast down.’",
+   "witness_text": "‘O eat your cherries, Mary,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "difference": "37:Then Mary took her babe, And sat him on her knee, Saying, ‘My dear son, tell me What this world will be.’ ‘O I shall be as dead, mother, As the stones in the wall; O the stones in the streets, mother, Shall mourn for me all. ‘Upon Easter-day, mother, My uprising shall be; O the sun and the moon, mother, Shall both rise with me.’->ii",
+   "category": "variant",
+   "copy": "Then Mary took her babe, And sat him on her knee, Saying, ‘My dear son, tell me What this world will be.’ ‘O I shall be as dead, mother, As the stones in the wall; O the stones in the streets, mother, Shall mourn for me all. ‘Upon Easter-day, mother, My uprising shall be; O the sun and the moon, mother, Shall both rise with me.’",
+   "witness_reading": "ii",
+   "copy_text": "Then Mary took her babe,",
+   "witness_text": "_ii_",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christen%C3%A8d.",
+   "difference": "61:wear->were",
+   "category": "spelling",
+   "copy": "wear",
+   "witness_reading": "were",
+   "copy_text": "As wear babies all.",
+   "witness_text": "As were babies all.",
+   "proposal": "copy",
+   "reason": "spelling only: 'wear' in the copy-text edition, 'were' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

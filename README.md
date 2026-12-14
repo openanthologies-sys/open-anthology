@@ -1,8 +1,10 @@
 # ebook-workshop
 
 **Download (EPUB, private working drafts):**
-- **[An Open Anthology of Poetry in English](dist/open-anthology-500-us.epub)**: US edition, 343 poems by 151 poets
-  ([life+70 variant](dist/open-anthology-500-life70.epub), 307 poems)
+- **[An Open Anthology of Poetry in English](dist/open-anthology-500-us.epub)**: US edition, 500 poems by 228 poets
+  ([life+70 variant](dist/open-anthology-500-life70.epub), 500 poems)
+- **[An Open Anthology of Poetry in English, full](dist/open-anthology-us.epub)**: every poem in the anthology, US edition,
+  1053 poems by 229 poets ([life+70 variant](dist/open-anthology-life70.epub), 913 poems)
 - **[One Hundred Essays](dist/one-hundred-essays-us.epub)**: US edition, 106 works by 102 authors
 
 Tools for processing and creating Kindle-ready ebooks. The first project is

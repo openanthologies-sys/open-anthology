@@ -1,0 +1,40 @@
+{
+ "poem": "wallace-stevens/to-the-one-of-fictive-music",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/To the One of Fictive Music@13726152#start=Sister%20and%20mother%20and%20diviner%20love%2C&end=The%20imagination%20that%20we%20spurned%20and%20crave.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13726152&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e6ab2eecae644fcf281bf2a686e7b70513a02c860a9e8db5445dd5716185c7a6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wallace-stevens/to-the-one-of-fictive-music.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "To the One of Fictive Music",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/127",
+   "Page:Harmonium - Wallace Stevens.djvu/128"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FTo+the+One+of+Fictive+Music&oldid=13726152"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

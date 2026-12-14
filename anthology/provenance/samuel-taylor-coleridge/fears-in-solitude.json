@@ -1,0 +1,57 @@
+{
+ "poem": "samuel-taylor-coleridge/fears-in-solitude",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sibylline Leaves (Coleridge)/Fears in Solitude@10272760#start=Written%20in%20April%201798%2C%20during%20the%20Alarm%20of%20an%20Invasion.&end=April%2028th%2C%201798.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10272760&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e714b1f3ef7632e30249668db43ce691a512541656289e2e7938c5289f88b038",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/fears-in-solitude.1.ws.html",
+  "source": "ws:Sibylline Leaves (Coleridge).djvu",
+  "edition": "Samuel Taylor Coleridge, Sibylline Leaves: a collection of poems (London, Rest Fenner, 1817)",
+  "edition_year": 1817,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sibylline_Leaves_(Coleridge).djvu&oldid=11215874 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sibylline Leaves (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Fears in Solitude",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Sibylline Leaves (Coleridge).djvu/86",
+   "Page:Sibylline Leaves (Coleridge).djvu/87",
+   "Page:Sibylline Leaves (Coleridge).djvu/88",
+   "Page:Sibylline Leaves (Coleridge).djvu/89",
+   "Page:Sibylline Leaves (Coleridge).djvu/90",
+   "Page:Sibylline Leaves (Coleridge).djvu/91",
+   "Page:Sibylline Leaves (Coleridge).djvu/92",
+   "Page:Sibylline Leaves (Coleridge).djvu/93",
+   "Page:Sibylline Leaves (Coleridge).djvu/94",
+   "Page:Sibylline Leaves (Coleridge).djvu/95",
+   "Page:Sibylline Leaves (Coleridge).djvu/96"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sibylline+Leaves+%28Coleridge%29%2FFears+in+Solitude&oldid=10272760"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

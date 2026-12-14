@@ -1,0 +1,169 @@
+{
+ "poem": "john-milton/paradise-lost-book-12",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Paradise Lost (1890)/Book 12@8897288#start=So%20spake%20our%20mother%20Eve%2C%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8897288&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "462954c39aaf07c3204135edba8fbcc54a890bb0f530abeaae85270ce486e81d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-milton/paradise-lost-book-12.1.ws.html",
+  "source": "ws:Paradise lost by Milton, John.djvu",
+  "edition": "John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Paradise_lost_by_Milton,_John.djvu&oldid=16435685 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Paradise lost by Milton, John.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Book XII",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 623,
+   "after": 0
+  },
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Paradise lost by Milton, John.djvu/428",
+   "Page:Paradise lost by Milton, John.djvu/429"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+12&oldid=8897288"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:26#start=So%20spake%20our%20mother%20Eve%3B%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/26/26-0.txt",
+   "sha256": "8ca3f3e3ad7f1e1f3672df538f0a10b93601b2f55a01d97be0561b52971a9e80",
+   "excerpt": "sources/excerpts/john-milton/paradise-lost-book-12.2.pg.txt",
+   "source": "pg:26",
+   "edition": "",
+   "family": "pg:26",
+   "independent": true,
+   "lines": [
+    26,
+    26
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 10,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "8:round->ground",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "round",
+     "witness": "ground",
+     "copy_text": "And gathers round fast at the laborer’s heel,",
+     "witness_text": "And gathers ground fast at the labourer’s heel",
+     "status": "drafted"
+    },
+    {
+     "key": "8:laborer’s->labourer’s",
+     "copy_line": 8,
+     "witness_line": 8,
+     "copy": "laborer’s",
+     "witness": "labourer’s",
+     "copy_text": "And gathers round fast at the laborer’s heel,",
+     "witness_text": "And gathers ground fast at the labourer’s heel",
+     "status": "accepted"
+    },
+    {
+     "key": "10:banished->brandished",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "banished",
+     "witness": "brandished",
+     "copy_text": "The banished sword of God before them blazed,",
+     "witness_text": "The brandished sword of God before them blazed,",
+     "status": "drafted"
+    },
+    {
+     "key": "24:Province->Providence",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "Province",
+     "witness": "Providence",
+     "copy_text": "Their place of rest, and Province their guide.",
+     "witness_text": "Their place of rest, and Providence their guide:",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:26#start=So%20spake%20our%20mother%20Eve%3B%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+   "difference": "8:round->ground",
+   "category": "variant",
+   "copy": "round",
+   "witness_reading": "ground",
+   "copy_text": "And gathers round fast at the laborer’s heel,",
+   "witness_text": "And gathers ground fast at the labourer’s heel",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/428",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:26#start=So%20spake%20our%20mother%20Eve%3B%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+   "difference": "8:laborer’s->labourer’s",
+   "category": "spelling",
+   "copy": "laborer’s",
+   "witness_reading": "labourer’s",
+   "copy_text": "And gathers round fast at the laborer’s heel,",
+   "witness_text": "And gathers ground fast at the labourer’s heel",
+   "proposal": "copy",
+   "reason": "spelling only: 'laborer’s' in the copy-text edition, 'labourer’s' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/428",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=So%20spake%20our%20mother%20Eve%3B%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+   "difference": "10:banished->brandished",
+   "category": "variant",
+   "copy": "banished",
+   "witness_reading": "brandished",
+   "copy_text": "The banished sword of God before them blazed,",
+   "witness_text": "The brandished sword of God before them blazed,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/428",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:26#start=So%20spake%20our%20mother%20Eve%3B%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way.",
+   "difference": "24:Province->Providence",
+   "category": "variant",
+   "copy": "Province",
+   "witness_reading": "Providence",
+   "copy_text": "Their place of rest, and Province their guide.",
+   "witness_text": "Their place of rest, and Providence their guide:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/429",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "poem": "samuel-taylor-coleridge/lewti",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Sibylline Leaves (Coleridge)/Lewti@10361954#start=At%20midnight%20by%20the%20stream%20I%20roved%2C&end=To-morrow%20Lewti%20may%20be%20kind.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10361954&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "647371f4cf93442c82b5641d806e05c148fc427bdbaf6ff94584674bb94674c3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-taylor-coleridge/lewti.1.ws.html",
+  "source": "ws:Sibylline Leaves (Coleridge).djvu",
+  "edition": "Samuel Taylor Coleridge, Sibylline Leaves: a collection of poems (London, Rest Fenner, 1817)",
+  "edition_year": 1817,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Sibylline_Leaves_(Coleridge).djvu&oldid=11215874 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Sibylline Leaves (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Lewti",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Sibylline Leaves (Coleridge).djvu/146",
+   "Page:Sibylline Leaves (Coleridge).djvu/147",
+   "Page:Sibylline Leaves (Coleridge).djvu/148",
+   "Page:Sibylline Leaves (Coleridge).djvu/149"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Sibylline+Leaves+%28Coleridge%29%2FLewti&oldid=10361954"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

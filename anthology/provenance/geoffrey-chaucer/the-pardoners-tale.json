@@ -1,0 +1,34 @@
+{
+ "poem": "geoffrey-chaucer/the-pardoners-tale",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:22120#start=In%20Flaundres%20whylom%20was%20a%20companye&end=Anon%20they%20kiste%2C%20and%20riden%20forth%20hir%20weye.%20%20%20%20%20%20%20%20%20%20%20%20%5BT.%2012902.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/1/2/22120/22120-0.txt",
+  "sha256": "3aa3693310b6ee37b1d214bf07b86fde55af2b74a714eb591030e93805482349",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/geoffrey-chaucer/the-pardoners-tale.1.pg.txt",
+  "source": "pg:22120",
+  "edition": "Geoffrey Chaucer, Chaucer's Works, Volume 4 — The Canterbury Tales, ed. Walter W. Skeat (1900)",
+  "edition_year": 1900,
+  "edition_evidence": "PG #22120 transcribed title page (lines copied): HENRY FROWDE, M.A. / M DCCCC",
+  "family": "pg:22120",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net Revised by Richard Tonsing.')",
+  "title": "The Pardoner's Tale",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 1,
+   "after": 1
+  }
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Jonathan Ingram, Keith Edkins and the Online Distributed Proofreading Team at http://www.pgdp.net Revised by Richard Tonsing.')",
+  "not level 2: no independent witness"
+ ]
+}

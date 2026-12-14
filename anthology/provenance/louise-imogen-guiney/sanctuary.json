@@ -1,0 +1,30 @@
+{
+ "poem": "louise-imogen-guiney/sanctuary",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:54719#start=HIGH%20above%20hate%20I%20dwell%3A&end=Float%20less%20than%20April%20fog%20below%20our%20hermitage.&title=_Sanctuary_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/4/7/1/54719/54719-0.txt",
+  "sha256": "60bf20f85df7e3108e0e8d9b81285ba334d788c3e05a7fa691735524e76f6e43",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/louise-imogen-guiney/sanctuary.1.pg.txt",
+  "source": "pg:54719",
+  "edition": "Louise Imogen Guiney, Happy Ending: The Collected Lyrics of Louise Imogen Guiney (1909)",
+  "edition_year": 1909,
+  "edition_evidence": "PG #54719 transcribed title page (lines copied): HAPPY ENDING / BOSTON AND NEW YORK: 1909",
+  "family": "pg:54719",
+  "proofread": "Distributed Proofreaders (PG file credits: \"Produced by Emmy, Linda Cantoni, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive). This project is dedicated with love to Emmy's memory. [credit in the superseded file old/54719-8.txt]\")",
+  "title": "Sanctuary",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: \"Produced by Emmy, Linda Cantoni, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive). This project is dedicated with love to Emmy's memory. [credit in the superseded file old/54719-8.txt]\")",
+  "not level 2: no independent witness"
+ ]
+}

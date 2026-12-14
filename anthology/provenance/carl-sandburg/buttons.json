@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/buttons",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Buttons@10099954#start=I%20have%20been%20watching%20the%20war%20map%20slammed%20up%20for%20advertising%20in%20front%20of%20the%20newspaper%20office.&end=Who%20would%20guess%20what%20it%20cost%20to%20move%20two%20buttons%20one%20inch%20on%20the%20war%20map%20here%20in%20front%20of%20the%20newspaper%20office%20where%20the%20freckle-faced%20young%20man%20is%20laughing%20to%20us%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10099954&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "59ab7e2a8a226210b3ff810f72e1d4c53a8cd57d5e57bc9227171656cfea48d3",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/buttons.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Buttons",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/110"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FButtons&oldid=10099954"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

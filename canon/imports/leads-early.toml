@@ -1,0 +1,636 @@
+# Leads 1.1 (docs/selection-leads.md): best-known poems of poets already in the book; copy-text locators built by code from the cached sources; tier first-500.
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/ode-on-solitude"
+slug = "ode-on-solitude"
+copy = "gutenberg:9800#start=Happy%20the%20man%20whose%20wish%20and%20care&end=Tell%20where%20I%20lie.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2020&title=ODE%20ON%20SOLITUDE"
+witnesses = ["gutenberg:19221#first=Happy%20the%20man%20whose%20wish%20and%20care", "gutenberg:2621#first=Happy%20the%20man%20whose%20wish%20and%20care"]
+tier = "first-500"
+published = 1906
+pub_evidence = "by 1906: title page of the copy-text edition, PG #9800 (title page lines in its edition record)"
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/epistle-to-dr-arbuthnot"
+slug = "epistle-to-dr-arbuthnot"
+copy = "gutenberg:9413#start=_P_.%20Shut%2C%20shut%20the%20door%2C%20good%20John%21%5B94%5D%20fatigued%2C%20I%20said%2C&end=Thus%20far%20was%20right%2C%20the%20rest%20belongs%20to%20Heaven.&title=EPISTLE%20TO%20DR%20ARBUTHNOT%3B"
+witnesses = []
+tier = "first-500"
+published = 1856
+pub_evidence = "by 1856: title page of the copy-text edition, PG #9413 (title page lines in its edition record)"
+span_ok = "the verse-like lines before the start are the author's prose Advertisement to the poem"
+
+[[poem]]
+poet = "alexander-pope"
+work_id = "alexander-pope/the-dunciad"
+slug = "the-dunciad"
+title = "Book IV"
+title_evidence = "the section label (Book the Fourth) printed in the copy-text"
+copy = "gutenberg:9601#start=In%20vain%2C%20in%20vain%2C--the%20all-composing%20hour&end=And%20universal%20darkness%20buries%20all."
+witnesses = []
+tier = "first-500"
+published = 1856
+pub_evidence = "by 1856: title page of the copy-text edition, PG #9601 (title page lines in its edition record)"
+excerpt_of = "The Dunciad"
+excerpt_evidence = "PG #9601 Gilfillan 1856 vol. 2, Dunciad Book IV, ll. 627-656 (line numbers printed 630, 640, 650); the same close in PG #9800"
+first_line_number = 627
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/merciles-beaute"
+slug = "merciles-beaute"
+title = "Merciles Beaute"
+title_evidence = "heading in the copy-text (XI. MERCILES BEAUTE: A TRIPLE ROUNDEL)"
+copy = "gutenberg:43089#start=Your%20y%C3%ABn%20two%20wol%20slee%20me%20sodenly%2C&end=_Sin%20I%20am%20free%2C%20I%20counte%20him%20not%20a%20bene._%20%20%20%20%20%20%20%20%20%2039"
+witnesses = ["gutenberg:66619#first=Your%20eyen%20two%20wol%20slee%20me%20sodenly%2C"]
+tier = "standard"
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #43089 (title page lines in its edition record)"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/to-rosemounde"
+slug = "to-rosemounde"
+title = "To Rosemounde"
+title_evidence = "heading in the copy-text (XII. TO ROSEMOUNDE. A BALADE)"
+copy = "gutenberg:43089#start=Madame%2C%20ye%20ben%20of%20al%20beaut%C3%A8%20shryne&end=Thoghe%20ye%20to%20me%20ne%20do%20no%20daliaunce.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%2024"
+witnesses = []
+tier = "standard"
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #43089 (title page lines in its edition record)"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/truth"
+slug = "truth"
+title = "Truth"
+title_evidence = "heading in the copy-text (XIII. TRUTH. BALADE DE BON CONSEYL)"
+copy = "gutenberg:43089#start=Flee%20fro%20the%20prees%2C%20and%20dwelle%20with%20sothfastnesse%2C&end=And%20trouthe%20shal%20delivere%2C%20hit%20is%20no%20drede.%20%20%20%20%20%20%20%20%20%2028"
+witnesses = []
+tier = "standard"
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #43089 (title page lines in its edition record)"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/gentilesse"
+slug = "gentilesse"
+title = "Gentilesse"
+title_evidence = "heading in the copy-text (XIV. GENTILESSE)"
+copy = "gutenberg:43089#start=The%20firste%20stok%2C%20fader%20of%20gentilesse--&end=Al%20were%20he%20mytre%2C%20croune%2C%20or%20diademe.&end_occurrence=3"
+witnesses = []
+tier = "standard"
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #43089 (title page lines in its edition record)"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/complaint-to-his-purse"
+slug = "complaint-to-his-purse"
+title = "The Complaint of Chaucer to His Purse"
+title_evidence = "heading in the copy-text (XIX. THE COMPLEINT OF CHAUCER TO HIS EMPTY PURSE)"
+copy = "gutenberg:43089#start=To%20you%2C%20my%20purse%2C%20and%20to%20non%20other%20wight&end=Have%20minde%20up-on%20my%20supplicacioun%21"
+witnesses = []
+tier = "standard"
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #43089 (title page lines in its edition record)"
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/the-nun-priests-tale"
+slug = "the-nun-priests-tale"
+title = "The Nun's Priest's Tale"
+title_evidence = "heading in the copy-text (THE NONNE PREESTES TALE)"
+copy = "gutenberg:22120#start=A%20povre%20widwe%2C%20somdel%20stope%20in%20age%2C&end=And%20bringe%20us%20to%20his%20heighe%20blisse.%20Amen."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #22120 (title page lines in its edition record)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "PG #22120 Skeat vol. 4: Nonne Preestes Tale, Group B ll. 4011-4636 (whole tale)"
+first_line_number = 4011
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/the-argument-of-his-book"
+slug = "the-argument-of-his-book"
+copy = "gutenberg:22421#start=I%20sing%20of%20brooks%2C%20of%20blossoms%2C%20birds%20and%20bowers%2C&end=Of%20heaven%2C%20and%20hope%20to%20have%20it%20after%20all.&title=1.%20THE%20ARGUMENT%20OF%20HIS%20BOOK."
+witnesses = []
+tier = "standard"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/corinnas-going-a-maying"
+slug = "corinnas-going-a-maying"
+copy = "gutenberg:22421#start=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn&end=Come%2C%20my%20Corinna%2C%20come%2C%20let%27s%20go%20a-Maying.&title=178.%20CORINNA%27S%20GOING%20A-MAYING."
+witnesses = ["gutenberg:2621#first=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn", "gutenberg:66619#first=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn"]
+tier = "first-500"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/upon-julias-clothes"
+slug = "upon-julias-clothes"
+copy = "gutenberg:22421#start=Whenas%20in%20silks%20my%20Julia%20goes%2C&end=O%20how%20that%20glittering%20taketh%20me%21&title=779.%20UPON%20JULIA%27S%20CLOTHES."
+witnesses = ["gutenberg:2620#first=Whenas%20in%20silks%20my%20Julia%20goes%2C", "gutenberg:66619#first=Whenas%20in%20silks%20my%20Julia%20goes%2C"]
+tier = "first-500"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/cherry-ripe"
+slug = "cherry-ripe"
+copy = "gutenberg:22421#start=Cherry-ripe%2C%20ripe%2C%20ripe%2C%20I%20cry%2C&end=All%20the%20year%20where%20cherries%20grow.&title=53.%20CHERRY-RIPE."
+witnesses = ["gutenberg:66619#first=Cherry-ripe%2C%20ripe%2C%20ripe%2C%20I%20cry%2C"]
+tier = "standard"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/the-night-piece-to-julia"
+slug = "the-night-piece-to-julia"
+copy = "gutenberg:22421#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%27ll%20pour%20into%20thee.&title=619.%20THE%20NIGHT-PIECE%2C%20TO%20JULIA."
+witnesses = ["gutenberg:2620#first=Her%20eyes%20the%20glow-worm%20lend%20thee%2C", "gutenberg:66619#first=Her%20eyes%20the%20glow-worm%20lend%20thee%2C"]
+tier = "first-500"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-meadows"
+slug = "to-meadows"
+copy = "gutenberg:22421#start=Ye%20have%20been%20fresh%20and%20green%2C&end=Your%20poor%20estates%2C%20alone.&title=274.%20TO%20MEADOWS."
+witnesses = ["gutenberg:2621#first=Ye%20have%20been%20fresh%20and%20green%2C", "gutenberg:66619#first=Ye%20have%20been%20fresh%20and%20green%2C"]
+tier = "first-500"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/the-mad-maids-song"
+slug = "the-mad-maids-song"
+copy = "gutenberg:22421#start=Good-morrow%20to%20the%20day%20so%20fair%2C&end=That%20I%20shall%20never%20find%20him.&title=412.%20THE%20MAD%20MAID%27S%20SONG."
+witnesses = ["gutenberg:66619#first=Good-morrow%20to%20the%20day%20so%20fair%2C"]
+tier = "standard"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-the-willow-tree"
+slug = "to-the-willow-tree"
+copy = "gutenberg:22421#start=Thou%20art%20to%20all%20lost%20love%20the%20best%2C&end=Come%20to%20weep%20out%20the%20night.&title=262.%20TO%20THE%20WILLOW-TREE."
+witnesses = ["gutenberg:2621#first=Thou%20art%20to%20all%20lost%20love%20the%20best%2C", "gutenberg:66619#first=Thou%20art%20to%20all%20lost%20love%20the%20best%2C"]
+tier = "standard"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "robert-herrick"
+work_id = "robert-herrick/to-music-to-becalm-his-fever"
+slug = "to-music-to-becalm-his-fever"
+copy = "gutenberg:22421#start=Charm%20me%20asleep%20and%20melt%20me%20so&end=For%20heaven.&title=227.%20TO%20MUSIC%2C%20TO%20BECALM%20HIS%20FEVER."
+witnesses = ["gutenberg:66619#first=Charm%20me%20asleep%20and%20melt%20me%20so"]
+tier = "standard"
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #22421 (title page lines in its edition record)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-flea"
+slug = "the-flea"
+copy = "se:john-donne_poetry#the-flea?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-canonization"
+slug = "the-canonization"
+copy = "se:john-donne_poetry#the-canonization?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+wikidata = "Q7721214"
+tier = "first-500"
+published = 1633
+pub_evidence = "wikidata:Q7721214 P577"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-sun-rising"
+slug = "the-sun-rising"
+copy = "se:john-donne_poetry#the-sun-rising?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+wikidata = "Q25212782"
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/a-valediction-forbidding-mourning"
+slug = "a-valediction-forbidding-mourning"
+copy = "se:john-donne_poetry#a-valediction-forbidding-mourning?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+wikidata = "Q719327"
+tier = "first-500"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/a-nocturnal-upon-st-lucys-day"
+slug = "a-nocturnal-upon-st-lucys-day"
+copy = "se:john-donne_poetry#a-nocturnal-upon-st-lucys-day-being-the-shortest-day?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-ecstasy"
+slug = "the-ecstasy"
+copy = "se:john-donne_poetry#the-ecstacy?file=text/songs-and-sonnets.xhtml"
+witnesses = ["gutenberg:66619#first=Where%2C%20like%20a%20pillow%20on%20a%20bed%2C"]
+wikidata = "Q19085632"
+tier = "first-500"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/the-relic"
+slug = "the-relic"
+copy = "se:john-donne_poetry#the-relic?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/air-and-angels"
+slug = "air-and-angels"
+copy = "se:john-donne_poetry#air-and-angels?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/a-valediction-of-weeping"
+slug = "a-valediction-of-weeping"
+copy = "se:john-donne_poetry#a-valediction-of-weeping?file=text/songs-and-sonnets.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/to-his-mistress-going-to-bed"
+slug = "to-his-mistress-going-to-bed"
+copy = "se:john-donne_poetry#elegy-19?file=text/elegies.xhtml"
+witnesses = []
+wikidata = "Q719290"
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/holy-sonnet-14"
+slug = "holy-sonnet-14"
+title = "Holy Sonnet XIV"
+title_evidence = "Holy Sonnets, number XIV in the copy-text (SE heading 'XIV')"
+copy = "se:john-donne_poetry#holy-sonnet-14?file=text/divine-poems.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/holy-sonnet-7"
+slug = "holy-sonnet-7"
+title = "Holy Sonnet VII"
+title_evidence = "Holy Sonnets, number VII in the copy-text (SE heading 'VII')"
+copy = "se:john-donne_poetry#holy-sonnet-7?file=text/divine-poems.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/good-friday-1613-riding-westward"
+slug = "good-friday-1613-riding-westward"
+copy = "se:john-donne_poetry#good-friday-1613-riding-westward?file=text/divine-poems.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-donne"
+work_id = "john-donne/hymn-to-god-my-god-in-my-sickness"
+slug = "hymn-to-god-my-god-in-my-sickness"
+copy = "se:john-donne_poetry#hymn-to-god-my-god-in-my-sickness?file=text/divine-poems.xhtml"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/viii"
+slug = "sonnet-73"
+title = "Sonnet 73"
+title_evidence = "Wikidata Q3490581 label"
+copy = "se:william-shakespeare_poetry#sonnet-73?file=text/sonnets.xhtml"
+witnesses = []
+wikidata = "Q3490581"
+tier = "first-500"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q3490581)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/sonnet-130"
+slug = "sonnet-130"
+title = "Sonnet 130"
+title_evidence = "Wikidata Q602470 label"
+copy = "se:william-shakespeare_poetry#sonnet-130?file=text/sonnets.xhtml"
+witnesses = ["gutenberg:2620#first=My%20mistress%27%20eyes%20are%20nothing%20like%20the%20sun%3B"]
+wikidata = "Q602470"
+tier = "first-500"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q602470)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/sonnet-55"
+slug = "sonnet-55"
+title = "Sonnet 55"
+title_evidence = "Wikidata Q544513 label"
+copy = "se:william-shakespeare_poetry#sonnet-55?file=text/sonnets.xhtml"
+witnesses = []
+wikidata = "Q544513"
+tier = "standard"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q544513)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/revolutions"
+slug = "sonnet-60"
+title = "Sonnet 60"
+title_evidence = "Wikidata Q3081689 label"
+copy = "se:william-shakespeare_poetry#sonnet-60?file=text/sonnets.xhtml"
+witnesses = []
+wikidata = "Q3081689"
+tier = "first-500"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q3081689)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/sonnet-65"
+slug = "sonnet-65"
+title = "Sonnet 65"
+title_evidence = "Wikidata Q3490570 label"
+copy = "se:william-shakespeare_poetry#sonnet-65?file=text/sonnets.xhtml"
+witnesses = ["gutenberg:19221#first=Since%20brass%2C%20nor%20stone%2C%20nor%20earth%2C%20nor%20boundless%20sea"]
+wikidata = "Q3490570"
+tier = "standard"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q3490570)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/sonnet-138"
+slug = "sonnet-138"
+title = "Sonnet 138"
+title_evidence = "Wikidata Q661997 label"
+copy = "se:william-shakespeare_poetry#sonnet-138?file=text/sonnets.xhtml"
+witnesses = []
+wikidata = "Q661997"
+tier = "standard"
+published = 1609
+pub_evidence = "wikidata:Q662550 P577 (P361 of Q661997)"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/ode-on-a-distant-prospect-of-eton-college"
+slug = "ode-on-a-distant-prospect-of-eton-college"
+copy = "se:thomas-gray_poetry#ode-on-a-distant-prospect-of-eton-college?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=Ye%20distant%20spires%2C%20ye%20antique%20towers"]
+wikidata = "Q65059444"
+tier = "first-500"
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata, date 1891; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/the-bard"
+slug = "the-bard"
+copy = "se:thomas-gray_poetry#the-bard?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=Ruin%20seize%20thee%2C%20ruthless%20King%21"]
+wikidata = "Q10381165"
+tier = "first-500"
+published = 1757
+pub_evidence = "wikidata:Q10381165 P577"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/the-progress-of-poesy"
+slug = "the-progress-of-poesy"
+copy = "se:thomas-gray_poetry#the-progress-of-poesy?file=text/poetry.xhtml"
+witnesses = ["gutenberg:66619#first=Awake%2C%20%C3%86olian%20lyre%2C%20awake%2C", "gutenberg:19221#first=Awake%2C%20Aeolian%20lyre%2C%20awake"]
+tier = "first-500"
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata, date 1891; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/hymn-to-adversity"
+slug = "hymn-to-adversity"
+copy = "se:thomas-gray_poetry#hymn-to-adversity?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=Daughter%20of%20Jove%2C%20relentless%20power"]
+tier = "standard"
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata, date 1891; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "thomas-gray"
+work_id = "thomas-gray/ode-on-the-spring"
+slug = "ode-on-the-spring"
+copy = "se:thomas-gray_poetry#ode-on-the-spring?file=text/poetry.xhtml"
+witnesses = ["gutenberg:19221#first=Lo%21%20where%20the%20rosy-bosom%27d%20Hours", "gutenberg:2621#first=Lo%21%20where%20the%20rosy-bosomed%20Hours%2C"]
+tier = "first-500"
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata, date 1891; named in the SE content.opf dc:source)"
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/light"
+slug = "paradise-lost-book-3"
+title = "Book III"
+title_evidence = "the section label printed in the copy-text (Wikisource: Paradise Lost (1890)/Book 3); passage: ll. 1-55 (the invocation to Light)"
+copy = "wikisource:Paradise Lost (1890)/Book 3@8897224#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20first-born%21&end=Of%20things%20invisible%20to%20mortal%20sight."
+witnesses = ["gutenberg:26#first=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20first-born%21"]
+wikidata = "Q28754"
+tier = "standard"
+published = 1667
+pub_evidence = "wikidata:Q28754 P577"
+excerpt_of = "Paradise Lost"
+excerpt_evidence = "PG #66619 Quiller-Couch, Oxford Book of English Verse: heading '322. Light', ll. 1-55 of Book III (docs/selection-leads.md 1.1)"
+first_line_number = 1
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/paradise-lost-book-4"
+slug = "paradise-lost-book-4"
+title = "Book IV"
+title_evidence = "the section label printed in the copy-text (Wikisource: Paradise Lost (1890)/Book 4); passage: ll. 449-491 (Eve's account of her creation)"
+copy = "wikisource:Paradise Lost (1890)/Book 4@8897274#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=And%20wisdom%2C%20which%20alone%20is%20truly%20fair.%22"
+witnesses = ["gutenberg:26#first=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep"]
+wikidata = "Q28754"
+tier = "standard"
+published = 1667
+pub_evidence = "wikidata:Q28754 P577"
+excerpt_of = "Paradise Lost"
+excerpt_evidence = "docs/selection-leads.md 1.1 ('Eve's account in IV'); Book IV ll. 449-491"
+first_line_number = 449
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/paradise-lost-book-12"
+slug = "paradise-lost-book-12"
+title = "Book XII"
+title_evidence = "the section label printed in the copy-text (Wikisource: Paradise Lost (1890)/Book 12); passage: ll. 624-649 (the close of the poem)"
+copy = "wikisource:Paradise Lost (1890)/Book 12@8897288#start=So%20spake%20our%20mother%20Eve%2C%20and%20Adam%20heard&end=Through%20Eden%20took%20their%20solitary%20way."
+witnesses = ["gutenberg:26#first=So%20spake%20our%20mother%20Eve%2C%20and%20Adam%20heard"]
+wikidata = "Q28754"
+tier = "standard"
+published = 1667
+pub_evidence = "wikidata:Q28754 P577"
+excerpt_of = "Paradise Lost"
+excerpt_evidence = "docs/selection-leads.md 1.1 ('the close of XII'); Book XII ll. 624-649"
+first_line_number = 624
+
+[[poem]]
+poet = "george-herbert"
+work_id = "george-herbert/love"
+slug = "love-iii"
+title = "Love (III)"
+title_evidence = "Wikidata Q19102766 label; the copy-text heads it ¶ Love."
+copy = "wspages:The Temple (2nd ed) - George Herbert (1633).djvu@197#start=Love%20bade%20me%20welcome%3A%20yet%20my%20soul%20drew%20back%2C&end=So%20I%20did%20sit%20and%20eat."
+witnesses = ["gutenberg:66619#first=Love%20bade%20me%20welcome%3A%20yet%20my%20soul%20drew%20back%2C"]
+wikidata = "Q19102766"
+tier = "first-500-life70"
+published = 1633
+pub_evidence = "by 1633: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Temple_(2nd_ed)_-_George_Herbert_(1633).djvu"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/the-definition-of-love"
+slug = "the-definition-of-love"
+copy = "wikisource:Miscellaneous Poems (Marvell)/The Definition of Love@15476089#start=My%20Love%20is%20of%20a%20birth%20as%20rare&end=And%20Opposition%20of%20the%20Stars.&title=The%20Definition%20of%20Love."
+witnesses = []
+wikidata = "Q19084506"
+tier = "standard"
+published = 1681
+pub_evidence = "by 1681: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/the-mower-to-the-glo-worms"
+slug = "the-mower-to-the-glo-worms"
+copy = "wikisource:Miscellaneous Poems (Marvell)/The Mower to the Glo-Worms@15483561#start=Ye%20living%20Lamps%2C%20by%20whose%20dear%20light&end=That%20I%20shall%20never%20find%20my%20home.&title=The%20Mower%20to%20the%20Glo-Worms."
+witnesses = []
+tier = "standard"
+published = 1681
+pub_evidence = "by 1681: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/the-mowers-song"
+slug = "the-mowers-song"
+copy = "wikisource:Miscellaneous Poems (Marvell)/The Mower's Song@15483570#start=My%20Mind%20was%20once%20the%20true%20survey&end=What%20I%20do%20to%20the%20Grass%2C%20does%20to%20my%20Thoughts%20and%20Me.&end_occurrence=5&title=The%20Mower%27s%20Song."
+witnesses = []
+wikidata = "Q7752575"
+tier = "standard"
+published = 1681
+pub_evidence = "by 1681: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/the-nymph-complaining-for-the-death-of-her"
+slug = "the-nymph-complaining-for-the-death-of-her-fawn"
+copy = "wikisource:Miscellaneous Poems (Marvell)/The Nymph complaining for the death of her Faun@15470816#start=The%20wanton%20Troopers%20riding%20by&end=White%20as%20I%20can%2C%20though%20not%20as%20Thee.&title=The%20Nymph%20complaining%20for%20the%20death%20of%20her%20Faun."
+witnesses = ["gutenberg:2622#first=The%20wanton%20Troopers%20riding%20by"]
+tier = "standard"
+published = 1681
+pub_evidence = "by 1681: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "andrew-marvell"
+work_id = "andrew-marvell/a-dialogue-between-the-soul-and-body"
+slug = "a-dialogue-between-the-soul-and-body"
+copy = "wikisource:Miscellaneous Poems (Marvell)/A Dialogue between the Soul and Body@15470812#start=Soul.&end=Green%20Trees%20that%20in%20the%20Forest%20grew.&occurrence=1&title=A%20Dialogue%20between%20the%20Soul%20and%20Body."
+witnesses = []
+tier = "standard"
+published = 1681
+pub_evidence = "by 1681: title page of the copy-text edition, https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/full-fathom-five"
+slug = "full-fathom-five"
+title = "Full fathom five thy father lies"
+title_evidence = "the first line of the song as printed in the copy-text (the copy-text gives only a stage direction, 'Song')"
+copy = "wikisource:Tempest (1918) Yale/Text/Act I@16523871#start=%27Full%20fathom%20five%20thy%20father%20lies%3B&end=%27Hark%21%20now%20I%20hear%20them%2C%E2%80%94Ding-dong%2C%20bell.%27"
+witnesses = ["gutenberg:19221#first=Full%20fathom%20five%20thy%20father%20lies%3B", "gutenberg:66619#first=Full%20fathom%20five%20thy%20father%20lies%3B"]
+tier = "first-500"
+published = 1623
+pub_evidence = "wikidata:Q86440 P577 (the play's first publication, First Folio)"
+excerpt_of = "The Tempest"
+excerpt_evidence = "docs/selection-leads.md 1.1; the song as printed in The Tempest, I. ii (Yale Shakespeare, Wikisource); line numbers from the numbering printed in the copy-text"
+first_line_number = 394
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/come-unto-these-yellow-sands"
+slug = "come-unto-these-yellow-sands"
+title = "Come unto these yellow sands"
+title_evidence = "the first line of the song as printed in the copy-text (the copy-text gives only a stage direction, 'Song')"
+copy = "wikisource:Tempest (1918) Yale/Text/Act I@16523871#start=%27Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow.%27"
+witnesses = ["gutenberg:66619#first=Come%20unto%20these%20yellow%20sands%2C"]
+tier = "standard"
+published = 1623
+pub_evidence = "wikidata:Q86440 P577 (the play's first publication, First Folio)"
+excerpt_of = "The Tempest"
+excerpt_evidence = "docs/selection-leads.md 1.1; the song as printed in The Tempest, I. ii (Yale Shakespeare, Wikisource); line numbers from the numbering printed in the copy-text"
+first_line_number = 375
+
+[[poem]]
+poet = "john-milton"
+work_id = "john-milton/on-his-deceased-wife"
+slug = "on-his-deceased-wife"
+title = "Methought I saw my late espoused Saint"
+title_evidence = "the first line of the copy-text; the copy-text heading is only the sonnet number XIX"
+copy = "wikisource:Poems, &c. Upon Several Occasions/Sonnets/Sonnet 19@15481214#start=Methought%20I%20saw%20my%20late%20espoused%20Saint&end=I%20wak%27d%2C%20she%20fled%2C%20and%20day%20brought%20back%20my%20night."
+witnesses = ["gutenberg:66619#first=Methought%20I%20saw%20my%20late%20espoused%20Saint"]
+tier = "standard"
+published = 1673
+pub_evidence = "by 1673: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_etc._upon_several_occasions_-_Milton_-_1673.djvu"

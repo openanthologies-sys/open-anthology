@@ -1,0 +1,38 @@
+{
+ "poem": "langston-hughes/cabaret",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Weary Blues (collection)/Cabaret@14864353#start=Does%20a%20jazz-band%20ever%20sob%3F&end=When%20the%20little%20dawn%20was%20grey.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14864353&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "98f88127eb7d590e0c27cb85daa8c326954b7608103312fb81cf0124aa08123a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/langston-hughes/cabaret.1.ws.html",
+  "source": "ws:The weary blues - 1926.djvu",
+  "edition": "Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The weary blues - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Cabaret",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The weary blues - 1926.djvu/36"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FCabaret&oldid=14864353"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

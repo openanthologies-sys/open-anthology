@@ -1,0 +1,30 @@
+{
+ "poem": "alfred-noyes/the-highwayman",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:30501#start=The%20wind%20was%20a%20torrent%20of%20darkness%20among%20the%20gusty%20trees%2C&end=Plaiting%20a%20dark%20red%20love-knot%20into%20her%20long%20black%20hair._&title=PART%20ONE",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/0/5/0/30501/30501-0.txt",
+  "sha256": "b3d983030c3ad83633378869d057f6b42cfaf5c36a56c664cfae6ce88f7b7f66",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-noyes/the-highwayman.1.pg.txt",
+  "source": "pg:30501",
+  "edition": "Alfred Noyes, Collected Poems: Volume One (1913)",
+  "edition_year": 1913,
+  "edition_evidence": "PG #30501 transcribed title page (lines copied): COLLECTED POEMS / Copyright, 1913, by",
+  "family": "pg:30501",
+  "proofread": "Distributed Proofreaders (PG file credits: 'prepared by Charles Aldarondo, Josephine Paolucci, and the Project Gutenberg Online Distributed Proofreading Team (http://www.pgdp.net) [credit in the superseded file old/30501-8.txt]')",
+  "title": "The Highwayman",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'prepared by Charles Aldarondo, Josephine Paolucci, and the Project Gutenberg Online Distributed Proofreading Team (http://www.pgdp.net) [credit in the superseded file old/30501-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

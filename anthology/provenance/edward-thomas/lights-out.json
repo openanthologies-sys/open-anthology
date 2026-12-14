@@ -1,0 +1,61 @@
+{
+ "poem": "edward-thomas/lights-out",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/Lights Out@15826210#start=I%20have%20come%20to%20the%20borders%20of%20sleep%2C&end=And%20myself.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15826210&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "039d39f3e4d46795bc4538c2ba3e9e736e5dafe218c92a8bcae6001ac589df9d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/lights-out.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Lights Out",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/65",
+   "Page:Poems (Edward Thomas, 1917).djvu/66"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FLights+Out&oldid=15826210"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=I%20HAVE%20come%20to%20the%20borders%20of%20sleep%2C&end=And%20myself.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/lights-out.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    30,
+    30
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:22423",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

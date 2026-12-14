@@ -1,0 +1,39 @@
+{
+ "poem": "ella-wheeler-wilcox/solitude",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Passion/Solitude@15831767#start=Laugh%2C%20and%20the%20world%20laughs%20with%20you%3B&end=Through%20the%20narrow%20aisles%20of%20pain.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15831767&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "8449ad30628bbfd53a67ef27d8a3eae32527d32f6a5570442f0b190453f21862",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ella-wheeler-wilcox/solitude.1.ws.html",
+  "source": "ws:Poems of Passion (1883, W. B. Conkey).djvu",
+  "edition": "Ella Wheeler Wilcox, Poems of Passion (Chicago, W. B. Conkey Company, 1883)",
+  "edition_year": 1883,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Passion_(1883,_W._B._Conkey).djvu&oldid=15832698 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Passion (1883, W. B. Conkey).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Solitude",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems of Passion (1883, W. B. Conkey).djvu/137",
+   "Page:Poems of Passion (1883, W. B. Conkey).djvu/138"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Passion%2FSolitude&oldid=15831767"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

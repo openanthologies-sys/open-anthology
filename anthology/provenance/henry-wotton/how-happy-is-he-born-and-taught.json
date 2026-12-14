@@ -53,7 +53,7 @@
      "witness": "Untied",
      "copy_text": "Not tied unto the world with care",
      "witness_text": "Untied unto the world by care",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:with->by",
@@ -63,7 +63,7 @@
      "witness": "by",
      "copy_text": "Not tied unto the world with care",
      "witness_text": "Untied unto the world by care",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:Or->Nor",
@@ -73,7 +73,7 @@
      "witness": "Nor",
      "copy_text": "Or vice; Who never understood",
      "witness_text": "Nor vice; who never understood",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "16:accusers->oppressors",
@@ -83,7 +83,7 @@
      "witness": "oppressors",
      "copy_text": "Nor ruin make accusers great;",
      "witness_text": "Nor ruin make oppressors great;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "20:well-chosen->religious",
@@ -93,7 +93,7 @@
      "witness": "religious",
      "copy_text": "With a well-chosen book or friend;",
      "witness_text": "With a religious book or friend;",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -124,7 +124,7 @@
      "witness": "by",
      "copy_text": "Not tied unto the world with care",
      "witness_text": "Not tied unto the world by care",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -132,7 +132,107 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "difference": "7:Not tied->Untied",
+   "category": "variant",
+   "copy": "Not tied",
+   "witness_reading": "Untied",
+   "copy_text": "Not tied unto the world with care",
+   "witness_text": "Untied unto the world by care",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "difference": "7:with->by",
+   "category": "check-scan",
+   "copy": "with",
+   "witness_reading": "by",
+   "copy_text": "Not tied unto the world with care",
+   "witness_text": "Untied unto the world by care",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "difference": "10:Or->Nor",
+   "category": "supported",
+   "copy": "Or",
+   "witness_reading": "Nor",
+   "copy_text": "Or vice; Who never understood",
+   "witness_text": "Nor vice; who never understood",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/78",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "difference": "16:accusers->oppressors",
+   "category": "supported",
+   "copy": "accusers",
+   "witness_reading": "oppressors",
+   "copy_text": "Nor ruin make accusers great;",
+   "witness_text": "Nor ruin make oppressors great;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/78",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.",
+   "difference": "20:well-chosen->religious",
+   "category": "supported",
+   "copy": "well-chosen",
+   "witness_reading": "religious",
+   "copy_text": "With a well-chosen book or friend;",
+   "witness_text": "With a religious book or friend;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/78",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=How%20happy%20is%20he%20born%20and%20taught&end=And%20having%20nothing%2C%20yet%20hath%20all.&occurrence=1",
+   "difference": "7:with->by",
+   "category": "check-scan",
+   "copy": "with",
+   "witness_reading": "by",
+   "copy_text": "Not tied unto the world with care",
+   "witness_text": "Not tied unto the world by care",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

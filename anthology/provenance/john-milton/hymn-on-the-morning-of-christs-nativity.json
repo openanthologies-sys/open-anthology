@@ -9,7 +9,7 @@
   "retrieved": "2026-12-06",
   "excerpt": "sources/excerpts/john-milton/hymn-on-the-morning-of-christs-nativity.1.pg.txt",
   "source": "pg:31706",
-  "edition": "The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER.",
+  "edition": "John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)",
   "edition_year": 1901,
   "edition_evidence": "PG #31706 transcribed title page (lines copied): The Academy Series of English Classics / _MILTON_ / MINOR POEMS / L'Allegro Il Penseroso Comus / Arcades On the Nativity Lycidas / On Shakespeare At a Solemn Music Sonnets / WITH INTRODUCTION AND NOTES / BY / SAMUEL THURBER / ALLYN AND BACON / _Boston and Chicago_ / COPYRIGHT, 1901, / BY SAMUEL THURBER.",
   "family": "pg:31706",
@@ -44,7 +44,7 @@
      "witness": "wilde,",
      "copy_text": "It was the winter wild,",
      "witness_text": "It was the Winter wilde,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "2:heaven-born child->Heav’n-born-childe,",
@@ -54,7 +54,7 @@
      "witness": "Heav’n-born-childe,",
      "copy_text": "While the heaven-born child",
      "witness_text": "While the Heav’n-born-childe,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:awe->aw",
@@ -64,7 +64,7 @@
      "witness": "aw",
      "copy_text": "Nature, in awe to him,",
      "witness_text": "Nature in aw to him",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:doffed->doff’t",
@@ -74,7 +74,7 @@
      "witness": "doff’t",
      "copy_text": "Had doffed her gaudy trim,",
      "witness_text": "Had doff’t her gawdy trim,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:gaudy->gawdy",
@@ -84,7 +84,7 @@
      "witness": "gawdy",
      "copy_text": "Had doffed her gaudy trim,",
      "witness_text": "Had doff’t her gawdy trim,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:sinful->sinfull",
@@ -94,7 +94,7 @@
      "witness": "sinfull",
      "copy_text": "Pollute with sinful blame,",
      "witness_text": "Pollute with sinfull blame,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "14:veil->Vail",
@@ -104,7 +104,7 @@
      "witness": "Vail",
      "copy_text": "The saintly veil of maiden white to throw;",
      "witness_text": "The Saintly Vail of Maiden white to throw,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:near->neer",
@@ -114,7 +114,7 @@
      "witness": "neer",
      "copy_text": "Should look so near upon her foul deformities.",
      "witness_text": "Should look so neer upon her foul deformities.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "20:sphere,->sphear",
@@ -124,7 +124,7 @@
      "witness": "sphear",
      "copy_text": "Down through the turning sphere,",
      "witness_text": "Down through the turning sphear",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "23:myrtle->mirtle",
@@ -134,7 +134,7 @@
      "witness": "mirtle",
      "copy_text": "And, waving wide her myrtle wand,",
      "witness_text": "And waving wide her mirtle wand,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "24:universal->universall",
@@ -144,7 +144,7 @@
      "witness": "universall",
      "copy_text": "She strikes a universal peace through sea and land.",
      "witness_text": "She strikes a universall Peace through Sea and Land.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "25:battle’s->Battails",
@@ -154,7 +154,7 @@
      "witness": "Battails",
      "copy_text": "No war, or battle’s sound,",
      "witness_text": "No War, or Battails sound",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "31:sat->sate",
@@ -164,7 +164,7 @@
      "witness": "sate",
      "copy_text": "And kings sat still with awful eye,",
      "witness_text": "And Kings sate still with awfull eye,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "31:awful->awfull",
@@ -174,7 +174,7 @@
      "witness": "awfull",
      "copy_text": "And kings sat still with awful eye,",
      "witness_text": "And Kings sate still with awfull eye,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "33:peaceful->peacefull",
@@ -184,7 +184,7 @@
      "witness": "peacefull",
      "copy_text": "But peaceful was the night",
      "witness_text": "But peacefull was the night",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "34:Wherein->Wherin",
@@ -194,7 +194,7 @@
      "witness": "Wherin",
      "copy_text": "Wherein the Prince of Light",
      "witness_text": "Wherin the Prince of light",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "35:reign->raign",
@@ -204,7 +204,7 @@
      "witness": "raign",
      "copy_text": "His reign of peace upon the earth began.",
      "witness_text": "His raign of peace upon the earth began:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:winds,->Windes",
@@ -214,7 +214,7 @@
      "witness": "Windes",
      "copy_text": "The winds, with wonder whist,",
      "witness_text": "The Windes with wonder whist,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "38:joys->joyes",
@@ -224,7 +224,7 @@
      "witness": "joyes",
      "copy_text": "Whispering new joys to the mild Ocean,",
      "witness_text": "Whispering new joyes to the milde Ocean,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "38:mild->milde",
@@ -234,7 +234,7 @@
      "witness": "milde",
      "copy_text": "Whispering new joys to the mild Ocean,",
      "witness_text": "Whispering new joyes to the milde Ocean,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "42:fixed->fixt",
@@ -244,7 +244,7 @@
      "witness": "fixt",
      "copy_text": "Stand fixed in steadfast gaze,",
      "witness_text": "Stand fixt in stedfast gaze,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "42:steadfast->stedfast",
@@ -254,7 +254,7 @@
      "witness": "stedfast",
      "copy_text": "Stand fixed in steadfast gaze,",
      "witness_text": "Stand fixt in stedfast gaze,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "43:precious->pretious",
@@ -264,7 +264,7 @@
      "witness": "pretious",
      "copy_text": "Bending one way their precious influence,",
      "witness_text": "Bending one way their pretious influence,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "48:Until->Untill",
@@ -274,7 +274,7 @@
      "witness": "Untill",
      "copy_text": "Until their Lord himself bespake, and bid them go.",
      "witness_text": "Untill their Lord himself bespake, and bid them go.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "53:inferior->inferiour",
@@ -284,7 +284,7 @@
      "witness": "inferiour",
      "copy_text": "As his inferior flame",
      "witness_text": "As his inferiour flame,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "54:new-enlightened->new enlightn’d",
@@ -294,7 +294,7 @@
      "witness": "new enlightn’d",
      "copy_text": "The new-enlightened world no more should need:",
      "witness_text": "The new enlightn’d world no more should need;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "56:Than->Then",
@@ -304,7 +304,7 @@
      "witness": "Then",
      "copy_text": "Than his bright throne or burning axletree could bear.",
      "witness_text": "Then his bright Throne, or burning Axletree could bear.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "59:Sat->Sate",
@@ -314,7 +314,7 @@
      "witness": "Sate",
      "copy_text": "Sat simply chatting in a rustic row;",
      "witness_text": "Sate simply chatting in a rustick row;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "59:rustic->rustick",
@@ -324,7 +324,7 @@
      "witness": "rustick",
      "copy_text": "Sat simply chatting in a rustic row;",
      "witness_text": "Sate simply chatting in a rustick row;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "62:come->com",
@@ -334,7 +334,7 @@
      "witness": "com",
      "copy_text": "Was kindly come to live with them below:",
      "witness_text": "Was kindly com to live with them below;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "63:else->els",
@@ -344,7 +344,7 @@
      "witness": "els",
      "copy_text": "Perhaps their loves, or else their sheep,",
      "witness_text": "Perhaps their loves, or els their sheep,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "64:busy->busie",
@@ -354,7 +354,7 @@
      "witness": "busie",
      "copy_text": "Was all that did their silly thoughts so busy keep.",
      "witness_text": "Was all that did their silly thoughts so busie keep.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "67:mortal->mortall",
@@ -364,7 +364,7 @@
      "witness": "mortall",
      "copy_text": "As never was by mortal finger strook,",
      "witness_text": "As never was by mortall finger strook,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "70:blissful->blisfull",
@@ -374,7 +374,7 @@
      "witness": "blisfull",
      "copy_text": "As all their souls in blissful rapture took:",
      "witness_text": "As all their souls in blisfull rapture took",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "77:done,->don,",
@@ -384,7 +384,7 @@
      "witness": "don,",
      "copy_text": "To think her part was done,",
      "witness_text": "To think her part was don,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "78:reign->raign",
@@ -394,7 +394,7 @@
      "witness": "raign",
      "copy_text": "And that her reign had here its last fulfilling:",
      "witness_text": "And that her raign had here its last fulfilling;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "83:shamefaced->shame-fac’t",
@@ -404,7 +404,7 @@
      "witness": "shame-fac’t",
      "copy_text": "That with long beams the shamefaced Night arrayed;",
      "witness_text": "That with long beams the shame-fac’t night array’d,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "86:displayed,->displaid,",
@@ -414,7 +414,7 @@
      "witness": "displaid,",
      "copy_text": "Are seen in glittering ranks with wings displayed,",
      "witness_text": "Are seen in glittering ranks with wings displaid,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "94:well-balanced->well-ballanc’t",
@@ -424,7 +424,7 @@
      "witness": "well-ballanc’t",
      "copy_text": "And the well-balanced World on hinges hung,",
      "witness_text": "And the well-ballanc’t world on hinges hung,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "96:weltering->weltring",
@@ -434,7 +434,7 @@
      "witness": "weltring",
      "copy_text": "And bid the weltering waves their oozy channel keep.",
      "witness_text": "And bid the weltring waves their oozy channel keep.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "97:crystal spheres!->Crystall sphears,",
@@ -444,7 +444,7 @@
      "witness": "Crystall sphears,",
      "copy_text": "Ring out, ye crystal spheres!",
      "witness_text": "Ring out ye Crystall sphears,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "102:bass->Base",
@@ -454,7 +454,7 @@
      "witness": "Base",
      "copy_text": "And let the bass of heaven’s deep organ blow;",
      "witness_text": "And let the Base of Heav’ns deep Organ blow",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "104:the angelic->th’Angelike",
@@ -464,7 +464,7 @@
      "witness": "th’Angelike",
      "copy_text": "Make up full consort to the angelic symphony.",
      "witness_text": "Make up full consort to th’Angelike symphony.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "115:Orbed in a->Th’enameld Arras of the",
@@ -474,7 +474,7 @@
      "witness": "Th’enameld Arras of the",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->wearing,",
@@ -484,7 +484,7 @@
      "witness": "wearing,",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "115:like glories wearing,->",
@@ -494,7 +494,7 @@
      "witness": "",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "116:will sit->set",
@@ -504,7 +504,7 @@
      "witness": "set",
      "copy_text": "Mercy will sit between,",
      "witness_text": "And Mercy set between,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "117:celestial->Celestiall",
@@ -514,7 +514,7 @@
      "witness": "Celestiall",
      "copy_text": "Throned in celestial sheen,",
      "witness_text": "Thron’d in Celestiall sheen,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "118:steering;->stearing,",
@@ -524,7 +524,7 @@
      "witness": "stearing,",
      "copy_text": "With radiant feet the tissued clouds down steering;",
      "witness_text": "With radiant feet the tissued clouds down stearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "119:some festival,->som festivall,",
@@ -534,7 +534,7 @@
      "witness": "som festivall,",
      "copy_text": "And Heaven, as at some festival,",
      "witness_text": "And Heav’n as at som festivall,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "121:says->sayes",
@@ -544,7 +544,7 @@
      "witness": "sayes",
      "copy_text": "But wisest Fate says No,",
      "witness_text": "But wisest Fate sayes no,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "None:->lies",
@@ -554,7 +554,7 @@
      "witness": "lies",
      "copy_text": "The Babe yet lies in smiling infancy",
      "witness_text": "The Babe lies yet in smiling Infancy,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "123:lies->",
@@ -564,7 +564,7 @@
      "witness": "",
      "copy_text": "The Babe yet lies in smiling infancy",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "126:glorify:->glorifie:",
@@ -574,7 +574,7 @@
      "witness": "glorifie:",
      "copy_text": "So both himself and us to glorify:",
      "witness_text": "So both himself and us to glorifie:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "128:wakeful->wakefull",
@@ -584,7 +584,7 @@
      "witness": "wakefull",
      "copy_text": "The wakeful trump of doom must thunder through the deep.",
      "witness_text": "The wakefull trump of doom must thunder through the deep,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "131:smouldering->smouldring",
@@ -594,7 +594,7 @@
      "witness": "smouldring",
      "copy_text": "While the red fire and smouldering clouds outbrake:",
      "witness_text": "While the red fire, and smouldring clouds out brake:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "132:aghast->agast",
@@ -604,7 +604,7 @@
      "witness": "agast",
      "copy_text": "The aged Earth, aghast",
      "witness_text": "The agèd Earth agast",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "133:terror->terrour",
@@ -614,7 +614,7 @@
      "witness": "terrour",
      "copy_text": "With terror of that blast,",
      "witness_text": "With terrour of that blast,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "136:dreadful->dreadfull",
@@ -624,7 +624,7 @@
      "witness": "dreadfull",
      "copy_text": "The dreadful Judge in middle air shall spread his throne.",
      "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "143:wroth->wrath",
@@ -634,7 +634,7 @@
      "witness": "wrath",
      "copy_text": "And, wroth to see his kingdom fail,",
      "witness_text": "And wrath to see his Kingdom fail,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "144:Swinges->Swindges",
@@ -644,7 +644,7 @@
      "witness": "Swindges",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "144:horror->Horrour",
@@ -654,7 +654,7 @@
      "witness": "Horrour",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "144:folded->foulded",
@@ -664,7 +664,7 @@
      "witness": "foulded",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "145:dumb;->dumm,",
@@ -674,7 +674,7 @@
      "witness": "dumm,",
      "copy_text": "The Oracles are dumb;",
      "witness_text": "The Oracles are dumm,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "146:hum->humm",
@@ -684,7 +684,7 @@
      "witness": "humm",
      "copy_text": "No voice or hideous hum",
      "witness_text": "No voice or hideous humm",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "150:shriek->shreik",
@@ -694,7 +694,7 @@
      "witness": "shreik",
      "copy_text": "With hollow shriek the steep of Delphos leaving.",
      "witness_text": "With hollow shreik the steep of Delphos leaving.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "153:o’er,->o’re,",
@@ -704,7 +704,7 @@
      "witness": "o’re,",
      "copy_text": "The lonely mountains o’er,",
      "witness_text": "The lonely mountains o’re,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "159:flower-inwoven->flowre-inwov’n",
@@ -714,7 +714,7 @@
      "witness": "flowre-inwov’n",
      "copy_text": "With flower-inwoven tresses torn",
      "witness_text": "With flowre-inwov’n tresses torn",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "160:Nymphs->Nimphs",
@@ -724,7 +724,7 @@
      "witness": "Nimphs",
      "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
      "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "166:flamens->Flamins",
@@ -734,7 +734,7 @@
      "witness": "Flamins",
      "copy_text": "Affrights the flamens at their service quaint;",
      "witness_text": "Affrights the Flamins at their service quaint;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "171:twice-battered->twise-batter’d",
@@ -744,7 +744,7 @@
      "witness": "twise-batter’d",
      "copy_text": "With that twice-battered god of Palestine;",
      "witness_text": "With that twise-batter’d god of Palestine,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "175:Lybic->Libyc",
@@ -754,7 +754,7 @@
      "witness": "Libyc",
      "copy_text": "The Lybic Hammon shrinks his horn;",
      "witness_text": "The Libyc Hammon shrinks his horn,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "176:Thammuz->Thamuz",
@@ -764,7 +764,7 @@
      "witness": "Thamuz",
      "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
      "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "178:dread->dred,",
@@ -774,7 +774,7 @@
      "witness": "dred,",
      "copy_text": "Hath left in shadows dread",
      "witness_text": "Hath left in shadows dred,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "182:dismal->dismall",
@@ -784,7 +784,7 @@
      "witness": "dismall",
      "copy_text": "In dismal dance about the furnace blue;",
      "witness_text": "In dismall dance about the furnace blue;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "184:haste.->hast.",
@@ -794,7 +794,7 @@
      "witness": "hast.",
      "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
      "witness_text": "Isis and Orus, and the Dog Anubis hast.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "187:unshowered grass->unshowr’d Grasse",
@@ -804,7 +804,7 @@
      "witness": "unshowr’d Grasse",
      "copy_text": "Trampling the unshowered grass with lowings loud;",
      "witness_text": "Trampling the unshowr’d Grasse with lowings loud:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "190:Nought->Naught",
@@ -814,7 +814,7 @@
      "witness": "Naught",
      "copy_text": "Nought but profoundest Hell can be his shroud;",
      "witness_text": "Naught but profoundest Hell can be his shroud,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "191:timbrelled->Timbrel’d",
@@ -824,7 +824,7 @@
      "witness": "Timbrel’d",
      "copy_text": "In vain, with timbrelled anthems dark,",
      "witness_text": "In vain with Timbrel’d Anthems dark",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "192:worshipped->worshipt",
@@ -834,7 +834,7 @@
      "witness": "worshipt",
      "copy_text": "The sable-stoled sorcerers bear his worshipped ark.",
      "witness_text": "The sable-stolèd Sorcerers bear his worshipt Ark.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "194:dreaded->dredded",
@@ -844,7 +844,7 @@
      "witness": "dredded",
      "copy_text": "The dreaded Infant’s hand;",
      "witness_text": "The dredded Infants hand,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "195:rays->rayes",
@@ -854,7 +854,7 @@
      "witness": "rayes",
      "copy_text": "The rays of Bethlehem blind his dusky eyn;",
      "witness_text": "The rayes of Bethlehem blind his dusky eyn;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "200:swaddling->swadling",
@@ -864,7 +864,7 @@
      "witness": "swadling",
      "copy_text": "Can in his swaddling bands control the damned crew.",
      "witness_text": "Can in his swadling bands controul the damnèd crew,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "200:control->controul",
@@ -874,7 +874,7 @@
      "witness": "controul",
      "copy_text": "Can in his swaddling bands control the damned crew.",
      "witness_text": "Can in his swadling bands controul the damnèd crew,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "205:the infernal->th’infernall",
@@ -884,7 +884,7 @@
      "witness": "th’infernall",
      "copy_text": "Troop to the infernal jail,",
      "witness_text": "Troop to th’infernall jail,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "206:several->severall",
@@ -894,7 +894,7 @@
      "witness": "severall",
      "copy_text": "Each fettered ghost slips to his several grave,",
      "witness_text": "Each fetter’d Ghost slips to his severall grave,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "207:fays->Fayes,",
@@ -904,7 +904,7 @@
      "witness": "Fayes,",
      "copy_text": "And the yellow-skirted fays",
      "witness_text": "And the yellow-skirted Fayes,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "213:fixed->fixt",
@@ -914,7 +914,7 @@
      "witness": "fixt",
      "copy_text": "Hath fixed her polished car,",
      "witness_text": "Hath fixt her polisht Car,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "213:polished->polisht",
@@ -924,7 +924,7 @@
      "witness": "polisht",
      "copy_text": "Hath fixed her polished car,",
      "witness_text": "Hath fixt her polisht Car,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "216:Bright-harnessed->Bright-harnest",
@@ -934,13 +934,13 @@
      "witness": "Bright-harnest",
      "copy_text": "Bright-harnessed Angels sit in order serviceable.",
      "witness_text": "Bright-harnest Angels sit in order serviceable.",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Pillows%20his%20chin%20upon%20an%20orient%20wave%2C",
+   "locator": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/1/7/4/1745/1745.txt",
    "sha256": "8c3a464a037288e6099a4104e00e2eb291e0e59ae6b5a1c5a33a5238db23c2f4",
@@ -951,11 +951,11 @@
    "independent": true,
    "lines": [
     216,
-    203
+    216
    ],
-   "identical_lines": 64,
-   "accidental_lines": 76,
-   "stanza_breaks_differ": true,
+   "identical_lines": 67,
+   "accidental_lines": 86,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "1:wild,->wilde,",
@@ -965,7 +965,7 @@
      "witness": "wilde,",
      "copy_text": "It was the winter wild,",
      "witness_text": "IT was the Winter wilde,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "2:heaven-born child->Heav’n-born-childe,",
@@ -975,7 +975,7 @@
      "witness": "Heav’n-born-childe,",
      "copy_text": "While the heaven-born child",
      "witness_text": "While the Heav’n-born-childe,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:awe->aw",
@@ -985,7 +985,7 @@
      "witness": "aw",
      "copy_text": "Nature, in awe to him,",
      "witness_text": "Nature in aw to him",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:doffed->doff’t",
@@ -995,7 +995,7 @@
      "witness": "doff’t",
      "copy_text": "Had doffed her gaudy trim,",
      "witness_text": "Had doff’t her gawdy trim,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:gaudy->gawdy",
@@ -1005,7 +1005,7 @@
      "witness": "gawdy",
      "copy_text": "Had doffed her gaudy trim,",
      "witness_text": "Had doff’t her gawdy trim,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "10:woos->woo’d",
@@ -1015,7 +1015,7 @@
      "witness": "woo’d",
      "copy_text": "She woos the gentle air",
      "witness_text": "She woo’d the gentle Air",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:sinful->sinfull",
@@ -1025,7 +1025,7 @@
      "witness": "sinfull",
      "copy_text": "Pollute with sinful blame,",
      "witness_text": "Pollute with sinfull blame,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "14:veil->Vail",
@@ -1035,7 +1035,7 @@
      "witness": "Vail",
      "copy_text": "The saintly veil of maiden white to throw;",
      "witness_text": "The Saintly Vail of Maiden white to throw,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:sphere,->sphear",
@@ -1045,7 +1045,7 @@
      "witness": "sphear",
      "copy_text": "Down through the turning sphere,",
      "witness_text": "Down through the turning sphear",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "23:myrtle->mirtle",
@@ -1055,7 +1055,7 @@
      "witness": "mirtle",
      "copy_text": "And, waving wide her myrtle wand,",
      "witness_text": "And waving wide her mirtle wand,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "24:universal->universall",
@@ -1065,7 +1065,7 @@
      "witness": "universall",
      "copy_text": "She strikes a universal peace through sea and land.",
      "witness_text": "She strikes a universall Peace through Sea and Land.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "25:battle’s->Battails",
@@ -1075,7 +1075,7 @@
      "witness": "Battails",
      "copy_text": "No war, or battle’s sound,",
      "witness_text": "No War, or Battails sound",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "31:sat->sate",
@@ -1085,7 +1085,7 @@
      "witness": "sate",
      "copy_text": "And kings sat still with awful eye,",
      "witness_text": "And Kings sate still with awfull eye,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "31:awful->awfull",
@@ -1095,7 +1095,7 @@
      "witness": "awfull",
      "copy_text": "And kings sat still with awful eye,",
      "witness_text": "And Kings sate still with awfull eye,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "33:peaceful->peacefull",
@@ -1105,7 +1105,7 @@
      "witness": "peacefull",
      "copy_text": "But peaceful was the night",
      "witness_text": "But peacefull was the night",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "34:Wherein->Wherin",
@@ -1115,7 +1115,7 @@
      "witness": "Wherin",
      "copy_text": "Wherein the Prince of Light",
      "witness_text": "Wherin the Prince of light",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "35:reign->raign",
@@ -1125,7 +1125,7 @@
      "witness": "raign",
      "copy_text": "His reign of peace upon the earth began.",
      "witness_text": "His raign of peace upon the earth began:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:winds,->Windes",
@@ -1135,7 +1135,7 @@
      "witness": "Windes",
      "copy_text": "The winds, with wonder whist,",
      "witness_text": "The Windes with wonder whist,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "38:joys->joyes",
@@ -1145,7 +1145,7 @@
      "witness": "joyes",
      "copy_text": "Whispering new joys to the mild Ocean,",
      "witness_text": "Whispering new joyes to the milde Ocean,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "38:mild->milde",
@@ -1155,7 +1155,7 @@
      "witness": "milde",
      "copy_text": "Whispering new joys to the mild Ocean,",
      "witness_text": "Whispering new joyes to the milde Ocean,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "42:fixed->fit",
@@ -1165,7 +1165,7 @@
      "witness": "fit",
      "copy_text": "Stand fixed in steadfast gaze,",
      "witness_text": "Stand fit in steadfast gaze,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:precious->pretious",
@@ -1175,7 +1175,7 @@
      "witness": "pretious",
      "copy_text": "Bending one way their precious influence,",
      "witness_text": "Bending one way their pretious influence,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "56:Than->Then",
@@ -1185,7 +1185,7 @@
      "witness": "Then",
      "copy_text": "Than his bright throne or burning axletree could bear.",
      "witness_text": "Then his bright Throne, or burning Axletree could bear.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "59:Sat->Sate",
@@ -1195,7 +1195,7 @@
      "witness": "Sate",
      "copy_text": "Sat simply chatting in a rustic row;",
      "witness_text": "Sate simply chatting in a rustic row;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "62:come->com",
@@ -1205,7 +1205,7 @@
      "witness": "com",
      "copy_text": "Was kindly come to live with them below:",
      "witness_text": "Was kindly com to live with them below;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "63:else->els",
@@ -1215,7 +1215,7 @@
      "witness": "els",
      "copy_text": "Perhaps their loves, or else their sheep,",
      "witness_text": "Perhaps their loves, or els their sheep,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "64:busy->busie",
@@ -1225,7 +1225,7 @@
      "witness": "busie",
      "copy_text": "Was all that did their silly thoughts so busy keep.",
      "witness_text": "Was all that did their silly thoughts so busie keep.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "70:blissful->blisfull",
@@ -1235,7 +1235,7 @@
      "witness": "blisfull",
      "copy_text": "As all their souls in blissful rapture took:",
      "witness_text": "As all their souls in blisfull rapture took:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "77:done,->don",
@@ -1245,7 +1245,7 @@
      "witness": "don",
      "copy_text": "To think her part was done,",
      "witness_text": "To think her part was don",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "78:reign->raign",
@@ -1255,7 +1255,7 @@
      "witness": "raign",
      "copy_text": "And that her reign had here its last fulfilling:",
      "witness_text": "And that her raign had here its last fulfilling;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "86:displayed,->displaid,",
@@ -1265,7 +1265,7 @@
      "witness": "displaid,",
      "copy_text": "Are seen in glittering ranks with wings displayed,",
      "witness_text": "Are seen in glittering ranks with wings displaid,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "94:well-balanced->well-ballanc’t",
@@ -1275,7 +1275,7 @@
      "witness": "well-ballanc’t",
      "copy_text": "And the well-balanced World on hinges hung,",
      "witness_text": "And the well-ballanc’t world on hinges hung,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "96:weltering->weltring",
@@ -1285,7 +1285,7 @@
      "witness": "weltring",
      "copy_text": "And bid the weltering waves their oozy channel keep.",
      "witness_text": "And bid the weltring waves their oozy channel keep.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "97:crystal spheres!->Crystall sphears,",
@@ -1295,7 +1295,7 @@
      "witness": "Crystall sphears,",
      "copy_text": "Ring out, ye crystal spheres!",
      "witness_text": "Ring out ye Crystall sphears,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "102:bass->Base",
@@ -1305,7 +1305,7 @@
      "witness": "Base",
      "copy_text": "And let the bass of heaven’s deep organ blow;",
      "witness_text": "And let the Base of Heav’ns deep Organ blow,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "104:the angelic->th’Angelike",
@@ -1315,7 +1315,7 @@
      "witness": "th’Angelike",
      "copy_text": "Make up full consort to the angelic symphony.",
      "witness_text": "Make up full consort to th’Angelike symphony.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "115:Orbed in a->Th’enameld Arras of the",
@@ -1325,7 +1325,7 @@
      "witness": "Th’enameld Arras of the",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->wearing,",
@@ -1335,7 +1335,7 @@
      "witness": "wearing,",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "115:like glories wearing,->",
@@ -1345,7 +1345,7 @@
      "witness": "",
      "copy_text": "Orbed in a rainbow; and, like glories wearing,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "116:will sit->set",
@@ -1355,7 +1355,7 @@
      "witness": "set",
      "copy_text": "Mercy will sit between,",
      "witness_text": "And Mercy set between",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "117:celestial->Celestiall",
@@ -1365,7 +1365,7 @@
      "witness": "Celestiall",
      "copy_text": "Throned in celestial sheen,",
      "witness_text": "Thron’d in Celestiall sheen,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "118:steering;->stearing,",
@@ -1375,7 +1375,7 @@
      "witness": "stearing,",
      "copy_text": "With radiant feet the tissued clouds down steering;",
      "witness_text": "With radiant feet the tissued clouds down stearing,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "119:some festival,->som festivall,",
@@ -1385,7 +1385,7 @@
      "witness": "som festivall,",
      "copy_text": "And Heaven, as at some festival,",
      "witness_text": "And Heav’n as at som festivall,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "121:says->sayes",
@@ -1395,7 +1395,7 @@
      "witness": "sayes",
      "copy_text": "But wisest Fate says No,",
      "witness_text": "But wisest Fate sayes no,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "None:->lies",
@@ -1405,7 +1405,7 @@
      "witness": "lies",
      "copy_text": "The Babe yet lies in smiling infancy",
      "witness_text": "The Babe lies yet in smiling Infancy,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "123:lies->",
@@ -1415,7 +1415,7 @@
      "witness": "",
      "copy_text": "The Babe yet lies in smiling infancy",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "126:glorify:->glorifie:",
@@ -1425,7 +1425,7 @@
      "witness": "glorifie:",
      "copy_text": "So both himself and us to glorify:",
      "witness_text": "So both himself and us to glorifie:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "131:smouldering->smouldring",
@@ -1435,7 +1435,7 @@
      "witness": "smouldring",
      "copy_text": "While the red fire and smouldering clouds outbrake:",
      "witness_text": "While the red fire, and smouldring clouds out brake:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "132:aghast->agast",
@@ -1445,7 +1445,7 @@
      "witness": "agast",
      "copy_text": "The aged Earth, aghast",
      "witness_text": "The aged Earth agast",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "133:terror->terrour",
@@ -1455,7 +1455,7 @@
      "witness": "terrour",
      "copy_text": "With terror of that blast,",
      "witness_text": "With terrour of that blast,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "136:dreadful->dreadfull",
@@ -1465,7 +1465,7 @@
      "witness": "dreadfull",
      "copy_text": "The dreadful Judge in middle air shall spread his throne.",
      "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "143:wroth->wrath",
@@ -1475,7 +1475,7 @@
      "witness": "wrath",
      "copy_text": "And, wroth to see his kingdom fail,",
      "witness_text": "And wrath to see his Kingdom fail,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "144:Swinges->Swindges",
@@ -1485,7 +1485,7 @@
      "witness": "Swindges",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "144:horror->Horrour",
@@ -1495,7 +1495,7 @@
      "witness": "Horrour",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "144:folded->foulded",
@@ -1505,7 +1505,7 @@
      "witness": "foulded",
      "copy_text": "Swinges the scaly horror of his folded tail.",
      "witness_text": "Swindges the scaly Horrour of his foulded tail.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "145:dumb;->dumm,",
@@ -1515,7 +1515,7 @@
      "witness": "dumm,",
      "copy_text": "The Oracles are dumb;",
      "witness_text": "The Oracles are dumm,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "146:hum->humm",
@@ -1525,7 +1525,7 @@
      "witness": "humm",
      "copy_text": "No voice or hideous hum",
      "witness_text": "No voice or hideous humm",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "150:shriek->shreik",
@@ -1535,7 +1535,7 @@
      "witness": "shreik",
      "copy_text": "With hollow shriek the steep of Delphos leaving.",
      "witness_text": "With hollow shreik the steep of Delphos leaving.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "153:o’er,->o’re,",
@@ -1545,7 +1545,7 @@
      "witness": "o’re,",
      "copy_text": "The lonely mountains o’er,",
      "witness_text": "The lonely mountains o’re,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "159:flower-inwoven->flowre-inwov’n",
@@ -1555,7 +1555,7 @@
      "witness": "flowre-inwov’n",
      "copy_text": "With flower-inwoven tresses torn",
      "witness_text": "With flowre-inwov’n tresses torn",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "160:Nymphs->Nimphs",
@@ -1565,7 +1565,7 @@
      "witness": "Nimphs",
      "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
      "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "166:flamens->Flamins",
@@ -1575,7 +1575,7 @@
      "witness": "Flamins",
      "copy_text": "Affrights the flamens at their service quaint;",
      "witness_text": "Affrights the Flamins at their service quaint;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "171:twice-battered->twise-batter’d",
@@ -1585,7 +1585,7 @@
      "witness": "twise-batter’d",
      "copy_text": "With that twice-battered god of Palestine;",
      "witness_text": "With that twise-batter’d god of Palestine,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "175:Lybic->Libyc",
@@ -1595,7 +1595,7 @@
      "witness": "Libyc",
      "copy_text": "The Lybic Hammon shrinks his horn;",
      "witness_text": "The Libyc Hammon shrinks his horn,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "176:Thammuz->Thamuz",
@@ -1605,7 +1605,7 @@
      "witness": "Thamuz",
      "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
      "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "178:dread->dred,",
@@ -1615,7 +1615,7 @@
      "witness": "dred,",
      "copy_text": "Hath left in shadows dread",
      "witness_text": "Hath left in shadows dred,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "182:dismal->dismall",
@@ -1625,7 +1625,7 @@
      "witness": "dismall",
      "copy_text": "In dismal dance about the furnace blue;",
      "witness_text": "In dismall dance about the furnace Blue;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "183:The->And",
@@ -1635,7 +1635,7 @@
      "witness": "And",
      "copy_text": "The brutish gods of Nile as fast,",
      "witness_text": "And Brutish gods of Nile as fast,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "184:haste.->hast.",
@@ -1645,7 +1645,7 @@
      "witness": "hast.",
      "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
      "witness_text": "Isis and Orus, and the Dog Anubis hast.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "190:Nought->Naught",
@@ -1655,7 +1655,7 @@
      "witness": "Naught",
      "copy_text": "Nought but profoundest Hell can be his shroud;",
      "witness_text": "Naught but profoundest Hell can be his shroud:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "191:timbrelled->timbrel’d",
@@ -1665,17 +1665,7 @@
      "witness": "timbrel’d",
      "copy_text": "In vain, with timbrelled anthems dark,",
      "witness_text": "In vain with timbrel’d anthems dark",
-     "status": "open"
-    },
-    {
-     "key": "204:The flocking shadows pale Troop to the infernal jail, Each fettered ghost slips to his several grave, And the yellow-skirted fays Fly after the night-steeds, leaving their moon-loved maze. But see! the Virgin blest Hath laid her Babe to rest. Time is our tedious song should here have ending: Heaven’s youngest-teemed star Hath fixed her polished car, Her sleeping Lord with handmaid lamp attending; And all about the courtly stable Bright-harnessed Angels sit in order serviceable.->",
-     "copy_line": 204,
-     "witness_line": null,
-     "copy": "The flocking shadows pale Troop to the infernal jail, Each fettered ghost slips to his several grave, And the yellow-skirted fays Fly after the night-steeds, leaving their moon-loved maze. But see! the Virgin blest Hath laid her Babe to rest. Time is our tedious song should here have ending: Heaven’s youngest-teemed star Hath fixed her polished car, Her sleeping Lord with handmaid lamp attending; And all about the courtly stable Bright-harnessed Angels sit in order serviceable.",
-     "witness": "",
-     "copy_text": "The flocking shadows pale",
-     "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -1683,7 +1673,2753 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "1:wild,->wilde,",
+   "category": "spelling",
+   "copy": "wild,",
+   "witness_reading": "wilde,",
+   "copy_text": "It was the winter wild,",
+   "witness_text": "It was the Winter wilde,",
+   "proposal": "copy",
+   "reason": "spelling only: 'wild,' in the copy-text edition, 'wilde,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "2:heaven-born child->Heav’n-born-childe,",
+   "category": "check-scan",
+   "copy": "heaven-born child",
+   "witness_reading": "Heav’n-born-childe,",
+   "copy_text": "While the heaven-born child",
+   "witness_text": "While the Heav’n-born-childe,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "4:awe->aw",
+   "category": "check-scan",
+   "copy": "awe",
+   "witness_reading": "aw",
+   "copy_text": "Nature, in awe to him,",
+   "witness_text": "Nature in aw to him",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "5:doffed->doff’t",
+   "category": "check-scan",
+   "copy": "doffed",
+   "witness_reading": "doff’t",
+   "copy_text": "Had doffed her gaudy trim,",
+   "witness_text": "Had doff’t her gawdy trim,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "5:gaudy->gawdy",
+   "category": "spelling",
+   "copy": "gaudy",
+   "witness_reading": "gawdy",
+   "copy_text": "Had doffed her gaudy trim,",
+   "witness_text": "Had doff’t her gawdy trim,",
+   "proposal": "copy",
+   "reason": "spelling only: 'gaudy' in the copy-text edition, 'gawdy' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "13:sinful->sinfull",
+   "category": "spelling",
+   "copy": "sinful",
+   "witness_reading": "sinfull",
+   "copy_text": "Pollute with sinful blame,",
+   "witness_text": "Pollute with sinfull blame,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sinful' in the copy-text edition, 'sinfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "14:veil->Vail",
+   "category": "check-scan",
+   "copy": "veil",
+   "witness_reading": "Vail",
+   "copy_text": "The saintly veil of maiden white to throw;",
+   "witness_text": "The Saintly Vail of Maiden white to throw,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "16:near->neer",
+   "category": "supported",
+   "copy": "near",
+   "witness_reading": "neer",
+   "copy_text": "Should look so near upon her foul deformities.",
+   "witness_text": "Should look so neer upon her foul deformities.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "20:sphere,->sphear",
+   "category": "spelling",
+   "copy": "sphere,",
+   "witness_reading": "sphear",
+   "copy_text": "Down through the turning sphere,",
+   "witness_text": "Down through the turning sphear",
+   "proposal": "copy",
+   "reason": "spelling only: 'sphere,' in the copy-text edition, 'sphear' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "23:myrtle->mirtle",
+   "category": "spelling",
+   "copy": "myrtle",
+   "witness_reading": "mirtle",
+   "copy_text": "And, waving wide her myrtle wand,",
+   "witness_text": "And waving wide her mirtle wand,",
+   "proposal": "copy",
+   "reason": "spelling only: 'myrtle' in the copy-text edition, 'mirtle' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "24:universal->universall",
+   "category": "spelling",
+   "copy": "universal",
+   "witness_reading": "universall",
+   "copy_text": "She strikes a universal peace through sea and land.",
+   "witness_text": "She strikes a universall Peace through Sea and Land.",
+   "proposal": "copy",
+   "reason": "spelling only: 'universal' in the copy-text edition, 'universall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "25:battle’s->Battails",
+   "category": "spelling",
+   "copy": "battle’s",
+   "witness_reading": "Battails",
+   "copy_text": "No war, or battle’s sound,",
+   "witness_text": "No War, or Battails sound",
+   "proposal": "copy",
+   "reason": "spelling only: 'battle’s' in the copy-text edition, 'Battails' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "31:sat->sate",
+   "category": "spelling",
+   "copy": "sat",
+   "witness_reading": "sate",
+   "copy_text": "And kings sat still with awful eye,",
+   "witness_text": "And Kings sate still with awfull eye,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sat' in the copy-text edition, 'sate' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "31:awful->awfull",
+   "category": "spelling",
+   "copy": "awful",
+   "witness_reading": "awfull",
+   "copy_text": "And kings sat still with awful eye,",
+   "witness_text": "And Kings sate still with awfull eye,",
+   "proposal": "copy",
+   "reason": "spelling only: 'awful' in the copy-text edition, 'awfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "33:peaceful->peacefull",
+   "category": "spelling",
+   "copy": "peaceful",
+   "witness_reading": "peacefull",
+   "copy_text": "But peaceful was the night",
+   "witness_text": "But peacefull was the night",
+   "proposal": "copy",
+   "reason": "spelling only: 'peaceful' in the copy-text edition, 'peacefull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "34:Wherein->Wherin",
+   "category": "spelling",
+   "copy": "Wherein",
+   "witness_reading": "Wherin",
+   "copy_text": "Wherein the Prince of Light",
+   "witness_text": "Wherin the Prince of light",
+   "proposal": "copy",
+   "reason": "spelling only: 'Wherein' in the copy-text edition, 'Wherin' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "35:reign->raign",
+   "category": "check-scan",
+   "copy": "reign",
+   "witness_reading": "raign",
+   "copy_text": "His reign of peace upon the earth began.",
+   "witness_text": "His raign of peace upon the earth began:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "36:winds,->Windes",
+   "category": "spelling",
+   "copy": "winds,",
+   "witness_reading": "Windes",
+   "copy_text": "The winds, with wonder whist,",
+   "witness_text": "The Windes with wonder whist,",
+   "proposal": "copy",
+   "reason": "spelling only: 'winds,' in the copy-text edition, 'Windes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "38:joys->joyes",
+   "category": "spelling",
+   "copy": "joys",
+   "witness_reading": "joyes",
+   "copy_text": "Whispering new joys to the mild Ocean,",
+   "witness_text": "Whispering new joyes to the milde Ocean,",
+   "proposal": "copy",
+   "reason": "spelling only: 'joys' in the copy-text edition, 'joyes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "38:mild->milde",
+   "category": "spelling",
+   "copy": "mild",
+   "witness_reading": "milde",
+   "copy_text": "Whispering new joys to the mild Ocean,",
+   "witness_text": "Whispering new joyes to the milde Ocean,",
+   "proposal": "copy",
+   "reason": "spelling only: 'mild' in the copy-text edition, 'milde' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "42:fixed->fixt",
+   "category": "variant",
+   "copy": "fixed",
+   "witness_reading": "fixt",
+   "copy_text": "Stand fixed in steadfast gaze,",
+   "witness_text": "Stand fixt in stedfast gaze,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "42:steadfast->stedfast",
+   "category": "spelling",
+   "copy": "steadfast",
+   "witness_reading": "stedfast",
+   "copy_text": "Stand fixed in steadfast gaze,",
+   "witness_text": "Stand fixt in stedfast gaze,",
+   "proposal": "copy",
+   "reason": "spelling only: 'steadfast' in the copy-text edition, 'stedfast' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "43:precious->pretious",
+   "category": "check-scan",
+   "copy": "precious",
+   "witness_reading": "pretious",
+   "copy_text": "Bending one way their precious influence,",
+   "witness_text": "Bending one way their pretious influence,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "48:Until->Untill",
+   "category": "supported",
+   "copy": "Until",
+   "witness_reading": "Untill",
+   "copy_text": "Until their Lord himself bespake, and bid them go.",
+   "witness_text": "Untill their Lord himself bespake, and bid them go.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "53:inferior->inferiour",
+   "category": "supported",
+   "copy": "inferior",
+   "witness_reading": "inferiour",
+   "copy_text": "As his inferior flame",
+   "witness_text": "As his inferiour flame,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "54:new-enlightened->new enlightn’d",
+   "category": "supported",
+   "copy": "new-enlightened",
+   "witness_reading": "new enlightn’d",
+   "copy_text": "The new-enlightened world no more should need:",
+   "witness_text": "The new enlightn’d world no more should need;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "56:Than->Then",
+   "category": "check-scan",
+   "copy": "Than",
+   "witness_reading": "Then",
+   "copy_text": "Than his bright throne or burning axletree could bear.",
+   "witness_text": "Then his bright Throne, or burning Axletree could bear.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "59:Sat->Sate",
+   "category": "spelling",
+   "copy": "Sat",
+   "witness_reading": "Sate",
+   "copy_text": "Sat simply chatting in a rustic row;",
+   "witness_text": "Sate simply chatting in a rustick row;",
+   "proposal": "copy",
+   "reason": "spelling only: 'Sat' in the copy-text edition, 'Sate' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "59:rustic->rustick",
+   "category": "variant",
+   "copy": "rustic",
+   "witness_reading": "rustick",
+   "copy_text": "Sat simply chatting in a rustic row;",
+   "witness_text": "Sate simply chatting in a rustick row;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "62:come->com",
+   "category": "spelling",
+   "copy": "come",
+   "witness_reading": "com",
+   "copy_text": "Was kindly come to live with them below:",
+   "witness_text": "Was kindly com to live with them below;",
+   "proposal": "copy",
+   "reason": "spelling only: 'come' in the copy-text edition, 'com' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "63:else->els",
+   "category": "spelling",
+   "copy": "else",
+   "witness_reading": "els",
+   "copy_text": "Perhaps their loves, or else their sheep,",
+   "witness_text": "Perhaps their loves, or els their sheep,",
+   "proposal": "copy",
+   "reason": "spelling only: 'else' in the copy-text edition, 'els' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "64:busy->busie",
+   "category": "spelling",
+   "copy": "busy",
+   "witness_reading": "busie",
+   "copy_text": "Was all that did their silly thoughts so busy keep.",
+   "witness_text": "Was all that did their silly thoughts so busie keep.",
+   "proposal": "copy",
+   "reason": "spelling only: 'busy' in the copy-text edition, 'busie' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "67:mortal->mortall",
+   "category": "supported",
+   "copy": "mortal",
+   "witness_reading": "mortall",
+   "copy_text": "As never was by mortal finger strook,",
+   "witness_text": "As never was by mortall finger strook,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "70:blissful->blisfull",
+   "category": "spelling",
+   "copy": "blissful",
+   "witness_reading": "blisfull",
+   "copy_text": "As all their souls in blissful rapture took:",
+   "witness_text": "As all their souls in blisfull rapture took",
+   "proposal": "copy",
+   "reason": "spelling only: 'blissful' in the copy-text edition, 'blisfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "77:done,->don,",
+   "category": "spelling",
+   "copy": "done,",
+   "witness_reading": "don,",
+   "copy_text": "To think her part was done,",
+   "witness_text": "To think her part was don,",
+   "proposal": "copy",
+   "reason": "spelling only: 'done,' in the copy-text edition, 'don,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "78:reign->raign",
+   "category": "check-scan",
+   "copy": "reign",
+   "witness_reading": "raign",
+   "copy_text": "And that her reign had here its last fulfilling:",
+   "witness_text": "And that her raign had here its last fulfilling;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "83:shamefaced->shame-fac’t",
+   "category": "supported",
+   "copy": "shamefaced",
+   "witness_reading": "shame-fac’t",
+   "copy_text": "That with long beams the shamefaced Night arrayed;",
+   "witness_text": "That with long beams the shame-fac’t night array’d,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "86:displayed,->displaid,",
+   "category": "spelling",
+   "copy": "displayed,",
+   "witness_reading": "displaid,",
+   "copy_text": "Are seen in glittering ranks with wings displayed,",
+   "witness_text": "Are seen in glittering ranks with wings displaid,",
+   "proposal": "copy",
+   "reason": "spelling only: 'displayed,' in the copy-text edition, 'displaid,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "94:well-balanced->well-ballanc’t",
+   "category": "check-scan",
+   "copy": "well-balanced",
+   "witness_reading": "well-ballanc’t",
+   "copy_text": "And the well-balanced World on hinges hung,",
+   "witness_text": "And the well-ballanc’t world on hinges hung,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "96:weltering->weltring",
+   "category": "spelling",
+   "copy": "weltering",
+   "witness_reading": "weltring",
+   "copy_text": "And bid the weltering waves their oozy channel keep.",
+   "witness_text": "And bid the weltring waves their oozy channel keep.",
+   "proposal": "copy",
+   "reason": "spelling only: 'weltering' in the copy-text edition, 'weltring' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "97:crystal spheres!->Crystall sphears,",
+   "category": "spelling",
+   "copy": "crystal spheres!",
+   "witness_reading": "Crystall sphears,",
+   "copy_text": "Ring out, ye crystal spheres!",
+   "witness_text": "Ring out ye Crystall sphears,",
+   "proposal": "copy",
+   "reason": "spelling only: 'crystal spheres!' in the copy-text edition, 'Crystall sphears,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "102:bass->Base",
+   "category": "spelling",
+   "copy": "bass",
+   "witness_reading": "Base",
+   "copy_text": "And let the bass of heaven’s deep organ blow;",
+   "witness_text": "And let the Base of Heav’ns deep Organ blow",
+   "proposal": "copy",
+   "reason": "spelling only: 'bass' in the copy-text edition, 'Base' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "104:the angelic->th’Angelike",
+   "category": "check-scan",
+   "copy": "the angelic",
+   "witness_reading": "th’Angelike",
+   "copy_text": "Make up full consort to the angelic symphony.",
+   "witness_text": "Make up full consort to th’Angelike symphony.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "115:Orbed in a->Th’enameld Arras of the",
+   "category": "check-scan",
+   "copy": "Orbed in a",
+   "witness_reading": "Th’enameld Arras of the",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "None:->wearing,",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "wearing,",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "115:like glories wearing,->",
+   "category": "check-scan",
+   "copy": "like glories wearing,",
+   "witness_reading": "",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "116:will sit->set",
+   "category": "check-scan",
+   "copy": "will sit",
+   "witness_reading": "set",
+   "copy_text": "Mercy will sit between,",
+   "witness_text": "And Mercy set between,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "117:celestial->Celestiall",
+   "category": "spelling",
+   "copy": "celestial",
+   "witness_reading": "Celestiall",
+   "copy_text": "Throned in celestial sheen,",
+   "witness_text": "Thron’d in Celestiall sheen,",
+   "proposal": "copy",
+   "reason": "spelling only: 'celestial' in the copy-text edition, 'Celestiall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "118:steering;->stearing,",
+   "category": "check-scan",
+   "copy": "steering;",
+   "witness_reading": "stearing,",
+   "copy_text": "With radiant feet the tissued clouds down steering;",
+   "witness_text": "With radiant feet the tissued clouds down stearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "119:some festival,->som festivall,",
+   "category": "spelling",
+   "copy": "some festival,",
+   "witness_reading": "som festivall,",
+   "copy_text": "And Heaven, as at some festival,",
+   "witness_text": "And Heav’n as at som festivall,",
+   "proposal": "copy",
+   "reason": "spelling only: 'some festival,' in the copy-text edition, 'som festivall,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "121:says->sayes",
+   "category": "spelling",
+   "copy": "says",
+   "witness_reading": "sayes",
+   "copy_text": "But wisest Fate says No,",
+   "witness_text": "But wisest Fate sayes no,",
+   "proposal": "copy",
+   "reason": "spelling only: 'says' in the copy-text edition, 'sayes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "None:->lies",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "lies",
+   "copy_text": "The Babe yet lies in smiling infancy",
+   "witness_text": "The Babe lies yet in smiling Infancy,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "123:lies->",
+   "category": "check-scan",
+   "copy": "lies",
+   "witness_reading": "",
+   "copy_text": "The Babe yet lies in smiling infancy",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "126:glorify:->glorifie:",
+   "category": "spelling",
+   "copy": "glorify:",
+   "witness_reading": "glorifie:",
+   "copy_text": "So both himself and us to glorify:",
+   "witness_text": "So both himself and us to glorifie:",
+   "proposal": "copy",
+   "reason": "spelling only: 'glorify:' in the copy-text edition, 'glorifie:' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "128:wakeful->wakefull",
+   "category": "supported",
+   "copy": "wakeful",
+   "witness_reading": "wakefull",
+   "copy_text": "The wakeful trump of doom must thunder through the deep.",
+   "witness_text": "The wakefull trump of doom must thunder through the deep,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "131:smouldering->smouldring",
+   "category": "spelling",
+   "copy": "smouldering",
+   "witness_reading": "smouldring",
+   "copy_text": "While the red fire and smouldering clouds outbrake:",
+   "witness_text": "While the red fire, and smouldring clouds out brake:",
+   "proposal": "copy",
+   "reason": "spelling only: 'smouldering' in the copy-text edition, 'smouldring' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "132:aghast->agast",
+   "category": "check-scan",
+   "copy": "aghast",
+   "witness_reading": "agast",
+   "copy_text": "The aged Earth, aghast",
+   "witness_text": "The agèd Earth agast",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "133:terror->terrour",
+   "category": "spelling",
+   "copy": "terror",
+   "witness_reading": "terrour",
+   "copy_text": "With terror of that blast,",
+   "witness_text": "With terrour of that blast,",
+   "proposal": "copy",
+   "reason": "spelling only: 'terror' in the copy-text edition, 'terrour' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "136:dreadful->dreadfull",
+   "category": "spelling",
+   "copy": "dreadful",
+   "witness_reading": "dreadfull",
+   "copy_text": "The dreadful Judge in middle air shall spread his throne.",
+   "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
+   "proposal": "copy",
+   "reason": "spelling only: 'dreadful' in the copy-text edition, 'dreadfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "143:wroth->wrath",
+   "category": "check-scan",
+   "copy": "wroth",
+   "witness_reading": "wrath",
+   "copy_text": "And, wroth to see his kingdom fail,",
+   "witness_text": "And wrath to see his Kingdom fail,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:Swinges->Swindges",
+   "category": "check-scan",
+   "copy": "Swinges",
+   "witness_reading": "Swindges",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:horror->Horrour",
+   "category": "spelling",
+   "copy": "horror",
+   "witness_reading": "Horrour",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": "copy",
+   "reason": "spelling only: 'horror' in the copy-text edition, 'Horrour' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:folded->foulded",
+   "category": "spelling",
+   "copy": "folded",
+   "witness_reading": "foulded",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": "copy",
+   "reason": "spelling only: 'folded' in the copy-text edition, 'foulded' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "145:dumb;->dumm,",
+   "category": "check-scan",
+   "copy": "dumb;",
+   "witness_reading": "dumm,",
+   "copy_text": "The Oracles are dumb;",
+   "witness_text": "The Oracles are dumm,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "146:hum->humm",
+   "category": "spelling",
+   "copy": "hum",
+   "witness_reading": "humm",
+   "copy_text": "No voice or hideous hum",
+   "witness_text": "No voice or hideous humm",
+   "proposal": "copy",
+   "reason": "spelling only: 'hum' in the copy-text edition, 'humm' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "150:shriek->shreik",
+   "category": "spelling",
+   "copy": "shriek",
+   "witness_reading": "shreik",
+   "copy_text": "With hollow shriek the steep of Delphos leaving.",
+   "witness_text": "With hollow shreik the steep of Delphos leaving.",
+   "proposal": "copy",
+   "reason": "spelling only: 'shriek' in the copy-text edition, 'shreik' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "153:o’er,->o’re,",
+   "category": "spelling",
+   "copy": "o’er,",
+   "witness_reading": "o’re,",
+   "copy_text": "The lonely mountains o’er,",
+   "witness_text": "The lonely mountains o’re,",
+   "proposal": "copy",
+   "reason": "spelling only: 'o’er,' in the copy-text edition, 'o’re,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "159:flower-inwoven->flowre-inwov’n",
+   "category": "spelling",
+   "copy": "flower-inwoven",
+   "witness_reading": "flowre-inwov’n",
+   "copy_text": "With flower-inwoven tresses torn",
+   "witness_text": "With flowre-inwov’n tresses torn",
+   "proposal": "copy",
+   "reason": "spelling only: 'flower-inwoven' in the copy-text edition, 'flowre-inwov’n' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "160:Nymphs->Nimphs",
+   "category": "spelling",
+   "copy": "Nymphs",
+   "witness_reading": "Nimphs",
+   "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
+   "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
+   "proposal": "copy",
+   "reason": "spelling only: 'Nymphs' in the copy-text edition, 'Nimphs' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "166:flamens->Flamins",
+   "category": "check-scan",
+   "copy": "flamens",
+   "witness_reading": "Flamins",
+   "copy_text": "Affrights the flamens at their service quaint;",
+   "witness_text": "Affrights the Flamins at their service quaint;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "171:twice-battered->twise-batter’d",
+   "category": "check-scan",
+   "copy": "twice-battered",
+   "witness_reading": "twise-batter’d",
+   "copy_text": "With that twice-battered god of Palestine;",
+   "witness_text": "With that twise-batter’d god of Palestine,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "175:Lybic->Libyc",
+   "category": "spelling",
+   "copy": "Lybic",
+   "witness_reading": "Libyc",
+   "copy_text": "The Lybic Hammon shrinks his horn;",
+   "witness_text": "The Libyc Hammon shrinks his horn,",
+   "proposal": "copy",
+   "reason": "spelling only: 'Lybic' in the copy-text edition, 'Libyc' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "176:Thammuz->Thamuz",
+   "category": "spelling",
+   "copy": "Thammuz",
+   "witness_reading": "Thamuz",
+   "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
+   "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
+   "proposal": "copy",
+   "reason": "spelling only: 'Thammuz' in the copy-text edition, 'Thamuz' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "178:dread->dred,",
+   "category": "spelling",
+   "copy": "dread",
+   "witness_reading": "dred,",
+   "copy_text": "Hath left in shadows dread",
+   "witness_text": "Hath left in shadows dred,",
+   "proposal": "copy",
+   "reason": "spelling only: 'dread' in the copy-text edition, 'dred,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "182:dismal->dismall",
+   "category": "spelling",
+   "copy": "dismal",
+   "witness_reading": "dismall",
+   "copy_text": "In dismal dance about the furnace blue;",
+   "witness_text": "In dismall dance about the furnace blue;",
+   "proposal": "copy",
+   "reason": "spelling only: 'dismal' in the copy-text edition, 'dismall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "184:haste.->hast.",
+   "category": "spelling",
+   "copy": "haste.",
+   "witness_reading": "hast.",
+   "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
+   "witness_text": "Isis and Orus, and the Dog Anubis hast.",
+   "proposal": "copy",
+   "reason": "spelling only: 'haste.' in the copy-text edition, 'hast.' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "187:unshowered grass->unshowr’d Grasse",
+   "category": "supported",
+   "copy": "unshowered grass",
+   "witness_reading": "unshowr’d Grasse",
+   "copy_text": "Trampling the unshowered grass with lowings loud;",
+   "witness_text": "Trampling the unshowr’d Grasse with lowings loud:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "190:Nought->Naught",
+   "category": "check-scan",
+   "copy": "Nought",
+   "witness_reading": "Naught",
+   "copy_text": "Nought but profoundest Hell can be his shroud;",
+   "witness_text": "Naught but profoundest Hell can be his shroud,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "191:timbrelled->Timbrel’d",
+   "category": "spelling",
+   "copy": "timbrelled",
+   "witness_reading": "Timbrel’d",
+   "copy_text": "In vain, with timbrelled anthems dark,",
+   "witness_text": "In vain with Timbrel’d Anthems dark",
+   "proposal": "copy",
+   "reason": "spelling only: 'timbrelled' in the copy-text edition, 'Timbrel’d' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "192:worshipped->worshipt",
+   "category": "supported",
+   "copy": "worshipped",
+   "witness_reading": "worshipt",
+   "copy_text": "The sable-stoled sorcerers bear his worshipped ark.",
+   "witness_text": "The sable-stolèd Sorcerers bear his worshipt Ark.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "194:dreaded->dredded",
+   "category": "supported",
+   "copy": "dreaded",
+   "witness_reading": "dredded",
+   "copy_text": "The dreaded Infant’s hand;",
+   "witness_text": "The dredded Infants hand,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "195:rays->rayes",
+   "category": "supported",
+   "copy": "rays",
+   "witness_reading": "rayes",
+   "copy_text": "The rays of Bethlehem blind his dusky eyn;",
+   "witness_text": "The rayes of Bethlehem blind his dusky eyn;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "200:swaddling->swadling",
+   "category": "supported",
+   "copy": "swaddling",
+   "witness_reading": "swadling",
+   "copy_text": "Can in his swaddling bands control the damned crew.",
+   "witness_text": "Can in his swadling bands controul the damnèd crew,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "200:control->controul",
+   "category": "supported",
+   "copy": "control",
+   "witness_reading": "controul",
+   "copy_text": "Can in his swaddling bands control the damned crew.",
+   "witness_text": "Can in his swadling bands controul the damnèd crew,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "205:the infernal->th’infernall",
+   "category": "supported",
+   "copy": "the infernal",
+   "witness_reading": "th’infernall",
+   "copy_text": "Troop to the infernal jail,",
+   "witness_text": "Troop to th’infernall jail,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "206:several->severall",
+   "category": "supported",
+   "copy": "several",
+   "witness_reading": "severall",
+   "copy_text": "Each fettered ghost slips to his several grave,",
+   "witness_text": "Each fetter’d Ghost slips to his severall grave,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "207:fays->Fayes,",
+   "category": "supported",
+   "copy": "fays",
+   "witness_reading": "Fayes,",
+   "copy_text": "And the yellow-skirted fays",
+   "witness_text": "And the yellow-skirted Fayes,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "213:fixed->fixt",
+   "category": "supported",
+   "copy": "fixed",
+   "witness_reading": "fixt",
+   "copy_text": "Hath fixed her polished car,",
+   "witness_text": "Hath fixt her polisht Car,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "213:polished->polisht",
+   "category": "supported",
+   "copy": "polished",
+   "witness_reading": "polisht",
+   "copy_text": "Hath fixed her polished car,",
+   "witness_text": "Hath fixt her polisht Car,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20the%20Winter%20wilde%2C&end=Bright-harnest%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "216:Bright-harnessed->Bright-harnest",
+   "category": "supported",
+   "copy": "Bright-harnessed",
+   "witness_reading": "Bright-harnest",
+   "copy_text": "Bright-harnessed Angels sit in order serviceable.",
+   "witness_text": "Bright-harnest Angels sit in order serviceable.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1745",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "1:wild,->wilde,",
+   "category": "spelling",
+   "copy": "wild,",
+   "witness_reading": "wilde,",
+   "copy_text": "It was the winter wild,",
+   "witness_text": "IT was the Winter wilde,",
+   "proposal": "copy",
+   "reason": "spelling only: 'wild,' in the copy-text edition, 'wilde,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "2:heaven-born child->Heav’n-born-childe,",
+   "category": "check-scan",
+   "copy": "heaven-born child",
+   "witness_reading": "Heav’n-born-childe,",
+   "copy_text": "While the heaven-born child",
+   "witness_text": "While the Heav’n-born-childe,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "4:awe->aw",
+   "category": "check-scan",
+   "copy": "awe",
+   "witness_reading": "aw",
+   "copy_text": "Nature, in awe to him,",
+   "witness_text": "Nature in aw to him",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "5:doffed->doff’t",
+   "category": "check-scan",
+   "copy": "doffed",
+   "witness_reading": "doff’t",
+   "copy_text": "Had doffed her gaudy trim,",
+   "witness_text": "Had doff’t her gawdy trim,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "5:gaudy->gawdy",
+   "category": "spelling",
+   "copy": "gaudy",
+   "witness_reading": "gawdy",
+   "copy_text": "Had doffed her gaudy trim,",
+   "witness_text": "Had doff’t her gawdy trim,",
+   "proposal": "copy",
+   "reason": "spelling only: 'gaudy' in the copy-text edition, 'gawdy' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "10:woos->woo’d",
+   "category": "supported",
+   "copy": "woos",
+   "witness_reading": "woo’d",
+   "copy_text": "She woos the gentle air",
+   "witness_text": "She woo’d the gentle Air",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "13:sinful->sinfull",
+   "category": "spelling",
+   "copy": "sinful",
+   "witness_reading": "sinfull",
+   "copy_text": "Pollute with sinful blame,",
+   "witness_text": "Pollute with sinfull blame,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sinful' in the copy-text edition, 'sinfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "14:veil->Vail",
+   "category": "check-scan",
+   "copy": "veil",
+   "witness_reading": "Vail",
+   "copy_text": "The saintly veil of maiden white to throw;",
+   "witness_text": "The Saintly Vail of Maiden white to throw,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "20:sphere,->sphear",
+   "category": "spelling",
+   "copy": "sphere,",
+   "witness_reading": "sphear",
+   "copy_text": "Down through the turning sphere,",
+   "witness_text": "Down through the turning sphear",
+   "proposal": "copy",
+   "reason": "spelling only: 'sphere,' in the copy-text edition, 'sphear' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "23:myrtle->mirtle",
+   "category": "spelling",
+   "copy": "myrtle",
+   "witness_reading": "mirtle",
+   "copy_text": "And, waving wide her myrtle wand,",
+   "witness_text": "And waving wide her mirtle wand,",
+   "proposal": "copy",
+   "reason": "spelling only: 'myrtle' in the copy-text edition, 'mirtle' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "24:universal->universall",
+   "category": "spelling",
+   "copy": "universal",
+   "witness_reading": "universall",
+   "copy_text": "She strikes a universal peace through sea and land.",
+   "witness_text": "She strikes a universall Peace through Sea and Land.",
+   "proposal": "copy",
+   "reason": "spelling only: 'universal' in the copy-text edition, 'universall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "25:battle’s->Battails",
+   "category": "spelling",
+   "copy": "battle’s",
+   "witness_reading": "Battails",
+   "copy_text": "No war, or battle’s sound,",
+   "witness_text": "No War, or Battails sound",
+   "proposal": "copy",
+   "reason": "spelling only: 'battle’s' in the copy-text edition, 'Battails' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "31:sat->sate",
+   "category": "spelling",
+   "copy": "sat",
+   "witness_reading": "sate",
+   "copy_text": "And kings sat still with awful eye,",
+   "witness_text": "And Kings sate still with awfull eye,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sat' in the copy-text edition, 'sate' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "31:awful->awfull",
+   "category": "spelling",
+   "copy": "awful",
+   "witness_reading": "awfull",
+   "copy_text": "And kings sat still with awful eye,",
+   "witness_text": "And Kings sate still with awfull eye,",
+   "proposal": "copy",
+   "reason": "spelling only: 'awful' in the copy-text edition, 'awfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "33:peaceful->peacefull",
+   "category": "spelling",
+   "copy": "peaceful",
+   "witness_reading": "peacefull",
+   "copy_text": "But peaceful was the night",
+   "witness_text": "But peacefull was the night",
+   "proposal": "copy",
+   "reason": "spelling only: 'peaceful' in the copy-text edition, 'peacefull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "34:Wherein->Wherin",
+   "category": "spelling",
+   "copy": "Wherein",
+   "witness_reading": "Wherin",
+   "copy_text": "Wherein the Prince of Light",
+   "witness_text": "Wherin the Prince of light",
+   "proposal": "copy",
+   "reason": "spelling only: 'Wherein' in the copy-text edition, 'Wherin' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "35:reign->raign",
+   "category": "check-scan",
+   "copy": "reign",
+   "witness_reading": "raign",
+   "copy_text": "His reign of peace upon the earth began.",
+   "witness_text": "His raign of peace upon the earth began:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "36:winds,->Windes",
+   "category": "spelling",
+   "copy": "winds,",
+   "witness_reading": "Windes",
+   "copy_text": "The winds, with wonder whist,",
+   "witness_text": "The Windes with wonder whist,",
+   "proposal": "copy",
+   "reason": "spelling only: 'winds,' in the copy-text edition, 'Windes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "38:joys->joyes",
+   "category": "spelling",
+   "copy": "joys",
+   "witness_reading": "joyes",
+   "copy_text": "Whispering new joys to the mild Ocean,",
+   "witness_text": "Whispering new joyes to the milde Ocean,",
+   "proposal": "copy",
+   "reason": "spelling only: 'joys' in the copy-text edition, 'joyes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "38:mild->milde",
+   "category": "spelling",
+   "copy": "mild",
+   "witness_reading": "milde",
+   "copy_text": "Whispering new joys to the mild Ocean,",
+   "witness_text": "Whispering new joyes to the milde Ocean,",
+   "proposal": "copy",
+   "reason": "spelling only: 'mild' in the copy-text edition, 'milde' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "42:fixed->fit",
+   "category": "variant",
+   "copy": "fixed",
+   "witness_reading": "fit",
+   "copy_text": "Stand fixed in steadfast gaze,",
+   "witness_text": "Stand fit in steadfast gaze,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "43:precious->pretious",
+   "category": "check-scan",
+   "copy": "precious",
+   "witness_reading": "pretious",
+   "copy_text": "Bending one way their precious influence,",
+   "witness_text": "Bending one way their pretious influence,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "56:Than->Then",
+   "category": "check-scan",
+   "copy": "Than",
+   "witness_reading": "Then",
+   "copy_text": "Than his bright throne or burning axletree could bear.",
+   "witness_text": "Then his bright Throne, or burning Axletree could bear.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "59:Sat->Sate",
+   "category": "spelling",
+   "copy": "Sat",
+   "witness_reading": "Sate",
+   "copy_text": "Sat simply chatting in a rustic row;",
+   "witness_text": "Sate simply chatting in a rustic row;",
+   "proposal": "copy",
+   "reason": "spelling only: 'Sat' in the copy-text edition, 'Sate' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "62:come->com",
+   "category": "spelling",
+   "copy": "come",
+   "witness_reading": "com",
+   "copy_text": "Was kindly come to live with them below:",
+   "witness_text": "Was kindly com to live with them below;",
+   "proposal": "copy",
+   "reason": "spelling only: 'come' in the copy-text edition, 'com' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "63:else->els",
+   "category": "spelling",
+   "copy": "else",
+   "witness_reading": "els",
+   "copy_text": "Perhaps their loves, or else their sheep,",
+   "witness_text": "Perhaps their loves, or els their sheep,",
+   "proposal": "copy",
+   "reason": "spelling only: 'else' in the copy-text edition, 'els' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "64:busy->busie",
+   "category": "spelling",
+   "copy": "busy",
+   "witness_reading": "busie",
+   "copy_text": "Was all that did their silly thoughts so busy keep.",
+   "witness_text": "Was all that did their silly thoughts so busie keep.",
+   "proposal": "copy",
+   "reason": "spelling only: 'busy' in the copy-text edition, 'busie' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "70:blissful->blisfull",
+   "category": "spelling",
+   "copy": "blissful",
+   "witness_reading": "blisfull",
+   "copy_text": "As all their souls in blissful rapture took:",
+   "witness_text": "As all their souls in blisfull rapture took:",
+   "proposal": "copy",
+   "reason": "spelling only: 'blissful' in the copy-text edition, 'blisfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "77:done,->don",
+   "category": "spelling",
+   "copy": "done,",
+   "witness_reading": "don",
+   "copy_text": "To think her part was done,",
+   "witness_text": "To think her part was don",
+   "proposal": "copy",
+   "reason": "spelling only: 'done,' in the copy-text edition, 'don' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "78:reign->raign",
+   "category": "check-scan",
+   "copy": "reign",
+   "witness_reading": "raign",
+   "copy_text": "And that her reign had here its last fulfilling:",
+   "witness_text": "And that her raign had here its last fulfilling;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "86:displayed,->displaid,",
+   "category": "spelling",
+   "copy": "displayed,",
+   "witness_reading": "displaid,",
+   "copy_text": "Are seen in glittering ranks with wings displayed,",
+   "witness_text": "Are seen in glittering ranks with wings displaid,",
+   "proposal": "copy",
+   "reason": "spelling only: 'displayed,' in the copy-text edition, 'displaid,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "94:well-balanced->well-ballanc’t",
+   "category": "check-scan",
+   "copy": "well-balanced",
+   "witness_reading": "well-ballanc’t",
+   "copy_text": "And the well-balanced World on hinges hung,",
+   "witness_text": "And the well-ballanc’t world on hinges hung,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "96:weltering->weltring",
+   "category": "spelling",
+   "copy": "weltering",
+   "witness_reading": "weltring",
+   "copy_text": "And bid the weltering waves their oozy channel keep.",
+   "witness_text": "And bid the weltring waves their oozy channel keep.",
+   "proposal": "copy",
+   "reason": "spelling only: 'weltering' in the copy-text edition, 'weltring' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "97:crystal spheres!->Crystall sphears,",
+   "category": "spelling",
+   "copy": "crystal spheres!",
+   "witness_reading": "Crystall sphears,",
+   "copy_text": "Ring out, ye crystal spheres!",
+   "witness_text": "Ring out ye Crystall sphears,",
+   "proposal": "copy",
+   "reason": "spelling only: 'crystal spheres!' in the copy-text edition, 'Crystall sphears,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "102:bass->Base",
+   "category": "spelling",
+   "copy": "bass",
+   "witness_reading": "Base",
+   "copy_text": "And let the bass of heaven’s deep organ blow;",
+   "witness_text": "And let the Base of Heav’ns deep Organ blow,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bass' in the copy-text edition, 'Base' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "104:the angelic->th’Angelike",
+   "category": "check-scan",
+   "copy": "the angelic",
+   "witness_reading": "th’Angelike",
+   "copy_text": "Make up full consort to the angelic symphony.",
+   "witness_text": "Make up full consort to th’Angelike symphony.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "115:Orbed in a->Th’enameld Arras of the",
+   "category": "check-scan",
+   "copy": "Orbed in a",
+   "witness_reading": "Th’enameld Arras of the",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "None:->wearing,",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "wearing,",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "Th’enameld Arras of the Rain-bow wearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "115:like glories wearing,->",
+   "category": "check-scan",
+   "copy": "like glories wearing,",
+   "witness_reading": "",
+   "copy_text": "Orbed in a rainbow; and, like glories wearing,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "116:will sit->set",
+   "category": "check-scan",
+   "copy": "will sit",
+   "witness_reading": "set",
+   "copy_text": "Mercy will sit between,",
+   "witness_text": "And Mercy set between",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "117:celestial->Celestiall",
+   "category": "spelling",
+   "copy": "celestial",
+   "witness_reading": "Celestiall",
+   "copy_text": "Throned in celestial sheen,",
+   "witness_text": "Thron’d in Celestiall sheen,",
+   "proposal": "copy",
+   "reason": "spelling only: 'celestial' in the copy-text edition, 'Celestiall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "118:steering;->stearing,",
+   "category": "check-scan",
+   "copy": "steering;",
+   "witness_reading": "stearing,",
+   "copy_text": "With radiant feet the tissued clouds down steering;",
+   "witness_text": "With radiant feet the tissued clouds down stearing,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "119:some festival,->som festivall,",
+   "category": "spelling",
+   "copy": "some festival,",
+   "witness_reading": "som festivall,",
+   "copy_text": "And Heaven, as at some festival,",
+   "witness_text": "And Heav’n as at som festivall,",
+   "proposal": "copy",
+   "reason": "spelling only: 'some festival,' in the copy-text edition, 'som festivall,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "121:says->sayes",
+   "category": "spelling",
+   "copy": "says",
+   "witness_reading": "sayes",
+   "copy_text": "But wisest Fate says No,",
+   "witness_text": "But wisest Fate sayes no,",
+   "proposal": "copy",
+   "reason": "spelling only: 'says' in the copy-text edition, 'sayes' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "None:->lies",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "lies",
+   "copy_text": "The Babe yet lies in smiling infancy",
+   "witness_text": "The Babe lies yet in smiling Infancy,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "123:lies->",
+   "category": "check-scan",
+   "copy": "lies",
+   "witness_reading": "",
+   "copy_text": "The Babe yet lies in smiling infancy",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "126:glorify:->glorifie:",
+   "category": "spelling",
+   "copy": "glorify:",
+   "witness_reading": "glorifie:",
+   "copy_text": "So both himself and us to glorify:",
+   "witness_text": "So both himself and us to glorifie:",
+   "proposal": "copy",
+   "reason": "spelling only: 'glorify:' in the copy-text edition, 'glorifie:' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "131:smouldering->smouldring",
+   "category": "spelling",
+   "copy": "smouldering",
+   "witness_reading": "smouldring",
+   "copy_text": "While the red fire and smouldering clouds outbrake:",
+   "witness_text": "While the red fire, and smouldring clouds out brake:",
+   "proposal": "copy",
+   "reason": "spelling only: 'smouldering' in the copy-text edition, 'smouldring' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "132:aghast->agast",
+   "category": "check-scan",
+   "copy": "aghast",
+   "witness_reading": "agast",
+   "copy_text": "The aged Earth, aghast",
+   "witness_text": "The aged Earth agast",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "133:terror->terrour",
+   "category": "spelling",
+   "copy": "terror",
+   "witness_reading": "terrour",
+   "copy_text": "With terror of that blast,",
+   "witness_text": "With terrour of that blast,",
+   "proposal": "copy",
+   "reason": "spelling only: 'terror' in the copy-text edition, 'terrour' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "136:dreadful->dreadfull",
+   "category": "spelling",
+   "copy": "dreadful",
+   "witness_reading": "dreadfull",
+   "copy_text": "The dreadful Judge in middle air shall spread his throne.",
+   "witness_text": "The dreadfull Judge in middle Air shall spread his throne.",
+   "proposal": "copy",
+   "reason": "spelling only: 'dreadful' in the copy-text edition, 'dreadfull' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "143:wroth->wrath",
+   "category": "check-scan",
+   "copy": "wroth",
+   "witness_reading": "wrath",
+   "copy_text": "And, wroth to see his kingdom fail,",
+   "witness_text": "And wrath to see his Kingdom fail,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:Swinges->Swindges",
+   "category": "check-scan",
+   "copy": "Swinges",
+   "witness_reading": "Swindges",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:horror->Horrour",
+   "category": "spelling",
+   "copy": "horror",
+   "witness_reading": "Horrour",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": "copy",
+   "reason": "spelling only: 'horror' in the copy-text edition, 'Horrour' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "144:folded->foulded",
+   "category": "spelling",
+   "copy": "folded",
+   "witness_reading": "foulded",
+   "copy_text": "Swinges the scaly horror of his folded tail.",
+   "witness_text": "Swindges the scaly Horrour of his foulded tail.",
+   "proposal": "copy",
+   "reason": "spelling only: 'folded' in the copy-text edition, 'foulded' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "145:dumb;->dumm,",
+   "category": "check-scan",
+   "copy": "dumb;",
+   "witness_reading": "dumm,",
+   "copy_text": "The Oracles are dumb;",
+   "witness_text": "The Oracles are dumm,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "146:hum->humm",
+   "category": "spelling",
+   "copy": "hum",
+   "witness_reading": "humm",
+   "copy_text": "No voice or hideous hum",
+   "witness_text": "No voice or hideous humm",
+   "proposal": "copy",
+   "reason": "spelling only: 'hum' in the copy-text edition, 'humm' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "150:shriek->shreik",
+   "category": "spelling",
+   "copy": "shriek",
+   "witness_reading": "shreik",
+   "copy_text": "With hollow shriek the steep of Delphos leaving.",
+   "witness_text": "With hollow shreik the steep of Delphos leaving.",
+   "proposal": "copy",
+   "reason": "spelling only: 'shriek' in the copy-text edition, 'shreik' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "153:o’er,->o’re,",
+   "category": "spelling",
+   "copy": "o’er,",
+   "witness_reading": "o’re,",
+   "copy_text": "The lonely mountains o’er,",
+   "witness_text": "The lonely mountains o’re,",
+   "proposal": "copy",
+   "reason": "spelling only: 'o’er,' in the copy-text edition, 'o’re,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "159:flower-inwoven->flowre-inwov’n",
+   "category": "spelling",
+   "copy": "flower-inwoven",
+   "witness_reading": "flowre-inwov’n",
+   "copy_text": "With flower-inwoven tresses torn",
+   "witness_text": "With flowre-inwov’n tresses torn",
+   "proposal": "copy",
+   "reason": "spelling only: 'flower-inwoven' in the copy-text edition, 'flowre-inwov’n' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "160:Nymphs->Nimphs",
+   "category": "spelling",
+   "copy": "Nymphs",
+   "witness_reading": "Nimphs",
+   "copy_text": "The Nymphs in twilight shade of tangled thickets mourn.",
+   "witness_text": "The Nimphs in twilight shade of tangled thickets mourn.",
+   "proposal": "copy",
+   "reason": "spelling only: 'Nymphs' in the copy-text edition, 'Nimphs' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "166:flamens->Flamins",
+   "category": "check-scan",
+   "copy": "flamens",
+   "witness_reading": "Flamins",
+   "copy_text": "Affrights the flamens at their service quaint;",
+   "witness_text": "Affrights the Flamins at their service quaint;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "171:twice-battered->twise-batter’d",
+   "category": "check-scan",
+   "copy": "twice-battered",
+   "witness_reading": "twise-batter’d",
+   "copy_text": "With that twice-battered god of Palestine;",
+   "witness_text": "With that twise-batter’d god of Palestine,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "175:Lybic->Libyc",
+   "category": "spelling",
+   "copy": "Lybic",
+   "witness_reading": "Libyc",
+   "copy_text": "The Lybic Hammon shrinks his horn;",
+   "witness_text": "The Libyc Hammon shrinks his horn,",
+   "proposal": "copy",
+   "reason": "spelling only: 'Lybic' in the copy-text edition, 'Libyc' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "176:Thammuz->Thamuz",
+   "category": "spelling",
+   "copy": "Thammuz",
+   "witness_reading": "Thamuz",
+   "copy_text": "In vain the Tyrian maids their wounded Thammuz mourn.",
+   "witness_text": "In vain the Tyrian Maids their wounded Thamuz mourn.",
+   "proposal": "copy",
+   "reason": "spelling only: 'Thammuz' in the copy-text edition, 'Thamuz' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "178:dread->dred,",
+   "category": "spelling",
+   "copy": "dread",
+   "witness_reading": "dred,",
+   "copy_text": "Hath left in shadows dread",
+   "witness_text": "Hath left in shadows dred,",
+   "proposal": "copy",
+   "reason": "spelling only: 'dread' in the copy-text edition, 'dred,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "182:dismal->dismall",
+   "category": "spelling",
+   "copy": "dismal",
+   "witness_reading": "dismall",
+   "copy_text": "In dismal dance about the furnace blue;",
+   "witness_text": "In dismall dance about the furnace Blue;",
+   "proposal": "copy",
+   "reason": "spelling only: 'dismal' in the copy-text edition, 'dismall' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "183:The->And",
+   "category": "supported",
+   "copy": "The",
+   "witness_reading": "And",
+   "copy_text": "The brutish gods of Nile as fast,",
+   "witness_text": "And Brutish gods of Nile as fast,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "184:haste.->hast.",
+   "category": "spelling",
+   "copy": "haste.",
+   "witness_reading": "hast.",
+   "copy_text": "Isis, and Orus, and the dog Anubis, haste.",
+   "witness_text": "Isis and Orus, and the Dog Anubis hast.",
+   "proposal": "copy",
+   "reason": "spelling only: 'haste.' in the copy-text edition, 'hast.' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "190:Nought->Naught",
+   "category": "check-scan",
+   "copy": "Nought",
+   "witness_reading": "Naught",
+   "copy_text": "Nought but profoundest Hell can be his shroud;",
+   "witness_text": "Naught but profoundest Hell can be his shroud:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1745#start=IT%20was%20the%20Winter%20wilde%2C&end=Bright-harness%27d%20Angels%20sit%20in%20order%20serviceable.",
+   "difference": "191:timbrelled->timbrel’d",
+   "category": "spelling",
+   "copy": "timbrelled",
+   "witness_reading": "timbrel’d",
+   "copy_text": "In vain, with timbrelled anthems dark,",
+   "witness_text": "In vain with timbrel’d anthems dark",
+   "proposal": "copy",
+   "reason": "spelling only: 'timbrelled' in the copy-text edition, 'timbrel’d' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

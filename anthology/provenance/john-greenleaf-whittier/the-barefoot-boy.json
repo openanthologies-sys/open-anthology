@@ -53,7 +53,7 @@
      "witness": "wild flower’s",
      "copy_text": "Of the wild-flower’s time and place,",
      "witness_text": "Of the wild flower’s time and place,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -61,7 +61,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Blessings%20on%20thee%2C%20little%20man%2C&end=Ere%20it%20passes%2C%20barefoot%20boy%21",
+   "difference": "24:wild-flower’s->wild flower’s",
+   "category": "variant",
+   "copy": "wild-flower’s",
+   "witness_reading": "wild flower’s",
+   "copy_text": "Of the wild-flower’s time and place,",
+   "witness_text": "Of the wild flower’s time and place,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/428",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

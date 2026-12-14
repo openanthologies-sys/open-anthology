@@ -1,0 +1,128 @@
+{
+ "poem": "claude-mckay/harlem-shadows",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.&title=HARLEM%20SHADOWS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/harlem-shadows.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "Harlem Shadows",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/harlem-shadows.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "None:->Eager",
+     "copy_line": null,
+     "witness_line": 4,
+     "copy": "",
+     "witness": "Eager",
+     "copy_text": "Its veil. I see the shapes of girls who pass",
+     "witness_text": "Eager to heed desire’s insistent call:",
+     "status": "drafted"
+    },
+    {
+     "key": "4:bend and barter at->heed",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "bend and barter at",
+     "witness": "heed",
+     "copy_text": "To bend and barter at desire’s call.",
+     "witness_text": "Eager to heed desire’s insistent call:",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->insistent",
+     "copy_line": null,
+     "witness_line": 4,
+     "copy": "",
+     "witness": "insistent",
+     "copy_text": "To bend and barter at desire’s call.",
+     "witness_text": "Eager to heed desire’s insistent call:",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.",
+   "difference": "None:->Eager",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Eager",
+   "copy_text": "Its veil. I see the shapes of girls who pass",
+   "witness_text": "Eager to heed desire’s insistent call:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.",
+   "difference": "4:bend and barter at->heed",
+   "category": "variant",
+   "copy": "bend and barter at",
+   "witness_reading": "heed",
+   "copy_text": "To bend and barter at desire’s call.",
+   "witness_text": "Eager to heed desire’s insistent call:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=I%20hear%20the%20halting%20footsteps%20of%20a%20lass&end=In%20Harlem%20wandering%20from%20street%20to%20street.",
+   "difference": "None:->insistent",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "insistent",
+   "copy_text": "To bend and barter at desire’s call.",
+   "witness_text": "Eager to heed desire’s insistent call:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

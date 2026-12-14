@@ -1,0 +1,39 @@
+{
+ "poem": "walt-whitman/i-sit-and-look-out",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/By the Roadside/I Sit and Look Out@15794740#start=I%20sit%20and%20look%20out%20upon%20all%20the%20sorrows%20of%20the%20world%2C%20and%20upon%20all%20oppression%20and%20shame%2C&end=See%2C%20hear%2C%20and%20am%20silent.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15794740&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "164b66477a4803917f0e5a2f4df3dee6ed7fa95405d18ab9b7aa74f13b21deb7",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/walt-whitman/i-sit-and-look-out.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "I Sit and Look Out",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/221",
+   "Page:Leaves of Grass (1882).djvu/222"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FBy+the+Roadside%2FI+Sit+and+Look+Out&oldid=15794740"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

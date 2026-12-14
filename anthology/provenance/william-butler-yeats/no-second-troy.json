@@ -1,0 +1,30 @@
+{
+ "poem": "william-butler-yeats/no-second-troy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:30488#start=Why%20should%20I%20blame%20her%20that%20she%20filled%20my%20days&end=Was%20there%20another%20Troy%20for%20her%20to%20burn%3F&title=NO%20SECOND%20TROY",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/0/4/8/30488/30488-0.txt",
+  "sha256": "c6f148b1c2488c031d10f8451678ad7f409214349492d8a44fefbb0166a07d22",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/no-second-troy.1.pg.txt",
+  "source": "pg:30488",
+  "edition": "W. B. Yeats, The Green Helmet and Other Poems (1911)",
+  "edition_year": 1911,
+  "edition_evidence": "PG #30488 transcribed title page (lines copied): THE GREEN HELMET AND / OTHER POEMS / THE GREEN HELMET AND / OTHER POEMS / BY / WILLIAM BUTLER YEATS / NEW YORK / THE MACMILLAN COMPANY / LONDON: MACMILLAN & CO., LTD. / 1912",
+  "family": "pg:30488",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach, Marius Borror and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/30488.txt]')",
+  "title": "No Second Troy",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach, Marius Borror and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/30488.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

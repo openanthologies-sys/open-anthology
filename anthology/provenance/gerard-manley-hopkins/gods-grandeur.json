@@ -1,0 +1,38 @@
+{
+ "poem": "gerard-manley-hopkins/gods-grandeur",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Gerard Manley Hopkins/God's Grandeur@6593172#start=The%20world%20is%20charged%20with%20the%20grandeur%20of%20God.&end=World%20broods%20with%20warm%20breast%20and%20with%20ah%21%20bright%20wings.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593172&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6c7557c864ae99ab9d7431087ed83f63f9c62cc95af4ed7fb90e6c1ae77619a5",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/gerard-manley-hopkins/gods-grandeur.1.ws.html",
+  "source": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "edition": "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "God’s Grandeur",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/40"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Gerard+Manley+Hopkins%2FGod%27s+Grandeur&oldid=6593172"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

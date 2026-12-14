@@ -1,0 +1,30 @@
+{
+ "poem": "georgia-douglas-johnson/the-heart-of-a-woman",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:11986#start=The%20heart%20of%20a%20woman%20goes%20forth%20with%20the%20dawn%2C&end=While%20it%20breaks%2C%20breaks%2C%20breaks%20on%20the%20sheltering%20bars.&title=THE%20HEART%20OF%20A%20WOMAN",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+  "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/georgia-douglas-johnson/the-heart-of-a-woman.1.pg.txt",
+  "source": "pg:11986",
+  "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "Project Gutenberg #11986, title page: \"1922 / Harcourt, Brace and Company,\" (canon/signal-sources.toml [printed])",
+  "family": "pg:11986",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Charles M. Bidwell and the Online Distributed Proofreading Team. [credit in the superseded file old/11986-8.txt]')",
+  "title": "The Heart of a Woman",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Charles M. Bidwell and the Online Distributed Proofreading Team. [credit in the superseded file old/11986-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

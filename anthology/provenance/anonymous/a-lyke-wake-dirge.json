@@ -6,7 +6,7 @@
   "format": "pg-text",
   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/anonymous/a-lyke-wake-dirge.1.pg.txt",
   "source": "pg:66619",
   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
@@ -19,7 +19,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:44593#start=This%20ae%20nighte%2C%20this%20ae%20nighte%2C&end=--_Every%20nighte%20and%20alle_%2C&occurrence=1",
+   "locator": "gutenberg:44593#start=This%20ae%20nighte%2C%20this%20ae%20nighte%2C&end=Fire%20and%20fleet%5B254%5D%20and%20candle-lighte%2C&occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
    "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
@@ -30,21 +30,21 @@
    "independent": true,
    "lines": [
     36,
-    2
+    3
    ],
-   "identical_lines": 2,
+   "identical_lines": 3,
    "accidental_lines": 0,
    "stanza_breaks_differ": true,
    "substantive": [
     {
-     "key": "3:Fire and fleet and candle-lighte, And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule->",
-     "copy_line": 3,
+     "key": "4:And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule->",
+     "copy_line": 4,
      "witness_line": null,
-     "copy": "Fire and fleet and candle-lighte, And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule",
+     "copy": "And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule",
      "witness": "",
-     "copy_text": "Fire and fleet and candle-lighte,",
+     "copy_text": "_And Christe receive thy saule_.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -52,7 +52,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:44593#start=This%20ae%20nighte%2C%20this%20ae%20nighte%2C&end=Fire%20and%20fleet%5B254%5D%20and%20candle-lighte%2C&occurrence=1",
+   "difference": "4:And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule->",
+   "category": "variant",
+   "copy": "And Christe receive thy saule When thou from hence away art past, Every nighte and alle To Whinny-muir thou com’st at last; And Christe receive thy saule If ever thou gavest hosen and shoon, Every nighte and alle Sit thee down and put them on; And Christe receive thy saule If hosen and shoon thou ne’er gav’st nane Every nighte and alle The whinnes sall prick thee to the bare bane; And Christe receive thy saule From Whinny-muir when thou may’st pass, Every nighte and alle To Brig o’ Dread thou com’st at last; And Christe receive thy saule From Brig o’ Dread when thou may’st pass, Every nighte and alle To Purgatory fire thou com’st at last; And Christe receive thy saule If ever thou gavest meat or drink, Every nighte and alle The fire sall never make thee shrink; And Christe receive thy saule If meat or drink thou ne’er gav’st nane, Every nighte and alle The fire will burn thee to the bare bane; And Christe receive thy saule This ae nighte, this ae nighte, Every nighte and alle Fire and fleet and candle-lighte, And Christe receive thy saule",
+   "witness_reading": "",
+   "copy_text": "_And Christe receive thy saule_.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

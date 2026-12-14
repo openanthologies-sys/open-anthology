@@ -9,7 +9,7 @@
   "retrieved": "2026-12-06",
   "excerpt": "sources/excerpts/walter-de-la-mare/the-fool-rings-his-bells.1.pg.txt",
   "source": "pg:9546",
-  "edition": "GEORGIAN POETRY 1916-1917 FOURTH THOUSAND THE POETRY BOOKSHOP 35 DEVONSHIRE ST. THEOBALDS RD. LONDON W.C.1 MCMXVIII",
+  "edition": "Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
   "edition_year": 1918,
   "edition_evidence": "PG #9546 transcribed title page (lines copied): GEORGIAN POETRY / 1916-1917 / TO EDMUND GOSSE / FOURTH THOUSAND / THE POETRY BOOKSHOP / 35 DEVONSHIRE ST. THEOBALDS RD. / LONDON W.C.1 / MCMXVIII",
   "family": "pg:9546",
@@ -44,7 +44,7 @@
      "witness": "Ay,",
      "copy_text": "Aye, music hath small sense.",
      "witness_text": "Ay, music hath small sense,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "8:time’s->tune’s",
@@ -54,7 +54,7 @@
      "witness": "tune’s",
      "copy_text": "And a time’s soon told,",
      "witness_text": "And a tune’s soon told,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->have",
@@ -64,7 +64,7 @@
      "witness": "have",
      "copy_text": "Yet I have secrets,—dark, my dear,",
      "witness_text": "Yet have I secrets,—dark, my dear,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:have->",
@@ -74,7 +74,7 @@
      "witness": "",
      "copy_text": "Yet I have secrets,—dark, my dear,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:the->my",
@@ -84,7 +84,7 @@
      "witness": "my",
      "copy_text": "I’ll ring the bells.",
      "witness_text": "I’ll ring my bells.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:mire->mud",
@@ -94,7 +94,7 @@
      "witness": "mud",
      "copy_text": "Dragging cold cannon through a mire",
      "witness_text": "Dragging cold cannon through a mud",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:and spouting fire,->",
@@ -104,7 +104,7 @@
      "witness": "",
      "copy_text": "Of rain and blood and spouting fire,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "43:the->their",
@@ -114,7 +114,7 @@
      "witness": "their",
      "copy_text": "Faintly the thin bones rattle and … there, there,",
      "witness_text": "Faintly their thin bones rattle, and…. There, there;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->a",
@@ -124,7 +124,7 @@
      "witness": "a",
      "copy_text": "Not simple happy mad like me,",
      "witness_text": "Not a simple happy mad like me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "59:clear->dear",
@@ -134,7 +134,7 @@
      "witness": "dear",
      "copy_text": "In Earth’s clear green and blue",
      "witness_text": "In Earth’s dear green and blue",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "62:Death->he",
@@ -144,7 +144,7 @@
      "witness": "he",
      "copy_text": "There, now!—Death goes—",
      "witness_text": "There, now! he goes—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "63:Mayhap I have->Old Bones; I’ve",
@@ -154,7 +154,7 @@
      "witness": "Old Bones; I’ve",
      "copy_text": "Mayhap I have wearied him.",
      "witness_text": "Old Bones; I’ve wearied him.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "64:Aye,->Ay,",
@@ -164,7 +164,7 @@
      "witness": "Ay,",
      "copy_text": "Aye, and the light doth dim,",
      "witness_text": "Ay, and the light doth dim,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -172,7 +172,203 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "7:Aye,->Ay,",
+   "category": "variant",
+   "copy": "Aye,",
+   "witness_reading": "Ay,",
+   "copy_text": "Aye, music hath small sense.",
+   "witness_text": "Ay, music hath small sense,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "8:time’s->tune’s",
+   "category": "variant",
+   "copy": "time’s",
+   "witness_reading": "tune’s",
+   "copy_text": "And a time’s soon told,",
+   "witness_text": "And a tune’s soon told,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "None:->have",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "have",
+   "copy_text": "Yet I have secrets,—dark, my dear,",
+   "witness_text": "Yet have I secrets,—dark, my dear,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "11:have->",
+   "category": "variant",
+   "copy": "have",
+   "witness_reading": "",
+   "copy_text": "Yet I have secrets,—dark, my dear,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "14:the->my",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "my",
+   "copy_text": "I’ll ring the bells.",
+   "witness_text": "I’ll ring my bells.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "19:mire->mud",
+   "category": "variant",
+   "copy": "mire",
+   "witness_reading": "mud",
+   "copy_text": "Dragging cold cannon through a mire",
+   "witness_text": "Dragging cold cannon through a mud",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "20:and spouting fire,->",
+   "category": "variant",
+   "copy": "and spouting fire,",
+   "witness_reading": "",
+   "copy_text": "Of rain and blood and spouting fire,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "43:the->their",
+   "category": "variant",
+   "copy": "the",
+   "witness_reading": "their",
+   "copy_text": "Faintly the thin bones rattle and … there, there,",
+   "witness_text": "Faintly their thin bones rattle, and…. There, there;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "None:->a",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "a",
+   "copy_text": "Not simple happy mad like me,",
+   "witness_text": "Not a simple happy mad like me,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "59:clear->dear",
+   "category": "variant",
+   "copy": "clear",
+   "witness_reading": "dear",
+   "copy_text": "In Earth’s clear green and blue",
+   "witness_text": "In Earth’s dear green and blue",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "62:Death->he",
+   "category": "variant",
+   "copy": "Death",
+   "witness_reading": "he",
+   "copy_text": "There, now!—Death goes—",
+   "witness_text": "There, now! he goes—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "63:Mayhap I have->Old Bones; I’ve",
+   "category": "variant",
+   "copy": "Mayhap I have",
+   "witness_reading": "Old Bones; I’ve",
+   "copy_text": "Mayhap I have wearied him.",
+   "witness_text": "Old Bones; I’ve wearied him.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:8820#start=Come%2C%20Death%2C%20I%27d%20have%20a%20word%20with%20thee%3B&end=_Walter%20de%20la%20Mare_",
+   "difference": "64:Aye,->Ay,",
+   "category": "variant",
+   "copy": "Aye,",
+   "witness_reading": "Ay,",
+   "copy_text": "Aye, and the light doth dim,",
+   "witness_text": "Ay, and the light doth dim,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

@@ -1,0 +1,51 @@
+{
+ "poem": "samuel-daniel/love-is-a-sickness",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=LOVE%20is%20a%20sickness%20full%20of%20woes%2C&end=Heigh%20ho%21&end_occurrence=2&title=_111._%20_Love%20is%20a%20Sickness_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/samuel-daniel/love-is-a-sickness.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "Love is a Sickness",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Love%20is%20a%20sickness%20full%20of%20woes%2C&end=Heigh%20ho%21&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/samuel-daniel/love-is-a-sickness.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:2620"
+ ]
+}

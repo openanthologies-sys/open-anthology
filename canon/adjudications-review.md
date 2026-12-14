@@ -8,7 +8,161 @@ witness, with a drafted ruling. Nothing here is accepted until the owner runs, f
 `version` and `check-scan` rows carry no proposal and cannot be accepted wholesale: a version is a choice of
 copy-text; a copy-text error is fixed by an emendation with scan evidence.
 
-## anne-barnard/auld-robin-gray (level 1, tier standard)
+## alice-meynell/renouncement (level 1, tier first-500)
+
+Copy-text: Alice Meynell, Poems (London, Burns Oates & Washbourne Ltd., 1921)  
+Drafts: check-scan 1, version 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 2 | thought | love | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50) |
+| version | 3 | thought | love | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50) |
+| version | 4 | sweetest | dearest | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50) |
+| version | 5 | fairest | sweetest | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50) |
+| check-scan | 4 | sweetest | dearest | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_Meynell%2C_1921.djvu/50) |
+
+## andrew-marvell/an-horatian-ode-upon-cromwels-return-from-ireland (level 1, tier first-500)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: variant 18
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 19 | inclose | enclose | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/121) |
+| variant | 20 | then | than | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/121) |
+| variant | 26 | force | face | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/121) |
+| variant | 31 | hightest | highest | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 35 | Kingdome | Kingdoms | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 45 | Wars, | war | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 46 | Scars? | scar? | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 54 | Tragick | tragic | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 61 | spight | spite, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/122) |
+| variant | 82 | Republick’s | republic’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 85 | Common | Commons’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 93 | does | doth | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 94 | Bow | bough | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 96 | Falckner | falconer | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 100 | crown | crowns | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 101 | A | As | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/123) |
+| variant | 104 | Clymacterick | climacteric | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/124) |
+| variant | 116 | thy | the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/124) |
+
+## andrew-marvell/bermudas (level 1, tier first-500)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: check-scan 8, variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 4 | listning Winds | listening woods | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/16) |
+| check-scan | 14 | enamells every thing; | enamels everything, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| variant | 33 | Oh | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| check-scan | 38 | An | A | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| check-scan | 38 | chearful | cheerful | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| check-scan | 4 | listning Winds | listening woods | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/16) |
+| variant | None | — | Where He the huge sea-monsters wracks, That lift the deep upon their backs, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/16) |
+| check-scan | 14 | enamells every thing; | enamels everything, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| variant | 33 | Oh | O | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| check-scan | 38 | An | A | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+| check-scan | 38 | chearful | cheerful | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/17) |
+
+## andrew-marvell/the-forward-youth-that-would-appear (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: check-scan 2, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 93 | does | doth | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/69) |
+| variant | None | — | he | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/67) |
+| check-scan | 93 | does | doth | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/69) |
+
+## andrew-marvell/the-garden (level 1, tier first-500)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: check-scan 18, variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 7 | Flow’rs | the flowers | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| check-scan | 7 | all | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| variant | 23 | where s’eer you barkes | wheres’e’er your barks | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/55) |
+| check-scan | 37 | Nectaren, | nectarine | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 40 | Insnar’d | Ensnared | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 44 | streight | straight | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 68 | Zodiack | zodiac | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/57) |
+| check-scan | 7 | Flow’rs | the flowers | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| check-scan | 7 | all | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| variant | 23 | where s’eer you barkes | where’er your barks | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/55) |
+| check-scan | 37 | Nectaren, | nectarine | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 40 | Insnar’d | Ensnared | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 44 | streight | straight | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 68 | Zodiack | zodiac | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/57) |
+| check-scan | 7 | Flow’rs | the flowers | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| check-scan | 7 | all | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/54) |
+| variant | 23 | where s’eer you barkes | where’er your barks | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/55) |
+| check-scan | 37 | Nectaren, | nectarine | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 40 | Insnar’d | Ensnared | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 44 | streight | straight | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/56) |
+| check-scan | 68 | Zodiack | zodiac | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/57) |
+
+## andrew-marvell/the-nymph-complaining-for-the-death-of-her-fawn (level 1, tier standard)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: variant 27
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | To kill | Who killed | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 5 | cou’d | could | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 6 | yet | to them | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 6 | them | — | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 7 | wisht | wished | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 12 | then | than | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/20) |
+| variant | 25 | Unconstant | Inconstant | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 32 | Dear. | deer!” | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 44 | Its self | Itself | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 45 | O | Oh, | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 51 | ought | aught | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 53 | then | than | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 54 | men. | man. | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 56 | nurst. | nursed; | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 60 | blusht | blushed | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 61 | then | than | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/21) |
+| variant | 63 | is | was | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | None | — | if | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | 76 | onely | — | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | None | — | only | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | 88 | its self | itself | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | 89 | Limbs | lips | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | 97 | Balsome: | balsam; | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/22) |
+| variant | 103 | do o’reflow | doth overflow, | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/23) |
+| variant | 106 | Whether | Whither | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/23) |
+| variant | 110 | Glave, I | grave, | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/23) |
+| variant | 119 | There | Then | gutenberg:2622 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/23) |
+
+## andrew-marvell/the-picture-of-little-tc-in-a-prospect-of-flowers (level 1, tier first-500)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 24 | thy | the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/40) |
+
+## andrew-marvell/to-his-coy-mistress (level 1, tier first-500)
+
+Copy-text: Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)  
+Drafts: check-scan 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 12 | then | than | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25) |
+| check-scan | 34 | glew, | dew, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26) |
+| check-scan | 12 | then | than | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/25) |
+| check-scan | 34 | glew, | dew, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMiscellaneous_Poems_-_Marvell_%281681%29.djvu/26) |
+
+## anne-barnard/auld-robin-gray (level 1, tier first-500)
 
 Copy-text: The Song Book No. 4 (Glasgow, 1840)  
 Drafts: version 128
@@ -144,7 +298,2861 @@ Drafts: version 128
 | version | 36 | to | unto | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 | version | 37 | ‘Nae langer she wept her tears were a spent Despair it was come, and she thought | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASong_book_%283%29.pdf/22) |
 
-## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 2, tier standard)
+## anonymous/a-lyke-wake-dirge (level 1, tier first-500)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | And Christe receive thy saule When thou from hence away art past, Every nighte a | — | gutenberg:44593 |  |
+
+## anonymous/alison-gross (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: version 44
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | Allison | Alison | gutenberg:44593 |  |
+| version | 2 | country, | countrie, | gutenberg:44593 |  |
+| version | 4 | An’ monny | And mony | gutenberg:44593 |  |
+| version | 4 | speech | speeches | gutenberg:44593 |  |
+| version | 5 | stroaked | straik’d | gutenberg:44593 |  |
+| version | 5 | kembed | kaim’d | gutenberg:44593 |  |
+| version | 7 | so | sae | gutenberg:44593 |  |
+| version | 8 | monny | mony | gutenberg:44593 |  |
+| version | 8 | woud | would | gutenberg:44593 |  |
+| version | 8 | gi’.’ | gie!’ | gutenberg:44593 |  |
+| version | 12 | goodly | gudely | gutenberg:44593 |  |
+| version | 12 | sal | sall | gutenberg:44593 |  |
+| version | 18 | pearles | pearls | gutenberg:44593 |  |
+| version | 18 | ban’; | band; | gutenberg:44593 |  |
+| version | 19 | ain | lemman sae | gutenberg:44593 |  |
+| version | 19 | love, | — | gutenberg:44593 |  |
+| version | 20 | goodly | gudely | gutenberg:44593 |  |
+| version | 20 | you sal comman’.’ | ye sall command.’ | gutenberg:44593 |  |
+| version | 21 | gold, | gowd, | gutenberg:44593 |  |
+| version | 22 | jewls | jewels | gutenberg:44593 |  |
+| version | 23 | you | ye | gutenberg:44593 |  |
+| version | 24 | goodly | gudely | gutenberg:44593 |  |
+| version | 24 | gi’.’ | gie.’ | gutenberg:44593 |  |
+| version | 26 | Had | Haud | gutenberg:44593 |  |
+| version | 26 | and | an’ | gutenberg:44593 |  |
+| version | 27 | woudna ance | wouldna once | gutenberg:44593 |  |
+| version | 28 | you coud gi’.’ | ye could gie.’ | gutenberg:44593 |  |
+| version | 29 | and | an’ | gutenberg:44593 |  |
+| version | 31 | meen and | moon an’ | gutenberg:44593 |  |
+| version | 31 | abeen, | abune | gutenberg:44593 |  |
+| version | 35 | She’s | She | gutenberg:44593 |  |
+| version | 35 | sich | sic | gutenberg:44593 |  |
+| version | 36 | senceless | senseless | gutenberg:44593 |  |
+| version | 41 | and | an’ | gutenberg:44593 |  |
+| version | 41 | kemb, | kaim | gutenberg:44593 |  |
+| version | 42 | kemb | kaim | gutenberg:44593 |  |
+| version | 42 | heady | headie | gutenberg:44593 |  |
+| version | 43 | her ugly mouth, | [wi’ Alison Gross] | gutenberg:44593 |  |
+| version | 44 | rather ’a’ | sooner ha’ | gutenberg:44593 |  |
+| version | 45 | Hallow-even, | Hallowe’en, | gutenberg:44593 |  |
+| version | 50 | stroak’d | straik’d | gutenberg:44593 |  |
+| version | 52 | And I | An’ | gutenberg:44593 |  |
+| version | 52 | maun | I | gutenberg:44593 |  |
+| version | None | — | FOOTNOTES: | gutenberg:44593 |  |
+
+## anonymous/as-i-was-walking-all-alane (level 2, tier core)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: version 17
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 4 | today?’ | the day?’ | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | None | — | his | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 11 | another | anither | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 14 | pick | pike | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 17 | makes | maks | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 18 | where | whar | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 19 | arc | are | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 3 | t’other | tither did | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 4 | ‘Where | ‘Whar | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 4 | today?’ | the day?’ | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | None | — | his | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 11 | another | anither | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 14 | pick | pike | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 17 | makes | maks | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 18 | where | whar | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | 19 | arc | are | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+| version | None | — | FOOTNOTES: | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104) |
+
+## anonymous/bessy-bell-and-mary-gray (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Scottish Tradition and Romance, Popular Ballads of the Olden Time - Third Series (1906)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | bigget | biggit | gutenberg:44593 |  |
+| variant | 15 | bigget | biggit | gutenberg:44593 |  |
+| variant | None | — | FOOTNOTES: | gutenberg:44593 |  |
+
+## anonymous/dives-and-lazarus (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 39 | There | Then | gutenberg:44593 |  |
+| variant | 47 | There | Then | gutenberg:44593 |  |
+| variant | 52 | From which thou canst not flee.’ | To sit on a serpent’s knee.’ | gutenberg:44593 |  |
+| variant | 62 | The space of an half hour: Oh! that I’d made my peace secure, Then the devil sho | — | gutenberg:44593 |  |
+
+## anonymous/earl-brand (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: version 34
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | Oh | O | gutenberg:44593 |  |
+| version | 1 | Bran’? | Brand? | gutenberg:44593 |  |
+| version | 3 | of | o’ | gutenberg:44593 |  |
+| version | 5 | of age | that tide | gutenberg:44593 |  |
+| version | 10 | And | But | gutenberg:44593 |  |
+| version | 10 | shalt | shall | gutenberg:44593 |  |
+| version | 12 | o’ them a’.’ | of tho’.’ | gutenberg:44593 |  |
+| version | None | — | have | gutenberg:44593 |  |
+| version | 16 | He comes | He’s aye | gutenberg:44593 |  |
+| version | 16 | but | and | gutenberg:44593 |  |
+| version | 18 | earl, | carl, | gutenberg:44593 |  |
+| version | 24 | O | Or | gutenberg:44593 |  |
+| version | 28 | Whom | Which | gutenberg:44593 |  |
+| version | 33 | he | — | gutenberg:44593 |  |
+| version | None | — | the carl | gutenberg:44593 |  |
+| version | 33 | gate, Sae | yett, | gutenberg:44593 |  |
+| version | 34 | as | rudely | gutenberg:44593 |  |
+| version | 34 | at it. | thereat. | gutenberg:44593 |  |
+| version | 39 | saw | met | gutenberg:44593 |  |
+| version | 39 | moor Away | lea, With the young Earl Brand, his leman | gutenberg:44593 |  |
+| version | 40 | the Earl o’ Bran’s whore.’ The | Her | gutenberg:44593 |  |
+| version | 41 | fifteen | — | gutenberg:44593 |  |
+| version | 41 | best | — | gutenberg:44593 |  |
+| version | 42 | To bring his daughter back again. | fifteen, And they’re ridden after them all-by-dene. | gutenberg:44593 |  |
+| version | 44 | tane.’ | ta’en!’ | gutenberg:44593 |  |
+| version | 47 | one | ane | gutenberg:44593 |  |
+| version | None | — | fourteen men | gutenberg:44593 |  |
+| version | 50 | killed | — | gutenberg:44593 |  |
+| version | 50 | all | slain. | gutenberg:44593 |  |
+| version | 50 | ane. And that ane came | the fifteenth man | gutenberg:44593 |  |
+| version | 51 | his back, | stole round, | gutenberg:44593 |  |
+| version | 52 | whack. | wound. | gutenberg:44593 |  |
+| version | 53 | Bran’ | Brand | gutenberg:44593 |  |
+| version | 55 | They rode till they came to the water o’ Doune, And then he alighted to wash his | — | gutenberg:44593 |  |
+
+## anonymous/edom-o-gordon (level 1, tier first-500)
+
+Copy-text: English and Scottish Ballads, Volume VI, ed. Francis James Child (1860)  
+Drafts: version 116
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 2 | Quhen | When | gutenberg:66619 |  |
+| version | 2 | schrile | shrill | gutenberg:66619 |  |
+| version | 5 | an | — | gutenberg:66619 |  |
+| version | 7 | of | o’ | gutenberg:66619 |  |
+| version | 8 | ladie.” | ladye.’ The lady stood on her castle wa’, Beheld baith dale and down; There she  | gutenberg:66619 |  |
+| version | 9 | busket | buskit | gutenberg:66619 |  |
+| version | 10 | Nor | And | gutenberg:66619 |  |
+| version | 11 | Till | But | gutenberg:66619 |  |
+| version | 11 | and | an’ | gutenberg:66619 |  |
+| version | 13 | sitten down, Nor | supper set, Nae | gutenberg:66619 |  |
+| version | 15 | Till | But | gutenberg:66619 |  |
+| version | 15 | and | an’ | gutenberg:66619 |  |
+| version | 16 | closed | lighted | gutenberg:66619 |  |
+| version | 17 | tower head, As | tower-head, Sae | gutenberg:66619 |  |
+| version | 18 | drie, | hie, | gutenberg:66619 |  |
+| version | 20 | with | wi’ | gutenberg:66619 |  |
+| version | 21 | As soon as he saw the lady fair, And hir yates all locked fast, He fell into a r | ‘Come doun | gutenberg:66619 |  |
+| version | 25 | ze | ye | gutenberg:66619 |  |
+| version | 25 | fair, Cum down | gay, Come doun, come doun | gutenberg:66619 |  |
+| version | 26 | let’s see; | — | gutenberg:66619 |  |
+| version | 27 | ze’s ly by my ain side, The morn | sall ye lig within mine arms, To-morrow | gutenberg:66619 |  |
+| version | 29 | winnae cum | winna come | gutenberg:66619 |  |
+| version | 30 | winnae cum | winna come | gutenberg:66619 |  |
+| version | 31 | winnae | winna | gutenberg:66619 |  |
+| version | 31 | ane | ain | gutenberg:66619 |  |
+| version | 33 | “Gi up | ‘Gie owre | gutenberg:66619 |  |
+| version | 33 | ze | ye lady | gutenberg:66619 |  |
+| version | 33 | lady, Gi up | Gie owre | gutenberg:66619 |  |
+| version | 35 | will burn zoursel | sall brenn yoursel | gutenberg:66619 |  |
+| version | 36 | Bot you | But | gutenberg:66619 |  |
+| version | 36 | zour | your | gutenberg:66619 |  |
+| version | 37 | up, zou | owre, ye | gutenberg:66619 |  |
+| version | 38 | sik | sic | gutenberg:66619 |  |
+| version | 38 | thee, Tho’ zou should burn mysel therein, Bot | yee; | gutenberg:66619 |  |
+| version | None | — | if ye brenn | gutenberg:66619 |  |
+| version | 40 | babies three.” | ain dear babes, My lord sail mak ye dree. ‘Now reach my pistol, Glaud, my man, A | gutenberg:66619 |  |
+| version | 41 | quoth | quo’ | gutenberg:66619 |  |
+| version | 42 | “Sin better may nae bee; | All wud wi’ dule | gutenberg:66619 |  |
+| version | 43 | I will burn hersel therein, Bot and her babies three.” “And ein | ire: ‘Fals lady, ye sail rue this deid As ye brenn in the fire!’ | gutenberg:66619 |  |
+| version | 45 | ze, | wae worth ye, | gutenberg:66619 |  |
+| version | 46 | ze weil zour | ye weel your | gutenberg:66619 |  |
+| version | 47 | pow ze | pu’ ye | gutenberg:66619 |  |
+| version | 47 | my ground wa’ | the grund-wa’ | gutenberg:66619 |  |
+| version | 49 | ein | e’en | gutenberg:66619 |  |
+| version | 49 | ze, | ye, | gutenberg:66619 |  |
+| version | 50 | For | — | gutenberg:66619 |  |
+| version | 50 | zou weil zour | ye weel your | gutenberg:66619 |  |
+| version | 51 | pow ze | pu’ ye | gutenberg:66619 |  |
+| version | 51 | my ground wa’ | the grund-wa’ | gutenberg:66619 |  |
+| version | 53 | weil | weel | gutenberg:66619 |  |
+| version | 53 | lady, | ladye, | gutenberg:66619 |  |
+| version | 54 | weil | weel | gutenberg:66619 |  |
+| version | 55 | of | o’ | gutenberg:66619 |  |
+| version | 57 | zoungest | little | gutenberg:66619 |  |
+| version | None | — | Says, ‘Mither | gutenberg:66619 |  |
+| version | 59 | mother, | — | gutenberg:66619 |  |
+| version | 59 | your | this | gutenberg:66619 |  |
+| version | 59 | he says, | — | gutenberg:66619 |  |
+| version | 60 | worries | smithers | gutenberg:66619 |  |
+| version | None | — | wud] mad. grund-wa’] ground-wall. | gutenberg:66619 |  |
+| version | 61 | winnae | wad | gutenberg:66619 |  |
+| version | 61 | up | a’ | gutenberg:66619 |  |
+| version | 61 | house, | gowd, | gutenberg:66619 |  |
+| version | 61 | dear, | bairn, Sae wad I a’ my fee, For ae blast o’ the western wind, | gutenberg:66619 |  |
+| version | 62 | nae sik traitor as he; Cum well, cum wae, my jewels fair, Ye maun tak share wi m | blaw the reek frae thee.’ | gutenberg:66619 |  |
+| version | 67 | shiets, | sheets, | gutenberg:66619 |  |
+| version | 69 | of shiets, | o’ sheets, | gutenberg:66619 |  |
+| version | 71 | of Edom’s speir, | o’ Gordon’s spear | gutenberg:66619 |  |
+| version | 73 | bonny, bonny, | bonnie, bonnie | gutenberg:66619 |  |
+| version | 73 | hir | her | gutenberg:66619 |  |
+| version | 74 | chirry | cherry | gutenberg:66619 |  |
+| version | 75 | hir zellow | her yellow | gutenberg:66619 |  |
+| version | 76 | reid bluid | red blood | gutenberg:66619 |  |
+| version | 77 | speir | spear | gutenberg:66619 |  |
+| version | 77 | hir owr, | her owre; | gutenberg:66619 |  |
+| version | 78 | hir | her | gutenberg:66619 |  |
+| version | 78 | wan! | wane! | gutenberg:66619 |  |
+| version | 79 | “Zou | ‘Ye | gutenberg:66619 |  |
+| version | 80 | wisht | wish’d | gutenberg:66619 |  |
+| version | 81 | owr | owre | gutenberg:66619 |  |
+| version | 81 | owr | owre | gutenberg:66619 |  |
+| version | 82 | hir | her | gutenberg:66619 |  |
+| version | 82 | whyte! He said, | white! | gutenberg:66619 |  |
+| version | 83 | ha | hae | gutenberg:66619 |  |
+| version | 83 | thy life, | that bonnie face | gutenberg:66619 |  |
+| version | None | — | hae | gutenberg:66619 |  |
+| version | 84 | delyte.” | delight. | gutenberg:66619 |  |
+| version | 85 | boon, | boun, | gutenberg:66619 |  |
+| version | 85 | all, | a’, | gutenberg:66619 |  |
+| version | 87 | cannae luik | canna look | gutenberg:66619 |  |
+| version | 87 | bonny | bonnie | gutenberg:66619 |  |
+| version | 88 | lyes | lies | gutenberg:66619 |  |
+| version | 89 | “Them luiks | jimp] slender, trim. row] roll, wrap. Busk and boun] trim up and prepare to go.  | gutenberg:66619 |  |
+| version | 89 | deir, Their | dear, It’s | gutenberg:66619 |  |
+| version | 91 | neir | ne’er | gutenberg:66619 |  |
+| version | 91 | brave | that | gutenberg:66619 |  |
+| version | 92 | with | by | gutenberg:66619 |  |
+| version | None | — | But when the lady saw the fire Come flaming owre her head, She wept, and kiss’d  | gutenberg:66619 |  |
+| version | 93 | then he spied hir | the Rodes is a’ in a flame; I hauld it time to ga’.’ And this way lookit her | gutenberg:66619 |  |
+| version | 93 | deir | dear | gutenberg:66619 |  |
+| version | 94 | came owr | cam owre | gutenberg:66619 |  |
+| version | 94 | lee; | lea; | gutenberg:66619 |  |
+| version | None | — | a’ | gutenberg:66619 |  |
+| version | 95 | fire, | lowe, | gutenberg:66619 |  |
+| version | None | — | Then sair, O sair, his mind misgave, And all his heart was wae: | gutenberg:66619 |  |
+| version | 97 | mighty | wighty | gutenberg:66619 |  |
+| version | 98 | As | Sae | gutenberg:66619 |  |
+| version | 98 | ze | ye can gae. ‘Put on, put on, my wighty men, Sae fast as ye | gutenberg:66619 |  |
+| version | 99 | of my men, | o’ the thrang | gutenberg:66619 |  |
+| version | 100 | neir | ne’er | gutenberg:66619 |  |
+| version | 100 | guid | good | gutenberg:66619 |  |
+| version | 101 | And | Then | gutenberg:66619 |  |
+| version | 101 | raid, | rade, | gutenberg:66619 |  |
+| version | 102 | Fu | Out-owre the grass and bent; But ere the foremost could win up, Baith lady and b | gutenberg:66619 |  |
+| version | 102 | out owr | as he might drie; And soon i’ | gutenberg:66619 |  |
+| version | 102 | plain, But lang, lang, eer he coud get up, They were a’ deid and slain. But mony | Gordon’s foul heart’s blude He’s wroken his dear ladye. | gutenberg:66619 |  |
+
+## anonymous/edward-edward (level 1, tier first-500)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: version 77
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | dois | does | gutenberg:66619 |  |
+| version | 1 | drap | drop | gutenberg:66619 |  |
+| version | 1 | bluid, | blude, | gutenberg:66619 |  |
+| version | 3 | dois | does | gutenberg:66619 |  |
+| version | 3 | drap | drop | gutenberg:66619 |  |
+| version | 3 | bluid, | blude, | gutenberg:66619 |  |
+| version | 4 | yee, | ye, | gutenberg:66619 |  |
+| version | 5 | hauke | hawk | gutenberg:66619 |  |
+| version | 5 | guid, | gude, | gutenberg:66619 |  |
+| version | 7 | hauke | hawk | gutenberg:66619 |  |
+| version | 7 | guid, | gude, | gutenberg:66619 |  |
+| version | 8 | bot hee, | but he, | gutenberg:66619 |  |
+| version | 9 | haukis bluid | hawk’s blude | gutenberg:66619 |  |
+| version | 9 | nevir | never | gutenberg:66619 |  |
+| version | 9 | reid, | red, | gutenberg:66619 |  |
+| version | 11 | haukis bluid | hawk’s blude | gutenberg:66619 |  |
+| version | 11 | nevir | never | gutenberg:66619 |  |
+| version | 11 | reid, | red, | gutenberg:66619 |  |
+| version | 12 | deir | dear | gutenberg:66619 |  |
+| version | 13 | reid-roan steid, | red-roan steed, | gutenberg:66619 |  |
+| version | 15 | reid-roan steid, | red-roan steed, | gutenberg:66619 |  |
+| version | 16 | frie, | free, | gutenberg:66619 |  |
+| version | 17 | steid | steed | gutenberg:66619 |  |
+| version | 17 | gat | got | gutenberg:66619 |  |
+| version | 19 | steid | steed | gutenberg:66619 |  |
+| version | 19 | gat | got | gutenberg:66619 |  |
+| version | 20 | Sum | Some | gutenberg:66619 |  |
+| version | 20 | drie, | dree, | gutenberg:66619 |  |
+| version | 21 | fadir deir, | father dear, | gutenberg:66619 |  |
+| version | 23 | fadir deir, | father dear, | gutenberg:66619 |  |
+| version | 24 | mee, | me, | gutenberg:66619 |  |
+| version | 25 | ‘And whatten penance wul ye drie for that, Edward, Edward? | — | gutenberg:66619 |  |
+| version | 27 | drie | dree for that, Edward, Edward? Whatten penance will ye dree | gutenberg:66619 |  |
+| version | 28 | deir | dear | gutenberg:66619 |  |
+| version | 29 | ‘Ile | ‘I’ll | gutenberg:66619 |  |
+| version | 29 | feit | feet | gutenberg:66619 |  |
+| version | 31 | Ile | I’ll | gutenberg:66619 |  |
+| version | 31 | feit | feet | gutenberg:66619 |  |
+| version | 32 | Ile | I’ll | gutenberg:66619 |  |
+| version | 32 | ovir | over | gutenberg:66619 |  |
+| version | 33 | wul | will | gutenberg:66619 |  |
+| version | 33 | doe | do | gutenberg:66619 |  |
+| version | 33 | towirs | tow’rs | gutenberg:66619 |  |
+| version | 35 | wul | will | gutenberg:66619 |  |
+| version | 35 | doe | do | gutenberg:66619 |  |
+| version | 35 | towirs | tow’rs | gutenberg:66619 |  |
+| version | 37 | ‘Ile | ‘I’ll | gutenberg:66619 |  |
+| version | 37 | thame | them | gutenberg:66619 |  |
+| version | 37 | tul | till | gutenberg:66619 |  |
+| version | 39 | Ile | I’ll | gutenberg:66619 |  |
+| version | 39 | thame | them | gutenberg:66619 |  |
+| version | 39 | tul | till | gutenberg:66619 |  |
+| version | 40 | nevir | never | gutenberg:66619 |  |
+| version | 40 | bee, | be, | gutenberg:66619 |  |
+| version | 41 | wul | will | gutenberg:66619 |  |
+| version | 41 | leive | leave | gutenberg:66619 |  |
+| version | 43 | wul | will | gutenberg:66619 |  |
+| version | 43 | leive | leave | gutenberg:66619 |  |
+| version | 44 | Whan | When | gutenberg:66619 |  |
+| version | 44 | ovir | owre | gutenberg:66619 |  |
+| version | 45 | warldis | warld’s | gutenberg:66619 |  |
+| version | 45 | late | let | gutenberg:66619 |  |
+| version | 45 | thrae | through | gutenberg:66619 |  |
+| version | 47 | warldis | warld’s | gutenberg:66619 |  |
+| version | 47 | thrae | through | gutenberg:66619 |  |
+| version | 48 | thame nevir | them never | gutenberg:66619 |  |
+| version | 48 | wul | will | gutenberg:66619 |  |
+| version | 49 | wul | will | gutenberg:66619 |  |
+| version | 49 | leive | leave | gutenberg:66619 |  |
+| version | 49 | deir, | dear. | gutenberg:66619 |  |
+| version | 51 | wul | will | gutenberg:66619 |  |
+| version | 51 | leive | leave | gutenberg:66619 |  |
+| version | 51 | deir? | dear, | gutenberg:66619 |  |
+| version | 52 | deir | dear | gutenberg:66619 |  |
+| version | 53 | beir, | bear, | gutenberg:66619 |  |
+| version | 55 | beir, | bear: | gutenberg:66619 |  |
+| version | 56 | counseils | counsels | gutenberg:66619 |  |
+
+## anonymous/fair-margaret-and-sweet-william (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: version 60
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 7 | a clock | o’clock | gutenberg:44593 |  |
+| version | 10 | A | — | gutenberg:44593 |  |
+| version | 10 | of | — | gutenberg:44593 |  |
+| version | None | — | yellow | gutenberg:44593 |  |
+| version | 11 | And there | — | gutenberg:44593 |  |
+| version | 11 | spy’d | saw | gutenberg:44593 |  |
+| version | None | — | brown | gutenberg:44593 |  |
+| version | 12 | As they were riding | Unto the church draw | gutenberg:44593 |  |
+| version | None | — | Then | gutenberg:44593 |  |
+| version | 13 | lay’d | laid | gutenberg:44593 |  |
+| version | 15 | her way forth of | out from | gutenberg:44593 |  |
+| version | None | — | alive | gutenberg:44593 |  |
+| version | None | — | alive | gutenberg:44593 |  |
+| version | 16 | did come | came | gutenberg:44593 |  |
+| version | 19 | Then | — | gutenberg:44593 |  |
+| version | None | — | in | gutenberg:44593 |  |
+| version | 19 | spirit | ghost | gutenberg:44593 |  |
+| version | None | — | ‘How like ye the lady, Sweet William, That lies in your arms asleep? | gutenberg:44593 |  |
+| version | 21 | you two true lovers, In | of your gay | gutenberg:44593 |  |
+| version | 22 | fast asleep; Loe I am going to my green grass grave, | — | gutenberg:44593 |  |
+| version | 24 | am in | me of | gutenberg:44593 |  |
+| version | None | — | night was gone, and | gutenberg:44593 |  |
+| version | 25 | and night was gone, | — | gutenberg:44593 |  |
+| version | 27 | Sweet William to | — | gutenberg:44593 |  |
+| version | None | — | to Sweet William, | gutenberg:44593 |  |
+| version | 29 | my dear lady; Such dreams are never | Sweet William, That seldom comes to | gutenberg:44593 |  |
+| version | 31 | I dream’d | — | gutenberg:44593 |  |
+| version | 31 | full of red | fill’d with wild-wood | gutenberg:44593 |  |
+| version | 32 | my bride-bed full of blood.’ ‘Such dreams, such dreams, my honoured lord, They n | our | gutenberg:44593 |  |
+| version | 38 | and | — | gutenberg:44593 |  |
+| version | 40 | By | With | gutenberg:44593 |  |
+| version | 40 | lady.’ | ladye.’ | gutenberg:44593 |  |
+| version | None | — | And who | gutenberg:44593 |  |
+| version | 43 | was | as | gutenberg:44593 |  |
+| version | 43 | brethren | brothers | gutenberg:44593 |  |
+| version | None | — | rise and | gutenberg:44593 |  |
+| version | 44 | Sweet William | him | gutenberg:44593 |  |
+| version | None | — | ‘O, is she in the parlour?’ he said, ‘Or is she in the hall? Or is she in the lo | gutenberg:44593 |  |
+| version | 46 | ‘Pray let me see | And look’d upon | gutenberg:44593 |  |
+| version | 47 | she does look | her lips are | gutenberg:44593 |  |
+| version | 49 | ‘I’ll do more for thee, Margaret, Than any of thy kin; For I will kiss thy pale  | — | gutenberg:44593 |  |
+| version | 53 | bespeak her | bespake the | gutenberg:44593 |  |
+| version | 53 | brethren, | brothers, | gutenberg:44593 |  |
+| version | 54 | most pitious | a piteous | gutenberg:44593 |  |
+| version | 60 | or | nor | gutenberg:44593 |  |
+| version | 61 | ‘Pray tell me then how much you’ll | — | gutenberg:44593 |  |
+| version | 62 | Of | on, deal on, my merry men all, Deal on | gutenberg:44593 |  |
+| version | 62 | white bread | cake | gutenberg:44593 |  |
+| version | 62 | your | — | gutenberg:44593 |  |
+| version | 63 | So much as | For whatever | gutenberg:44593 |  |
+| version | 64 | Tomorrow | — | gutenberg:44593 |  |
+| version | None | — | to-morrow | gutenberg:44593 |  |
+| version | 65 | dy’d today, today, | died on the over night, | gutenberg:44593 |  |
+| version | 66 | he dy’d | died on | gutenberg:44593 |  |
+| version | 67 | dy’d | died | gutenberg:44593 |  |
+| version | 67 | true | pure | gutenberg:44593 |  |
+| version | 68 | he dy’d | died | gutenberg:44593 |  |
+| version | 69 | Margaret was buried in the lower chancel, Sweet William in the higher; Out of he | Go with your right to Newcastle, And come with your left side home; | gutenberg:44593 |  |
+| version | 71 | sprung a rose, And out of his a brier. They grew as high as the church-top, Till | you will see these two | gutenberg:44593 |  |
+| version | 75 | knot, Which made all people admire. There came the clerk of the parish, As you t | Lie printed on one stone. | gutenberg:44593 |  |
+
+## anonymous/get-up-and-bar-the-door (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | hussyfskep, | hussyfskap, | gutenberg:44593 |  |
+| variant | 11 | shoud nae | shou’dna | gutenberg:44593 |  |
+
+## anonymous/glasgerion (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 9
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | [‘There’s never a stroke comes over this harp, But it glads the heart of me.’] | gutenberg:44593 |  |
+| variant | 13 | this | thine | gutenberg:44593 |  |
+| variant | 40 | thrilled | tirl’d | gutenberg:44593 |  |
+| variant | 43 | He did not take the lady gay To bolster nor no bed, But down upon her chamber-fl | — | gutenberg:44593 |  |
+| variant | 53 | about | ’bout | gutenberg:44593 |  |
+| variant | 66 | thrilled | tirl’d | gutenberg:44593 |  |
+| variant | 84 | good | — | gutenberg:44593 |  |
+| variant | 86 | thither | hither | gutenberg:44593 |  |
+| variant | 96 | The pommel till a stone; Thorough that falseness of that lither lad These three  | — | gutenberg:44593 |  |
+
+## anonymous/i-wish-i-were-where-helen-lies (level 2, tier core)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 23 | evemrair | evermair, | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/103) |
+
+## anonymous/john-dory (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 18 | Bohide-a, And | Bohyde-a, | gutenberg:44593 |  |
+| variant | None | — | him | gutenberg:44593 |  |
+| variant | 20 | on | of | gutenberg:44593 |  |
+| variant | 21 | main-top, | maine top, | gutenberg:44593 |  |
+| variant | 23 | goodly | good | gutenberg:44593 |  |
+| variant | 36 | clapped | clapt | gutenberg:44593 |  |
+
+## anonymous/king-john-and-the-abbot-of-canterbury (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 7
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | fair | gutenberg:44593 |  |
+| variant | None | — | with | gutenberg:44593 |  |
+| variant | 65 | been | bin | gutenberg:44593 |  |
+| variant | 69 | shalt | shall | gutenberg:44593 |  |
+| variant | 72 | fader | Father | gutenberg:44593 |  |
+| variant | 75 | an | and | gutenberg:44593 |  |
+| variant | 97 | ‘Yea, that I shall do, and make your grace merry: You thinke I’m the abbot of Ca | — | gutenberg:44593 |  |
+
+## anonymous/kinmont-willie (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Scottish Tradition and Romance, Popular Ballads of the Olden Time - Third Series (1906)  
+Drafts: variant 24
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | in | gutenberg:44593 |  |
+| variant | 22 | ye | thee | gutenberg:44593 |  |
+| variant | 50 | none, | nane, | gutenberg:44593 |  |
+| variant | 52 | Tho’ | Though | gutenberg:44593 |  |
+| variant | 52 | stone. | stane. | gutenberg:44593 |  |
+| variant | 55 | nevir | never | gutenberg:44593 |  |
+| variant | 69 | They | There | gutenberg:44593 |  |
+| variant | 80 | should | sould | gutenberg:44593 |  |
+| variant | 89 | are | be | gutenberg:44593 |  |
+| variant | 96 | nevir | never | gutenberg:44593 |  |
+| variant | 96 | o’ | of | gutenberg:44593 |  |
+| variant | 100 | thro’ | through | gutenberg:44593 |  |
+| variant | 104 | nevir | never | gutenberg:44593 |  |
+| variant | 108 | nie. | neigh. | gutenberg:44593 |  |
+| variant | 110 | full | fu’ | gutenberg:44593 |  |
+| variant | 112 | castel-wa’. | castle wa’. | gutenberg:44593 |  |
+| variant | 123 | trumpets | trumpet | gutenberg:44593 |  |
+| variant | 124 | ‘Oh whae | O wha | gutenberg:44593 |  |
+| variant | 127 | thro’ | through | gutenberg:44593 |  |
+| variant | 128 | castel-ha’. | castle ha’. | gutenberg:44593 |  |
+| variant | 144 | speer | spier | gutenberg:44593 |  |
+| variant | 145 | Then | The | gutenberg:44593 |  |
+| variant | 151 | lodging-maill | lodging mail, | gutenberg:44593 |  |
+| variant | 164 | I never wore sic cumbrous spurs.’ We scarce had won the Staneshaw-bank, When a’  | — | gutenberg:44593 |  |
+
+## anonymous/lamkin (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 8
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | to | gutenberg:44593 |  |
+| variant | None | — | ‘Gae bar the doors,’ the lady said, ‘Gae well the windows pin; And what care I f | gutenberg:44593 |  |
+| variant | None | — | the | gutenberg:44593 |  |
+| variant | None | — | the | gutenberg:44593 |  |
+| variant | None | — | the | gutenberg:44593 |  |
+| variant | None | — | the | gutenberg:44593 |  |
+| variant | 75 | you’ve | you hae | gutenberg:44593 |  |
+| variant | 95 | ‘It is your lady’s heart’s blood; ’T is as clear as the lamer.’ ‘And wha’s blood | — | gutenberg:44593 |  |
+
+## anonymous/lord-lovel (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | To wish her lover good speed, speed, | — | gutenberg:44593 |  |
+| variant | 38 | too, | top, | gutenberg:44593 |  |
+
+## anonymous/lord-maxwells-last-goodnight (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Scottish Tradition and Romance, Popular Ballads of the Olden Time - Third Series (1906)  
+Drafts: version 80
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | ‘Adiew, madam | ‘Adieu, madame, | gutenberg:44593 |  |
+| version | 2 | two! Adiew, | three! Adieu, | gutenberg:44593 |  |
+| version | 3 | Oarchyardtoun For thee | Orchardstane! | gutenberg:44593 |  |
+| version | 4 | woe. ‘Adiew, | wae for thee. ‘Adieu, | gutenberg:44593 |  |
+| version | 5 | lilly | lily | gutenberg:44593 |  |
+| version | 6 | sweet | fair | gutenberg:44593 |  |
+| version | 7 | Adiew, | Adieu, | gutenberg:44593 |  |
+| version | 7 | lady | ladye, | gutenberg:44593 |  |
+| version | 8 | manna | may not | gutenberg:44593 |  |
+| version | 9 | ‘Tho’ | ‘Though | gutenberg:44593 |  |
+| version | 9 | have killed | hae slain | gutenberg:44593 |  |
+| version | 9 | laird Johnston, | Lord Johnstone, | gutenberg:44593 |  |
+| version | 10 | his feed? | their feid? | gutenberg:44593 |  |
+| version | 11 | dis | does | gutenberg:44593 |  |
+| version | 12 | dead. | deid. | gutenberg:44593 |  |
+| version | 14 | revenged | avenged | gutenberg:44593 |  |
+| version | 15 | And | But | gutenberg:44593 |  |
+| version | None | — | lang | gutenberg:44593 |  |
+| version | 15 | long | — | gutenberg:44593 |  |
+| version | 16 | But | And | gutenberg:44593 |  |
+| version | 16 | manna | may not | gutenberg:44593 |  |
+| version | 17 | ‘Adiew, | ‘Adieu! | gutenberg:44593 |  |
+| version | 17 | was ay, | wert aye, | gutenberg:44593 |  |
+| version | 18 | Cloesburn! | Closeburn | gutenberg:44593 |  |
+| version | 19 | Where | — | gutenberg:44593 |  |
+| version | 19 | Lagg fra | Lag, frae | gutenberg:44593 |  |
+| version | None | — | that | gutenberg:44593 |  |
+| version | 20 | Johnston | Johnstone | gutenberg:44593 |  |
+| version | 20 | off | aff | gutenberg:44593 |  |
+| version | 23 | But now I’ve got what I long sought, | Their treacherous art, | gutenberg:44593 |  |
+| version | 24 | I maunna stay with thee. ‘Adiew, | cowardly heart, Has twined my love and me. ‘Adieu! | gutenberg:44593 |  |
+| version | 27 | Adiew, the | Adieu! my | gutenberg:44593 |  |
+| version | 28 | And all | Wi’ a’ | gutenberg:44593 |  |
+| version | 29 | ‘Adiew, | ‘Adieu! | gutenberg:44593 |  |
+| version | 29 | gates so | gate sae | gutenberg:44593 |  |
+| version | 30 | The | And | gutenberg:44593 |  |
+| version | 30 | shank, | — | gutenberg:44593 |  |
+| version | 30 | they | there | gutenberg:44593 |  |
+| version | 31 | Adiew, | Adieu! | gutenberg:44593 |  |
+| version | 31 | lady | ladye, | gutenberg:44593 |  |
+| version | 32 | And, trust me, | For | gutenberg:44593 |  |
+| version | 32 | maunna | may not | gutenberg:44593 |  |
+| version | 32 | with | wi’ | gutenberg:44593 |  |
+| version | 33 | ‘Adiew, | ‘Adieu! | gutenberg:44593 |  |
+| version | 34 | poor | puir | gutenberg:44593 |  |
+| version | 36 | sore compel. | sair compell. | gutenberg:44593 |  |
+| version | 37 | revenge that feed | avenge their feid | gutenberg:44593 |  |
+| version | 38 | ou’r | o’er | gutenberg:44593 |  |
+| version | 39 | Adiew, | Adieu! | gutenberg:44593 |  |
+| version | 39 | lady | ladye, | gutenberg:44593 |  |
+| version | 40 | maunna | may not | gutenberg:44593 |  |
+| version | 40 | with | wi’ | gutenberg:44593 |  |
+| version | 45 | ‘Ten thousand times I’ll kiss your face, | ‘There Hamiltons, | gutenberg:44593 |  |
+| version | 46 | sport, and make you merry.’ ‘I thank | Douglas baith, Shall rise to succour | gutenberg:44593 |  |
+| version | 47 | my lady, | ‘Thanks | gutenberg:44593 |  |
+| version | None | — | fair my dame, | gutenberg:44593 |  |
+| version | 48 | trust me, | — | gutenberg:44593 |  |
+| version | 48 | maunna | may not | gutenberg:44593 |  |
+| version | 48 | with | wi’ | gutenberg:44593 |  |
+| version | 49 | took off | tuik aff | gutenberg:44593 |  |
+| version | 49 | great | gay | gutenberg:44593 |  |
+| version | 50 | Whereat | Thereat | gutenberg:44593 |  |
+| version | 51 | take | tak | gutenberg:44593 |  |
+| version | 51 | my | mine | gutenberg:44593 |  |
+| version | 51 | dear | kind | gutenberg:44593 |  |
+| version | 52 | of | o’ | gutenberg:44593 |  |
+| version | 53 | thow marry | thou take | gutenberg:44593 |  |
+| version | 54 | ou’r | ower | gutenberg:44593 |  |
+| version | 55 | Adiew, my lady and only joy! For | His life is but a three days’ lease, Though | gutenberg:44593 |  |
+| version | 56 | maunna | may not | gutenberg:44593 |  |
+| version | 56 | with | wi’ | gutenberg:44593 |  |
+| version | 57 | close, | clear, | gutenberg:44593 |  |
+| version | 60 | convay. | convey. | gutenberg:44593 |  |
+| version | 61 | thair | the | gutenberg:44593 |  |
+| version | 61 | did not | didna | gutenberg:44593 |  |
+| version | 62 | the good | that gude | gutenberg:44593 |  |
+| version | None | — | Sae | gutenberg:44593 |  |
+| version | 63 | he is | he’s | gutenberg:44593 |  |
+| version | 63 | so | sae | gutenberg:44593 |  |
+| version | 64 | And Lord Maxwell has ta’en his goodnight. | — | gutenberg:44593 |  |
+
+## anonymous/o-waly-waly-up-the-bank (level 2, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 17 | Arthur-seat sail | Arthur’s Seat sall | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102) |
+| variant | None | — | when | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102) |
+
+## anonymous/over-the-mountains (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 9
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 16 | soon | will | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | 16 | his | the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | None | — | He | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85) |
+| variant | None | — | the way. If the earth it should part him, He would gallop it o’er; If the seas s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | None | — | Love become a swallow, Through the air to stray, Love will lend wings to follow, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | None | — | There is no striving To cross his intent; There is no contriving His plots to pr | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | 16 | soon | will | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | 16 | soon | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+| variant | 16 | his | the | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84) |
+
+## anonymous/robin-hood-and-guy-of-gisborne (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)  
+Drafts: version 279
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | been sheen, | beene sheene, | gutenberg:44593 |  |
+| version | 1 | fair, | fayre, | gutenberg:44593 |  |
+| version | 2 | leaves | leves | gutenberg:44593 |  |
+| version | 2 | long, It | longe, Itt | gutenberg:44593 |  |
+| version | 3 | merry, | merrye | gutenberg:44593 |  |
+| version | 3 | fair forest, | fayre forrèst | gutenberg:44593 |  |
+| version | 4 | hear | heare | gutenberg:44593 |  |
+| version | 4 | song. | songe. | gutenberg:44593 |  |
+| version | 5 | woodweel | woodweele | gutenberg:44593 |  |
+| version | 5 | would | wold | gutenberg:44593 |  |
+| version | 6 | Amongst | [Sitting upon | gutenberg:44593 |  |
+| version | 6 | leaves o’ lyne, And it is | spraye, Soe lowde, he wakened Robin Hood, In the grenewood where he lay. ‘Now | gutenberg:44593 |  |
+| version | None | — | my faye,’ sayd jollye Robìn, ‘A sweaven I had this night; I dreamt me of | gutenberg:44593 |  |
+| version | 7 | yeomen, By dear God, | yemen, | gutenberg:44593 |  |
+| version | 8 | I mean. | fast with me can fight.] | gutenberg:44593 |  |
+| version | 10 | me beat | mee beate | gutenberg:44593 |  |
+| version | 10 | bind, | binde, | gutenberg:44593 |  |
+| version | 11 | took | tooke | gutenberg:44593 |  |
+| version | 11 | me | mee | gutenberg:44593 |  |
+| version | 12 | land, | lande, | gutenberg:44593 |  |
+| version | 13 | both | — | gutenberg:44593 |  |
+| version | 13 | two.’ ‘Swevens | towe.’ ‘Sweavens | gutenberg:44593 |  |
+| version | 15 | blows o’er | blowes ore | gutenberg:44593 |  |
+| version | 16 | it | itt | gutenberg:44593 |  |
+| version | 16 | loud | loude | gutenberg:44593 |  |
+| version | 17 | it | itt | gutenberg:44593 |  |
+| version | 18 | ‘Busk ye, bown ye, | ‘Buske yee, bowne yee, | gutenberg:44593 |  |
+| version | 19 | For | And | gutenberg:44593 |  |
+| version | 19 | go | goe | gutenberg:44593 |  |
+| version | 19 | me; | mee, | gutenberg:44593 |  |
+| version | 20 | I’ll go seek | I’le goe seeke | gutenberg:44593 |  |
+| version | 20 | yeomen | yemen, | gutenberg:44593 |  |
+| version | 21 | greenwood | grenewood | gutenberg:44593 |  |
+| version | 21 | be.’ | bee.’ | gutenberg:44593 |  |
+| version | None | — | them | gutenberg:44593 |  |
+| version | 22 | gown | gownes | gutenberg:44593 |  |
+| version | 22 | green, | grene, [And tooke theyr bowes each one; And all away to the grene forrèst] | gutenberg:44593 |  |
+| version | None | — | forth are | gutenberg:44593 |  |
+| version | 23 | are they, | — | gutenberg:44593 |  |
+| version | 24 | greenwood, | grenewood, | gutenberg:44593 |  |
+| version | 25 | be; | bee, | gutenberg:44593 |  |
+| version | 26 | yeoman, | yemàn, | gutenberg:44593 |  |
+| version | 29 | Had been many | Of manye | gutenberg:44593 |  |
+| version | 29 | man’s | man the | gutenberg:44593 |  |
+| version | 30 | capul-hide, Top | capull-hyde Topp | gutenberg:44593 |  |
+| version | 31 | tail | tayll | gutenberg:44593 |  |
+| version | 31 | mane. | mayne. | gutenberg:44593 |  |
+| version | 35 | truly.’ ‘Ah, | trulye.’ ‘A! | gutenberg:44593 |  |
+| version | 36 | sets no | settest noe | gutenberg:44593 |  |
+| version | 37 | ferly thing; | farley finde. | gutenberg:44593 |  |
+| version | 38 | oft | offt | gutenberg:44593 |  |
+| version | 38 | before, | beffore, | gutenberg:44593 |  |
+| version | 39 | myself behind? | my selfe behinde? | gutenberg:44593 |  |
+| version | 40 | no | noe | gutenberg:44593 |  |
+| version | 41 | And | An | gutenberg:44593 |  |
+| version | 41 | hear | heare | gutenberg:44593 |  |
+| version | 41 | speak; And it | speake; An itt | gutenberg:44593 |  |
+| version | 42 | bow, | bowe, | gutenberg:44593 |  |
+| version | 43 | would | wold | gutenberg:44593 |  |
+| version | 43 | break.’ But | breake.’ As | gutenberg:44593 |  |
+| version | 44 | words | wordes | gutenberg:44593 |  |
+| version | 45 | That | So they | gutenberg:44593 |  |
+| version | None | — | And | gutenberg:44593 |  |
+| version | 47 | knows each | knoweth eche | gutenberg:44593 |  |
+| version | 48 | And | But | gutenberg:44593 |  |
+| version | 49 | heaviness | heavinesse | gutenberg:44593 |  |
+| version | 49 | he had; | hee hadd, For | gutenberg:44593 |  |
+| version | 50 | fellows | owne fellòwes | gutenberg:44593 |  |
+| version | 51 | slain | slaine | gutenberg:44593 |  |
+| version | 52 | Scarlet afoot flying | Scarlette à-foote he flyinge | gutenberg:44593 |  |
+| version | None | — | Fast | gutenberg:44593 |  |
+| version | 53 | stocks | stocke | gutenberg:44593 |  |
+| version | 54 | sheriff | Sheriffe | gutenberg:44593 |  |
+| version | 56 | shot I’ll shoot,’ says | shoote I’le shoote,’ quoth | gutenberg:44593 |  |
+| version | 57 | main; I’ll | mayne; I’le | gutenberg:44593 |  |
+| version | 58 | flies so | flyes soe | gutenberg:44593 |  |
+| version | None | — | stopp he shall | gutenberg:44593 |  |
+| version | 59 | both glad and fain.’ | fayne.’ Then | gutenberg:44593 |  |
+| version | 60 | a | his | gutenberg:44593 |  |
+| version | 60 | yew bow, | yewe-bowe | gutenberg:44593 |  |
+| version | 61 | shoot; | shoote: | gutenberg:44593 |  |
+| version | 62 | bough, | boughe, | gutenberg:44593 |  |
+| version | 63 | down | downe | gutenberg:44593 |  |
+| version | 63 | foot. | foote. | gutenberg:44593 |  |
+| version | 64 | said Little | sayd | gutenberg:44593 |  |
+| version | 65 | e’er | ere | gutenberg:44593 |  |
+| version | None | — | now | gutenberg:44593 |  |
+| version | 67 | boot | boote | gutenberg:44593 |  |
+| version | 67 | should be.’ This shot | shold bee.’ His shoote | gutenberg:44593 |  |
+| version | 68 | shot, The arrow flew | shott, Yet it flewe not | gutenberg:44593 |  |
+| version | 69 | vain, And it | vaine, For itt | gutenberg:44593 |  |
+| version | 71 | slain. | slaine. | gutenberg:44593 |  |
+| version | 72 | been | bene | gutenberg:44593 |  |
+| version | 72 | for | of | gutenberg:44593 |  |
+| version | 73 | hang | have hangèd | gutenberg:44593 |  |
+| version | 74 | for | — | gutenberg:44593 |  |
+| version | 74 | lie | be that day | gutenberg:44593 |  |
+| version | 74 | greenwood, There slain with an arrow. And | grene-wood To meet Little John’s arrowe. But as | gutenberg:44593 |  |
+| version | 76 | met, Six | mett Fyve | gutenberg:44593 |  |
+| version | 77 | do | doe | gutenberg:44593 |  |
+| version | 78 | And they have ta’en | The Sheriffe hath taken | gutenberg:44593 |  |
+| version | 80 | drawn | drawen | gutenberg:44593 |  |
+| version | 80 | down, | downe, | gutenberg:44593 |  |
+| version | 81 | high | hye | gutenberg:44593 |  |
+| version | 82 | may fail,’ | mayst fayle,’ | gutenberg:44593 |  |
+| version | 83 | it | itt | gutenberg:44593 |  |
+| version | 83 | Christ’s own | Christ his | gutenberg:44593 |  |
+| version | 85 | For | And thinke of Robin Hood, How | gutenberg:44593 |  |
+| version | 85 | bound fast | gone | gutenberg:44593 |  |
+| version | 85 | a tree, And talk of Guy and Robin Hood In | — | gutenberg:44593 |  |
+| version | 87 | greenwood | wight yemàn, | gutenberg:44593 |  |
+| version | 87 | they be; How these two yeomen together they met, | — | gutenberg:44593 |  |
+| version | 89 | of lyne, To see what merchandise they made Even at that same time. | he stood. | gutenberg:44593 |  |
+| version | 92 | morrow, | morrowe, | gutenberg:44593 |  |
+| version | 92 | fellow,’ quoth Sir Guy; | fellowe,’ sayd Robin so fayre, | gutenberg:44593 |  |
+| version | 93 | morrow, | morrowe, | gutenberg:44593 |  |
+| version | 94 | ‘Methinks | ‘Methinkes | gutenberg:44593 |  |
+| version | 94 | bow | bowe | gutenberg:44593 |  |
+| version | 94 | bears | beares | gutenberg:44593 |  |
+| version | 94 | hand, | hande | gutenberg:44593 |  |
+| version | 95 | archer | archere | gutenberg:44593 |  |
+| version | 95 | seems to be. | sholdst bee.’ | gutenberg:44593 |  |
+| version | 96 | wilful | wilfull | gutenberg:44593 |  |
+| version | 96 | way,’ quoth Sir Guy, | waye,’ quo’ the yeman, | gutenberg:44593 |  |
+| version | 97 | tide.’ ‘I’ll | tyde.’ ‘I’le | gutenberg:44593 |  |
+| version | 98 | quoth | sayd | gutenberg:44593 |  |
+| version | 99 | I’ll | I’le | gutenberg:44593 |  |
+| version | 100 | seek | seeke | gutenberg:44593 |  |
+| version | 100 | outlaw,’ quoth Sir Guy, | outlàwe,’ the straunger sayd, | gutenberg:44593 |  |
+| version | 102 | I had | — | gutenberg:44593 |  |
+| version | None | — | I’ld | gutenberg:44593 |  |
+| version | 102 | him upon a day | that proud outlàwe, | gutenberg:44593 |  |
+| version | 103 | forty | fortye | gutenberg:44593 |  |
+| version | 103 | gold.’ | go’d.’ | gutenberg:44593 |  |
+| version | 104 | would | wold | gutenberg:44593 |  |
+| version | 104 | seen | seene | gutenberg:44593 |  |
+| version | 105 | Afore ye did part away; | man: But let us under the levès grene Some other pastime plan. | gutenberg:44593 |  |
+| version | 106 | pastime find, Good fellow, I thee pray. ‘Let us some other masteries | masteryes | gutenberg:44593 |  |
+| version | 109 | And we will walk in | Among | gutenberg:44593 |  |
+| version | None | — | so | gutenberg:44593 |  |
+| version | 110 | We | Wee | gutenberg:44593 |  |
+| version | 111 | At | Here att | gutenberg:44593 |  |
+| version | 111 | unset | unsett | gutenberg:44593 |  |
+| version | 112 | cut | cutt | gutenberg:44593 |  |
+| version | 112 | down the | downe two | gutenberg:44593 |  |
+| version | 113 | Which | That | gutenberg:44593 |  |
+| version | 113 | briar, | breere, | gutenberg:44593 |  |
+| version | 114 | set | sett | gutenberg:44593 |  |
+| version | 114 | twain, | twinne | gutenberg:44593 |  |
+| version | 115 | pricks full near. ‘Lead | prickes y-fere. ‘Leade | gutenberg:44593 |  |
+| version | 116 | fellow,’ said Sir Guy, ‘Lead | fellowe,’ quoth Robin Hood, ‘Leade | gutenberg:44593 |  |
+| version | 117 | do bid | doe bidd | gutenberg:44593 |  |
+| version | 118 | quoth Robin Hood, ‘The | good fellowe,’ hee sayd, ‘My | gutenberg:44593 |  |
+| version | 119 | be.’ | bee.’ | gutenberg:44593 |  |
+| version | 120 | shot | shoot | gutenberg:44593 |  |
+| version | 121 | Did not shoot | He mist but | gutenberg:44593 |  |
+| version | None | — | it fro’: | gutenberg:44593 |  |
+| version | 121 | prick fro; Guy | yeoman he | gutenberg:44593 |  |
+| version | 122 | enough, | — | gutenberg:44593 |  |
+| version | 123 | could | cold | gutenberg:44593 |  |
+| version | 123 | shoot so. | shoote soe. | gutenberg:44593 |  |
+| version | 124 | shot Sir Guy shot, | shoote had the wight yemàn, | gutenberg:44593 |  |
+| version | 125 | shot | shote | gutenberg:44593 |  |
+| version | 125 | garland; | garlànde: | gutenberg:44593 |  |
+| version | 126 | Hood shot it | he shott far | gutenberg:44593 |  |
+| version | 126 | he, | hee, | gutenberg:44593 |  |
+| version | 127 | clove | clave | gutenberg:44593 |  |
+| version | 127 | prick-wand. | pricke wande. | gutenberg:44593 |  |
+| version | 128 | on | upon | gutenberg:44593 |  |
+| version | 128 | says Guy, | he sayd; | gutenberg:44593 |  |
+| version | 129 | fellow, | fellowe, | gutenberg:44593 |  |
+| version | 129 | good; | goode; | gutenberg:44593 |  |
+| version | 130 | heart | hart | gutenberg:44593 |  |
+| version | 130 | hands, | hand, | gutenberg:44593 |  |
+| version | 131 | were | wert | gutenberg:44593 |  |
+| version | None | — | ‘Now | gutenberg:44593 |  |
+| version | 132 | fellow,’ quoth Guy, | fellowe,’ sayd he, | gutenberg:44593 |  |
+| version | 136 | down,’ | downe,’ | gutenberg:44593 |  |
+| version | 136 | Guy, | hee, | gutenberg:44593 |  |
+| version | None | — | Robin to take I’me sworne; And when | gutenberg:44593 |  |
+| version | 137 | have done many a curst turn; And he that calls me | am callèd | gutenberg:44593 |  |
+| version | 139 | Calls me | I am | gutenberg:44593 |  |
+| version | 140 | the | this | gutenberg:44593 |  |
+| version | 140 | says | sayes | gutenberg:44593 |  |
+| version | 142 | My name is | I am | gutenberg:44593 |  |
+| version | 143 | A fellow | Whom | gutenberg:44593 |  |
+| version | None | — | so long | gutenberg:44593 |  |
+| version | 143 | long | — | gutenberg:44593 |  |
+| version | 144 | been kith | beene kithe | gutenberg:44593 |  |
+| version | 145 | seen | seene | gutenberg:44593 |  |
+| version | 145 | fair | fayre | gutenberg:44593 |  |
+| version | 146 | yeomen | yemen | gutenberg:44593 |  |
+| version | 147 | brown | browne | gutenberg:44593 |  |
+| version | 148 | have seen | see | gutenberg:44593 |  |
+| version | 148 | yeomen | yemen | gutenberg:44593 |  |
+| version | None | — | they | gutenberg:44593 |  |
+| version | 149 | hours | howres | gutenberg:44593 |  |
+| version | 150 | It, was | Yett | gutenberg:44593 |  |
+| version | None | — | Sir | gutenberg:44593 |  |
+| version | 151 | That | Them | gutenberg:44593 |  |
+| version | 151 | them | — | gutenberg:44593 |  |
+| version | 151 | fly | flye | gutenberg:44593 |  |
+| version | 152 | reckless | reachles | gutenberg:44593 |  |
+| version | 152 | root, | roote, | gutenberg:44593 |  |
+| version | 153 | tide, | tyde; | gutenberg:44593 |  |
+| version | 154 | withal, | with-all, | gutenberg:44593 |  |
+| version | 155 | hit | hitt | gutenberg:44593 |  |
+| version | 156 | dear | deere | gutenberg:44593 |  |
+| version | 156 | said | sayd | gutenberg:44593 |  |
+| version | 157 | ‘Thou | ‘That | gutenberg:44593 |  |
+| version | 158 | destiny | destinye | gutenberg:44593 |  |
+| version | 159 | die | dye | gutenberg:44593 |  |
+| version | 160 | Lady dear, | Ladye deere, | gutenberg:44593 |  |
+| version | 161 | soon | soone | gutenberg:44593 |  |
+| version | 161 | again, | againe, | gutenberg:44593 |  |
+| version | 162 | thus | strait | gutenberg:44593 |  |
+| version | 162 | awkward | aukward | gutenberg:44593 |  |
+| version | 163 | Good | And he | gutenberg:44593 |  |
+| version | 163 | he has slain. | hath slayne. | gutenberg:44593 |  |
+| version | 164 | hair, | hayre, | gutenberg:44593 |  |
+| version | 165 | it | itt | gutenberg:44593 |  |
+| version | 166 | traitor | traytor | gutenberg:44593 |  |
+| version | 166 | life, | liffe, | gutenberg:44593 |  |
+| version | 167 | end.’ | ende.’ | gutenberg:44593 |  |
+| version | 168 | knife, | kniffe, | gutenberg:44593 |  |
+| version | 170 | a | — | gutenberg:44593 |  |
+| version | 171 | Could | Cold | gutenberg:44593 |  |
+| version | 171 | who Sir Guy | whose head it | gutenberg:44593 |  |
+| version | 172 | Says, ‘Lie | Saies, ‘Lye | gutenberg:44593 |  |
+| version | 172 | lie | lye | gutenberg:44593 |  |
+| version | 173 | wroth; | wrothe; | gutenberg:44593 |  |
+| version | 175 | cloth.’ | clothe.’ | gutenberg:44593 |  |
+| version | 176 | gown | gowne | gutenberg:44593 |  |
+| version | 176 | green, | greene, And on | gutenberg:44593 |  |
+| version | 177 | he | — | gutenberg:44593 |  |
+| version | 177 | throw; | throwe, | gutenberg:44593 |  |
+| version | 178 | he | hee | gutenberg:44593 |  |
+| version | 178 | capul-hide | capull-hyde, | gutenberg:44593 |  |
+| version | 179 | top | topp | gutenberg:44593 |  |
+| version | 180 | bow, | bowe, | gutenberg:44593 |  |
+| version | 180 | arrows, | arrowes, | gutenberg:44593 |  |
+| version | 180 | little horn, And | litle horne, Now | gutenberg:44593 |  |
+| version | 181 | now I’ll bear; For now | — | gutenberg:44593 |  |
+| version | 182 | go | beare; For I will away | gutenberg:44593 |  |
+| version | 183 | do | doe | gutenberg:44593 |  |
+| version | 184 | set | sett | gutenberg:44593 |  |
+| version | 184 | horn | horne | gutenberg:44593 |  |
+| version | 186 | sheriff | Sheriffe | gutenberg:44593 |  |
+| version | 187 | low. | lowe. | gutenberg:44593 |  |
+| version | 188 | said | sayd | gutenberg:44593 |  |
+| version | 188 | sheriff, | Sheriffe, | gutenberg:44593 |  |
+| version | 189 | heard no tidings but | heare now tydings | gutenberg:44593 |  |
+| version | 190 | hear | heare | gutenberg:44593 |  |
+| version | 190 | horn blow, For | horne blowe, And | gutenberg:44593 |  |
+| version | 191 | slain | slaine | gutenberg:44593 |  |
+| version | 192 | ‘For | — | gutenberg:44593 |  |
+| version | 192 | hear | heare | gutenberg:44593 |  |
+| version | 192 | horn blow, It blows so | horne blowe, Itt blowes soe | gutenberg:44593 |  |
+| version | 193 | tide, For | tyde, And | gutenberg:44593 |  |
+| version | 194 | wighty yeoman, Clad | wight yemàn, Cladd | gutenberg:44593 |  |
+| version | 195 | capul-hide. | capull-hyde. | gutenberg:44593 |  |
+| version | 196 | hither, | hyther, come hyther, | gutenberg:44593 |  |
+| version | 197 | Ask of me | Aske | gutenberg:44593 |  |
+| version | 197 | have’: ‘I’ll | of mee.’ ‘O I will | gutenberg:44593 |  |
+| version | 198 | says | sayd | gutenberg:44593 |  |
+| version | 198 | Hood, | — | gutenberg:44593 |  |
+| version | 199 | I’ll | I will | gutenberg:44593 |  |
+| version | 199 | it have.’ | thy fee: | gutenberg:44593 |  |
+| version | 200 | slain | slaine | gutenberg:44593 |  |
+| version | 200 | said, | sayes, | gutenberg:44593 |  |
+| version | 202 | reward | rewarde | gutenberg:44593 |  |
+| version | 202 | ask, | aske; | gutenberg:44593 |  |
+| version | 203 | no | noe | gutenberg:44593 |  |
+| version | 204 | sheriff, | Sheriffe, | gutenberg:44593 |  |
+| version | 205 | shouldest | sholdest | gutenberg:44593 |  |
+| version | None | — | But | gutenberg:44593 |  |
+| version | 206 | been | beene | gutenberg:44593 |  |
+| version | 208 | But | When | gutenberg:44593 |  |
+| version | 208 | speak, Well he knew that was his steven; ‘Now shall I be loosed,’ quoth Little J | speake, | gutenberg:44593 |  |
+
+## anonymous/robin-hood-and-the-monk (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)  
+Drafts: version 528
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | summer, | somer, | gutenberg:44593 |  |
+| version | 1 | shaws | shawes | gutenberg:44593 |  |
+| version | 1 | sheen | sheyne, | gutenberg:44593 |  |
+| version | 2 | leaves | leves | gutenberg:44593 |  |
+| version | 3 | It | Hit | gutenberg:44593 |  |
+| version | 3 | merry | mery | gutenberg:44593 |  |
+| version | 3 | fair forest | feyre foreste | gutenberg:44593 |  |
+| version | 4 | hear | here | gutenberg:44593 |  |
+| version | 4 | fowlës | foulys | gutenberg:44593 |  |
+| version | 5 | see | se | gutenberg:44593 |  |
+| version | 5 | deer | dere | gutenberg:44593 |  |
+| version | 6 | leave | leve | gutenberg:44593 |  |
+| version | 7 | them | hem | gutenberg:44593 |  |
+| version | 7 | leavës green, | levë’s grene, | gutenberg:44593 |  |
+| version | 8 | greenwood tree. It | grene-wode tre. Hit | gutenberg:44593 |  |
+| version | 9 | Whitsuntide, Early | Whitsontide, Erly | gutenberg:44593 |  |
+| version | 10 | morning, | mornyng, | gutenberg:44593 |  |
+| version | 11 | sun | Son | gutenberg:44593 |  |
+| version | 11 | fair | feyre | gutenberg:44593 |  |
+| version | 11 | shine, | shyne, | gutenberg:44593 |  |
+| version | 12 | briddës merry | briddis mery | gutenberg:44593 |  |
+| version | 12 | sing. | syng. | gutenberg:44593 |  |
+| version | 13 | merry morning,’ said Little | mery mornyng,’ seid Litull | gutenberg:44593 |  |
+| version | 14 | ‘By him | ‘Be Hym | gutenberg:44593 |  |
+| version | 14 | died | dyed | gutenberg:44593 |  |
+| version | 14 | tree; | tre; | gutenberg:44593 |  |
+| version | 15 | merry | mery | gutenberg:44593 |  |
+| version | 15 | than | then | gutenberg:44593 |  |
+| version | 16 | Lives | Lyves | gutenberg:44593 |  |
+| version | 16 | Christiantë. ‘Pluck | Cristiantë. ‘Pluk | gutenberg:44593 |  |
+| version | 17 | thy heart, | thi hert, | gutenberg:44593 |  |
+| version | 17 | dear master,’ Little | dere mayster,’ Litull | gutenberg:44593 |  |
+| version | 18 | say, | sey, | gutenberg:44593 |  |
+| version | 19 | think it | thynk hit | gutenberg:44593 |  |
+| version | 19 | fair time | fayre tyme | gutenberg:44593 |  |
+| version | 20 | morning | mornyng | gutenberg:44593 |  |
+| version | 21 | ‘Yea, one thing grieves | ‘Ye, on thyng greves | gutenberg:44593 |  |
+| version | 21 | said Robin, | seid Robyn, | gutenberg:44593 |  |
+| version | 22 | heart much woe; | hert mych woo; | gutenberg:44593 |  |
+| version | 23 | solemn | solem | gutenberg:44593 |  |
+| version | 24 | mass | mas | gutenberg:44593 |  |
+| version | 24 | matins go. ‘It | matyns goo. ‘Hit | gutenberg:44593 |  |
+| version | 25 | fortnight | fourtnet | gutenberg:44593 |  |
+| version | 25 | said | seid | gutenberg:44593 |  |
+| version | 26 | Saviour | Savyour | gutenberg:44593 |  |
+| version | 27 | To-day will | To day wil | gutenberg:44593 |  |
+| version | 27 | Nottingham, | Notyngham,’ seid Robyn, | gutenberg:44593 |  |
+| version | 28 | might | myght | gutenberg:44593 |  |
+| version | 28 | mild Marie.’ Then | mylde Marye.’ Than | gutenberg:44593 |  |
+| version | 29 | Much | Moche, | gutenberg:44593 |  |
+| version | 29 | milner | mylner | gutenberg:44593 |  |
+| version | 30 | well him betide! | wel hym betyde! | gutenberg:44593 |  |
+| version | 31 | thy wight yeomen, | thi wyght yemèn, | gutenberg:44593 |  |
+| version | 32 | weapon’d by thy | weppynd, be thi | gutenberg:44593 |  |
+| version | 33 | one would thyselfë | on wolde thi selfe | gutenberg:44593 |  |
+| version | 34 | dare | dar | gutenberg:44593 |  |
+| version | 34 | abide.’ | abyde.’ | gutenberg:44593 |  |
+| version | 35 | merry | mery | gutenberg:44593 |  |
+| version | 35 | said Robin, ‘By | seid Robyn, ‘Be | gutenberg:44593 |  |
+| version | 36 | faith | feith | gutenberg:44593 |  |
+| version | 36 | will none | wil non | gutenberg:44593 |  |
+| version | 37 | Little | Litull | gutenberg:44593 |  |
+| version | 37 | bear | beyre | gutenberg:44593 |  |
+| version | 38 | Till | Til | gutenberg:44593 |  |
+| version | 38 | draw.’ | drawe.’ | gutenberg:44593 |  |
+| version | 39 | bear thine | beyre thin | gutenberg:44593 |  |
+| version | 39 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 40 | ‘Master, | ‘Maister, | gutenberg:44593 |  |
+| version | 40 | will bear mine, | wyl beyre myne, | gutenberg:44593 |  |
+| version | 41 | will shoot | well shete | gutenberg:44593 |  |
+| version | 41 | penny,’ said Little | peny,’ seid Litull | gutenberg:44593 |  |
+| version | 42 | greenwood | grene-wode | gutenberg:44593 |  |
+| version | 43 | will | wil | gutenberg:44593 |  |
+| version | 43 | shoot | shete | gutenberg:44593 |  |
+| version | 43 | penny,’ said Robin Hood, | peny,’ seyd Robyn Hode, | gutenberg:44593 |  |
+| version | 44 | faith, Little | feith, Litull | gutenberg:44593 |  |
+| version | 44 | thee, | the, | gutenberg:44593 |  |
+| version | 45 | one | on | gutenberg:44593 |  |
+| version | 45 | shootës,’ said Robin, | shetis,’ seide Robyn, | gutenberg:44593 |  |
+| version | 46 | faith | feith | gutenberg:44593 |  |
+| version | 46 | hold thee three.’ | holde the thre.’ | gutenberg:44593 |  |
+| version | 47 | shot they | shet thei | gutenberg:44593 |  |
+| version | 47 | yeomen | yemen | gutenberg:44593 |  |
+| version | 48 | Both | Bothe | gutenberg:44593 |  |
+| version | 48 | bush | buske | gutenberg:44593 |  |
+| version | 48 | broom, Till Little | brome, Til Litull | gutenberg:44593 |  |
+| version | 49 | won | wan | gutenberg:44593 |  |
+| version | 49 | master | maister | gutenberg:44593 |  |
+| version | 50 | shoon. | shone. | gutenberg:44593 |  |
+| version | 51 | fell | fel | gutenberg:44593 |  |
+| version | 51 | between, | betwene, | gutenberg:44593 |  |
+| version | 52 | by | bi | gutenberg:44593 |  |
+| version | 52 | way, Little | wey; Litull | gutenberg:44593 |  |
+| version | 53 | said | seid | gutenberg:44593 |  |
+| version | 54 | Robin Hood said shortly | Robyn Hode seid schortly | gutenberg:44593 |  |
+| version | 55 | Robin Hood lied Little | Robyn Hode lyed Litull | gutenberg:44593 |  |
+| version | 56 | him | hym | gutenberg:44593 |  |
+| version | 56 | hand; Little | hande; Litull | gutenberg:44593 |  |
+| version | 57 | therewith, | therwith, | gutenberg:44593 |  |
+| version | 58 | brand. | bronde. | gutenberg:44593 |  |
+| version | 59 | master,’ said Little | maister,’ seid Litull | gutenberg:44593 |  |
+| version | 60 | shouldest by it full | shuldis be hit ful | gutenberg:44593 |  |
+| version | 61 | thee | the | gutenberg:44593 |  |
+| version | 61 | where | wher | gutenberg:44593 |  |
+| version | 62 | gettest | getis | gutenberg:44593 |  |
+| version | 63 | Robin | Robyn | gutenberg:44593 |  |
+| version | 63 | Nottingham, Himself mourning alone, | Notyngham, Hym selfe mornyng allone, | gutenberg:44593 |  |
+| version | 65 | Little | Litull | gutenberg:44593 |  |
+| version | 65 | merry Sherwood, | mery Scherwode, | gutenberg:44593 |  |
+| version | 66 | paths | pathes | gutenberg:44593 |  |
+| version | 67 | When Robin | Whan Robyn | gutenberg:44593 |  |
+| version | 67 | Nottingham, Certainly | Notyngham, Sertenly | gutenberg:44593 |  |
+| version | 69 | mild | myld | gutenberg:44593 |  |
+| version | 70 | bring him | bryng hym | gutenberg:44593 |  |
+| version | 70 | safe again. | save agayn. | gutenberg:44593 |  |
+| version | 71 | goes into Saint | gos in to Seynt | gutenberg:44593 |  |
+| version | 71 | church, | chirch, | gutenberg:44593 |  |
+| version | 72 | kneeled | kneled | gutenberg:44593 |  |
+| version | 72 | rood; All | rode; Alle | gutenberg:44593 |  |
+| version | 74 | well Robin Hood. | wel Robyn Hode. | gutenberg:44593 |  |
+| version | 75 | him stood | hym stod | gutenberg:44593 |  |
+| version | 75 | great-headed monk, | gret-hedid munke, | gutenberg:44593 |  |
+| version | 76 | woe | woo | gutenberg:44593 |  |
+| version | 77 | Full soon | Fful sone | gutenberg:44593 |  |
+| version | 77 | good Robin, | gode Robyn, | gutenberg:44593 |  |
+| version | 78 | soon | sone | gutenberg:44593 |  |
+| version | 78 | him see. | hym se. | gutenberg:44593 |  |
+| version | 79 | door | durre | gutenberg:44593 |  |
+| version | 80 | Full soon | Fful sone | gutenberg:44593 |  |
+| version | 81 | All | Alle | gutenberg:44593 |  |
+| version | 81 | gates | yatis | gutenberg:44593 |  |
+| version | 81 | Nottingham, | Notyngham | gutenberg:44593 |  |
+| version | 82 | everychone. | euerychon. | gutenberg:44593 |  |
+| version | 83 | said, | seid, | gutenberg:44593 |  |
+| version | 83 | proud sheriff, Busk thee, | prowde Schereff, Buske the | gutenberg:44593 |  |
+| version | 84 | thee bown; | the bowne; | gutenberg:44593 |  |
+| version | 85 | spied | spyèd | gutenberg:44593 |  |
+| version | 85 | kingës | Kynggis | gutenberg:44593 |  |
+| version | 86 | For sooth | Fforsothe | gutenberg:44593 |  |
+| version | 87 | spied | spyèd | gutenberg:44593 |  |
+| version | 88 | standës | stondis | gutenberg:44593 |  |
+| version | 88 | mass; It | masse; Hit | gutenberg:44593 |  |
+| version | 89 | thee,’ said | — | gutenberg:44593 |  |
+| version | 89 | monk, | seide the munke | gutenberg:44593 |  |
+| version | 90 | pass. | passe. | gutenberg:44593 |  |
+| version | 91 | traitor | traytur | gutenberg:44593 |  |
+| version | 91 | Robin Hood, | Robyn Hode, | gutenberg:44593 |  |
+| version | 92 | greenwood lynd; | grene-wode lynde; | gutenberg:44593 |  |
+| version | 93 | robbëd | robbyt | gutenberg:44593 |  |
+| version | 93 | once | onys | gutenberg:44593 |  |
+| version | 94 | It shall | Hit shalle | gutenberg:44593 |  |
+| version | 94 | mind.’ | mynde.’ | gutenberg:44593 |  |
+| version | 95 | proud sheriff, | prowde Shereff, | gutenberg:44593 |  |
+| version | 96 | him | hym | gutenberg:44593 |  |
+| version | 97 | mother | moder | gutenberg:44593 |  |
+| version | 98 | kirk | kyrk | gutenberg:44593 |  |
+| version | 98 | him | hym | gutenberg:44593 |  |
+| version | 99 | doors they | durres thei | gutenberg:44593 |  |
+| version | 100 | full good | ful gode | gutenberg:44593 |  |
+| version | 101 | said Robin Hood, | seid Robyn Hode, | gutenberg:44593 |  |
+| version | 102 | miss | mysse | gutenberg:44593 |  |
+| version | 102 | Little | Litull | gutenberg:44593 |  |
+| version | 103 | Robin took | Robyn toke | gutenberg:44593 |  |
+| version | 103 | two-hand sword | two-hond sworde, | gutenberg:44593 |  |
+| version | 104 | hangëd | hangit | gutenberg:44593 |  |
+| version | 104 | by | be | gutenberg:44593 |  |
+| version | 104 | knee; Thereas | kne; Ther as | gutenberg:44593 |  |
+| version | 105 | sheriff | Schereff | gutenberg:44593 |  |
+| version | 105 | stood thickest, Thitherward would | stode thyckust, Thethurwarde wolde | gutenberg:44593 |  |
+| version | 107 | Thrice throughout | Thryes thorowout | gutenberg:44593 |  |
+| version | 108 | For sooth | Forsothe | gutenberg:44593 |  |
+| version | 108 | you say, | yow sey, | gutenberg:44593 |  |
+| version | 109 | wounded many | woundyt mony | gutenberg:44593 |  |
+| version | 109 | mother | moder | gutenberg:44593 |  |
+| version | 111 | sword | sworde | gutenberg:44593 |  |
+| version | 111 | sheriff head Certainly | Schereff hed Sertanly | gutenberg:44593 |  |
+| version | 113 | smith | smyth | gutenberg:44593 |  |
+| version | 113 | thee | the | gutenberg:44593 |  |
+| version | 113 | said Robin, | seid Robyn, | gutenberg:44593 |  |
+| version | None | — | to | gutenberg:44593 |  |
+| version | 114 | work him woe.’ ‘For | wyrke hym woo! ‘Ffor | gutenberg:44593 |  |
+| version | 115 | weaponless,’ said Robin, ‘Alas! against | weppynlesse,’ seid Robyn, ‘Alasse! agayn | gutenberg:44593 |  |
+| version | 116 | will; | wylle; | gutenberg:44593 |  |
+| version | 117 | flee | fle | gutenberg:44593 |  |
+| version | 117 | traitors | traytors | gutenberg:44593 |  |
+| version | 118 | they will | thei wil | gutenberg:44593 |  |
+| version | 118 | kill.’ Robin | kyll.’ Robyn | gutenberg:44593 |  |
+| version | 120 | Throughout them everilkone, Some fell | Throout hem everilkon [Then word is gone to his yemen | gutenberg:44593 |  |
+| version | 123 | swooning | grene-wode wher they wone.] Sum fel in swonyng | gutenberg:44593 |  |
+| version | 123 | they | thei | gutenberg:44593 |  |
+| version | 123 | dead, | dede, | gutenberg:44593 |  |
+| version | 124 | still | stil | gutenberg:44593 |  |
+| version | 125 | None | Non | gutenberg:44593 |  |
+| version | 125 | them | theym | gutenberg:44593 |  |
+| version | 125 | their mind | her mynde | gutenberg:44593 |  |
+| version | 126 | Little | Litull | gutenberg:44593 |  |
+| version | 127 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 128 | ‘For | ‘Ffor | gutenberg:44593 |  |
+| version | 128 | love | luf | gutenberg:44593 |  |
+| version | 128 | died | dyed | gutenberg:44593 |  |
+| version | 128 | tree; | tre; | gutenberg:44593 |  |
+| version | 129 | should | shulde | gutenberg:44593 |  |
+| version | 129 | doughty | dughty | gutenberg:44593 |  |
+| version | 130 | It | Het | gutenberg:44593 |  |
+| version | 130 | great | gret | gutenberg:44593 |  |
+| version | 130 | see. ‘Our master | se. ‘Oure maister | gutenberg:44593 |  |
+| version | 131 | been | bene | gutenberg:44593 |  |
+| version | 131 | bestood, | bystode | gutenberg:44593 |  |
+| version | 132 | scapëd | scapyd | gutenberg:44593 |  |
+| version | 133 | Pluck | Pluk | gutenberg:44593 |  |
+| version | 133 | hearts | hertis, | gutenberg:44593 |  |
+| version | 133 | leave | leve | gutenberg:44593 |  |
+| version | 133 | moan, | mone, | gutenberg:44593 |  |
+| version | 134 | hearken | harkyn | gutenberg:44593 |  |
+| version | 134 | shall | shal | gutenberg:44593 |  |
+| version | 135 | servëd Our | seruyd Oure | gutenberg:44593 |  |
+| version | 136 | will, | wil, | gutenberg:44593 |  |
+| version | 137 | Therefore | Therfor | gutenberg:44593 |  |
+| version | 137 | her specially | in hir specialy | gutenberg:44593 |  |
+| version | 138 | wicked death shall | wyckud deth shal | gutenberg:44593 |  |
+| version | 138 | die. ‘Therefore | dye. ‘Therfor | gutenberg:44593 |  |
+| version | 139 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 140 | mourning | mournyng | gutenberg:44593 |  |
+| version | 141 | shall | shal | gutenberg:44593 |  |
+| version | 141 | monkës guide, | munkis gyde, | gutenberg:44593 |  |
+| version | 142 | might | myght | gutenberg:44593 |  |
+| version | 142 | mild Marie.’ | mylde Mary.’ [Than spake Moche, the mylner son,] | gutenberg:44593 |  |
+| version | 145 | And | ‘An | gutenberg:44593 |  |
+| version | 145 | meet him,’ said Little | mete hym,’ seid Litull | gutenberg:44593 |  |
+| version | 147 | ‘Look | [‘I trust to wyrke hym woo.] ‘Loke | gutenberg:44593 |  |
+| version | 147 | keep well our tristel-tree, | kepe wel owre tristil-tre, | gutenberg:44593 |  |
+| version | 148 | leavës | levys | gutenberg:44593 |  |
+| version | 149 | none | non | gutenberg:44593 |  |
+| version | 149 | venison | venyson, | gutenberg:44593 |  |
+| version | 150 | goës | gose | gutenberg:44593 |  |
+| version | 150 | this | thys | gutenberg:44593 |  |
+| version | 151 | Forth | Fforthe | gutenberg:44593 |  |
+| version | 151 | yeomen | yemen | gutenberg:44593 |  |
+| version | 152 | Little | Litull | gutenberg:44593 |  |
+| version | 152 | Much | Moche | gutenberg:44593 |  |
+| version | 153 | lookëd | lokid | gutenberg:44593 |  |
+| version | 153 | Much emës house, | Moch’ emys hows, | gutenberg:44593 |  |
+| version | 154 | highway | hye-way | gutenberg:44593 |  |
+| version | 154 | near. Little | nere. Litull | gutenberg:44593 |  |
+| version | 155 | stood | stode | gutenberg:44593 |  |
+| version | 155 | window | wyndow | gutenberg:44593 |  |
+| version | 155 | morning, | mornyng, | gutenberg:44593 |  |
+| version | 156 | lookëd | lokid | gutenberg:44593 |  |
+| version | 157 | ware where | war wher | gutenberg:44593 |  |
+| version | 157 | monk | munke | gutenberg:44593 |  |
+| version | 157 | riding, | ridyng, | gutenberg:44593 |  |
+| version | 158 | him | hym | gutenberg:44593 |  |
+| version | 158 | little | litul | gutenberg:44593 |  |
+| version | 159 | ‘By | ‘Be | gutenberg:44593 |  |
+| version | 159 | faith,’ said Little | feith,’ seid Litull | gutenberg:44593 |  |
+| version | 159 | Much, | Moch, | gutenberg:44593 |  |
+| version | 160 | thee tell tidingës good; | the tel tithyngus gode; | gutenberg:44593 |  |
+| version | 161 | see where | se wher | gutenberg:44593 |  |
+| version | 161 | comës riding, | cumys rydyng, | gutenberg:44593 |  |
+| version | 162 | him by | hym be | gutenberg:44593 |  |
+| version | 162 | wide hood.’ | wyde hode.’ | gutenberg:44593 |  |
+| version | 163 | yeomen both, | yemen bothe, | gutenberg:44593 |  |
+| version | 164 | curteis | curtes | gutenberg:44593 |  |
+| version | 164 | hend; They | hende; Thei | gutenberg:44593 |  |
+| version | 165 | tidingës | tithyngus | gutenberg:44593 |  |
+| version | 165 | monk, | munke, | gutenberg:44593 |  |
+| version | 166 | had been | hade bene | gutenberg:44593 |  |
+| version | 166 | friende. ‘Fro whence | frende. ‘Ffro whens | gutenberg:44593 |  |
+| version | 167 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 168 | ‘Tell | ‘Tel | gutenberg:44593 |  |
+| version | 168 | tidingës, | tithyngus, | gutenberg:44593 |  |
+| version | 168 | you | yow | gutenberg:44593 |  |
+| version | 169 | Of | Off | gutenberg:44593 |  |
+| version | 169 | outlaw, called Robin Hood, | owtlay, callid Robyn Hode, | gutenberg:44593 |  |
+| version | 170 | taken yesterday. | takyn yisterday. | gutenberg:44593 |  |
+| version | 171 | robbed | robbyt | gutenberg:44593 |  |
+| version | 171 | fellows both | felowes bothe | gutenberg:44593 |  |
+| version | 172 | twenty mark | twenti marke | gutenberg:44593 |  |
+| version | 172 | certain; | serten; | gutenberg:44593 |  |
+| version | 173 | outlaw | owtlay | gutenberg:44593 |  |
+| version | 173 | taken; For sooth | takyn, Ffor sothe | gutenberg:44593 |  |
+| version | 174 | would | wolde | gutenberg:44593 |  |
+| version | 174 | fain.’ | fayn.’ | gutenberg:44593 |  |
+| version | 175 | said | seid | gutenberg:44593 |  |
+| version | 175 | monk, | munke, | gutenberg:44593 |  |
+| version | 177 | laid first hand him upon, | layde furst hande hym apon, | gutenberg:44593 |  |
+| version | 178 | thank | thonke | gutenberg:44593 |  |
+| version | 178 | therefore.’ | therfore.’ | gutenberg:44593 |  |
+| version | 179 | thank | thanke | gutenberg:44593 |  |
+| version | 179 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 180 | will | wil | gutenberg:44593 |  |
+| version | 181 | will | wil | gutenberg:44593 |  |
+| version | 181 | leave, | leve, | gutenberg:44593 |  |
+| version | 182 | bring you | bryng yow | gutenberg:44593 |  |
+| version | 183 | ‘For Robin Hood has | ‘Ffor Robyn Hode hase | gutenberg:44593 |  |
+| version | 183 | wild fellow, | wilde felow, | gutenberg:44593 |  |
+| version | 184 | certain; | certen; | gutenberg:44593 |  |
+| version | 185 | they | thei | gutenberg:44593 |  |
+| version | 185 | you | ye | gutenberg:44593 |  |
+| version | 186 | faith | feith | gutenberg:44593 |  |
+| version | 186 | should | shulde | gutenberg:44593 |  |
+| version | 186 | slain.’ | slayn.’ | gutenberg:44593 |  |
+| version | 187 | they | thei | gutenberg:44593 |  |
+| version | 187 | by | be | gutenberg:44593 |  |
+| version | 188 | monk | munke | gutenberg:44593 |  |
+| version | 188 | Little | Litull | gutenberg:44593 |  |
+| version | 189 | took | toke | gutenberg:44593 |  |
+| version | 189 | monkës | munkis | gutenberg:44593 |  |
+| version | 189 | by | be | gutenberg:44593 |  |
+| version | 189 | head, Full soon | hede, Fful sone | gutenberg:44593 |  |
+| version | 191 | took | toke | gutenberg:44593 |  |
+| version | 191 | monkës | munkis | gutenberg:44593 |  |
+| version | 191 | by | be | gutenberg:44593 |  |
+| version | 191 | head, Forsooth | hed, Fforsothe | gutenberg:44593 |  |
+| version | 192 | you | yow | gutenberg:44593 |  |
+| version | 193 | little | litull | gutenberg:44593 |  |
+| version | 194 | For | Ffor | gutenberg:44593 |  |
+| version | 194 | should | shulde | gutenberg:44593 |  |
+| version | 195 | By | Be | gutenberg:44593 |  |
+| version | 195 | gullet | golett | gutenberg:44593 |  |
+| version | 195 | hood | hode | gutenberg:44593 |  |
+| version | 196 | monkë | munkè | gutenberg:44593 |  |
+| version | 197 | nothing | nothyng | gutenberg:44593 |  |
+| version | 197 | him | hym | gutenberg:44593 |  |
+| version | 198 | let him fall | lete hym falle | gutenberg:44593 |  |
+| version | 199 | Little | Litull | gutenberg:44593 |  |
+| version | 199 | aggrieved, | agrevyd, | gutenberg:44593 |  |
+| version | 200 | out | owt | gutenberg:44593 |  |
+| version | 200 | sword on high; | swerde in hye; | gutenberg:44593 |  |
+| version | 201 | monkë | munkè | gutenberg:44593 |  |
+| version | 201 | should | shulde | gutenberg:44593 |  |
+| version | 201 | dead, Loud | ded, Lowd | gutenberg:44593 |  |
+| version | 202 | cry. | crye. | gutenberg:44593 |  |
+| version | 203 | master,’ said Little | maister,’ seid Litull | gutenberg:44593 |  |
+| version | 204 | hast brought | hase browght | gutenberg:44593 |  |
+| version | 205 | Shall | Shalle | gutenberg:44593 |  |
+| version | 205 | come | cum | gutenberg:44593 |  |
+| version | 205 | king, For | Kyng, Ffor | gutenberg:44593 |  |
+| version | 206 | tell him | telle hym | gutenberg:44593 |  |
+| version | 207 | off | of | gutenberg:44593 |  |
+| version | 207 | monkës head, | munkis hed, | gutenberg:44593 |  |
+| version | 208 | would | wolde | gutenberg:44593 |  |
+| version | 209 | Much | Moch | gutenberg:44593 |  |
+| version | 209 | little | litull | gutenberg:44593 |  |
+| version | 210 | For fear | Ffor ferd | gutenberg:44593 |  |
+| version | 210 | would | wolde | gutenberg:44593 |  |
+| version | 211 | There they buriëd them both, | Ther thei beryèd hem bothe, | gutenberg:44593 |  |
+| version | 212 | neither moss | nouther mosse | gutenberg:44593 |  |
+| version | 212 | ling, | lyng, | gutenberg:44593 |  |
+| version | 213 | Little | Litull | gutenberg:44593 |  |
+| version | 214 | letters | letturs | gutenberg:44593 |  |
+| version | 214 | our king. | oure Kyng. [Whan John came unto oure Kyng] | gutenberg:44593 |  |
+| version | 216 | kneelëd | knelid | gutenberg:44593 |  |
+| version | 216 | upon | on | gutenberg:44593 |  |
+| version | 216 | knee: | kne: | gutenberg:44593 |  |
+| version | 217 | you | yow | gutenberg:44593 |  |
+| version | 217 | liegë lord, Jesus you | legè lorde, Jhesus yow | gutenberg:44593 |  |
+| version | 218 | see! | se! | gutenberg:44593 |  |
+| version | 219 | you | yow | gutenberg:44593 |  |
+| version | 219 | liegë king!’ | legè Kyng!’ | gutenberg:44593 |  |
+| version | 220 | speak | speke | gutenberg:44593 |  |
+| version | 220 | bold; | bolde; | gutenberg:44593 |  |
+| version | 221 | gave him | gaf hym | gutenberg:44593 |  |
+| version | 221 | letters | letturs | gutenberg:44593 |  |
+| version | 221 | hand, | hond, | gutenberg:44593 |  |
+| version | 222 | king | Kyng | gutenberg:44593 |  |
+| version | 222 | it | hit | gutenberg:44593 |  |
+| version | 223 | king read | Kyng red | gutenberg:44593 |  |
+| version | 223 | letters | letturs | gutenberg:44593 |  |
+| version | 224 | said, | seid, | gutenberg:44593 |  |
+| version | 224 | mote | mot | gutenberg:44593 |  |
+| version | 225 | There | Ther | gutenberg:44593 |  |
+| version | 225 | yeoman | yoman | gutenberg:44593 |  |
+| version | 225 | merry England | mery Inglond | gutenberg:44593 |  |
+| version | 226 | longëd | longut | gutenberg:44593 |  |
+| version | 226 | see. ‘Where | se. ‘Wher | gutenberg:44593 |  |
+| version | 227 | monk | munke | gutenberg:44593 |  |
+| version | 227 | should | shuld | gutenberg:44593 |  |
+| version | 228 | Our king | Ourè Kyng | gutenberg:44593 |  |
+| version | 229 | ‘By | ‘Be | gutenberg:44593 |  |
+| version | 229 | troth,’ said Little | trouth,’ seid Litull | gutenberg:44593 |  |
+| version | 230 | died | dyed | gutenberg:44593 |  |
+| version | 231 | king gave Much | Kyng gaf Moch | gutenberg:44593 |  |
+| version | 231 | Little | Litull | gutenberg:44593 |  |
+| version | 232 | Twenty | Twenti | gutenberg:44593 |  |
+| version | 232 | certain, | sertan, | gutenberg:44593 |  |
+| version | 233 | them yeomen | theim yemen | gutenberg:44593 |  |
+| version | 234 | them | theim | gutenberg:44593 |  |
+| version | 234 | again. | agayn. | gutenberg:44593 |  |
+| version | 235 | gave | gaf | gutenberg:44593 |  |
+| version | 235 | seal | seel | gutenberg:44593 |  |
+| version | 236 | sheriff | Sheref | gutenberg:44593 |  |
+| version | 236 | bear, | bere, | gutenberg:44593 |  |
+| version | 237 | bring Robin him | bryng Robyn hym | gutenberg:44593 |  |
+| version | 238 | him | hym | gutenberg:44593 |  |
+| version | 239 | took | toke | gutenberg:44593 |  |
+| version | 239 | leave | leve | gutenberg:44593 |  |
+| version | 239 | our king, | oure Kyng, | gutenberg:44593 |  |
+| version | 240 | sooth | sothe | gutenberg:44593 |  |
+| version | 240 | you | yow | gutenberg:44593 |  |
+| version | 241 | Nottingham | Notyngham | gutenberg:44593 |  |
+| version | 243 | When | Whan | gutenberg:44593 |  |
+| version | 243 | Nottingham | Notyngham | gutenberg:44593 |  |
+| version | 244 | gatës | yatis | gutenberg:44593 |  |
+| version | 244 | each one; | ychon; | gutenberg:44593 |  |
+| version | 245 | callëd | callid | gutenberg:44593 |  |
+| version | 246 | answerëd soon | answerid sone | gutenberg:44593 |  |
+| version | 247 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 248 | sparrës | sparris | gutenberg:44593 |  |
+| version | 248 | gates | yates | gutenberg:44593 |  |
+| version | 249 | Robin Hood,’ said | Robyn Hode,’ seid | gutenberg:44593 |  |
+| version | 250 | deep | depe | gutenberg:44593 |  |
+| version | 251 | Much | Moch | gutenberg:44593 |  |
+| version | 251 | Will Scathlock, For sooth | Wyll Scathlok, Ffor sothe | gutenberg:44593 |  |
+| version | 252 | you | yow | gutenberg:44593 |  |
+| version | 253 | They | Thei | gutenberg:44593 |  |
+| version | 253 | our | oure | gutenberg:44593 |  |
+| version | 253 | wallës, | wallis, | gutenberg:44593 |  |
+| version | 254 | sauten | sawten | gutenberg:44593 |  |
+| version | 255 | Little | Litull | gutenberg:44593 |  |
+| version | 255 | sheriff, | Schereff, | gutenberg:44593 |  |
+| version | 256 | soon | sone | gutenberg:44593 |  |
+| version | 256 | him found; | hym fonde; | gutenberg:44593 |  |
+| version | 257 | opened | oppyned | gutenberg:44593 |  |
+| version | 257 | kingës privy seal | Kyngus prive seell, | gutenberg:44593 |  |
+| version | 258 | gave him | gaf hym | gutenberg:44593 |  |
+| version | 258 | hond. When | honde. Whan | gutenberg:44593 |  |
+| version | 259 | sheriff | Scheref | gutenberg:44593 |  |
+| version | 259 | kingës seal, | Kyngus seell, | gutenberg:44593 |  |
+| version | 260 | off | of | gutenberg:44593 |  |
+| version | 260 | hood | hode | gutenberg:44593 |  |
+| version | 261 | ‘Where | ‘Wher | gutenberg:44593 |  |
+| version | 261 | monk | munke | gutenberg:44593 |  |
+| version | 261 | letters?’ | letturs?’ | gutenberg:44593 |  |
+| version | 262 | said | seid | gutenberg:44593 |  |
+| version | 262 | Little | Litull | gutenberg:44593 |  |
+| version | 263 | fain | fayn | gutenberg:44593 |  |
+| version | 263 | him,’ said Little | hym,’ seid Litull | gutenberg:44593 |  |
+| version | 264 | ‘For sooth | ‘Fforsothe | gutenberg:44593 |  |
+| version | 264 | you | yow | gutenberg:44593 |  |
+| version | 265 | him abbot | hym abot | gutenberg:44593 |  |
+| version | 265 | Westminster, | Westmynster, | gutenberg:44593 |  |
+| version | 266 | lord | lorde | gutenberg:44593 |  |
+| version | 267 | sheriff | Scheref | gutenberg:44593 |  |
+| version | 267 | good cheer, | godè chere, | gutenberg:44593 |  |
+| version | 268 | gave him wine | gaf hym wyne | gutenberg:44593 |  |
+| version | 269 | night they | nyght thei | gutenberg:44593 |  |
+| version | 269 | their bed, | her beddè, | gutenberg:44593 |  |
+| version | 271 | sheriff | Scheref | gutenberg:44593 |  |
+| version | 271 | sleep, Drunken | slepe, Dronken | gutenberg:44593 |  |
+| version | 272 | wine | wyne | gutenberg:44593 |  |
+| version | 273 | Little | Litull | gutenberg:44593 |  |
+| version | 273 | Much for sooth Took | Moch forsothe Toke | gutenberg:44593 |  |
+| version | 274 | jail. Little | jale. Litull | gutenberg:44593 |  |
+| version | 275 | callëd | callid | gutenberg:44593 |  |
+| version | 275 | jailor; | jayler, | gutenberg:44593 |  |
+| version | 276 | him | hym | gutenberg:44593 |  |
+| version | 277 | said Robin Hood | seyd Robyn Hode | gutenberg:44593 |  |
+| version | 277 | broken | brokyn | gutenberg:44593 |  |
+| version | 278 | it | hit | gutenberg:44593 |  |
+| version | 278 | gone. | gon. | gutenberg:44593 |  |
+| version | 279 | certain, | sertan, | gutenberg:44593 |  |
+| version | 280 | soon | sone | gutenberg:44593 |  |
+| version | 280 | heard | herd | gutenberg:44593 |  |
+| version | 280 | call; Little | calle; Litull | gutenberg:44593 |  |
+| version | 281 | ready | redy | gutenberg:44593 |  |
+| version | 281 | sword, | swerd, | gutenberg:44593 |  |
+| version | 282 | him | hym | gutenberg:44593 |  |
+| version | 282 | wall. | walle. | gutenberg:44593 |  |
+| version | 283 | will | wil | gutenberg:44593 |  |
+| version | 283 | said Little | seid Litull | gutenberg:44593 |  |
+| version | 284 | keys | keyes | gutenberg:44593 |  |
+| version | 284 | hond’; | honde:’ | gutenberg:44593 |  |
+| version | 285 | took | toke | gutenberg:44593 |  |
+| version | 285 | Robin Hood, | Robyn Hode, | gutenberg:44593 |  |
+| version | 286 | soon | sone | gutenberg:44593 |  |
+| version | 286 | him unbound. | hym unbonde. | gutenberg:44593 |  |
+| version | 287 | gave him | gaf hym | gutenberg:44593 |  |
+| version | 287 | good sword | gode swerd | gutenberg:44593 |  |
+| version | 287 | hand, | hond, | gutenberg:44593 |  |
+| version | 288 | head therewith | hed therwith | gutenberg:44593 |  |
+| version | 288 | keep, | kepe, | gutenberg:44593 |  |
+| version | 289 | thereas | ther as | gutenberg:44593 |  |
+| version | 289 | wall | walle | gutenberg:44593 |  |
+| version | 289 | lowest | lowyst | gutenberg:44593 |  |
+| version | 290 | they leap. By | thei lepe. Be | gutenberg:44593 |  |
+| version | 291 | cock | cok | gutenberg:44593 |  |
+| version | 292 | spring; | spryng, | gutenberg:44593 |  |
+| version | 293 | sheriff found | Scheref fond | gutenberg:44593 |  |
+| version | 293 | jailor dead, | jaylier ded; | gutenberg:44593 |  |
+| version | 294 | ring. | ryng. | gutenberg:44593 |  |
+| version | 295 | cry throughout all | crye thoroout al | gutenberg:44593 |  |
+| version | 296 | Whether | Wheder | gutenberg:44593 |  |
+| version | 296 | yeoman | yoman | gutenberg:44593 |  |
+| version | 297 | could bring him Robin Hood, | cowthè bryng hym Robyn Hode, | gutenberg:44593 |  |
+| version | 298 | should | shuld | gutenberg:44593 |  |
+| version | 299 | ‘For | ‘Ffor | gutenberg:44593 |  |
+| version | 299 | dare | dar | gutenberg:44593 |  |
+| version | 299 | sheriff, ‘Come | Scheref, ‘Cum | gutenberg:44593 |  |
+| version | 300 | our king; For | oure Kyng; Ffor | gutenberg:44593 |  |
+| version | 301 | certain For sooth | serten Ffor sothe | gutenberg:44593 |  |
+| version | 302 | will | wil | gutenberg:44593 |  |
+| version | 302 | hing.’ | heng.’ | gutenberg:44593 |  |
+| version | 303 | sheriff | Scheref | gutenberg:44593 |  |
+| version | 303 | seek Nottingham, Both by street | seke Notyngham, Bothe be strete | gutenberg:44593 |  |
+| version | 304 | sty, | stye, | gutenberg:44593 |  |
+| version | 305 | Robin | Robyn | gutenberg:44593 |  |
+| version | 305 | merry Sherwood, | mery Scherwode, | gutenberg:44593 |  |
+| version | 306 | leaf | lef | gutenberg:44593 |  |
+| version | 306 | lynd. | lynde. | gutenberg:44593 |  |
+| version | 307 | good Little | gode Litull | gutenberg:44593 |  |
+| version | 308 | Robin Hood | Robyn Hode | gutenberg:44593 |  |
+| version | 309 | thee | the | gutenberg:44593 |  |
+| version | 309 | good turn | gode turne | gutenberg:44593 |  |
+| version | 309 | evil; Quite thee when | evyll, Quyte the whan | gutenberg:44593 |  |
+| version | 311 | thee | the | gutenberg:44593 |  |
+| version | 311 | good turn,’ said Little | gode turne,’ seid Litull | gutenberg:44593 |  |
+| version | 312 | ‘For sooth | ‘Fforsothe | gutenberg:44593 |  |
+| version | 312 | you | yow | gutenberg:44593 |  |
+| version | 313 | thee | the | gutenberg:44593 |  |
+| version | 313 | green wood | grene-wode | gutenberg:44593 |  |
+| version | 314 | Farewell, | Ffare wel, | gutenberg:44593 |  |
+| version | 314 | good | gode | gutenberg:44593 |  |
+| version | 315 | by | be | gutenberg:44593 |  |
+| version | 315 | troth,’ said Robin Hood, | trouth,’ seid Robyn Hode, | gutenberg:44593 |  |
+| version | 316 | it | hit | gutenberg:44593 |  |
+| version | 317 | thee master,’ said Robin Hood, ‘Of all | the maister,’ seid Robyn Hode, ‘Off alle | gutenberg:44593 |  |
+| version | 319 | ‘Nay, by my troth,’ said Little John, ‘So shall it never be; But let me be a fel | — | gutenberg:44593 |  |
+
+## anonymous/saint-stephen-and-king-herod (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: version 55
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | Seynt Stevene | Saint Stephen | gutenberg:44593 |  |
+| version | 2 | kyng Herowdes halle, | King Herod’s hall, | gutenberg:44593 |  |
+| version | 3 | servyd | servèd | gutenberg:44593 |  |
+| version | 3 | bred | bread | gutenberg:44593 |  |
+| version | 4 | kyng befalle. Stevyn | king befall. Stephen | gutenberg:44593 |  |
+| version | 5 | kechoun cam wyth boris hed | kitchen came With boar’s head | gutenberg:44593 |  |
+| version | 6 | honde, | hand, | gutenberg:44593 |  |
+| version | 7 | sterre | star | gutenberg:44593 |  |
+| version | 7 | fayr | fair | gutenberg:44593 |  |
+| version | 7 | brycht | bright | gutenberg:44593 |  |
+| version | 8 | Bedlem stonde. | Bethlehem stand. | gutenberg:44593 |  |
+| version | 9 | kyst adoun | cast adown | gutenberg:44593 |  |
+| version | 9 | bores hed, | boar’s head | gutenberg:44593 |  |
+| version | 10 | halle; | hall; | gutenberg:44593 |  |
+| version | 11 | forsak the, kyng Herowdes, | forsake thee, Herod, | gutenberg:44593 |  |
+| version | 12 | thi werkes alle. | thy workès all. | gutenberg:44593 |  |
+| version | 13 | forsak the, kyng Herowdes, | forsake thee, King Herod, | gutenberg:44593 |  |
+| version | 14 | thi werkes alle, Ther is a chyld in Bedlem born is beter than we alle.’ ‘Quat ey | thy workès all, | gutenberg:44593 |  |
+| version | 23 | chyld | child | gutenberg:44593 |  |
+| version | 23 | Bedlem | Bethlehem | gutenberg:44593 |  |
+| version | 24 | beter | better | gutenberg:44593 |  |
+| version | 24 | alle.’ ‘Quat eylyt the, Stevyn? | all.’ ‘What aileth thee, Stephen? What is thee befall? Lacketh thee either meat  | gutenberg:44593 |  |
+| version | 25 | thou wod? | wode | gutenberg:44593 |  |
+| version | 26 | thou gynnyst | ’ginnest | gutenberg:44593 |  |
+| version | 27 | Lakkyt the eyther | Lacketh thee either | gutenberg:44593 |  |
+| version | 27 | fe, | fee, | gutenberg:44593 |  |
+| version | 28 | ony ryche wede?’ ‘Lakyt | any rich weed?’ ‘Lacketh | gutenberg:44593 |  |
+| version | 29 | neyther | neither | gutenberg:44593 |  |
+| version | 29 | fe, | fee | gutenberg:44593 |  |
+| version | 30 | non ryche wede; Ther | none rich weed; There | gutenberg:44593 |  |
+| version | 31 | chyld | child | gutenberg:44593 |  |
+| version | 31 | Bedlem | Bethlehem | gutenberg:44593 |  |
+| version | 32 | schal helpyn | Shall helpen | gutenberg:44593 |  |
+| version | 32 | nede.’ | need.’ | gutenberg:44593 |  |
+| version | 33 | al | all | gutenberg:44593 |  |
+| version | 33 | soth, Stevyn, al | sooth, Stephen, All | gutenberg:44593 |  |
+| version | 34 | soth | sooth, | gutenberg:44593 |  |
+| version | 35 | capoun | capon | gutenberg:44593 |  |
+| version | 35 | schal | shall | gutenberg:44593 |  |
+| version | 36 | lyth | li’th | gutenberg:44593 |  |
+| version | 36 | myn dysh.’ | my dish.’ | gutenberg:44593 |  |
+| version | 37 | sone seyd, | soon said, | gutenberg:44593 |  |
+| version | 38 | halle, | hall, | gutenberg:44593 |  |
+| version | 39 | capoun | capon | gutenberg:44593 |  |
+| version | 39 | Cristus | Christus | gutenberg:44593 |  |
+| version | 40 | alle. ‘Rysyt | all. ‘Risit | gutenberg:44593 |  |
+| version | 41 | myn turmentowres, be to | my tormentors, By two | gutenberg:44593 |  |
+| version | 42 | al be on, | all by one, | gutenberg:44593 |  |
+| version | 43 | ledit Stevyn | leadit Stephen | gutenberg:44593 |  |
+| version | 44 | ston.’ Tokyn he Stevene, | stone.’ Tooken they Stephen | gutenberg:44593 |  |
+| version | 46 | stonyd hym | stoned him | gutenberg:44593 |  |
+| version | 47 | therfore | therefore | gutenberg:44593 |  |
+| version | 47 | evyn | even | gutenberg:44593 |  |
+| version | 48 | Crystes owyn | Christe’s own | gutenberg:44593 |  |
+| version | None | — | FOOTNOTES: | gutenberg:44593 |  |
+
+## anonymous/sir-andrew-barton (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)  
+Drafts: variant 97
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 10 | sailors, | saylers, | gutenberg:44593 |  |
+| variant | 11 | sailors | saylers | gutenberg:44593 |  |
+| variant | 15 | And | — | gutenberg:44593 |  |
+| variant | 19 | he had | he’d | gutenberg:44593 |  |
+| variant | 22 | Henry | Harry | gutenberg:44593 |  |
+| variant | 24 | If | Were | gutenberg:44593 |  |
+| variant | 24 | were | — | gutenberg:44593 |  |
+| variant | 25 | looked | looket | gutenberg:44593 |  |
+| variant | 30 | Near | Neere | gutenberg:44593 |  |
+| variant | 32 | be the only man.’ | perform what you command.’ | gutenberg:44593 |  |
+| variant | 34 | choose | chuse | gutenberg:44593 |  |
+| variant | 35 | Besides | [Moreover] | gutenberg:44593 |  |
+| variant | 35 | boys, | ship boyes, | gutenberg:44593 |  |
+| variant | 37 | Charles, | — | gutenberg:44593 |  |
+| variant | 40 | near.’ | neere.’ | gutenberg:44593 |  |
+| variant | 49 | you have | you’ve | gutenberg:44593 |  |
+| variant | None | — | You may | gutenberg:44593 |  |
+| variant | 61 | you have | you’ve | gutenberg:44593 |  |
+| variant | 68 | sailed | saylèd | gutenberg:44593 |  |
+| variant | 69 | sailed days | saylèd dayès | gutenberg:44593 |  |
+| variant | 77 | Harry | Henery | gutenberg:44593 |  |
+| variant | 81 | Harry | Henery | gutenberg:44593 |  |
+| variant | 82 | sailed | saylèd | gutenberg:44593 |  |
+| variant | 84 | call | calls | gutenberg:44593 |  |
+| variant | None | — | has | gutenberg:44593 |  |
+| variant | 90 | Bordeaux | a Bourdeaux | gutenberg:44593 |  |
+| variant | 91 | arch-board, | archèborde, | gutenberg:44593 |  |
+| variant | 94 | And | — | gutenberg:44593 |  |
+| variant | 96 | to | unto | gutenberg:44593 |  |
+| variant | 100 | shalt | shall | gutenberg:44593 |  |
+| variant | 104 | a | — | gutenberg:44593 |  |
+| variant | 112 | Besides | With | gutenberg:44593 |  |
+| variant | 113 | ‘If | ‘Were | gutenberg:44593 |  |
+| variant | 113 | were | — | gutenberg:44593 |  |
+| variant | 116 | And | An | gutenberg:44593 |  |
+| variant | None | — | my lord, | gutenberg:44593 |  |
+| variant | 121 | my lord, | One | gutenberg:44593 |  |
+| variant | 122 | eye, | e’e, | gutenberg:44593 |  |
+| variant | None | — | all | gutenberg:44593 |  |
+| variant | 133 | ‘I was | The merchant set Lord Howard a glass So well apparent in | gutenberg:44593 |  |
+| variant | 133 | prisoner but yesternight, And he hath taken me sworn,’ quoth he; ‘I trust my Lor | sight | gutenberg:44593 |  |
+| variant | 136 | oath then broken be. ‘You must lend me six pieces, my lord,’ quoth he, ‘Into my  | on | gutenberg:44593 |  |
+| variant | 138 | sea, And to-morrow, | morrow | gutenberg:44593 |  |
+| variant | 139 | nine | seven | gutenberg:44593 |  |
+| variant | 140 | Your honour again then will I see.’ And the hatch-board where | He spy’d | gutenberg:44593 |  |
+| variant | 141 | lay Is hatched with gold | Barton, Knight. Lord Howard he swore a mighty oath When he saw his hache-bords | gutenberg:44593 |  |
+| variant | 143 | says Charles, | and by | gutenberg:44593 |  |
+| variant | 143 | lord Howard, ‘Then | troth, | gutenberg:44593 |  |
+| variant | 144 | Scot | proud Scott | gutenberg:44593 |  |
+| variant | None | — | [Methinketh] | gutenberg:44593 |  |
+| variant | 154 | than | then | gutenberg:44593 |  |
+| variant | 154 | years | yeeres | gutenberg:44593 |  |
+| variant | None | — | nor Portingall | gutenberg:44593 |  |
+| variant | 155 | nor Portingale, | — | gutenberg:44593 |  |
+| variant | 157 | past, | pass’d, | gutenberg:44593 |  |
+| variant | 163 | struck | strokè | gutenberg:44593 |  |
+| variant | 168 | twelve | three | gutenberg:44593 |  |
+| variant | None | — | Chaine yeards nine | gutenberg:44593 |  |
+| variant | 171 | in chain yards nine, | therein, | gutenberg:44593 |  |
+| variant | 174 | eye, | e’e, | gutenberg:44593 |  |
+| variant | 177 | he | Sir Andrew | gutenberg:44593 |  |
+| variant | 180 | myself!’ | mysell!’ | gutenberg:44593 |  |
+| variant | 186 | ‘Weet, | ‘Weate, | gutenberg:44593 |  |
+| variant | None | — | in | gutenberg:44593 |  |
+| variant | 191 | a privy place, | the middle deck, | gutenberg:44593 |  |
+| variant | 193 | Harry | [Bold] | gutenberg:44593 |  |
+| variant | 197 | turn,’ says Harry | turne,’ sayes Henery | gutenberg:44593 |  |
+| variant | 205 | Gordon | Gourden | gutenberg:44593 |  |
+| variant | 209 | he swarved | hee swarm’d | gutenberg:44593 |  |
+| variant | 210 | main; | maine; But | gutenberg:44593 |  |
+| variant | 212 | Strake | Stroke | gutenberg:44593 |  |
+| variant | 212 | Gordon | Gourden | gutenberg:44593 |  |
+| variant | 214 | this | his | gutenberg:44593 |  |
+| variant | None | — | How | gutenberg:44593 |  |
+| variant | 216 | Gordon | Gourden | gutenberg:44593 |  |
+| variant | 218 | Thou art | Thou’rt | gutenberg:44593 |  |
+| variant | 220 | will | wilt | gutenberg:44593 |  |
+| variant | 221 | swarved | swarm’d | gutenberg:44593 |  |
+| variant | 224 | yeoman through | yeaman thoro’ | gutenberg:44593 |  |
+| variant | 229 | sister’s son slain, | nephew slaine, | gutenberg:44593 |  |
+| variant | 232 | myself. | mysell. | gutenberg:44593 |  |
+| variant | 234 | clear; | cleere; | gutenberg:44593 |  |
+| variant | 244 | a | — | gutenberg:44593 |  |
+| variant | 247 | mainmast, | maine-mast tree, | gutenberg:44593 |  |
+| variant | None | — | so | gutenberg:44593 |  |
+| variant | 252 | through | thro’ | gutenberg:44593 |  |
+| variant | 256 | strake | stroke | gutenberg:44593 |  |
+| variant | 256 | through | thoro’ | gutenberg:44593 |  |
+| variant | 264 | Till | While that | gutenberg:44593 |  |
+| variant | 265 | blow, | — | gutenberg:44593 |  |
+| variant | 266 | Harry | Henery | gutenberg:44593 |  |
+| variant | 272 | slain. My | slaine. | gutenberg:44593 |  |
+| variant | None | — | so | gutenberg:44593 |  |
+| variant | 276 | durst speak | they spoke | gutenberg:44593 |  |
+| variant | 276 | say. | sayd. | gutenberg:44593 |  |
+| variant | None | — | on | gutenberg:44593 |  |
+| variant | 284 | again. My lord Howard wrote to King Henry’s grace, With all the news he could hi | againe. | gutenberg:44593 |  |
+
+## anonymous/sir-hugh (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: version 26
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | Four and twenty bonny | A’ the | gutenberg:44593 |  |
+| version | None | — | of merry Lincoln | gutenberg:44593 |  |
+| version | 7 | throuch-and-thro’ | thro’-and-thro’ | gutenberg:44593 |  |
+| version | None | — | up | gutenberg:44593 |  |
+| version | 19 | For as ye did | I winna come up, I darena come up, Without my play-feres three.’ She’s ta’en her | gutenberg:44593 |  |
+| version | 19 | my auld father, | — | gutenberg:44593 |  |
+| version | 20 | same ye’ll do to me.’ | Jew’s garden, Where the grass grew long and green, | gutenberg:44593 |  |
+| version | 21 | gane till her father’s garden, And | — | gutenberg:44593 |  |
+| version | 22 | green; ‘Twas a’ | white | gutenberg:44593 |  |
+| version | 23 | him sweet Sir Hugh, And to entice him | the pretty boy | gutenberg:44593 |  |
+| version | 25 | led | wyled | gutenberg:44593 |  |
+| version | 26 | thro’ | through | gutenberg:44593 |  |
+| version | 32 | nae mair | no more | gutenberg:44593 |  |
+| version | 35 | in | into | gutenberg:44593 |  |
+| version | 39 | When | Then | gutenberg:44593 |  |
+| version | 39 | gat | had | gutenberg:44593 |  |
+| version | 40 | The | But | gutenberg:44593 |  |
+| version | 40 | Maisry gat | Helen had | gutenberg:44593 |  |
+| version | 43 | gane | gone | gutenberg:44593 |  |
+| version | 47 | ‘Gin ye be there, my sweet | Cries, ‘Bonnie | gutenberg:44593 |  |
+| version | 48 | I pray you to me speak.’ She’s doen her to the Jew’s garden, Thought he had been | O pretty | gutenberg:44593 |  |
+| version | 54 | Was fifty fathom deep: ‘Whare’er | And fell down on her knee: ‘Where’er | gutenberg:44593 |  |
+| version | None | — | speak | gutenberg:44593 |  |
+| version | None | — | ‘O the lead is wondrous heavy, mother, The well is wondrous deep; The little pen | gutenberg:44593 |  |
+| version | 61 | Maisry | Helen | gutenberg:44593 |  |
+| version | 70 | days | day | gutenberg:44593 |  |
+
+## anonymous/sir-patrick-spens (level 1, tier first-500)
+
+Copy-text: English and Scottish Ballads, Volume III, ed. Francis James Child (1860)  
+Drafts: variant 8
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | of | o’ | gutenberg:66619 |  |
+| variant | 15 | of | o’ | gutenberg:66619 |  |
+| variant | 16 | maun | must | gutenberg:66619 |  |
+| variant | 18 | Sae | So | gutenberg:66619 |  |
+| variant | 20 | blindit | blinded | gutenberg:66619 |  |
+| variant | 23 | of the | o’ | gutenberg:66619 |  |
+| variant | 27 | of | o’ | gutenberg:66619 |  |
+| variant | 32 | Upon a Wodensday. They hadna been a week, a week, In Noroway, but twae, When tha | — | gutenberg:66619 |  |
+
+## anonymous/sister-awake (level 1, tier first-500)
+
+Copy-text: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, John C. Nimmo, 1887)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | 68. Devotion Captain Tobias Hume’s The First Part of Airs, &c. 1605 Fain would I | gutenberg:66619 |  |
+
+## anonymous/the-bonny-earl-of-murray (level 1, tier first-500)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: version 20
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 2 | Oh! | O | gutenberg:66619 |  |
+| version | 2 | have you | hae ye | gutenberg:66619 |  |
+| version | 3 | have | hae | gutenberg:66619 |  |
+| version | 4 | they lay’d | hae laid | gutenberg:66619 |  |
+| version | 5 | They have, &c. | — | gutenberg:66619 |  |
+| version | 6 | Huntly, | Huntley! | gutenberg:66619 |  |
+| version | 7 | wherefore | whairfore | gutenberg:66619 |  |
+| version | 7 | you | ye | gutenberg:66619 |  |
+| version | 10 | I bade, &c. | — | gutenberg:66619 |  |
+| version | 14 | Oh! | O | gutenberg:66619 |  |
+| version | 14 | have | hae | gutenberg:66619 |  |
+| version | 15 | And the, &c. | — | gutenberg:66619 |  |
+| version | 20 | And the, &c. | — | gutenberg:66619 |  |
+| version | 22 | glove; | gluve; | gutenberg:66619 |  |
+| version | 24 | Oh! | O | gutenberg:66619 |  |
+| version | 24 | love. And the, &c. Oh! | luve! O | gutenberg:66619 |  |
+| version | 27 | o’er | owre | gutenberg:66619 |  |
+| version | 27 | Down, E’er | Downe, Ere | gutenberg:66619 |  |
+| version | 29 | thro’ | through | gutenberg:66619 |  |
+| version | 30 | E’er she, &c. | — | gutenberg:66619 |  |
+
+## anonymous/the-cherry-tree-carol (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 18 | most | so | gutenberg:44593 |  |
+| variant | 20 | got | brought | gutenberg:44593 |  |
+| variant | None | — | ‘O eat your cherries, Mary, O eat your cherries now; O eat your cherries, Mary,  | gutenberg:44593 |  |
+| variant | 37 | Then Mary took her babe, And sat him on her knee, Saying, ‘My dear son, tell me  | ii | gutenberg:44593 |  |
+
+## anonymous/the-douglas-tragedy (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 12
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 11 | by | — | gutenberg:44593 |  |
+| variant | 13 | lookit | look’d | gutenberg:44593 |  |
+| variant | 16 | lee. | lea. | gutenberg:44593 |  |
+| variant | None | — | O, there | gutenberg:44593 |  |
+| variant | 21 | held his steed in her milk-white hand, | stood, and bitter she stood, | gutenberg:44593 |  |
+| variant | None | — | did | gutenberg:44593 |  |
+| variant | 24 | hard fighting, | — | gutenberg:44593 |  |
+| variant | 27 | a | an | gutenberg:44593 |  |
+| variant | 31 | bloody | — | gutenberg:44593 |  |
+| variant | 36 | ye have | ye’ve | gutenberg:44593 |  |
+| variant | 72 | briar. | brier. | gutenberg:44593 |  |
+| variant | 76 | They were twa lovers dear. But bye and rade the Black Douglas, And wow but he wa | — | gutenberg:44593 |  |
+
+## anonymous/the-gay-goshawk (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 18
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 7 | When | Whan | gutenberg:44593 |  |
+| variant | 11 | Englan’, | England, | gutenberg:44593 |  |
+| variant | 19 | shall | sall | gutenberg:44593 |  |
+| variant | 26 | bowin’ | bowing | gutenberg:44593 |  |
+| variant | 27 | she sat | he set | gutenberg:44593 |  |
+| variant | 43 | love | luve | gutenberg:44593 |  |
+| variant | 44 | die. | dee. | gutenberg:44593 |  |
+| variant | 47 | canno | canna | gutenberg:44593 |  |
+| variant | 47 | love | luve | gutenberg:44593 |  |
+| variant | 48 | woman | — | gutenberg:44593 |  |
+| variant | 51 | Scotlan’ | Scotland | gutenberg:44593 |  |
+| variant | 59 | Scotlan’, | Scotland, | gutenberg:44593 |  |
+| variant | 62 | the, | thee, | gutenberg:44593 |  |
+| variant | 63 | lans, | lands, | gutenberg:44593 |  |
+| variant | 68 | mess | mass | gutenberg:44593 |  |
+| variant | 74 | coud | could | gutenberg:44593 |  |
+| variant | 96 | mess | mass | gutenberg:44593 |  |
+| variant | 102 | Lat me the dead look on’; Wi’ cherry cheeks and ruby lips She lay an’ smil’d on  | — | gutenberg:44593 |  |
+
+## anonymous/the-great-silkie-of-sule-skerrie (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 1 | eartly nourris | earthly nourrice | gutenberg:44593 |  |
+| variant | 20 | nourris-fee. | nourrice-fee. | gutenberg:44593 |  |
+| variant | 21 | come to | — | gutenberg:44593 |  |
+| variant | 24 | the faem. | his lane. | gutenberg:44593 |  |
+| variant | None | — | FOOTNOTES: | gutenberg:44593 |  |
+
+## anonymous/the-lass-of-lochroyan (level 1, tier first-500)
+
+Copy-text: English and Scottish Ballads, Volume II, ed. Francis James Child (1860)  
+Drafts: version 64
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 3 | lace | bind | gutenberg:66619 |  |
+| version | 6 | new-made silver | haw bayberry | gutenberg:66619 |  |
+| version | None | — | be my babe’s | gutenberg:66619 |  |
+| version | 7 | my young son, | — | gutenberg:66619 |  |
+| version | 8 | Lord | — | gutenberg:66619 |  |
+| version | None | — | he | gutenberg:66619 |  |
+| version | 9 | bonny | — | gutenberg:66619 |  |
+| version | 10 | mother | brother | gutenberg:66619 |  |
+| version | 11 | sister | mither | gutenberg:66619 |  |
+| version | 11 | lace | bind | gutenberg:66619 |  |
+| version | 12 | Till Lord Gregory come to land. | Wi’ a lang, lang linen band. | gutenberg:66619 |  |
+| version | 13 | brother | sister | gutenberg:66619 |  |
+| version | 14 | With | Wi’ | gutenberg:66619 |  |
+| version | 14 | new-made silver | haw bayberry | gutenberg:66619 |  |
+| version | 15 | And God | The Almighty | gutenberg:66619 |  |
+| version | 15 | bairn’s | babe’s | gutenberg:66619 |  |
+| version | 16 | Lord | — | gutenberg:66619 |  |
+| version | 17 | “But | ‘And wha will build a bonny ship, And set it on the sea? For | gutenberg:66619 |  |
+| version | 17 | get | go to seek my love, My ain love Gregory.’ Up then spak her father dear, | gutenberg:66619 |  |
+| version | 17 | bonny boat, | wafu’ man was he; | gutenberg:66619 |  |
+| version | 18 | sail | build a bonny ship, And set her on the sea. jimp] trim. kame] comb. haw bayberry | gutenberg:66619 |  |
+| version | 19 | I will gang to Lord | ye sal gae and seek your love, Your ain love | gutenberg:66619 |  |
+| version | 20 | Since he canna come hame to me.” Syne she’s gar’d | Then he’s gart | gutenberg:66619 |  |
+| version | 21 | boat, | ship, And set it on the sea, Wi’ four-and-twenty mariners, To bear her company.  | gutenberg:66619 |  |
+| version | None | — | on | gutenberg:66619 |  |
+| version | 22 | salt, | — | gutenberg:66619 |  |
+| version | None | — | mast was o’ the beaten gold, The | gutenberg:66619 |  |
+| version | None | — | o’ cramoisie. The sides | gutenberg:66619 |  |
+| version | 23 | light green silk, | gude stout aik, | gutenberg:66619 |  |
+| version | 24 | tows | deck | gutenberg:66619 |  |
+| version | 24 | taffety. | mountain pine, The anchor o’ the silver shene, The ropes o’ silken twine. | gutenberg:66619 |  |
+| version | 27 | robber, | reiver, | gutenberg:66619 |  |
+| version | 28 | company. | companie. | gutenberg:66619 |  |
+| version | 29 | whether | — | gutenberg:66619 |  |
+| version | 29 | the | — | gutenberg:66619 |  |
+| version | 29 | hersell, (For so ye weel might be,) | of Heaven hie, Come to pardon a’ our sin? | gutenberg:66619 |  |
+| version | None | — | Mary Magdalane, Was born at Bethlam?’ ‘I’m no the Queen of Heaven hie, Come to p | gutenberg:66619 |  |
+| version | 32 | Seekin’ Lord Gregory?” “O | That’s sailing on the sea To see if | gutenberg:66619 |  |
+| version | 33 | am neither the queen,” she said, “Nor sic I seem to be; But I am the Lass of Loc | can find my love, My ain love | gutenberg:66619 |  |
+| version | 37 | thou | ye | gutenberg:66619 |  |
+| version | 38 | o’er | owre | gutenberg:66619 |  |
+| version | 42 | sae | both | gutenberg:66619 |  |
+| version | None | — | and | gutenberg:66619 |  |
+| version | 51 | ye | your | gutenberg:66619 |  |
+| version | None | — | open, Gregory! O open! if ye be within; For here’s the lass of Lochroyan, Come f | gutenberg:66619 |  |
+| version | 59 | For | — | gutenberg:66619 |  |
+| version | 59 | blaws through | blows loud and cauld, Gregory, The rain drops fra my chin. ‘The shoe is frozen t | gutenberg:66619 |  |
+| version | 60 | And | Na langer dow I stand.’ O up then spak his ill mither, An ill death may she die! | gutenberg:66619 |  |
+| version | 60 | rain draps o’er my chin.” | lass of Lochroyan, She’s far out-owre the sea. | gutenberg:66619 |  |
+| version | 62 | good! | gude; | gutenberg:66619 |  |
+| version | 69 | thou | ye | gutenberg:66619 |  |
+| version | None | — | of | gutenberg:66619 |  |
+| version | 71 | o’ the love tokens | love-tokens | gutenberg:66619 |  |
+| version | 72 | past between | pass’d ’tween | gutenberg:66619 |  |
+| version | 73 | Lord | love | gutenberg:66619 |  |
+| version | 78 | aye | ay | gutenberg:66619 |  |
+| version | None | — | ‘Yours was o’ the gude red gowd, Mine o’ the diamond fine; Mine was o’ the pures | gutenberg:66619 |  |
+| version | 81 | has na thou | me.’ ‘And dinna ye | gutenberg:66619 |  |
+| version | 81 | Lord | love | gutenberg:66619 |  |
+| version | 85 | Lord | love | gutenberg:66619 |  |
+| version | 89 | “If thou be the lass of Lochroyan, (As I kenna thou be,) Tell me some mair o’ th | — | gutenberg:66619 |  |
+| version | 114 | make a’ this din, She stood a’ last night at your door, But I true she wan na in | lie, ye lie, | gutenberg:66619 |  |
+| version | 118 | An ill deid may | So loud I hear | gutenberg:66619 |  |
+| version | 118 | die! That wadna open the door to her, Nor yet wad waken me.” O he’s gane down to | lie; | gutenberg:66619 |  |
+
+## anonymous/the-nut-brown-maid (level 1, tier first-500)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | He. | gutenberg:66619 |  |
+| variant | 2 | On women do complaine; Affermyng this, how that it is A labour spent in vaine, T | — | gutenberg:66619 |  |
+
+## anonymous/the-wee-wee-man (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: version 24
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | wa’king all alone, Between | walking mine alane Atween | gutenberg:44593 |  |
+| version | 3 | And | — | gutenberg:44593 |  |
+| version | 3 | spy’d | spied | gutenberg:44593 |  |
+| version | 5 | scarce | scant | gutenberg:44593 |  |
+| version | 6 | thigh; Between | thie; Atween | gutenberg:44593 |  |
+| version | 8 | between | atween | gutenberg:44593 |  |
+| version | 9 | He took up | He’s ta’en and flung | gutenberg:44593 |  |
+| version | 13 | thou | ye | gutenberg:44593 |  |
+| version | 14 | thy | your | gutenberg:44593 |  |
+| version | 15 | at | by | gutenberg:44593 |  |
+| version | 16 | O will you go with | Fair lady, come wi’ | gutenberg:44593 |  |
+| version | 19 | for | — | gutenberg:44593 |  |
+| version | 19 | horse, | steed, | gutenberg:44593 |  |
+| version | 20 | fine. | sheen; Wi’ | gutenberg:44593 |  |
+| version | 22 | And they were | — | gutenberg:44593 |  |
+| version | None | — | comely | gutenberg:44593 |  |
+| version | 22 | out | — | gutenberg:44593 |  |
+| version | None | — | glisterin’ | gutenberg:44593 |  |
+| version | 23 | Though | Tho’ | gutenberg:44593 |  |
+| version | 26 | yon | a | gutenberg:44593 |  |
+| version | 27 | Whare | — | gutenberg:44593 |  |
+| version | 27 | gould, | gowd, | gutenberg:44593 |  |
+| version | 31 | eye, | eie | gutenberg:44593 |  |
+| version | None | — | Out gat the lights, on came the mist, Ladies nor mannie mair cou’d I see: I turn | gutenberg:44593 |  |
+
+## anonymous/the-wife-of-ushers-well (level 1, tier first-500)
+
+Copy-text: Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 14 | fishes | fashes | gutenberg:66619 |  |
+| variant | None | — | fashes] troubles. syke] marsh. sheugh] trench. | gutenberg:66619 |  |
+| variant | 41 | Whan | When | gutenberg:66619 |  |
+| variant | 45 | mist | miss’d | gutenberg:66619 |  |
+| variant | 47 | ‘Fare-ye-weel, | ‘Lie still, lie still but a little wee while, Lie still but if we may; Gin my mo | gutenberg:66619 |  |
+
+## anonymous/thomas-the-rhymer (level 1, tier first-500)
+
+Copy-text: Walter Scott, The Poetical Works of Sir Walter Scott (London, G. Routledge & Co., 1858)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | shirt | skirt | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723) |
+| variant | 5 | Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka te | — | gutenberg:44593 | [page](https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723) |
+
+## anonymous/young-bekie (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 30
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | An’ | And | gutenberg:44593 |  |
+| variant | 8 | An’ | And | gutenberg:44593 |  |
+| variant | 11 | An’ | And | gutenberg:44593 |  |
+| variant | 15 | wad | wou’d | gutenberg:44593 |  |
+| variant | 22 | An’ | And | gutenberg:44593 |  |
+| variant | 23 | an’ | and | gutenberg:44593 |  |
+| variant | 27 | dor An’ | door And | gutenberg:44593 |  |
+| variant | 31 | an’ | and | gutenberg:44593 |  |
+| variant | 40 | An’ | And | gutenberg:44593 |  |
+| variant | 43 | and | an’ | gutenberg:44593 |  |
+| variant | 44 | shoud | should | gutenberg:44593 |  |
+| variant | 52 | And | An’ | gutenberg:44593 |  |
+| variant | 55 | An’ | And | gutenberg:44593 |  |
+| variant | 55 | Belly Blin, An’ | Billy Blind, And | gutenberg:44593 |  |
+| variant | 73 | milk-white | milke-white | gutenberg:44593 |  |
+| variant | 79 | An’ | And | gutenberg:44593 |  |
+| variant | 85 | An’ | And | gutenberg:44593 |  |
+| variant | 86 | An’ | And | gutenberg:44593 |  |
+| variant | 87 | Hollan | Hollan’s | gutenberg:44593 |  |
+| variant | 89 | milk-white | milke-white | gutenberg:44593 |  |
+| variant | 91 | An’ | And | gutenberg:44593 |  |
+| variant | 91 | Belly Blin | Billy Blind | gutenberg:44593 |  |
+| variant | 103 | an’ | and | gutenberg:44593 |  |
+| variant | 104 | An’ | And | gutenberg:44593 |  |
+| variant | 110 | And | An’ | gutenberg:44593 |  |
+| variant | 118 | An’ | And | gutenberg:44593 |  |
+| variant | 122 | An’ | And | gutenberg:44593 |  |
+| variant | 122 | ’twas she, | ’t was shee, | gutenberg:44593 |  |
+| variant | 127 | ye | you | gutenberg:44593 |  |
+| variant | 129 | ‘I gae you a steed was good in need, An’ a saddle o’ royal bone, A leash o’ houn | — | gutenberg:44593 |  |
+
+## anonymous/young-waters (level 1, tier standard)
+
+Copy-text: Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)  
+Drafts: variant 16
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | A | O | gutenberg:44593 |  |
+| variant | 3 | cum | come | gutenberg:44593 |  |
+| variant | 8 | Cum | Come | gutenberg:44593 |  |
+| variant | 17 | spack | spak’ | gutenberg:44593 |  |
+| variant | 25 | spack | spake | gutenberg:44593 |  |
+| variant | 30 | ‘Bot | ‘But | gutenberg:44593 |  |
+| variant | 32 | Bot | But | gutenberg:44593 |  |
+| variant | 35 | Bot | But | gutenberg:44593 |  |
+| variant | 36 | die. | dee. | gutenberg:44593 |  |
+| variant | 42 | bot | but | gutenberg:44593 |  |
+| variant | 42 | weit; Bot | weet; But | gutenberg:44593 |  |
+| variant | 46 | bot | but | gutenberg:44593 |  |
+| variant | 47 | Bot | But | gutenberg:44593 |  |
+| variant | 52 | bot | but | gutenberg:44593 |  |
+| variant | None | — | the | gutenberg:44593 |  |
+| variant | 56 | die. | dee. | gutenberg:44593 |  |
+
+## aphra-behn/love-armed (level 1, tier first-500)
+
+Copy-text: Aphra Behn, The Works of Aphra Behn, Volume VI, ed. Montague Summers (1915)  
+Drafts: check-scan 8
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 1 | Fantastique | fantastic | gutenberg:66619 |  |
+| check-scan | 4 | Tryanick | tyrannic | gutenberg:66619 |  |
+| check-scan | 5 | fire, | fires, | gutenberg:66619 |  |
+| check-scan | 7 | desire, | desires | gutenberg:66619 |  |
+| check-scan | 1 | Fantastique | fantastic | gutenberg:2620 |  |
+| check-scan | 4 | Tryanick | tyrannic | gutenberg:2620 |  |
+| check-scan | 5 | fire, | fires, | gutenberg:2620 |  |
+| check-scan | 7 | desire, | desires | gutenberg:2620 |  |
+
+## caroline-keppel/robin-adair (level 1, tier first-500)
+
+Copy-text: Robin Adair (Edinburgh, 1818)  
+Drafts: version 10
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 3 | What was’t | He whom | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 4 | What | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 4 | too | for to | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 6 | this town | life | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 7 | Oh! they are | O, they’re | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 15 | Oh! | O, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 17 | thou’rt cold to | thou art far from | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 19 | thou’rt cold to me, | I never see | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | 23 | Oh! | O, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+| version | None | — | Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I fee | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2) |
+
+## charles-wolfe/the-death-of-sir-john-moore (level 1, tier first-500)
+
+Copy-text: Anonymous, Modern reciter (Kilmarnock, 1829)  
+Drafts: version 38
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 2 | o’er | to | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 2 | ramparts | rampart | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 4 | was | we | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 7 | dusky | misty | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 8 | our lanterns | the lanthorn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 10 | Nor | Not | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 10 | nor | or | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 15 | of the | that was | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 16 | to-morrow | the morrow. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 19 | How | That | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 23 | nothing | little | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | of | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 26 | toll’d | struck | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 27 | by | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 28 | fo | foe | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 28 | suddenly | sullenly | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | and | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | we | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Modern+reciter%2FThe+Death+of+Sir+John+Moore&oldid=15302281) |
+| version | 32 | in | with | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Modern+reciter%2FThe+Death+of+Sir+John+Moore&oldid=15302281) |
+| version | 2 | corse o’er | corpse to | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 2 | ramparts | rampart | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 4 | was | we | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 7 | dusky | misty | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/4) |
+| version | 8 | our lanterns | the lantern | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 10 | Nor | Not | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 10 | nor | or | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 15 | of the | that was | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 16 | to-morrow | the morrow. | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 19 | How | That | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 23 | nothing | little | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | of | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 26 | toll’d | struck | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 27 | by | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 28 | fo | foe | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | 28 | suddenly | sullenly | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | and | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AModern_reciter.pdf/5) |
+| version | None | — | we | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=Modern+reciter%2FThe+Death+of+Sir+John+Moore&oldid=15302281) |
+| version | 32 | in | with | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=Modern+reciter%2FThe+Death+of+Sir+John+Moore&oldid=15302281) |
+
+## claude-mckay/after-the-winter (level 1, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 7 | to | the | gutenberg:11986 |  |
+| variant | 13 | cottage there | lonely nest | gutenberg:11986 |  |
+| variant | 15 | With black-ribbed blue-bells blowing near, | — | gutenberg:11986 |  |
+| variant | 16 | ferns that never fade. | there forever will we rest, O love O nut-brown maid! | gutenberg:11986 |  |
+
+## claude-mckay/flame-heart (level 1, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | I have forgot | Forgotten is | gutenberg:11986 |  |
+| variant | 6 | the pimento’s | some beloved tree’s | gutenberg:11986 |  |
+| variant | None | — | I | gutenberg:11986 |  |
+| variant | 12 | recollect the high days | bring back to mind just | gutenberg:11986 |  |
+| variant | 17 | by-road | bye road | gutenberg:11986 |  |
+| variant | 21 | of | o’ | gutenberg:11986 |  |
+
+## claude-mckay/harlem-shadows (level 1, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | Eager | gutenberg:11986 |  |
+| variant | 4 | bend and barter at | heed | gutenberg:11986 |  |
+| variant | None | — | insistent | gutenberg:11986 |  |
+
+## claude-mckay/the-harlem-dancer (level 1, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 10 | Luxuriant | Profusely | gutenberg:11986 |  |
+| variant | 12 | shape | — | gutenberg:11986 |  |
+| variant | None | — | their | gutenberg:11986 |  |
+
+## claude-mckay/the-lynching (level 2, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | THE HARLEM DANCER Applauding youths laughed with young prostitutes And watched h | gutenberg:60003 |  |
+
+## claude-mckay/the-tired-worker (level 1, tier standard)
+
+Copy-text: Claude McKay and Max Eastman, Harlem shadows (1922)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 14 | harsh, | hard, | gutenberg:11986 |  |
+
+## d-h-lawrence/snake (level 1, tier standard)
+
+Copy-text: D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 17 | second comer, | second-comer, | gutenberg:9640 |  |
+| variant | 35 | so | — | gutenberg:9640 |  |
+| variant | 45 | dickered | flickered | gutenberg:9640 |  |
+| variant | 53 | farther, | further, | gutenberg:9640 |  |
+
+## dante-gabriel-rossetti/the-blessed-damozel (level 1, tier first-500)
+
+Copy-text: Dante Gabriel Rossetti, Pictures & poems, ed. Fitzroy Carrington (New York, R. H. Russell, 1899)  
+Drafts: version 51
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | None | — | blue grave | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | None | — | much | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | 3 | the depth Of waters stilled at | a deep water, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | 10 | For service | On the neck | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | None | — | And | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | 11 | that lay along | lying down | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24) |
+| version | 20 | and | here | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 25 | rampart | terrace | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 28 | The | In | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | None | — | Space | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 28 | Space | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 31 | in | from | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 37 | Around | But in those tracts, with | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 37 | lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore | it was The peace of utter light And silence. For no breeze may stir Along the st | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 40 | heart-remembered | virginal chaste | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25) |
+| version | 44 | Out of | Into | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 44 | circling charm; Until | vast waste calm; Till | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 45 | bosom | bosom’s pressure | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 49 | fixed place | fixt lull | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 52 | Within the | In that steep | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 53 | Its path; | The swarm; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 53 | now | then | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | 55 | The sun was gone now; the curled moon Was like a little feather Fluttering far d | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26) |
+| version | None | — | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 70 | Lord, Lord, | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 77 | As unto a stream | And | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | None | — | as to a stream | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 81 | are stirred | tremble | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 83 | see our old prayers, granted, melt | where | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 84 | like a little cloud. | need, reveal’d, expects Its patient period. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | None | — | Sometimes | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 88 | sometimes | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 93 | voice | mouth | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 95 | And find | Finding | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 96 | Or | And | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28) |
+| version | 97 | we two, we two, thou say’st! Yea, one wast thou with me | to her wise simple mind These things were all but known Before: they trembled on | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/30) |
+| version | 99 | once of old. But shall God lift To endless unity The soul whose likeness with th | knew not prayer Praise ever, though they would?) | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | 110 | foreheads garlanded; | bosoms coverèd; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | None | — | I | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | 116 | I | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | 123 | clear-ranged | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | None | — | solemn | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33) |
+| version | 129 | Only | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 129 | live as once | have more blessing than | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 130 | With Love, only | In nowise; but | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 131 | awhile, for ever now Together, I | we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We w | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 132 | he.” | thus: Till this my vigil seem quite strange And almost fabulous; We two will liv | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 136 | towards | past | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 137 | flight. | lapse. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 139 | path | flight | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+| version | 140 | in distant | ’mid the poised | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34) |
+
+## edgar-allan-poe/annabel-lee (level 1, tier first-500)
+
+Copy-text: Edgar Allan Poe, The Works of the Late Edgar Allan Poe, vol. 2, ed. Rufus Wilmot Griswold, Nathaniel Parker Willis, James Russell Lowell (New York, Blakeman & Mason, 1859)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 17 | kinsman | kinsmen | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Works_of_the_Late_Edgar_Allan_Poe_%28Volume_II%29.djvu/54) |
+| check-scan | 17 | kinsman | kinsmen | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_Works_of_the_Late_Edgar_Allan_Poe_%28Volume_II%29.djvu/54) |
+
+## edward-thomas/as-the-teams-head-brass (level 1, tier standard)
+
+Copy-text: Edward Thomas, Poems (London, Selwyn & Blount, 1917)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 24 | a | — | gutenberg:22423 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Edward_Thomas%2C_1917%29.djvu/21) |
+
+## eugene-field/the-duel (level 1, tier first-500)
+
+Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 27 | views | news | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57) |
+| variant | 29 | the | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57) |
+| variant | 31 | the | that | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57) |
+| variant | 32 | the | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/57) |
+
+## ezra-pound/ballad-for-gloom (level 1, tier first-500)
+
+Copy-text: The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | a | gutenberg:58992 |  |
+| variant | 25 | Whom | When | gutenberg:58992 |  |
+| variant | None | — | Δωρια Be in me as the eternal moods of the bleak wind, and not As transient thin | gutenberg:58992 |  |
+
+## ezra-pound/the-coming-of-war-actaeon (level 1, tier standard)
+
+Copy-text: Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 19 | Hosts | Host | gutenberg:65807 |  |
+
+## ezra-pound/the-return (level 1, tier standard)
+
+Copy-text: Des Imagistes: An Anthology (New York, Albert and Charles Boni, 1914)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 12 | the | that | gutenberg:65807 |  |
+
+## ezra-pound/the-river-merchants-wife-a-letter (level 1, tier standard)
+
+Copy-text: Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 27 | Kiang, | — | gutenberg:65807 |  |
+
+## george-herbert/virtue (level 1, tier standard)
+
+Copy-text: George Herbert, The Temple: Sacred Poems and Private Ejaculations (London, 1633)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 13 | vertuous | virtuous | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94) |
+
+## henry-carey/sally-in-our-alley (level 1, tier first-500)
+
+Copy-text: Henry Carey, Sally in our Alley (New York, White and Allen, 1889)  
+Drafts: check-scan 33, variant 12
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 5 | There’s ne’er a | There is no | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 6 | That’s | Is | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 10 | them; | ’em; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| variant | 12 | them: | ’em: | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 13 | folk can have no part In such | folks could ne’er beget So sweet | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 21 | long as he will, | his bellyful, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 25 | are | that’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 43 | and | it | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 44 | unto | it to | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 45 | pounds, | pound, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 51 | she | her, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 54 | Oh, | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | None | — | O, then we’ll wed, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 55 | how happily | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 55 | live, | bed | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 5 | There’s ne’er a | There is no | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 6 | That’s | Is | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 10 | them; | ’em; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| variant | 12 | them: | ’em; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 13 | folk can have no part In such | folks could ne’er beget So sweet | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 21 | long as he will, | his bellyful, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 25 | are | that’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 43 | and | it | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 44 | unto | it to | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 45 | pounds, | pound, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 51 | she | her, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 54 | Oh, | O | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | None | — | O then we’ll wed, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 55 | how happily | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 55 | live, | bed, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 5 | There’s ne’er a | There is no | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 6 | That’s | Is | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 10 | them; | ’em; | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| variant | 12 | them: | ’em; | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 13 | folk can have no part In such | folks could ne’er beget So sweet | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/42) |
+| check-scan | 21 | long as he will, | his bellyful, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 25 | are | that’s | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 43 | and | it | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 44 | unto | it to | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 45 | pounds, | pound, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 51 | she | her, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 54 | Oh, | O, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | None | — | O, then we’ll wed, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| check-scan | 55 | how happily | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+| variant | 55 | live, | bed | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3ASally_in_our_alley.djvu/43) |
+
+## henry-king/the-exequy (level 1, tier first-500)
+
+Copy-text: Minor Poets of the Caroline Period, vol. 3, ed. George Saintsbury (Oxford, Clarendon Press, 1921)  
+Drafts: check-scan 2, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 73 | See that thou make thy reck’ning straight, And yield her back again by weight; F | — | gutenberg:66619 |  |
+| check-scan | 83 | good night! | good-night! | gutenberg:66619 |  |
+| check-scan | 83 | good night! | good-night! | gutenberg:2620 |  |
+
+## henry-wadsworth-longfellow/my-lost-youth (level 1, tier standard)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: check-scan 3, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 39 | sea-captains, | captains, | gutenberg:1365 |  |
+| check-scan | 39 | sea-captains, | captains, | gutenberg:78406 |  |
+| variant | None | — | This was the engagement between the Enterprise and Boxer off the harbour of Port | gutenberg:78406 |  |
+| check-scan | 39 | sea-captains, | captains, | gutenberg:2619 |  |
+
+## henry-wadsworth-longfellow/the-wreck-of-the-hesperus (level 1, tier standard)
+
+Copy-text: Henry Wadsworth Longfellow, The Wreck of the Hesperus (illustrated; New York, 1889)  
+Drafts: check-scan 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 75 | strove | stove | gutenberg:78406 |  |
+| check-scan | 75 | strove | stove | gutenberg:15553 |  |
+| check-scan | 75 | strove | stove | gutenberg:9080 |  |
+
+## henry-wotton/how-happy-is-he-born-and-taught (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: check-scan 2, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 7 | Not tied | Untied | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77) |
+| check-scan | 7 | with | by | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77) |
+| check-scan | 7 | with | by | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/77) |
+
+## henry-wotton/you-meaner-beauties-of-the-night (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 11 | Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking y | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| variant | 11 | Ye | You | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+| variant | 11 | Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking y | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
+
+## james-elroy-flecker/gates-of-damascus (level 1, tier first-500)
+
+Copy-text: James Elroy Flecker, The collected poems of James Elroy Flecker, ed. J. C. Squire (New York, Doubleday, Page & Co., 1916)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 18 | I. | — | gutenberg:9506 | [page](https://en.wikisource.org/wiki/Page%3ACollected_poems_of_Flecker.djvu/188) |
+| variant | 75 | And son of Islam, it may be that thou shalt learn at journey’s end Who walks thy | — | gutenberg:9506 | [page](https://en.wikisource.org/wiki/Page%3ACollected_poems_of_Flecker.djvu/193) |
+
+## james-hogg/a-boys-song (level 1, tier first-500)
+
+Copy-text: The Book of Scottish Song, ed. Alexander Whitelaw (Glasgow, Edinburgh and London, Blackie and Son, 1843)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 11 | trace | track | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Book_of_Scottish_Song.djvu/233) |
+| check-scan | 11 | trace | track | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_Book_of_Scottish_Song.djvu/233) |
+
+## james-whitcomb-riley/little-orphant-annie (level 1, tier first-500)
+
+Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 2 | and | an’ | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/92) |
+| variant | 4 | board-an’-keep; | board an’-keep; | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/92) |
+| variant | 41 | an’ | and | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/94) |
+
+## john-donne/the-good-morrow (level 1, tier first-500)
+
+Copy-text: The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | snorted | snored | gutenberg:2620 |  |
+| variant | 17 | better | fitter | gutenberg:2620 |  |
+| variant | 21 | so | just | gutenberg:2620 |  |
+| variant | 21 | that | in all, | gutenberg:2620 |  |
+| variant | 21 | can slacken, none | of these loves | gutenberg:2620 |  |
+
+## john-dryden/mac-flecknoe (level 1, tier standard)
+
+Copy-text: The Works of John Dryden, now first collected in eighteen volumes, ed. Walter Scott, vol. 10 (London, William Miller, 1808)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 101 | relics | reliques | gutenberg:11488 |  |
+| variant | 113 | Swore | Sworn | gutenberg:11488 |  |
+| variant | 113 | sire, | fire, | gutenberg:11488 |  |
+| variant | 181 | arse,” | a e, | gutenberg:11488 |  |
+| variant | 203 | call | calls | gutenberg:11488 |  |
+
+## john-dryden/to-the-memory-of-mr-oldham (level 1, tier standard)
+
+Copy-text: The Works of John Dryden, now first collected in eighteen volumes, ed. Walter Scott, vol. 11 (London, William Miller, 1808)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 14 | numbers | smoothness | gutenberg:11578 |  |
+| variant | None | — | FOOTNOTES: | gutenberg:11578 |  |
+
+## john-fletcher/hence-all-you-vain-delights (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: check-scan 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 4 | nought | naught | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100) |
+| check-scan | 5 | man | men | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100) |
+| check-scan | 4 | nought | naught | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100) |
+| check-scan | 5 | man | men | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/100) |
+
+## john-greenleaf-whittier/the-barefoot-boy (level 1, tier first-500)
+
+Copy-text: John Greenleaf Whittier, The Complete Poetical Works of John Greenleaf Whittier (Boston & New York, Houghton, Mifflin and Company, 1895)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 24 | wild-flower’s | wild flower’s | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AComplete_Poetical_Works_of_John_Greenleaf_Whittier_%281895%29.djvu/428) |
+
+## john-hall-wheelock/sunday-evening-in-the-common (level 1, tier first-500)
+
+Copy-text: The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | whole | gutenberg:58992 |  |
+
+## john-keats/ode-on-melancholy (level 1, tier first-500)
+
+Copy-text: The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 6 | or | nor | gutenberg:66619 |  |
+| variant | 14 | hills | hill | gutenberg:66619 |  |
+| variant | 16 | salt-sand wave, | salt sand-wave, | gutenberg:66619 |  |
+| variant | 25 | Aye, | Ay, | gutenberg:66619 |  |
+
+## john-masefield/sea-fever (level 1, tier standard)
+
+Copy-text: John Masefield, Salt-Water Ballads (1915)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | go | gutenberg:2621 |  |
+| variant | None | — | go | gutenberg:2621 |  |
+| variant | None | — | go | gutenberg:2621 |  |
+
+## john-milton/hymn-on-the-morning-of-christs-nativity (level 1, tier first-500)
+
+Copy-text: John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)  
+Drafts: check-scan 48, variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 2 | heaven-born child | Heav’n-born-childe, | gutenberg:66619 |  |
+| check-scan | 4 | awe | aw | gutenberg:66619 |  |
+| check-scan | 5 | doffed | doff’t | gutenberg:66619 |  |
+| check-scan | 14 | veil | Vail | gutenberg:66619 |  |
+| check-scan | 35 | reign | raign | gutenberg:66619 |  |
+| variant | 42 | fixed | fixt | gutenberg:66619 |  |
+| check-scan | 43 | precious | pretious | gutenberg:66619 |  |
+| check-scan | 56 | Than | Then | gutenberg:66619 |  |
+| variant | 59 | rustic | rustick | gutenberg:66619 |  |
+| check-scan | 78 | reign | raign | gutenberg:66619 |  |
+| check-scan | 94 | well-balanced | well-ballanc’t | gutenberg:66619 |  |
+| check-scan | 104 | the angelic | th’Angelike | gutenberg:66619 |  |
+| check-scan | 115 | Orbed in a | Th’enameld Arras of the | gutenberg:66619 |  |
+| check-scan | None | — | wearing, | gutenberg:66619 |  |
+| check-scan | 115 | like glories wearing, | — | gutenberg:66619 |  |
+| check-scan | 116 | will sit | set | gutenberg:66619 |  |
+| check-scan | 118 | steering; | stearing, | gutenberg:66619 |  |
+| check-scan | None | — | lies | gutenberg:66619 |  |
+| check-scan | 123 | lies | — | gutenberg:66619 |  |
+| check-scan | 132 | aghast | agast | gutenberg:66619 |  |
+| check-scan | 143 | wroth | wrath | gutenberg:66619 |  |
+| check-scan | 144 | Swinges | Swindges | gutenberg:66619 |  |
+| check-scan | 145 | dumb; | dumm, | gutenberg:66619 |  |
+| check-scan | 166 | flamens | Flamins | gutenberg:66619 |  |
+| check-scan | 171 | twice-battered | twise-batter’d | gutenberg:66619 |  |
+| check-scan | 190 | Nought | Naught | gutenberg:66619 |  |
+| check-scan | 2 | heaven-born child | Heav’n-born-childe, | gutenberg:1745 |  |
+| check-scan | 4 | awe | aw | gutenberg:1745 |  |
+| check-scan | 5 | doffed | doff’t | gutenberg:1745 |  |
+| check-scan | 14 | veil | Vail | gutenberg:1745 |  |
+| check-scan | 35 | reign | raign | gutenberg:1745 |  |
+| variant | 42 | fixed | fit | gutenberg:1745 |  |
+| check-scan | 43 | precious | pretious | gutenberg:1745 |  |
+| check-scan | 56 | Than | Then | gutenberg:1745 |  |
+| check-scan | 78 | reign | raign | gutenberg:1745 |  |
+| check-scan | 94 | well-balanced | well-ballanc’t | gutenberg:1745 |  |
+| check-scan | 104 | the angelic | th’Angelike | gutenberg:1745 |  |
+| check-scan | 115 | Orbed in a | Th’enameld Arras of the | gutenberg:1745 |  |
+| check-scan | None | — | wearing, | gutenberg:1745 |  |
+| check-scan | 115 | like glories wearing, | — | gutenberg:1745 |  |
+| check-scan | 116 | will sit | set | gutenberg:1745 |  |
+| check-scan | 118 | steering; | stearing, | gutenberg:1745 |  |
+| check-scan | None | — | lies | gutenberg:1745 |  |
+| check-scan | 123 | lies | — | gutenberg:1745 |  |
+| check-scan | 132 | aghast | agast | gutenberg:1745 |  |
+| check-scan | 143 | wroth | wrath | gutenberg:1745 |  |
+| check-scan | 144 | Swinges | Swindges | gutenberg:1745 |  |
+| check-scan | 145 | dumb; | dumm, | gutenberg:1745 |  |
+| check-scan | 166 | flamens | Flamins | gutenberg:1745 |  |
+| check-scan | 171 | twice-battered | twise-batter’d | gutenberg:1745 |  |
+| check-scan | 190 | Nought | Naught | gutenberg:1745 |  |
+
+## john-milton/il-penseroso (level 1, tier first-500)
+
+Copy-text: John Milton, Comus and other poems by John Milton (London, Cambridge University Press Warehouse, 1906)  
+Drafts: check-scan 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 23 | bright-hair ‘d | bright-hair’d | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/56) |
+| check-scan | 30 | While | Whilst | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/56) |
+| check-scan | 23 | bright-hair ‘d | bright-hair’d | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/56) |
+| check-scan | 30 | While | Whilst | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AComus_and_other_poems_-_Milton_%281906%29.djvu/56) |
+
+## john-milton/paradise-lost-book-12 (level 1, tier standard)
+
+Copy-text: John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 8 | round | ground | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/428) |
+| variant | 10 | banished | brandished | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/428) |
+| variant | 24 | Province | Providence | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/429) |
+
+## john-milton/paradise-lost-book-3 (level 1, tier standard)
+
+Copy-text: John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | heaven | Heavens | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/84) |
+| variant | None | — | Thy sovran command, that Man should find grace; | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/85) |
+| variant | None | — | Now had the Almighty Father from above, From the pure empyrean where he sits Hig | gutenberg:26 | [page](https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+3&oldid=8897224) |
+
+## john-milton/paradise-lost-book-4 (level 1, tier standard)
+
+Copy-text: John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | So spake our general mother, and with eyes Of conjugal attraction unreproved, An | gutenberg:26 | [page](https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+4&oldid=8897274) |
+
+## john-milton/paradise-lost (level 1, tier first-500)
+
+Copy-text: John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)  
+Drafts: variant 21
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 11 | the | thee | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/8) |
+| variant | 16 | rime. | rhyme. | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/8) |
+| variant | 24 | highth | height | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/9) |
+| variant | 70 | had | has | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/10) |
+| variant | 71 | there | their | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/10) |
+| variant | 84 | oh | O | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/11) |
+| variant | 92 | highth | height | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/11) |
+| variant | 100 | contention | contentions | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/12) |
+| variant | 180 | you | yon | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/15) |
+| variant | 202 | hughest | hugest | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/16) |
+| variant | 210 | even | ever | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/16) |
+| variant | 224 | in the | i’ th’ | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/16) |
+| variant | 233 | Ætna, | Etna, | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/17) |
+| variant | 233 | conbustible | combustible | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/17) |
+| variant | 246 | sovran, | sovereign | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/17) |
+| variant | 247 | furthest | farthest | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/17) |
+| variant | 264 | me | we | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/18) |
+| variant | 282 | highth.” | height!” | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/19) |
+| variant | 304 | ever-arched | over-arched | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/19) |
+| variant | 325 | tilt | till | gutenberg:26 | [page](https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/20) |
+| variant | None | — | They heard, and were abashed, and up they sprung Upon the wing, as when men wont | gutenberg:26 | [page](https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+1&oldid=8897117) |
+
+## john-skelton/to-mistress-margaret-hussey (level 1, tier first-500)
+
+Copy-text: John Skelton, The Poetical Works of John Skelton, Volume 1 (of 2), ed. Alexander Dyce (1843)  
+Drafts: version 38
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | Mirry | Merry | gutenberg:66619 |  |
+| version | 2 | mydsomer flowre, Ientill | midsummer flower, Gentle | gutenberg:66619 |  |
+| version | 3 | fawcoun | falcon | gutenberg:66619 |  |
+| version | 4 | hawke | hawk | gutenberg:66619 |  |
+| version | 4 | towre; | tower: | gutenberg:66619 |  |
+| version | 5 | gladnes, Moche mirthe | gladness, Much mirth | gutenberg:66619 |  |
+| version | 6 | madnes, | madness, | gutenberg:66619 |  |
+| version | 7 | badnes, | badness; | gutenberg:66619 |  |
+| version | 8 | ioyously, | joyously, | gutenberg:66619 |  |
+| version | 9 | maydenly, | maidenly, | gutenberg:66619 |  |
+| version | 11 | demenyng | demeaning | gutenberg:66619 |  |
+| version | 12 | euery thynge, | every thing, | gutenberg:66619 |  |
+| version | 13 | passynge | passing | gutenberg:66619 |  |
+| version | 14 | endyght, | indite, | gutenberg:66619 |  |
+| version | 15 | suffyce | suffice | gutenberg:66619 |  |
+| version | 15 | wryght | write | gutenberg:66619 |  |
+| version | 16 | mirry Margarete, | Merry Margaret | gutenberg:66619 |  |
+| version | 17 | mydsomer flowre, Ientyll | midsummer flower, Gentle | gutenberg:66619 |  |
+| version | 18 | fawcoun | falcon | gutenberg:66619 |  |
+| version | 19 | hawke | hawk | gutenberg:66619 |  |
+| version | 19 | towre; | tower. | gutenberg:66619 |  |
+| version | 20 | pacient | patient | gutenberg:66619 |  |
+| version | 20 | as styll, | still | gutenberg:66619 |  |
+| version | 21 | wyll, | will | gutenberg:66619 |  |
+| version | 22 | fayre | fair | gutenberg:66619 |  |
+| version | 23 | Colyaunder, Swete pomaunder, | Coliander, Sweet pomander, | gutenberg:66619 |  |
+| version | 25 | cassaunder; Stedfast | Cassander; Steadfast | gutenberg:66619 |  |
+| version | 27 | Wele | Well | gutenberg:66619 |  |
+| version | 27 | wele | well | gutenberg:66619 |  |
+| version | 29 | Erst | Ere | gutenberg:66619 |  |
+| version | 29 | fynde | find | gutenberg:66619 |  |
+| version | 30 | corteise, | courteous, | gutenberg:66619 |  |
+| version | 30 | kynde | kind | gutenberg:66619 |  |
+| version | 31 | mirry Margarete, | merry Margaret, | gutenberg:66619 |  |
+| version | 32 | midsomer flowre, Ientyll | midsummer flower, Gentle | gutenberg:66619 |  |
+| version | 33 | fawcoun | falcon | gutenberg:66619 |  |
+| version | 34 | hawke | hawk | gutenberg:66619 |  |
+| version | 34 | towre. | tower. | gutenberg:66619 |  |
+
+## john-skelton/to-mistress-margery-wentworth (level 1, tier standard)
+
+Copy-text: John Skelton, The Poetical Works of John Skelton, Volume 1 (of 2), ed. Alexander Dyce (1843)  
+Drafts: version 18
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 1 | ientyll, | gentle, | gutenberg:66619 |  |
+| version | 2 | flowre | flower | gutenberg:66619 |  |
+| version | 2 | goodlyhede, Enbrowdred | goodlihead, Embroidered | gutenberg:66619 |  |
+| version | 3 | mantill | mantle | gutenberg:66619 |  |
+| version | 4 | maydenhede. | maidenhead. | gutenberg:66619 |  |
+| version | 6 | deuyne, | divine, | gutenberg:66619 |  |
+| version | 7 | praty | pretty | gutenberg:66619 |  |
+| version | 8 | columbyne. With margerain iantill, The flowre of goodlyhede, Enbrawderyd the man | columbine. Benign, courteous, | gutenberg:66619 |  |
+| version | 13 | meke, | meek, | gutenberg:66619 |  |
+| version | 14 | deuysid; | devised; | gutenberg:66619 |  |
+| version | 15 | seke, | seek, | gutenberg:66619 |  |
+| version | 16 | vertus | virtues | gutenberg:66619 |  |
+| version | 16 | comprysid. | comprised. | gutenberg:66619 |  |
+| version | 17 | iantill, | gentle, | gutenberg:66619 |  |
+| version | 18 | flowre | flower | gutenberg:66619 |  |
+| version | 18 | goodlyhede, Enbrawderid | goodlihead, Embroidered | gutenberg:66619 |  |
+| version | 19 | mantill | mantle | gutenberg:66619 |  |
+| version | 20 | yowr maydenhede. | your maidenhead. | gutenberg:66619 |  |
+
+## katharine-tynan/sheep-and-lambs (level 1, tier first-500)
+
+Copy-text: Katharine Tynan, Poems (London, Lawrence and Bullen, 1901)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 1 | evening, | morning, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115) |
+| variant | 7 | the | an | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115) |
+| variant | 17 | But | Rest | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems_Tynan.djvu/115) |
+
+## langston-hughes/dream-variations (level 1, tier standard)
+
+Copy-text: Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | “DREAM VARIATION” replaced with “DREAM VARIATIONS” | gutenberg:74745 | [page](https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FDream+Variation&oldid=14887764) |
+
+## langston-hughes/mother-to-son (level 1, tier standard)
+
+Copy-text: Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | a-climbin’ | a-cimbin’ | gutenberg:74745 | [page](https://en.wikisource.org/wiki/Page%3AThe_weary_blues_-_1926.djvu/114) |
+
+## michael-drayton/since-theres-no-help-come-let-us (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 14 | Fom | From | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/38) |
+
+## pauline-johnson/the-song-my-paddle-sings (level 1, tier first-500)
+
+Copy-text: E. Pauline Johnson, The White Wampum (1895)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | and | gutenberg:2621 |  |
+| variant | 15 | mountain | mountains | gutenberg:2621 |  |
+| variant | 19 | August is laughing across the sky, Laughing while paddle, canoe and I, Drift, dr | — | gutenberg:2621 |  |
+| variant | 44 | rapid, | rapids; | gutenberg:2621 |  |
+
+## percy-bysshe-shelley/hymn-of-pan (level 1, tier standard)
+
+Copy-text: Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 19 | the | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+
+## percy-bysshe-shelley/the-cloud (level 1, tier first-500)
+
+Copy-text: Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 43 | aëry | airy | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/625) |
+| variant | 71 | sphere-Are | Sphere-fire | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/626) |
+
+## percy-bysshe-shelley/the-indian-serenade (level 1, tier first-500)
+
+Copy-text: Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | And | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/605) |
+| variant | 23 | Oh! | O | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/605) |
+| variant | 23 | Oh! | O! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/605) |
+| variant | None | — | die | gutenberg:2620 | [page](https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FThe+Indian+Serenade&oldid=14032546) |
+| variant | None | — | close | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/605) |
+| variant | 23 | own | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/605) |
+
+## percy-bysshe-shelley/the-question (level 1, tier standard)
+
+Copy-text: Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)  
+Drafts: check-scan 12
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 7 | stieam, | stream, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 12 | oxslips; | oxlips; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 15 | Heaven’s collected | heaven-collected | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 40 | Oh! | O! | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FThe+Question&oldid=13995287) |
+| check-scan | 7 | stieam, | stream, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 12 | oxslips; | oxlips; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 15 | Heaven’s collected | heaven-collected | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 40 | Oh! | O! | gutenberg:19221 | [page](https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FThe+Question&oldid=13995287) |
+| check-scan | 7 | stieam, | stream, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 12 | oxslips; | oxlips; | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 15 | Heaven’s collected | heaven-collected | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/638) |
+| check-scan | 40 | Oh! | O! | gutenberg:2620 | [page](https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FThe+Question&oldid=13995287) |
+
+## reginald-heber/brightest-and-best-of-the-sons-of-the (level 1, tier first-500)
+
+Copy-text: A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 12 | and | or | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AA_Selection_of_Hymns_Used_in_the_Parish_Church%2C_and_the_Church_of_the_Holy_Trinity%2C_Ulverston%2C_Ed._by_R._Daniel.djvu/16) |
+| variant | None | — | Brightest and best of the Sons of the morning! Dawn on our darkness and lend us  | gutenberg:2619 | [page](https://en.wikisource.org/w/index.php?title=A+Selection+of+Hymns%2C+Used+in+the+Parish+Church%2C+and+the+Church+of+the+Holy+Trinity%2C+Ulverston%2FHymn+11&oldid=10473807) |
+
+## richard-lovelace/tell-me-not-sweet-i-am-unkind (level 2, tier first-500)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
 Drafts: variant 2
@@ -154,6 +3162,476 @@ Drafts: variant 2
 | variant | 10 | you | thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 | variant | 10 | you | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87) |
 
+## robert-browning/evelyn-hope (level 1, tier first-500)
+
+Copy-text: Robert Browning, Men and Women, vol. 1 (London, Chapman and Hall, 1855)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 8 | thro’ | through | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/29) |
+| variant | 23 | nought | naught | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/30) |
+| variant | 24 | nought | naught | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/30) |
+| variant | 31 | and | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/31) |
+
+## robert-browning/love-among-the-ruins (level 1, tier first-500)
+
+Copy-text: Robert Browning, Men and Women, vol. 1 (London, Chapman and Hall, 1855)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | thro’ | through | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/11) |
+
+## robert-browning/meeting-at-night (level 1, tier first-500)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 6 | i’ | in | gutenberg:2620 |  |
+| variant | 10 | spurt | spirt | gutenberg:2620 |  |
+| variant | 11 | thro’ | through | gutenberg:2620 |  |
+
+## robert-browning/two-in-the-campagna (level 1, tier standard)
+
+Copy-text: Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 24 | An | And | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_2_-_Browning_%281855%29.djvu/214) |
+| variant | 26 | there, | here, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_2_-_Browning_%281855%29.djvu/215) |
+
+## robert-burns/a-red-red-rose (level 2, tier first-500)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | thou | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289) |
+| variant | 5 | thou, | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289) |
+
+## robert-burns/afton-water (level 1, tier standard)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | thro’ | through | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/287) |
+| variant | 10 | clear, winding rills; | clear-winding rill; | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/287) |
+
+## robert-burns/auld-lang-syne (level 1, tier standard)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: version 19
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 5 | CHORUS. For auld lang syne, my dear, For auld lang syne, We’ll tak a cup o’ kind | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 10 | run | rin | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 12 | mony | monie | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 12 | foot | fit | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 14 | For auld, &c. | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 16 | From | Frae | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 19 | For auld, &c. | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 22 | guid willie-waught, | guid-willie waught | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 24 | For auld, &c. | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 29 | &c. | lang syne, my dear, For auld lang syne, We’ll tak a cup o’ kindness yet For auld | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 5 | CHORUS. | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 10 | run | rin | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 12 | mony | monie | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 12 | foot | fit | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 14 | For auld, &c. | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 16 | From | Frae | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 19 | For auld, &c. | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 24 | For auld, &c. | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+| version | 29 | For auld, &c. | — | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/315) |
+
+## robert-burns/john-anderson-my-jo (level 1, tier first-500)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: check-scan 2, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 6 | snaw; | snow; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274) |
+| variant | None | — | 497. jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow] pate. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274) |
+| check-scan | 6 | snaw; | snow; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274) |
+
+## robert-burns/mary-morison (level 1, tier first-500)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: check-scan 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 12 | or | nor | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325) |
+| check-scan | 12 | or | nor | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325) |
+| check-scan | 12 | or | nor | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325) |
+
+## robert-burns/to-mary-in-heaven (level 1, tier standard)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 23 | too, | soon, | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335) |
+| variant | 27 | deeper | stronger | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335) |
+| variant | 30 | blissful | — | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335) |
+| variant | None | — | blissful | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/335) |
+
+## robert-burns/ye-flowery-banks-o-bonie-doon (level 1, tier first-500)
+
+Copy-text: Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | Thou’lt | Thou’ll | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285) |
+| variant | 15 | love, | luve, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285) |
+| variant | 18 | Frae off | Upon a morn in June; And sae I flourish’d on the morn, And sae was pu’d or’ noon | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285) |
+| variant | 19 | And | But | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/285) |
+| variant | 20 | But | And | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FThe+Banks+o%27+Doon+%282%29&oldid=14229692) |
+
+## robert-frost/home-burial (level 2, tier standard)
+
+Copy-text: Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | to speak. | gutenberg:78327 |  |
+
+## robert-frost/the-death-of-the-hired-man (level 2, tier first-500)
+
+Copy-text: Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | it | gutenberg:78327 |  |
+
+## robert-henryson/robin-and-makyne (level 1, tier first-500)
+
+Copy-text: English and Scottish Ballads, Volume IV, ed. Francis James Child (1860)  
+Drafts: variant 22
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 1 | Robene | Robin | gutenberg:66619 |  |
+| variant | 2 | flok | flock | gutenberg:66619 |  |
+| variant | 4 | “Robene, thow | ‘Robin, thou | gutenberg:66619 |  |
+| variant | 5 | thé | thee | gutenberg:66619 |  |
+| variant | 6 | two | twa | gutenberg:66619 |  |
+| variant | 8 | Doutles bot | Doutless but | gutenberg:66619 |  |
+| variant | 9 | Robene | Robin | gutenberg:66619 |  |
+| variant | 9 | “Be | ‘By | gutenberg:66619 |  |
+| variant | 10 | lufe | luve | gutenberg:66619 |  |
+| variant | 11 | Bot | But | gutenberg:66619 |  |
+| variant | 12 | thay | they | gutenberg:66619 |  |
+| variant | 13 | hes | has | gutenberg:66619 |  |
+| variant | 13 | thé | thee | gutenberg:66619 |  |
+| variant | 14 | thow schaw; | thou shaw; | gutenberg:66619 |  |
+| variant | 15 | love, | luve, | gutenberg:66619 |  |
+| variant | 16 | Faine wald | Fain wad | gutenberg:66619 |  |
+| variant | 19 | kynd, courtas, | heynd, courtass, | gutenberg:66619 |  |
+| variant | 20 | fré. Sé | free: So | gutenberg:66619 |  |
+| variant | 21 | denger | danger | gutenberg:66619 |  |
+| variant | 21 | thé | thee | gutenberg:66619 |  |
+| variant | 23 | thé | thee | gutenberg:66619 |  |
+| variant | 25 | Robene answerit her agane: “I wait nocht quhat is luve, Bot I haif mervell in ce | — | gutenberg:66619 |  |
+
+## robert-herrick/the-mad-maids-song (level 1, tier standard)
+
+Copy-text: Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 15 | th’ave | they’ve | gutenberg:66619 |  |
+
+## robert-herrick/the-night-piece-to-julia (level 1, tier first-500)
+
+Copy-text: Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 6 | Will-o’-th’-Wisp | Will-o’-the-wisp | gutenberg:2620 |  |
+| check-scan | 6 | Will-o’-th’-Wisp | Will-o’-the-wisp | gutenberg:66619 |  |
+
+## robert-herrick/to-meadows (level 1, tier first-500)
+
+Copy-text: Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)  
+Drafts: variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | Y’ave | Ye’ve | gutenberg:2621 |  |
+| variant | 19 | Y’are | Ye’re | gutenberg:2621 |  |
+| variant | 9 | Y’ave | You’ve | gutenberg:66619 |  |
+| variant | 19 | Y’are | You’re | gutenberg:66619 |  |
+
+## robert-herrick/to-music-to-becalm-his-fever (level 1, tier standard)
+
+Copy-text: Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 23 | a | the | gutenberg:66619 |  |
+
+## robert-nichols/fulfilment (level 1, tier first-500)
+
+Copy-text: The Muse in Arms, ed. Edward Bolland Osborn (London, John Murray, 1917)  
+Drafts: version 26
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 2 | still | yet | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | None | — | grief, more | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 4 | more grief | — | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 8 | brothers | — | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 8 | and | brethren: | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 10 | and | — | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 11 | rude | rough | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 14 | black, | mouth | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 14 | mouth, | — | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 15 | Failing | Lessening | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 15 | held | — | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | None | — | clammed, | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 18 | still | yet | gutenberg:9546 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 2 | still | yet | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | None | — | grief, more | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 4 | more grief | — | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 8 | brothers | — | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 8 | and | brethren: | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 10 | and | — | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 11 | rude | rough | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 14 | black, | mouth | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 14 | mouth, | — | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 15 | Failing | Lessening | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 15 | held | — | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | None | — | clammed | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+| version | 18 | still | yet | gutenberg:8820 | [page](https://en.wikisource.org/wiki/Page%3AThe_Muse_in_Arms%2C_Osborn_%28ed%29%2C_1917.djvu/299) |
+
+## robert-southey/the-inchcape-rock (level 1, tier first-500)
+
+Copy-text: Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)  
+Drafts: variant 15
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | holy | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/183) |
+| variant | 19 | round, | around, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/183) |
+| variant | 22 | dark spot | darker speck | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184) |
+| variant | 36 | he | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184) |
+| variant | 40 | Won’t | Will not | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184) |
+| variant | 42 | sea | seas | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184) |
+| variant | 45 | o’erspread | o’erspreads | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/184) |
+| variant | 51 | brighter | lighter | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 53 | broken | breakers | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | None | — | yonder, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 54 | we | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 54 | near | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 56 | I | we | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 62 | curst | cursed | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+| variant | 66 | could the Rover | he seemed to | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/185) |
+
+## samuel-daniel/care-charmer-sleep (level 1, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | languish, | anguish, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/37) |
+
+## samuel-johnson/on-the-death-of-mr-robert-levet (level 1, tier first-500)
+
+Copy-text: Samuel Johnson, ed. Alice Meynell & G. K. Chesterton (London, Herbert and Daniel, 1911)  
+Drafts: variant 7
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | blast | blasts | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275) |
+| variant | 17 | caverns | cavern | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275) |
+| variant | 18 | ready help | useful care | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275) |
+| variant | 22 | gains | gain | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/275) |
+| variant | 28 | His | The | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276) |
+| variant | 33 | throbs of | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276) |
+| variant | None | — | throbbing | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASamuel_Johnson_%281911%29.djvu/276) |
+
+## samuel-taylor-coleridge/the-ancient-mariner (level 1, tier first-500)
+
+Copy-text: William Wordsworth, Lyrical Ballads, vol. I (London, Biggs and Co. Bristol, 1800)  
+Drafts: variant 25
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | feast, and detaineth one.] | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/207) |
+| variant | 3 | thy | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/207) |
+| variant | 4 | stoppest | stopp’st thou | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/207) |
+| variant | 9 | But still he holds the wedding guest There was a Ship, quoth he “Nay; if thou’st | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/207) |
+| variant | 14 | Quoth he, | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/208) |
+| variant | 15 | “Now get thee hence, thou | quoth he. ‘Hold off! unhand me, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/208) |
+| variant | 16 | “Or my Staff shall make thee skip. | Eftsoons his hand dropt he. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/208) |
+| variant | 22 | chuse | choose | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/208) |
+| variant | 40 | Minstralsy. | minstrelsy. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/209) |
+| variant | 42 | chuse | choose | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 45 | But | ‘And | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 45 | Northwind | Storm-blast | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 45 | more fierce, There came a Tempest | and he Was tyrannous and | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | None | — | He struck with his o’ertaking wings, And chased us south along. With sloping mas | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 47 | still for days and weeks Like Chaff | aye | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 48 | drove along. | fled. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | 53 | thro’ | through | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/210) |
+| variant | None | — | Like noises in | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | 60 | wild and ceaseless sound. | swound! | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | None | — | It ate | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | 65 | Mariners gave | food | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | 65 | biscuit-worms, | ne’er had eat, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | 68 | thro’. | through! | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/211) |
+| variant | 75 | thro’ | through | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/212) |
+| variant | 81 | The Sun now rose upon the right, Out of the Sea came he; Still hid in mist; and  | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALyrical_ballads%2C_Volume_1%2C_Wordsworth%2C_1800.djvu/213) |
+
+## sidney-lanier/the-marshes-of-glynn (level 1, tier first-500)
+
+Copy-text: Sidney Lanier, Hymns of the Marshes (New York, Charles Scribner's Sons, 1912)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 10 | Glooms of the live-oaks, beautiful-braided and woven With intricate shades of th | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/77) |
+| variant | 24 | Of the dim sweet woods, of the dear dark woods, Of the heavenly woods and glades | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/77) |
+| variant | 38 | Affable live-oak, leaning low, | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/86) |
+| variant | 57 | Sinuous southward and sinuous northward the shimmering band Of the sand-beach fa | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/90) |
+| variant | 65 | A league and a league of marsh-grass, waist-high, broad in the blade, Green, and | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/93) |
+| variant | 81 | And the marsh is meshed with a million veins, That like as with rosy and silvery | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AHymns_of_the_Marshes.djvu/98) |
+
+## siegfried-sassoon/everyone-sang (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | April 1919. | gutenberg:45199 |  |
+
+## siegfried-sassoon/fight-to-a-finish (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | None | — | I heard the Yellow-Pressmen grunt and squeal; And with my trusty bombers turned  | gutenberg:8930 |  |
+| check-scan | None | — | I heard the Yellow-Pressmen grunt and squeal; And with my trusty bombers turned  | gutenberg:45199 |  |
+
+## siegfried-sassoon/repression-of-war-experience (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | None | — | You’re quiet and peaceful, summering safe at home; You’d never think there was a | gutenberg:8930 |  |
+| check-scan | None | — | You’re quiet and peaceful, summering safe at home; You’d never think there was a | gutenberg:45199 |  |
+
+## siegfried-sassoon/survivors (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | CRAIGLOCKART, Oct. 1917. | gutenberg:8930 |  |
+| variant | None | — | CRAIGLOCKHART, Oct. 1917. | gutenberg:45199 |  |
+
+## siegfried-sassoon/the-general (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | None | — | But he did for them both by his plan of attack. | gutenberg:8930 |  |
+| check-scan | None | — | But he did for them both by his plan of attack. | gutenberg:45199 |  |
+
+## siegfried-sassoon/to-any-dead-officer (level 1, tier standard)
+
+Copy-text: Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | Good-bye, old lad! Remember me to God, And tell Him that our Politicians swear T | gutenberg:8930 |  |
+| variant | None | — | Good-bye, old lad! Remember me to God,. And tell Him that our Politicians swear  | gutenberg:45199 |  |
+
+## t-s-eliot/gerontion (level 1, tier first-500)
+
+Copy-text: T. S. Eliot, Poems (New York, Alfred A. Knopf, 1920)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 4 | Here I am, an old man in a dry month, Being read to by a boy, waiting for rain.  | — | gutenberg:1567 | [page](https://en.wikisource.org/wiki/Page%3AT._S._Eliot_-_Poems%2C_1920.djvu/13) |
+
+## t-s-eliot/portrait-of-a-lady (level 1, tier first-500)
+
+Copy-text: T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 45 | who | should | gutenberg:1567 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/21) |
+| variant | None | — | quite | gutenberg:1567 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/25) |
+
+## t-s-eliot/rhapsody-on-a-windy-night (level 1, tier standard)
+
+Copy-text: T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)  
+Drafts: check-scan 4, variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | None | — | a | gutenberg:1459 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29) |
+| variant | None | — | the | gutenberg:1459 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29) |
+| check-scan | None | — | old | gutenberg:1459 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/31) |
+| check-scan | None | — | a | gutenberg:1567 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29) |
+| check-scan | None | — | old | gutenberg:1567 | [page](https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/31) |
+
+## t-s-eliot/the-waste-land (level 1, tier first-500)
+
+Copy-text: T. S. Eliot, The Waste Land (New York, Horace Liveright, 1922)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 1 | I. The Burial of the Dead | — | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/11) |
+| variant | 78 | II. A Game of Chess | — | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/19) |
+| variant | 163 | alright, | all right, | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/27) |
+| variant | 175 | III. The Fire Sermon | — | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/29) |
+| variant | 315 | IV. Death by Water | — | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/41) |
+| variant | 326 | V. What the Thunder Said | — | se:t-s-eliot_poetry | [page](https://en.wikisource.org/wiki/Page%3AThe_Wasteland.djvu/42) |
+
+## thomas-campion/there-is-a-garden-in-her-face (level 2, tier standard)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: version 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 4 | flow: | grow; | gutenberg:19221 |  |
+| version | 5 | which | that | gutenberg:19221 |  |
+| version | 11 | nor | no | gutenberg:19221 |  |
+| version | 16 | attempt | approach | gutenberg:19221 |  |
+| version | 17 | Those | These | gutenberg:19221 |  |
+
 ## thomas-carew/he-that-loves-a-rosy-cheek (level 2, tier standard)
 
 Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
@@ -162,4 +3640,501 @@ Drafts: variant 1
 | Category | Line | Copy-text | Witness | Witness source | Scan |
 |---|---|---|---|---|---|
 | variant | None | — | No tears, Celia, now shall win My resolved heart to return; I have searched thy  | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/90) |
+
+## thomas-gray/an-elegy-wrote-in-a-country-church-yard (level 1, tier first-500)
+
+Copy-text: Thomas Gray, An Elegy Wrote in a Country Church Yard (London, R. Dodsley, 1751)  
+Drafts: check-scan 32, variant 8
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 2 | winds | wind | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/5) |
+| variant | 11 | sacred | secret | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/5) |
+| check-scan | 20 | wake | rouse | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 22 | Houswife | housewife | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 27 | they | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 37 | Forgive, | Nor you, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| variant | 37 | th’ involuntary | impute to These the | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| variant | 38 | to these | o’er their Tomb | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 39 | thro’ | through | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 39 | Isle | aisle | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 47 | Reins | rod | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 48 | Extacy | ecstasy | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 87 | chearful | cheerful | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/9) |
+| variant | 92 | Awake, and faithful to her | E’en in our Ashes live their | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/9) |
+| check-scan | 96 | hidden | kindred | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 103 | wou’d | would | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 105 | frowning | smiling | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 106 | wou’d | would | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 114 | thro’ | through | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/11) |
+| check-scan | 117 | The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/11) |
+| check-scan | 2 | winds | wind | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/5) |
+| variant | 11 | sacred Bow’r, | secret bower, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/5) |
+| check-scan | 20 | wake | rouse | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 22 | Houswife | housewife | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 27 | they | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/6) |
+| check-scan | 37 | Forgive, | Nor you, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| variant | 37 | th’ involuntary | impute to these the | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| variant | 38 | to these | o’er their tomb | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 39 | thro’ | through | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 39 | Isle | aisle | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 47 | Reins | rod | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 48 | Extacy | ecstasy | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/7) |
+| check-scan | 87 | chearful | cheerful | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/9) |
+| variant | 92 | Awake, and faithful to her | E’en in our ashes live their | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/9) |
+| check-scan | 96 | hidden | kindred | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 103 | wou’d | would | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 105 | frowning | smiling | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 106 | wou’d | would | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/10) |
+| check-scan | 114 | thro’ | through | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/11) |
+| check-scan | 117 | The ΕΡΙΤΑΡΗ. Here rests his Head upon the Lap of Earth A Youth to Fortune and to | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3AAn_Elegy_wrote_in_a_Country_Church_Yard_-_Gray_%281751%2C_1st_edition%29.djvu/11) |
+
+## thomas-gray/hymn-to-adversity (level 1, tier standard)
+
+Copy-text: Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 25 | Wisdom in sable garb arrayed, Immersed in rapturous thought profound, | — | gutenberg:19221 |  |
+| variant | 36 | Nor | Not | gutenberg:19221 |  |
+| variant | 41 | oh | O | gutenberg:19221 |  |
+
+## thomas-gray/ode-on-a-distant-prospect-of-eton-college (level 1, tier first-500)
+
+Copy-text: Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 59 | murtherous | murderous | gutenberg:19221 |  |
+
+## thomas-gray/ode-on-the-spring (level 1, tier first-500)
+
+Copy-text: Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 9 | thro’ | through | gutenberg:19221 |  |
+| check-scan | 9 | thro’ | through | gutenberg:2621 |  |
+
+## thomas-gray/on-a-favourite-cat-drowned-in-a-tub (level 1, tier first-500)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 17 | Thro’ | Through | gutenberg:19221 |  |
+| check-scan | 17 | Thro’ | Through | gutenberg:2622 |  |
+
+## thomas-gray/the-bard (level 1, tier first-500)
+
+Copy-text: Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition  
+Drafts: variant 9
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | Though | Tho’ | gutenberg:19221 |  |
+| variant | 14 | his | — | gutenberg:19221 |  |
+| variant | 25 | oh | O | gutenberg:19221 |  |
+| variant | 34 | cloud-topped | cloud-topt | gutenberg:19221 |  |
+| variant | 55 | roofs | roof | gutenberg:19221 |  |
+| variant | 85 | havoc | havock | gutenberg:19221 |  |
+| variant | 88 | murther | murder | gutenberg:19221 |  |
+| variant | 101 | oh | O | gutenberg:19221 |  |
+| variant | 105 | oh! | O! | gutenberg:19221 |  |
+
+## thomas-gray/the-progress-of-poesy (level 1, tier first-500)
+
+Copy-text: Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition  
+Drafts: check-scan 6, variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 13 | Oh! | O | gutenberg:66619 |  |
+| check-scan | 59 | Chile’s | Chili’s | gutenberg:66619 |  |
+| check-scan | 82 | oh | O | gutenberg:66619 |  |
+| variant | 112 | Oh! | O | gutenberg:66619 |  |
+| check-scan | 13 | Oh! | O | gutenberg:19221 |  |
+| check-scan | 59 | Chile’s | Chili’s | gutenberg:19221 |  |
+| check-scan | 82 | oh | O | gutenberg:19221 |  |
+| variant | 112 | Oh! | O! | gutenberg:19221 |  |
+
+## thomas-pringle/afar-in-the-desert (level 1, tier first-500)
+
+Copy-text: A Treasury of South African Poetry and Verse, ed. Edward Heath Crouch (London, Walter Scott Publishing Company, 1907)  
+Drafts: variant 10
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 11 | by | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/175) |
+| variant | 18 | flowers | bowers | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/175) |
+| variant | 20 | by | of | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/175) |
+| variant | 34 | bondsman’s | bondman’s | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/176) |
+| variant | 40 | in | of | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/176) |
+| variant | 48 | forests | forest | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/176) |
+| variant | 58 | by | at | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/177) |
+| variant | 88 | Spreads, | Spread | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/177) |
+| variant | 88 | and | or | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/177) |
+| variant | 94 | a | his | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3AA_Treasury_of_South_African_Poetry.djvu/178) |
+
+## thomas-traherne/news (level 1, tier first-500)
+
+Copy-text: Thomas Traherne, The Poetical Works of Thomas Traherne, 1636?-1674, from the original manuscripts, ed. Bertram Dobell (1906)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | enflame | inflame, | gutenberg:66619 |  |
+| variant | 41 | nought | naught | gutenberg:66619 |  |
+
+## wallace-stevens/the-plot-against-the-giant (level 1, tier standard)
+
+Copy-text: Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 8 | Second Girl I shall run before him, Arching cloths besprinkled with colors As sm | — | gutenberg:78743 | [page](https://en.wikisource.org/wiki/Page%3AHarmonium_-_Wallace_Stevens.djvu/18) |
+
+## walter-de-la-mare/the-fool-rings-his-bells (level 1, tier first-500)
+
+Copy-text: Georgian Poetry 1916-1917, ed. Edward Howard Marsh (1918)  
+Drafts: variant 13
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 7 | Aye, | Ay, | gutenberg:8820 |  |
+| variant | 8 | time’s | tune’s | gutenberg:8820 |  |
+| variant | None | — | have | gutenberg:8820 |  |
+| variant | 11 | have | — | gutenberg:8820 |  |
+| variant | 14 | the | my | gutenberg:8820 |  |
+| variant | 19 | mire | mud | gutenberg:8820 |  |
+| variant | 20 | and spouting fire, | — | gutenberg:8820 |  |
+| variant | 43 | the | their | gutenberg:8820 |  |
+| variant | None | — | a | gutenberg:8820 |  |
+| variant | 59 | clear | dear | gutenberg:8820 |  |
+| variant | 62 | Death | he | gutenberg:8820 |  |
+| variant | 63 | Mayhap I have | Old Bones; I’ve | gutenberg:8820 |  |
+| variant | 64 | Aye, | Ay, | gutenberg:8820 |  |
+
+## walter-scott/lochinvar (level 1, tier standard)
+
+Copy-text: Walter Scott, Marmion, ed. Thomas Bayne (Oxford, Clarendon Press, 1889)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 3 | weapons | weapon | gutenberg:2620 | [page](https://en.wikisource.org/w/index.php?title=Marmion%2FCanto+Fifth&oldid=15220818) |
+| variant | 29 | ere | era | gutenberg:2620 | [page](https://en.wikisource.org/wiki/Page%3AMarmion_-_Walter_Scott_%28ed._Bayne%2C_1889%29.pdf/155) |
+
+## wilfred-owen/exposure (level 1, tier standard)
+
+Copy-text: Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 21 | fingering | lingering | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/38) |
+| variant | 36 | this | His | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/39) |
+| variant | None | — | and | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/39) |
+
+## wilfred-owen/spring-offensive (level 1, tier standard)
+
+Copy-text: Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 9 | And | For | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40) |
+| variant | 10 | an | the | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40) |
+| variant | 19 | thrills | thrilled | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40) |
+| variant | None | — | they | gutenberg:1034 | [page](https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSpring+Offensive&oldid=3740825) |
+| variant | 46 | they | — | gutenberg:1034 | [page](https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSpring+Offensive&oldid=3740825) |
+
+## wilfred-owen/the-sentry (level 1, tier standard)
+
+Copy-text: Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)  
+Drafts: variant 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 5 | waist-high and | waist high, that | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36) |
+| variant | 8 | from | of | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36) |
+| variant | 15 | sploshing | splashing | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36) |
+| variant | 18 | dead, | killed, | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36) |
+| variant | 22 | they’d | he’d | gutenberg:1034 | [page](https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/36) |
+
+## william-barnes/the-wife-a-lost (level 1, tier first-500)
+
+Copy-text: William Barnes, Poems of Rural Life in the Dorset Dialect (1903)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 12 | Drough | Droo | gutenberg:66619 |  |
+| variant | 16 | home. | hwome. | gutenberg:66619 |  |
+
+## william-blake/holy-thursday-songs-of-innocence (level 1, tier first-500)
+
+Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 2 | The | Came | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/19) |
+| variant | 3 | Grey-headed | Gray-headed | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/19) |
+| variant | 5 | O | Oh | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/19) |
+
+## william-blake/night (level 1, tier first-500)
+
+Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
+Drafts: check-scan 8
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 9 | groves, | grove, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 11 | moves | move | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 16 | And | On | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 39 | Is | Are | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/21) |
+| check-scan | 9 | groves, | grove, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 11 | moves | move | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 16 | And | On | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20) |
+| check-scan | 39 | Is | Are | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/21) |
+
+## william-blake/nurses-song-songs-of-innocence (level 1, tier first-500)
+
+Copy-text: William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | the | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/24) |
+
+## william-blake/sleep-sleep-beauty-bright (level 1, tier first-500)
+
+Copy-text: Alexander Gilchrist, William Blake,, Life of William Blake (2nd edition, 1880), vol. 2, ed. Anne Gilchrist, D G Rossetti, et al. (London, MacMillan & Co., Ltd., 1880)  
+Drafts: check-scan 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 13 | Oh | O | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ALife_of_William_Blake_2%2C_Gilchrist.djvu/95) |
+| check-scan | 16 | light | night | gutenberg:66619 | [page](https://en.wikisource.org/w/index.php?title=Life+of+William+Blake+%281880%29%2C+Volume+2%2FSongs+of+Innocence+and+Songs+of+Experience&oldid=13302073) |
+| check-scan | 13 | Oh | O | gutenberg:2619 | [page](https://en.wikisource.org/wiki/Page%3ALife_of_William_Blake_2%2C_Gilchrist.djvu/95) |
+| check-scan | 16 | light | night | gutenberg:2619 | [page](https://en.wikisource.org/w/index.php?title=Life+of+William+Blake+%281880%29%2C+Volume+2%2FSongs+of+Innocence+and+Songs+of+Experience&oldid=13302073) |
+
+## william-butler-yeats/when-you-are-old (level 1, tier standard)
+
+Copy-text: W. B. Yeats, Poems (Every Irishman's Library; the date is the latest year on the title-page list)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 6 | will | with | gutenberg:66619 |  |
+| check-scan | 6 | will | with | gutenberg:2620 |  |
+
+## william-drummond-of-hawthornden/the-last-and-greatest-herald-of-heavens (level 3, tier first-500)
+
+Copy-text: The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | than man | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/56) |
+
+## william-morris/the-nymphs-song-to-hylas (level 1, tier standard)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: variant 6
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 13 | place | close | gutenberg:2620 |  |
+| variant | 16 | The | Dark | gutenberg:2620 |  |
+| variant | 16 | flowers ne’er fed the | heath-bloom feeds no | gutenberg:2620 |  |
+| variant | 17 | The | Dark | gutenberg:2620 |  |
+| variant | 18 | Still beaten | Tormented | gutenberg:2620 |  |
+| variant | 23 | That maketh me | Whereby I grow | gutenberg:2620 |  |
+
+## william-shakespeare/come-away-come-away-death (level 1, tier standard)
+
+Copy-text: The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 12 | corse, | corpse, | gutenberg:19221 |  |
+| variant | 12 | be | — | gutenberg:19221 |  |
+
+## william-shakespeare/come-unto-these-yellow-sands (level 1, tier standard)
+
+Copy-text: William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)  
+Drafts: version 5
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 3 | Curtsied | Court’sied | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30) |
+| version | 8 | Burthen dispersedly: | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30) |
+| version | 9 | Ari | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30) |
+| version | 10 | Burthen dispersedly: | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30) |
+| version | 11 | Ari | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30) |
+
+## william-shakespeare/full-fathom-five (level 1, tier first-500)
+
+Copy-text: William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)  
+Drafts: variant 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 8 | Burthen: ‘Ding-dong!’ | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/31) |
+| variant | 8 | Burthen: | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/31) |
+
+## william-shakespeare/sonnet-130 (level 1, tier first-500)
+
+Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | Poor soul, the centre of my sinful earth, Pressed by these rebel powers that the | gutenberg:2620 |  |
+
+## william-shakespeare/sonnet-60 (level 2, tier first-500)
+
+Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | None | — | No longer mourn for me when I am dead, Than you shall hear the surly, sullen bel | gutenberg:2620 |  |
+
+## william-shakespeare/sonnet-65 (level 1, tier standard)
+
+Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 6 | wrackful | wreckful | gutenberg:19221 |  |
+
+## william-shakespeare/the-phoenix-and-the-turtle (level 1, tier first-500)
+
+Copy-text: The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition  
+Drafts: variant 1
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 53 | Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in ci | — | gutenberg:66619 |  |
+
+## william-shakespeare/when-icicles-hang-by-the-wall (level 1, tier first-500)
+
+Copy-text: Anonymous, Taste Life's Glad Moments (Edinburgh, 1823)  
+Drafts: version 15
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| version | 5 | nipt, | nipp’d, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 7 | Tu-whit to-whoo, | To-whit! To-who! | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 12 | Marion’s | Marian’s | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 13 | Then | When | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 14 | And | Then | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 15 | tu-whoo, | To-who! | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 16 | heel | keel | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | None | — | Tuwhoo! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 7 | to-whoo, | Tuwhoo! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 9 | aloud | around | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 12 | Marion’s | Marian’s | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 13 | Then | When | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 14 | And | Then | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 15 | To-whit | Tuwhoo! Tuwhit! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+| version | 16 | heel | keel | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3ATaste_life%27s_glad_moments_%281%29.pdf/8) |
+
+## william-wordsworth/ode-to-duty (level 1, tier first-500)
+
+Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)  
+Drafts: check-scan 18, variant 7
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 8 | From | And calm’st the weary | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/82) |
+| check-scan | 8 | and from despair; a glorious ministry. | of frail humanity! | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/82) |
+| variant | 15 | May joy be theirs while life shall last! And Thou, | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | None | — | through confidence misplaced | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 16 | should totter, teach | fail, thy saving arms, dread Power! around | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 16 | to stand fast! | cast. | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 21 | bless’d are | — | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| variant | 21 | who in the main This faith, | a blissful course may hold | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 29 | Resolved that nothing e’er should press Upon | And oft, when in | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| check-scan | 30 | present happiness, | heart was heard Thy timely mandate, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| check-scan | 31 | shoved unwelcome tasks away; | deferr’d The task, in smoother walks to stray; | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| variant | 60 | Oh! | O, | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/86) |
+| check-scan | 8 | From | And calm’st the weary | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/82) |
+| check-scan | 8 | and from despair; a glorious ministry. | of frail humanity! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/82) |
+| variant | 15 | May joy be theirs while life shall last! And Thou, | Oh! | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | None | — | through confidence misplaced | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 16 | should totter, teach | fail, thy saving arms, dread Power! around | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 16 | to stand fast! | cast. | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 21 | bless’d are | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| variant | None | — | a blissful course may hold Ev’n now | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| variant | 21 | in the main This faith, even now, do entertain: | not unwisely bold, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/83) |
+| check-scan | 29 | Resolved that nothing e’er should press Upon | And oft, when in | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| check-scan | 30 | present happiness, | heart was heard Thy timely mandate, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| check-scan | 31 | shoved unwelcome tasks away; | deferr’d The task, in smoother walks to stray; | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/84) |
+| variant | 60 | Oh! | O | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/86) |
+
+## william-wordsworth/on-the-extinction-of-the-venetian-republic (level 1, tier first-500)
+
+Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 12 | bath | hath | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/144) |
+| check-scan | 12 | bath | hath | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/144) |
+
+## william-wordsworth/the-world-is-too-much-with-us-late (level 1, tier first-500)
+
+Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)  
+Drafts: check-scan 2
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | 13 | coming | rising | gutenberg:66619 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/134) |
+| check-scan | 13 | coming | rising | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/134) |
+
+## william-wordsworth/to-a-highland-girl (level 1, tier standard)
+
+Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)  
+Drafts: variant 3
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| variant | 15 | Yet, dream and | But, O fair Creature! in the light Of common day, so heavenly bright, I bless Th | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/36) |
+| variant | 33 | Sweet looks, | Soft smiles, | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/37) |
+| variant | 63 | recompence. | recompense. | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/38) |
+
+## william-wordsworth/to-the-cuckoo (level 1, tier standard)
+
+Copy-text: William Wordsworth, Poems, In Two Volumes, vol. Volume 2 (London, Longman, Hurst, Rees, and Orme, 1807)  
+Drafts: check-scan 12, variant 4
+
+| Category | Line | Copy-text | Witness | Witness source | Scan |
+|---|---|---|---|---|---|
+| check-scan | None | — | Thy twofold shout | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| check-scan | 6 | thy restless shout: | — | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| variant | 8 | About, | At once far off | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| check-scan | 8 | all about! | near. Though babbling only | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| variant | 9 | me, no Babbler with a tale | the vale | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 11 | tellest, Cuckoo! in the vale | bringest unto me a tale | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 13 | Barling | darling | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 23 | wort | wert | gutenberg:19221 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | None | — | Thy twofold shout | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| check-scan | 6 | thy restless shout: | — | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| variant | 8 | About, | At once far off, | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| check-scan | 8 | all about! | near. Though babbling only | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/69) |
+| variant | 9 | me, no Babbler with a tale | the Vale | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 11 | tellest, Cuckoo! in the vale | bringest unto me a tale | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 13 | Barling | darling | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
+| check-scan | 23 | wort | wert | gutenberg:2621 | [page](https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume00word%29.pdf/70) |
 

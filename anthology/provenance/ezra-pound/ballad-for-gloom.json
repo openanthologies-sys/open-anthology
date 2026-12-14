@@ -9,7 +9,7 @@
   "retrieved": "2026-12-06",
   "excerpt": "sources/excerpts/ezra-pound/ballad-for-gloom.1.pg.txt",
   "source": "pg:65807",
-  "edition": "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920",
+  "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
   "edition_year": 1920,
   "edition_evidence": "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920",
   "family": "pg:65807",
@@ -44,7 +44,7 @@
      "witness": "a",
      "copy_text": "I have loved my God as maid to man—",
      "witness_text": "I have loved my God as a maid to man—",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:Whom->When",
@@ -54,7 +54,7 @@
      "witness": "When",
      "copy_text": "Whom God deigns not to overthrow",
      "witness_text": "When God deigns not to overthrow hath need of triple mail.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->Δωρια Be in me as the eternal moods of the bleak wind, and not As transient things are gaiety of flowers. Have me in the strong loneliness of sunless cliffs And of gray waters. Let the gods speak softly of us In days hereafter, the shadowy flowers of Orcus Remember thee.",
@@ -64,7 +64,7 @@
      "witness": "Δωρια Be in me as the eternal moods of the bleak wind, and not As transient things are gaiety of flowers. Have me in the strong loneliness of sunless cliffs And of gray waters. Let the gods speak softly of us In days hereafter, the shadowy flowers of Orcus Remember thee.",
      "copy_text": "hath need of triple mail.",
      "witness_text": "Δωρια",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -72,7 +72,53 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:58992#start=For%20God%2C%20our%20God%20is%20a%20gallant%20foe&end=Remember%20thee.",
+   "difference": "None:->a",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "a",
+   "copy_text": "I have loved my God as maid to man—",
+   "witness_text": "I have loved my God as a maid to man—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:58992#start=For%20God%2C%20our%20God%20is%20a%20gallant%20foe&end=Remember%20thee.",
+   "difference": "25:Whom->When",
+   "category": "variant",
+   "copy": "Whom",
+   "witness_reading": "When",
+   "copy_text": "Whom God deigns not to overthrow",
+   "witness_text": "When God deigns not to overthrow hath need of triple mail.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:58992#start=For%20God%2C%20our%20God%20is%20a%20gallant%20foe&end=Remember%20thee.",
+   "difference": "None:->Δωρια Be in me as the eternal moods of the bleak wind, and not As transient things are gaiety of flowers. Have me in the strong loneliness of sunless cliffs And of gray waters. Let the gods speak softly of us In days hereafter, the shadowy flowers of Orcus Remember thee.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Δωρια Be in me as the eternal moods of the bleak wind, and not As transient things are gaiety of flowers. Have me in the strong loneliness of sunless cliffs And of gray waters. Let the gods speak softly of us In days hereafter, the shadowy flowers of Orcus Remember thee.",
+   "copy_text": "hath need of triple mail.",
+   "witness_text": "Δωρια",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

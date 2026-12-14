@@ -1,0 +1,40 @@
+{
+ "poem": "t-s-eliot/the-hippopotamus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Eliot, 1920)/The Hippopotamus@14646065#start=Similiter%20et%20omnes%20revereantur%20Diaconos%2C%20ut%20mandatum%20Jesu%20Christi%3B%20et%20Episcopum%2C%20ut%20Jesum%20Christum%2C%20existentem%20filium%20Patris%3B%20Presbyteros%20autem%2C%20ut%20concilium%20Dei%20et%20conjunctionem%20Apostolorum.%20Sine%20his%20Ecclesia%20non%20vocatur%3B%20de%20quibus%20suadeo%20vos%20sic%20habeo.&end=Wrapt%20in%20the%20old%20miasmal%20mist.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14646065&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cc283a1b2d7d9d417f6d09d997d1938c2461f61f80a9ee4c90770f55de08416d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/t-s-eliot/the-hippopotamus.1.ws.html",
+  "source": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "edition": "T. S. Eliot, Poems (New York, Alfred A. Knopf, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)",
+  "family": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Hippopotamus",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:T. S. Eliot - Poems, 1920.djvu/27",
+   "Page:T. S. Eliot - Poems, 1920.djvu/28"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Eliot%2C+1920%29%2FThe+Hippopotamus&oldid=14646065"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

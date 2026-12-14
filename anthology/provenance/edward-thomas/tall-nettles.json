@@ -1,0 +1,59 @@
+{
+ "poem": "edward-thomas/tall-nettles",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/Tall Nettles@15826125#start=Tall%20nettles%20cover%20up%2C%20as%20they%20have%20done&end=Except%20to%20prove%20the%20sweetness%20of%20a%20shower.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15826125&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "77c50ce01429b51412dfae30955ad00393545d9e8f4d79ccc2243aa96f4bf281",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/tall-nettles.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Tall Nettles",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/49"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FTall+Nettles&oldid=15826125"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=TALL%20nettles%20cover%20up%2C%20as%20they%20have%20done&end=Except%20to%20prove%20the%20sweetness%20of%20a%20shower.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/tall-nettles.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    8,
+    8
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:22423",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

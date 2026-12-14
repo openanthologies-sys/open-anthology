@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/the-sweet-trinity",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:28744#start=Sir%20Walter%20Raleigh%20has%20built%20a%20ship%2C&end=_In%20their%20sailing%20in%20the%20Lowlands_.&occurrence=1",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/8/7/4/28744/28744-0.txt",
+  "sha256": "d9bfb5dd0216ae1d9ed9f1dfc28dec709b7b0c086e78608fd6d64ccc98d8b8d5",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-sweet-trinity.1.pg.txt",
+  "source": "pg:28744",
+  "edition": "Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)",
+  "edition_year": 1912,
+  "edition_evidence": "PG #28744 transcribed title page (line copied): London. MCMXII",
+  "family": "pg:28744",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Sweet Trinity",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

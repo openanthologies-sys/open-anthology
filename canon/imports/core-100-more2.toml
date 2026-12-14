@@ -19,7 +19,7 @@ tier = "core"
 [[poem]]
 poet = "anonymous"
 work_id = "anonymous/helen-of-kirconnell"
-copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@103-104#start=I%20wish%20I%20were%20where%20Helen%20lies&end=Since%20my%20Love%20died%20for%20me."
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@103-104#start=I%20wish%20I%20were%20where%20Helen%20lies%3B&end=Since%20my%20Love%20died%20for%20me."
 title = "Helen of Kirconnell"
 title_evidence = "the Oxford Book of English Verse (1900), no. 387 (PG #66619; canon/signals/pg66619-obev.csv)"
 slug = "i-wish-i-were-where-helen-lies"
@@ -28,6 +28,9 @@ tier = "core"
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
 # Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+basis_published = 1861
+basis_editor_died = 1897
+# basis: the copy-text edition (1861, Golden Treasury, Index page title-page fields); editor Francis Turner Palgrave died 1897 (wikidata:Q516497 P570)
 
 [[poem]]
 poet = "anonymous"
@@ -41,6 +44,9 @@ tier = "core"
 published = 1861
 pub_evidence = "by 1861: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu"
 # Wikisource Golden Treasury of English Songs and Lyrics.djvu (1861), page quality 3
+basis_published = 1861
+basis_editor_died = 1897
+# basis: the copy-text edition (1861, Golden Treasury, Index page title-page fields); editor Francis Turner Palgrave died 1897 (wikidata:Q516497 P570)
 
 [[poem]]
 poet = "robert-browning"
@@ -84,7 +90,7 @@ pub_evidence = "wikidata:Q3986048 P577"
 [[poem]]
 poet = "william-blake"
 work_id = "william-blake/the-lamb"
-copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Lamb@13310592#start=Little%20Lamb%20who%20made%20thee&end=Little%20Lamb%20God%20bless%20thee.&occurrence=2"
+copy = "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Lamb@13310592#start=Little%20Lamb%20who%20made%20thee&end=Little%20Lamb%20God%20bless%20thee.&occurrence=1"
 witnesses = ["gutenberg:2619#first=Little%20Lamb%2C%20who%20made%20thee%3F"]
 wikidata = "Q2062525"
 tier = "core"

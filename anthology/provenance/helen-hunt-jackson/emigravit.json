@@ -1,0 +1,37 @@
+{
+ "poem": "helen-hunt-jackson/emigravit",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Poems (Jackson)/Emigravit@14388486#start=ITH%20sails%20full%20set%2C%20the%20ship%20her%20anchor%20weighs.&end=But%20%22Emigrated%20to%20another%20star%21%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14388486&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fbaa0125759e6fee5cf937671bf2dcb502134205bf5838d9bc885c306a03c185",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/helen-hunt-jackson/emigravit.1.ws.html",
+  "source": "ws:Poems Jackson.djvu",
+  "edition": "Helen Hunt Jackson, Poems (Boston, Robert brothers, 1892)",
+  "edition_year": 1892,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_Jackson.djvu&oldid=14388671 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems Jackson.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Emigravit",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems Jackson.djvu/306"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Jackson%29%2FEmigravit&oldid=14388486"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

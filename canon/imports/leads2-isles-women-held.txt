@@ -1,0 +1,18 @@
+# Leads batch 2 (Wales, Ireland, Scotland; women by period): works held. One per entry: work id, what was tried, reason.
+
+walter-scott/lochinvar (excerpt of Marmion)
+  copy = wikisource:Marmion/Canto Fifth@15220818 (Bayne ed. 1889, page quality 3), chunks 335-382 (stanza XII, 48 lines), first_line_number 313
+  reason: the scan's margin line numbers ("315And save...", "360Have ye...") are left at the start of lines by the normalizer (pipeline fault). Imported at level 1, file removed. Re-import once the normalizer drops marginal numerals; locator and entry were correct otherwise. The standalone Wikisource page "Lochinvar" has no scan.
+
+## Wikisource pages found but with no proofread scan (page quality absent), so not used
+Elizabeth I: On Monsieur's Departure, The doubt of future foes. Anna Seward: December Morning, Monody on Major Andre. Mary Tighe: Addressed to My Brother, The Grave of a Poetess. Mary Wroth: A Crown of Sonnets (transcription, no Index). Hogg: Kilmeny, Kilmeny (Hogg), A Boy's Song (standalone). Sigourney: Indian Names (standalone; the 1834 scan page was used). Pearse: A Mother Speaks, The Rebel. Dorothy Wordsworth: Irregular Verses. Bogan: Women. K. L. Bates: America the Beautiful (1911 publication; page unscanned; look for a scan-backed copy).
+
+## Not on Wikisource and no Distributed Proofreaders PG text found
+Mangan (Dark Rosaleen, Siberia), Ferguson (Lament for Thomas Davis), Gore-Booth (Little Waves of Breffny), James Stephens, Marion Angus, Charles Murray (PG #51412 has no DP credit), Synge (PG #73189 no credit; Wikisource "Poems and Translations" not transcribed), Violet Jacob's Wild Geese and Tam i' the Kirk (PG #17933, no DP credit; two poems from Bonnie Joann, #69484, imported instead), H.D. Sea Rose (Wikisource has no Sea Garden page), Ledwidge Lament for Thomas MacDonagh (Wikisource page not transcribed; two other Ledwidge poems imported), Proud Maisie (no scan-backed page found), Thomas Davis/Colum Old Woman of the Roads (Dreams and Images page is a red link), Colum (US only).
+Not located: Wales cell (Ernest Rhys, Hemans's Welsh melodies; Dyer's Grongar Hill is already in the book), Daft Days (Wikisource page is Hew Ainslie's, not Fergusson's).
+
+## Women not reached or without a scan-backed text
+Whitney, Mary Sidney, Lanyer (Wikisource Salve Deus has no Cooke-ham page), Cavendish (Poems and Fancies pages are long and unindexed), More, Mary Robinson (no Wikisource pages found), Landon (only annual-gift-book pages, no scan checked), Webster, Michael Field, M. E. Coleridge (The Other Side of a Mirror is a red link; Poems (Mary Coleridge) pages are numbered "Poem N" and the title was not mapped), Piatt (Poems (Piatt) is a two-volume page, poem not located), Reese, Gilman (no Wikisource poem pages; PG #60481 no DP), Wickham, Cornford, Sitwell, Ridge, Taggard (Wikisource pages not checked for scans).
+
+## Typography fault noticed in imported text (not held)
+Small-capital first words are set in capitals ("SEATED one day at the Organ", "WITH sails full set", "I MUST not think of thee"): a-lost-chord, emigravit, renouncement. Drop-cap letters were restored correctly.

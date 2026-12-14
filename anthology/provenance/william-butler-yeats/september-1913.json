@@ -1,0 +1,30 @@
+{
+ "poem": "william-butler-yeats/september-1913",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:36865#start=What%20need%20you%2C%20being%20come%20to%20sense%2C&end=They%27re%20with%20O%27Leary%20in%20the%20grave.&title=SEPTEMBER%201913",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/6/8/6/36865/36865-8.txt",
+  "sha256": "16fd1085565b08dc9ce1d3d5f11d62bc3feace71c42dffa7b001109f40cba8a1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/september-1913.1.pg.txt",
+  "source": "pg:36865",
+  "edition": "W. B. Yeats, Responsibilities, and other poems (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #36865 transcribed title page (lines copied): Produced by Meredith Bach, David Garcia and the Online / Distributed Proofreading Team at https://www.pgdp.net (This / file was produced from images generously made available / by The Internet Archive/American Libraries.) / [Illustration: (front cover)] / RESPONSIBILITIES AND OTHER POEMS / [Illustration] / THE MACMILLAN COMPANY / NEW YORK · BOSTON · CHICAGO · DALLAS / ATLANTA · SAN FRANCISCO",
+  "family": "pg:36865",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach, David Garcia and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "September 1913",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach, David Garcia and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/humpty-dumpty",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:32415#start=Humpty%20dumpty%20sate%20on%20a%20wall%2C&end=Cannot%20place%20Humpty%20Dumpty%20as%20he%20was%20before.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/2/4/1/32415/32415-8.txt",
+  "sha256": "35acb8672614966fa4741ac315f1d032d2e548c4c564fa19a7c3831cecce0798",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/humpty-dumpty.1.pg.txt",
+  "source": "pg:32415",
+  "edition": "James Orchard Halliwell, The Nursery Rhymes of England, fifth edition (London and New York, Frederick Warne and Co., 1886)",
+  "edition_year": 1886,
+  "edition_evidence": "PG #32415 transcribed title page (line copied): 1886.",
+  "family": "pg:32415",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by David Edwards, Lesley Halamek and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "title": "Humpty dumpty sate on a wall",
+  "title_source": "first line"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by David Edwards, Lesley Halamek and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive)')",
+  "not level 2: no independent witness"
+ ]
+}

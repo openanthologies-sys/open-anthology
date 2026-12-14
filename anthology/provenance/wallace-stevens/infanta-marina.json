@@ -1,0 +1,38 @@
+{
+ "poem": "wallace-stevens/infanta-marina",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/Infanta Marina@13706796#start=Her%20terrace%20was%20the%20sand&end=And%20uttered%20their%20subsiding%20sound.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13706796&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a5228b3dd654a9e2b17e84adf468b308484a5562d49f33aa3ba274125b6ab414",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wallace-stevens/infanta-marina.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Infanta Marina",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/19"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FInfanta+Marina&oldid=13706796"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "katherine-mansfield/sanary",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:59276#start=Her%20little%20hot%20room%20looked%20over%20the%20bay&end=Lay%20on%20the%20air%2C%20but%20sweet--too%20sweet.&title=SANARY",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/9/2/7/59276/59276-0.txt",
+  "sha256": "4ad4c64755d9603aac512371a6e683d61e0eee037a42103b922c4bfe9b583eb6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/katherine-mansfield/sanary.1.pg.txt",
+  "source": "pg:59276",
+  "edition": "Katherine Mansfield, Poems (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #59276 transcribed title page (lines copied): Produced by Tim Lindell, Charlie Howard, and the Online / _First published 1923_",
+  "family": "pg:59276",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "Sanary",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "not level 2: no independent witness"
+ ]
+}

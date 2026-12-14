@@ -1,0 +1,30 @@
+{
+ "poem": "john-wilmot-2nd-earl-of-rochester/upon-nothing",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:44891#start=_Nothing%21_%20thou%20elder%20Brother%20ev%27n%20to%20Shade%2C&end=Flow%20swiftly%20into%20thee%2C%20and%20in%20thee%20ever%20end.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/4/8/9/44891/44891-0.txt",
+  "sha256": "9e38431ef51670d13629b1c74d5ccdc2a229dcbf421b5d74b85eb08f1f56f13d",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/john-wilmot-2nd-earl-of-rochester/upon-nothing.1.pg.txt",
+  "source": "pg:44891",
+  "edition": "John Wilmot Rochester, The Works of the Right Honourable John, Earl of Rochester Consisting of Satires, Songs, Translations, and other Occasional Poems (1718)",
+  "edition_year": 1718,
+  "edition_evidence": "PG #44891 transcribed title page (lines copied): Transcriber's Note: / _Westminster_. 1718. Price 1 _s._",
+  "family": "pg:44891",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Mark C. Orton, Paul Clark and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from scanned images of public domain material from the Google Print project.) [credit in the superseded file old/44891-8.txt]')",
+  "title": "Nothing! thou elder Brother ev’n to Shade",
+  "title_source": "first line"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Mark C. Orton, Paul Clark and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from scanned images of public domain material from the Google Print project.) [credit in the superseded file old/44891-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

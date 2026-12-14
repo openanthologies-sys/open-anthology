@@ -1,0 +1,40 @@
+{
+ "poem": "charlotte-mew/the-farmers-bride",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:The Farmer's Bride/The Farmer's Bride@11642682#start=THREE%20Summers%20since%20I%20chose%20a%20maid%2C&end=The%20brown%20of%20her%E2%80%94her%20eyes%2C%20her%20hair%2C%20her%20hair%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11642682&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7f6cc6e55f33d774d774e45f862b9ff6c21de397b6fdeb551ae0a9fdcc108352",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charlotte-mew/the-farmers-bride.1.ws.html",
+  "source": "ws:The Farmer's Bride (New Edition).djvu",
+  "edition": "Charlotte Mew, The Farmer's Bride (London, The Poetry Bookshop, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Farmer's_Bride_(New_Edition).djvu&oldid=11919677 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Farmer's Bride (New Edition).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Farmer’s Bride",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:The Farmer's Bride (New Edition).djvu/15",
+   "Page:The Farmer's Bride (New Edition).djvu/16"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Farmer%27s+Bride%2FThe+Farmer%27s+Bride&oldid=11642682"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "poem": "robert-herrick/to-the-willow-tree",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Thou%20art%20to%20all%20lost%20love%20the%20best%2C&end=Come%20to%20weep%20out%20the%20night.&title=262.%20TO%20THE%20WILLOW-TREE.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/to-the-willow-tree.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "To the Willow-tree",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=Thou%20art%20to%20all%20lost%20love%20the%20best%2C&end=Come%20to%20weep%20out%20the%20night.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-herrick/to-the-willow-tree.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:distres’t,->distressed,",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "distres’t,",
+     "witness": "distressed,",
+     "copy_text": "Wherewith young men and maids distres’t,",
+     "witness_text": "Wherewith young men and maids distressed,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:66619#start=Thou%20art%20to%20all%20lost%20love%20the%20best%2C&end=Come%20to%20weep%20out%20the%20night.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/to-the-willow-tree.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=Thou%20art%20to%20all%20lost%20love%20the%20best%2C&end=Come%20to%20weep%20out%20the%20night.",
+   "difference": "3:distres’t,->distressed,",
+   "category": "supported",
+   "copy": "distres’t,",
+   "witness_reading": "distressed,",
+   "copy_text": "Wherewith young men and maids distres’t,",
+   "witness_text": "Wherewith young men and maids distressed,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "level 2: agrees with pg:2621, pg:66619"
+ ]
+}

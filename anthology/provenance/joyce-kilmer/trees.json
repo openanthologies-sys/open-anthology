@@ -1,6 +1,6 @@
 {
  "poem": "joyce-kilmer/trees",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Trees and Other Poems/Trees@7353427#start=I%20THINK%20that%20I%20shall%20never%20see&end=But%20only%20God%20can%20make%20a%20tree.",
   "format": "ws-html",
@@ -32,15 +32,15 @@
    "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
    "excerpt": "sources/excerpts/joyce-kilmer/trees.2.pg.txt",
    "source": "pg:65807",
-   "edition": "",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
    "family": "pg:65807",
    "independent": true,
    "lines": [
     12,
     12
    ],
-   "identical_lines": 10,
-   "accidental_lines": 2,
+   "identical_lines": 11,
+   "accidental_lines": 1,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true
@@ -59,8 +59,8 @@
     12,
     12
    ],
-   "identical_lines": 8,
-   "accidental_lines": 4,
+   "identical_lines": 9,
+   "accidental_lines": 3,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true

@@ -336,21 +336,21 @@ family = "ws:Song book (3).pdf"
 # PG editions pointed for the Core 100 (canon/imports/core-100-located-editions.toml)
 
 [source."pg:9413"]
-edition = "THE POETICAL WORKS OF ALEXANDER POPE VOL. I. With Memoir, Critical Dissertation, and Explanatory Notes by THE REV. GEORGE GILFILLAN M.DCCC.LVI."
+edition = "Alexander Pope, The Poetical Works of Alexander Pope, Volume 1 (1856)"
 edition_year = 1856
 evidence = "PG #9413 transcribed title page (lines copied): THE POETICAL WORKS OF ALEXANDER POPE / VOL. I. / With Memoir, Critical Dissertation, and Explanatory Notes / by THE REV. GEORGE GILFILLAN / M.DCCC.LVI."
 family = "pg:9413"
 proofread = "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, David King, and Project Gutenberg Distributed Proofreaders')"
 
 [source."pg:58803"]
-edition = "THE WITCH-MAID & OTHER VERSES DOROTHEA MACKELLAR 1914 LONDON AND TORONTO J. M. DENT & SONS LTD. NEW YORK: E. P. DUTTON & CO."
+edition = "Dorothea Mackellar, The Witch-Maid, & Other Verses (1914)"
 edition_year = 1914
 evidence = "PG #58803 transcribed title page (lines copied): THE WITCH-MAID / & / OTHER VERSES / DOROTHEA MACKELLAR / 1914 / LONDON AND TORONTO / J. M. DENT & SONS LTD. / NEW YORK: E. P. DUTTON _&_ CO."
 family = "pg:58803"
 proofread = "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available b')"
 
 [source."pg:17192"]
-edition = "THE RAVEN BY EDGAR ALLAN POE ILLUSTRATED BY GUSTAVE DORÉ [Illustration] WITH COMMENT BY EDMUND C. STEDMAN NEW YORK HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE 1884"
+edition = "Edgar Allan Poe, The Raven (1884)"
 edition_year = 1884
 evidence = "PG #17192 transcribed title page (lines copied): THE RAVEN / BY / EDGAR ALLAN POE / ILLUSTRATED / BY GUSTAVE DORÉ / [Illustration] / WITH COMMENT BY EDMUND C. STEDMAN / NEW YORK / HARPER & BROTHERS, PUBLISHERS, FRANKLIN SQUARE / 1884"
 family = "pg:17192"
@@ -371,7 +371,7 @@ family = "pg:23684"
 proofread = "Distributed Proofreaders (PG file credits: 'prepared by Jonathan Ingram, Lisa Reigel, and the Project Gutenberg Online Distributed Proofreading Team (https://www.pgdp.net)')"
 
 [source."pg:31706"]
-edition = "The Academy Series of English Classics MILTON MINOR POEMS L'Allegro Il Penseroso Comus Arcades On the Nativity Lycidas On Shakespeare At a Solemn Music Sonnets WITH INTRODUCTION AND NOTES BY SAMUEL THURBER ALLYN AND BACON Boston and Chicago COPYRIGHT, 1901, BY SAMUEL THURBER."
+edition = "John Milton, Milton: Minor Poems, ed. Samuel Thurber (1901)"
 edition_year = 1901
 evidence = "PG #31706 transcribed title page (lines copied): The Academy Series of English Classics / _MILTON_ / MINOR POEMS / L'Allegro Il Penseroso Comus / Arcades On the Nativity Lycidas / On Shakespeare At a Solemn Music Sonnets / WITH INTRODUCTION AND NOTES / BY / SAMUEL THURBER / ALLYN AND BACON / _Boston and Chicago_ / COPYRIGHT, 1901, / BY SAMUEL THURBER."
 family = "pg:31706"
@@ -385,35 +385,35 @@ family = "pg:27739"
 proofread = "Distributed Proofreaders (PG file credits: 'prepared by Clare Boothby, Carla Foust, J. C. Byers, and the Project Gutenberg Online Distributed Proofreading Team (http://www.pgdp.net)')"
 
 [source."pg:18338"]
-edition = "THE COMPLETE POEMS OF PAUL LAURENCE DUNBAR WITH THE INTRODUCTION TO \"LYRICS OF LOWLY LIFE\" BY W. D. HOWELLS NEW YORK DODD, MEAD AND COMPANY 1922"
+edition = "Paul Laurence Dunbar, The Complete Poems of Paul Laurence Dunbar (1922)"
 edition_year = 1922
 evidence = "PG #18338 transcribed title page (lines copied): THE COMPLETE POEMS / OF / PAUL LAURENCE DUNBAR / WITH THE INTRODUCTION TO / \"LYRICS OF LOWLY LIFE\" / BY / W. D. HOWELLS / NEW YORK / DODD, MEAD AND COMPANY / 1922"
 family = "pg:18338"
 proofread = "Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')"
 
 [source."pg:18500"]
-edition = "THE COMPLETE WORKS OF ROBERT BURNS: CONTAINING HIS POEMS, SONGS, AND CORRESPONDENCE. WITH A NEW LIFE OF THE POET, AND NOTICES, CRITICAL AND BIOGRAPHICAL, BY ALLAN CUNNINGHAM. ELEGANTLY ILLUSTRATED. BOSTON: PHILLIPS, SAMPSON, AND COMPANY. NEW YORK: J.C. DERBY. 1855"
+edition = "Robert Burns and Allan Cunningham, The Complete Works of Robert Burns: Containing his Poems, Songs, and Correspondence. With a New Life of the Poet, and Notices, Critical and Biographical by Allan Cunningham (1855)"
 edition_year = 1855
 evidence = "PG #18500 transcribed title page (lines copied): THE / COMPLETE WORKS / OF / ROBERT BURNS: / CONTAINING HIS / POEMS, SONGS, AND CORRESPONDENCE. / WITH / A NEW LIFE OF THE POET, / AND / NOTICES, CRITICAL AND BIOGRAPHICAL, / BY ALLAN CUNNINGHAM. / ELEGANTLY ILLUSTRATED. / BOSTON: / PHILLIPS, SAMPSON, AND COMPANY. / NEW YORK: J.C. DERBY. / 1855"
 family = "pg:18500"
 proofread = "Distributed Proofreaders (PG file credits: 'Produced by Marilynda Fraser-Cunliffe, Sankar Viswanathan, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was made using scans o')"
 
 [source."pg:58611"]
-edition = "NEW HAMPSHIRE A POEM WITH NOTES AND GRACE NOTES BY ROBERT FROST WITH WOODCUTS BY J. J. LANKES PUBLISHED BY HENRY HOLT & COMPANY : NEW YORK : MCMXXIII Copyright, 1923"
+edition = "Robert Frost, New Hampshire, A Poem; with Notes and Grace Notes (1923)"
 edition_year = 1923
 evidence = "PG #58611 transcribed title page (lines copied): NEW HAMPSHIRE / A POEM WITH NOTES / AND GRACE NOTES BY / ROBERT FROST / WITH WOODCUTS / BY J. J. LANKES / PUBLISHED BY / HENRY HOLT / & COMPANY : NEW / YORK : MCMXXIII / Copyright, 1923"
 family = "pg:58611"
 proofread = "Distributed Proofreaders (PG file credits: 'Produced by Al Haines, Mark Akrigg, Stephen Hutcheson & the online Distributed Proofreaders Canada team at http://www.pgdpcanada.net')"
 
 [source."pg:29090"]
-edition = "THE COMPLETE POETICAL WORKS OF SAMUEL TAYLOR COLERIDGE INCLUDING POEMS AND VERSIONS OF POEMS NOW PUBLISHED FOR THE FIRST TIME EDITED WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES BY ERNEST HARTLEY COLERIDGE M.A., HON. F.R.S.L. IN TWO VOLUMES VOL. I: POEMS [Illustration] OXFORD AT THE CLARENDON PRESS 1912"
+edition = "Samuel Taylor Coleridge, The Complete Poetical Works of Samuel Taylor Coleridge. Vol 1 and 2, ed. Ernest Hartley Coleridge (1912)"
 edition_year = 1912
 evidence = "PG #29090 transcribed title page (lines copied): THE / COMPLETE POETICAL WORKS / OF / SAMUEL TAYLOR COLERIDGE / INCLUDING / POEMS AND VERSIONS OF POEMS NOW / PUBLISHED FOR THE FIRST TIME / EDITED / WITH TEXTUAL AND BIBLIOGRAPHICAL NOTES / BY / ERNEST HARTLEY COLERIDGE / M.A., HON. F.R.S.L. / IN TWO VOLUMES / VOL. I: POEMS / [Illustration] / OXFORD / AT THE CLARENDON PRESS / 1912"
 family = "pg:29090"
 proofread = "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Michael Zeug, Lisa Reigel, and the Online Distributed Proofreading Team at http://www.pgdp.net')"
 
 [source."pg:27494"]
-edition = "THE PATRIOTIC POEMS OF WALT WHITMAN GARDEN CITY NEW YORK DOUBLEDAY, PAGE & COMPANY 1918"
+edition = "Walt Whitman, The Patriotic Poems of Walt Whitman (1918)"
 edition_year = 1918
 evidence = "PG #27494 transcribed title page (lines copied): THE PATRIOTIC POEMS / OF / WALT WHITMAN / GARDEN CITY NEW YORK / DOUBLEDAY, PAGE & COMPANY / 1918"
 family = "pg:27494"

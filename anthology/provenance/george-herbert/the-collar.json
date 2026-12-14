@@ -1,0 +1,42 @@
+{
+ "poem": "george-herbert/the-collar",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Temple: Sacred Poems and Private Ejaculations/The Collar@14921553#start=I%20struck%20the%20board%2C%20and%20cry%27d%2C%20No%20more%3B&end=And%20I%20reply%27d%2C%20My%20Lord.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14921553&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c5ca0303d9f9c9866224238decdde6deac11b2e9552b5a737165799a816f2221",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/george-herbert/the-collar.1.ws.html",
+  "source": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "edition": "George Herbert, The Temple: Sacred Poems and Private Ejaculations (London, 1633)",
+  "edition_year": 1633,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Temple_(2nd_ed)_-_George_Herbert_(1633).djvu&oldid=15006807 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Collar",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Temple (2nd ed) - George Herbert (1633).djvu/161"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Temple%3A+Sacred+Poems+and+Private+Ejaculations%2FThe+Collar&oldid=14921553"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=I%20struck%20the%20board%2C%20and%20cry%27d%2C%20No%20more%3B",
+   "error": "PG #66619: no poem starting like \"I struck the board, and cry'd, No more;\""
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

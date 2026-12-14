@@ -1,0 +1,40 @@
+{
+ "poem": "wallace-stevens/domination-of-black",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Harmonium (Stevens)/Domination of Black@13706817#start=At%20night%2C%20by%20the%20fire%2C&end=And%20I%20remembered%20the%20cry%20of%20the%20peacocks.&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13706817&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "73a73c9efafde5b5a1c1e05c320accfda9c40cdd1b6fbc65de0daa239303d75e",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wallace-stevens/domination-of-black.1.ws.html",
+  "source": "ws:Harmonium - Wallace Stevens.djvu",
+  "edition": "Wallace Stevens, Harmonium (New York, Alfred A. Knopf, 1923)",
+  "edition_year": 1923,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Harmonium_-_Wallace_Stevens.djvu&oldid=16110165 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Harmonium - Wallace Stevens.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Domination of Black",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Harmonium - Wallace Stevens.djvu/20",
+   "Page:Harmonium - Wallace Stevens.djvu/21"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Harmonium+%28Stevens%29%2FDomination+of+Black&oldid=13706817"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

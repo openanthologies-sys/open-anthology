@@ -1,0 +1,41 @@
+{
+ "poem": "algernon-charles-swinburne/itylus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems and Ballads (Swinburne)/Itylus@10863612#start=Swallow%2C%20my%20sister%2C%20O%20sister%20swallow%2C&end=But%20the%20world%20shall%20end%20when%20I%20forget.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10863612&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "346c6474811a0cdc7c5af6bccb256af402bc62cf0166b283a04a70133dfce226",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/algernon-charles-swinburne/itylus.1.ws.html",
+  "source": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "edition": "Algernon Charles Swinburne, Poems and Ballads (London, John Camden Hotten, 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_and_ballads_(IA_poemsballads00swinrich).pdf&oldid=14482704 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems and ballads (IA poemsballads00swinrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Itylus",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/80",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/81",
+   "Page:Poems and ballads (IA poemsballads00swinrich).pdf/82"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+and+Ballads+%28Swinburne%29%2FItylus&oldid=10863612"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

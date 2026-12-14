@@ -1,6 +1,6 @@
 {
  "poem": "william-butler-yeats/the-lake-isle-of-innisfree",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:The Year's at the Spring: An Anthology of Recent Poetry/Yeats, W. B@15559398#start=I%20WILL%20arise%20and%20go%20now%2C%20and%20go%20to%20Innisfree%2C&end=I%20hear%20it%20in%20the%20deep%20heart%27s%20core.&title=The%20Lake%20Isle%20of%20Innisfree",
   "format": "ws-html",
@@ -39,8 +39,8 @@
     12,
     12
    ],
-   "identical_lines": 7,
-   "accidental_lines": 5,
+   "identical_lines": 8,
+   "accidental_lines": 4,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true
@@ -59,8 +59,8 @@
     12,
     12
    ],
-   "identical_lines": 7,
-   "accidental_lines": 5,
+   "identical_lines": 8,
+   "accidental_lines": 4,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true

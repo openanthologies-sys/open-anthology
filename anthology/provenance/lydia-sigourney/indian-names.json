@@ -1,0 +1,41 @@
+{
+ "poem": "lydia-sigourney/indian-names",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Sigourney, 1834)/Indian Names@14866422#start=Ye%20say%20they%20all%20have%20passed%20away%2C&end=From%20that%20far%20land%20to%20him%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14866422&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "70b6b75374aab408e99706470a33d7b2659aa044a8060122076ab5678ed41dd8",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/lydia-sigourney/indian-names.1.ws.html",
+  "source": "ws:Poems Sigourney, 1834.pdf",
+  "edition": "Lydia Sigourney, Poems (Philadelphia, Key & Biddle, 1834)",
+  "edition_year": 1834,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_Sigourney,_1834.pdf&oldid=12585814 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems Sigourney, 1834.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Indian Names",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems Sigourney, 1834.pdf/165",
+   "Page:Poems Sigourney, 1834.pdf/166",
+   "Page:Poems Sigourney, 1834.pdf/167"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Sigourney%2C+1834%29%2FIndian+Names&oldid=14866422"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

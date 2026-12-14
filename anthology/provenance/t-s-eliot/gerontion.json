@@ -1,0 +1,91 @@
+{
+ "poem": "t-s-eliot/gerontion",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Eliot, 1920)/Gerontion@14644813#start=Thou%20hast%20nor%20youth%20nor%20age&end=Thoughts%20of%20a%20dry%20brain%20in%20a%20dry%20season.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14644813&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "37e9a5a1cfb7208d5de357adb462bdf453f8830815be107c95a6329ac494fdcd",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/t-s-eliot/gerontion.1.ws.html",
+  "source": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "edition": "T. S. Eliot, Poems (New York, Alfred A. Knopf, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/wiki/Index:T._S._Eliot_-_Poems,_1920.djvu (Index page fields: Publisher=Alfred A. Knopf, Address=New York, Year=1920; scan of the title page linked there)",
+  "family": "ws:T. S. Eliot - Poems, 1920.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Gerontion",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:T. S. Eliot - Poems, 1920.djvu/13",
+   "Page:T. S. Eliot - Poems, 1920.djvu/14",
+   "Page:T. S. Eliot - Poems, 1920.djvu/15",
+   "Page:T. S. Eliot - Poems, 1920.djvu/16"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Eliot%2C+1920%29%2FGerontion&oldid=14644813"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1567#start=Thou%20hast%20nor%20youth%20nor%20age&end=Dreaming%20of%20both.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/5/6/1567/1567-0.txt",
+   "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
+   "excerpt": "sources/excerpts/t-s-eliot/gerontion.2.pg.txt",
+   "source": "pg:1567",
+   "edition": "T. S. Eliot, Poems (1920)",
+   "family": "pg:1567",
+   "independent": true,
+   "lines": [
+    78,
+    3
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:Here I am, an old man in a dry month, Being read to by a boy, waiting for rain. I was neither at the hot gates Nor fought in the warm rain Nor knee deep in the salt marsh, heaving a cutlass, Bitten by flies, fought. My house is a decayed house, And the jew squats on the window sill, the owner, Spawned in some estaminet of Antwerp, Blistered in Brussels, patched and peeled in London. The goat coughs at night in the field overhead; Rocks, moss, stonecrop, iron, merds. The woman keeps the kitchen, makes tea, Sneezes at evening, poking the peevish gutter. I an old man, A dull head among windy spaces. Signs are taken for wonders. “We would see a sign”: The word within a word, unable to speak a word, Swaddled with darkness. In the juvescence of the year Came Christ the tiger In depraved May, dogwood and chestnut, flowering judas, To be eaten, to be divided, to be drunk Among whispers; by Mr. Silvero With caressing hands, at Limoges Who walked all night in the next room; By Hakagawa, bowing among the Titians; By Madame de Tornquist, in the dark room Shifting the candles; Fraulein von Kulp. Who turned in the hall, one hand on the door. Vacant shuttles Weave the wind. I have no ghosts, An old man in a draughty house Under a windy knob. After such knowledge, what forgiveness? Think now History has many cunning passages, contrived corridors And issues, deceives with whispering ambitions, Guides us by vanities. Think now She gives when our attention is distracted And what she gives, gives with such supple confusions That the giving famishes the craving. Gives too late What’s not believed in, or if still believed, In memory only, reconsidered passion. Gives too soon Into weak hands, what’s thought can be dispensed with Till the refusal propagates a fear. Think Neither fear nor courage saves us. Unnatural vices Are fathered by our heroism. Virtues Are forced upon us by our impudent crimes. These tears are shaken from the wrath-bearing tree. The tiger springs in the new year. Us he devours. Think at last We have not reached conclusion, when I Stiffen in a rented house. Think at last I have not made this show purposelessly And it is not by any concitation Of the backward devils. I would meet you upon this honestly. I that was near your heart was removed therefrom To lose beauty in terror, terror in inquisition. I have lost my passion: why should I need to keep it Since what is kept must be adulterated? I have lost my sight, smell, hearing, taste and touch: How should I use it for your closer contact? These with a thousand small deliberations Protract the profit of their chilled delirium, Excite the membrane, when the sense has cooled, With pungent sauces, multiply variety In a wilderness of mirrors. What will the spider do, Suspend its operations, will the weevil Delay? De Bailhache, Fresca, Mrs. Cammel, whirled Beyond the circuit of the shuddering Bear In fractured atoms. Gull against the wind, in the windy straits Of Belle Isle, or running on the Horn, White feathers in the snow, the Gulf claims, And an old man driven by the Trades To a a sleepy corner. Tenants of the house, Thoughts of a dry brain in a dry season.->",
+     "copy_line": 4,
+     "witness_line": null,
+     "copy": "Here I am, an old man in a dry month, Being read to by a boy, waiting for rain. I was neither at the hot gates Nor fought in the warm rain Nor knee deep in the salt marsh, heaving a cutlass, Bitten by flies, fought. My house is a decayed house, And the jew squats on the window sill, the owner, Spawned in some estaminet of Antwerp, Blistered in Brussels, patched and peeled in London. The goat coughs at night in the field overhead; Rocks, moss, stonecrop, iron, merds. The woman keeps the kitchen, makes tea, Sneezes at evening, poking the peevish gutter. I an old man, A dull head among windy spaces. Signs are taken for wonders. “We would see a sign”: The word within a word, unable to speak a word, Swaddled with darkness. In the juvescence of the year Came Christ the tiger In depraved May, dogwood and chestnut, flowering judas, To be eaten, to be divided, to be drunk Among whispers; by Mr. Silvero With caressing hands, at Limoges Who walked all night in the next room; By Hakagawa, bowing among the Titians; By Madame de Tornquist, in the dark room Shifting the candles; Fraulein von Kulp. Who turned in the hall, one hand on the door. Vacant shuttles Weave the wind. I have no ghosts, An old man in a draughty house Under a windy knob. After such knowledge, what forgiveness? Think now History has many cunning passages, contrived corridors And issues, deceives with whispering ambitions, Guides us by vanities. Think now She gives when our attention is distracted And what she gives, gives with such supple confusions That the giving famishes the craving. Gives too late What’s not believed in, or if still believed, In memory only, reconsidered passion. Gives too soon Into weak hands, what’s thought can be dispensed with Till the refusal propagates a fear. Think Neither fear nor courage saves us. Unnatural vices Are fathered by our heroism. Virtues Are forced upon us by our impudent crimes. These tears are shaken from the wrath-bearing tree. The tiger springs in the new year. Us he devours. Think at last We have not reached conclusion, when I Stiffen in a rented house. Think at last I have not made this show purposelessly And it is not by any concitation Of the backward devils. I would meet you upon this honestly. I that was near your heart was removed therefrom To lose beauty in terror, terror in inquisition. I have lost my passion: why should I need to keep it Since what is kept must be adulterated? I have lost my sight, smell, hearing, taste and touch: How should I use it for your closer contact? These with a thousand small deliberations Protract the profit of their chilled delirium, Excite the membrane, when the sense has cooled, With pungent sauces, multiply variety In a wilderness of mirrors. What will the spider do, Suspend its operations, will the weevil Delay? De Bailhache, Fresca, Mrs. Cammel, whirled Beyond the circuit of the shuddering Bear In fractured atoms. Gull against the wind, in the windy straits Of Belle Isle, or running on the Horn, White feathers in the snow, the Gulf claims, And an old man driven by the Trades To a a sleepy corner. Tenants of the house, Thoughts of a dry brain in a dry season.",
+     "witness": "",
+     "copy_text": "Here I am, an old man in a dry month,",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1567#start=Thou%20hast%20nor%20youth%20nor%20age&end=Dreaming%20of%20both.",
+   "difference": "4:Here I am, an old man in a dry month, Being read to by a boy, waiting for rain. I was neither at the hot gates Nor fought in the warm rain Nor knee deep in the salt marsh, heaving a cutlass, Bitten by flies, fought. My house is a decayed house, And the jew squats on the window sill, the owner, Spawned in some estaminet of Antwerp, Blistered in Brussels, patched and peeled in London. The goat coughs at night in the field overhead; Rocks, moss, stonecrop, iron, merds. The woman keeps the kitchen, makes tea, Sneezes at evening, poking the peevish gutter. I an old man, A dull head among windy spaces. Signs are taken for wonders. “We would see a sign”: The word within a word, unable to speak a word, Swaddled with darkness. In the juvescence of the year Came Christ the tiger In depraved May, dogwood and chestnut, flowering judas, To be eaten, to be divided, to be drunk Among whispers; by Mr. Silvero With caressing hands, at Limoges Who walked all night in the next room; By Hakagawa, bowing among the Titians; By Madame de Tornquist, in the dark room Shifting the candles; Fraulein von Kulp. Who turned in the hall, one hand on the door. Vacant shuttles Weave the wind. I have no ghosts, An old man in a draughty house Under a windy knob. After such knowledge, what forgiveness? Think now History has many cunning passages, contrived corridors And issues, deceives with whispering ambitions, Guides us by vanities. Think now She gives when our attention is distracted And what she gives, gives with such supple confusions That the giving famishes the craving. Gives too late What’s not believed in, or if still believed, In memory only, reconsidered passion. Gives too soon Into weak hands, what’s thought can be dispensed with Till the refusal propagates a fear. Think Neither fear nor courage saves us. Unnatural vices Are fathered by our heroism. Virtues Are forced upon us by our impudent crimes. These tears are shaken from the wrath-bearing tree. The tiger springs in the new year. Us he devours. Think at last We have not reached conclusion, when I Stiffen in a rented house. Think at last I have not made this show purposelessly And it is not by any concitation Of the backward devils. I would meet you upon this honestly. I that was near your heart was removed therefrom To lose beauty in terror, terror in inquisition. I have lost my passion: why should I need to keep it Since what is kept must be adulterated? I have lost my sight, smell, hearing, taste and touch: How should I use it for your closer contact? These with a thousand small deliberations Protract the profit of their chilled delirium, Excite the membrane, when the sense has cooled, With pungent sauces, multiply variety In a wilderness of mirrors. What will the spider do, Suspend its operations, will the weevil Delay? De Bailhache, Fresca, Mrs. Cammel, whirled Beyond the circuit of the shuddering Bear In fractured atoms. Gull against the wind, in the windy straits Of Belle Isle, or running on the Horn, White feathers in the snow, the Gulf claims, And an old man driven by the Trades To a a sleepy corner. Tenants of the house, Thoughts of a dry brain in a dry season.->",
+   "category": "variant",
+   "copy": "Here I am, an old man in a dry month, Being read to by a boy, waiting for rain. I was neither at the hot gates Nor fought in the warm rain Nor knee deep in the salt marsh, heaving a cutlass, Bitten by flies, fought. My house is a decayed house, And the jew squats on the window sill, the owner, Spawned in some estaminet of Antwerp, Blistered in Brussels, patched and peeled in London. The goat coughs at night in the field overhead; Rocks, moss, stonecrop, iron, merds. The woman keeps the kitchen, makes tea, Sneezes at evening, poking the peevish gutter. I an old man, A dull head among windy spaces. Signs are taken for wonders. “We would see a sign”: The word within a word, unable to speak a word, Swaddled with darkness. In the juvescence of the year Came Christ the tiger In depraved May, dogwood and chestnut, flowering judas, To be eaten, to be divided, to be drunk Among whispers; by Mr. Silvero With caressing hands, at Limoges Who walked all night in the next room; By Hakagawa, bowing among the Titians; By Madame de Tornquist, in the dark room Shifting the candles; Fraulein von Kulp. Who turned in the hall, one hand on the door. Vacant shuttles Weave the wind. I have no ghosts, An old man in a draughty house Under a windy knob. After such knowledge, what forgiveness? Think now History has many cunning passages, contrived corridors And issues, deceives with whispering ambitions, Guides us by vanities. Think now She gives when our attention is distracted And what she gives, gives with such supple confusions That the giving famishes the craving. Gives too late What’s not believed in, or if still believed, In memory only, reconsidered passion. Gives too soon Into weak hands, what’s thought can be dispensed with Till the refusal propagates a fear. Think Neither fear nor courage saves us. Unnatural vices Are fathered by our heroism. Virtues Are forced upon us by our impudent crimes. These tears are shaken from the wrath-bearing tree. The tiger springs in the new year. Us he devours. Think at last We have not reached conclusion, when I Stiffen in a rented house. Think at last I have not made this show purposelessly And it is not by any concitation Of the backward devils. I would meet you upon this honestly. I that was near your heart was removed therefrom To lose beauty in terror, terror in inquisition. I have lost my passion: why should I need to keep it Since what is kept must be adulterated? I have lost my sight, smell, hearing, taste and touch: How should I use it for your closer contact? These with a thousand small deliberations Protract the profit of their chilled delirium, Excite the membrane, when the sense has cooled, With pungent sauces, multiply variety In a wilderness of mirrors. What will the spider do, Suspend its operations, will the weevil Delay? De Bailhache, Fresca, Mrs. Cammel, whirled Beyond the circuit of the shuddering Bear In fractured atoms. Gull against the wind, in the windy straits Of Belle Isle, or running on the Horn, White feathers in the snow, the Gulf claims, And an old man driven by the Trades To a a sleepy corner. Tenants of the house, Thoughts of a dry brain in a dry season.",
+   "witness_reading": "",
+   "copy_text": "Here I am, an old man in a dry month,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, Poems (New York, Alfred A. Knopf, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AT._S._Eliot_-_Poems%2C_1920.djvu/13",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

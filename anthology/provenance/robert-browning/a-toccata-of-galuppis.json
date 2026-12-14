@@ -1,0 +1,49 @@
+{
+ "poem": "robert-browning/a-toccata-of-galuppis",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Men and Women (Browning)/Volume 1/A Toccata of Galuppi's@13160076#start=1.&end=Used%20to%20hang%20and%20brush%20their%20bosoms%3F%20I%20feel%20chilly%20and%20grown%20old.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13160076&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a9489ca8b3f2a70ce2974390198f9498c5b969d053c6700a17baab3698612488",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-browning/a-toccata-of-galuppis.1.ws.html",
+  "source": "ws:Men and Women, Volume 1 - Browning (1855).djvu",
+  "edition": "Robert Browning, Men and Women, vol. 1 (London, Chapman and Hall, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Men_and_Women,_Volume_1_-_Browning_(1855).djvu&oldid=14786353 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Men and Women, Volume 1 - Browning (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Toccata of Galuppi’s",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/66",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/67",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/68",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/69",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/70",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/71",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/72"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Men+and+Women+%28Browning%29%2FVolume+1%2FA+Toccata+of+Galuppi%27s&oldid=13160076"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

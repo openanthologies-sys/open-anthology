@@ -1,0 +1,140 @@
+{
+ "poem": "percy-bysshe-shelley/the-cloud",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)/The Cloud@13995379#start=I%20bring%20fresh%20showers%20for%20the%20thirsting%20flowers%2C&end=I%20arise%20and%20unbuild%20it%20again.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13995379&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2c8a8eb4fdcce97d3f7389cbb660bb091eede67e51812da0a2dfb43520f32dc3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/percy-bysshe-shelley/the-cloud.1.ws.html",
+  "source": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "edition": "Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)",
+  "edition_year": 1914,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poetical_works_of_Percy_Bysshe_Shelley,_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu&oldid=16092108 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Cloud",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/625",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/626"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FThe+Cloud&oldid=13995379"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=I%20bring%20fresh%20showers%20for%20the%20thirsting%20flowers&end=I%20arise%2C%20and%20unbuild%20it%20again.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/percy-bysshe-shelley/the-cloud.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    84,
+    84
+   ],
+   "identical_lines": 56,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "43:aëry->airy",
+     "copy_line": 43,
+     "witness_line": 43,
+     "copy": "aëry",
+     "witness": "airy",
+     "copy_text": "With wings folded I rest, on mine aëry nest,",
+     "witness_text": "With wings folded I rest on mine airy nest,",
+     "status": "drafted"
+    },
+    {
+     "key": "70:million-coloured->million-colored",
+     "copy_line": 70,
+     "witness_line": 70,
+     "copy": "million-coloured",
+     "witness": "million-colored",
+     "copy_text": "Is the million-coloured bow:",
+     "witness_text": "Is the million-colored bow;",
+     "status": "accepted"
+    },
+    {
+     "key": "71:sphere-Are->Sphere-fire",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "sphere-Are",
+     "witness": "Sphere-fire",
+     "copy_text": "The sphere-Are above its soft colours wove,",
+     "witness_text": "The Sphere-fire above its soft colors wove,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=I%20bring%20fresh%20showers%20for%20the%20thirsting%20flowers&end=I%20arise%2C%20and%20unbuild%20it%20again.",
+   "difference": "43:aëry->airy",
+   "category": "variant",
+   "copy": "aëry",
+   "witness_reading": "airy",
+   "copy_text": "With wings folded I rest, on mine aëry nest,",
+   "witness_text": "With wings folded I rest on mine airy nest,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/625",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=I%20bring%20fresh%20showers%20for%20the%20thirsting%20flowers&end=I%20arise%2C%20and%20unbuild%20it%20again.",
+   "difference": "70:million-coloured->million-colored",
+   "category": "spelling",
+   "copy": "million-coloured",
+   "witness_reading": "million-colored",
+   "copy_text": "Is the million-coloured bow:",
+   "witness_text": "Is the million-colored bow;",
+   "proposal": "copy",
+   "reason": "spelling only: 'million-coloured' in the copy-text edition, 'million-colored' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/626",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=I%20bring%20fresh%20showers%20for%20the%20thirsting%20flowers&end=I%20arise%2C%20and%20unbuild%20it%20again.",
+   "difference": "71:sphere-Are->Sphere-fire",
+   "category": "variant",
+   "copy": "sphere-Are",
+   "witness_reading": "Sphere-fire",
+   "copy_text": "The sphere-Are above its soft colours wove,",
+   "witness_text": "The Sphere-fire above its soft colors wove,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_complete_poetical_works_of_Percy_Bysshe_Shelley%2C_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu/626",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

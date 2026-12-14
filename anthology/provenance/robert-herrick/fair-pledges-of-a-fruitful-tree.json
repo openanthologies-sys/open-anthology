@@ -51,7 +51,7 @@
      "witness": "good night?",
      "copy_text": "And so to bid good-night?",
      "witness_text": "And so to bid good night?",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "10:ye->you",
@@ -61,10 +61,10 @@
      "witness": "you",
      "copy_text": "’Twas pity Nature brought ye forth",
      "witness_text": "’Twas pity Nature brought you forth",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
@@ -112,19 +112,74 @@
      "witness": "you",
      "copy_text": "’Twas pity Nature brought ye forth",
      "witness_text": "’Twas pity Nature brought you forth",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "difference": "9:good-night?->good night?",
+   "category": "supported",
+   "copy": "good-night?",
+   "witness_reading": "good night?",
+   "copy_text": "And so to bid good-night?",
+   "witness_text": "And so to bid good night?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/105",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "difference": "10:ye->you",
+   "category": "supported",
+   "copy": "ye",
+   "witness_reading": "you",
+   "copy_text": "’Twas pity Nature brought ye forth",
+   "witness_text": "’Twas pity Nature brought you forth",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/105",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=Fair%20pledges%20of%20a%20fruitful%20tree%2C&end=Into%20the%20grave.",
+   "difference": "10:ye->you",
+   "category": "supported",
+   "copy": "ye",
+   "witness_reading": "you",
+   "copy_text": "’Twas pity Nature brought ye forth",
+   "witness_text": "’Twas pity Nature brought you forth",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/105",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621"
  ]
 }

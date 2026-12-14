@@ -1,0 +1,51 @@
+{
+ "poem": "stephen-crane/i-saw-a-man-pursuing-the-horizon",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:40786#start=I%20saw%20a%20man%20pursuing%20the%20horizon%3B&end=And%20ran%20on.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/0/7/8/40786/40786-0.txt",
+  "sha256": "01ad21026c4e583d5406252b57e2364b0ce7b05774e68248b574ff91182813c6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/stephen-crane/i-saw-a-man-pursuing-the-horizon.1.pg.txt",
+  "source": "pg:40786",
+  "edition": "Stephen Crane, The Black Riders, and Other Lines (1905)",
+  "edition_year": 1905,
+  "edition_evidence": "PG #40786 transcribed title page (lines copied): [Illustration: Cover] / Copyright, 1905, by Copeland & Day",
+  "family": "pg:40786",
+  "proofread": "",
+  "title": "I saw a man pursuing the horizon",
+  "title_source": "first line"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:58992#start=I%20saw%20a%20man%20pursuing%20the%20horizon%3B&end=And%20ran%20on.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/8/9/9/58992/58992-0.txt",
+   "sha256": "0bb5fcae4aa1c9f1002e58998f478370ae1410c3c34d43a84cc0d7e6e3eb34da",
+   "excerpt": "sources/excerpts/stephen-crane/i-saw-a-man-pursuing-the-horizon.2.pg.txt",
+   "source": "pg:58992",
+   "edition": "Modern American Poetry, ed. Louis Untermeyer",
+   "family": "pg:58992",
+   "independent": true,
+   "lines": [
+    8,
+    8
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:58992)"
+ ]
+}

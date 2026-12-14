@@ -1,0 +1,40 @@
+{
+ "poem": "wilfred-owen/a-terre",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/A Terre@3741111#start=Sit%20on%20the%20bed%3B%20I%27m%20blind%2C%20and%20three%20parts%20shell.&end=To%20do%20without%20what%20blood%20remained%20these%20wounds.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3741111&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "20b9a4b1c307041d75f7f05c893d83da7aea67c57b34b3c0b6fcd771ecff9ac0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/a-terre.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "A Terre",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/48",
+   "Page:Poems (Owen, 1920).djvu/49"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FA+Terre&oldid=3741111"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

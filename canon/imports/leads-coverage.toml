@@ -1,0 +1,300 @@
+# Leads coverage batch (selection-leads Part 2.1, 2.2). Anchors are source lines copied by code.
+
+[[poem]]
+poet = "archibald-lampman"
+work_id = "archibald-lampman/the-city-of-the-end-of-things"
+slug = "the-city-of-the-end-of-things"
+copy = "gutenberg:22833#start=Beside%20the%20pounding%20cataracts&end=Is%20deathless%20and%20eternal%20there.&title=THE%20CITY%20OF%20THE%20END%20OF%20THINGS"
+witnesses = []
+published = 1899
+pub_evidence = "by 1899: title page of the copy-text edition, PG #22833"
+lines = 88
+tier = "first-500"
+
+[[poem]]
+poet = "duncan-campbell-scott"
+work_id = "duncan-campbell-scott/the-onondaga-madonna"
+slug = "the-onondaga-madonna"
+copy = "gutenberg:53445#start=She%20stands%20full-throated%20and%20with%20careless%20pose%2C&end=He%20draws%20his%20heavy%20brows%20and%20will%20not%20rest.&title=THE%20ONONDAGA%20MADONNA."
+witnesses = []
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #53445"
+lines = 14
+tier = "standard"
+
+[[poem]]
+poet = "bliss-carman"
+work_id = "bliss-carman/low-tide-on-grand-pre"
+slug = "low-tide-on-grand-pre"
+copy = "gutenberg:56300#start=The%20sun%20goes%20down%2C%20and%20over%20all&end=In%20grief%20the%20flood%20is%20bursting%20home.&title=LOW%20TIDE%20ON%20GRAND%20PR%C3%89"
+witnesses = []
+published = 1893
+pub_evidence = "by 1893: title page of the copy-text edition, PG #56300"
+lines = 50
+tier = "standard"
+
+[[poem]]
+poet = "bliss-carman"
+work_id = "bliss-carman/a-vagabond-song"
+slug = "a-vagabond-song"
+copy = "gutenberg:18007#start=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--&end=She%20calls%20and%20calls%20each%20vagabond%20by%20name.&title=A%20VAGABOND%20SONG."
+witnesses = ["gutenberg:2621#first=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--", "gutenberg:58992#first=There%20is%20something%20in%20the%20autumn%20that%20is%20native%20to%20my%20blood--"]
+published = 1896
+pub_evidence = "by 1896: title page of the copy-text edition, PG #18007"
+lines = 12
+tier = "first-500"
+
+[[poem]]
+poet = "toru-dutt"
+work_id = "toru-dutt/our-casuarina-tree"
+slug = "our-casuarina-tree"
+copy = "gutenberg:23245#start=Like%20a%20huge%20Python%2C%20winding%20round%20and%20round&end=May%20Love%20defend%20thee%20from%20Oblivion%27s%20curse.&title=OUR%20CASUARINA%20TREE."
+witnesses = []
+published = 1885
+pub_evidence = "by 1885: title page of the copy-text edition, PG #23245"
+lines = 55
+tier = "first-500"
+
+[[poem]]
+poet = "amy-levy"
+work_id = "amy-levy/a-london-plane-tree"
+slug = "a-london-plane-tree"
+copy = "gutenberg:56974#start=%5BIllustration%3A%20text%20decoration%5D&end=On%20city%20breezes%20borne.&title=A%20London%20Plane-Tree.&occurrence=4"
+witnesses = []
+published = 1889
+pub_evidence = "by 1889: title page of the copy-text edition, PG #56974"
+lines = 18
+tier = "first-500"
+
+[[poem]]
+poet = "alice-meynell"
+work_id = "alice-meynell/the-shepherdess"
+slug = "the-shepherdess"
+copy = "gutenberg:62251#start=She%20walks--the%20lady%20of%20my%20delight--&end=A%20shepherdess%20of%20sheep.&occurrence=1&end_occurrence=3&title=THE%20SHEPHERDESS"
+witnesses = ["gutenberg:66619#first=She%20walks--the%20lady%20of%20my%20delight--", "gutenberg:2619#first=She%20walks--the%20lady%20of%20my%20delight--"]
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #62251"
+lines = 18
+tier = "first-500"
+
+[[poem]]
+poet = "jean-ingelow"
+work_id = "jean-ingelow/high-tide-on-the-coast-of-lincolnshire"
+slug = "high-tide-on-the-coast-of-lincolnshire"
+copy = "gutenberg:13223#start=The%20old%20mayor%20climbed%20the%20belfry%20tower%2C&end=Jetty%2C%20to%20the%20milking%20shed.%22&title=THE%20HIGH%20TIDE%20ON%20THE%20COAST%20OF%20LINCOLNSHIRE.&end_occurrence=2"
+witnesses = []
+published = 1896
+pub_evidence = "by 1896: title page of the copy-text edition, PG #13223"
+lines = 177
+tier = "first-500"
+
+[[poem]]
+poet = "louise-imogen-guiney"
+work_id = "louise-imogen-guiney/sanctuary"
+slug = "sanctuary"
+copy = "gutenberg:54719#start=HIGH%20above%20hate%20I%20dwell%3A&end=Float%20less%20than%20April%20fog%20below%20our%20hermitage.&title=_Sanctuary_"
+witnesses = []
+published = 1909
+pub_evidence = "by 1909: title page of the copy-text edition, PG #54719"
+lines = 20
+tier = "first-500"
+
+[[poem]]
+poet = "amy-levy"
+work_id = "amy-levy/a-minor-poet"
+slug = "a-minor-poet"
+copy = "gutenberg:57022#start=%E2%80%9C_What%20should%20such%20fellows%20as%20I%20do%2C_&end=Too%20heavy%20is%20the%20load.%20I%20fling%20it%20down.&title=_A%20Minor%20Poet._"
+witnesses = []
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, PG #57022"
+lines = 187
+tier = "standard"
+
+[[poem]]
+poet = "georgia-douglas-johnson"
+work_id = "georgia-douglas-johnson/the-heart-of-a-woman"
+slug = "the-heart-of-a-woman"
+copy = "gutenberg:11986#start=The%20heart%20of%20a%20woman%20goes%20forth%20with%20the%20dawn%2C&end=While%20it%20breaks%2C%20breaks%2C%20breaks%20on%20the%20sheltering%20bars.&title=THE%20HEART%20OF%20A%20WOMAN"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #11986"
+lines = 8
+tier = "first-500"
+
+[[poem]]
+poet = "anne-spencer"
+work_id = "anne-spencer/before-the-feast-of-shushan"
+slug = "before-the-feast-of-shushan"
+copy = "gutenberg:11986#start=Garden%20of%20Shushan%21&end=I%2C%20thy%20King%2C%20so%20say%21&title=BEFORE%20THE%20FEAST%20OF%20SHUSHAN"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #11986"
+lines = 41
+tier = "first-500"
+
+[[poem]]
+poet = "fenton-johnson"
+work_id = "fenton-johnson/tired"
+slug = "tired"
+copy = "gutenberg:11986#start=I%20am%20tired%20of%20work%3B%20I%20am%20tired%20of%20building%20up%20somebody%20else%27s&end=I%20am%20tired%20of%20civilization.&title=TIRED"
+witnesses = []
+published = 1922
+pub_evidence = "by 1922: title page of the copy-text edition, PG #11986"
+lines = 15
+tier = "first-500"
+
+[[poem]]
+poet = "robert-louis-stevenson"
+work_id = "robert-louis-stevenson/requiem"
+slug = "requiem"
+title = "Requiem"
+title_evidence = "the copy-text heads it XXI—REQUIEM (section number dropped)"
+copy = "gutenberg:438#start=UNDER%20the%20wide%20and%20starry%20sky%2C&end=_And%20the%20hunter%20home%20from%20the%20hill_.&title=XXI%E2%80%94REQUIEM"
+witnesses = ["gutenberg:66619#first=UNDER%20the%20wide%20and%20starry%20sky%2C"]
+published = 1898
+pub_evidence = "by 1898: title page of the copy-text edition, PG #438"
+lines = 8
+tier = "first-500-life70"
+
+[[poem]]
+poet = "robert-louis-stevenson"
+work_id = "robert-louis-stevenson/sing-me-a-song-of-a-lad-that-is-gone"
+slug = "sing-me-a-song-of-a-lad-that-is-gone"
+title_from = "first-line"  # untitled in the copy-text (numbered XLII); no heading above the poem
+copy = "gutenberg:487#start=Sing%20me%20a%20song%20of%20a%20lad%20that%20is%20gone%2C&end=All%20that%20was%20me%20is%20gone.&occurrence=1"
+witnesses = ["gutenberg:2619#first=Sing%20me%20a%20song%20of%20a%20lad%20that%20is%20gone%2C"]
+published = 1908
+pub_evidence = "by 1908: title page of the copy-text edition, PG #487"
+lines = 24
+tier = "standard"
+
+
+[[poem]]
+poet = "pauline-johnson"
+work_id = "pauline-johnson/the-song-my-paddle-sings"
+slug = "the-song-my-paddle-sings"
+copy = "gutenberg:52988#start=West%20wind%20blow%20from%20your%20prairie%20nest%3F&end=Swelling%20the%20song%20that%20my%20paddle%20sings.&title=THE%20SONG%20MY%20PADDLE%20SINGS"
+witnesses = ["gutenberg:2621#first=West%20wind%20blow%20from%20your%20prairie%20nest%3F"]
+published = 1895
+pub_evidence = "by 1895: title page of the copy-text edition, PG #52988"
+lines = 53
+tier = "first-500"
+
+[[poem]]
+poet = "pauline-johnson"
+work_id = "pauline-johnson/ojistoh"
+slug = "ojistoh"
+copy = "gutenberg:52988#start=I%20am%20Ojistoh%2C%20I%20am%20she%2C%20the%20wife&end=%E2%80%9CMy%20Mohawk%E2%80%99s%20pure%20white%20star%2C%20Ojistoh%2C%20still%20am%20I.%E2%80%9D&title=OJISTOH"
+witnesses = []
+published = 1895
+pub_evidence = "by 1895: title page of the copy-text edition, PG #52988"
+lines = 71
+tier = "standard"
+
+[[poem]]
+poet = "pauline-johnson"
+work_id = "pauline-johnson/the-cattle-thief"
+slug = "the-cattle-thief"
+copy = "gutenberg:52988#start=They%20were%20coming%20across%20the%20prairie%2C%20they%20were%20galloping%20hard%20and%20fast%3B&end=And%20blame%20if%20you%20dare%2C%20the%20hunger%20that%20_drove_%20him%20to%20be%20a%20thief.%E2%80%9D&title=THE%20CATTLE%20THIEF"
+witnesses = []
+published = 1895
+pub_evidence = "by 1895: title page of the copy-text edition, PG #52988"
+lines = 67
+tier = "standard"
+
+[[poem]]
+poet = "charles-g-d-roberts"
+work_id = "charles-g-d-roberts/the-potato-harvest"
+slug = "the-potato-harvest"
+copy = "gutenberg:57102#start=A%20high%20bare%20field%2C%20brown%20from%20the%20plough%2C%20and%20borne&end=Lumbers%20the%20wain%3B%20and%20day%20fades%20out%20like%20smoke.&title=_THE%20POTATO%20HARVEST_"
+witnesses = []
+published = 1893
+pub_evidence = "by 1893: title page of the copy-text edition, PG #57102"
+lines = 14
+tier = "first-500"
+
+[[poem]]
+poet = "charles-g-d-roberts"
+work_id = "charles-g-d-roberts/the-sower"
+slug = "the-sower"
+copy = "gutenberg:57102#start=A%20brown%2C%20sad-coloured%20hillside%2C%20where%20the%20soil&end=Godlike%2C%20he%20makes%20provision%20for%20mankind.&title=_THE%20SOWER_"
+witnesses = []
+published = 1893
+pub_evidence = "by 1893: title page of the copy-text edition, PG #57102"
+lines = 14
+tier = "standard"
+
+[[poem]]
+poet = "charles-g-d-roberts"
+work_id = "charles-g-d-roberts/the-herring-weir"
+slug = "the-herring-weir"
+copy = "gutenberg:57102#start=Back%20to%20the%20green%20deeps%20of%20the%20outer%20bay&end=And%20drag%20a%20long%20black%20trail%20across%20the%20light.&title=_THE%20HERRING%20WEIR_"
+witnesses = []
+published = 1893
+pub_evidence = "by 1893: title page of the copy-text edition, PG #57102"
+lines = 14
+tier = "standard"
+
+[[poem]]
+poet = "robert-bloomfield"
+work_id = "robert-bloomfield/the-fakenham-ghost"
+slug = "the-fakenham-ghost"
+copy = "gutenberg:9093#start=The%20Lawns%20were%20dry%20in%20Euston%20Park%3B&end=Perhaps%2C%20was%20just%20as%20true.&title=THE%20FAKENHAM%20GHOST."
+witnesses = []
+published = 1802
+pub_evidence = "by 1802: title page of the copy-text edition, PG #9093"
+lines = 84
+tier = "first-500"
+
+[[poem]]
+poet = "robert-bloomfield"
+work_id = "robert-bloomfield/the-horkey"
+slug = "the-horkey"
+copy = "gutenberg:9094#start=What%20gossips%20prattled%20in%20the%20sun%2C&end=--And%20so%20he%27ll%20serve%20us%20all.&title=THE%20HORKEY."
+witnesses = []
+published = 1806
+pub_evidence = "by 1806: title page of the copy-text edition, PG #9094"
+lines = 204
+tier = "first-500-life70"
+
+[[poem]]
+poet = "katherine-mansfield"
+work_id = "katherine-mansfield/camomile-tea"
+slug = "camomile-tea"
+copy = "gutenberg:59276#start=Outside%20the%20sky%20is%20light%20with%20stars%3B&end=Are%20black%20and%20round%20and%20plain%20to%20see.&title=CAMOMILE%20TEA"
+witnesses = []
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59276"
+lines = 21
+tier = "first-500"
+
+[[poem]]
+poet = "katherine-mansfield"
+work_id = "katherine-mansfield/sanary"
+slug = "sanary"
+copy = "gutenberg:59276#start=Her%20little%20hot%20room%20looked%20over%20the%20bay&end=Lay%20on%20the%20air%2C%20but%20sweet--too%20sweet.&title=SANARY"
+witnesses = []
+published = 1923
+pub_evidence = "by 1923: title page of the copy-text edition, PG #59276"
+lines = 17
+tier = "standard"
+
+[[poem]]
+poet = "joseph-plunkett"
+work_id = "joseph-plunkett/i-see-his-blood-upon-the-rose"
+slug = "i-see-his-blood-upon-the-rose"
+copy = "wikisource:The Poems of Joseph Mary Plunkett/I see His Blood upon the Rose@15000297#start=I%20see%20his%20blood%20upon%20the%20rose&end=His%20cross%20is%20every%20tree.&title=I%20SEE%20HIS%20BLOOD%20UPON%20THE%20ROSE"
+witnesses = []
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:Poems_Plunkett.djvu"
+tier = "first-500"
+
+[[poem]]
+poet = "john-dyer"
+work_id = "john-dyer/grongar-hill"
+slug = "grongar-hill"
+copy = "wikisource:The Poems of John Dyer/Grongar Hill@10444320#start=Silent%20Nymph%21%20with%20curious%20eye%2C&end=Within%20the%20groves%20of%20Grongar%20Hill.&title=GRONGAR%20HILL"
+witnesses = []
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, https://en.wikisource.org/wiki/Index:The_Poems_of_John_Dyer_(1903).djvu"
+tier = "first-500"

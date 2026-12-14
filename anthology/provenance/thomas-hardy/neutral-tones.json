@@ -1,0 +1,39 @@
+{
+ "poem": "thomas-hardy/neutral-tones",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Wessex Poems and Other Verses/Neutral Tones@11400666#start=WE%20stood%20by%20a%20pond%20that%20winter%20day%2C&end=And%20a%20pond%20edged%20with%20grayish%20leaves.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11400666&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "45951522534dd0e69df76734bdc909caabe4db9323d6c7e5a467f0e93bfb3ca9",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/thomas-hardy/neutral-tones.1.ws.html",
+  "source": "ws:Wessex poems and other verses (IA wessexpoemsother00hard).pdf",
+  "edition": "Thomas Hardy, Wessex Poems and Other Verses (New York and London, Harper & Brothers, 1899)",
+  "edition_year": 1899,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Wessex_poems_and_other_verses_(IA_wessexpoemsother00hard).pdf&oldid=11525650 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Wessex poems and other verses (IA wessexpoemsother00hard).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Neutral Tones",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Wessex poems and other verses (IA wessexpoemsother00hard).pdf/33",
+   "Page:Wessex poems and other verses (IA wessexpoemsother00hard).pdf/34"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Wessex+Poems+and+Other+Verses%2FNeutral+Tones&oldid=11400666"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

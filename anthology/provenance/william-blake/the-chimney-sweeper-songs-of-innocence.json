@@ -1,0 +1,37 @@
+{
+ "poem": "william-blake/the-chimney-sweeper-songs-of-innocence",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Songs of Innocence and of Experience (1826)/Songs of Innocence/The Chimney Sweeper@16427223#start=When%20my%20mother%20died%20I%20was%20very%20young%2C&end=So%20if%20all%20do%20their%20duty%2C%20they%20need%20not%20fear%20harm.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16427223&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0e2951a4f0c2a9e89ab281d966e5f270094c67b2dc9b5b6c51aca96015458a5e",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-blake/the-chimney-sweeper-songs-of-innocence.1.ws.html",
+  "source": "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf",
+  "edition": "William Blake, Songs of Innocence and of Experience, copy Z (relief etching, printed 1826; Library of Congress)",
+  "edition_year": 1826,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf&oldid=15642653 (Index page: Year=1826)",
+  "family": "ws:Blake Songs copy Z",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Chimney Sweeper (Songs of Innocence)",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf/12"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Songs+of+Innocence+and+of+Experience+%281826%29%2FSongs+of+Innocence%2FThe+Chimney+Sweeper&oldid=16427223"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

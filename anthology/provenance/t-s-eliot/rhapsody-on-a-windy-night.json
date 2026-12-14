@@ -1,0 +1,296 @@
+{
+ "poem": "t-s-eliot/rhapsody-on-a-windy-night",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Prufrock and Other Observations/Rhapsody on a Windy Night@14646176#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14646176&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a38064bd3b4803bbe5071f096ce0c12870b6e47be9b2b3bdf18a02e87c3db154",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/t-s-eliot/rhapsody-on-a-windy-night.1.ws.html",
+  "source": "ws:Prufrock and Other Observations (1917).djvu",
+  "edition": "T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Prufrock_and_Other_Observations_(1917).djvu&oldid=14646171 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Prufrock and Other Observations (1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Rhapsody on a Windy Night",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Prufrock and Other Observations (1917).djvu/29",
+   "Page:Prufrock and Other Observations (1917).djvu/30",
+   "Page:Prufrock and Other Observations (1917).djvu/31",
+   "Page:Prufrock and Other Observations (1917).djvu/32"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Prufrock+and+Other+Observations%2FRhapsody+on+a+Windy+Night&oldid=14646176"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/4/5/1459/1459-0.txt",
+   "sha256": "df90391c3117b14f8d0b7dcd8f6f40aef2abacd38cecc201e1aa84451bc42ce1",
+   "excerpt": "sources/excerpts/t-s-eliot/rhapsody-on-a-windy-night.2.pg.txt",
+   "source": "pg:1459",
+   "edition": "T. S. Eliot, Prufrock and Other Observations (1917)",
+   "family": "pg:1459",
+   "independent": true,
+   "lines": [
+    78,
+    79
+   ],
+   "identical_lines": 68,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->a",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "a",
+     "copy_text": "Held in lunar synthesis,",
+     "witness_text": "Held in a lunar synthesis,",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->the",
+     "copy_line": null,
+     "witness_line": 5,
+     "copy": "",
+     "witness": "the",
+     "copy_text": "Dissolve the floors of memory",
+     "witness_text": "Dissolve the floors of the memory",
+     "status": "drafted"
+    },
+    {
+     "key": "38:the->a",
+     "copy_line": 38,
+     "witness_line": 39,
+     "copy": "the",
+     "witness": "a",
+     "copy_text": "So the hand of the child, automatic,",
+     "witness_text": "So the hand of a child, automatic",
+     "status": "accepted"
+    },
+    {
+     "key": "54:smooths->smoothes",
+     "copy_line": 54,
+     "witness_line": 55,
+     "copy": "smooths",
+     "witness": "smoothes",
+     "copy_text": "She smooths the hair of the grass.",
+     "witness_text": "She smoothes the hair of the grass.",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->old",
+     "copy_line": null,
+     "witness_line": 61,
+     "copy": "",
+     "witness": "old",
+     "copy_text": "With all the nocturnal smells",
+     "witness_text": "With all the old nocturnal smells",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:1567#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/5/6/1567/1567-0.txt",
+   "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
+   "excerpt": "sources/excerpts/t-s-eliot/rhapsody-on-a-windy-night.3.pg.txt",
+   "source": "pg:1567",
+   "edition": "T. S. Eliot, Poems (1920)",
+   "family": "pg:1567",
+   "independent": true,
+   "lines": [
+    78,
+    79
+   ],
+   "identical_lines": 68,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->a",
+     "copy_line": null,
+     "witness_line": 3,
+     "copy": "",
+     "witness": "a",
+     "copy_text": "Held in lunar synthesis,",
+     "witness_text": "Held in a lunar synthesis,",
+     "status": "drafted"
+    },
+    {
+     "key": "5:Dissolve->Disolve",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "Dissolve",
+     "witness": "Disolve",
+     "copy_text": "Dissolve the floors of memory",
+     "witness_text": "Disolve the floors of memory",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->old",
+     "copy_line": null,
+     "witness_line": 61,
+     "copy": "",
+     "witness": "old",
+     "copy_text": "With all the nocturnal smells",
+     "witness_text": "She is alone With all the old nocturnal smells",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "None:->a",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "a",
+   "copy_text": "Held in lunar synthesis,",
+   "witness_text": "Held in a lunar synthesis,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "None:->the",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "the",
+   "copy_text": "Dissolve the floors of memory",
+   "witness_text": "Dissolve the floors of the memory",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows T. S. Eliot, Prufrock and Other Observations (London, The Egoist Limited, 1917)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "38:the->a",
+   "category": "supported",
+   "copy": "the",
+   "witness_reading": "a",
+   "copy_text": "So the hand of the child, automatic,",
+   "witness_text": "So the hand of a child, automatic",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1567",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "54:smooths->smoothes",
+   "category": "supported",
+   "copy": "smooths",
+   "witness_reading": "smoothes",
+   "copy_text": "She smooths the hair of the grass.",
+   "witness_text": "She smoothes the hair of the grass.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1567",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1459#start=Twelve%20o%E2%80%99clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "None:->old",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "old",
+   "copy_text": "With all the nocturnal smells",
+   "witness_text": "With all the old nocturnal smells",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1567#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "None:->a",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "a",
+   "copy_text": "Held in lunar synthesis,",
+   "witness_text": "Held in a lunar synthesis,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1567#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "5:Dissolve->Disolve",
+   "category": "supported",
+   "copy": "Dissolve",
+   "witness_reading": "Disolve",
+   "copy_text": "Dissolve the floors of memory",
+   "witness_text": "Disolve the floors of memory",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:1459",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/29",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:1567#start=Twelve%20o%27clock.&end=The%20last%20twist%20of%20the%20knife.",
+   "difference": "None:->old",
+   "category": "check-scan",
+   "copy": "",
+   "witness_reading": "old",
+   "copy_text": "With all the nocturnal smells",
+   "witness_text": "She is alone With all the old nocturnal smells",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrufrock_and_Other_Observations_%281917%29.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

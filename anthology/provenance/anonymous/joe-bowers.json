@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/joe-bowers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:21300#start=My%20name%20is%20Joe%20Bowers%2C&end=Was%20inclined%20to%20be%20red.&title=JOE%20BOWERS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/1/3/0/21300/21300-8.txt",
+  "sha256": "4bd131b4dfde200d838856a2fa16f7ff9ebd46ffd59cf84a8916098eb547d799",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/joe-bowers.1.pg.txt",
+  "source": "pg:21300",
+  "edition": "John A. Lomax, Cowboy Songs and Other Frontier Ballads (New York, The Macmillan Company, 1929; first edition 1910, new edition with additions 1916)",
+  "edition_year": 1929,
+  "edition_evidence": "PG #21300 transcribed title page (line copied): 1929",
+  "family": "pg:21300",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "title": "Joe Bowers",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "not level 2: no independent witness"
+ ]
+}

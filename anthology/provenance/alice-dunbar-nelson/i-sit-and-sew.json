@@ -1,0 +1,37 @@
+{
+ "poem": "alice-dunbar-nelson/i-sit-and-sew",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Caroling Dusk/I Sit and Sew@14876557#start=I%20sit%20and%20sew%E2%80%94a%20useless%20task%20it%20seems%2C&end=It%20stifles%20me%E2%80%94God%2C%20must%20I%20sit%20and%20sew%3F&title=I%20SIT%20AND%20SEW",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14876557&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e07aa38308b525ac7c2312f2ab3ffccf2b516d1a7b750451795ea9b00a75252c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alice-dunbar-nelson/i-sit-and-sew.1.ws.html",
+  "source": "ws:Caroling Dusk.pdf",
+  "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+  "edition_year": 1927,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Caroling Dusk.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "I Sit and Sew",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Caroling Dusk.pdf/95"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Caroling+Dusk%2FI+Sit+and+Sew&oldid=14876557"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

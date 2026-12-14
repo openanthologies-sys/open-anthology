@@ -2,7 +2,7 @@
  "poem": "john-keats/la-belle-dame-sans-merci",
  "normalizer": "2",
  "copy_text": {
-  "locator": "wikisource:The Poetical Works of John Keats/La Belle Dame sans Merci@13917845#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&occurrence=2",
+  "locator": "wikisource:The Poetical Works of John Keats/La Belle Dame sans Merci@13917845#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&occurrence=1&end_occurrence=2",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13917845&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "984a35d779604892516f1e7724b7ee18adb13473730365d2bde53d9c41d4b1b3",
@@ -30,7 +30,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "locator": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -40,17 +40,27 @@
    "family": "pg:66619 (OBEV, Clarendon impression)",
    "independent": true,
    "lines": [
-    44,
-    44
+    48,
+    48
    ],
-   "identical_lines": 19,
-   "accidental_lines": 21,
+   "identical_lines": 21,
+   "accidental_lines": 22,
    "stanza_breaks_differ": false,
    "substantive": [
     {
-     "key": "7:cheeks->cheek",
-     "copy_line": 7,
-     "witness_line": 7,
+     "key": "3:has->is",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "has",
+     "witness": "is",
+     "copy_text": "The sedge has wither’d from the lake,",
+     "witness_text": "The sedge is wither’d from the lake,",
+     "status": "accepted"
+    },
+    {
+     "key": "11:cheeks->cheek",
+     "copy_line": 11,
+     "witness_line": 11,
      "copy": "cheeks",
      "witness": "cheek",
      "copy_text": "And on thy cheeks a fading rose",
@@ -58,9 +68,9 @@
      "status": "accepted"
     },
     {
-     "key": "19:sidelong->sideways",
-     "copy_line": 19,
-     "witness_line": 19,
+     "key": "23:sidelong->sideways",
+     "copy_line": 23,
+     "witness_line": 23,
      "copy": "sidelong",
      "witness": "sideways",
      "copy_text": "For sidelong would she bend, and sing",
@@ -68,9 +78,9 @@
      "status": "accepted"
     },
     {
-     "key": "19:bend,->lean,",
-     "copy_line": 19,
-     "witness_line": 19,
+     "key": "23:bend,->lean,",
+     "copy_line": 23,
+     "witness_line": 23,
      "copy": "bend,",
      "witness": "lean,",
      "copy_text": "For sidelong would she bend, and sing",
@@ -78,9 +88,9 @@
      "status": "accepted"
     },
     {
-     "key": "35:They->Who",
-     "copy_line": 35,
-     "witness_line": 35,
+     "key": "39:They->Who",
+     "copy_line": 39,
+     "witness_line": 39,
      "copy": "They",
      "witness": "Who",
      "copy_text": "They cried—“La Belle Dame sans Merci",
@@ -88,8 +98,8 @@
      "status": "accepted"
     },
     {
-     "key": "41:is->",
-     "copy_line": 41,
+     "key": "45:is->",
+     "copy_line": 45,
      "witness_line": null,
      "copy": "is",
      "witness": "",
@@ -101,7 +111,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
+   "locator": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
    "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
@@ -111,16 +121,16 @@
    "family": "pg:19221 (Golden Treasury)",
    "independent": true,
    "lines": [
-    44,
-    44
+    48,
+    48
    ],
-   "identical_lines": 23,
-   "accidental_lines": 20,
+   "identical_lines": 26,
+   "accidental_lines": 21,
    "stanza_breaks_differ": false,
    "substantive": [
     {
-     "key": "41:is->",
-     "copy_line": 41,
+     "key": "45:is->",
+     "copy_line": 45,
      "witness_line": null,
      "copy": "is",
      "witness": "",
@@ -132,7 +142,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
+   "locator": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -142,17 +152,17 @@
    "family": "pg:2619-2622 (Home Book of Verse)",
    "independent": true,
    "lines": [
-    44,
-    44
+    48,
+    48
    ],
-   "identical_lines": 25,
-   "accidental_lines": 16,
+   "identical_lines": 28,
+   "accidental_lines": 17,
    "stanza_breaks_differ": false,
    "substantive": [
     {
-     "key": "10:faery’s->fairy’s",
-     "copy_line": 10,
-     "witness_line": 10,
+     "key": "14:faery’s->fairy’s",
+     "copy_line": 14,
+     "witness_line": 14,
      "copy": "faery’s",
      "witness": "fairy’s",
      "copy_text": "Full beautiful—a faery’s child,",
@@ -160,9 +170,9 @@
      "status": "accepted"
     },
     {
-     "key": "20:faery’s->fairy’s",
-     "copy_line": 20,
-     "witness_line": 20,
+     "key": "24:faery’s->fairy’s",
+     "copy_line": 24,
+     "witness_line": 24,
      "copy": "faery’s",
      "witness": "fairy’s",
      "copy_text": "A faery’s song.",
@@ -170,8 +180,8 @@
      "status": "accepted"
     },
     {
-     "key": "41:is->",
-     "copy_line": 41,
+     "key": "45:is->",
+     "copy_line": 45,
      "witness_line": null,
      "copy": "is",
      "witness": "",
@@ -187,7 +197,7 @@
  "emendations": [],
  "adjudications": [
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "difference": "7:cheeks->cheek",
    "category": "supported",
    "copy": "cheeks",
@@ -205,7 +215,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "difference": "19:sidelong->sideways",
    "category": "supported",
    "copy": "sidelong",
@@ -223,7 +233,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "difference": "19:bend,->lean,",
    "category": "supported",
    "copy": "bend,",
@@ -241,7 +251,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "difference": "35:They->Who",
    "category": "supported",
    "copy": "They",
@@ -259,7 +269,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
    "difference": "10:faery’s->fairy’s",
    "category": "supported",
    "copy": "faery’s",
@@ -277,7 +287,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
    "difference": "20:faery’s->fairy’s",
    "category": "supported",
    "copy": "faery’s",
@@ -295,7 +305,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=2",
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
    "difference": "41:is->",
    "category": "check-scan",
    "copy": "is",
@@ -315,7 +325,7 @@
    "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   },
   {
-   "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=2",
+   "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=1",
    "difference": "41:is->",
    "category": "check-scan",
    "copy": "is",
@@ -335,7 +345,7 @@
    "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   },
   {
-   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms&end=And%20no%20birds%20sing.",
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
    "difference": "41:is->",
    "category": "check-scan",
    "copy": "is",
@@ -351,6 +361,192 @@
    "accepted_by": "rule",
    "rule": "copy-text-stands",
    "accepted_on": "2026-12-07",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "3:has->is",
+   "category": "supported",
+   "copy": "has",
+   "witness_reading": "is",
+   "copy_text": "The sedge has wither’d from the lake,",
+   "witness_text": "The sedge is wither’d from the lake,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "11:cheeks->cheek",
+   "category": "supported",
+   "copy": "cheeks",
+   "witness_reading": "cheek",
+   "copy_text": "And on thy cheeks a fading rose",
+   "witness_text": "And on thy cheek a fading rose",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "23:sidelong->sideways",
+   "category": "supported",
+   "copy": "sidelong",
+   "witness_reading": "sideways",
+   "copy_text": "For sidelong would she bend, and sing",
+   "witness_text": "For sideways would she lean, and sing",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "23:bend,->lean,",
+   "category": "supported",
+   "copy": "bend,",
+   "witness_reading": "lean,",
+   "copy_text": "For sidelong would she bend, and sing",
+   "witness_text": "For sideways would she lean, and sing",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "39:They->Who",
+   "category": "supported",
+   "copy": "They",
+   "witness_reading": "Who",
+   "copy_text": "They cried—“La Belle Dame sans Merci",
+   "witness_text": "Who cried—“La belle Dame sans Merci",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
+   "difference": "14:faery’s->fairy’s",
+   "category": "supported",
+   "copy": "faery’s",
+   "witness_reading": "fairy’s",
+   "copy_text": "Full beautiful—a faery’s child,",
+   "witness_text": "Full beautiful - a fairy’s child,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/256",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
+   "difference": "24:faery’s->fairy’s",
+   "category": "supported",
+   "copy": "faery’s",
+   "witness_reading": "fairy’s",
+   "copy_text": "A faery’s song.",
+   "witness_text": "A fairy’s song.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/257",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "gutenberg:66619#start=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%E2%80%99&occurrence=1",
+   "difference": "45:is->",
+   "category": "check-scan",
+   "copy": "is",
+   "witness_reading": "",
+   "copy_text": "And is this is why I sojourn here,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-13",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
+  },
+  {
+   "witness": "gutenberg:19221#start=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.%22&occurrence=1",
+   "difference": "45:is->",
+   "category": "check-scan",
+   "copy": "is",
+   "witness_reading": "",
+   "copy_text": "And is this is why I sojourn here,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-13",
+   "rung": "c",
+   "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&end_occurrence=2",
+   "difference": "45:is->",
+   "category": "check-scan",
+   "copy": "is",
+   "witness_reading": "",
+   "copy_text": "And is this is why I sojourn here,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-13",
    "rung": "c",
    "scan_checked": "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
   }

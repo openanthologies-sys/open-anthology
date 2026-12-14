@@ -1,0 +1,103 @@
+{
+ "poem": "thomas-traherne/news",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:61586#start=News%20from%20a%20foreign%20country%20came%2C&end=A%20small%20and%20little%20thing%21&title=ON%20NEWS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/1/5/8/61586/61586-0.txt",
+  "sha256": "fbe213d4e1cad631233e06fada59292145e9aaa500afa184252a7017d9ceff82",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/thomas-traherne/news.1.pg.txt",
+  "source": "pg:61586",
+  "edition": "Thomas Traherne, The Poetical Works of Thomas Traherne, 1636?-1674, from the original manuscripts, ed. Bertram Dobell (1906)",
+  "edition_year": 1906,
+  "edition_evidence": "PG #61586 transcribed title page (lines copied): THE POETICAL WORKS OF / 1906",
+  "family": "pg:61586",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Karin Spence, Tim Lindell and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/61586-8.txt]')",
+  "title": "On News",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=News%20from%20a%20foreign%20country%20came&end=A%20small%20and%20little%20thing%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/thomas-traherne/news.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    56,
+    56
+   ],
+   "identical_lines": 32,
+   "accidental_lines": 22,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:enflame->inflame,",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "enflame",
+     "witness": "inflame,",
+     "copy_text": "So much it did my heart enflame",
+     "witness_text": "So much it did my heart inflame,",
+     "status": "drafted"
+    },
+    {
+     "key": "41:nought->naught",
+     "copy_line": 41,
+     "witness_line": 41,
+     "copy": "nought",
+     "witness": "naught",
+     "copy_text": "I knew not yet, (since nought did please",
+     "witness_text": "I knew not yet—since naught did please",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=News%20from%20a%20foreign%20country%20came&end=A%20small%20and%20little%20thing%21",
+   "difference": "3:enflame->inflame,",
+   "category": "variant",
+   "copy": "enflame",
+   "witness_reading": "inflame,",
+   "copy_text": "So much it did my heart enflame",
+   "witness_text": "So much it did my heart inflame,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Traherne, The Poetical Works of Thomas Traherne, 1636?-1674, from the original manuscripts, ed. Bertram Dobell (1906)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=News%20from%20a%20foreign%20country%20came&end=A%20small%20and%20little%20thing%21",
+   "difference": "41:nought->naught",
+   "category": "variant",
+   "copy": "nought",
+   "witness_reading": "naught",
+   "copy_text": "I knew not yet, (since nought did please",
+   "witness_text": "I knew not yet—since naught did please",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Thomas Traherne, The Poetical Works of Thomas Traherne, 1636?-1674, from the original manuscripts, ed. Bertram Dobell (1906)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Karin Spence, Tim Lindell and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/61586-8.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

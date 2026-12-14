@@ -1,0 +1,140 @@
+{
+ "poem": "walter-scott/lochinvar",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Marmion/Canto Fifth@15220818#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=360Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15220818&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5d319c495a4156ae32f131bae93c29b26593c1a11f3be3c97fa44fbe53f8e321",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walter-scott/lochinvar.1.ws.html",
+  "source": "ws:Marmion - Walter Scott (ed. Bayne, 1889).pdf",
+  "edition": "Walter Scott, Marmion, ed. Thomas Bayne (Oxford, Clarendon Press, 1889)",
+  "edition_year": 1889,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Marmion_-_Walter_Scott_(ed._Bayne,_1889).pdf&oldid=15220650 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Marmion - Walter Scott (ed. Bayne, 1889).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Lochinvar",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Marmion - Walter Scott (ed. Bayne, 1889).pdf/155",
+   "Page:Marmion - Walter Scott (ed. Bayne, 1889).pdf/156"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Marmion%2FCanto+Fifth&oldid=15220818"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/walter-scott/lochinvar.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    48,
+    48
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 22,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:weapons->weapon",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "weapons",
+     "witness": "weapon",
+     "copy_text": "And save his good broadsword, he weapons had none,",
+     "witness_text": "And, save his good broadsword, he weapon had none,",
+     "status": "drafted"
+    },
+    {
+     "key": "7:staid->stayed",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "staid",
+     "witness": "stayed",
+     "copy_text": "He staid not for brake, and he stopp’d not for stone,",
+     "witness_text": "He stayed not for brake, and he stopped not for stone,",
+     "status": "accepted"
+    },
+    {
+     "key": "29:ere->era",
+     "copy_line": 29,
+     "witness_line": 29,
+     "copy": "ere",
+     "witness": "era",
+     "copy_text": "He took her soft hand, ere her mother could bar,—",
+     "witness_text": "He took her soft hand, era her mother could bar, -",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F",
+   "difference": "3:weapons->weapon",
+   "category": "variant",
+   "copy": "weapons",
+   "witness_reading": "weapon",
+   "copy_text": "And save his good broadsword, he weapons had none,",
+   "witness_text": "And, save his good broadsword, he weapon had none,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Walter Scott, Marmion, ed. Thomas Bayne (Oxford, Clarendon Press, 1889)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Marmion%2FCanto+Fifth&oldid=15220818",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F",
+   "difference": "7:staid->stayed",
+   "category": "spelling",
+   "copy": "staid",
+   "witness_reading": "stayed",
+   "copy_text": "He staid not for brake, and he stopp’d not for stone,",
+   "witness_text": "He stayed not for brake, and he stopped not for stone,",
+   "proposal": "copy",
+   "reason": "spelling only: 'staid' in the copy-text edition, 'stayed' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMarmion_-_Walter_Scott_%28ed._Bayne%2C_1889%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F",
+   "difference": "29:ere->era",
+   "category": "variant",
+   "copy": "ere",
+   "witness_reading": "era",
+   "copy_text": "He took her soft hand, ere her mother could bar,—",
+   "witness_text": "He took her soft hand, era her mother could bar, -",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Walter Scott, Marmion, ed. Thomas Bayne (Oxford, Clarendon Press, 1889)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMarmion_-_Walter_Scott_%28ed._Bayne%2C_1889%29.pdf/155",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

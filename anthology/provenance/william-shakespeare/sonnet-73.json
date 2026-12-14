@@ -1,0 +1,75 @@
+{
+ "poem": "william-shakespeare/sonnet-73",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:william-shakespeare_poetry#sonnet-73?file=text%2Fsonnets.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/william-shakespeare_poetry/master/src/epub/text/sonnets.xhtml",
+  "sha256": "96eff6fd4b0d05f7ccfba4d33a8b75e2aa1f8834442e43fd9a05097101f588fb",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/william-shakespeare/sonnet-73.1.se.xml",
+  "source": "se:william-shakespeare_poetry",
+  "edition": "The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+  "edition_year": 1887,
+  "edition_evidence": "https://catalog.hathitrust.org/Record/004135080 (catalog record, publishDates 1887; named in the SE content.opf dc:source)",
+  "family": "pg:100",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Sonnet 73",
+  "title_source": "editor",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/100",
+   "https://catalog.hathitrust.org/Record/004135080"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=That%20time%20of%20year%20thou%20may%E2%80%99st%20in%20me%20behold&end=To%20love%20that%20well%20which%20thou%20must%20leave%20ere%20long.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-73.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=That%20time%20of%20year%20thou%20may%27st%20in%20me%20behold&end=To%20love%20that%20well%20which%20thou%20must%20leave%20ere%20long.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-shakespeare/sonnet-73.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:66619, pg:19221"
+ ]
+}

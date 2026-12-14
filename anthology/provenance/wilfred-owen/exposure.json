@@ -1,0 +1,137 @@
+{
+ "poem": "wilfred-owen/exposure",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Exposure@3740823#start=I&end=But%20nothing%20happens.&end_occurrence=4",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3740823&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "049ee825173a6eaefdcc865a56f9e08c8c9dce18a344b30ac75aaaad454ec979",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/exposure.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Exposure",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/38",
+   "Page:Poems (Owen, 1920).djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FExposure&oldid=3740823"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=Our%20brains%20ache%2C%20in%20the%20merciless%20iced%20east%20winds%20that%20knife%20us%20.%20.%20.&end=But%20nothing%20happens.&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/exposure.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "Wilfred Owen and Siegfried Sassoon, Poems (1920)",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "21:fingering->lingering",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "fingering",
+     "witness": "lingering",
+     "copy_text": "Pale flakes with fingering stealth come feeling for our faces—",
+     "witness_text": "Pale flakes with lingering stealth come feeling for our faces—",
+     "status": "drafted"
+    },
+    {
+     "key": "36:this->His",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "this",
+     "witness": "His",
+     "copy_text": "Tonight, this frost will fasten on this mud and us,",
+     "witness_text": "To-night, His frost will fasten on this mud and us,",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->and",
+     "copy_line": null,
+     "witness_line": 37,
+     "copy": "",
+     "witness": "and",
+     "copy_text": "Shrivelling many hands, puckering foreheads crisp.",
+     "witness_text": "Shrivelling many hands and puckering foreheads crisp.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1034#start=Our%20brains%20ache%2C%20in%20the%20merciless%20iced%20east%20winds%20that%20knife%20us%20.%20.%20.&end=But%20nothing%20happens.&end_occurrence=4",
+   "difference": "21:fingering->lingering",
+   "category": "variant",
+   "copy": "fingering",
+   "witness_reading": "lingering",
+   "copy_text": "Pale flakes with fingering stealth come feeling for our faces—",
+   "witness_text": "Pale flakes with lingering stealth come feeling for our faces—",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/38",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Our%20brains%20ache%2C%20in%20the%20merciless%20iced%20east%20winds%20that%20knife%20us%20.%20.%20.&end=But%20nothing%20happens.&end_occurrence=4",
+   "difference": "36:this->His",
+   "category": "variant",
+   "copy": "this",
+   "witness_reading": "His",
+   "copy_text": "Tonight, this frost will fasten on this mud and us,",
+   "witness_text": "To-night, His frost will fasten on this mud and us,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/39",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Our%20brains%20ache%2C%20in%20the%20merciless%20iced%20east%20winds%20that%20knife%20us%20.%20.%20.&end=But%20nothing%20happens.&end_occurrence=4",
+   "difference": "None:->and",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "and",
+   "copy_text": "Shrivelling many hands, puckering foreheads crisp.",
+   "witness_text": "Shrivelling many hands and puckering foreheads crisp.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/39",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

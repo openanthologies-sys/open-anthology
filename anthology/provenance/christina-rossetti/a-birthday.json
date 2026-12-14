@@ -1,0 +1,60 @@
+{
+ "poem": "christina-rossetti/a-birthday",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Goblin Market and Other Poems (1862)/A Birthday@13249315#start=My%20heart%20is%20like%20a%20singing%20bird&end=Is%20come%2C%20my%20love%20is%20come%20to%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13249315&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a428c12a54ce5d0daae38d0ea48e793b4fceca91b98018195334bebc8199de65",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/christina-rossetti/a-birthday.1.ws.html",
+  "source": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "edition": "Christina Georgina Rossetti, Goblin Market and Other Poems (London & Cambridge, UK, Macmillan & Co., 1862)",
+  "edition_year": 1862,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Goblin_Market_and_Other_Poems_-_C_G_Rossetti_(1862,_1st_ed).djvu&oldid=16358882 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Birthday",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/72",
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/73"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Goblin+Market+and+Other+Poems+%281862%29%2FA+Birthday&oldid=13249315"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=My%20heart%20is%20like%20a%20singing%20bird&end=Is%20come%2C%20my%20love%20is%20come%20to%20me.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/christina-rossetti/a-birthday.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619"
+ ]
+}

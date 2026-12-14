@@ -1,6 +1,6 @@
 {
  "poem": "john-greenleaf-whittier/snow-bound-a-winter-idyl",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Snow-Bound: A Winter Idyl@12316465#start=HE%20sun%20that%20brief%20December%20day&end=Of%20Pisa%27s%20leaning%20miracle.",
   "format": "ws-html",
@@ -16,6 +16,10 @@
   "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
   "title": "Snow-Bound: A Winter Idyl",
   "title_source": "editor",
+  "outside_span": {
+   "before": 0,
+   "after": 135
+  },
   "page_qualities": [
    3,
    3,

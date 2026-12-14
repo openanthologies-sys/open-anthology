@@ -6,7 +6,7 @@
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D84+to%3D85+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
   "sha256": "a68dd00eb20243917db8e6234eb643fce1b33cc61509de34d1fc023efb44a53f",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/anonymous/over-the-mountains.1.ws.html",
   "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
   "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=Over%20the%20mountains&end=And%20will%20find%20out%20the%20way.&end_occurrence=2",
+   "locator": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -39,7 +39,7 @@
    "independent": true,
    "lines": [
     40,
-    48
+    56
    ],
    "identical_lines": 18,
    "accidental_lines": 12,
@@ -53,7 +53,7 @@
      "witness": "When",
      "copy_text": "Where there is no place",
      "witness_text": "When there is no place",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:Where->When",
@@ -63,7 +63,7 @@
      "witness": "When",
      "copy_text": "Where there is no space",
      "witness_text": "When there is no space",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:Where->When",
@@ -73,7 +73,7 @@
      "witness": "When",
      "copy_text": "Where the midge dares not venture",
      "witness_text": "When the midge dares not venture",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "16:soon->will",
@@ -83,7 +83,7 @@
      "witness": "will",
      "copy_text": "And soon find out his way.",
      "witness_text": "And will find out the way.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:his->the",
@@ -93,7 +93,7 @@
      "witness": "the",
      "copy_text": "And soon find out his way.",
      "witness_text": "And will find out the way.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:from->for",
@@ -103,7 +103,7 @@
      "witness": "for",
      "copy_text": "A coward from his flight;",
      "witness_text": "A coward for his flight;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "28:thing,->heart!",
@@ -113,7 +113,7 @@
      "witness": "heart!",
      "copy_text": "Poor thing, to be blind;",
      "witness_text": "Poor heart! to be blind;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "30:you->ye",
@@ -123,7 +123,7 @@
      "witness": "ye",
      "copy_text": "Do the best that you may.",
      "witness_text": "Do the best that ye may,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "None:->He",
@@ -133,7 +133,7 @@
      "witness": "He",
      "copy_text": "Blind love, if so ye call him,",
      "witness_text": "He will find out his way.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "37:ye->you",
@@ -143,7 +143,7 @@
      "witness": "you",
      "copy_text": "The lioness, ye may move her",
      "witness_text": "The lioness, you may move her",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "None:->the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
@@ -153,7 +153,7 @@
      "witness": "the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
      "copy_text": "He will find out his way.",
      "witness_text": "He will find out the way.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
@@ -163,7 +163,17 @@
      "witness": "Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
      "copy_text": "He will find out his way.",
      "witness_text": "Should his Love become a swallow,",
-     "status": "open"
+     "status": "drafted"
+    },
+    {
+     "key": "None:->There is no striving To cross his intent; There is no contriving His plots to prevent; But if once the message greet him That his True Love doth stay, If Death should come and meet him, Love will find out the way!",
+     "copy_line": null,
+     "witness_line": 49,
+     "copy": "",
+     "witness": "There is no striving To cross his intent; There is no contriving His plots to prevent; But if once the message greet him That his True Love doth stay, If Death should come and meet him, Love will find out the way!",
+     "copy_text": "He will find out his way.",
+     "witness_text": "There is no striving",
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -194,7 +204,7 @@
      "witness": "When",
      "copy_text": "Where there is no place",
      "witness_text": "When there is no place",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:Where->When",
@@ -204,7 +214,7 @@
      "witness": "When",
      "copy_text": "Where there is no space",
      "witness_text": "When there is no space",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:Where->When",
@@ -214,7 +224,7 @@
      "witness": "When",
      "copy_text": "Where the midge dares not venture",
      "witness_text": "When the midge dares not venture",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "16:soon->will",
@@ -224,7 +234,7 @@
      "witness": "will",
      "copy_text": "And soon find out his way.",
      "witness_text": "And will find out his way.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -255,7 +265,7 @@
      "witness": "",
      "copy_text": "And soon find out his way.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:his->the",
@@ -265,7 +275,7 @@
      "witness": "the",
      "copy_text": "And soon find out his way.",
      "witness_text": "And find out the way.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "32:his->the",
@@ -275,7 +285,7 @@
      "witness": "the",
      "copy_text": "Will find out his way.",
      "witness_text": "Will find out the way.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "37:lioness,->tiger,",
@@ -285,7 +295,7 @@
      "witness": "tiger,",
      "copy_text": "The lioness, ye may move her",
      "witness_text": "The tiger, ye may move her",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "40:his->the",
@@ -295,7 +305,7 @@
      "witness": "the",
      "copy_text": "He will find out his way.",
      "witness_text": "He will find out the way.",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -303,7 +313,377 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "9:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where there is no place",
+   "witness_text": "When there is no place",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "11:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where there is no space",
+   "witness_text": "When there is no space",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "13:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where the midge dares not venture",
+   "witness_text": "When the midge dares not venture",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "16:soon->will",
+   "category": "variant",
+   "copy": "soon",
+   "witness_reading": "will",
+   "copy_text": "And soon find out his way.",
+   "witness_text": "And will find out the way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "16:his->the",
+   "category": "variant",
+   "copy": "his",
+   "witness_reading": "the",
+   "copy_text": "And soon find out his way.",
+   "witness_text": "And will find out the way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "20:from->for",
+   "category": "supported",
+   "copy": "from",
+   "witness_reading": "for",
+   "copy_text": "A coward from his flight;",
+   "witness_text": "A coward for his flight;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "28:thing,->heart!",
+   "category": "supported",
+   "copy": "thing,",
+   "witness_reading": "heart!",
+   "copy_text": "Poor thing, to be blind;",
+   "witness_text": "Poor heart! to be blind;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "30:you->ye",
+   "category": "supported",
+   "copy": "you",
+   "witness_reading": "ye",
+   "copy_text": "Do the best that you may.",
+   "witness_text": "Do the best that ye may,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "None:->He",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "He",
+   "copy_text": "Blind love, if so ye call him,",
+   "witness_text": "He will find out his way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "37:ye->you",
+   "category": "supported",
+   "copy": "ye",
+   "witness_reading": "you",
+   "copy_text": "The lioness, ye may move her",
+   "witness_text": "The lioness, you may move her",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "None:->the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "the way. If the earth it should part him, He would gallop it o’er; If the seas should o’erthwart him, He would swim to the shore; Should",
+   "copy_text": "He will find out his way.",
+   "witness_text": "He will find out the way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "None:->Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Love become a swallow, Through the air to stray, Love will lend wings to follow, And will find out the",
+   "copy_text": "He will find out his way.",
+   "witness_text": "Should his Love become a swallow,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Over%20the%20mountains&end=Love%20will%20find%20out%20the%20way%21",
+   "difference": "None:->There is no striving To cross his intent; There is no contriving His plots to prevent; But if once the message greet him That his True Love doth stay, If Death should come and meet him, Love will find out the way!",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "There is no striving To cross his intent; There is no contriving His plots to prevent; But if once the message greet him That his True Love doth stay, If Death should come and meet him, Love will find out the way!",
+   "copy_text": "He will find out his way.",
+   "witness_text": "There is no striving",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.&occurrence=1",
+   "difference": "9:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where there is no place",
+   "witness_text": "When there is no place",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.&occurrence=1",
+   "difference": "11:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where there is no space",
+   "witness_text": "When there is no space",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.&occurrence=1",
+   "difference": "13:Where->When",
+   "category": "supported",
+   "copy": "Where",
+   "witness_reading": "When",
+   "copy_text": "Where the midge dares not venture",
+   "witness_text": "When the midge dares not venture",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Over%20the%20mountains&end=He%20will%20find%20out%20his%20way.&occurrence=1",
+   "difference": "16:soon->will",
+   "category": "variant",
+   "copy": "soon",
+   "witness_reading": "will",
+   "copy_text": "And soon find out his way.",
+   "witness_text": "And will find out his way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "difference": "16:soon->",
+   "category": "variant",
+   "copy": "soon",
+   "witness_reading": "",
+   "copy_text": "And soon find out his way.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "difference": "16:his->the",
+   "category": "variant",
+   "copy": "his",
+   "witness_reading": "the",
+   "copy_text": "And soon find out his way.",
+   "witness_text": "And find out the way.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "difference": "32:his->the",
+   "category": "supported",
+   "copy": "his",
+   "witness_reading": "the",
+   "copy_text": "Will find out his way.",
+   "witness_text": "Will find out the way.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "difference": "37:lioness,->tiger,",
+   "category": "supported",
+   "copy": "lioness,",
+   "witness_reading": "tiger,",
+   "copy_text": "The lioness, ye may move her",
+   "witness_text": "The tiger, ye may move her",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=Over%20the%20mountains&end=Unknown",
+   "difference": "40:his->the",
+   "category": "supported",
+   "copy": "his",
+   "witness_reading": "the",
+   "copy_text": "He will find out his way.",
+   "witness_text": "He will find out the way.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

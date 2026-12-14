@@ -1,0 +1,206 @@
+# Leads batch 2: Wales, Ireland, Scotland and women by period (selection-leads 2.1, 2.2). Anchors copied by code from the cached pages.
+
+[[poem]]
+poet = "emily-bronte"
+work_id = "emily-bronte/remembrance"
+slug = "remembrance"
+copy = "wikisource:Poems by Currer, Ellis, and Acton Bell/Remembrance@13155795#start=Cold%20in%20the%20earth%E2%80%94and%20the%20deep%20snow%20piled%20above%20thee%2C&end=How%20could%20I%20seek%20the%20empty%20world%20again%3F"
+witnesses = ["gutenberg:66619#first=Cold%20in%20the%20earth%E2%80%94and%20the%20deep%20snow%20piled%20above%20thee%2C", "gutenberg:2620#first=Cold%20in%20the%20earth%E2%80%94and%20the%20deep%20snow%20piled%20above%20thee%2C"]
+tier = "first-500"
+published = 1846
+pub_evidence = "by 1846: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_by_Currer%2C_Ellis%2C_and_Acton_Bell_%28Charlotte%2C_Emily_and_Anne_Bront%C3%AB%2C_1846%29.djvu"
+
+[[poem]]
+poet = "john-davidson"
+work_id = "john-davidson/thirty-bob-a-week"
+slug = "thirty-bob-a-week"
+copy = "wikisource:The Yellow Book/Volume 2/Thirty Bob a Week@14757006#start=I%20COULDN%27T%20touch%20a%20stop%20and%20turn%20a%20screw%2C&end=And%20we%20fall%2C%20face%20forward%2C%20fighting%2C%20on%20the%20deck."
+witnesses = []
+tier = "first-500"
+published = 1894
+pub_evidence = "by 1894: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Yellow_Book_-_02.djvu"
+
+[[poem]]
+poet = "adelaide-anne-procter"
+work_id = "adelaide-anne-procter/a-lost-chord"
+slug = "a-lost-chord"
+copy = "wikisource:Poems (Procter)/A Lost Chord@14689367#start=EATED%20one%20day%20at%20the%20Organ%2C&end=I%20shall%20hear%20that%20grand%20Amen"
+witnesses = []
+tier = "first-500"
+published = 1877
+pub_evidence = "by 1877: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Procter.djvu"
+
+[[poem]]
+poet = "katharine-tynan"
+work_id = "katharine-tynan/sheep-and-lambs"
+slug = "sheep-and-lambs"
+copy = "wikisource:Poems (Tynan)/Sheep and Lambs@14216302#start=All%20in%20the%20April%20evening%2C&end=And%20thought%20on%20the%20Lamb%20of%20God.&occurrence=1"
+witnesses = ["gutenberg:66619#first=All%20in%20the%20April%20evening%2C"]
+tier = "first-500"
+published = 1901
+pub_evidence = "by 1901: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Tynan.djvu"
+
+[[poem]]
+poet = "celia-thaxter"
+work_id = "celia-thaxter/the-sandpiper"
+slug = "the-sandpiper"
+copy = "wikisource:Poems (Thaxter)/The Sandpiper@15569765#start=Across%20the%20narrow%20beach%20we%20flit%2C&end=Thou%2C%20little%20sandpiper%2C%20and%20I%3F"
+witnesses = ["gutenberg:2621#first=Across%20the%20narrow%20beach%20we%20flit%2C"]
+tier = "first-500"
+published = 1874
+pub_evidence = "by 1874: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Thaxter.djvu"
+
+[[poem]]
+poet = "helen-hunt-jackson"
+work_id = "helen-hunt-jackson/emigravit"
+slug = "emigravit"
+copy = "wikisource:Poems (Jackson)/Emigravit@14388486#start=ITH%20sails%20full%20set%2C%20the%20ship%20her%20anchor%20weighs.&end=But%20%22Emigrated%20to%20another%20star%21%22"
+witnesses = []
+tier = "first-500"
+published = 1892
+pub_evidence = "by 1892: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Jackson.djvu"
+
+[[poem]]
+poet = "felicia-hemans"
+work_id = "felicia-hemans/the-homes-of-england"
+slug = "the-homes-of-england"
+copy = "wikisource:Records of Woman: with Other Poems/The Homes of England@12268653#start=The%20stately%20Homes%20of%20England%2C&end=Its%20country%20and%20its%20God%21%5B1%5D"
+witnesses = []
+tier = "first-500-life70"
+published = 1828
+pub_evidence = "by 1828: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ARecords_of_Woman.pdf"
+
+[[poem]]
+poet = "felicia-hemans"
+work_id = "felicia-hemans/the-graves-of-a-household"
+slug = "the-graves-of-a-household"
+copy = "wikisource:Records of Woman: with Other Poems/The Graves of a Household@9732737#start=They%20grew%20in%20beauty%2C%20side%20by%20side%2C&end=And%20nought%20beyond%2C%20oh%2C%20earth%21"
+witnesses = []
+tier = "first-500-life70"
+published = 1828
+pub_evidence = "by 1828: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ARecords_of_Woman.pdf"
+
+[[poem]]
+poet = "alice-meynell"
+work_id = "alice-meynell/renouncement"
+slug = "renouncement"
+copy = "wikisource:Poems (Meynell, 1921)/Renouncement@4523581#start=I%20MUST%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C&end=I%20run%2C%20I%20run%2C%20I%20am%20gathered%20to%20thy%20heart."
+witnesses = ["gutenberg:66619#first=I%20MUST%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C", "gutenberg:2620#first=I%20MUST%20not%20think%20of%20thee%3B%20and%2C%20tired%20yet%20strong%2C"]
+tier = "first-500"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems%2C_Meynell%2C_1921.djvu"
+
+[[poem]]
+poet = "ella-wheeler-wilcox"
+work_id = "ella-wheeler-wilcox/solitude"
+slug = "solitude"
+copy = "wikisource:Poems of Passion/Solitude@15831767#start=Laugh%2C%20and%20the%20world%20laughs%20with%20you%3B&end=Through%20the%20narrow%20aisles%20of%20pain."
+witnesses = []
+tier = "first-500"
+published = 1883
+pub_evidence = "by 1883: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_of_Passion_%281883%2C_W._B._Conkey%29.djvu"
+
+[[poem]]
+poet = "sara-teasdale"
+work_id = "sara-teasdale/barter"
+slug = "barter"
+copy = "wikisource:Love Songs (1917)/Barter@15510907#start=Life%20has%20loveliness%20to%20sell%2C&end=Give%20all%20you%20have%20been%2C%20or%20could%20be.&occurrence=1"
+witnesses = []
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ALove_Songs.djvu"
+
+[[poem]]
+poet = "violet-jacob"
+work_id = "violet-jacob/bonnie-joann"
+slug = "bonnie-joann"
+copy = "gutenberg:69484#start=We%E2%80%99ve%20stookit%20the%20hairst%20an%E2%80%99%20we%E2%80%99re%20needin%E2%80%99&end=My%20bonnie%20Joann%21&title=BONNIE%20JOANN"
+witnesses = []
+tier = "first-500"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, PG #69484"
+
+[[poem]]
+poet = "violet-jacob"
+work_id = "violet-jacob/hallowe-en"
+slug = "hallowe-en"
+copy = "gutenberg:69484#start=The%20tattie-liftin%E2%80%99s%20nearly%20through%2C&end=And%20the%20lichts%20o%E2%80%99%20Hallowe%E2%80%99en%20in%20France%21&title=HALLOWE%E2%80%99EN"
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, PG #69484"
+
+[[poem]]
+poet = "james-hogg"
+work_id = "james-hogg/a-boys-song"
+slug = "a-boys-song"
+copy = "wikisource:The Book of Scottish Song/A Boy's Song@13763155#start=Where%20the%20pools%20are%20bright%20and%20deep%2C&end=That%27s%20the%20way%20for%20Billy%20and%20me.&end_occurrence=5"
+witnesses = ["gutenberg:66619#first=Where%20the%20pools%20are%20bright%20and%20deep%2C", "gutenberg:2619#first=Where%20the%20pools%20are%20bright%20and%20deep%2C"]
+tier = "first-500"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+
+
+[[poem]]
+poet = "lydia-sigourney"
+work_id = "lydia-sigourney/indian-names"
+slug = "indian-names"
+copy = "wikisource:Poems (Sigourney, 1834)/Indian Names@14866422#start=Ye%20say%20they%20all%20have%20passed%20away%2C&end=From%20that%20far%20land%20to%20him%3F"
+witnesses = []
+tier = "first-500"
+published = 1834
+pub_evidence = "by 1834: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_Sigourney%2C_1834.pdf"
+
+
+[[poem]]
+poet = "francis-ledwidge"
+work_id = "francis-ledwidge/had-i-a-golden-pound"
+slug = "had-i-a-golden-pound"
+copy = "wikisource:The Complete Poems of Francis Ledwidge/Last Songs/Had I a Golden Pound@6070190#start=Had%20I%20a%20golden%20pound%20to%20spend%2C&end=Had%20I%20a%20golden%20pound%20to%20spend."
+witnesses = []
+tier = "first-500"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Complete_Poems_of_Francis_Ledwidge%2C_1919.djvu"
+
+
+[[poem]]
+poet = "francis-ledwidge"
+work_id = "francis-ledwidge/soliloquy"
+slug = "soliloquy"
+copy = "wikisource:The Complete Poems of Francis Ledwidge/Last Songs/Soliloquy@6070165#start=When%20I%20was%20young%20I%20had%20a%20care&end=A%20little%20grave%20that%20has%20no%20name."
+witnesses = []
+tier = "standard"
+published = 1919
+pub_evidence = "by 1919: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Complete_Poems_of_Francis_Ledwidge%2C_1919.djvu"
+
+
+[[poem]]
+poet = "robert-fergusson"
+work_id = "robert-fergusson/hallow-fair"
+slug = "hallow-fair"
+copy = "wikisource:The Book of Scottish Song/Hallow-fair@14712128#start=There%27s%20fouth%20o%27%20braw%20Jockies%20and%20Jennies&end=Though%20she%20was%20baith%20scaulie%20and%20squint."
+witnesses = []
+tier = "first-500"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+
+[[poem]]
+poet = "joanna-baillie"
+work_id = "joanna-baillie/hooly-and-fairly"
+slug = "hooly-and-fairly"
+copy = "wikisource:The Book of Scottish Song/Hooly and Fairly@9259416#start=Oh%2C%20neighbours%21%20what%20had%20I%20ado%20for%20to%20marry%2C&end=Wasting%20my%20breath%20to%20cry%20hooly%20and%20fairly%21"
+witnesses = []
+tier = "first-500"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"
+
+
+[[poem]]
+poet = "joanna-baillie"
+work_id = "joanna-baillie/todlin-hame"
+slug = "todlin-hame"
+copy = "wikisource:The Book of Scottish Song/Todlin' Hame@14234496#start=When%20white%20was%20my%20o%27erlay%20as%20foam%20o%27%20the%20linn%2C&end=Wi%27%20poverty%20keep%20nae%20companie."
+witnesses = []
+tier = "first-500-life70"
+published = 1843
+pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"

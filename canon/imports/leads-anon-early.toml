@@ -1,0 +1,1152 @@
+# Leads 1.3 (anonymous, oral and early): ballads from Frank Sidgwick, Popular Ballads of the Olden Time (DP, PG).
+# Anchors are source lines copied by code. Witnesses: Oxford Book of Ballads (PG #44593).
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lord-randal"
+slug = "lord-randal"
+title = "Lord Randal"
+title_evidence = "the Oxford Book of Ballads (1910), no. 66 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=%E2%80%98O%20where%20hae%20ye%20been%2C%20Lord%20Randal%2C%20my%20son%3F&end=For%20I%E2%80%99m%20sick%20at%20the%20heart%2C%20and%20I%20fain%20wald%20lie%20down.%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98O%20where%20hae%20ye%20been%2C%20Lord%20Randal%2C%20my%20son%3F"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-cruel-mother"
+slug = "the-cruel-mother"
+title = "The Cruel Mother"
+title_evidence = "the Oxford Book of Ballads (1910), no. 22 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=She%20leaned%20her%20back%20unto%20a%20thorn%3B&end=And%20there%20thou%E2%80%99ll%20enter%20step%20by%20step.%E2%80%99"
+witnesses = ["gutenberg:44593#first=She%20lean%E2%80%99d%20her%20back%20unto%20a%20thorn%3B"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/fair-margaret-and-sweet-william"
+slug = "fair-margaret-and-sweet-william"
+title = "Fair Margaret and Sweet William"
+title_evidence = "the Oxford Book of Ballads (1910), no. 62 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=As%20it%20fell%20out%20on%20a%20long%20summer%E2%80%99s%20day%2C&end=Or%20they%20had%20now%20been%20there."
+witnesses = ["gutenberg:44593#first=As%20it%20fell%20out%20on%20a%20long%20summer%E2%80%99s%20day%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lord-thomas-and-fair-annet"
+slug = "lord-thomas-and-fair-annet"
+title = "Lord Thomas and Fair Annet"
+title_evidence = "the Oxford Book of Ballads (1910), no. 54 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Lord%20Thomas%20and%20Fair%20Annet&end=They%20were%20twa%20luvers%20deare."
+witnesses = ["gutenberg:44593#first=Lord%20Thomas%20and%20Fair%20Annet"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lord-lovel"
+slug = "lord-lovel"
+title = "Lord Lovel"
+title_evidence = "the Oxford Book of Ballads (1910), no. 155 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Lord%20Lovel%20he%20stood%20at%20his%20castle-gate%2C&end=For%20all%20lovers%20true%20to%20admire."
+witnesses = ["gutenberg:44593#first=Lord%20Lovel%20he%20stood%20at%20his%20castle-gate%2C"]
+tier = "standard"
+span_ok = "Sidgwick's numbered annotations (e.g. 1.4,5: ...) follow the poem; they are not verse"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-brown-girl"
+slug = "the-brown-girl"
+title = "The Brown Girl"
+title_evidence = "the Oxford Book of Ballads (1910), no. 157 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=%E2%80%98I%20am%20as%20brown%20as%20brown%20can%20be%2C&end=Where%20you%20do%20lie%20beneath.%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98I%20am%20as%20brown%20as%20brown%20can%20be%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lamkin"
+slug = "lamkin"
+title = "Lamkin"
+title_evidence = "the Oxford Book of Ballads (1910), no. 78 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=It%E2%80%99s%20Lamkin%20was%20a%20mason%20good&end=When%20she%20was%20tied%20to%20the%20stake."
+witnesses = ["gutenberg:44593#first=It%E2%80%99s%20Lamkin%20was%20a%20mason%20good"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/glasgerion"
+slug = "glasgerion"
+title = "Glasgerion"
+title_evidence = "the Oxford Book of Ballads (1910), no. 40 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Glasgerion%20was%20a%20king%E2%80%99s%20own%20son%2C&end=These%20three%20lives%20were%20all%20gone."
+witnesses = ["gutenberg:44593#first=Glasgerion%20was%20a%20King%E2%80%99s%20own%20son%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-gay-goshawk"
+slug = "the-gay-goshawk"
+title = "The Gay Goshawk"
+title_evidence = "the Oxford Book of Ballads (1910), no. 60 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=%E2%80%98O%20well%E2%80%99s%20me%20o%E2%80%99%20my%20gay%20goss-hawk%2C&end=Your%20sister%E2%80%99s%20play%E2%80%99d%20you%20scorn.%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98O%20well%E2%80%99s%20me%20o%E2%80%99%20my%20gay%20goss-hawk%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-douglas-tragedy"
+slug = "the-douglas-tragedy"
+title = "The Douglas Tragedy"
+title_evidence = "the Oxford Book of Ballads (1910), no. 39 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=%E2%80%98Rise%20up%2C%20rise%20up%20now%2C%20Lord%20Douglas%2C%E2%80%99%20she%20says%2C&end=And%20flang%E2%80%99t%20in%20St.%20Mary%E2%80%99s%20Loch."
+witnesses = ["gutenberg:44593#first=%E2%80%98Rise%20up%2C%20rise%20up%2C%20now%20Lord%20Douglas%2C%E2%80%99%20she%20says%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/young-bekie"
+slug = "young-bekie"
+title = "Young Bekie"
+title_evidence = "the Oxford Book of Ballads (1910), no. 44 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Young%20Bekie%20was%20as%20brave%20a%20knight&end=An%E2%80%99%20send%20her%20back%20at%20even%3F%E2%80%99"
+witnesses = ["gutenberg:44593#first=Young%20Bekie%20was%20as%20brave%20a%20knight"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/little-musgrave-and-lady-barnard"
+slug = "little-musgrave-and-lady-barnard"
+title = "Little Musgrave and Lady Barnard"
+title_evidence = "the Oxford Book of Ballads (1910), no. 50 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=As%20it%20fell%20one%20holy-day%2C&end=For%20she%20came%20of%20the%20better%20kin.%E2%80%99"
+witnesses = ["gutenberg:44593#first=_O%20wow%20for%20day%21"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/fair-annie"
+slug = "fair-annie"
+title = "Fair Annie"
+title_evidence = "the Oxford Book of Ballads (1910), no. 42 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=%E2%80%98It%E2%80%99s%20narrow%2C%20narrow%2C%20make%20your%20bed%2C&end=That%20I%20gae%20maiden%20hame%21%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98It%E2%80%99s%20narrow%2C%20narrow%2C%20mak%20your%20bed%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/child-waters"
+slug = "child-waters"
+title = "Childe Waters"
+title_evidence = "the Oxford Book of Ballads (1910), no. 46 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Childe%20Watters%20in%20his%20stable%20stoode%2C&end=They%20shall%20bee%20vpon%20one%20day.%E2%80%99"
+witnesses = ["gutenberg:44593#first=Childe%20Waters%20in%20his%20stable%20stood"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/earl-brand"
+slug = "earl-brand"
+title = "Earl Brand"
+title_evidence = "the Oxford Book of Ballads (1910), no. 38 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=Oh%20did%20ye%20ever%20hear%20o%E2%80%99%20brave%20Earl%20Bran%E2%80%99%3F&end=But%20it%E2%80%99s%20been%20that%20o%E2%80%99%20fair%20seventeen.%E2%80%99"
+witnesses = ["gutenberg:44593#first=O%20did%20ye%20ever%20hear%20o%E2%80%99%20brave%20Earl%20Brand%3F"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/willie-o-winsbury"
+slug = "willie-o-winsbury"
+title = "Willie O’ Winsbury"
+title_evidence = "the copy-text heading 'WILLIE O’ WINSBURY' (PG #20469)"
+copy = "gutenberg:20469#start=The%20king%20he%20hath%20been%20a%20prisoner%2C&end=As%20they%20can%20grind%20in%20a%20year.%E2%80%99"
+witnesses = []
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/young-waters"
+slug = "young-waters"
+title = "Young Waters"
+title_evidence = "the Oxford Book of Ballads (1910), no. 82 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=About%20Yule%2C%20when%20the%20wind%20blew%20cule%2C&end=Young%20Waters%20he%20did%20die."
+witnesses = ["gutenberg:44593#first=About%20Yule%2C%20when%20the%20wind%20blew%20cule%2C"]
+tier = "standard"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-cruel-brother"
+slug = "the-cruel-brother"
+title = "The Cruel Brother"
+title_evidence = "the Oxford Book of Ballads (1910), no. 64 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20469#start=There%20was%20three%20ladies%20play%E2%80%99d%20at%20the%20ba%E2%80%99%2C&end=To%20see%20the%20bridegroom%20rive%20his%20hair."
+witnesses = ["gutenberg:44593#first=There%20were%20three%20ladies%20play%E2%80%99d%20at%20the%20ba%E2%80%99%2C"]
+tier = "standard"
+span_ok = "Sidgwick's numbered annotations (e.g. 1.4,5: ...) follow the poem; they are not verse"
+published = 1903
+pub_evidence = "by 1903: PG #20469 title page of the copy-text edition (line copied): London. MCMIII"
+basis_published = 1903
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, First Series: Ballads of Romance and Chivalry (1903, PG #20469); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/tam-lin"
+slug = "tam-lin"
+title = "Tam Lin"
+title_evidence = "the Oxford Book of Ballads (1910), no. 2 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=O%20I%20forbid%20you%2C%20maidens%20a%E2%80%99%2C&end=And%20put%20in%20twa%20een%20o%E2%80%99%20tree.%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98O%20I%20forbid%20you%2C%20maidens%20a%E2%80%99%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-unquiet-grave"
+slug = "the-unquiet-grave"
+title = "The Unquiet Grave"
+title_evidence = "the Oxford Book of Ballads (1910), no. 34 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=%E2%80%98The%20wind%20doth%20blow%20today%2C%20my%20love%2C&end=Till%20God%20calls%20you%20away.%E2%80%99"
+witnesses = ["gutenberg:44593#first=%E2%80%98The%20wind%20doth%20blow%20to-day%2C%20my%20love%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/clerk-saunders"
+slug = "clerk-saunders"
+title = "Clerk Saunders"
+title_evidence = "the Oxford Book of Ballads (1910), no. 27 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Clark%20Sanders%20and%20May%20Margret&end=And%20she%20gaed%20weeping%20away."
+witnesses = ["gutenberg:44593#first=PART%20I"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-great-silkie-of-sule-skerrie"
+slug = "the-great-silkie-of-sule-skerrie"
+title = "The Great Silkie of Sule Skerrie"
+title_evidence = "the Oxford Book of Ballads (1910), no. 31 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=An%20eartly%20nourris%20sits%20and%20sings%2C&end=He%E2%80%99ll%20schoot%20baith%20my%20young%20son%20and%C2%A0me.%E2%80%99"
+witnesses = ["gutenberg:44593#first=An%20earthly%20nourrice%5B245%5D%20sits%20and%20sings%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-cherry-tree-carol"
+slug = "the-cherry-tree-carol"
+title = "The Cherry-Tree Carol"
+title_evidence = "the Oxford Book of Ballads (1910), no. 101 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Joseph%20was%20an%20old%20man%2C&end=With%20which%20we%20were%20christened.%E2%80%99"
+witnesses = ["gutenberg:44593#first=Joseph%20was%20an%20old%20man%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/get-up-and-bar-the-door"
+slug = "get-up-and-bar-the-door"
+title = "Get up and Bar the Door"
+title_evidence = "the Oxford Book of Ballads (1910), no. 172 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=It%20fell%20about%20the%20Martinmas%20time%2C&end=Get%20up%20and%20bar%20the%20door.%E2%80%99"
+witnesses = ["gutenberg:44593#first=It%20fell%20about%20the%20Martinmas%20time%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-daemon-lover"
+slug = "the-daemon-lover"
+title = "The Daemon Lover"
+title_evidence = "the Oxford Book of Ballads (1910), no. 28 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=%E2%80%98O%20whare%20hae%20ye%20been%2C%20my%20dearest%20dear%2C&end=Perish%E2%80%99d%20all%20on%20the%20coast%20of%20Spain."
+witnesses = ["gutenberg:44593#first=%E2%80%98O%20where%20hae%20ye%20been%2C%20my%20long%2C%20long%20love%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/sir-hugh"
+slug = "sir-hugh"
+title = "Hugh of Lincoln"
+title_evidence = "the Oxford Book of Ballads (1910), no. 79 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Four%20and%20twenty%20bonny%20boys&end=Sin%20Adam%E2%80%99s%20days%20begun."
+witnesses = ["gutenberg:44593#first=A%E2%80%99%20the%20boys%20of%20merry%20Lincoln"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lady-isabel-and-the-elf-knight"
+slug = "lady-isabel-and-the-elf-knight"
+title = "Lady Isabel and the Elf-Knight"
+title_evidence = "the Oxford Book of Ballads (1910), no. 8 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Fair%20lady%20Isabel%20sits%20in%20her%20bower%20sewing%2C&end=Lye%20ye%20here%2C%20a%20husband%20to%20them%C2%A0a%E2%80%99.%E2%80%99"
+witnesses = ["gutenberg:44593#first=_My%20plaid%20awa%E2%80%99%2C%20my%20plaid%20awa%E2%80%99%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-carnal-and-the-crane"
+slug = "the-carnal-and-the-crane"
+title = "The Carnal and the Crane"
+title_evidence = "the copy-text heading 'THE CARNAL AND THE CRANE' (PG #25511)"
+copy = "gutenberg:25511#start=As%20I%20pass%E2%80%99d%20by%20a%20river%20side%2C&end=She%E2%80%99s%20now%20brought%20forth%20a%20son."
+witnesses = []
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/dives-and-lazarus"
+slug = "dives-and-lazarus"
+title = "Dives and Lazarus"
+title_evidence = "the Oxford Book of Ballads (1910), no. 109 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=Then%20the%20devil%20should%20have%20no%20power.%E2%80%99&occurrence=1"
+witnesses = ["gutenberg:44593#first=As%20it%20fell%20out%20upon%20a%20day%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/saint-stephen-and-king-herod"
+slug = "saint-stephen-and-king-herod"
+title = "St. Stephen and King Herod"
+title_evidence = "the Oxford Book of Ballads (1910), no. 98 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Seynt%20Stevene%20was%20a%20clerk&end=on%20Crystes%20owyn%20day."
+witnesses = ["gutenberg:44593#first=Saint%20Stephen%20was%20a%20clerk"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/kemp-owyne"
+slug = "kemp-owyne"
+title = "Kemp Owyne"
+title_evidence = "the Oxford Book of Ballads (1910), no. 13 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=Her%20mother%20died%20when%20she%20was%20young%2C&end=As%20fair%20a%20woman%20as%20fair%20could%C2%A0be."
+witnesses = ["gutenberg:44593#first=Her%20mother%20died%20when%20she%20was%20young%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/alison-gross"
+slug = "alison-gross"
+title = "Alison Gross"
+title_evidence = "the Oxford Book of Ballads (1910), no. 12 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=O%20Allison%20Gross%2C%20that%20lives%20in%20yon%20tow%E2%80%99r%2C&end=And%20I%20nae%20mair%20maun%20toddle%20about%20the%20tree."
+witnesses = ["gutenberg:44593#first=O%20Alison%20Gross%2C%20that%20lives%20in%20yon%20tow%E2%80%99r%2C"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-wee-wee-man"
+slug = "the-wee-wee-man"
+title = "The Wee Wee Man"
+title_evidence = "the Oxford Book of Ballads (1910), no. 11 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=As%20I%20was%20wa%E2%80%99king%20all%20alone%2C&end=My%20wee%20wee%20man%20was%20clean%20awa%E2%80%99."
+witnesses = ["gutenberg:44593#first=As%20I%20was%20walking%20mine%20alane"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-broomfield-hill"
+slug = "the-broomfield-hill"
+title = "The Broomfield Hill"
+title_evidence = "the Oxford Book of Ballads (1910), no. 24 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=There%20was%20a%20knight%20and%20a%20lady%20bright%2C&end=Than%20she%20fled%20through%20the%20broom.%E2%80%99"
+witnesses = ["gutenberg:44593#first=There%20was%20a%20knight%20and%20a%20lady%20bright"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/king-john-and-the-abbot-of-canterbury"
+slug = "king-john-and-the-abbot-of-canterbury"
+title = "King John and the Abbot of Canterbury"
+title_evidence = "the Oxford Book of Ballads (1910), no. 173 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=An%20ancient%20story%20Ile%20tell%20you%20anon&end=Thou%20hast%20brought%20him%20a%20pardon%20from%20good%20king%20John.%E2%80%99"
+witnesses = ["gutenberg:44593#first=An%20ancient%20story%20I%E2%80%99ll%20tell%20you%20anon"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/young-hunting"
+slug = "young-hunting"
+title = "Young Hunting"
+title_evidence = "the Oxford Book of Ballads (1910), no. 30 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:25511#start=%E2%80%98O%20Lady%2C%20rock%20never%20your%20young%20son%20young&end=She%20burnt%20like%20hoky-gren."
+witnesses = ["gutenberg:44593#first=%E2%80%98O%20lady%2C%20rock%20never%20your%20young%20son%20young"]
+tier = "standard"
+published = 1904
+pub_evidence = "by 1904: PG #25511 title page of the copy-text edition (line copied): London. MCMIV"
+basis_published = 1904
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Second Series: Ballads of Mystery and Miracle and Fyttes of Mirth (1904, PG #25511); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/johnie-armstrong"
+slug = "johnie-armstrong"
+title = "Johnie Armstrong"
+title_evidence = "the Oxford Book of Ballads (1910), no. 89 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=There%20dwelt%20a%20man%20in%20faire%20Westmerland%2C&end=O%27%20the%20treacherous%20Scots%20reveng%27d%20hee%27d%20be."
+witnesses = ["gutenberg:44593#first=Sum%20speiks%20of%20lords%2C%20sum%20speiks%20of%20lairds%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/kinmont-willie"
+slug = "kinmont-willie"
+title = "Kinmont Willie"
+title_evidence = "the Oxford Book of Ballads (1910), no. 137 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=O%20have%20ye%20na%20heard%20o%27%20the%20fause%20Sakelde%3F&end=For%20a%27%20the%20gowd%20in%20Christentie.%27"
+witnesses = ["gutenberg:44593#first=O%20have%20ye%20na%20heard%20o%E2%80%99%20the%20fause%20Sakelde%3F"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-twa-brothers"
+slug = "the-twa-brothers"
+title = "The Twa Brothers"
+title_evidence = "the Oxford Book of Ballads (1910), no. 63 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=There%20were%20twa%20brethren%20in%20the%20north%2C&end=And%20home%20again%20will%20never%20come.%27"
+witnesses = ["gutenberg:44593#first=There%20were%20twa%20brethren%20in%20the%20North%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-gipsy-laddie"
+slug = "the-gipsy-laddie"
+title = "The Gipsy Laddie"
+title_evidence = "the copy-text heading 'THE GIPSY LADDIE' (PG #20624)"
+copy = "gutenberg:20624#start=There%20cam%20singers%20to%20Earl%20Cassillis%27%20gates%2C&end=For%20the%20stealing%20of%20a%20wanton%20lady.%27"
+witnesses = []
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/bessy-bell-and-mary-gray"
+slug = "bessy-bell-and-mary-gray"
+title = "Bessie Bell and Mary Gray"
+title_evidence = "the Oxford Book of Ballads (1910), no. 176 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=O%20Bessie%20Bell%20and%20Mary%20Gray%2C&end=And%20theekit%20it%20o%27er%20wi%27%20rashes.&end_occurrence=2"
+witnesses = ["gutenberg:44593#first=O%20Bessie%20Bell%20and%20Mary%20Gray%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-heir-of-linne"
+slug = "the-heir-of-linne"
+title = "The Heir of Linne"
+title_evidence = "the Oxford Book of Ballads (1910), no. 80 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=Of%20all%20the%20lords%20in%20fair%20Scotland&end=If%20e%27er%20my%20land%20stand%20in%20any%20jeopardy%21%27"
+witnesses = ["gutenberg:44593#first=The%20bonny%20heir%2C%20and%20the%20well-faur%E2%80%99d%5B502%5D%20heir%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-baron-of-brackley"
+slug = "the-baron-of-brackley"
+title = "The Baron of Brackley"
+title_evidence = "the Oxford Book of Ballads (1910), no. 149 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=Inverey%20cam%20doun%20Deeside%2C%20whistlin%27%20and%20playin%27%2C&end=The%20Baronne%20o%27%20Braikley%20is%20dead%20and%20awa%27."
+witnesses = ["gutenberg:44593#first=Inverey%20cam%E2%80%99%20doun%20Deeside%2C%20whistlin%E2%80%99%20and%20playin%E2%80%99%3B"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/dick-o-the-cow"
+slug = "dick-o-the-cow"
+title = "Dick o’ the Cow"
+title_evidence = "the Oxford Book of Ballads (1910), no. 142 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=Now%20Liddisdale%20has%20long%20lain%20in%2C&end=And%20Burgh%20under%20Stanemuir%20there%20dwels%20Dickie."
+witnesses = ["gutenberg:44593#first=Now%20Liddesdale%20has%20lain%20lang%20in%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lord-maxwells-last-goodnight"
+slug = "lord-maxwells-last-goodnight"
+title = "Lord Maxwell’s Last Goodnight"
+title_evidence = "the Oxford Book of Ballads (1910), no. 151 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:20624#start=%27Adiew%2C%20madam%20my%20mother%20dear%2C&end=And%20Lord%20Maxwell%20has%20ta%27en%20his%20goodnight."
+witnesses = ["gutenberg:44593#first=%E2%80%98Adieu%2C%20madame%2C%20my%20mother%20dear%2C"]
+tier = "standard"
+published = 1906
+pub_evidence = "by 1906: PG #20624 title page of the copy-text edition (line copied): London. MCMVI"
+basis_published = 1906
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Third Series: Ballads of Scottish Tradition and Romance (1906, PG #20624); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/robin-hoods-death"
+slug = "robin-hoods-death"
+title = "The Death of Robin Hood"
+title_evidence = "the Oxford Book of Ballads (1910), no. 125 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=%E2%80%98I%20will%20never%20eat%20nor%20drink%2C%E2%80%99%20Robin%20Hood%20said%2C&end=My%20met-yard%20wi%20.%20.%20.%E2%80%99"
+witnesses = ["gutenberg:44593#first=When%20Robin%20Hood%20and%20Little%20John"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/robin-hood-and-the-monk"
+slug = "robin-hood-and-the-monk"
+title = "Robin Hood and the Monk"
+title_evidence = "the Oxford Book of Ballads (1910), no. 117 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=In%20summer%2C%20when%20the%20shaws%20be%20sheen&end=Bring%20us%20all%20to%20his%20bliss%21"
+witnesses = ["gutenberg:44593#first=In%20somer%2C%20when%20the%20shawes%5B956%5D%20be%20sheyne%5B957%5D%2C"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/robin-hood-and-guy-of-gisborne"
+slug = "robin-hood-and-guy-of-gisborne"
+title = "Robin Hood and Guy of Gisborne"
+title_evidence = "the Oxford Book of Ballads (1910), no. 116 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=When%20shaws%20been%20sheen%2C%20and%20shradds%20full%20fair%2C&end=Did%20cleave%20his%20heart%20in%20twain."
+witnesses = ["gutenberg:44593#first=When%20shaws%5B926%5D%20beene%20sheene%5B927%5D%2C%20and%20shradds%5B928%5D%20full%20fayre%2C"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/robin-hood-and-the-potter"
+slug = "robin-hood-and-the-potter"
+title = "Robin Hood and the Potter"
+title_evidence = "the copy-text heading 'ROBIN HOOD AND THE POTTER' (PG #28744)"
+copy = "gutenberg:28744#start=In%20summer%2C%20when%20the%20leav%C3%ABs%20spring%2C&end=And%20save%20all%20good%20yeomanry%21"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-outlaw-murray"
+slug = "the-outlaw-murray"
+title = "The Outlaw Murray"
+title_evidence = "the Oxford Book of Ballads (1910), no. 84 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=Ettrick%20Forest%20is%20a%20fair%20forest%2C&end=As%20did%20the%20Outlaw%20Murray%20of%20the%20forest%20free%3F"
+witnesses = ["gutenberg:44593#first=Ettrick%20Forest%20is%20a%20fair%20forest%2C"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/sir-andrew-barton"
+slug = "sir-andrew-barton"
+title = "Sir Andrew Barton"
+title_evidence = "the Oxford Book of Ballads (1910), no. 130 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=As%20it%20befell%20in%20midsummer-time%2C&end=To%20bring%20them%20to%20my%20brother%2C%20King%20Jamie.%E2%80%99"
+witnesses = ["gutenberg:44593#first=As%20it%20befel%20in%20midsummer-time%2C"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/john-dory"
+slug = "john-dory"
+title = "John Dory"
+title_evidence = "the Oxford Book of Ballads (1910), no. 133 (PG #44593; canon/signals/pg44593-oxford-ballads.csv)"
+copy = "gutenberg:28744#start=As%20it%20fell%20on%20a%20holy-day%2C&end=Was%20clapped%20fast%20under%20board-a."
+witnesses = ["gutenberg:44593#first=As%20it%20fell%20on%20a%20holy-day%2C"]
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-sweet-trinity"
+slug = "the-sweet-trinity"
+title = "The Sweet Trinity"
+title_evidence = "the copy-text heading 'THE SWEET TRINITY' (PG #28744)"
+copy = "gutenberg:28744#start=Sir%20Walter%20Raleigh%20has%20built%20a%20ship%2C&end=_In%20their%20sailing%20in%20the%20Lowlands_.&occurrence=1"
+witnesses = []
+tier = "standard"
+published = 1912
+pub_evidence = "by 1912: PG #28744 title page of the copy-text edition (line copied): London. MCMXII"
+basis_published = 1912
+basis_editor_died = 1939
+# basis: Frank Sidgwick, Popular Ballads of the Olden Time, Fourth Series: Ballads of Robin Hood and other Outlaws (1912, PG #28744); editor Frank Sidgwick died 1939 (wikidata:Q18911585 P570)
+
+# Songs and early lyrics: Oxford Book of English Verse (PG #66619; edition year 1931 in the edition record, so US-edition status waits for 1 January 2027) and Bullen's Lyrics from the Song-Books of the Elizabethan Age (1887, DP).
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/cuckoo-song"
+slug = "cuckoo-song"
+title = "Cuckoo Song"
+title_evidence = "the Oxford Book of English Verse (1900), no. 1 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Sumer%20is%20icumen%20in%2C&end=Sing%20cuccu%2C%20sing%20cuccu%2C%20nu%21"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/alison"
+slug = "alison"
+title = "Alison"
+title_evidence = "the Oxford Book of English Verse (1900), no. 2 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Bytuene%20Mershe%20ant%20Averil&end=For-thi%20myn%20wonges%20waxeth%20won%3B"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/spring-tide"
+slug = "spring-tide"
+title = "Spring-tide"
+title_evidence = "the Oxford Book of English Verse (1900), no. 3 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Lenten%20ys%20come%20with%20love%20to%20toune%2C&end=Domes%20forte%20deme%3B"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/blow-northern-wind"
+slug = "blow-northern-wind"
+title = "Blow, Northern Wind"
+title_evidence = "the Oxford Book of English Verse (1900), no. 4 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Ichot%20a%20burde%20in%20boure%20bryht%2C&end=That%20brid%20so%20breme%20in%20boure."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/this-worlds-joy"
+slug = "this-worlds-joy"
+title = "This World’s Joy"
+title_evidence = "the Oxford Book of English Verse (1900), no. 5 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Wynter%20wakeneth%20al%20my%20care%2C&end=For%20y%20not%20whider%20y%20shal%2C%20ne%20hou%20longe%20her%20duelle."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/a-hymn-to-the-virgin"
+slug = "a-hymn-to-the-virgin"
+title = "A Hymn to the Virgin"
+title_evidence = "the Oxford Book of English Verse (1900), no. 6 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Of%20on%20that%20is%20so%20fayr%20and%20bright&end=_Effecta_."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/may-in-the-green-wood"
+slug = "may-in-the-green-wood"
+title = "May in the Green-Wood"
+title_evidence = "the Oxford Book of English Verse (1900), no. 22 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=In%20somer%20when%20the%20shawes%20be%20sheyne%2C&end=In%20a%20mornynge%20of%20May.%E2%80%99"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/quia-amore-langueo"
+slug = "quia-amore-langueo"
+title = "Quia Amore Langueo"
+title_evidence = "the Oxford Book of English Verse (1900), no. 24 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=In%20a%20valley%20of%20this%20restles%20mind&end=They%20will%20not%20off%3B%20I%20loose%20hem%20nought%3A"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/as-ye-came-from-the-holy-land"
+slug = "as-ye-came-from-the-holy-land"
+title = "As ye came from the Holy Land"
+title_evidence = "the Oxford Book of English Verse (1900), no. 26 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=As%20ye%20came%20from%20the%20holy%20land&end=From%20itself%20never%20turning."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-lover-in-winter-plaineth-for-the-spring"
+slug = "the-lover-in-winter-plaineth-for-the-spring"
+title = "The Lover in Winter Plaineth for the Spring"
+title_evidence = "the Oxford Book of English Verse (1900), no. 27 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=O%20western%20wind%2C%20when%20wilt%20thou%20blow&end=And%20I%20in%20my%20bed%20again%21"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/balow"
+slug = "balow"
+title = "Balow"
+title_evidence = "the Oxford Book of English Verse (1900), no. 28 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Balow%2C%20my%20babe%2C%20lie%20still%20and%20sleep%21&end=Balow%2C%20la-low%21&end_occurrence=7"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/my-heart-is-high-above"
+slug = "my-heart-is-high-above"
+title = "My Heart is High Above"
+title_evidence = "the Oxford Book of English Verse (1900), no. 52 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=My%20heart%20is%20high%20above%2C%20my%20body%20is%20full%20of%20bliss%2C&end=And%20they%20will%20on%20you%20rue%20as%20mine%20has%20done%20on%20me."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/lusty-may"
+slug = "lusty-may"
+title = "Lusty May"
+title_evidence = "the Oxford Book of English Verse (1900), no. 51 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=O%20lusty%20May%2C%20with%20Flora%20queen%21&end=Through%20gladness%20of%20this%20lusty%20May.&end_occurrence=4"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+span_ok = "glosses printed after the poem (not verse)"
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/hey-nonny-no"
+slug = "hey-nonny-no"
+title = "Hey nonny no!"
+title_evidence = "the Oxford Book of English Verse (1900), no. 59 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Hey%20nonny%20no%21&end=Hey%20nonny%20no%21&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/the-new-jerusalem"
+slug = "the-new-jerusalem"
+title = "The New Jerusalem"
+title_evidence = "the Oxford Book of English Verse (1900), no. 61 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:66619#start=Hierusalem%2C%20my%20happy%20home%2C&end=Thy%20joys%20that%20I%20might%20see%21&occurrence=1&end_occurrence=2"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/weep-you-no-more-sad-fountains"
+slug = "weep-you-no-more-sad-fountains"
+title = "Tears"
+title_evidence = "the Oxford Book of English Verse (1900), no. 65 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:27129#start=Weep%20you%20no%20more%2C%20sad%20fountains%3B&end=Sleeping.&end_occurrence=2"
+witnesses = ["gutenberg:66619#first=Weep%20you%20no%20more%2C%20sad%20fountains%3B"]
+tier = "standard"
+published = 1887
+pub_evidence = "by 1887: PG #27129 title page of the copy-text edition (line copied): 1887."
+basis_published = 1887
+basis_editor_died = 1920
+# basis: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, 1887, PG #27129); editor Arthur Henry Bullen died 1920 (wikidata:Q4799030 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/there-is-a-lady-sweet-and-kind"
+slug = "there-is-a-lady-sweet-and-kind"
+title = "There is a Lady sweet and kind"
+title_evidence = "the Oxford Book of English Verse (1900), no. 70 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:27129#start=There%20is%20a%20Lady%20sweet%20and%20kind%2C&end=Yet%20will%20I%20love%20her%20till%20I%20die."
+witnesses = ["gutenberg:66619#first=There%20is%20a%20Lady%20sweet%20and%20kind%2C"]
+tier = "first-500"
+published = 1887
+pub_evidence = "by 1887: PG #27129 title page of the copy-text edition (line copied): 1887."
+basis_published = 1887
+basis_editor_died = 1920
+# basis: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, 1887, PG #27129); editor Arthur Henry Bullen died 1920 (wikidata:Q4799030 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/sister-awake"
+slug = "sister-awake"
+title = "Sister, Awake!"
+title_evidence = "the Oxford Book of English Verse (1900), no. 67 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:27129#start=Sister%2C%20awake%21%20close%20not%20your%20eyes%21&end=Into%20the%20park%20a-maying."
+witnesses = ["gutenberg:66619#first=Sister%2C%20awake%21%20close%20not%20your%20eyes%21"]
+tier = "first-500"
+published = 1887
+pub_evidence = "by 1887: PG #27129 title page of the copy-text edition (line copied): 1887."
+basis_published = 1887
+basis_editor_died = 1920
+# basis: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, 1887, PG #27129); editor Arthur Henry Bullen died 1920 (wikidata:Q4799030 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/love-not-me-for-comely-grace"
+slug = "love-not-me-for-comely-grace"
+title = "Love not me for comely grace"
+title_evidence = "the Oxford Book of English Verse (1900), no. 71 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:27129#start=Love%20not%20me%20for%20comely%20grace%2C&end=To%20doat%20upon%20me%20ever."
+witnesses = ["gutenberg:66619#first=Love%20not%20me%20for%20comely%20grace%2C"]
+tier = "first-500"
+published = 1887
+pub_evidence = "by 1887: PG #27129 title page of the copy-text edition (line copied): 1887."
+basis_published = 1887
+basis_editor_died = 1920
+# basis: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, 1887, PG #27129); editor Arthur Henry Bullen died 1920 (wikidata:Q4799030 P570)
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/since-first-i-saw-your-face"
+slug = "since-first-i-saw-your-face"
+title = "Since First I saw your Face"
+title_evidence = "the Oxford Book of English Verse (1900), no. 69 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:27129#start=Since%20first%20I%20saw%20your%20face%20I%20resolved%20to%20honour%20and%20renown%20ye%2C&end=There%2C%20O%20there%21%20where%27er%20I%20go%20I%27ll%20leave%20my%20heart%20behind%20me."
+witnesses = ["gutenberg:66619#first=Since%20first%20I%20saw%20your%20face%20I%20resolved%20to%20honour%20and%20renown%20ye%3B"]
+tier = "standard"
+published = 1887
+pub_evidence = "by 1887: PG #27129 title page of the copy-text edition (line copied): 1887."
+basis_published = 1887
+basis_editor_died = 1920
+# basis: A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, 1887, PG #27129); editor Arthur Henry Bullen died 1920 (wikidata:Q4799030 P570)
+
+# Skelton, from Dyce's edition (1843, DP, PG #59997); witness: OBEV.
+
+[[poem]]
+poet = "john-skelton"
+work_id = "john-skelton/to-mistress-margaret-hussey"
+slug = "to-mistress-margaret-hussey"
+title = "To Mistress Margaret Hussey"
+title_evidence = "the Oxford Book of English Verse (1900), no. 31 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:59997#start=Mirry%20Margaret%2C&end=Or%20hawke%20of%20the%20towre."
+witnesses = ["gutenberg:66619#first=Merry%20Margaret"]
+tier = "first-500"
+published = 1843
+pub_evidence = "by 1843: PG #59997 transcribed title page of the copy-text edition (line copied): MDCCCXLIII."
+
+[[poem]]
+poet = "john-skelton"
+work_id = "john-skelton/to-mistress-margery-wentworth"
+slug = "to-mistress-margery-wentworth"
+title = "To Mistress Margery Wentworth"
+title_evidence = "the Oxford Book of English Verse (1900), no. 30 (PG #66619; canon/signals/pg66619-obev.csv)"
+copy = "gutenberg:59997#start=With%20margerain%20ientyll%2C&end=Is%20of%20yowr%20maydenhede."
+witnesses = ["gutenberg:66619#first=With%20margerain%20gentle%2C"]
+tier = "first-500-life70"
+published = 1843
+pub_evidence = "by 1843: PG #59997 transcribed title page of the copy-text edition (line copied): MDCCCXLIII."
+
+# Hymns with wide present-day use: scan-backed Wikisource pages (page quality 4).
+
+[[poem]]
+poet = "augustus-toplady"
+work_id = "augustus-toplady/rock-of-ages"
+wikidata = "Q1432435"
+published = 1762
+pub_evidence = "wikidata:Q1432435 P577"
+slug = "rock-of-ages"
+title = "Rock of Ages"
+title_evidence = "the Wikisource page 'Rock of Ages' (disambiguation of versions); the copy-text page heads it 'Rock of Ages, Cleft for Me'"
+copy = "wikisource:The Army and Navy Hymnal/Hymns/Rock of Ages, Cleft for Me@13981224#start=Rock%20of%20Ages%2C%20cleft%20for%20me%2C&occurrence=1&end=Let%20me%20hide%20myself%20in%20thee.%20Amen."
+witnesses = ["gutenberg:26874#first=Rock%20of%20ages%20cleft%20for%20me%2C"]
+tier = "first-500"
+

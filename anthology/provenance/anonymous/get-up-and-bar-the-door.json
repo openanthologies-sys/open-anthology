@@ -1,0 +1,103 @@
+{
+ "poem": "anonymous/get-up-and-bar-the-door",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=It%20fell%20about%20the%20Martinmas%20time%2C&end=Get%20up%20and%20bar%20the%20door.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/get-up-and-bar-the-door.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "Get up and Bar the Door",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:44593#start=It%20fell%20about%20the%20Martinmas%20time%2C&end=Get%20up%20and%20bar%20the%20door.%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
+   "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
+   "excerpt": "sources/excerpts/anonymous/get-up-and-bar-the-door.2.pg.txt",
+   "source": "pg:44593",
+   "edition": "",
+   "family": "pg:44593",
+   "independent": true,
+   "lines": [
+    44,
+    44
+   ],
+   "identical_lines": 31,
+   "accidental_lines": 11,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:hussyfskep,->hussyfskap,",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "hussyfskep,",
+     "witness": "hussyfskap,",
+     "copy_text": "‘My hand is in my hussyfskep,",
+     "witness_text": "‘My hand is in my hussyfskap,",
+     "status": "drafted"
+    },
+    {
+     "key": "11:shoud nae->shou’dna",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "shoud nae",
+     "witness": "shou’dna",
+     "copy_text": "An it shoud nae be barr’d this hundred year,",
+     "witness_text": "An’ it shou’dna be barr’d this hundred year,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:44593#start=It%20fell%20about%20the%20Martinmas%20time%2C&end=Get%20up%20and%20bar%20the%20door.%E2%80%99",
+   "difference": "9:hussyfskep,->hussyfskap,",
+   "category": "variant",
+   "copy": "hussyfskep,",
+   "witness_reading": "hussyfskap,",
+   "copy_text": "‘My hand is in my hussyfskep,",
+   "witness_text": "‘My hand is in my hussyfskap,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=It%20fell%20about%20the%20Martinmas%20time%2C&end=Get%20up%20and%20bar%20the%20door.%E2%80%99",
+   "difference": "11:shoud nae->shou’dna",
+   "category": "variant",
+   "copy": "shoud nae",
+   "witness_reading": "shou’dna",
+   "copy_text": "An it shoud nae be barr’d this hundred year,",
+   "witness_text": "An’ it shou’dna be barr’d this hundred year,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

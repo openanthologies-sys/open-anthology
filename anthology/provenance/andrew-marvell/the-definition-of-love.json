@@ -1,0 +1,39 @@
+{
+ "poem": "andrew-marvell/the-definition-of-love",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/The Definition of Love@15476089#start=My%20Love%20is%20of%20a%20birth%20as%20rare&end=And%20Opposition%20of%20the%20Stars.&title=The%20Definition%20of%20Love.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15476089&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b5a5b1af6d8e71d9097302bf7eaeba87a39b68452b74b87bead244099d7d31d3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/andrew-marvell/the-definition-of-love.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Definition of Love",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/38",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FThe+Definition+of+Love&oldid=15476089"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

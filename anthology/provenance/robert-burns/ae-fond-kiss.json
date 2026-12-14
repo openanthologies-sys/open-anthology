@@ -26,7 +26,7 @@
  },
  "witnesses": [
   {
-   "locator": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "locator": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2",
    "format": "ws-html",
    "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14637912&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
    "sha256": "9a7462343e3ffa9fe578d50657424ec78470d499a2adfb8593f91fbeea5f958f",
@@ -37,11 +37,11 @@
    "independent": true,
    "lines": [
     24,
-    4
+    24
    ],
-   "identical_lines": 2,
-   "accidental_lines": 1,
-   "stanza_breaks_differ": true,
+   "identical_lines": 15,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "2:fareweel,->farewell,",
@@ -54,13 +54,23 @@
      "status": "accepted"
     },
     {
-     "key": "5:Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.->",
-     "copy_line": 5,
-     "witness_line": null,
-     "copy": "Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.",
-     "witness": "",
-     "copy_text": "Who shall say that fortune grieves him",
-     "witness_text": "",
+     "key": "22:fareweel,->farewell,",
+     "copy_line": 22,
+     "witness_line": 22,
+     "copy": "fareweel,",
+     "witness": "farewell,",
+     "copy_text": "Ae fareweel, alas, for ever!",
+     "witness_text": "Ae farewell, alas! for ever!",
+     "status": "accepted"
+    },
+    {
+     "key": "23:I->I’ll",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "I",
+     "witness": "I’ll",
+     "copy_text": "Deep in heart-wrung tears I pledge thee,",
+     "witness_text": "Deep in heart-wrung tears I’ll pledge thee,",
      "status": "accepted"
     }
    ],
@@ -71,7 +81,7 @@
  "emendations": [],
  "adjudications": [
   {
-   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2",
    "difference": "2:fareweel,->farewell,",
    "category": "spelling",
    "copy": "fareweel,",
@@ -89,7 +99,7 @@
    "accepted_on": "2026-12-07"
   },
   {
-   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2",
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2",
    "difference": "5:Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.->",
    "category": "variant",
    "copy": "Who shall say that fortune grieves him While the star of hope she leaves him? Me, nae cheerfu’ twinkle lights me, Dark despair around benights me. I’ll ne’er blame my partial fancy, Naething could resist my Nancy; But to see her, was to love her; Love but her, and love for ever. Had we never lov’d sae kindly, Had we never lov’d sae blindly, Never met or never parted, We had ne’er been broken hearted. Fare thee weel, thou first and fairest! Fare thee weel, thou best and dearest! Thine be ilka joy and treasure, Peace, enjoyment, love, and pleasure. Ae fond kiss, and then we sever; Ae fareweel, alas, for ever! Deep in heart-wrung tears I pledge thee, Warring sighs and groans I’ll wage thee.",
@@ -105,6 +115,43 @@
    "accepted_by": "rule",
    "rule": "copy-text-stands",
    "accepted_on": "2026-12-07",
+   "rung": "c"
+  },
+  {
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2",
+   "difference": "22:fareweel,->farewell,",
+   "category": "spelling",
+   "copy": "fareweel,",
+   "witness_reading": "farewell,",
+   "copy_text": "Ae fareweel, alas, for ever!",
+   "witness_text": "Ae farewell, alas! for ever!",
+   "proposal": "copy",
+   "reason": "spelling only: 'fareweel,' in the copy-text edition, 'farewell,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/294",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-13"
+  },
+  {
+   "witness": "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2",
+   "difference": "23:I->I’ll",
+   "category": "variant",
+   "copy": "I",
+   "witness_reading": "I’ll",
+   "copy_text": "Deep in heart-wrung tears I pledge thee,",
+   "witness_text": "Deep in heart-wrung tears I’ll pledge thee,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/294",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-13",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "copy-text-stands",
+   "accepted_on": "2026-12-13",
    "rung": "c"
   }
  ],

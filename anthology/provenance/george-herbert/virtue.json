@@ -1,0 +1,225 @@
+{
+ "poem": "george-herbert/virtue",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:The Temple: Sacred Poems and Private Ejaculations/Vertue@14921341#start=SWeet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%2C&end=Then%20chiefly%20lives.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14921341&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "afab8ae75c1c8e391d6b6e036776ee9d2bcb8e6a47bae6f8396c87e1c91ee361",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/george-herbert/virtue.1.ws.html",
+  "source": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "edition": "George Herbert, The Temple: Sacred Poems and Private Ejaculations (London, 1633)",
+  "edition_year": 1633,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Temple_(2nd_ed)_-_George_Herbert_(1633).djvu&oldid=15006807 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Temple (2nd ed) - George Herbert (1633).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Vertue",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Temple (2nd ed) - George Herbert (1633).djvu/94"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Temple%3A+Sacred+Poems+and+Private+Ejaculations%2FVertue&oldid=14921341"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/george-herbert/virtue.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 7,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:bridall->bridal",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "bridall",
+     "witness": "bridal",
+     "copy_text": "The bridall of the earth and skie:",
+     "witness_text": "The bridal of the earth and sky—",
+     "status": "accepted"
+    },
+    {
+     "key": "2:skie:->sky",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "skie:",
+     "witness": "sky",
+     "copy_text": "The bridall of the earth and skie:",
+     "witness_text": "The bridal of the earth and sky—",
+     "status": "accepted"
+    },
+    {
+     "key": "5:angrie->angry",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "angrie",
+     "witness": "angry",
+     "copy_text": "Sweet rose, whose hue angrie and brave",
+     "witness_text": "Sweet rose, whose hue angry and brave",
+     "status": "accepted"
+    },
+    {
+     "key": "9:dayes->days",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "dayes",
+     "witness": "days",
+     "copy_text": "Sweet spring, full of sweet dayes and roses,",
+     "witness_text": "Sweet spring, full of sweet days and roses,",
+     "status": "accepted"
+    },
+    {
+     "key": "13:Onely->Only",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Onely",
+     "witness": "Only",
+     "copy_text": "Onely a sweet and vertuous soul,",
+     "witness_text": "Only a sweet and virtuous soul,",
+     "status": "accepted"
+    },
+    {
+     "key": "13:vertuous->virtuous",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "vertuous",
+     "witness": "virtuous",
+     "copy_text": "Onely a sweet and vertuous soul,",
+     "witness_text": "Only a sweet and virtuous soul,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "2:bridall->bridal",
+   "category": "spelling",
+   "copy": "bridall",
+   "witness_reading": "bridal",
+   "copy_text": "The bridall of the earth and skie:",
+   "witness_text": "The bridal of the earth and sky—",
+   "proposal": "copy",
+   "reason": "spelling only: 'bridall' in the copy-text edition, 'bridal' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "2:skie:->sky",
+   "category": "spelling",
+   "copy": "skie:",
+   "witness_reading": "sky",
+   "copy_text": "The bridall of the earth and skie:",
+   "witness_text": "The bridal of the earth and sky—",
+   "proposal": "copy",
+   "reason": "spelling only: 'skie:' in the copy-text edition, 'sky' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "5:angrie->angry",
+   "category": "spelling",
+   "copy": "angrie",
+   "witness_reading": "angry",
+   "copy_text": "Sweet rose, whose hue angrie and brave",
+   "witness_text": "Sweet rose, whose hue angry and brave",
+   "proposal": "copy",
+   "reason": "spelling only: 'angrie' in the copy-text edition, 'angry' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "9:dayes->days",
+   "category": "spelling",
+   "copy": "dayes",
+   "witness_reading": "days",
+   "copy_text": "Sweet spring, full of sweet dayes and roses,",
+   "witness_text": "Sweet spring, full of sweet days and roses,",
+   "proposal": "copy",
+   "reason": "spelling only: 'dayes' in the copy-text edition, 'days' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "13:Onely->Only",
+   "category": "spelling",
+   "copy": "Onely",
+   "witness_reading": "Only",
+   "copy_text": "Onely a sweet and vertuous soul,",
+   "witness_text": "Only a sweet and virtuous soul,",
+   "proposal": "copy",
+   "reason": "spelling only: 'Onely' in the copy-text edition, 'Only' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=Sweet%20day%2C%20so%20cool%2C%20so%20calm%2C%20so%20bright%21&end=Then%20chiefly%20lives.",
+   "difference": "13:vertuous->virtuous",
+   "category": "variant",
+   "copy": "vertuous",
+   "witness_reading": "virtuous",
+   "copy_text": "Onely a sweet and vertuous soul,",
+   "witness_text": "Only a sweet and virtuous soul,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows George Herbert, The Temple: Sacred Poems and Private Ejaculations (London, 1633)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Temple_%282nd_ed%29_-_George_Herbert_%281633%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

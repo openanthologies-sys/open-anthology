@@ -1,0 +1,55 @@
+{
+ "poem": "edgar-lee-masters/the-hill",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:edgar-lee-masters_spoon-river-anthology#the-hill?file=text%2Fthe-hill.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/edgar-lee-masters_spoon-river-anthology/master/src/epub/text/the-hill.xhtml",
+  "sha256": "ab94465727973062d35f904c79e80ad65bbebb567d6d1edb52ce207b992c3b55",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edgar-lee-masters/the-hill.1.se.xml",
+  "source": "se:edgar-lee-masters_spoon-river-anthology",
+  "edition": "Edgar Lee Masters, Spoon River Anthology (New York, The Macmillan Company, 1915; the 1916 printing scanned by the Internet Archive), as corrected by Standard Ebooks",
+  "edition_year": 1916,
+  "edition_evidence": "https://archive.org/details/spoonriveranthol021mast (Internet Archive record: publisher New York, The Macmillan company; date 1916; named in the SE content.opf dc:source)",
+  "family": "se:edgar-lee-masters_spoon-river-anthology",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "The Hill",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://web.archive.org/web/20080723131115/http://spoonriveranthology.net/spoon/river/originalOrder/",
+   "https://archive.org/details/spoonriveranthol021mast"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=_Where%20are%20Elmer%2C%20Herman%2C%20Bert%2C%20Tom%20and%20Charley%2C&end=One%20time%20at%20Springfield._",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/edgar-lee-masters/the-hill.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    37,
+    37
+   ],
+   "identical_lines": 33,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:65807"
+ ]
+}

@@ -55,19 +55,38 @@
      "witness": "medieval",
      "copy_text": "He missed the mediæval grace",
      "witness_text": "He missed the medieval grace",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2622#start=Miniver%20Cheevy%2C%20child%20of%20scorn%2C&end=And%20kept%20on%20drinking.",
+   "difference": "23:mediæval->medieval",
+   "category": "spelling",
+   "copy": "mediæval",
+   "witness_reading": "medieval",
+   "copy_text": "He missed the mediæval grace",
+   "witness_text": "He missed the medieval grace",
+   "proposal": "copy",
+   "reason": "spelling only: 'mediæval' in the copy-text edition, 'medieval' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_town_down_the_river%3B_a_book_of_poems.djvu/112",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:2622"
  ]
 }

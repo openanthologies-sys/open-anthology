@@ -1,3 +1,4 @@
+import shutil
 import tempfile
 import unittest
 import zipfile
@@ -46,6 +47,22 @@ class BuildTests(unittest.TestCase):
         anth, epub = self.build("us")
         self.assertEqual(check.structural_check(epub), [])
         self.assertIn("robert-frost", [p.slug for p in anth.poets])
+
+    def test_held_edition_is_out_of_every_edition(self):
+        # owner, 2026-12-14: the Oxford Book's 1931 impression waits for a check against a 1900
+        # printing. Until 2027 the US rule excludes it too; the hold keeps it out after that.
+        for territory, as_of in (("life70", None), ("us", None), ("us", "2027")):
+            root = ROOT
+            if as_of:
+                root = Path(tempfile.mkdtemp()) / "anthology"
+                shutil.copytree(ROOT, root)
+                book = root / "book.toml"
+                book.write_text(book.read_text(encoding="utf-8").replace("as_of = 2026", "as_of = 2027"), encoding="utf-8")
+            anth = anthology.load(root, territory)
+            printed = [p for po in anth.poets for p in po.poems]
+            self.assertFalse([p for p in printed if "impression of 1931" in p.edition])
+            if as_of:
+                self.assertIn("copy-text edition held by the owner", " ".join(e.reason for e in anth.excluded))
 
     def test_chronological_order(self):
         anth, _ = self.build("life70")

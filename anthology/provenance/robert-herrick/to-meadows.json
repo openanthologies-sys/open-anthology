@@ -1,0 +1,202 @@
+{
+ "poem": "robert-herrick/to-meadows",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Ye%20have%20been%20fresh%20and%20green%2C&end=Your%20poor%20estates%2C%20alone.&title=274.%20TO%20MEADOWS.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/to-meadows.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "To Meadows",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=Ye%20have%20been%20fresh%20and%20green%3B&end=Your%20poor%20estates%2C%20alone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-herrick/to-meadows.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:You->Ye",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "You",
+     "witness": "Ye",
+     "copy_text": "You have beheld how they",
+     "witness_text": "Ye have beheld how they",
+     "status": "accepted"
+    },
+    {
+     "key": "9:Y’ave->Ye’ve",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Y’ave",
+     "witness": "Ye’ve",
+     "copy_text": "Y’ave heard them sweetly sing,",
+     "witness_text": "Ye’ve heard them sweetly sing,",
+     "status": "drafted"
+    },
+    {
+     "key": "19:Y’are->Ye’re",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Y’are",
+     "witness": "Ye’re",
+     "copy_text": "Y’are left here to lament",
+     "witness_text": "Ye’re left here to lament",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:66619#start=Ye%20have%20been%20fresh%20and%20green%2C&end=Your%20poor%20estates%2C%20alone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/to-meadows.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "9:Y’ave->You’ve",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Y’ave",
+     "witness": "You’ve",
+     "copy_text": "Y’ave heard them sweetly sing,",
+     "witness_text": "You’ve heard them sweetly sing,",
+     "status": "drafted"
+    },
+    {
+     "key": "19:Y’are->You’re",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Y’are",
+     "witness": "You’re",
+     "copy_text": "Y’are left here to lament",
+     "witness_text": "You’re left here to lament",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=Ye%20have%20been%20fresh%20and%20green%3B&end=Your%20poor%20estates%2C%20alone.",
+   "difference": "5:You->Ye",
+   "category": "supported",
+   "copy": "You",
+   "witness_reading": "Ye",
+   "copy_text": "You have beheld how they",
+   "witness_text": "Ye have beheld how they",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=Ye%20have%20been%20fresh%20and%20green%3B&end=Your%20poor%20estates%2C%20alone.",
+   "difference": "9:Y’ave->Ye’ve",
+   "category": "variant",
+   "copy": "Y’ave",
+   "witness_reading": "Ye’ve",
+   "copy_text": "Y’ave heard them sweetly sing,",
+   "witness_text": "Ye’ve heard them sweetly sing,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=Ye%20have%20been%20fresh%20and%20green%3B&end=Your%20poor%20estates%2C%20alone.",
+   "difference": "19:Y’are->Ye’re",
+   "category": "variant",
+   "copy": "Y’are",
+   "witness_reading": "Ye’re",
+   "copy_text": "Y’are left here to lament",
+   "witness_text": "Ye’re left here to lament",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20have%20been%20fresh%20and%20green%2C&end=Your%20poor%20estates%2C%20alone.",
+   "difference": "9:Y’ave->You’ve",
+   "category": "variant",
+   "copy": "Y’ave",
+   "witness_reading": "You’ve",
+   "copy_text": "Y’ave heard them sweetly sing,",
+   "witness_text": "You’ve heard them sweetly sing,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20have%20been%20fresh%20and%20green%2C&end=Your%20poor%20estates%2C%20alone.",
+   "difference": "19:Y’are->You’re",
+   "category": "variant",
+   "copy": "Y’are",
+   "witness_reading": "You’re",
+   "copy_text": "Y’are left here to lament",
+   "witness_text": "You’re left here to lament",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "poem": "carl-sandburg/skyscraper",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Skyscraper@10088166#start=By%20day%20the%20skyscraper%20looms%20in%20the%20smoke%20and%20sun%20and%20has%20a%20soul.&end=By%20night%20the%20skyscraper%20looms%20in%20the%20smoke%20and%20the%20stars%20and%20has%20a%20soul.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10088166&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2b278e14a94dfef61a80538eb6cf236073d932af81bc5a57a2931fdc581ddd61",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/skyscraper.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Skyscraper",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/83",
+   "Page:Chicago Poems.djvu/84",
+   "Page:Chicago Poems.djvu/85"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FSkyscraper&oldid=10088166"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

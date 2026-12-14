@@ -1,0 +1,30 @@
+{
+ "poem": "bliss-carman/low-tide-on-grand-pre",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:56300#start=The%20sun%20goes%20down%2C%20and%20over%20all&end=In%20grief%20the%20flood%20is%20bursting%20home.&title=LOW%20TIDE%20ON%20GRAND%20PR%C3%89",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/6/3/0/56300/56300-0.txt",
+  "sha256": "37d837c5189854ff0b7678874f217a969b72a8e8577c8ab182877a3b3b672ec9",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/bliss-carman/low-tide-on-grand-pre.1.pg.txt",
+  "source": "pg:56300",
+  "edition": "Bliss Carman, Low Tide on Grand Pré: A Book of Lyrics (1893)",
+  "edition_year": 1893,
+  "edition_evidence": "PG #56300 transcribed title page (lines copied): ------------------------------------------------------------------------ / COPYRIGHT, 1893,",
+  "family": "pg:56300",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.) [credit in the superseded file old/56300-0.txt]')",
+  "title": "Low Tide on Grand Pré",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison and the Online Distributed Proofreading Team at http://www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.) [credit in the superseded file old/56300-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

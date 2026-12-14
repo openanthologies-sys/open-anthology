@@ -1,0 +1,34 @@
+{
+ "poem": "alexander-pope/the-dunciad",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:9601#start=In%20vain%2C%20in%20vain%2C--the%20all-composing%20hour&end=And%20universal%20darkness%20buries%20all.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/9/6/0/9601/9601-8.txt",
+  "sha256": "ffa21fbd4deedbdd2e6f29b5d125668a57672982ab056c1f08ff4fe342829718",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/alexander-pope/the-dunciad.1.pg.txt",
+  "source": "pg:9601",
+  "edition": "Alexander Pope, The Poetical Works of Alexander Pope, Volume 2 (1856)",
+  "edition_year": 1856,
+  "edition_evidence": "PG #9601 transcribed title page (lines copied): Produced by Jonathan Ingram, David King and PG Distributed Proofreaders / THE / POETICAL WORKS / OF / ALEXANDER POPE. / _With Memoir, Critical Dissertation, and Explanatory Notes_, / BY THE / REV. GEORGE GILFILLAN. / VOL. II. / M.DCCC.LVI. / THE GENIUS AND POETRY OF POPE. / Few poets during their lifetime have been at once so much admired and so",
+  "family": "pg:9601",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David King and PG Distributed Proofreaders')",
+  "title": "Book IV",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 18,
+   "after": 0
+  }
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David King and PG Distributed Proofreaders')",
+  "not level 2: no independent witness"
+ ]
+}

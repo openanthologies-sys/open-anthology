@@ -1,0 +1,30 @@
+{
+ "poem": "james-weldon-johnson/o-black-and-unknown-bards",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:17884#start=O%20black%20and%20unknown%20bards%20of%20long%20ago%2C&end=You%20sang%20a%20race%20from%20wood%20and%20stone%20to%20Christ.&title=O%20BLACK%20AND%20UNKNOWN%20BARDS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/7/8/8/17884/17884-8.txt",
+  "sha256": "9eadd50bbe00c94c555f031f83526c94d86fe11f3251882bb3a270c9bbedfa96",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/james-weldon-johnson/o-black-and-unknown-bards.1.pg.txt",
+  "source": "pg:17884",
+  "edition": "James Weldon Johnson, Fifty Years, & Other Poems (1917)",
+  "edition_year": 1917,
+  "edition_evidence": "PG #17884 transcribed title page (lines copied): Produced by Suzanne Shell, Sankar Viswanathan, and the / 1917",
+  "family": "pg:17884",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Sankar Viswanathan, and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "O Black and Unknown Bards",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Suzanne Shell, Sankar Viswanathan, and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

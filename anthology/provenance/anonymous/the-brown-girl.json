@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/the-brown-girl",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=%E2%80%98I%20am%20as%20brown%20as%20brown%20can%20be%2C&end=Where%20you%20do%20lie%20beneath.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/the-brown-girl.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "The Brown Girl",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:44593#first=%E2%80%98I%20am%20as%20brown%20as%20brown%20can%20be%2C",
+   "error": "PG #44593: best match for '‘I am as brown as brown can be,' is weak (0.46)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "not level 2: no independent witness"
+ ]
+}

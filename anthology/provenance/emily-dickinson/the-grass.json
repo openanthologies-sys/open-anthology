@@ -1,0 +1,40 @@
+{
+ "poem": "emily-dickinson/the-grass",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Poems (Dickinson)/The Grass@15378061#start=THE%20grass%20so%20little%20has%20to%20do%2C%E2%80%94&end=I%20wish%20I%20were%20the%20hay%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378061&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "ed7a5f8f6948be9609eae5f43c3b7ef1e8e50aeecda44f5ad8321247a5944f38",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/emily-dickinson/the-grass.1.ws.html",
+  "source": "ws:Emily Dickinson Poems (1890).djvu",
+  "edition": "Emily Dickinson, Poems, ed. Mabel Loomis Todd and T. W. Higginson (Boston, Roberts Brothers, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Emily Dickinson Poems (1890).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Grass",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Emily Dickinson Poems (1890).djvu/86",
+   "Page:Emily Dickinson Poems (1890).djvu/87"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Dickinson%29%2FThe+Grass&oldid=15378061"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

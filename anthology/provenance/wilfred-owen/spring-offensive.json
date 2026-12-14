@@ -1,0 +1,187 @@
+{
+ "poem": "wilfred-owen/spring-offensive",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Spring Offensive@3740825#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20not%20they%20of%20comrades%20that%20went%20under%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3740825&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9b5256820bf32eb72d1447386de4ec8413b80a9ef95435f676d10c9eea524709",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/spring-offensive.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Spring Offensive",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/40",
+   "Page:Poems (Owen, 1920).djvu/41"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSpring+Offensive&oldid=3740825"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/3/1034/1034-0.txt",
+   "sha256": "84a1e5ab13f9d53fdb78a8812cbc26342d6903f28e97762e05d9c3591c2a1be8",
+   "excerpt": "sources/excerpts/wilfred-owen/spring-offensive.2.pg.txt",
+   "source": "pg:1034",
+   "edition": "Wilfred Owen and Siegfried Sassoon, Poems (1920)",
+   "family": "pg:1034",
+   "independent": true,
+   "lines": [
+    46,
+    46
+   ],
+   "identical_lines": 39,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:And->For",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "And",
+     "witness": "For",
+     "copy_text": "And though the summer oozed into their veins",
+     "witness_text": "For though the summer oozed into their veins",
+     "status": "drafted"
+    },
+    {
+     "key": "10:an->the",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "an",
+     "witness": "the",
+     "copy_text": "Like an injected drug for their bones’ pains,",
+     "witness_text": "Like the injected drug for their bones’ pains,",
+     "status": "drafted"
+    },
+    {
+     "key": "19:thrills->thrilled",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "thrills",
+     "witness": "thrilled",
+     "copy_text": "Till like a cold gust thrills the little word",
+     "witness_text": "Till like a cold gust thrilled the little word",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->they",
+     "copy_line": null,
+     "witness_line": 46,
+     "copy": "",
+     "witness": "they",
+     "copy_text": "Why speak not they of comrades that went under?",
+     "witness_text": "Why speak they not of comrades that went under?",
+     "status": "drafted"
+    },
+    {
+     "key": "46:they->",
+     "copy_line": 46,
+     "witness_line": null,
+     "copy": "they",
+     "witness": "",
+     "copy_text": "Why speak not they of comrades that went under?",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "difference": "9:And->For",
+   "category": "variant",
+   "copy": "And",
+   "witness_reading": "For",
+   "copy_text": "And though the summer oozed into their veins",
+   "witness_text": "For though the summer oozed into their veins",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "difference": "10:an->the",
+   "category": "variant",
+   "copy": "an",
+   "witness_reading": "the",
+   "copy_text": "Like an injected drug for their bones’ pains,",
+   "witness_text": "Like the injected drug for their bones’ pains,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "difference": "19:thrills->thrilled",
+   "category": "variant",
+   "copy": "thrills",
+   "witness_reading": "thrilled",
+   "copy_text": "Till like a cold gust thrills the little word",
+   "witness_text": "Till like a cold gust thrilled the little word",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_%28Owen%2C_1920%29.djvu/40",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "difference": "None:->they",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "they",
+   "copy_text": "Why speak not they of comrades that went under?",
+   "witness_text": "Why speak they not of comrades that went under?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSpring+Offensive&oldid=3740825",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:1034#start=Halted%20against%20the%20shade%20of%20a%20last%20hill%2C&end=Why%20speak%20they%20not%20of%20comrades%20that%20went%20under%3F",
+   "difference": "46:they->",
+   "category": "variant",
+   "copy": "they",
+   "witness_reading": "",
+   "copy_text": "Why speak not they of comrades that went under?",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSpring+Offensive&oldid=3740825",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

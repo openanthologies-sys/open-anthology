@@ -147,6 +147,38 @@ class ExtractTests(unittest.TestCase):
         with self.assertRaises(extract.ExtractError):
             extract.extract("gutenberg:66619#start=Tiger%2C%20tiger%2C%20burning%20bright&end=x", self.f)
 
+    def test_pg_start_inside_the_poem_is_reported(self):
+        # pipeline-limitations A1: a refrain repeats the first line, and occurrence=2 starts in
+        # the last stanza; the lines above it are recorded as verse outside the span
+        loc = OBEV_TIGER.replace("occurrence=1", "occurrence=2")
+        ex = extract.extract(loc, self.f)
+        self.assertEqual(len(ex.meta["outside"]["before"]), 20)
+        self.assertEqual(ex.meta["outside"]["after"], [])
+        self.assertEqual(extract.extract(OBEV_TIGER, self.f).meta["outside"], {"before": [], "after": []})
+        # the extractor proposes anchors for the whole run of verse: here, the correct locator
+        self.assertEqual(ex.meta["suggested_locator"], OBEV_TIGER)
+
+    def test_repeated_end_anchor_needs_end_occurrence(self):
+        # pipeline-limitations A2: the end line recurs in the poem; the first match is a refrain
+        loc = ("gutenberg:66619#start=Tiger%2C%20tiger%2C%20burning%20bright"
+               "&end=In%20the%20forests%20of%20the%20night%2C&occurrence=1")
+        with self.assertRaises(extract.ExtractError):
+            extract.extract(loc, self.f)
+        ex = extract.extract(loc + "&end_occurrence=1", self.f)  # stated: accepted, and the cut is visible
+        self.assertEqual(len(ex.meta["outside"]["after"]), 22)  # across the two-blank-line page break
+
+    def test_wikisource_start_inside_the_poem_is_reported(self):
+        loc = TYGER.replace("start=Tyger%20Tyger%2C", "start=Tyger%2C%20Tyger") + "&title=The%20Tyger."
+        ex = extract.extract(loc.replace("&title=The%20Tyger.", ""), self.f)
+        self.assertEqual(len(ex.meta["outside"]["before"]), 20)
+        self.assertEqual(extract.extract(TYGER, self.f).meta["outside"], {"before": [], "after": []})
+
+    def test_verse_like(self):
+        for line in ("In the forests of the night,", "And water'd heaven with their tears:"):
+            self.assertTrue(extract.verse_like(line), line)
+        for line in ("THE TYGER.", "XXI", "Ben Jonson [1573?-1637]", "[Illustration: a tiger]", "12.", "Anon."):
+            self.assertFalse(extract.verse_like(line), line)
+
     def test_wikisource_quality(self):
         ex = extract.extract(TYGER, self.f)
         self.assertEqual(ex.meta["page_qualities"], [3])
@@ -221,9 +253,10 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(normalize.normalize(html, "ws-html"), "First test line,\nEcho echo echo\n")
 
     def test_drop_initial_image_joins_its_word(self):
+        # the drop initial joins its word, set in small capitals; the opening word reads "For"
         html = ('<p><span><img alt="F" src="f.png" /></span>OR test words here,<br />'
                 'Last test line.</p>')
-        self.assertEqual(normalize.normalize(html, "ws-html"), "FOR test words here,\nLast test line.\n")
+        self.assertEqual(normalize.normalize(html, "ws-html"), "For test words here,\nLast test line.\n")
 
     def test_italic_margin_line_numbers_dropped(self):
         text = "First test line,\nLast test line?                           _70\n"
@@ -306,9 +339,62 @@ class NormalizeTests(unittest.TestCase):
         out = normalize.apply_emendations("a b\n", [{"line": 1, "before": "a", "after": "x", "reason": "r", "evidence": "u"}])
         self.assertEqual(out, "x b\n")
 
+    def test_one_line_paragraphs_are_lines(self):
+        # pipeline-limitations D: a scan page with every verse line in its own <p> and stanza
+        # breaks as empty paragraphs (placeholder words, not a poem)
+        lines = [f"<p>line {w} of the stanza here</p>" for w in ("one", "two", "three", "four")]
+        html = "".join(lines) + "<p><br /></p>" + "".join(lines) + "<p><br /></p>" + "".join(lines)
+        stanzas = normalize.parse_ws_html(html).stanzas
+        self.assertEqual([len(st) for st in stanzas], [4, 4, 4])
+        # a page with ordinary stanza paragraphs (<br> inside) is left alone
+        html = "<p>a line of verse<br />another line</p><p>third line here<br />fourth line</p>"
+        self.assertEqual([len(st) for st in normalize.parse_ws_html(html).stanzas], [2, 2])
+
     def test_clean_title(self):
         self.assertEqual(normalize.clean_title("_489._ _The Tiger_"), "The Tiger")
         self.assertEqual(normalize.clean_title("ODE ON A GRECIAN URN."), "Ode on a Grecian Urn")
+        # pipeline-limitations C3: section numbers stay in capitals; elided articles
+        self.assertEqual(normalize.clean_title("III. THE DEAD"), "III. The Dead")
+        self.assertEqual(normalize.clean_title("L'ALLEGRO"), "L’Allegro")
+        self.assertEqual(normalize.clean_title("MORTE D'ARTHUR"), "Morte d’Arthur")
+
+    def first_lines(self, text: str, fmt: str = "pg-text") -> list[str]:
+        return [s.split("\n")[0] for s in normalize.normalize(text, fmt).strip().split("\n\n")]
+
+    def test_opening_capitals(self):
+        # drop capital and small capitals in the opening word (Herbert 1633, Dickinson 1890)
+        for raw, want in [("SWeet day, so cool", "Sweet day, so cool"), ("THE grass so little", "The grass so little"),
+                          ("I MUST not think of thee", "I must not think of thee"), ("A SINGLE flow'r", "A single flow’r"),
+                          ("OLD Man, or Lad's-love", "Old Man, or Lad’s-love"), ("O Rose thou art sick", "O Rose thou art sick")]:
+            self.assertEqual(self.first_lines(raw + "\nsecond line\n")[0], want)
+        # only the poem's first line
+        self.assertEqual(self.first_lines("A line\nmore\n\nTHE other\nmore\n")[1], "THE other")
+
+    def test_stanza_numbers_only_when_they_count(self):
+        self.assertEqual(self.first_lines("1 Amazing grace\nx\n\n2 Through many\ny\n\n3 The Lord\nz\n"),
+                         ["Amazing grace", "Through many", "The Lord"])
+        self.assertEqual(self.first_lines("i. With blackest moss\nx\n\nii. About a stone\ny\n"),
+                         ["With blackest moss", "About a stone"])
+        # a pronoun is not a numeral, nor are numbers that do not count up
+        self.assertEqual(self.first_lines("I wander thro\nx\n\nI saw\ny\n"), ["I wander thro", "I saw"])
+        self.assertEqual(self.first_lines("2 roads\nx\n\n5 men\ny\n"), ["2 roads", "5 men"])
+
+    def test_margin_marks_and_speaker(self):
+        body = normalize.normalize("A fiery Soul, which working out its way, }\n   }He is not now\n315And save his good broad-sword\n"
+                                   "Have ye e'er heard\n", "pg-text")
+        self.assertEqual(body.split("\n")[:3], ["A fiery Soul, which working out its way,", "He is not now",
+                                                "And save his good broad-sword"])
+        self.assertEqual(self.first_lines("_Ami._ Under the greenwood tree\nWho loves\n")[0], "Under the greenwood tree")
+
+    def test_pg_footnotes_glosses_and_apparatus(self):
+        text = ("Ah! Judie Twitchet![A] though dead,\nline two\n\n[A] A note about\nher life.\n\n"
+                " _23._ makeles] matchless. ches] chose.\n\n"
+                "Anon they kiste, and riden forth hir weye.            [T. 12902.\n\n"
+                "  3743, 4. E. weel, deel; Ln. wele, dele; _rest_ wel, del.\n\nThe last line\n")
+        self.assertEqual(normalize.normalize(text, "pg-text"),
+                         "Ah! Judie Twitchet! though dead,\nline two\n\nAnon they kiste, and riden forth hir weye.\nThe last line\n")
+        self.assertEqual(normalize.normalize("So hath your beautè\nPitee\n\n   II. _Rejection._\n\nSin I fro Love\nx\n", "pg-text"),
+                         "So hath your beautè\nPitee\n\nSin I fro Love\nx\n")
 
 
 class CollateTests(unittest.TestCase):
@@ -388,6 +474,24 @@ class ImportTests(unittest.TestCase):
         self.assertFalse(prov["witnesses"][1]["independent"])  # PoetryDB never counts
         body, derived = importer.rederive(paths.poem)
         self.assertEqual(body, derived)
+
+    def test_span_that_cuts_the_poem_is_refused(self):
+        cut = TYGER.replace("start=Tyger%20Tyger%2C", "start=Tyger%2C%20Tyger")
+        with self.assertRaises(importer.ImportError_):
+            importer.import_poem(cut, "william-blake", self.f, slug="the-tyger", editions=self.editions)
+        paths = importer.import_poem(cut, "william-blake", self.f, slug="the-tyger", editions=self.editions,
+                                     extra_meta={"excerpt_of": "The Tyger"})
+        prov = json.loads(paths.provenance.read_text(encoding="utf-8"))
+        self.assertEqual(prov["copy_text"]["outside_span"], {"before": 20, "after": 0})
+
+    def test_cut_witness_does_not_agree(self):
+        # pipeline-limitations A3: a witness cut by its own anchors cannot confirm the copy-text
+        cut = OBEV_TIGER.replace("occurrence=1", "occurrence=2")
+        paths = self.run_import([cut])
+        prov = json.loads(paths.provenance.read_text(encoding="utf-8"))
+        self.assertEqual(prov["witnesses"][0]["span_cut"], {"before": 20})
+        self.assertFalse(prov["witnesses"][0]["agrees"])
+        self.assertEqual(prov["level"], 1)
 
     def test_same_family_witness_does_not_give_level_2(self):
         self.editions["pg:66619"]["family"] = "ws:blake"

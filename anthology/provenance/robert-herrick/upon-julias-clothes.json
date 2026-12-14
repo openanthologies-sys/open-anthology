@@ -1,0 +1,71 @@
+{
+ "poem": "robert-herrick/upon-julias-clothes",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Whenas%20in%20silks%20my%20Julia%20goes%2C&end=O%20how%20that%20glittering%20taketh%20me%21&title=779.%20UPON%20JULIA%27S%20CLOTHES.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/upon-julias-clothes.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "Upon Julia’s Clothes",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Whenas%20in%20silks%20my%20Julia%20goes%2C&end=-%20O%20how%20that%20glittering%20taketh%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-herrick/upon-julias-clothes.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    6,
+    6
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:66619#start=Whenas%20in%20silks%20my%20Julia%20goes%2C&end=--O%20how%20that%20glittering%20taketh%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/upon-julias-clothes.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    6,
+    6
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "level 2: agrees with pg:2620, pg:66619"
+ ]
+}

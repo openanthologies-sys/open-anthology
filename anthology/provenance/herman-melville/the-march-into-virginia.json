@@ -1,0 +1,39 @@
+{
+ "poem": "herman-melville/the-march-into-virginia",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Battle-Pieces and Aspects of the War/The March into Virginia@9655253#start=Did%20all%20the%20lets%20and%20bars%20appear&end=The%20throe%20of%20Second%20Manassas%20share.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9655253&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9480e4ca3ec6743d4413c64c71d3e1dba58cc5e93195c964edcd33db28c36739",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/herman-melville/the-march-into-virginia.1.ws.html",
+  "source": "ws:Battle-Pieces and Aspects of the War.djvu",
+  "edition": "Herman Melville, Battle-Pieces and Aspects of the War (Harper & Brothers, 1866)",
+  "edition_year": 1866,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Battle-Pieces_and_Aspects_of_the_War.djvu&oldid=9655542 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Battle-Pieces and Aspects of the War.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The March into Virginia",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Battle-Pieces and Aspects of the War.djvu/30",
+   "Page:Battle-Pieces and Aspects of the War.djvu/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Battle-Pieces+and+Aspects+of+the+War%2FThe+March+into+Virginia&oldid=9655253"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

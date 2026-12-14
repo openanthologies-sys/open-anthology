@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/jan-kubelik",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Jan Kubelik@10099936#start=Your%20bow%20swept%20over%20a%20string%2C%20and%20a%20long%20low%20note%20quivered%20to%20the%20air.&end=%28All%20the%20girls%20in%20Bohemia%20are%20laughing%20on%20a%20Sunday%20afternoon%20in%20the%20hills%20with%20their%20lovers.%29",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10099936&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b1810170f9c79b70d7abfd74869380b2c1a161879316ea4309459f12e863f77e",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/jan-kubelik.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Jan Kubelik",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/91"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FJan+Kubelik&oldid=10099936"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

@@ -9,7 +9,7 @@
   "retrieved": "2026-12-06",
   "excerpt": "sources/excerpts/john-hall-wheelock/sunday-evening-in-the-common.1.pg.txt",
   "source": "pg:65807",
-  "edition": "THE NEW POETRY AN ANTHOLOGY EDITED BY HARRIET MONROE AND ALICE CORBIN HENDERSON EDITORS OF “POETRY” _WITH REVISED BIBLIOGRAPHY_ New York THE MACMILLAN COMPANY 1920",
+  "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
   "edition_year": 1920,
   "edition_evidence": "PG #65807 transcribed title page (lines copied): THE NEW POETRY / AN ANTHOLOGY / EDITED BY / HARRIET MONROE / AND / ALICE CORBIN HENDERSON / EDITORS OF “POETRY” / _WITH REVISED BIBLIOGRAPHY_ / New York / THE MACMILLAN COMPANY / 1920",
   "family": "pg:65807",
@@ -44,7 +44,7 @@
      "witness": "whole",
      "copy_text": "There is no sound around the world’s rim,",
      "witness_text": "There is no sound around the whole world’s rim,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -52,7 +52,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:58992#start=Look%E2%80%94on%20the%20topmost%20branches%20of%20the%20world&end=So%20tawdry%20and%20so%20dear%21",
+   "difference": "None:->whole",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "whole",
+   "copy_text": "There is no sound around the world’s rim,",
+   "witness_text": "There is no sound around the whole world’s rim,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

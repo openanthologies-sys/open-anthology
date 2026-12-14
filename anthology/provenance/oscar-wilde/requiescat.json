@@ -1,0 +1,37 @@
+{
+ "poem": "oscar-wilde/requiescat",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poems of Oscar Wilde/Requiescat@14229160#start=Tread%20lightly%2C%20she%20is%20near&end=Heap%20earth%20upon%20it.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14229160&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e3d0bd1be7053a5fe86a526de5941c4b5f49bb431870a141f8d0c6f49b06848b",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/oscar-wilde/requiescat.1.ws.html",
+  "source": "ws:The Poems of Oscar Wilde.pdf",
+  "edition": "Oscar Wilde, The Poems of Oscar Wilde (Toronto, The Musson Book Company, 1909)",
+  "edition_year": 1909,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Poems_of_Oscar_Wilde.pdf&oldid=16112801 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Poems of Oscar Wilde.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Requiescat",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Poems of Oscar Wilde.pdf/71"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poems+of+Oscar+Wilde%2FRequiescat&oldid=14229160"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

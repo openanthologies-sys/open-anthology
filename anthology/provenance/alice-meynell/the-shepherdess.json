@@ -1,0 +1,101 @@
+{
+ "poem": "alice-meynell/the-shepherdess",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:62251#start=She%20walks--the%20lady%20of%20my%20delight--&end=A%20shepherdess%20of%20sheep.&occurrence=1&end_occurrence=3&title=THE%20SHEPHERDESS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/2/2/5/62251/62251-0.txt",
+  "sha256": "ba96e4168d6600cf4855a825e53caf8d73866f35bf5c5d5b94c6c1c0e3511693",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alice-meynell/the-shepherdess.1.pg.txt",
+  "source": "pg:62251",
+  "edition": "Alice Meynell, The Poems of Alice Meynell (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #62251 transcribed title page (lines copied): [Frontispiece: Alice Meynell From a drawing by John S. Sargent, R.A.] / Copyright. Canada, 1923",
+  "family": "pg:62251",
+  "proofread": "",
+  "title": "The Shepherdess",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=She%20walks--the%20lady%20of%20my%20delight--&end=A%20shepherdess%20of%20sheep.&occurrence=1&end_occurrence=3",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/alice-meynell/the-shepherdess.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 15,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:Into that tender breast->Her dreams are innocent",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "Into that tender breast",
+     "witness": "Her dreams are innocent",
+     "copy_text": "Into that tender breast at night",
+     "witness_text": "Her dreams are innocent at night;",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2619#start=She%20walks--the%20lady%20of%20my%20delight--&end=A%20shepherdess%20of%20sheep.&occurrence=1&end_occurrence=3",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/alice-meynell/the-shepherdess.3.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=She%20walks--the%20lady%20of%20my%20delight--&end=A%20shepherdess%20of%20sheep.&occurrence=1&end_occurrence=3",
+   "difference": "9:Into that tender breast->Her dreams are innocent",
+   "category": "supported",
+   "copy": "Into that tender breast",
+   "witness_reading": "Her dreams are innocent",
+   "copy_text": "Into that tender breast at night",
+   "witness_text": "Her dreams are innocent at night;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:66619, pg:2619)"
+ ]
+}

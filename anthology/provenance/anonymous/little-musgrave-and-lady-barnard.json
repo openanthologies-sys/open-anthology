@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/little-musgrave-and-lady-barnard",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=As%20it%20fell%20one%20holy-day%2C&end=For%20she%20came%20of%20the%20better%20kin.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/little-musgrave-and-lady-barnard.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "Little Musgrave and Lady Barnard",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:44593#first=_O%20wow%20for%20day%21",
+   "error": "PG #44593: no poem starting like '_O wow for day!'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "not level 2: no independent witness"
+ ]
+}

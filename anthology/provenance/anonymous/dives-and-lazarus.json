@@ -1,0 +1,156 @@
+{
+ "poem": "anonymous/dives-and-lazarus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=Then%20the%20devil%20should%20have%20no%20power.%E2%80%99&occurrence=1",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/dives-and-lazarus.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "Dives and Lazarus",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:44593#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=%E2%80%98Oh%20was%20I%20now%20but%20alive%20again%2C&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
+   "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
+   "excerpt": "sources/excerpts/anonymous/dives-and-lazarus.2.pg.txt",
+   "source": "pg:44593",
+   "edition": "",
+   "family": "pg:44593",
+   "independent": true,
+   "lines": [
+    64,
+    61
+   ],
+   "identical_lines": 42,
+   "accidental_lines": 16,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "39:There->Then",
+     "copy_line": 39,
+     "witness_line": 39,
+     "copy": "There",
+     "witness": "Then",
+     "copy_text": "There came two angels out of heaven.",
+     "witness_text": "Then came two angels out of heaven",
+     "status": "drafted"
+    },
+    {
+     "key": "47:There->Then",
+     "copy_line": 47,
+     "witness_line": 47,
+     "copy": "There",
+     "witness": "Then",
+     "copy_text": "There came two serpents out of hell,",
+     "witness_text": "Then came two serpents out of hell,",
+     "status": "drafted"
+    },
+    {
+     "key": "52:From which thou canst not flee.’->To sit on a serpent’s knee.’",
+     "copy_line": 52,
+     "witness_line": 52,
+     "copy": "From which thou canst not flee.’",
+     "witness": "To sit on a serpent’s knee.’",
+     "copy_text": "From which thou canst not flee.’",
+     "witness_text": "To sit on a serpent’s knee.’",
+     "status": "drafted"
+    },
+    {
+     "key": "62:The space of an half hour: Oh! that I’d made my peace secure, Then the devil should have no power.’->",
+     "copy_line": 62,
+     "witness_line": null,
+     "copy": "The space of an half hour: Oh! that I’d made my peace secure, Then the devil should have no power.’",
+     "witness": "",
+     "copy_text": "The space of an half hour:",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "span_cut": {
+    "after": 3
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:44593#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=%E2%80%98Oh%20was%20I%20now%20but%20alive%20again%2C&occurrence=1",
+   "difference": "39:There->Then",
+   "category": "variant",
+   "copy": "There",
+   "witness_reading": "Then",
+   "copy_text": "There came two angels out of heaven.",
+   "witness_text": "Then came two angels out of heaven",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=%E2%80%98Oh%20was%20I%20now%20but%20alive%20again%2C&occurrence=1",
+   "difference": "47:There->Then",
+   "category": "variant",
+   "copy": "There",
+   "witness_reading": "Then",
+   "copy_text": "There came two serpents out of hell,",
+   "witness_text": "Then came two serpents out of hell,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=%E2%80%98Oh%20was%20I%20now%20but%20alive%20again%2C&occurrence=1",
+   "difference": "52:From which thou canst not flee.’->To sit on a serpent’s knee.’",
+   "category": "variant",
+   "copy": "From which thou canst not flee.’",
+   "witness_reading": "To sit on a serpent’s knee.’",
+   "copy_text": "From which thou canst not flee.’",
+   "witness_text": "To sit on a serpent’s knee.’",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20it%20fell%20out%20upon%20a%20day%2C&end=%E2%80%98Oh%20was%20I%20now%20but%20alive%20again%2C&occurrence=1",
+   "difference": "62:The space of an half hour: Oh! that I’d made my peace secure, Then the devil should have no power.’->",
+   "category": "variant",
+   "copy": "The space of an half hour: Oh! that I’d made my peace secure, Then the devil should have no power.’",
+   "witness_reading": "",
+   "copy_text": "The space of an half hour:",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

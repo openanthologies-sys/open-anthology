@@ -1,0 +1,38 @@
+{
+ "poem": "emily-dickinson/the-funeral",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Dickinson)/The Funeral@15378051#start=That%20short%2C%20potential%20stir&end=Had%20he%20the%20power%20to%20spurn%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15378051&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6d9ceda788cf573950e9b286ca8c0ec34c672bd1ee343533bb72bcece0a1d75e",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/emily-dickinson/the-funeral.1.ws.html",
+  "source": "ws:Emily Dickinson Poems (1890).djvu",
+  "edition": "Emily Dickinson, Poems, ed. Mabel Loomis Todd and T. W. Higginson (Boston, Roberts Brothers, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Emily_Dickinson_Poems_(1890).djvu&oldid=14693331 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Emily Dickinson Poems (1890).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Funeral",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Emily Dickinson Poems (1890).djvu/130"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Dickinson%29%2FThe+Funeral&oldid=15378051"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

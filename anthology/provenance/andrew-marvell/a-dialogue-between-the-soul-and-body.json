@@ -1,0 +1,41 @@
+{
+ "poem": "andrew-marvell/a-dialogue-between-the-soul-and-body",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/A Dialogue between the Soul and Body@15470812#start=Soul.&end=Green%20Trees%20that%20in%20the%20Forest%20grew.&occurrence=1&title=A%20Dialogue%20between%20the%20Soul%20and%20Body.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15470812&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "88bbedb579c57805cc84f60336058929dd9004284fc4fa9202aa977f269e8882",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/andrew-marvell/a-dialogue-between-the-soul-and-body.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Dialogue between the Soul and Body",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/18",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/19",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/20"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FA+Dialogue+between+the+Soul+and+Body&oldid=15470812"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "ralph-waldo-emerson/hamatreya",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:12843#start=Bulkeley%2C%20Hunt%2C%20Willard%2C%20Hosmer%2C%20Meriam%2C%20Flint%2C&end=Like%20lust%20in%20the%20chill%20of%20the%20grave.&title=HAMATREYA",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/2/8/4/12843/12843-0.txt",
+  "sha256": "d3bb8dad7770e72f3a80bb5e76955e7badfc5fd873d119ca3646bd3869e903b2",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ralph-waldo-emerson/hamatreya.1.pg.txt",
+  "source": "pg:12843",
+  "edition": "Ralph Waldo Emerson, Poems Household Edition (1911)",
+  "edition_year": 1911,
+  "edition_evidence": "PG #12843 transcribed title page (lines copied): POEMS / BY / RALPH WALDO EMERSON / _HOUSEHOLD EDITION_ / 1867, 1876, 1883, 1895, 1904 AND 1911 / * * * * * / PREFACE / In Mr. Cabot's prefatory note to the Riverside Edition of the Poems, / published the year after Mr. Emerson's death, he said:-- / \"This volume contains nearly all the pieces included in the POEMS and",
+  "family": "pg:12843",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Juliet Sutherland and PG Distributed Proofreaders [credit in the superseded file old/12843-8.txt]')",
+  "title": "Hamatreya",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Juliet Sutherland and PG Distributed Proofreaders [credit in the superseded file old/12843-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "countee-cullen/wisdom-cometh-with-the-years",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:70543#start=Now%20I%20am%20young%20and%20credulous%2C&end=The%20barren%20days%20come%2C%20too.&title=_Wisdom%20Cometh%20With%20the%20Years_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/7/0/5/4/70543/70543-0.txt",
+  "sha256": "909bdaf68a276ba93f3a9340ce56b18751c11f4af5bb172e8812c676b363fe57",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/countee-cullen/wisdom-cometh-with-the-years.1.pg.txt",
+  "source": "pg:70543",
+  "edition": "Countee Cullen, Color (1925)",
+  "edition_year": 1925,
+  "edition_evidence": "PG #70543 transcribed title page (lines copied): _Color_ / COLOR / _By_ / Countee Cullen / [Illustration] / Harper & Brothers, Publishers / New York and London / mcmxxv / COLOR / Copyright, 1925, by Harper & Brothers",
+  "family": "pg:70543",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, David E. Brown, and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "Wisdom Cometh With the Years",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, David E. Brown, and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

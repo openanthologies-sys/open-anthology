@@ -1,0 +1,103 @@
+{
+ "poem": "john-dryden/to-the-memory-of-mr-oldham",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:44050#start=Farewell%2C%20too%20little%2C%20and%20too%20lately%20known%2C&end=But%20fate%20and%20gloomy%20night%20encompass%20thee%20around.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/4/0/5/44050/44050-0.txt",
+  "sha256": "f429b6741f295be777f895fdf14e1e9f58ae9d033068c14014a4243b94814e5d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-dryden/to-the-memory-of-mr-oldham.1.pg.txt",
+  "source": "pg:44050",
+  "edition": "The Works of John Dryden, now first collected in eighteen volumes, ed. Walter Scott, vol. 11 (London, William Miller, 1808)",
+  "edition_year": 1808,
+  "edition_evidence": "PG #44050 transcribed title page (line copied): 1808.",
+  "family": "pg:44050",
+  "proofread": "Distributed Proofreaders (credit in the superseded file old/44050-0.txt: 'Produced by Jonathan Ingram, Jane Robins and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "To the Memory of Mr Oldham",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11578#start=Farewell%2C%20too%20little%2C%20and%20too%20lately%20known%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/5/7/11578/11578-0.txt",
+   "sha256": "16fb9d1323a6ef93a83e490d1db25867cab47a82d60b01a8c77f3fb909b37220",
+   "excerpt": "sources/excerpts/john-dryden/to-the-memory-of-mr-oldham.2.pg.txt",
+   "source": "pg:11578",
+   "edition": "",
+   "family": "pg:11578",
+   "independent": true,
+   "lines": [
+    25,
+    28
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "14:numbers->smoothness",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "numbers",
+     "witness": "smoothness",
+     "copy_text": "Have taught the numbers of thy native tongue.",
+     "witness_text": "Have taught the smoothness of thy native tongue.",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->FOOTNOTES:",
+     "copy_line": null,
+     "witness_line": 27,
+     "copy": "",
+     "witness": "FOOTNOTES:",
+     "copy_text": "But fate and gloomy night encompass thee around.",
+     "witness_text": "FOOTNOTES:",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11578#start=Farewell%2C%20too%20little%2C%20and%20too%20lately%20known%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=2",
+   "difference": "14:numbers->smoothness",
+   "category": "variant",
+   "copy": "numbers",
+   "witness_reading": "smoothness",
+   "copy_text": "Have taught the numbers of thy native tongue.",
+   "witness_text": "Have taught the smoothness of thy native tongue.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of John Dryden, now first collected in eighteen volumes, ed. Walter Scott, vol. 11 (London, William Miller, 1808)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11578#start=Farewell%2C%20too%20little%2C%20and%20too%20lately%20known%2C&end=%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A%20%20%20%20%20%20%20%2A&end_occurrence=2",
+   "difference": "None:->FOOTNOTES:",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "FOOTNOTES:",
+   "copy_text": "But fate and gloomy night encompass thee around.",
+   "witness_text": "FOOTNOTES:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of John Dryden, now first collected in eighteen volumes, ed. Walter Scott, vol. 11 (London, William Miller, 1808)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (credit in the superseded file old/44050-0.txt: 'Produced by Jonathan Ingram, Jane Robins and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

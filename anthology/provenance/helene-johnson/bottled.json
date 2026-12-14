@@ -1,0 +1,41 @@
+{
+ "poem": "helene-johnson/bottled",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Caroling Dusk/Bottled@14898312#start=Upstairs%20on%20the%20third%20floor&end=Gee%2C%20that%20poor%20shine%21&title=BOTTLED",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14898312&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cb384bb8afd36821e7f47d8cc9cfe58140a54fa6cdc5fd1f7707138203eb5e05",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/helene-johnson/bottled.1.ws.html",
+  "source": "ws:Caroling Dusk.pdf",
+  "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+  "edition_year": 1927,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Caroling Dusk.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Bottled",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Caroling Dusk.pdf/243",
+   "Page:Caroling Dusk.pdf/244",
+   "Page:Caroling Dusk.pdf/245"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Caroling+Dusk%2FBottled&oldid=14898312"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

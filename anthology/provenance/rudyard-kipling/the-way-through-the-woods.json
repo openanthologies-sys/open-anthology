@@ -1,0 +1,37 @@
+{
+ "poem": "rudyard-kipling/the-way-through-the-woods",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Rudyard Kipling's Verse, Inclusive Edition, 1885-1918/The Way Through the Woods@13132036#start=They%20shut%20the%20road%20through%20the%20woods&end=But%20there%20is%20no%20road%20through%20the%20woods.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13132036&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "970047f4f0d8fa03fbd9cb28c4c562a0084810d3f2daddb5b9a8642d23d30799",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/rudyard-kipling/the-way-through-the-woods.1.ws.html",
+  "source": "ws:Rudyard Kipling's verse - Inclusive Edition 1885-1918.djvu",
+  "edition": "Rudyard Kipling, Rudyard Kipling's Verse, Inclusive Edition, 1885-1918 (Garden City, New York, Doubleday, Page & Company, 1919)",
+  "edition_year": 1919,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Rudyard_Kipling's_verse_-_Inclusive_Edition_1885-1918.djvu&oldid=16110259 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Rudyard Kipling's verse - Inclusive Edition 1885-1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Way Through the Woods",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Rudyard Kipling's verse - Inclusive Edition 1885-1918.djvu/575"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Rudyard+Kipling%27s+Verse%2C+Inclusive+Edition%2C+1885-1918%2FThe+Way+Through+the+Woods&oldid=13132036"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

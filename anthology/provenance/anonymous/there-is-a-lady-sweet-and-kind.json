@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/there-is-a-lady-sweet-and-kind",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:27129#start=There%20is%20a%20Lady%20sweet%20and%20kind%2C&end=Yet%20will%20I%20love%20her%20till%20I%20die.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/7/1/2/27129/27129-8.txt",
+  "sha256": "49b490b391d7c79b10dcda26db8907c0bf7634a4f267f8738478705b4f528d7f",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/there-is-a-lady-sweet-and-kind.1.pg.txt",
+  "source": "pg:27129",
+  "edition": "A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, John C. Nimmo, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "PG #27129 transcribed title page (line copied): 1887.",
+  "family": "pg:27129",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Bethanne M. Simms, Nigel Blower and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "There is a Lady sweet and kind",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=There%20is%20a%20Lady%20sweet%20and%20kind%2C",
+   "error": "PG #66619: best match for 'There is a Lady sweet and kind,' is weak (0.51)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Bethanne M. Simms, Nigel Blower and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -17,6 +17,12 @@ cover = "cover.jpg"
 # Public-domain cutoffs are computed from this year (see ebook_workshop/rights.py).
 as_of = 2026
 
+# Copy-text editions whose poems no edition prints for now. A poem comes back when its copy-text
+# changes (a re-import from another edition, or a scan check that dates its text).
+[[held_editions]]
+match = "impression of 1931"
+reason = "the Oxford Book of English Verse is copied from its 1931 impression; its poems wait until their text is checked against a printing dated 1900 (owner decision, 2026-12-14)"
+
 # Each territory is a separate edition with its own identifier (see ebook_workshop/rights.py).
 # `world` is accepted on the command line as a deprecated alias for `life70`.
 [editions.life70]

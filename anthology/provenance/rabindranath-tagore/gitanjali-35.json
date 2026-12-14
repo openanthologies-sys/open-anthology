@@ -1,0 +1,40 @@
+{
+ "poem": "rabindranath-tagore/gitanjali-35",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Gitanjali/35@4671292#start=Where%20the%20mind%20is%20without%20fear%20and%20the%20head%20is%20held%20high%3B&end=Into%20that%20heaven%20of%20freedom%2C%20my%20Father%2C%20let%20my%20country%20awake.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4671292&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "40968b0253989b995ae00d06a370edc75a034d984530737691372c9e880c6822",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/rabindranath-tagore/gitanjali-35.1.ws.html",
+  "source": "ws:Gitanjali.djvu",
+  "edition": "Rabindranath Tagore, Gitanjali (London, Macmillan and Co., 1913)",
+  "edition_year": 1913,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Gitanjali.djvu&oldid=16167462 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Gitanjali.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Where the mind is without fear and the head is held high",
+  "title_source": "first line",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Gitanjali.djvu/57",
+   "Page:Gitanjali.djvu/58"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Gitanjali%2F35&oldid=4671292"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

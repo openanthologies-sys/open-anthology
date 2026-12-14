@@ -1,0 +1,37 @@
+{
+ "poem": "john-keats/to-sleep",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The complete poetical works and letters of John Keats/To Sleep@12997862#start=O%20soft%20embalmer%20of%20the%20still%20midnight%2C&end=And%20seal%20the%20hushed%20casket%20of%20my%20soul.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12997862&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "086a8ea88232a80ee161ce58f5ab959db1209dcb8f0f22e83d6c6010d8d355f9",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/john-keats/to-sleep.1.ws.html",
+  "source": "ws:The complete poetical works and letters of John Keats, 1899.djvu",
+  "edition": "John Keats, The Complete Poetical Works and Letters of John Keats, ed. Horace Elisha Scudder (Boston and New York, Houghton Mifflin, 1899)",
+  "edition_year": 1899,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poetical_works_and_letters_of_John_Keats,_1899.djvu&oldid=15334428 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poetical works and letters of John Keats, 1899.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "To Sleep",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The complete poetical works and letters of John Keats, 1899.djvu/178"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+complete+poetical+works+and+letters+of+John+Keats%2FTo+Sleep&oldid=12997862"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

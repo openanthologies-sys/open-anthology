@@ -1,0 +1,41 @@
+{
+ "poem": "arna-bontemps/nocturne-at-bethesda",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Caroling Dusk/Nocturne at Bethesda@14889655#start=I%20thought%20I%20saw%20an%20angel%20flying%20low%2C&end=You%20are%20sad.%20It%20is%20the%20same%20with%20me.&title=NOCTURNE%20AT%20BETHESDA",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14889655&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "8389694d890bb36b91813c90a75eda0059228714c507f90a43b7e7e0768484ba",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/arna-bontemps/nocturne-at-bethesda.1.ws.html",
+  "source": "ws:Caroling Dusk.pdf",
+  "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+  "edition_year": 1927,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Caroling Dusk.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Nocturne at Bethesda",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   4
+  ],
+  "scan_pages": [
+   "Page:Caroling Dusk.pdf/188",
+   "Page:Caroling Dusk.pdf/189",
+   "Page:Caroling Dusk.pdf/190"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Caroling+Dusk%2FNocturne+at+Bethesda&oldid=14889655"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

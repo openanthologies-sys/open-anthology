@@ -1,0 +1,30 @@
+{
+ "poem": "elinor-wylie/velvet-shoes",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:6682#start=Let%20us%20walk%20in%20the%20white%20snow&end=We%20shall%20walk%20in%20the%20snow.&title=VELVET%20SHOES",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/8/6682/6682.txt",
+  "sha256": "2ca682bc80f212977255fe3acd1b261b6f8450f79e6a784c89628001d941cf62",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/elinor-wylie/velvet-shoes.1.pg.txt",
+  "source": "pg:6682",
+  "edition": "Elinor Wylie, Nets to Catch the Wind (1921)",
+  "edition_year": 1921,
+  "edition_evidence": "PG #6682 transcribed title page (lines copied): Produced by Suzanne L. Shell, Tom Allen, Charles Franks",
+  "family": "pg:6682",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Suzanne L. Shell, Tom Allen, Charles Franks and the Online Distributed Proofreading Team.')",
+  "title": "Velvet Shoes",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Suzanne L. Shell, Tom Allen, Charles Franks and the Online Distributed Proofreading Team.')",
+  "not level 2: no independent witness"
+ ]
+}

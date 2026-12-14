@@ -1,0 +1,268 @@
+{
+ "poem": "robert-burns/john-anderson-my-jo",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/John Anderson, my Jo@15433776#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15433776&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "54199050be5b9e403d522fa1cee848a121058a5b07840a62111839aacb156d85",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-burns/john-anderson-my-jo.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "John Anderson, my Jo",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/274"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FJohn+Anderson%2C+my+Jo&oldid=15433776"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=John%20Anderson%2C%20my%20jo%2C%20John%2C&end=John%20Anderson%2C%20my%20jo.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-burns/john-anderson-my-jo.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    16,
+    18
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "4:bonie->bonnie",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Your bonie brow was brent;",
+     "witness_text": "Your bonnie brow was brent;",
+     "status": "accepted"
+    },
+    {
+     "key": "6:snaw;->snow;",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "snaw;",
+     "witness": "snow;",
+     "copy_text": "Your locks are like the snaw;",
+     "witness_text": "Your locks are like the snow;",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->497. jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow] pate.",
+     "copy_line": null,
+     "witness_line": 9,
+     "copy": "",
+     "witness": "497. jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow] pate.",
+     "copy_text": "John Anderson my jo.",
+     "witness_text": "_497._ jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow]",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/robert-burns/john-anderson-my-jo.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:bonie->bonnie",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "bonie",
+     "witness": "bonnie",
+     "copy_text": "Your bonie brow was brent;",
+     "witness_text": "Your bonnie brow was brent;",
+     "status": "accepted"
+    },
+    {
+     "key": "5:beld,->bald,",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "beld,",
+     "witness": "bald,",
+     "copy_text": "But now your brow is beld, John,",
+     "witness_text": "But now your brow is bald, John,",
+     "status": "accepted"
+    },
+    {
+     "key": "6:snaw;->snow;",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "snaw;",
+     "witness": "snow;",
+     "copy_text": "Your locks are like the snaw;",
+     "witness_text": "Your locks are like the snow;",
+     "status": "drafted"
+    },
+    {
+     "key": "11:monie->mony",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "monie",
+     "witness": "mony",
+     "copy_text": "And monie a canty day, John,",
+     "witness_text": "And mony a canty day, John,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=John%20Anderson%2C%20my%20jo%2C%20John%2C&end=John%20Anderson%2C%20my%20jo.&occurrence=1",
+   "difference": "4:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Your bonie brow was brent;",
+   "witness_text": "Your bonnie brow was brent;",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=John%20Anderson%2C%20my%20jo%2C%20John%2C&end=John%20Anderson%2C%20my%20jo.&occurrence=1",
+   "difference": "6:snaw;->snow;",
+   "category": "check-scan",
+   "copy": "snaw;",
+   "witness_reading": "snow;",
+   "copy_text": "Your locks are like the snaw;",
+   "witness_text": "Your locks are like the snow;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=John%20Anderson%2C%20my%20jo%2C%20John%2C&end=John%20Anderson%2C%20my%20jo.&occurrence=1",
+   "difference": "None:->497. jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow] pate.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "497. jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow] pate.",
+   "copy_text": "John Anderson my jo.",
+   "witness_text": "_497._ jo] sweetheart. brent] smooth, unwrinkled. beld] bald. pow]",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+   "difference": "4:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "Your bonie brow was brent;",
+   "witness_text": "Your bonnie brow was brent;",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+   "difference": "5:beld,->bald,",
+   "category": "supported",
+   "copy": "beld,",
+   "witness_reading": "bald,",
+   "copy_text": "But now your brow is beld, John,",
+   "witness_text": "But now your brow is bald, John,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+   "difference": "6:snaw;->snow;",
+   "category": "check-scan",
+   "copy": "snaw;",
+   "witness_reading": "snow;",
+   "copy_text": "Your locks are like the snaw;",
+   "witness_text": "Your locks are like the snow;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=John%20Anderson%20my%20jo%2C%20John%2C&end=John%20Anderson%20my%20jo.&occurrence=1&end_occurrence=2",
+   "difference": "11:monie->mony",
+   "category": "supported",
+   "copy": "monie",
+   "witness_reading": "mony",
+   "copy_text": "And monie a canty day, John,",
+   "witness_text": "And mony a canty day, John,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

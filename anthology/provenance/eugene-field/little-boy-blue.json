@@ -1,12 +1,12 @@
 {
  "poem": "eugene-field/little-boy-blue",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Poems of Childhood/Little Boy Blue@14241497#start=THE%20little%20toy%20dog%20is%20covered%20with%20dust%2C&end=%E2%86%91%20Cooing%20Dove",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14241497&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "70f4e830b980443f1bf6ac86f82f2fec3cbdf9901ccb1dd3aae52ff5c75e0165",
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/eugene-field/little-boy-blue.1.ws.html",
   "source": "ws:Field Poems of Childhood.djvu",
   "edition": "Eugene Field, Poems of Childhood (New York, C. Scribner's Sons, 1904)",
@@ -41,8 +41,8 @@
     24,
     24
    ],
-   "identical_lines": 20,
-   "accidental_lines": 2,
+   "identical_lines": 21,
+   "accidental_lines": 1,
    "stanza_breaks_differ": false,
    "substantive": [
     {

@@ -1,0 +1,188 @@
+{
+ "poem": "thomas-gray/ode-on-the-spring",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:thomas-gray_poetry#ode-on-the-spring?file=text%2Fpoetry.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/thomas-gray_poetry/master/src/epub/text/poetry.xhtml",
+  "sha256": "5795610535ac76875db7c1b927bc70d9e46b3ad2b9f6f09952918f9530e8cc96",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/thomas-gray/ode-on-the-spring.1.se.xml",
+  "source": "se:thomas-gray_poetry",
+  "edition": "Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition",
+  "edition_year": 1891,
+  "edition_evidence": "https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata: title 'The poetical works of Thomas Gray', date 1891; named in the SE content.opf dc:source)",
+  "family": "se:thomas-gray_poetry",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Ode on the Spring",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/worksofthomasgra00grayiala",
+   "https://archive.org/details/worksofthomasgra0001unse",
+   "https://catalog.hathitrust.org/Record/000592287",
+   "https://www.thomasgray.org/texts/diglib/primary/BrJ_1891",
+   "https://www.thomasgray.org/texts/poems/lobt",
+   "https://www.thomasgray.org/texts/poems/lods"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Lo%21%20where%20the%20rosy-bosom%27d%20Hours%2C&end=We%20frolic%20while%20%27tis%20May.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-gray/ode-on-the-spring.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    50,
+    50
+   ],
+   "identical_lines": 26,
+   "accidental_lines": 21,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:thro’->through",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "Cool Zephyrs thro’ the clear blue sky",
+     "witness_text": "Cool Zephyrs through the clear blue sky",
+     "status": "drafted"
+    },
+    {
+     "key": "23:through->thro’",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "through",
+     "witness": "thro’",
+     "copy_text": "Yet hark, how through the peopled air",
+     "witness_text": "Yet hark, how thro’ the peopled air",
+     "status": "accepted"
+    },
+    {
+     "key": "36:through->thro’",
+     "copy_line": 36,
+     "witness_line": 36,
+     "copy": "through",
+     "witness": "thro’",
+     "copy_text": "But flutter through life’s little day,",
+     "witness_text": "But flutter thro’ life’s little day,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2621#start=Lo%21%20where%20the%20rosy-bosomed%20Hours%2C&end=We%20frolic%2C%20while%20%27tis%20May.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/thomas-gray/ode-on-the-spring.3.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    50,
+    50
+   ],
+   "identical_lines": 36,
+   "accidental_lines": 13,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "9:thro’->through",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "Cool Zephyrs thro’ the clear blue sky",
+     "witness_text": "Cool Zephyrs through the clear blue sky",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Lo%21%20where%20the%20rosy-bosom%27d%20Hours%2C&end=We%20frolic%20while%20%27tis%20May.",
+   "difference": "9:thro’->through",
+   "category": "check-scan",
+   "copy": "thro’",
+   "witness_reading": "through",
+   "copy_text": "Cool Zephyrs thro’ the clear blue sky",
+   "witness_text": "Cool Zephyrs through the clear blue sky",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Lo%21%20where%20the%20rosy-bosom%27d%20Hours%2C&end=We%20frolic%20while%20%27tis%20May.",
+   "difference": "23:through->thro’",
+   "category": "supported",
+   "copy": "through",
+   "witness_reading": "thro’",
+   "copy_text": "Yet hark, how through the peopled air",
+   "witness_text": "Yet hark, how thro’ the peopled air",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2621",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=Lo%21%20where%20the%20rosy-bosom%27d%20Hours%2C&end=We%20frolic%20while%20%27tis%20May.",
+   "difference": "36:through->thro’",
+   "category": "supported",
+   "copy": "through",
+   "witness_reading": "thro’",
+   "copy_text": "But flutter through life’s little day,",
+   "witness_text": "But flutter thro’ life’s little day,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2621",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=Lo%21%20where%20the%20rosy-bosomed%20Hours%2C&end=We%20frolic%2C%20while%20%27tis%20May.",
+   "difference": "9:thro’->through",
+   "category": "check-scan",
+   "copy": "thro’",
+   "witness_reading": "through",
+   "copy_text": "Cool Zephyrs thro’ the clear blue sky",
+   "witness_text": "Cool Zephyrs through the clear blue sky",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

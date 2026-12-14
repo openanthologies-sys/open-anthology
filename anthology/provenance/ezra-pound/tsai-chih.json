@@ -1,0 +1,51 @@
+{
+ "poem": "ezra-pound/tsai-chih",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:55564#start=The%20petals%20fall%20in%20the%20fountain%2C&end=Their%20ochre%20clings%20to%20the%20stone.&title=Ts%E2%80%99ai%20Chi%E2%80%99h",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/5/5/6/55564/55564-0.txt",
+  "sha256": "9c4a85d159aed91456d3646524c6aa3e552b9d9106cdb600c103a681f4dab3f0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ezra-pound/tsai-chih.1.pg.txt",
+  "source": "pg:55564",
+  "edition": "Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #55564 transcribed title page (lines copied): LUSTRA OF EZRA POUND / [Illustration: / _From photo portrait by Alvin Langdon Coburn._ / EZRA POUND.] / LUSTRA / OF / EZRA POUND / _Definition_--“LUSTRUM: an offering for the sins of the whole / people, made by the censors at the expiration of their / five years of office.”",
+  "family": "pg:55564",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "title": "Ts’ai Chi’h",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:50782#start=The%20petals%20fall%20in%20the%20fountain%2C&end=Their%20ochre%20clings%20to%20the%20stone.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/0/7/8/50782/50782-0.txt",
+   "sha256": "1eb242e3b3cca5493d6a9b2fb4567df40d43c7915f8c1be83bfcf48081985035",
+   "excerpt": "sources/excerpts/ezra-pound/tsai-chih.2.pg.txt",
+   "source": "pg:50782",
+   "edition": "Des Imagistes: An Anthology (New York, Albert and Charles Boni, 1914)",
+   "family": "pg:50782",
+   "independent": true,
+   "lines": [
+    3,
+    3
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "level 2: agrees with pg:50782"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "poem": "william-wordsworth/she-was-a-phantom-of-delight",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/She was a Phantom of delight@14759466#start=She%20was%20a%20Phantom%20of%20delight&end=With%20something%20of%20an%20angel%20light.&occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14759466&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "feae8a70498c1baef6bed3048de89690036725579f70d5b0dd26c6e84e75e028",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/she-was-a-phantom-of-delight.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume01word).pdf&oldid=14757468 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "She was a Phantom of delight",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume01word).pdf/26",
+   "Page:Poems, in two volumes (IA poemsintwovolume01word).pdf/27"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+1%2FShe+was+a+Phantom+of+delight&oldid=14759466"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=When%20first%20she%20gleam%27d%20upon%20my%20sight%3B",
+   "error": "PG #66619: no poem starting like \"When first she gleam'd upon my sight;\""
+  },
+  {
+   "locator": "gutenberg:19221#first=When%20first%20she%20gleam%27d%20upon%20my%20sight%3B",
+   "error": "PG #19221: no poem starting like \"When first she gleam'd upon my sight;\""
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

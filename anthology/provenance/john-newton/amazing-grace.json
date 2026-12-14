@@ -1,0 +1,40 @@
+{
+ "poem": "john-newton/amazing-grace",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Olney Hymns (1840)/Book 1/Hymn 41@15417564#start=1%20Amazing%20grace%21%20%28how%20sweet%20the%20sound%21%29&end=Will%20be%20for%20ever%20mine.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15417564&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e7b2afecdfeef1079a399344107c8234f6edf7878d4c92e6fd7615ebb3a52b9f",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-newton/amazing-grace.1.ws.html",
+  "source": "ws:Olney Hymns - 1840.djvu",
+  "edition": "John Newton and William Cowper, Olney Hymns; 2nd ed., ed. James Montgomery (Glasgow, William Collins, 1840)",
+  "edition_year": 1840,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Olney_Hymns_-_1840.djvu&oldid=16121623 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Olney Hymns - 1840.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Amazing Grace",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Olney Hymns - 1840.djvu/99",
+   "Page:Olney Hymns - 1840.djvu/100"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Olney+Hymns+%281840%29%2FBook+1%2FHymn+41&oldid=15417564"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

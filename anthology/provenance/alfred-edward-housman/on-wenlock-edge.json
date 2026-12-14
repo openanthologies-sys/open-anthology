@@ -1,0 +1,40 @@
+{
+ "poem": "alfred-edward-housman/on-wenlock-edge",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Shropshire Lad/On Wenlock Edge the wood's in trouble@15027763#start=On%20Wenlock%20Edge%20the%20wood%27s%20in%20trouble%3B&end=Are%20ashes%20under%20Urieon.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15027763&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2942ddf031a956bd8052fa613aa241d15f72a07a159f88913d24bb6cf62d4311",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-edward-housman/on-wenlock-edge.1.ws.html",
+  "source": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "edition": "A. E. Housman, A Shropshire Lad (New York, John Lane Company, 1906)",
+  "edition_year": 1906,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Shropshire_lad_(IA_shropshirelad00hous).pdf&oldid=15555558 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "On Wenlock Edge the wood’s in trouble",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/59",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/60"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Shropshire+Lad%2FOn+Wenlock+Edge+the+wood%27s+in+trouble&oldid=15027763"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

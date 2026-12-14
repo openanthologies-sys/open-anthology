@@ -1,0 +1,103 @@
+{
+ "poem": "william-shakespeare/come-away-come-away-death",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=Come%20away%2C%20come%20away%2C%20death%2C&end=To%20weep%20there%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-shakespeare/come-away-come-away-death.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "Come away, come away, death",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Come%20away%2C%20come%20away%2C%20Death%2C&end=To%20weep%20there.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-shakespeare/come-away-come-away-death.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    16,
+    16
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "12:corse,->corpse,",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "corse,",
+     "witness": "corpse,",
+     "copy_text": "My poor corse, where my bones shall be thrown:",
+     "witness_text": "My poor corpse, where my bones shall thrown:",
+     "status": "drafted"
+    },
+    {
+     "key": "12:be->",
+     "copy_line": 12,
+     "witness_line": null,
+     "copy": "be",
+     "witness": "",
+     "copy_text": "My poor corse, where my bones shall be thrown:",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Come%20away%2C%20come%20away%2C%20Death%2C&end=To%20weep%20there.",
+   "difference": "12:corse,->corpse,",
+   "category": "variant",
+   "copy": "corse,",
+   "witness_reading": "corpse,",
+   "copy_text": "My poor corse, where my bones shall be thrown:",
+   "witness_text": "My poor corpse, where my bones shall thrown:",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=Come%20away%2C%20come%20away%2C%20Death%2C&end=To%20weep%20there.",
+   "difference": "12:be->",
+   "category": "variant",
+   "copy": "be",
+   "witness_reading": "",
+   "copy_text": "My poor corse, where my bones shall be thrown:",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

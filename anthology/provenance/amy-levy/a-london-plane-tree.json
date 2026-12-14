@@ -1,0 +1,30 @@
+{
+ "poem": "amy-levy/a-london-plane-tree",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:56974#start=%5BIllustration%3A%20text%20decoration%5D&end=On%20city%20breezes%20borne.&title=A%20London%20Plane-Tree.&occurrence=4",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/6/9/7/56974/56974-0.txt",
+  "sha256": "dca3200e753d9a005d514b573915768b292ee465a904cee980adc56b9850be18",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/amy-levy/a-london-plane-tree.1.pg.txt",
+  "source": "pg:56974",
+  "edition": "Amy Levy, A London Plane-Tree, and Other Verse (1889)",
+  "edition_year": 1889,
+  "edition_evidence": "PG #56974 transcribed title page (lines copied): Produced by Chuck Greif, MWS and the Online Distributed",
+  "family": "pg:56974",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "A London Plane-Tree",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif, MWS and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "not level 2: no independent witness"
+ ]
+}

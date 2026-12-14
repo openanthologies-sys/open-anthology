@@ -1,0 +1,30 @@
+{
+ "poem": "d-h-lawrence/cherry-robbers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:54058#start=Under%20the%20long%2C%20dark%20boughs%2C%20like%20jewels%20red&end=If%20she%20has%20any%20tears.&title=CHERRY%20ROBBERS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/4/0/5/54058/54058-0.txt",
+  "sha256": "db400a4d1c4f794b47281c0e1e31f3d731027074255837564ff7352e3c162346",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/d-h-lawrence/cherry-robbers.1.pg.txt",
+  "source": "pg:54058",
+  "edition": "D. H. Lawrence, Love Poems and Others (London, Duckworth, 1913)",
+  "edition_year": 1913,
+  "edition_evidence": "PG #54058 transcribed title page (lines copied): LOVE POEMS AND OTHERS / BY · D. H. LAWRENCE / DUCKWORTH · AND · CO. / COVENT · GARDEN · LONDON / MCMXIII",
+  "family": "pg:54058",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Mary Glenn Krause, Eric Lehtonen, David Wilson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/54058-8.txt]')",
+  "title": "Cherry Robbers",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Mary Glenn Krause, Eric Lehtonen, David Wilson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/54058-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

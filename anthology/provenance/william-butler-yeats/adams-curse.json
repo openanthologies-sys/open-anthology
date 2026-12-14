@@ -1,0 +1,30 @@
+{
+ "poem": "william-butler-yeats/adams-curse",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:30652#start=We%20sat%20together%20at%20one%20summer%27s%20end&end=As%20weary%20hearted%20as%20that%20hollow%20moon.&title=ADAM%27S%20CURSE.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/0/6/5/30652/30652.txt",
+  "sha256": "155c8c3a2d437066c41933cf77a0195856fcd79bd5858fd128e442dd36fd9a0c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/adams-curse.1.pg.txt",
+  "source": "pg:30652",
+  "edition": "W. B. Yeats, In The Seven Woods: Being Poems Chiefly of the Irish Heroic Age (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #30652 transcribed title page (lines copied): Produced by Marius Masi, Meredith Bach and the Online / Distributed Proofreading Team at http://www.pgdp.net (This / file was produced from images generously made available / by The Internet Archive/American Libraries.) / IN THE SEVEN WOODS / BY THE SAME WRITER / THE SECRET ROSE / THE CELTIC TWILIGHT / POEMS / THE WIND AMONG THE REEDS",
+  "family": "pg:30652",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Marius Masi, Meredith Bach and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "Adam’s Curse",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Marius Masi, Meredith Bach and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

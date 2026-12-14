@@ -1,0 +1,125 @@
+{
+ "poem": "james-elroy-flecker/gates-of-damascus",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The collected poems of James Elroy Flecker/Gates of Damascus@4665679#start=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C&end=Who%20walks%20thy%20garden%20eve%20on%20eve%2C%20and%20bows%20his%20head%2C%20and%20calls%20thee%20Friend.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4665679&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7f576c8772e078d6bbaecb73cbe72493ed5778fa4b41337d6a71b661b2066e41",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/james-elroy-flecker/gates-of-damascus.1.ws.html",
+  "source": "ws:Collected poems of Flecker.djvu",
+  "edition": "James Elroy Flecker, The collected poems of James Elroy Flecker, ed. J. C. Squire (New York, Doubleday, Page & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Collected_poems_of_Flecker.djvu&oldid=13273248 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Collected poems of Flecker.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Gates of Damascus",
+  "title_source": "editor",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Collected poems of Flecker.djvu/187",
+   "Page:Collected poems of Flecker.djvu/188",
+   "Page:Collected poems of Flecker.djvu/189",
+   "Page:Collected poems of Flecker.djvu/190",
+   "Page:Collected poems of Flecker.djvu/191",
+   "Page:Collected poems of Flecker.djvu/192",
+   "Page:Collected poems of Flecker.djvu/193"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+collected+poems+of+James+Elroy+Flecker%2FGates+of+Damascus&oldid=4665679"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:9506#start=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C&end=And%20thou%20shalt%20see%20the%20gleaming%20Worlds%20as%20men%20see%20dew%20upon%20the%20grass.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/5/0/9506/9506-8.txt",
+   "sha256": "048fd8bb7b38cd4d4ebeeaede560dee7965ff6577aedf8e28e44f83a0af0fa67",
+   "excerpt": "sources/excerpts/james-elroy-flecker/gates-of-damascus.2.pg.txt",
+   "source": "pg:9506",
+   "edition": "",
+   "family": "pg:9506",
+   "independent": true,
+   "lines": [
+    76,
+    87
+   ],
+   "identical_lines": 45,
+   "accidental_lines": 28,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "18:I.->",
+     "copy_line": 18,
+     "witness_line": null,
+     "copy": "I.",
+     "witness": "",
+     "copy_text": "Ye beat the bell that beats to hell, and who shall thrust ye back? Not I.",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "75:And son of Islam, it may be that thou shalt learn at journey’s end Who walks thy garden eve on eve, and bows his head, and calls thee Friend.->",
+     "copy_line": 75,
+     "witness_line": null,
+     "copy": "And son of Islam, it may be that thou shalt learn at journey’s end Who walks thy garden eve on eve, and bows his head, and calls thee Friend.",
+     "witness": "",
+     "copy_text": "And son of Islam, it may be that thou shalt learn at journey’s end",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "span_cut": {
+    "after": 2
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:9506#start=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C&end=And%20thou%20shalt%20see%20the%20gleaming%20Worlds%20as%20men%20see%20dew%20upon%20the%20grass.",
+   "difference": "18:I.->",
+   "category": "variant",
+   "copy": "I.",
+   "witness_reading": "",
+   "copy_text": "Ye beat the bell that beats to hell, and who shall thrust ye back? Not I.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows James Elroy Flecker, The collected poems of James Elroy Flecker, ed. J. C. Squire (New York, Doubleday, Page & Co., 1916)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ACollected_poems_of_Flecker.djvu/188",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9506#start=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C&end=And%20thou%20shalt%20see%20the%20gleaming%20Worlds%20as%20men%20see%20dew%20upon%20the%20grass.",
+   "difference": "75:And son of Islam, it may be that thou shalt learn at journey’s end Who walks thy garden eve on eve, and bows his head, and calls thee Friend.->",
+   "category": "variant",
+   "copy": "And son of Islam, it may be that thou shalt learn at journey’s end Who walks thy garden eve on eve, and bows his head, and calls thee Friend.",
+   "witness_reading": "",
+   "copy_text": "And son of Islam, it may be that thou shalt learn at journey’s end",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows James Elroy Flecker, The collected poems of James Elroy Flecker, ed. J. C. Squire (New York, Doubleday, Page & Co., 1916)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ACollected_poems_of_Flecker.djvu/193",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

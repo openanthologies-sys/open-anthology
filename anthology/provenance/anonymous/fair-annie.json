@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/fair-annie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=%E2%80%98It%E2%80%99s%20narrow%2C%20narrow%2C%20make%20your%20bed%2C&end=That%20I%20gae%20maiden%20hame%21%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/fair-annie.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "Fair Annie",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:44593#first=%E2%80%98It%E2%80%99s%20narrow%2C%20narrow%2C%20mak%20your%20bed%2C",
+   "error": "PG #44593: best match for '‘It’s narrow, narrow, mak your bed,' is weak (0.53)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "not level 2: no independent witness"
+ ]
+}

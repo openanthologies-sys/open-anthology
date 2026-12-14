@@ -53,7 +53,7 @@
      "witness": "kinsmen",
      "copy_text": "So that her highborn kinsman came",
      "witness_text": "So that her high-born kinsmen came",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:by->one",
@@ -63,7 +63,7 @@
      "witness": "one",
      "copy_text": "That the wind came out of the cloud by night,",
      "witness_text": "That the wind came out of the cloud one night,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -94,7 +94,7 @@
      "witness": "kinsmen",
      "copy_text": "So that her highborn kinsman came",
      "witness_text": "So that her highborn kinsmen came",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -102,7 +102,56 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+   "difference": "17:kinsman->kinsmen",
+   "category": "check-scan",
+   "copy": "kinsman",
+   "witness_reading": "kinsmen",
+   "copy_text": "So that her highborn kinsman came",
+   "witness_text": "So that her high-born kinsmen came",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Works_of_the_Late_Edgar_Allan_Poe_%28Volume_II%29.djvu/54",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+   "difference": "25:by->one",
+   "category": "supported",
+   "copy": "by",
+   "witness_reading": "one",
+   "copy_text": "That the wind came out of the cloud by night,",
+   "witness_text": "That the wind came out of the cloud one night,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Works_of_the_Late_Edgar_Allan_Poe_%28Volume_II%29.djvu/54",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=It%20was%20many%20and%20many%20a%20year%20ago%2C&end=In%20her%20tomb%20by%20the%20sounding%20sea.",
+   "difference": "17:kinsman->kinsmen",
+   "category": "check-scan",
+   "copy": "kinsman",
+   "witness_reading": "kinsmen",
+   "copy_text": "So that her highborn kinsman came",
+   "witness_text": "So that her highborn kinsmen came",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Works_of_the_Late_Edgar_Allan_Poe_%28Volume_II%29.djvu/54",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

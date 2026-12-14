@@ -1,0 +1,38 @@
+{
+ "poem": "alfred-tennyson/the-kraken",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, Chiefly Lyrical/The Kraken@15373422#start=Below%20the%20thunders%20of%20the%20upper%20deep%3B&end=In%20roaring%20he%20shall%20rise%20and%20on%20the%20surface%20die.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15373422&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "bbdb0baba3cf3967f8f56baadc3a8e6e0ad1b13474071dce54b7e100b1704949",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/alfred-tennyson/the-kraken.1.ws.html",
+  "source": "ws:Poems, chiefly lyrical.pdf",
+  "edition": "Alfred Tennyson, Poems, Chiefly Lyrical (London, Effingham Wilson, 1830)",
+  "edition_year": 1830,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_chiefly_lyrical.pdf&oldid=16110242 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, chiefly lyrical.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Kraken",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems, chiefly lyrical.pdf/134"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+Chiefly+Lyrical%2FThe+Kraken&oldid=15373422"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

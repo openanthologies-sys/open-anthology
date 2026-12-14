@@ -1,0 +1,39 @@
+{
+ "poem": "christina-rossetti/up-hill",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Goblin Market and Other Poems (1862)/Up-Hill@13301216#start=Does%20the%20road%20wind%20up-hill%20all%20the%20way%3F&end=Yea%2C%20beds%20for%20all%20who%20come.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13301216&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2c067c408433b97726e953070f416f0e4626b017a537ec1bdfac9a529025d201",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/christina-rossetti/up-hill.1.ws.html",
+  "source": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "edition": "Christina Georgina Rossetti, Goblin Market and Other Poems (London & Cambridge, UK, Macmillan & Co., 1862)",
+  "edition_year": 1862,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Goblin_Market_and_Other_Poems_-_C_G_Rossetti_(1862,_1st_ed).djvu&oldid=16358882 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Up-Hill",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/144",
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/145"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Goblin+Market+and+Other+Poems+%281862%29%2FUp-Hill&oldid=13301216"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/mamie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Mamie@12882508#start=Mamie%20beat%20her%20head%20against%20the%20bars%20of%20a%20little%20Indiana%20town%20and%20dreamed%20of%20romance%20and%20big%20things%20off%20somewhere%20the%20way%20the%20railroad%20trains%20all%20ran.&end=that%20never%20go%20smash.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12882508&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "518e57ff3620a884228ee270817872eeb88f02595c1a29337e19d80bcd655c99",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/mamie.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Mamie",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/53"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FMamie&oldid=12882508"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

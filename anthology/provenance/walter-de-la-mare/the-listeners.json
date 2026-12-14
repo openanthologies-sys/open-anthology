@@ -1,6 +1,6 @@
 {
  "poem": "walter-de-la-mare/the-listeners",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Collected Poems, 1901-1918/Volume 1/The Listeners@15411029#start=%22IS%20there%20anybody%20there%3F%22%20said%20the%20Traveller%2C&end=When%20the%20plunging%20hoofs%20were%20gone.",
   "format": "ws-html",
@@ -34,15 +34,15 @@
    "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
    "excerpt": "sources/excerpts/walter-de-la-mare/the-listeners.2.pg.txt",
    "source": "pg:65807",
-   "edition": "",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
    "family": "pg:65807",
    "independent": true,
    "lines": [
     36,
     36
    ],
-   "identical_lines": 30,
-   "accidental_lines": 6,
+   "identical_lines": 31,
+   "accidental_lines": 5,
    "stanza_breaks_differ": true,
    "substantive": [],
    "agrees": true

@@ -1,0 +1,124 @@
+{
+ "poem": "robert-herrick/the-night-piece-to-julia",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%27ll%20pour%20into%20thee.&title=619.%20THE%20NIGHT-PIECE%2C%20TO%20JULIA.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/the-night-piece-to-julia.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "The Night-piece, to Julia",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%27ll%20pour%20into%20thee.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-herrick/the-night-piece-to-julia.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "6:Will-o’-th’-Wisp->Will-o’-the-wisp",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Will-o’-th’-Wisp",
+     "witness": "Will-o’-the-wisp",
+     "copy_text": "No Will-o’-th’-Wisp mislight thee,",
+     "witness_text": "No Will-o’-the-wisp mislight thee,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:66619#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%E2%80%99ll%20pour%20into%20thee.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/the-night-piece-to-julia.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 18,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "6:Will-o’-th’-Wisp->Will-o’-the-wisp",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "Will-o’-th’-Wisp",
+     "witness": "Will-o’-the-wisp",
+     "copy_text": "No Will-o’-th’-Wisp mislight thee,",
+     "witness_text": "No Will-o’-the-wisp mislight thee,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%27ll%20pour%20into%20thee.",
+   "difference": "6:Will-o’-th’-Wisp->Will-o’-the-wisp",
+   "category": "check-scan",
+   "copy": "Will-o’-th’-Wisp",
+   "witness_reading": "Will-o’-the-wisp",
+   "copy_text": "No Will-o’-th’-Wisp mislight thee,",
+   "witness_text": "No Will-o’-the-wisp mislight thee,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Her%20eyes%20the%20glow-worm%20lend%20thee%2C&end=My%20soul%20I%E2%80%99ll%20pour%20into%20thee.",
+   "difference": "6:Will-o’-th’-Wisp->Will-o’-the-wisp",
+   "category": "check-scan",
+   "copy": "Will-o’-th’-Wisp",
+   "witness_reading": "Will-o’-the-wisp",
+   "copy_text": "No Will-o’-th’-Wisp mislight thee,",
+   "witness_text": "No Will-o’-the-wisp mislight thee,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

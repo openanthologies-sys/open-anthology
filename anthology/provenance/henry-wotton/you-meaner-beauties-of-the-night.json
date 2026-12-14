@@ -53,7 +53,7 @@
      "witness": "That",
      "copy_text": "Which poorly satisfy our eyes",
      "witness_text": "That poorly satisfy our eyes",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:Ye->You curious chanters of the wood, That warble forth Dime Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
@@ -63,7 +63,7 @@
      "witness": "You curious chanters of the wood, That warble forth Dime Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
      "copy_text": "Ye violets that first appear,",
      "witness_text": "You curious chanters of the wood,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?->",
@@ -73,7 +73,7 @@
      "witness": "",
      "copy_text": "Ye curious chanters of the wood",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:sweetness->form and beauty",
@@ -83,7 +83,7 @@
      "witness": "form and beauty",
      "copy_text": "In sweetness of her looks and mind,",
      "witness_text": "In form and beauty of her mind,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "17:looks and->",
@@ -93,7 +93,7 @@
      "witness": "",
      "copy_text": "In sweetness of her looks and mind,",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -124,7 +124,7 @@
      "witness": "You",
      "copy_text": "Ye curious chanters of the wood",
      "witness_text": "You curious chanters of the wood",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -155,7 +155,7 @@
      "witness": "That",
      "copy_text": "Which poorly satisfy our eyes",
      "witness_text": "That poorly satisfy our eyes",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:Ye->You curious chanters of the wood, That warble forth Dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
@@ -165,7 +165,7 @@
      "witness": "You curious chanters of the wood, That warble forth Dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
      "copy_text": "Ye violets that first appear,",
      "witness_text": "You curious chanters of the wood,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?->",
@@ -175,7 +175,7 @@
      "witness": "",
      "copy_text": "Ye curious chanters of the wood",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:sweetness->form and beauty",
@@ -185,7 +185,7 @@
      "witness": "form and beauty",
      "copy_text": "In sweetness of her looks and mind,",
      "witness_text": "In form and beauty of her mind,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "17:looks and->",
@@ -195,7 +195,7 @@
      "witness": "",
      "copy_text": "In sweetness of her looks and mind,",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -203,7 +203,197 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "2:Which->That",
+   "category": "supported",
+   "copy": "Which",
+   "witness_reading": "That",
+   "copy_text": "Which poorly satisfy our eyes",
+   "witness_text": "That poorly satisfy our eyes",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "6:Ye->You curious chanters of the wood, That warble forth Dime Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
+   "category": "supported",
+   "copy": "Ye",
+   "witness_reading": "You curious chanters of the wood, That warble forth Dime Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
+   "copy_text": "Ye violets that first appear,",
+   "witness_text": "You curious chanters of the wood,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "11:Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?->",
+   "category": "variant",
+   "copy": "Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?",
+   "witness_reading": "",
+   "copy_text": "Ye curious chanters of the wood",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "17:sweetness->form and beauty",
+   "category": "supported",
+   "copy": "sweetness",
+   "witness_reading": "form and beauty",
+   "copy_text": "In sweetness of her looks and mind,",
+   "witness_text": "In form and beauty of her mind,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/88",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%E2%80%99%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "17:looks and->",
+   "category": "supported",
+   "copy": "looks and",
+   "witness_reading": "",
+   "copy_text": "In sweetness of her looks and mind,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/88",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind%3F",
+   "difference": "11:Ye->You",
+   "category": "variant",
+   "copy": "Ye",
+   "witness_reading": "You",
+   "copy_text": "Ye curious chanters of the wood",
+   "witness_text": "You curious chanters of the wood",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "2:Which->That",
+   "category": "supported",
+   "copy": "Which",
+   "witness_reading": "That",
+   "copy_text": "Which poorly satisfy our eyes",
+   "witness_text": "That poorly satisfy our eyes",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "6:Ye->You curious chanters of the wood, That warble forth Dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
+   "category": "supported",
+   "copy": "Ye",
+   "witness_reading": "You curious chanters of the wood, That warble forth Dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice shall raise? You",
+   "copy_text": "Ye violets that first appear,",
+   "witness_text": "You curious chanters of the wood,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "11:Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?->",
+   "category": "variant",
+   "copy": "Ye curious chanters of the wood That warble forth dame Nature’s lays, Thinking your passions understood By your weak accents; what’s your praise When Philomel her voice doth raise?",
+   "witness_reading": "",
+   "copy_text": "Ye curious chanters of the wood",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/87",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "17:sweetness->form and beauty",
+   "category": "supported",
+   "copy": "sweetness",
+   "witness_reading": "form and beauty",
+   "copy_text": "In sweetness of her looks and mind,",
+   "witness_text": "In form and beauty of her mind,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/88",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=You%20meaner%20beauties%20of%20the%20night%2C&end=Th%27%20eclipse%20and%20glory%20of%20her%20kind.",
+   "difference": "17:looks and->",
+   "category": "supported",
+   "copy": "looks and",
+   "witness_reading": "",
+   "copy_text": "In sweetness of her looks and mind,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/88",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

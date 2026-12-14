@@ -1,0 +1,203 @@
+{
+ "poem": "william-morris/the-nymphs-song-to-hylas",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.&title=_802._%20_The%20Nymph%E2%80%99s%20Song%20to%20Hylas_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-morris/the-nymphs-song-to-hylas.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "The Nymph’s Song to Hylas",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/william-morris/the-nymphs-song-to-hylas.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    32,
+    32
+   ],
+   "identical_lines": 24,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "13:place->close",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "place",
+     "witness": "close",
+     "copy_text": "And in the place two fair streams are,",
+     "witness_text": "And in the close two fair streams are,",
+     "status": "drafted"
+    },
+    {
+     "key": "16:The->Dark",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "The",
+     "witness": "Dark",
+     "copy_text": "The hills whose flowers ne’er fed the bee,",
+     "witness_text": "Dark hills whose heath-bloom feeds no bee,",
+     "status": "drafted"
+    },
+    {
+     "key": "16:flowers ne’er fed the->heath-bloom feeds no",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "flowers ne’er fed the",
+     "witness": "heath-bloom feeds no",
+     "copy_text": "The hills whose flowers ne’er fed the bee,",
+     "witness_text": "Dark hills whose heath-bloom feeds no bee,",
+     "status": "drafted"
+    },
+    {
+     "key": "17:The->Dark",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "The",
+     "witness": "Dark",
+     "copy_text": "The shore no ship has ever seen,",
+     "witness_text": "Dark shore no ship has ever seen,",
+     "status": "drafted"
+    },
+    {
+     "key": "18:Still beaten->Tormented",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "Still beaten",
+     "witness": "Tormented",
+     "copy_text": "Still beaten by the billows green,",
+     "witness_text": "Tormented by the billows green,",
+     "status": "drafted"
+    },
+    {
+     "key": "23:That maketh me->Whereby I grow",
+     "copy_line": 23,
+     "witness_line": 23,
+     "copy": "That maketh me",
+     "witness": "Whereby I grow",
+     "copy_text": "That maketh me both deaf and blind,",
+     "witness_text": "Whereby I grow both deaf and blind,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "13:place->close",
+   "category": "variant",
+   "copy": "place",
+   "witness_reading": "close",
+   "copy_text": "And in the place two fair streams are,",
+   "witness_text": "And in the close two fair streams are,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "16:The->Dark",
+   "category": "variant",
+   "copy": "The",
+   "witness_reading": "Dark",
+   "copy_text": "The hills whose flowers ne’er fed the bee,",
+   "witness_text": "Dark hills whose heath-bloom feeds no bee,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "16:flowers ne’er fed the->heath-bloom feeds no",
+   "category": "variant",
+   "copy": "flowers ne’er fed the",
+   "witness_reading": "heath-bloom feeds no",
+   "copy_text": "The hills whose flowers ne’er fed the bee,",
+   "witness_text": "Dark hills whose heath-bloom feeds no bee,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "17:The->Dark",
+   "category": "variant",
+   "copy": "The",
+   "witness_reading": "Dark",
+   "copy_text": "The shore no ship has ever seen,",
+   "witness_text": "Dark shore no ship has ever seen,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "18:Still beaten->Tormented",
+   "category": "variant",
+   "copy": "Still beaten",
+   "witness_reading": "Tormented",
+   "copy_text": "Still beaten by the billows green,",
+   "witness_text": "Tormented by the billows green,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20know%20a%20little%20garden-close&end=Anigh%20the%20murmuring%20of%20the%20sea.",
+   "difference": "23:That maketh me->Whereby I grow",
+   "category": "variant",
+   "copy": "That maketh me",
+   "witness_reading": "Whereby I grow",
+   "copy_text": "That maketh me both deaf and blind,",
+   "witness_text": "Whereby I grow both deaf and blind,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

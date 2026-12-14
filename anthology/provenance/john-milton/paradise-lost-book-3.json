@@ -1,0 +1,199 @@
+{
+ "poem": "john-milton/paradise-lost-book-3",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Paradise Lost (1890)/Book 3@8897224#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20first-born%21&end=Of%20things%20invisible%20to%20mortal%20sight.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8897224&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "218a2dee9357200f47e904f2dcf0589ce5516ffd447959aca452d5d87ba36ea4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-milton/paradise-lost-book-3.1.ws.html",
+  "source": "ws:Paradise lost by Milton, John.djvu",
+  "edition": "John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Paradise_lost_by_Milton,_John.djvu&oldid=16435685 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Paradise lost by Milton, John.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Book III",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 0,
+   "after": 687
+  },
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Paradise lost by Milton, John.djvu/84",
+   "Page:Paradise lost by Milton, John.djvu/85",
+   "Page:Paradise lost by Milton, John.djvu/86"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+3&oldid=8897224"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/26/26-0.txt",
+   "sha256": "8ca3f3e3ad7f1e1f3672df538f0a10b93601b2f55a01d97be0561b52971a9e80",
+   "excerpt": "sources/excerpts/john-milton/paradise-lost-book-3.2.pg.txt",
+   "source": "pg:26",
+   "edition": "",
+   "family": "pg:26",
+   "independent": true,
+   "lines": [
+    55,
+    67
+   ],
+   "identical_lines": 25,
+   "accidental_lines": 25,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "9:heaven->Heavens",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "heaven",
+     "witness": "Heavens",
+     "copy_text": "Before the heaven thou wert, and at the voice",
+     "witness_text": "Before the Heavens thou wert, and at the voice",
+     "status": "drafted"
+    },
+    {
+     "key": "33:equalled->equaled",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "equalled",
+     "witness": "equaled",
+     "copy_text": "Those other two equalled with me in fate,",
+     "witness_text": "Those other two equaled with me in fate",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->Thy sovran command, that Man should find grace;",
+     "copy_line": null,
+     "witness_line": 35,
+     "copy": "",
+     "witness": "Thy sovran command, that Man should find grace;",
+     "copy_text": "So were I equalled with them in renown,",
+     "witness_text": "Thy sovran command, that Man should find grace;",
+     "status": "drafted"
+    },
+    {
+     "key": "49:raised,->ras’d,",
+     "copy_line": 49,
+     "witness_line": 50,
+     "copy": "raised,",
+     "witness": "ras’d,",
+     "copy_text": "Of Nature’s works, to me expunged and raised,",
+     "witness_text": "Of nature’s works to me expung’d and ras’d,",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->Now had the Almighty Father from above, From the pure empyrean where he sits High thron’d above all highth, bent down his eye His own works and their works at once to view: About him all the Sanctities of Heaven Stood thick as stars, and from his sight receiv’d Beatitude past utterance; on his right The radiant image of his glory sat, His only son; on earth he first beheld Our two first parents, yet the only two Of mankind in the happy garden plac’d",
+     "copy_line": null,
+     "witness_line": 57,
+     "copy": "",
+     "witness": "Now had the Almighty Father from above, From the pure empyrean where he sits High thron’d above all highth, bent down his eye His own works and their works at once to view: About him all the Sanctities of Heaven Stood thick as stars, and from his sight receiv’d Beatitude past utterance; on his right The radiant image of his glory sat, His only son; on earth he first beheld Our two first parents, yet the only two Of mankind in the happy garden plac’d",
+     "copy_text": "Of things invisible to mortal sight.",
+     "witness_text": "Now had the Almighty Father from above,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "difference": "9:heaven->Heavens",
+   "category": "variant",
+   "copy": "heaven",
+   "witness_reading": "Heavens",
+   "copy_text": "Before the heaven thou wert, and at the voice",
+   "witness_text": "Before the Heavens thou wert, and at the voice",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/84",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "difference": "33:equalled->equaled",
+   "category": "spelling",
+   "copy": "equalled",
+   "witness_reading": "equaled",
+   "copy_text": "Those other two equalled with me in fate,",
+   "witness_text": "Those other two equaled with me in fate",
+   "proposal": "copy",
+   "reason": "spelling only: 'equalled' in the copy-text edition, 'equaled' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "difference": "None:->Thy sovran command, that Man should find grace;",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Thy sovran command, that Man should find grace;",
+   "copy_text": "So were I equalled with them in renown,",
+   "witness_text": "Thy sovran command, that Man should find grace;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/85",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "difference": "49:raised,->ras’d,",
+   "category": "spelling",
+   "copy": "raised,",
+   "witness_reading": "ras’d,",
+   "copy_text": "Of Nature’s works, to me expunged and raised,",
+   "witness_text": "Of nature’s works to me expung’d and ras’d,",
+   "proposal": "copy",
+   "reason": "spelling only: 'raised,' in the copy-text edition, 'ras’d,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/86",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=Hail%2C%20holy%20Light%2C%20offspring%20of%20Heaven%20firstborn%2C&end=Of%20mankind%20in%20the%20happy%20garden%20plac%E2%80%99d",
+   "difference": "None:->Now had the Almighty Father from above, From the pure empyrean where he sits High thron’d above all highth, bent down his eye His own works and their works at once to view: About him all the Sanctities of Heaven Stood thick as stars, and from his sight receiv’d Beatitude past utterance; on his right The radiant image of his glory sat, His only son; on earth he first beheld Our two first parents, yet the only two Of mankind in the happy garden plac’d",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Now had the Almighty Father from above, From the pure empyrean where he sits High thron’d above all highth, bent down his eye His own works and their works at once to view: About him all the Sanctities of Heaven Stood thick as stars, and from his sight receiv’d Beatitude past utterance; on his right The radiant image of his glory sat, His only son; on earth he first beheld Our two first parents, yet the only two Of mankind in the happy garden plac’d",
+   "copy_text": "Of things invisible to mortal sight.",
+   "witness_text": "Now had the Almighty Father from above,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+3&oldid=8897224",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

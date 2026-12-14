@@ -1,0 +1,59 @@
+{
+ "poem": "edward-thomas/the-cherry-trees",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/Cherry Trees@15825868#start=The%20cherry%20trees%20bend%20over%20and%20are%20shedding&end=This%20early%20May%20morn%20when%20there%20is%20none%20to%20wed.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15825868&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "a6bc4cb41011716c1fb175f19bdbbf05aaf586af5d9f46caaccf96ee5190bebd",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/the-cherry-trees.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Cherry Trees",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/34"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FCherry+Trees&oldid=15825868"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=THE%20cherry%20trees%20bend%20over%20and%20are%20shedding&end=This%20early%20May%20morn%20when%20there%20is%20none%20to%20wed.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/the-cherry-trees.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    4,
+    4
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:22423",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

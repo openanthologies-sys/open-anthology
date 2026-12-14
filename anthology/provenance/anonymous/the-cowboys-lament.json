@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/the-cowboys-lament",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:21300#start=As%20I%20walked%20out%20in%20the%20streets%20of%20Laredo%2C&end=We%20all%20loved%20our%20comrade%20although%20he%27d%20done%20wrong.&title=THE%20COWBOY%27S%20LAMENT",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/1/3/0/21300/21300-8.txt",
+  "sha256": "4bd131b4dfde200d838856a2fa16f7ff9ebd46ffd59cf84a8916098eb547d799",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/the-cowboys-lament.1.pg.txt",
+  "source": "pg:21300",
+  "edition": "John A. Lomax, Cowboy Songs and Other Frontier Ballads (New York, The Macmillan Company, 1929; first edition 1910, new edition with additions 1916)",
+  "edition_year": 1929,
+  "edition_evidence": "PG #21300 transcribed title page (line copied): 1929",
+  "family": "pg:21300",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "title": "The Cowboy’s Lament",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "not level 2: no independent witness"
+ ]
+}

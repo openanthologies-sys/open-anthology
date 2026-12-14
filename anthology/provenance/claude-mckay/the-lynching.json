@@ -1,0 +1,130 @@
+{
+ "poem": "claude-mckay/the-lynching",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=His%20Spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=Danced%20round%20the%20dreadful%20thing%20in%20fiendish%20glee.&title=THE%20LYNCHING",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/the-lynching.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "The Lynching",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=His%20spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=Danced%20round%20the%20dreadful%20thing%20in%20fiendish%20glee.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/the-lynching.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "2:cruelest->crudest",
+     "copy_line": 2,
+     "witness_line": 2,
+     "copy": "cruelest",
+     "witness": "crudest",
+     "copy_text": "His father, by the cruelest way of pain,",
+     "witness_text": "His father, by the crudest way of pain,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:60003#start=His%20spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=The%20wine-flushed%2C%20bold-eyed%20boys%2C%20and%20even%20the%20girls%2C",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/0/0/0/60003/60003-0.txt",
+   "sha256": "3e22866a797d78bc089655c58963e41d80173ce724d19f334f52917d1f1b41f9",
+   "excerpt": "sources/excerpts/claude-mckay/the-lynching.3.pg.txt",
+   "source": "pg:60003",
+   "edition": "",
+   "family": "pg:60003",
+   "independent": true,
+   "lines": [
+    14,
+    26
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->THE HARLEM DANCER Applauding youths laughed with young prostitutes And watched her perfect, half-clothed body sway; Her voice was like the sound of blended flutes Blown by black players upon a picnic day. She sang and danced on gracefully and calm, The light gauze hanging loose about her form; To me she seemed a proudly-swaying palm Grown lovelier for passing through a storm. Upon her swarthy neck, black, shiny curls Profusely fell; and, tossing coins in praise, The wine-flushed, bold-eyed boys, and even the girls,",
+     "copy_line": null,
+     "witness_line": 15,
+     "copy": "",
+     "witness": "THE HARLEM DANCER Applauding youths laughed with young prostitutes And watched her perfect, half-clothed body sway; Her voice was like the sound of blended flutes Blown by black players upon a picnic day. She sang and danced on gracefully and calm, The light gauze hanging loose about her form; To me she seemed a proudly-swaying palm Grown lovelier for passing through a storm. Upon her swarthy neck, black, shiny curls Profusely fell; and, tossing coins in praise, The wine-flushed, bold-eyed boys, and even the girls,",
+     "copy_text": "Danced round the dreadful thing in fiendish glee.",
+     "witness_text": "THE HARLEM DANCER",
+     "status": "drafted"
+    }
+   ],
+   "span_cut": {
+    "after": 3
+   },
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=His%20spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=Danced%20round%20the%20dreadful%20thing%20in%20fiendish%20glee.",
+   "difference": "2:cruelest->crudest",
+   "category": "supported",
+   "copy": "cruelest",
+   "witness_reading": "crudest",
+   "copy_text": "His father, by the cruelest way of pain,",
+   "witness_text": "His father, by the crudest way of pain,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:60003",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:60003#start=His%20spirit%20in%20smoke%20ascended%20to%20high%20heaven.&end=The%20wine-flushed%2C%20bold-eyed%20boys%2C%20and%20even%20the%20girls%2C",
+   "difference": "None:->THE HARLEM DANCER Applauding youths laughed with young prostitutes And watched her perfect, half-clothed body sway; Her voice was like the sound of blended flutes Blown by black players upon a picnic day. She sang and danced on gracefully and calm, The light gauze hanging loose about her form; To me she seemed a proudly-swaying palm Grown lovelier for passing through a storm. Upon her swarthy neck, black, shiny curls Profusely fell; and, tossing coins in praise, The wine-flushed, bold-eyed boys, and even the girls,",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "THE HARLEM DANCER Applauding youths laughed with young prostitutes And watched her perfect, half-clothed body sway; Her voice was like the sound of blended flutes Blown by black players upon a picnic day. She sang and danced on gracefully and calm, The light gauze hanging loose about her form; To me she seemed a proudly-swaying palm Grown lovelier for passing through a storm. Upon her swarthy neck, black, shiny curls Profusely fell; and, tossing coins in praise, The wine-flushed, bold-eyed boys, and even the girls,",
+   "copy_text": "Danced round the dreadful thing in fiendish glee.",
+   "witness_text": "THE HARLEM DANCER",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "level 2: agrees with pg:11986"
+ ]
+}

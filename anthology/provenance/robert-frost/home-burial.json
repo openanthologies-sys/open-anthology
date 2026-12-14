@@ -1,0 +1,102 @@
+{
+ "poem": "robert-frost/home-burial",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:robert-frost_north-of-boston#home-burial?file=text%2Fnorth-of-boston.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/robert-frost_north-of-boston/master/src/epub/text/north-of-boston.xhtml",
+  "sha256": "808bf3373c060b8c3e142f7808d08f079d0ebeb8a9346eaa4f698c780b3becba",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-frost/home-burial.1.se.xml",
+  "source": "se:robert-frost_north-of-boston",
+  "edition": "Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks",
+  "edition_year": 1915,
+  "edition_evidence": "https://archive.org/metadata/northboston00frosgoog (Internet Archive record: title North of Boston, date 1915; named in the SE content.opf dc:source)",
+  "family": "se:robert-frost_north-of-boston (SE text; the PG #3026 transcription is another family)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Home Burial",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://www.gutenberg.org/ebooks/3026",
+   "https://archive.org/details/northboston00frosgoog"
+  ]
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:78327#start=He%20saw%20her%20from%20the%20bottom%20of%20the%20stairs&end=I%E2%80%99ll%20follow%20and%20bring%20you%20back%20by%20force.%20I%20_will_%21--%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+   "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+   "excerpt": "sources/excerpts/robert-frost/home-burial.2.pg.txt",
+   "source": "pg:78327",
+   "edition": "Robert Frost, Collected poems of Robert Frost (1930)",
+   "family": "pg:78327",
+   "independent": true,
+   "lines": [
+    120,
+    120
+   ],
+   "identical_lines": 77,
+   "accidental_lines": 42,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->to speak.",
+     "copy_line": null,
+     "witness_line": 75,
+     "copy": "",
+     "witness": "to speak.",
+     "copy_text": "“You can’t because you don’t know how.",
+     "witness_text": "‘You can’t because you don’t know how to speak.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:3026#start=HE%20saw%20her%20from%20the%20bottom%20of%20the%20stairs&end=I%27ll%20follow%20and%20bring%20you%20back%20by%20force.%20I%20will%21--%22",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/3/0/2/3026/3026-8.txt",
+   "sha256": "e279af8cf93eeb522276c75ce9f3e333d58b9d2bf07cc63407f1b0406b69ed6e",
+   "excerpt": "sources/excerpts/robert-frost/home-burial.3.pg.txt",
+   "source": "pg:3026",
+   "edition": "",
+   "family": "pg:3026",
+   "independent": true,
+   "lines": [
+    120,
+    120
+   ],
+   "identical_lines": 115,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:78327#start=He%20saw%20her%20from%20the%20bottom%20of%20the%20stairs&end=I%E2%80%99ll%20follow%20and%20bring%20you%20back%20by%20force.%20I%20_will_%21--%E2%80%99",
+   "difference": "None:->to speak.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "to speak.",
+   "copy_text": "“You can’t because you don’t know how.",
+   "witness_text": "‘You can’t because you don’t know how to speak.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Frost, North of Boston (1915; the copy scanned by the Internet Archive), as corrected by Standard Ebooks",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "level 2: agrees with pg:3026"
+ ]
+}

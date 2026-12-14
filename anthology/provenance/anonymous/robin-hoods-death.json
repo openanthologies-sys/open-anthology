@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/robin-hoods-death",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:28744#start=%E2%80%98I%20will%20never%20eat%20nor%20drink%2C%E2%80%99%20Robin%20Hood%20said%2C&end=My%20met-yard%20wi%20.%20.%20.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/8/7/4/28744/28744-0.txt",
+  "sha256": "d9bfb5dd0216ae1d9ed9f1dfc28dec709b7b0c086e78608fd6d64ccc98d8b8d5",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/robin-hoods-death.1.pg.txt",
+  "source": "pg:28744",
+  "edition": "Frank Sidgwick, Ballads of Robin Hood and other Outlaws, Popular Ballads of the Olden Time - Fourth Series (1912)",
+  "edition_year": 1912,
+  "edition_evidence": "PG #28744 transcribed title page (line copied): London. MCMXII",
+  "family": "pg:28744",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Death of Robin Hood",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:44593#first=When%20Robin%20Hood%20and%20Little%20John",
+   "error": "PG #44593: no poem starting like 'When Robin Hood and Little John'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

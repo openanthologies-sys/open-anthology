@@ -1,0 +1,37 @@
+{
+ "poem": "walt-whitman/when-i-heard-the-learnd-astronomer",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/By the Roadside/When I Heard the Learn'd Astronomer@10396431#start=When%20I%20heard%20the%20learn%27d%20astronomer%2C&end=Look%27d%20up%20in%20perfect%20silence%20at%20the%20stars.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10396431&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "49a42923c8fe86da6794b2c7e0aa300af28f22214af9b63a7a331eda2747eb32",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walt-whitman/when-i-heard-the-learnd-astronomer.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "When I Heard the Learn’d Astronomer",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/220"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FBy+the+Roadside%2FWhen+I+Heard+the+Learn%27d+Astronomer&oldid=10396431"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

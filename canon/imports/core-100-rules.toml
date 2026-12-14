@@ -84,7 +84,7 @@ slug = "ae-fond-kiss"
 copy = "wikisource:The Poetical Works of Robert Burns/Farewell to Nancy@14637908#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%21&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&end_occurrence=2"
 title = "Ae Fond Kiss"
 title_evidence = "the Oxford Book of English Verse (1900), no. 499 (PG #66619; canon/signals/pg66619-obev.csv)"
-witnesses = ["wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2"]
+witnesses = ["wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2"]
 wikidata = "Q15726350"
 published = 1843
 pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Book_of_Scottish_Song.djvu"

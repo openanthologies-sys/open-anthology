@@ -1,0 +1,46 @@
+{
+ "poem": "william-wordsworth/it-is-a-beauteous-evening-calm-and-free",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems, in Two Volumes (Wordsworth, 1807)/Volume 1/It is a beauteous Evening, calm and free@14748290#start=It%20is%20a%20beauteous%20Evening%2C%20calm%20and%20free%3B&end=God%20being%20with%20thee%20when%20we%20know%20it%20not.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14748290&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d727a9bb0bdc9fa173e1325737b0e71958e9d65f11b641b08187fc70cb52e827",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/it-is-a-beauteous-evening-calm-and-free.1.ws.html",
+  "source": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "edition": "William Wordsworth, Poems, In Two Volumes, vol. Volume 1 (London, Longman, Hurst, Rees, and Orme, 1807)",
+  "edition_year": 1807,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems,_in_two_volumes_(IA_poemsintwovolume01word).pdf&oldid=14757468 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems, in two volumes (IA poemsintwovolume01word).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "It is a beauteous Evening, calm and free",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems, in two volumes (IA poemsintwovolume01word).pdf/135"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems%2C+in+Two+Volumes+%28Wordsworth%2C+1807%29%2FVolume+1%2FIt+is+a+beauteous+Evening%2C+calm+and+free&oldid=14748290"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=The%20holy%20time%20is%20quiet%20as%20a%20Nun",
+   "error": "PG #66619: no poem starting like 'The holy time is quiet as a Nun'"
+  },
+  {
+   "locator": "gutenberg:19221#first=The%20holy%20time%20is%20quiet%20as%20a%20Nun",
+   "error": "PG #19221: no poem starting like 'The holy time is quiet as a Nun'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

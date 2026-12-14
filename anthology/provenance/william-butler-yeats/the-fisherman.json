@@ -1,0 +1,30 @@
+{
+ "poem": "william-butler-yeats/the-fisherman",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:32491#start=Although%20I%20can%20see%20him%20still%2C&end=And%20passionate%20as%20the%20dawn.%27&title=THE%20FISHERMAN",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/3/2/4/9/32491/32491.txt",
+  "sha256": "b9df030df2d52bfde146b5ae1eac9dde1b7908bc034b6ada568b459c7b629517",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-butler-yeats/the-fisherman.1.pg.txt",
+  "source": "pg:32491",
+  "edition": "W. B. Yeats, The Wild Swans at Coole (1919)",
+  "edition_year": 1919,
+  "edition_evidence": "PG #32491 transcribed title page (lines copied): Produced by Meredith Bach and the Online Distributed / Proofreading Team at https://www.pgdp.net (This file was / produced from images generously made available by The / Internet Archive/American Libraries.) / THE WILD SWANS AT COOLE / [Illustration] / THE MACMILLAN COMPANY / NEW YORK - BOSTON - CHICAGO - DALLAS / ATLANTA - SAN FRANCISCO / MACMILLAN & CO., LIMITED",
+  "family": "pg:32491",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "title": "The Fisherman",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Meredith Bach and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
+  "not level 2: no independent witness"
+ ]
+}

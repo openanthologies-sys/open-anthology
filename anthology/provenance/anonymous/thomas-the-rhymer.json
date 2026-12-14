@@ -6,7 +6,7 @@
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12538452&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "221ccd2e97513b1479f704edf584655726b8f0ebc3f94f18685209cdcaed75ca",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/anonymous/thomas-the-rhymer.1.ws.html",
   "source": "ws:The Poetical Works of Sir Walter Scott, Bart.djvu",
   "edition": "Walter Scott, The Poetical Works of Sir Walter Scott (London, G. Routledge & Co., 1858)",
@@ -30,7 +30,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=Sure%20of%20your%20bodie%20I%20will%20be.%E2%80%99",
+   "locator": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -41,7 +41,7 @@
    "independent": true,
    "lines": [
     80,
-    20
+    21
    ],
    "identical_lines": 5,
    "accidental_lines": 6,
@@ -55,7 +55,7 @@
      "witness": "skirt",
      "copy_text": "Her shirt was o’ the grass-green silk,",
      "witness_text": "Her skirt was o’ the grass-green silk,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:of->o’",
@@ -65,7 +65,7 @@
      "witness": "o’",
      "copy_text": "At ilka tett of her horse’s mane,",
      "witness_text": "At ilka tett o’ her horse’s mane,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "8:Hang->Hung",
@@ -75,7 +75,7 @@
      "witness": "Hung",
      "copy_text": "Hang fifty siller bells and nine.",
      "witness_text": "Hung fifty siller bells and nine.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "9:pulled->pu’d",
@@ -85,7 +85,7 @@
      "witness": "pu’d",
      "copy_text": "True Thomas, he pulled aff his cap,",
      "witness_text": "True Thomas he pu’d aff his cap,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "10:to->on",
@@ -95,7 +95,7 @@
      "witness": "on",
      "copy_text": "And louted low down to his knee,—",
      "witness_text": "And louted low down on his knee:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:“All->",
@@ -105,7 +105,7 @@
      "witness": "",
      "copy_text": "“All hail, thou mighty queen of heaven!",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:thou mighty->to thee, Mary,",
@@ -115,7 +115,7 @@
      "witness": "to thee, Mary,",
      "copy_text": "“All hail, thou mighty queen of heaven!",
      "witness_text": "‘Hail to thee, Mary, Queen of Heaven!",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "12:I->could",
@@ -125,7 +125,7 @@
      "witness": "could",
      "copy_text": "For thy peer on earth I never did see.”",
      "witness_text": "For thy peer on earth could never be.’",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "12:did see.”->be.’",
@@ -135,7 +135,7 @@
      "witness": "be.’",
      "copy_text": "For thy peer on earth I never did see.”",
      "witness_text": "For thy peer on earth could never be.’",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "15:I am->I’m",
@@ -145,7 +145,7 @@
      "witness": "I’m",
      "copy_text": "I am but the queen of fair Elfland,",
      "witness_text": "I’m but the Queen o’ fair Elfland,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "15:of->o’",
@@ -155,7 +155,7 @@
      "witness": "o’",
      "copy_text": "I am but the queen of fair Elfland,",
      "witness_text": "I’m but the Queen o’ fair Elfland,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "18:with->wi’",
@@ -165,23 +165,43 @@
      "witness": "wi’",
      "copy_text": "“Harp and carp along with me;",
      "witness_text": "‘Harp and carp along wi’ me;",
-     "status": "open"
+     "status": "accepted"
     },
     {
-     "key": "21:“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->",
+     "key": "21:“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me;->ferlie] marvel. tett] tuft, lock. harp",
      "copy_line": 21,
-     "witness_line": null,
-     "copy": "“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
-     "witness": "",
+     "witness_line": 21,
+     "copy": "“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me;",
+     "witness": "ferlie] marvel. tett] tuft, lock. harp",
      "copy_text": "“Betide me weal, betide me woe,",
-     "witness_text": "",
-     "status": "open"
+     "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+     "status": "accepted"
+    },
+    {
+     "key": "27:ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind;->carp] play",
+     "copy_line": 27,
+     "witness_line": 21,
+     "copy": "ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind;",
+     "witness": "carp] play",
+     "copy_text": "And ye maun serve me seven years,",
+     "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+     "status": "accepted"
+    },
+    {
+     "key": "31:aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->recite",
+     "copy_line": 31,
+     "witness_line": 21,
+     "copy": "aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
+     "witness": "recite",
+     "copy_text": "And aye, when’er her bridle rung,",
+     "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+     "status": "accepted"
     }
    ],
    "agrees": false
   },
   {
-   "locator": "gutenberg:44593#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=True%20Thomas%20lay%20on%20Huntlie%20bank%3B",
+   "locator": "gutenberg:44593#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=Come%20riding%20down%20by%20the%20Eildon%20Tree.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
    "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
@@ -192,21 +212,21 @@
    "independent": true,
    "lines": [
     80,
-    1
+    4
    ],
-   "identical_lines": 1,
-   "accidental_lines": 0,
+   "identical_lines": 2,
+   "accidental_lines": 2,
    "stanza_breaks_differ": true,
    "substantive": [
     {
-     "key": "2:A ferlie he spied wi’ his e’e; And there he saw a ladye bright, Come riding down by the Eildon Tree, Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->",
-     "copy_line": 2,
+     "key": "5:Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->",
+     "copy_line": 5,
      "witness_line": null,
-     "copy": "A ferlie he spied wi’ his e’e; And there he saw a ladye bright, Come riding down by the Eildon Tree, Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
+     "copy": "Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
      "witness": "",
-     "copy_text": "A ferlie he spied wi’ his e’e;",
+     "copy_text": "Her shirt was o’ the grass-green silk,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -214,7 +234,290 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "5:shirt->skirt",
+   "category": "variant",
+   "copy": "shirt",
+   "witness_reading": "skirt",
+   "copy_text": "Her shirt was o’ the grass-green silk,",
+   "witness_text": "Her skirt was o’ the grass-green silk,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Walter Scott, The Poetical Works of Sir Walter Scott (London, G. Routledge & Co., 1858)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "7:of->o’",
+   "category": "supported",
+   "copy": "of",
+   "witness_reading": "o’",
+   "copy_text": "At ilka tett of her horse’s mane,",
+   "witness_text": "At ilka tett o’ her horse’s mane,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Sir+Walter+Scott%2FThomas+The+Rhymer&oldid=12538452",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "8:Hang->Hung",
+   "category": "supported",
+   "copy": "Hang",
+   "witness_reading": "Hung",
+   "copy_text": "Hang fifty siller bells and nine.",
+   "witness_text": "Hung fifty siller bells and nine.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "9:pulled->pu’d",
+   "category": "supported",
+   "copy": "pulled",
+   "witness_reading": "pu’d",
+   "copy_text": "True Thomas, he pulled aff his cap,",
+   "witness_text": "True Thomas he pu’d aff his cap,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "10:to->on",
+   "category": "supported",
+   "copy": "to",
+   "witness_reading": "on",
+   "copy_text": "And louted low down to his knee,—",
+   "witness_text": "And louted low down on his knee:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "11:“All->",
+   "category": "supported",
+   "copy": "“All",
+   "witness_reading": "",
+   "copy_text": "“All hail, thou mighty queen of heaven!",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "11:thou mighty->to thee, Mary,",
+   "category": "supported",
+   "copy": "thou mighty",
+   "witness_reading": "to thee, Mary,",
+   "copy_text": "“All hail, thou mighty queen of heaven!",
+   "witness_text": "‘Hail to thee, Mary, Queen of Heaven!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "12:I->could",
+   "category": "supported",
+   "copy": "I",
+   "witness_reading": "could",
+   "copy_text": "For thy peer on earth I never did see.”",
+   "witness_text": "For thy peer on earth could never be.’",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "12:did see.”->be.’",
+   "category": "supported",
+   "copy": "did see.”",
+   "witness_reading": "be.’",
+   "copy_text": "For thy peer on earth I never did see.”",
+   "witness_text": "For thy peer on earth could never be.’",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "15:I am->I’m",
+   "category": "supported",
+   "copy": "I am",
+   "witness_reading": "I’m",
+   "copy_text": "I am but the queen of fair Elfland,",
+   "witness_text": "I’m but the Queen o’ fair Elfland,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "15:of->o’",
+   "category": "supported",
+   "copy": "of",
+   "witness_reading": "o’",
+   "copy_text": "I am but the queen of fair Elfland,",
+   "witness_text": "I’m but the Queen o’ fair Elfland,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "18:with->wi’",
+   "category": "supported",
+   "copy": "with",
+   "witness_reading": "wi’",
+   "copy_text": "“Harp and carp along with me;",
+   "witness_text": "‘Harp and carp along wi’ me;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "21:“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me;->ferlie] marvel. tett] tuft, lock. harp",
+   "category": "supported",
+   "copy": "“Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me;",
+   "witness_reading": "ferlie] marvel. tett] tuft, lock. harp",
+   "copy_text": "“Betide me weal, betide me woe,",
+   "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "27:ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind;->carp] play",
+   "category": "supported",
+   "copy": "ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind;",
+   "witness_reading": "carp] play",
+   "copy_text": "And ye maun serve me seven years,",
+   "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=ferlie%5D%20marvel.%20tett%5D%20tuft%2C%20lock.%20harp%20and%20carp%5D%20play%20and%20recite",
+   "difference": "31:aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->recite",
+   "category": "supported",
+   "copy": "aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
+   "witness_reading": "recite",
+   "copy_text": "And aye, when’er her bridle rung,",
+   "witness_text": "ferlie] marvel. tett] tuft, lock. harp and carp] play and recite",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:44593",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:44593#start=True%20Thomas%20lay%20on%20Huntlie%20bank%3B&end=Come%20riding%20down%20by%20the%20Eildon%20Tree.",
+   "difference": "5:Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.->",
+   "category": "variant",
+   "copy": "Her shirt was o’ the grass-green silk, Her mantle o’ the velvet fyne; At ilka tett of her horse’s mane, Hang fifty siller bells and nine. True Thomas, he pulled aff his cap, And louted low down to his knee, “All hail, thou mighty queen of heaven! For thy peer on earth I never did see.” “O no, O no, Thomas,” she said; “That name does not belang to me; I am but the queen of fair Elfland, That am hither come to visit thee. “Harp and carp, Thomas,” she said; “Harp and carp along with me; And if ye dare to kiss my lips, Sure of your bodie I will be.” “Betide me weal, betide me woe, That weird shall never danton me.” Syne he has kissed her rosy lips, All underneath the Eildon Tree. “Now, ye maun go wi’ me,” she said; “True Thomas, ye maun go wi’ me; And ye maun serve me seven years, Through weal or woe as may chance to be.” She mounted on her milk-white steed; She’s ta’en true Thomas up behind; And aye, when’er her bridle rung, The steed flew swifter than the wind. O they rade on, and farther on; The steed gaed swifter than the wind, Until they reached a desart wide, And living land was left behind. “Light down, light down, now, true Thomas, And lean your head upon my knee: Abide, and rest a little space, And I will show you ferlies three. “O see ye not yon narrow road, So thick beset with thorns and briers? That is the path of righteousness, Though after it but few inquires. “And see not ye that braid, braid road, That lies across that lily leven? That is the path of wickedness, Though some call it the road to heaven. “And see not ye that bonny road, That winds about the fernie brae? That is the road to fair Elfland, Where thou and I this night maun gae. “But, Thomas, ye maun hold your tongue Whatever ye may hear or see; For, if you speak word in Elflyn land, Ye’ll ne’er get back to your ain countrie.” O they rade on, and farther on, And they waded through rivers aboon the knee, And they saw neither sun nor moon, But they heard the roaring of the sea. It was mirk, mirk night, and there was nae stern light, And they waded through red blude to the knee, For a’ the blude, that’s shed on earth, Rins through the springs o’ that countrie. Syne they came on to a garden green, And she pu’d an apple frae a tree “Take this for thy wages, true Thomas; It will give thee the tongue that can never lie.” “My tongue is mine ain,” true Thomas said; “A gudely gift ye wad gie to me! I neither dought to buy nor sell, At fair or tryst where I may be. “I dought neither speak to prince or peer, Nor ask of grace from fair ladye.” “Now hold thy peace!” the ladye said, “For, as I say, so must it be.” He has gotten a coat of the even cloth, And a pair of shoes of velvet green; And, till seven years were gane and past, True Thomas on earth was never seen.",
+   "witness_reading": "",
+   "copy_text": "Her shirt was o’ the grass-green silk,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Walter Scott, The Poetical Works of Sir Walter Scott (London, G. Routledge & Co., 1858)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Poetical_Works_of_Sir_Walter_Scott%2C_Bart.djvu/723",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

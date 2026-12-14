@@ -1,0 +1,51 @@
+{
+ "poem": "anonymous/lord-randal",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20469#start=%E2%80%98O%20where%20hae%20ye%20been%2C%20Lord%20Randal%2C%20my%20son%3F&end=For%20I%E2%80%99m%20sick%20at%20the%20heart%2C%20and%20I%20fain%20wald%20lie%20down.%E2%80%99",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/4/6/20469/20469-0.txt",
+  "sha256": "0f1754ae768cf5b85e63e1a6e92b7dfcc27bcd04a4e75ddbb6094b6b715e44cf",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/lord-randal.1.pg.txt",
+  "source": "pg:20469",
+  "edition": "Frank Sidgwick, Ballads of Romance and Chivalry Popular Ballads of the Olden Times - First Series (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #20469 transcribed title page (line copied): London. MCMIII",
+  "family": "pg:20469",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "title": "Lord Randal",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:44593#start=%E2%80%98O%20where%20hae%20ye%20been%2C%20Lord%20Randal%2C%20my%20son%3F&end=For%20I%E2%80%99m%20sick%20at%20the%20heart%2C%20and%20I%20fain%20wald%20lie%20down.%E2%80%99",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
+   "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
+   "excerpt": "sources/excerpts/anonymous/lord-randal.2.pg.txt",
+   "source": "pg:44593",
+   "edition": "",
+   "family": "pg:44593",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 7,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.ne')",
+  "level 2: agrees with pg:44593"
+ ]
+}

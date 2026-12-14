@@ -1,0 +1,37 @@
+{
+ "poem": "charlotte-mew/sea-love",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:The Farmer's Bride/Sea Love@11642788#start=TIDE%20be%20runnin%27%20the%20great%20world%20over%3A&end=Than%20the%20wind%20goin%27%20over%20my%20hand.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11642788&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "72d9a56e203ae72e05003286df873eef7094baf32a88f1eaad49f696e7aab646",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/charlotte-mew/sea-love.1.ws.html",
+  "source": "ws:The Farmer's Bride (New Edition).djvu",
+  "edition": "Charlotte Mew, The Farmer's Bride (London, The Poetry Bookshop, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Farmer's_Bride_(New_Edition).djvu&oldid=11919677 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Farmer's Bride (New Edition).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Sea Love",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The Farmer's Bride (New Edition).djvu/60"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Farmer%27s+Bride%2FSea+Love&oldid=11642788"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "isaac-rosenberg/break-of-day-in-the-trenches",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66889#start=The%20darkness%20crumbles%20away%E2%80%94&end=Just%20a%20little%20white%20with%20the%20dust.&title=BREAK%20OF%20DAY%20IN%20THE%20TRENCHES",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/8/8/66889/66889-0.txt",
+  "sha256": "a74f70030dc0e78fe1d950013bba84abc85e838b8b5b8e176388f8b5dd7e1c62",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/isaac-rosenberg/break-of-day-in-the-trenches.1.pg.txt",
+  "source": "pg:66889",
+  "edition": "Isaac Rosenberg, Poems by Isaac Rosenberg, ed. Gordon Bottomley (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #66889 transcribed title page (lines copied): POEMS BY / [Illustration: 1922]",
+  "family": "pg:66889",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/66889-0.txt]')",
+  "title": "Break of Day in the Trenches",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/66889-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "poem": "claude-mckay/the-harlem-dancer",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.&title=THE%20HARLEM%20DANCER",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/the-harlem-dancer.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "The Harlem Dancer",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/the-harlem-dancer.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    14,
+    14
+   ],
+   "identical_lines": 10,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "10:Luxuriant->Profusely",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "Luxuriant",
+     "witness": "Profusely",
+     "copy_text": "Luxuriant fell; and tossing coins in praise,",
+     "witness_text": "Profusely fell; and, tossing coins in praise,",
+     "status": "drafted"
+    },
+    {
+     "key": "12:shape->",
+     "copy_line": 12,
+     "witness_line": null,
+     "copy": "shape",
+     "witness": "",
+     "copy_text": "Devoured her shape with eager, passionate gaze;",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->their",
+     "copy_line": null,
+     "witness_line": 12,
+     "copy": "",
+     "witness": "their",
+     "copy_text": "Devoured her shape with eager, passionate gaze;",
+     "witness_text": "Devoured her with their eager, passionate gaze;",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.",
+   "difference": "10:Luxuriant->Profusely",
+   "category": "variant",
+   "copy": "Luxuriant",
+   "witness_reading": "Profusely",
+   "copy_text": "Luxuriant fell; and tossing coins in praise,",
+   "witness_text": "Profusely fell; and, tossing coins in praise,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.",
+   "difference": "12:shape->",
+   "category": "variant",
+   "copy": "shape",
+   "witness_reading": "",
+   "copy_text": "Devoured her shape with eager, passionate gaze;",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=Applauding%20youths%20laughed%20with%20young%20prostitutes&end=I%20knew%20her%20self%20was%20not%20in%20that%20strange%20place.",
+   "difference": "None:->their",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "their",
+   "copy_text": "Devoured her shape with eager, passionate gaze;",
+   "witness_text": "Devoured her with their eager, passionate gaze;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

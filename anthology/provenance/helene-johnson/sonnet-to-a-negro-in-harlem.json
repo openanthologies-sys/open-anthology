@@ -1,0 +1,38 @@
+{
+ "poem": "helene-johnson/sonnet-to-a-negro-in-harlem",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Caroling Dusk/Sonnet to a Negro in Harlem@14896534#start=You%20are%20disdainful%20and%20magnificent%E2%80%94&end=You%20are%20too%20splendid%20for%20this%20city%20street%21&title=SONNET%20TO%20A%20NEGRO%20IN%20HARLEM",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14896534&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7235e4dc0ecd0de6ca70da183baa0497c07a6dba49080ea36d40e8eb42e6fc7d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/helene-johnson/sonnet-to-a-negro-in-harlem.1.ws.html",
+  "source": "ws:Caroling Dusk.pdf",
+  "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+  "edition_year": 1927,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Caroling Dusk.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Sonnet to a Negro in Harlem",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Caroling Dusk.pdf/239"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Caroling+Dusk%2FSonnet+to+a+Negro+in+Harlem&oldid=14896534"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

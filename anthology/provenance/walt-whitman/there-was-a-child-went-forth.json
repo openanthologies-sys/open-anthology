@@ -1,0 +1,41 @@
+{
+ "poem": "walt-whitman/there-was-a-child-went-forth",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Autumn Rivulets/There was a Child Went Forth@15822508#start=There%20was%20a%20child%20went%20forth%20every%20day%2C&end=These%20became%20part%20of%20that%20child%20who%20went%20forth%20every%20day%2C%20and%20who%20now%20goes%2C%20and%20will%20always%20go%20forth%20every%20day.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15822508&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "aa8fb1415ec221034a7a9eaa639b1875791bc2e882aae49e8b00e87920ac754d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walt-whitman/there-was-a-child-went-forth.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "There was a Child Went Forth",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/288",
+   "Page:Leaves of Grass (1882).djvu/289",
+   "Page:Leaves of Grass (1882).djvu/290"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FAutumn+Rivulets%2FThere+was+a+Child+Went+Forth&oldid=15822508"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

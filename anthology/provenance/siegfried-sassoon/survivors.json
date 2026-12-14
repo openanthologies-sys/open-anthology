@@ -1,0 +1,124 @@
+{
+ "poem": "siegfried-sassoon/survivors",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:14757#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&title=SURVIVORS&end=Children%2C%20with%20eyes%20that%20hate%20you%2C%20broken%20and%20mad.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/7/5/14757/14757-0.txt",
+  "sha256": "a8595dc2c6da1fec58a448bd2637e3cd4e95103319300e06b9b5474d74a6c8ee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/siegfried-sassoon/survivors.1.pg.txt",
+  "source": "pg:14757",
+  "edition": "Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+  "edition_year": 1919,
+  "edition_evidence": "PG #14757 transcribed title page (lines copied): THE WAR POEMS OF SIEGFRIED SASSOON / 1919 / LONDON: WILLIAM HEINEMANN / Dans la trêve désolée de cette matinée, ces hommes qui avaient été / tenaillés par la fatigue, fouettés par la pluie, bouleversés par toute / une nuit de tonnerre, ces rescapés des volcans et de l'inondation / entrevoyaient à quel point la guerre, aussi hideuse au moral qu'au / physique, non seulement viole le bon sens, avilit",
+  "family": "pg:14757",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "title": "Survivors",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:8930#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&end=Oct.%201917.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/9/3/8930/8930-8.txt",
+   "sha256": "d4ba7111b1d0d14080d5bce429724bd796f330562b6182cd0bbb88e4f284dab3",
+   "excerpt": "sources/excerpts/siegfried-sassoon/survivors.2.pg.txt",
+   "source": "pg:8930",
+   "edition": "",
+   "family": "pg:8930",
+   "independent": true,
+   "lines": [
+    10,
+    12
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->CRAIGLOCKART, Oct. 1917.",
+     "copy_line": null,
+     "witness_line": 11,
+     "copy": "",
+     "witness": "CRAIGLOCKART, Oct. 1917.",
+     "copy_text": "Children, with eyes that hate you, broken and mad.",
+     "witness_text": "CRAIGLOCKART,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:45199#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&end=Oct.%201917.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/5/1/9/45199/45199-0.txt",
+   "sha256": "729ba39a26cdd0ac61499c7bc365b1df5447d50dd7788102d929c616eace0dd1",
+   "excerpt": "sources/excerpts/siegfried-sassoon/survivors.3.pg.txt",
+   "source": "pg:45199",
+   "edition": "",
+   "family": "pg:45199",
+   "independent": true,
+   "lines": [
+    10,
+    12
+   ],
+   "identical_lines": 8,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->CRAIGLOCKHART, Oct. 1917.",
+     "copy_line": null,
+     "witness_line": 11,
+     "copy": "",
+     "witness": "CRAIGLOCKHART, Oct. 1917.",
+     "copy_text": "Children, with eyes that hate you, broken and mad.",
+     "witness_text": "CRAIGLOCKHART,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:8930#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&end=Oct.%201917.",
+   "difference": "None:->CRAIGLOCKART, Oct. 1917.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "CRAIGLOCKART, Oct. 1917.",
+   "copy_text": "Children, with eyes that hate you, broken and mad.",
+   "witness_text": "CRAIGLOCKART,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:45199#start=No%20doubt%20they%27ll%20soon%20get%20well%3B%20the%20shock%20and%20strain&end=Oct.%201917.",
+   "difference": "None:->CRAIGLOCKHART, Oct. 1917.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "CRAIGLOCKHART, Oct. 1917.",
+   "copy_text": "Children, with eyes that hate you, broken and mad.",
+   "witness_text": "CRAIGLOCKHART,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

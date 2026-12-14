@@ -1,0 +1,30 @@
+{
+ "poem": "jean-ingelow/high-tide-on-the-coast-of-lincolnshire",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:13223#start=The%20old%20mayor%20climbed%20the%20belfry%20tower%2C&end=Jetty%2C%20to%20the%20milking%20shed.%22&title=THE%20HIGH%20TIDE%20ON%20THE%20COAST%20OF%20LINCOLNSHIRE.&end_occurrence=2",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/3/2/2/13223/13223-0.txt",
+  "sha256": "4416bc5b1f3412873be6b3485ee3bc861f1a340ccd3bb6f6c3820676c9bc1ca1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/jean-ingelow/high-tide-on-the-coast-of-lincolnshire.1.pg.txt",
+  "source": "pg:13223",
+  "edition": "Jean Ingelow, Poems by Jean Ingelow, In Two Volumes, Volume I. (1896)",
+  "edition_year": 1896,
+  "edition_evidence": "PG #13223 transcribed title page (lines copied): POEMS / 1896",
+  "family": "pg:13223",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Juliet Sutherland and PG Distributed Proofreaders [credit in the superseded file old/13223-8.txt]')",
+  "title": "The High Tide on the Coast of Lincolnshire",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Juliet Sutherland and PG Distributed Proofreaders [credit in the superseded file old/13223-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

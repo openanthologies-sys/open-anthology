@@ -6,10 +6,10 @@
   "format": "pg-text",
   "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
   "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
-  "retrieved": "2026-12-08",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/anonymous/the-wife-of-ushers-well.1.pg.txt",
   "source": "pg:25511",
-  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / Second Series. Ballads of / Mystery and Miracle and / Fyttes of Mirth / ‘Gar print me ballants weel, she said, / Gar print me ballants many.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIV",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
   "edition_year": 1904,
   "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
   "family": "pg:25511",
@@ -19,7 +19,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=Sat%20down%20at%20the%20bedside.",
+   "locator": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -30,10 +30,10 @@
    "independent": true,
    "lines": [
     50,
-    32
+    53
    ],
-   "identical_lines": 22,
-   "accidental_lines": 8,
+   "identical_lines": 31,
+   "accidental_lines": 11,
    "stanza_breaks_differ": true,
    "substantive": [
     {
@@ -44,7 +44,7 @@
      "witness": "carline",
      "copy_text": "When word came to the carlin wife,",
      "witness_text": "When word came to the carline wife",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "14:fishes->fashes",
@@ -54,7 +54,7 @@
      "witness": "fashes",
      "copy_text": "Nor fishes in the flood,",
      "witness_text": "Nor fashes in the flood,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:Martinmass,->Martinmas,",
@@ -64,7 +64,7 @@
      "witness": "Martinmas,",
      "copy_text": "It fell about the Martinmass,",
      "witness_text": "It fell about the Martinmas,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "19:carlin->carline",
@@ -74,17 +74,47 @@
      "witness": "carline",
      "copy_text": "The carlin wife’s three sons came hame,",
      "witness_text": "The carline wife’s three sons came hame,",
-     "status": "open"
+     "status": "accepted"
     },
     {
-     "key": "35:Up then crew the red, red cock, And up and crew the gray; The eldest to the youngest said, ‘’Tis time we were away.’ The cock he hadna craw’d but once, And clapp’d his wings at a’, Whan the youngest to the eldest said, ‘Brother, we must awa’. ‘The cock doth craw, the day doth daw, The channerin’ worm doth chide; Gin we be mist out o’ our place, A sair pain we maun bide. ‘Fare-ye-weel, my mother dear! Fareweel to barn and byre! And fare-ye-weel, the bonny lass That kindles my mother’s fire!’->",
-     "copy_line": 35,
-     "witness_line": null,
-     "copy": "Up then crew the red, red cock, And up and crew the gray; The eldest to the youngest said, ‘’Tis time we were away.’ The cock he hadna craw’d but once, And clapp’d his wings at a’, Whan the youngest to the eldest said, ‘Brother, we must awa’. ‘The cock doth craw, the day doth daw, The channerin’ worm doth chide; Gin we be mist out o’ our place, A sair pain we maun bide. ‘Fare-ye-weel, my mother dear! Fareweel to barn and byre! And fare-ye-weel, the bonny lass That kindles my mother’s fire!’",
-     "witness": "",
-     "copy_text": "Up then crew the red, red cock,",
-     "witness_text": "",
-     "status": "open"
+     "key": "None:->fashes] troubles. syke] marsh. sheugh] trench.",
+     "copy_line": null,
+     "witness_line": 33,
+     "copy": "",
+     "witness": "fashes] troubles. syke] marsh. sheugh] trench.",
+     "copy_text": "Sat down at the bedside.",
+     "witness_text": "fashes] troubles. syke] marsh. sheugh] trench.",
+     "status": "drafted"
+    },
+    {
+     "key": "41:Whan->When",
+     "copy_line": 41,
+     "witness_line": 40,
+     "copy": "Whan",
+     "witness": "When",
+     "copy_text": "Whan the youngest to the eldest said,",
+     "witness_text": "When the youngest to the eldest said,",
+     "status": "drafted"
+    },
+    {
+     "key": "45:mist->miss’d",
+     "copy_line": 45,
+     "witness_line": 44,
+     "copy": "mist",
+     "witness": "miss’d",
+     "copy_text": "Gin we be mist out o’ our place,",
+     "witness_text": "Gin we be miss’d out o’ our place,",
+     "status": "drafted"
+    },
+    {
+     "key": "47:‘Fare-ye-weel,->‘Lie still, lie still but a little wee while, Lie still but if we may; Gin my mother should miss us when she wakes, She’ll go mad ere it be day.’ ‘Fare ye weel,",
+     "copy_line": 47,
+     "witness_line": 46,
+     "copy": "‘Fare-ye-weel,",
+     "witness": "‘Lie still, lie still but a little wee while, Lie still but if we may; Gin my mother should miss us when she wakes, She’ll go mad ere it be day.’ ‘Fare ye weel,",
+     "copy_text": "‘Fare-ye-weel, my mother dear!",
+     "witness_text": "‘Lie still, lie still but a little wee while,",
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -92,7 +122,137 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "11:carlin->carline",
+   "category": "spelling",
+   "copy": "carlin",
+   "witness_reading": "carline",
+   "copy_text": "When word came to the carlin wife,",
+   "witness_text": "When word came to the carline wife",
+   "proposal": "copy",
+   "reason": "spelling only: 'carlin' in the copy-text edition, 'carline' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "14:fishes->fashes",
+   "category": "variant",
+   "copy": "fishes",
+   "witness_reading": "fashes",
+   "copy_text": "Nor fishes in the flood,",
+   "witness_text": "Nor fashes in the flood,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "17:Martinmass,->Martinmas,",
+   "category": "spelling",
+   "copy": "Martinmass,",
+   "witness_reading": "Martinmas,",
+   "copy_text": "It fell about the Martinmass,",
+   "witness_text": "It fell about the Martinmas,",
+   "proposal": "copy",
+   "reason": "spelling only: 'Martinmass,' in the copy-text edition, 'Martinmas,' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "19:carlin->carline",
+   "category": "spelling",
+   "copy": "carlin",
+   "witness_reading": "carline",
+   "copy_text": "The carlin wife’s three sons came hame,",
+   "witness_text": "The carline wife’s three sons came hame,",
+   "proposal": "copy",
+   "reason": "spelling only: 'carlin' in the copy-text edition, 'carline' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "None:->fashes] troubles. syke] marsh. sheugh] trench.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "fashes] troubles. syke] marsh. sheugh] trench.",
+   "copy_text": "Sat down at the bedside.",
+   "witness_text": "fashes] troubles. syke] marsh. sheugh] trench.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "41:Whan->When",
+   "category": "variant",
+   "copy": "Whan",
+   "witness_reading": "When",
+   "copy_text": "Whan the youngest to the eldest said,",
+   "witness_text": "When the youngest to the eldest said,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "45:mist->miss’d",
+   "category": "variant",
+   "copy": "mist",
+   "witness_reading": "miss’d",
+   "copy_text": "Gin we be mist out o’ our place,",
+   "witness_text": "Gin we be miss’d out o’ our place,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=There%20lived%20a%20wife%20at%20Usher%E2%80%99s%20well%2C&end=That%20kindles%20my%20mother%E2%80%99s%20fire%21%E2%80%99",
+   "difference": "47:‘Fare-ye-weel,->‘Lie still, lie still but a little wee while, Lie still but if we may; Gin my mother should miss us when she wakes, She’ll go mad ere it be day.’ ‘Fare ye weel,",
+   "category": "variant",
+   "copy": "‘Fare-ye-weel,",
+   "witness_reading": "‘Lie still, lie still but a little wee while, Lie still but if we may; Gin my mother should miss us when she wakes, She’ll go mad ere it be day.’ ‘Fare ye weel,",
+   "copy_text": "‘Fare-ye-weel, my mother dear!",
+   "witness_text": "‘Lie still, lie still but a little wee while,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

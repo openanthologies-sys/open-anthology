@@ -1,0 +1,68 @@
+# Edition records for leads2-regions.toml.
+
+
+[source."ws:The Golden Threshold.djvu"]
+edition = "Sarojini Naidu, The Golden Threshold (William Heinemann, 1905)"
+edition_year = 1905
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Golden_Threshold.djvu&oldid=11211026 (Index page fields; scan of the title page linked there)"
+family = "ws:The Golden Threshold.djvu"
+
+
+[source."ws:In the days when the world was wide, and other verses (IA indayswhenworldw00lawsiala).pdf"]
+edition = "Henry Lawson, In the Days When the World was Wide and Other Verses (Sydney, Angus & Robertson, 1903)"
+edition_year = 1903
+evidence = "https://en.wikisource.org/w/index.php?title=Index:In_the_days_when_the_world_was_wide,_and_other_verses_(IA_indayswhenworldw00lawsiala).pdf&oldid=16016030 (Index page fields; scan of the title page linked there)"
+family = "ws:In the days when the world was wide, and other verses (IA indayswhenworldw00lawsiala).pdf"
+
+
+[source."ws:The Poems of Henry Kendall (1920).djvu"]
+edition = "Thomas Henry Kendall, The Poems of Henry Kendall (Sydney, Angus & Robertson Ltd., 1920)"
+edition_year = 1920
+evidence = "https://en.wikisource.org/w/index.php?title=Index:The_Poems_of_Henry_Kendall_(1920).djvu&oldid=15756077 (Index page fields; scan of the title page linked there)"
+family = "ws:The Poems of Henry Kendall (1920).djvu"
+
+
+[source."ws:Flint and Feather (1914).djvu"]
+edition = "E. Pauline Johnson, Flint and Feather (Toronto, Musson Book Co., 1914)"
+edition_year = 1914
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Flint_and_Feather_(1914).djvu&oldid=16114235 (Index page fields; scan of the title page linked there)"
+family = "ws:Flint and Feather (1914).djvu"
+
+
+
+[source."ws:Gitanjali.djvu"]
+edition = "Rabindranath Tagore, Gitanjali (London, Macmillan and Co., 1913)"
+edition_year = 1913
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Gitanjali.djvu&oldid=16167462 (Index page fields; scan of the title page linked there)"
+family = "ws:Gitanjali.djvu"
+
+
+[source."ws:A Treasury of South African Poetry.djvu"]
+edition = "A Treasury of South African Poetry and Verse, ed. Edward Heath Crouch (London, Walter Scott Publishing Company, 1907)"
+edition_year = 1907
+evidence = "https://en.wikisource.org/w/index.php?title=Index:A_Treasury_of_South_African_Poetry.djvu&oldid=11209756 (Index page fields; scan of the title page linked there)"
+family = "ws:A Treasury of South African Poetry.djvu"
+
+
+[source."ws:Canadian Singers and Their Songs.djvu"]
+edition = "Canadian Singers and Their Songs: A Collection of Portraits and Autograph Poems, ed. Caswell, Edwards S., comp (Toronto, McClelland & Stewart, 1919)"
+edition_year = 1919
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Canadian_Singers_and_Their_Songs.djvu&oldid=14606183 (Index page fields; scan of the title page linked there)"
+family = "ws:Canadian Singers and Their Songs.djvu"
+
+
+[source."pg:6956"]
+edition = "Charles G. D. Roberts, In Divers Tones (Boston, D. Lothrop Company, 1886)"
+edition_year = 1886
+evidence = "PG #6956 title page prints no year; the year from the Wikisource author page https://en.wikisource.org/wiki/Author:Charles_George_Douglas_Roberts, which lists In Divers Tones (1886)"
+family = "pg:6956"
+proofread = "Distributed Proofreaders (PG file credits: 'produced by John Williams, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team.')"
+
+[source."pg:6815"]
+edition = "Isabella Valancy Crawford, Old Spookses' Pass, Malcolm's Katie, and Other Poems (Toronto, James Bain & Son, 1884)"
+edition_year = 1884
+evidence = "PG #6815 title page prints no year; the year from https://en.wikisource.org/wiki/Isabella_Valancy_Crawford_(1924)/Bibliography (Index:Isabella Valancy Crawford (1924) Makers of Canadian Literature.pdf): 'Toronto: James Bain & Son, 1884'"
+family = "pg:6815"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Vital Debroey, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team. This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions. HTML version by Al Haines.')"
+
+

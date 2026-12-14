@@ -1,12 +1,12 @@
 {
  "poem": "dante-gabriel-rossetti/the-blessed-damozel",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:Pictures & poems/The Blessed Damozel@15462917#start=THE%20blessed%20damozel%20leaned%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15462917&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "d5b2d51e5f8d9dd80dfa7a943c8ec55bae43e045843536f7941e6a228bc6b63c",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/dante-gabriel-rossetti/the-blessed-damozel.1.ws.html",
   "source": "ws:Pictures & poems.djvu",
   "edition": "Dante Gabriel Rossetti, Pictures & poems, ed. Fitzroy Carrington (New York, R. H. Russell, 1899)",
@@ -65,7 +65,7 @@
      "witness": "blue grave",
      "copy_text": "Her eyes were deeper than the depth",
      "witness_text": "Her blue grave eyes were deeper much",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->much",
@@ -75,7 +75,7 @@
      "witness": "much",
      "copy_text": "Her eyes were deeper than the depth",
      "witness_text": "Her blue grave eyes were deeper much",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:the depth Of waters stilled at->a deep water,",
@@ -85,7 +85,7 @@
      "witness": "a deep water,",
      "copy_text": "Her eyes were deeper than the depth",
      "witness_text": "Than a deep water, even.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:For service->On the neck",
@@ -95,7 +95,7 @@
      "witness": "On the neck",
      "copy_text": "For service meetly worn;",
      "witness_text": "On the neck meetly worn;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->And",
@@ -105,7 +105,7 @@
      "witness": "And",
      "copy_text": "For service meetly worn;",
      "witness_text": "And her hair, lying down her back,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:that lay along->lying down",
@@ -115,7 +115,7 @@
      "witness": "lying down",
      "copy_text": "Her hair that lay along her back",
      "witness_text": "And her hair, lying down her back,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:and->here",
@@ -125,7 +125,7 @@
      "witness": "here",
      "copy_text": "… Yet, now, and in this place,",
      "witness_text": "… Yet now, here in this place,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:rampart->terrace",
@@ -135,7 +135,7 @@
      "witness": "terrace",
      "copy_text": "It was the rampart of God’s house",
      "witness_text": "It was the terrace of God’s house",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:The->In",
@@ -145,7 +145,7 @@
      "witness": "In",
      "copy_text": "The which is Space begun;",
      "witness_text": "In which Space is begun;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->Space",
@@ -155,7 +155,7 @@
      "witness": "Space",
      "copy_text": "The which is Space begun;",
      "witness_text": "In which Space is begun;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "28:Space->",
@@ -165,7 +165,7 @@
      "witness": "",
      "copy_text": "The which is Space begun;",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "31:in->from",
@@ -175,7 +175,7 @@
      "witness": "from",
      "copy_text": "It lies in Heaven, across the flood",
      "witness_text": "It lies from Heaven across the flood",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "37:Around->But in those tracts, with",
@@ -185,7 +185,7 @@
      "witness": "But in those tracts, with",
      "copy_text": "Around her, lovers, newly met",
      "witness_text": "But in those tracts, with her, it was",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "37:lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore->it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
@@ -195,7 +195,7 @@
      "witness": "it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
      "copy_text": "Around her, lovers, newly met",
      "witness_text": "But in those tracts, with her, it was",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "40:heart-remembered->virginal chaste",
@@ -205,7 +205,7 @@
      "witness": "virginal chaste",
      "copy_text": "Their heart-remembered names;",
      "witness_text": "Their virginal chaste names;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:Out of->Into",
@@ -215,7 +215,7 @@
      "witness": "Into",
      "copy_text": "Out of the circling charm;",
      "witness_text": "Into the vast waste calm;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "44:circling charm; Until->vast waste calm; Till",
@@ -225,7 +225,7 @@
      "witness": "vast waste calm; Till",
      "copy_text": "Out of the circling charm;",
      "witness_text": "Into the vast waste calm;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "45:bosom->bosom’s pressure",
@@ -235,7 +235,7 @@
      "witness": "bosom’s pressure",
      "copy_text": "Until her bosom must have made",
      "witness_text": "Till her bosom’s pressure must have made",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "49:fixed place->fixt lull",
@@ -245,7 +245,7 @@
      "witness": "fixt lull",
      "copy_text": "From the fixed place of Heaven she saw",
      "witness_text": "From the fixt lull of Heaven, she saw",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "52:Within the->In that steep",
@@ -255,7 +255,7 @@
      "witness": "In that steep",
      "copy_text": "Within the gulf to pierce",
      "witness_text": "In that steep gulf, to pierce",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "53:Its path;->The swarm;",
@@ -265,7 +265,7 @@
      "witness": "The swarm;",
      "copy_text": "Its path; and now she spoke as when",
      "witness_text": "The swarm; and then she spoke, as when",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "53:now->then",
@@ -275,7 +275,7 @@
      "witness": "then",
      "copy_text": "Its path; and now she spoke as when",
      "witness_text": "The swarm; and then she spoke, as when",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "55:The sun was gone now; the curled moon Was like a little feather Fluttering far down the gulf; and now She spoke through the still weather. Her voice was like the voice of stars Had when they sang together. (Ah sweet! Even now, in that bird’s song, Strove not her accents there, Fain to be hearkened? When those bells Possessed the mid-day air, Strove not her steps to reach my side Down all the echoing stair?)->",
@@ -285,7 +285,7 @@
      "witness": "",
      "copy_text": "The sun was gone now; the curled moon",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->solemn",
@@ -295,7 +295,7 @@
      "witness": "solemn",
      "copy_text": "“Have I not prayed in Heaven?—on earth,",
      "witness_text": "‘Have I not pray’d in solemn Heaven?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "70:Lord, Lord,->",
@@ -305,7 +305,7 @@
      "witness": "",
      "copy_text": "Lord, Lord, has he not pray’d?",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "77:As unto a stream->And",
@@ -315,7 +315,7 @@
      "witness": "And",
      "copy_text": "As unto a stream we will step down,",
      "witness_text": "And we will step down as to a stream",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->as to a stream",
@@ -325,7 +325,7 @@
      "witness": "as to a stream",
      "copy_text": "As unto a stream we will step down,",
      "witness_text": "And we will step down as to a stream",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "81:are stirred->tremble",
@@ -335,7 +335,7 @@
      "witness": "tremble",
      "copy_text": "Whose lamps are stirred continually",
      "witness_text": "Whose lamps tremble continually",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "83:see our old prayers, granted, melt->where",
@@ -345,7 +345,7 @@
      "witness": "where",
      "copy_text": "And see our old prayers, granted, melt",
      "witness_text": "And where each need, reveal’d, expects",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "84:like a little cloud.->need, reveal’d, expects Its patient period.",
@@ -355,7 +355,7 @@
      "witness": "need, reveal’d, expects Its patient period.",
      "copy_text": "Each like a little cloud.",
      "witness_text": "And where each need, reveal’d, expects",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->Sometimes",
@@ -365,7 +365,7 @@
      "witness": "Sometimes",
      "copy_text": "Within whose secret growth the Dove",
      "witness_text": "Sometimes is felt to be,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "88:sometimes->",
@@ -375,7 +375,7 @@
      "witness": "",
      "copy_text": "Is sometimes felt to be,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "93:voice->mouth",
@@ -385,7 +385,7 @@
      "witness": "mouth",
      "copy_text": "The songs I sing here; which his voice",
      "witness_text": "The songs I sing here; which his mouth",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "95:And find->Finding",
@@ -395,7 +395,7 @@
      "witness": "Finding",
      "copy_text": "And find some knowledge at each pause,",
      "witness_text": "Finding some knowledge at each pause,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "96:Or->And",
@@ -405,7 +405,7 @@
      "witness": "And",
      "copy_text": "Or some new thing to know.”",
      "witness_text": "And some new thing to know.’",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "97:we two, we two, thou say’st! Yea, one wast thou with me->to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
@@ -415,7 +415,7 @@
      "witness": "to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
      "copy_text": "(Alas! we two, we two, thou say’st!",
      "witness_text": "(Alas! to _her_ wise simple mind",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "99:once of old. But shall God lift To endless unity The soul whose likeness with thy soul Was but its love for thee?)->knew not prayer Praise ever, though they would?)",
@@ -425,7 +425,7 @@
      "witness": "knew not prayer Praise ever, though they would?)",
      "copy_text": "That once of old. But shall God lift",
      "witness_text": "May the close lips that knew not prayer",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "110:foreheads garlanded;->bosoms coverèd;",
@@ -435,7 +435,7 @@
      "witness": "bosoms coverèd;",
      "copy_text": "And foreheads garlanded;",
      "witness_text": "And bosoms coverèd;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->I",
@@ -445,7 +445,7 @@
      "witness": "I",
      "copy_text": "Then will I lay my cheek",
      "witness_text": "Then I will lay my cheek",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "116:I->",
@@ -455,7 +455,7 @@
      "witness": "",
      "copy_text": "Then will I lay my cheek",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "123:clear-ranged->",
@@ -465,7 +465,7 @@
      "witness": "",
      "copy_text": "Kneel, the clear-ranged unnumbered heads",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->solemn",
@@ -475,7 +475,7 @@
      "witness": "solemn",
      "copy_text": "Kneel, the clear-ranged unnumbered heads",
      "witness_text": "Kneel—the unnumber’d solemn heads",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "129:Only->",
@@ -485,7 +485,7 @@
      "witness": "",
      "copy_text": "Only to live as once on earth",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "129:live as once->have more blessing than",
@@ -495,7 +495,7 @@
      "witness": "have more blessing than",
      "copy_text": "Only to live as once on earth",
      "witness_text": "To have more blessing than on earth",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "130:With Love, only->In nowise; but",
@@ -505,7 +505,7 @@
      "witness": "In nowise; but",
      "copy_text": "With Love,—only to be,",
      "witness_text": "In nowise; but to be",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "131:awhile, for ever now Together, I->we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
@@ -515,7 +515,7 @@
      "witness": "we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
      "copy_text": "As then awhile, for ever now",
      "witness_text": "As then we were,—being as then",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "132:he.”->thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
@@ -525,7 +525,7 @@
      "witness": "thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
      "copy_text": "Together, I and he.”",
      "witness_text": "We will do thus and thus:",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "136:towards->past",
@@ -535,7 +535,7 @@
      "witness": "past",
      "copy_text": "The light thrilled towards her, fill’d",
      "witness_text": "The light thrill’d past her, fill’d",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "137:flight.->lapse.",
@@ -545,7 +545,7 @@
      "witness": "lapse.",
      "copy_text": "With angels in strong level flight.",
      "witness_text": "With Angels, in strong level lapse.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "139:path->flight",
@@ -555,7 +555,7 @@
      "witness": "flight",
      "copy_text": "(I saw her smile.) But soon their path",
      "witness_text": "(I saw her smile.) But soon their flight",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "140:in distant->’mid the poised",
@@ -565,7 +565,7 @@
      "witness": "’mid the poised",
      "copy_text": "Was vague in distant spheres:",
      "witness_text": "Was vague ’mid the poised spheres.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -573,7 +573,773 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->blue grave",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "blue grave",
+   "copy_text": "Her eyes were deeper than the depth",
+   "witness_text": "Her blue grave eyes were deeper much",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->much",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "much",
+   "copy_text": "Her eyes were deeper than the depth",
+   "witness_text": "Her blue grave eyes were deeper much",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "3:the depth Of waters stilled at->a deep water,",
+   "category": "version",
+   "copy": "the depth Of waters stilled at",
+   "witness_reading": "a deep water,",
+   "copy_text": "Her eyes were deeper than the depth",
+   "witness_text": "Than a deep water, even.",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "10:For service->On the neck",
+   "category": "version",
+   "copy": "For service",
+   "witness_reading": "On the neck",
+   "copy_text": "For service meetly worn;",
+   "witness_text": "On the neck meetly worn;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->And",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "And",
+   "copy_text": "For service meetly worn;",
+   "witness_text": "And her hair, lying down her back,",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "11:that lay along->lying down",
+   "category": "version",
+   "copy": "that lay along",
+   "witness_reading": "lying down",
+   "copy_text": "Her hair that lay along her back",
+   "witness_text": "And her hair, lying down her back,",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/24",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "20:and->here",
+   "category": "version",
+   "copy": "and",
+   "witness_reading": "here",
+   "copy_text": "… Yet, now, and in this place,",
+   "witness_text": "… Yet now, here in this place,",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "25:rampart->terrace",
+   "category": "version",
+   "copy": "rampart",
+   "witness_reading": "terrace",
+   "copy_text": "It was the rampart of God’s house",
+   "witness_text": "It was the terrace of God’s house",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "28:The->In",
+   "category": "version",
+   "copy": "The",
+   "witness_reading": "In",
+   "copy_text": "The which is Space begun;",
+   "witness_text": "In which Space is begun;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->Space",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "Space",
+   "copy_text": "The which is Space begun;",
+   "witness_text": "In which Space is begun;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "28:Space->",
+   "category": "version",
+   "copy": "Space",
+   "witness_reading": "",
+   "copy_text": "The which is Space begun;",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "31:in->from",
+   "category": "version",
+   "copy": "in",
+   "witness_reading": "from",
+   "copy_text": "It lies in Heaven, across the flood",
+   "witness_text": "It lies from Heaven across the flood",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "37:Around->But in those tracts, with",
+   "category": "version",
+   "copy": "Around",
+   "witness_reading": "But in those tracts, with",
+   "copy_text": "Around her, lovers, newly met",
+   "witness_text": "But in those tracts, with her, it was",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "37:lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore->it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
+   "category": "version",
+   "copy": "lovers, newly met ’Mid deathless love’s acclaims, Spoke evermore",
+   "witness_reading": "it was The peace of utter light And silence. For no breeze may stir Along the steady flight Of seraphim; no echo there, Beyond all depth or height. Heard hardly, some of her new friends, Playing at holy games, Spake, gentle-mouth’d,",
+   "copy_text": "Around her, lovers, newly met",
+   "witness_text": "But in those tracts, with her, it was",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "40:heart-remembered->virginal chaste",
+   "category": "version",
+   "copy": "heart-remembered",
+   "witness_reading": "virginal chaste",
+   "copy_text": "Their heart-remembered names;",
+   "witness_text": "Their virginal chaste names;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/25",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "44:Out of->Into",
+   "category": "version",
+   "copy": "Out of",
+   "witness_reading": "Into",
+   "copy_text": "Out of the circling charm;",
+   "witness_text": "Into the vast waste calm;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "44:circling charm; Until->vast waste calm; Till",
+   "category": "version",
+   "copy": "circling charm; Until",
+   "witness_reading": "vast waste calm; Till",
+   "copy_text": "Out of the circling charm;",
+   "witness_text": "Into the vast waste calm;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "45:bosom->bosom’s pressure",
+   "category": "version",
+   "copy": "bosom",
+   "witness_reading": "bosom’s pressure",
+   "copy_text": "Until her bosom must have made",
+   "witness_text": "Till her bosom’s pressure must have made",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "49:fixed place->fixt lull",
+   "category": "version",
+   "copy": "fixed place",
+   "witness_reading": "fixt lull",
+   "copy_text": "From the fixed place of Heaven she saw",
+   "witness_text": "From the fixt lull of Heaven, she saw",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "52:Within the->In that steep",
+   "category": "version",
+   "copy": "Within the",
+   "witness_reading": "In that steep",
+   "copy_text": "Within the gulf to pierce",
+   "witness_text": "In that steep gulf, to pierce",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "53:Its path;->The swarm;",
+   "category": "version",
+   "copy": "Its path;",
+   "witness_reading": "The swarm;",
+   "copy_text": "Its path; and now she spoke as when",
+   "witness_text": "The swarm; and then she spoke, as when",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "53:now->then",
+   "category": "version",
+   "copy": "now",
+   "witness_reading": "then",
+   "copy_text": "Its path; and now she spoke as when",
+   "witness_text": "The swarm; and then she spoke, as when",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "55:The sun was gone now; the curled moon Was like a little feather Fluttering far down the gulf; and now She spoke through the still weather. Her voice was like the voice of stars Had when they sang together. (Ah sweet! Even now, in that bird’s song, Strove not her accents there, Fain to be hearkened? When those bells Possessed the mid-day air, Strove not her steps to reach my side Down all the echoing stair?)->",
+   "category": "version",
+   "copy": "The sun was gone now; the curled moon Was like a little feather Fluttering far down the gulf; and now She spoke through the still weather. Her voice was like the voice of stars Had when they sang together. (Ah sweet! Even now, in that bird’s song, Strove not her accents there, Fain to be hearkened? When those bells Possessed the mid-day air, Strove not her steps to reach my side Down all the echoing stair?)",
+   "witness_reading": "",
+   "copy_text": "The sun was gone now; the curled moon",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/26",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->solemn",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "solemn",
+   "copy_text": "“Have I not prayed in Heaven?—on earth,",
+   "witness_text": "‘Have I not pray’d in solemn Heaven?",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "70:Lord, Lord,->",
+   "category": "version",
+   "copy": "Lord, Lord,",
+   "witness_reading": "",
+   "copy_text": "Lord, Lord, has he not pray’d?",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "77:As unto a stream->And",
+   "category": "version",
+   "copy": "As unto a stream",
+   "witness_reading": "And",
+   "copy_text": "As unto a stream we will step down,",
+   "witness_text": "And we will step down as to a stream",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->as to a stream",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "as to a stream",
+   "copy_text": "As unto a stream we will step down,",
+   "witness_text": "And we will step down as to a stream",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "81:are stirred->tremble",
+   "category": "version",
+   "copy": "are stirred",
+   "witness_reading": "tremble",
+   "copy_text": "Whose lamps are stirred continually",
+   "witness_text": "Whose lamps tremble continually",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "83:see our old prayers, granted, melt->where",
+   "category": "version",
+   "copy": "see our old prayers, granted, melt",
+   "witness_reading": "where",
+   "copy_text": "And see our old prayers, granted, melt",
+   "witness_text": "And where each need, reveal’d, expects",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "84:like a little cloud.->need, reveal’d, expects Its patient period.",
+   "category": "version",
+   "copy": "like a little cloud.",
+   "witness_reading": "need, reveal’d, expects Its patient period.",
+   "copy_text": "Each like a little cloud.",
+   "witness_text": "And where each need, reveal’d, expects",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->Sometimes",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "Sometimes",
+   "copy_text": "Within whose secret growth the Dove",
+   "witness_text": "Sometimes is felt to be,",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "88:sometimes->",
+   "category": "version",
+   "copy": "sometimes",
+   "witness_reading": "",
+   "copy_text": "Is sometimes felt to be,",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "93:voice->mouth",
+   "category": "version",
+   "copy": "voice",
+   "witness_reading": "mouth",
+   "copy_text": "The songs I sing here; which his voice",
+   "witness_text": "The songs I sing here; which his mouth",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "95:And find->Finding",
+   "category": "version",
+   "copy": "And find",
+   "witness_reading": "Finding",
+   "copy_text": "And find some knowledge at each pause,",
+   "witness_text": "Finding some knowledge at each pause,",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "96:Or->And",
+   "category": "version",
+   "copy": "Or",
+   "witness_reading": "And",
+   "copy_text": "Or some new thing to know.”",
+   "witness_text": "And some new thing to know.’",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/28",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "97:we two, we two, thou say’st! Yea, one wast thou with me->to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
+   "category": "version",
+   "copy": "we two, we two, thou say’st! Yea, one wast thou with me",
+   "witness_reading": "to her wise simple mind These things were all but known Before: they trembled on her sense, Her voice had caught their tone. Alas for lonely Heaven! Alas For life wrung out alone! Alas, and though the end were reach’d? Was thy part understood Or borne in trust? And for her sake Shall this too be found good? May the close lips",
+   "copy_text": "(Alas! we two, we two, thou say’st!",
+   "witness_text": "(Alas! to _her_ wise simple mind",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "99:once of old. But shall God lift To endless unity The soul whose likeness with thy soul Was but its love for thee?)->knew not prayer Praise ever, though they would?)",
+   "category": "version",
+   "copy": "once of old. But shall God lift To endless unity The soul whose likeness with thy soul Was but its love for thee?)",
+   "witness_reading": "knew not prayer Praise ever, though they would?)",
+   "copy_text": "That once of old. But shall God lift",
+   "witness_text": "May the close lips that knew not prayer",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "110:foreheads garlanded;->bosoms coverèd;",
+   "category": "version",
+   "copy": "foreheads garlanded;",
+   "witness_reading": "bosoms coverèd;",
+   "copy_text": "And foreheads garlanded;",
+   "witness_text": "And bosoms coverèd;",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->I",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "I",
+   "copy_text": "Then will I lay my cheek",
+   "witness_text": "Then I will lay my cheek",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "116:I->",
+   "category": "version",
+   "copy": "I",
+   "witness_reading": "",
+   "copy_text": "Then will I lay my cheek",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "123:clear-ranged->",
+   "category": "version",
+   "copy": "clear-ranged",
+   "witness_reading": "",
+   "copy_text": "Kneel, the clear-ranged unnumbered heads",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "None:->solemn",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "solemn",
+   "copy_text": "Kneel, the clear-ranged unnumbered heads",
+   "witness_text": "Kneel—the unnumber’d solemn heads",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/33",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "129:Only->",
+   "category": "version",
+   "copy": "Only",
+   "witness_reading": "",
+   "copy_text": "Only to live as once on earth",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "129:live as once->have more blessing than",
+   "category": "version",
+   "copy": "live as once",
+   "witness_reading": "have more blessing than",
+   "copy_text": "Only to live as once on earth",
+   "witness_text": "To have more blessing than on earth",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "130:With Love, only->In nowise; but",
+   "category": "version",
+   "copy": "With Love, only",
+   "witness_reading": "In nowise; but",
+   "copy_text": "With Love,—only to be,",
+   "witness_text": "In nowise; but to be",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "131:awhile, for ever now Together, I->we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
+   "category": "version",
+   "copy": "awhile, for ever now Together, I",
+   "witness_reading": "we were, being as then At peace. Yea, verily. ‘Yea, verily; when he is come We will do thus",
+   "copy_text": "As then awhile, for ever now",
+   "witness_text": "As then we were,—being as then",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "132:he.”->thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
+   "category": "version",
+   "copy": "he.”",
+   "witness_reading": "thus: Till this my vigil seem quite strange And almost fabulous; We two will live at once, one life; And peace shall be with us.’",
+   "copy_text": "Together, I and he.”",
+   "witness_text": "We will do thus and thus:",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "136:towards->past",
+   "category": "version",
+   "copy": "towards",
+   "witness_reading": "past",
+   "copy_text": "The light thrilled towards her, fill’d",
+   "witness_text": "The light thrill’d past her, fill’d",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "137:flight.->lapse.",
+   "category": "version",
+   "copy": "flight.",
+   "witness_reading": "lapse.",
+   "copy_text": "With angels in strong level flight.",
+   "witness_text": "With Angels, in strong level lapse.",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "139:path->flight",
+   "category": "version",
+   "copy": "path",
+   "witness_reading": "flight",
+   "copy_text": "(I saw her smile.) But soon their path",
+   "witness_text": "(I saw her smile.) But soon their flight",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20bless%C3%A8d%20Damozel%20lean%E2%80%99d%20out&end=And%20wept.%20%28I%20heard%20her%20tears.%29",
+   "difference": "140:in distant->’mid the poised",
+   "category": "version",
+   "copy": "in distant",
+   "witness_reading": "’mid the poised",
+   "copy_text": "Was vague in distant spheres:",
+   "witness_text": "Was vague ’mid the poised spheres.",
+   "proposal": null,
+   "reason": "this witness differs in 37 of 144 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3APictures_%26_poems.djvu/34",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

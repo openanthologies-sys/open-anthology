@@ -1,0 +1,59 @@
+{
+ "poem": "langston-hughes/jazzonia",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Weary Blues (collection)/Jazzonia@14864365#start=Oh%2C%20silver%20tree%21&end=Six%20long-headed%20jazzers%20play.&end_occurrence=2",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14864365&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6c47071e8163ef51aa699ec104c066f549b5eaae82a74c9f5ca230aee8955665",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/langston-hughes/jazzonia.1.ws.html",
+  "source": "ws:The weary blues - 1926.djvu",
+  "edition": "Langston Hughes, The Weary Blues (New York, A. A. Knopf, 1926)",
+  "edition_year": 1926,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_weary_blues_-_1926.djvu&oldid=12553697 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The weary blues - 1926.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Jazzonia",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The weary blues - 1926.djvu/32"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Weary+Blues+%28collection%29%2FJazzonia&oldid=14864365"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:74745#start=Oh%2C%20silver%20tree%21&end=Six%20long-headed%20jazzers%20play.&end_occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/7/4/7/4/74745/74745-0.txt",
+   "sha256": "25bbfb1fd38cc6a9066c50ebd0c13ad1afcaff904ea19366af3764d60a3d184b",
+   "excerpt": "sources/excerpts/langston-hughes/jazzonia.2.pg.txt",
+   "source": "pg:74745",
+   "edition": "Langston Hughes and Carl Van Vechten, The weary blues (1926)",
+   "family": "pg:74745",
+   "independent": true,
+   "lines": [
+    17,
+    17
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:74745",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

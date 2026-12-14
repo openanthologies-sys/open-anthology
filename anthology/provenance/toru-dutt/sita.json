@@ -1,0 +1,30 @@
+{
+ "poem": "toru-dutt/sita",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:23245#start=Three%20happy%20children%20in%20a%20darkened%20room%21&end=Gather%2C%20ah%20me%21%20as%20erst%20at%20eventide%3F&title=S%C3%8ETA.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/3/2/4/23245/23245-8.txt",
+  "sha256": "8ada2ca2be2c110776e7a0d7bc89217c549c736cf3f72531d666104ac0249c8a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/toru-dutt/sita.1.pg.txt",
+  "source": "pg:23245",
+  "edition": "Toru Dutt and Edmund Gosse, Ancient Ballads and Legends of Hindustan (1885)",
+  "edition_year": 1885,
+  "edition_evidence": "PG #23245 transcribed title page (lines copied): Produced by Thierry Alberto, Stephen Blundell and the",
+  "family": "pg:23245",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Sîta",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

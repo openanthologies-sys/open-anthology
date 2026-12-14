@@ -9,7 +9,7 @@
   "retrieved": "2026-12-08",
   "excerpt": "sources/excerpts/anonymous/the-bonny-earl-of-murray.1.pg.txt",
   "source": "pg:25511",
-  "edition": "POPULAR BALLADS / OF THE OLDEN TIME / SELECTED AND EDITED / BY FRANK SIDGWICK / Second Series. Ballads of / Mystery and Miracle and / Fyttes of Mirth / ‘Gar print me ballants weel, she said, / Gar print me ballants many.’ / A. H. BULLEN / 47 Great Russell Street / London. MCMIV",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
   "edition_year": 1904,
   "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
   "family": "pg:25511",
@@ -44,7 +44,7 @@
      "witness": "O",
      "copy_text": "Oh! where have you been?",
      "witness_text": "O where hae ye been?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "2:have you->hae ye",
@@ -54,7 +54,7 @@
      "witness": "hae ye",
      "copy_text": "Oh! where have you been?",
      "witness_text": "O where hae ye been?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "3:have->hae",
@@ -64,7 +64,7 @@
      "witness": "hae",
      "copy_text": "They have slain the Earl of Murray,",
      "witness_text": "They hae slain the Earl of Murray,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:they lay’d->hae laid",
@@ -74,7 +74,7 @@
      "witness": "hae laid",
      "copy_text": "And they lay’d him on the green!",
      "witness_text": "And hae laid him on the green.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:They have, &c.->",
@@ -84,7 +84,7 @@
      "witness": "",
      "copy_text": "_They have, &c._",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:Huntly,->Huntley!",
@@ -94,7 +94,7 @@
      "witness": "Huntley!",
      "copy_text": "Now wae be to thee, Huntly,",
      "witness_text": "Now wae be to thee, Huntley!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:wherefore->whairfore",
@@ -104,7 +104,7 @@
      "witness": "whairfore",
      "copy_text": "And wherefore did you sae?",
      "witness_text": "And whairfore did ye sae!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:you->ye",
@@ -114,7 +114,7 @@
      "witness": "ye",
      "copy_text": "And wherefore did you sae?",
      "witness_text": "And whairfore did ye sae!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:I bade, &c.->",
@@ -124,7 +124,7 @@
      "witness": "",
      "copy_text": "_I bade, &c._",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:Oh!->O",
@@ -134,7 +134,7 @@
      "witness": "O",
      "copy_text": "Oh! he might have been a King.",
      "witness_text": "O he might hae been a king!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:have->hae",
@@ -144,7 +144,7 @@
      "witness": "hae",
      "copy_text": "Oh! he might have been a King.",
      "witness_text": "O he might hae been a king!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:And the, &c.->",
@@ -154,7 +154,7 @@
      "witness": "",
      "copy_text": "_And the, &c._",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "20:And the, &c.->",
@@ -164,7 +164,7 @@
      "witness": "",
      "copy_text": "_And the, &c._",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "22:glove;->gluve;",
@@ -174,7 +174,7 @@
      "witness": "gluve;",
      "copy_text": "And he play’d at the glove;",
      "witness_text": "And he play’d at the gluve;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:Oh!->O",
@@ -184,7 +184,7 @@
      "witness": "O",
      "copy_text": "Oh! he was the Queen’s love.",
      "witness_text": "O he was the Queen’s luve!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "24:love. And the, &c. Oh!->luve! O",
@@ -194,7 +194,7 @@
      "witness": "luve! O",
      "copy_text": "Oh! he was the Queen’s love.",
      "witness_text": "O he was the Queen’s luve!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:o’er->owre",
@@ -204,7 +204,7 @@
      "witness": "owre",
      "copy_text": "Look o’er the castle Down,",
      "witness_text": "Look owre the Castle Downe,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "27:Down, E’er->Downe, Ere",
@@ -214,7 +214,7 @@
      "witness": "Downe, Ere",
      "copy_text": "Look o’er the castle Down,",
      "witness_text": "Look owre the Castle Downe,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "29:thro’->through",
@@ -224,7 +224,7 @@
      "witness": "through",
      "copy_text": "Come sounding thro’ the town.",
      "witness_text": "Come sounding through the town!",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "30:E’er she, &c.->",
@@ -234,7 +234,7 @@
      "witness": "",
      "copy_text": "_E’er she, &c._",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -242,7 +242,308 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "2:Oh!->O",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "O",
+   "copy_text": "Oh! where have you been?",
+   "witness_text": "O where hae ye been?",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "2:have you->hae ye",
+   "category": "version",
+   "copy": "have you",
+   "witness_reading": "hae ye",
+   "copy_text": "Oh! where have you been?",
+   "witness_text": "O where hae ye been?",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "3:have->hae",
+   "category": "version",
+   "copy": "have",
+   "witness_reading": "hae",
+   "copy_text": "They have slain the Earl of Murray,",
+   "witness_text": "They hae slain the Earl of Murray,",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "4:they lay’d->hae laid",
+   "category": "version",
+   "copy": "they lay’d",
+   "witness_reading": "hae laid",
+   "copy_text": "And they lay’d him on the green!",
+   "witness_text": "And hae laid him on the green.",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "5:They have, &c.->",
+   "category": "version",
+   "copy": "They have, &c.",
+   "witness_reading": "",
+   "copy_text": "_They have, &c._",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "6:Huntly,->Huntley!",
+   "category": "version",
+   "copy": "Huntly,",
+   "witness_reading": "Huntley!",
+   "copy_text": "Now wae be to thee, Huntly,",
+   "witness_text": "Now wae be to thee, Huntley!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "7:wherefore->whairfore",
+   "category": "version",
+   "copy": "wherefore",
+   "witness_reading": "whairfore",
+   "copy_text": "And wherefore did you sae?",
+   "witness_text": "And whairfore did ye sae!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "7:you->ye",
+   "category": "version",
+   "copy": "you",
+   "witness_reading": "ye",
+   "copy_text": "And wherefore did you sae?",
+   "witness_text": "And whairfore did ye sae!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "10:I bade, &c.->",
+   "category": "version",
+   "copy": "I bade, &c.",
+   "witness_reading": "",
+   "copy_text": "_I bade, &c._",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "14:Oh!->O",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "O",
+   "copy_text": "Oh! he might have been a King.",
+   "witness_text": "O he might hae been a king!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "14:have->hae",
+   "category": "version",
+   "copy": "have",
+   "witness_reading": "hae",
+   "copy_text": "Oh! he might have been a King.",
+   "witness_text": "O he might hae been a king!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "15:And the, &c.->",
+   "category": "version",
+   "copy": "And the, &c.",
+   "witness_reading": "",
+   "copy_text": "_And the, &c._",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "20:And the, &c.->",
+   "category": "version",
+   "copy": "And the, &c.",
+   "witness_reading": "",
+   "copy_text": "_And the, &c._",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "22:glove;->gluve;",
+   "category": "version",
+   "copy": "glove;",
+   "witness_reading": "gluve;",
+   "copy_text": "And he play’d at the glove;",
+   "witness_text": "And he play’d at the gluve;",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "24:Oh!->O",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "O",
+   "copy_text": "Oh! he was the Queen’s love.",
+   "witness_text": "O he was the Queen’s luve!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "24:love. And the, &c. Oh!->luve! O",
+   "category": "version",
+   "copy": "love. And the, &c. Oh!",
+   "witness_reading": "luve! O",
+   "copy_text": "Oh! he was the Queen’s love.",
+   "witness_text": "O he was the Queen’s luve!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "27:o’er->owre",
+   "category": "version",
+   "copy": "o’er",
+   "witness_reading": "owre",
+   "copy_text": "Look o’er the castle Down,",
+   "witness_text": "Look owre the Castle Downe,",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "27:Down, E’er->Downe, Ere",
+   "category": "version",
+   "copy": "Down, E’er",
+   "witness_reading": "Downe, Ere",
+   "copy_text": "Look o’er the castle Down,",
+   "witness_text": "Look owre the Castle Downe,",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "29:thro’->through",
+   "category": "version",
+   "copy": "thro’",
+   "witness_reading": "through",
+   "copy_text": "Come sounding thro’ the town.",
+   "witness_text": "Come sounding through the town!",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Ye%20Highlands%20and%20ye%20Lawlands%2C&end=Come%20sounding%20through%20the%20town%21",
+   "difference": "30:E’er she, &c.->",
+   "category": "version",
+   "copy": "E’er she, &c.",
+   "witness_reading": "",
+   "copy_text": "_E’er she, &c._",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 14 of 30 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

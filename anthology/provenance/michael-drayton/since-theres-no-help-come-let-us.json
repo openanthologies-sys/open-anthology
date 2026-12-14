@@ -53,7 +53,7 @@
      "witness": "From",
      "copy_text": "Fom death to life thou might’st him yet recover!",
      "witness_text": "From death to life thou might’st him yet recover.",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -66,7 +66,23 @@
   }
  ],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Since%20there%E2%80%99s%20no%20help%2C%20come%20let%20us%20kiss%20and%20part--&end=From%20death%20to%20life%20thou%20might%E2%80%99st%20him%20yet%20recover.",
+   "difference": "14:Fom->From",
+   "category": "variant",
+   "copy": "Fom",
+   "witness_reading": "From",
+   "copy_text": "Fom death to life thou might’st him yet recover!",
+   "witness_text": "From death to life thou might’st him yet recover.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/38",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

@@ -1,0 +1,156 @@
+{
+ "poem": "john-masefield/sea-fever",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:52761#start=I%20must%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=And%20quiet%20sleep%20and%20a%20sweet%20dream%20when%20the%20long%20trick%E2%80%99s%20over.&title=SEA-FEVER",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/2/7/6/52761/52761-0.txt",
+  "sha256": "f27e5132d6836317130e9d03c807273b7c72073cfa4dfd5f3e6d6041e985719c",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/john-masefield/sea-fever.1.pg.txt",
+  "source": "pg:52761",
+  "edition": "John Masefield, Salt-Water Ballads (1915)",
+  "edition_year": 1915,
+  "edition_evidence": "PG #52761 transcribed title page (lines copied): SALT-WATER BALLADS / 1915",
+  "family": "pg:52761",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif , MWS, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/52761-0.txt]')",
+  "title": "Sea-fever",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=I%20must%20go%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=John%20Masefield%20%5B1878-",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/john-masefield/sea-fever.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    13,
+    13
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->go",
+     "copy_line": null,
+     "witness_line": 1,
+     "copy": "",
+     "witness": "go",
+     "copy_text": "I must down to the seas again, to the lonely sea and the sky,",
+     "witness_text": "I must go down to the seas again, to the lonely sea and the sky,",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->go",
+     "copy_line": null,
+     "witness_line": 5,
+     "copy": "",
+     "witness": "go",
+     "copy_text": "I must down to the seas again, for the call of the running tide",
+     "witness_text": "I must go down to the seas again, for the call of the running tide",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->go",
+     "copy_line": null,
+     "witness_line": 9,
+     "copy": "",
+     "witness": "go",
+     "copy_text": "I must down to the seas again to the vagrant gypsy life,",
+     "witness_text": "I must go down to the seas again, to the vagrant gipsy life,",
+     "status": "drafted"
+    },
+    {
+     "key": "9:gypsy->gipsy",
+     "copy_line": 9,
+     "witness_line": 9,
+     "copy": "gypsy",
+     "witness": "gipsy",
+     "copy_text": "I must down to the seas again to the vagrant gypsy life,",
+     "witness_text": "I must go down to the seas again, to the vagrant gipsy life,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=I%20must%20go%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=John%20Masefield%20%5B1878-",
+   "difference": "None:->go",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "go",
+   "copy_text": "I must down to the seas again, to the lonely sea and the sky,",
+   "witness_text": "I must go down to the seas again, to the lonely sea and the sky,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Masefield, Salt-Water Ballads (1915)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=I%20must%20go%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=John%20Masefield%20%5B1878-",
+   "difference": "None:->go",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "go",
+   "copy_text": "I must down to the seas again, for the call of the running tide",
+   "witness_text": "I must go down to the seas again, for the call of the running tide",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Masefield, Salt-Water Ballads (1915)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=I%20must%20go%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=John%20Masefield%20%5B1878-",
+   "difference": "None:->go",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "go",
+   "copy_text": "I must down to the seas again to the vagrant gypsy life,",
+   "witness_text": "I must go down to the seas again, to the vagrant gipsy life,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Masefield, Salt-Water Ballads (1915)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=I%20must%20go%20down%20to%20the%20seas%20again%2C%20to%20the%20lonely%20sea%20and%20the%20sky%2C&end=John%20Masefield%20%5B1878-",
+   "difference": "9:gypsy->gipsy",
+   "category": "spelling",
+   "copy": "gypsy",
+   "witness_reading": "gipsy",
+   "copy_text": "I must down to the seas again to the vagrant gypsy life,",
+   "witness_text": "I must go down to the seas again, to the vagrant gipsy life,",
+   "proposal": "copy",
+   "reason": "spelling only: 'gypsy' in the copy-text edition, 'gipsy' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Chuck Greif , MWS, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/52761-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

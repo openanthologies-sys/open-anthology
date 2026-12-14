@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/under-a-telephone-pole",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Under a Telephone Pole@10101703#start=I%20am%20a%20copper%20wire%20slung%20in%20the%20air%2C&end=A%20copper%20wire.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10101703&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "9b15e3e38e87c0a82f67a4a206b53468c5423101013dc0f065d1b77568d29e8d",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/under-a-telephone-pole.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Under a Telephone Pole",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/189"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FUnder+a+Telephone+Pole&oldid=10101703"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

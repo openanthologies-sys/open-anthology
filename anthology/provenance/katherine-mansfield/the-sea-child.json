@@ -1,0 +1,30 @@
+{
+ "poem": "katherine-mansfield/the-sea-child",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:59276#start=Into%20the%20world%20you%20sent%20her%2C%20mother%2C&end=And%20a%20handful%20of%20sifting%20sand.&title=THE%20SEA%20CHILD",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/9/2/7/59276/59276-0.txt",
+  "sha256": "4ad4c64755d9603aac512371a6e683d61e0eee037a42103b922c4bfe9b583eb6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/katherine-mansfield/the-sea-child.1.pg.txt",
+  "source": "pg:59276",
+  "edition": "Katherine Mansfield, Poems (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #59276 transcribed title page (lines copied): Produced by Tim Lindell, Charlie Howard, and the Online / _First published 1923_",
+  "family": "pg:59276",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "title": "The Sea Child",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries)')",
+  "not level 2: no independent witness"
+ ]
+}

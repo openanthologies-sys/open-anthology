@@ -1,0 +1,30 @@
+{
+ "poem": "violet-jacob/bonnie-joann",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:69484#start=We%E2%80%99ve%20stookit%20the%20hairst%20an%E2%80%99%20we%E2%80%99re%20needin%E2%80%99&end=My%20bonnie%20Joann%21&title=BONNIE%20JOANN",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/9/4/8/69484/69484-0.txt",
+  "sha256": "686211b73a9beb857216ac6f23d070d9274c743514db49718c20735162a86f29",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/violet-jacob/bonnie-joann.1.pg.txt",
+  "source": "pg:69484",
+  "edition": "Violet Jacob, Bonnie Joann, and Other Poems (London, John Murray, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "PG #69484 transcribed title page (lines copied): BONNIE JOANN / AND OTHER POEMS / BY VIOLET JACOB / LONDON / JOHN MURRAY, ALBEMARLE STREET, W. / 1921",
+  "family": "pg:69484",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Sonya Schermann and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/69484-0.txt]')",
+  "title": "Bonnie Joann",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Sonya Schermann and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive) [credit in the superseded file old/69484-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

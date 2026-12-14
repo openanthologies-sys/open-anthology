@@ -9,3 +9,8 @@ include.tier = ["core", "first-500"]
 # Owner decision, 2026-12-07: level 1 (a proofread copy-text) is enough outside the core for
 # this release; core poems are all at level 2 or 3 already.
 include.min_level = 1
+
+# The life+70 edition cannot print poets who died after 1955, so it adds poems of the tier
+# "first-500-life70" (chosen by score from the full anthology) to reach 500 (owner, 2026-12-14).
+[territories.life70.include]
+tier = ["core", "first-500", "first-500-life70"]

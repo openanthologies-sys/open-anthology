@@ -1,0 +1,120 @@
+{
+ "poem": "robert-browning/the-last-ride-together",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Men and Women (Browning)/Volume 1/The Last Ride Together@14774531#start=1.&end=Ride%2C%20ride%20together%2C%20for%20ever%20ride%3F",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14774531&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f2dc893bbd1aa073b5dc0735be9cf7931aa7163c9224ec7b2cfec74e092af2a8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-browning/the-last-ride-together.1.ws.html",
+  "source": "ws:Men and Women, Volume 1 - Browning (1855).djvu",
+  "edition": "Robert Browning, Men and Women, vol. 1 (London, Chapman and Hall, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Men_and_Women,_Volume_1_-_Browning_(1855).djvu&oldid=14786353 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Men and Women, Volume 1 - Browning (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Last Ride Together",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/194",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/195",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/196",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/197",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/198",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/199",
+   "Page:Men and Women, Volume 1 - Browning (1855).djvu/200"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Men+and+Women+%28Browning%29%2FVolume+1%2FThe+Last+Ride+Together&oldid=14774531"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=I%20said--Then%2C%20dearest%2C%20since%20%E2%80%99tis%20so%2C&end=Ride%2C%20ride%20together%2C%20for%20ever%20ride%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-browning/the-last-ride-together.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    110,
+    110
+   ],
+   "identical_lines": 68,
+   "accidental_lines": 42,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:2620#start=I%20said%20-%20Then%2C%20dearest%2C%20since%20%27tis%20so%2C&end=Ride%2C%20ride%20together%2C%20forever%20ride%3F",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-browning/the-last-ride-together.3.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    110,
+    110
+   ],
+   "identical_lines": 67,
+   "accidental_lines": 42,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "71:pace->place",
+     "copy_line": 71,
+     "witness_line": 71,
+     "copy": "pace",
+     "witness": "place",
+     "copy_text": "And pace them in rhyme so, side by side.",
+     "witness_text": "And place them in rhyme so, side by side.",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=I%20said%20-%20Then%2C%20dearest%2C%20since%20%27tis%20so%2C&end=Ride%2C%20ride%20together%2C%20forever%20ride%3F",
+   "difference": "71:pace->place",
+   "category": "supported",
+   "copy": "pace",
+   "witness_reading": "place",
+   "copy_text": "And pace them in rhyme so, side by side.",
+   "witness_text": "And place them in rhyme so, side by side.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_1_-_Browning_%281855%29.djvu/198",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "level 2: agrees with pg:66619, pg:2620"
+ ]
+}

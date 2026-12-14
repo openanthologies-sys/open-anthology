@@ -1,0 +1,83 @@
+# Leads coverage batch (selection-leads Part 2.1 and 2.2): works pointed or tried but held (imported files removed). One per entry: work id, locator tried, reason.
+
+## Imported at level 0 and removed (the PG file credits no Distributed Proofreaders team, or the credit is missing from the reissued file)
+
+adam-lindsay-gordon/the-sick-stockrider
+  copy = gutenberg:258#start=Hold%20hard%2C%20Ned!...  (Poems, 1893 edition, e-text by A. Light)
+  reason: no Distributed Proofreaders credit; level 0. Re-point to a scan-backed Wikisource or DP text of Bush Ballads (1870) / Poems (1893).
+
+henry-kendall/bell-birds ; henry-lawson/faces-in-the-street ; henry-lawson/andys-gone-with-cattle
+  copy = gutenberg:962 (Kendall), gutenberg:214 (Lawson, "In the Days When the World Was Wide", e-text by A. Light)
+  reason: PG e-texts by one volunteer; #962 is a compilation ("This edition of Kendall contains ...") not a print edition; #214's title page prints no edition year (the years found are 1867-1922, the poet's own dates). Not imported. DP text of Lawson's "Verses, Popular and Humorous" (PG #52066) does not hold these poems.
+
+e-pauline-johnson (the-song-my-paddle-sings, the-corn-husker, the-cattle-thief, ojistoh) from Flint and Feather, gutenberg:5625
+  reason: file by Andrew Sly, no DP credit; level 0. Three of the four were re-pointed to The White Wampum (1895), gutenberg:52988 (DP) and imported. The Corn Husker is not in White Wampum: still to find in a DP text.
+
+sarojini-naidu/palanquin-bearers ; sarojini-naidu/indian-weavers
+  copy = gutenberg:680 (The Golden Threshold, 1905, "Produced by Judith Boss")
+  reason: no DP credit; level 0. Wikisource or archive.org scan wanted. "In the Bazaars of Hyderabad" is not in The Golden Threshold (first in The Bird of Time, 1912).
+
+j-m-synge/danny ; j-m-synge/a-question
+  copy = gutenberg:73189 (Poems and Translations, Maunsel 1911)
+  reason: reissued PG file with no credit line; level 0.
+
+violet-jacob/the-wild-geese ; violet-jacob/tam-i-the-kirk
+  copy = gutenberg:17933 (Songs of Angus, 1919; "Produced by Andrew Sly")
+  reason: no DP credit; level 0.
+
+charles-murray/the-whistle
+  copy = gutenberg:51412 (Hamewith, 1916; "Produced by Al Haines")
+  reason: no DP credit; level 0.
+
+alice-meynell/renouncement ; alice-meynell/a-letter-from-a-girl-to-her-own-old-age
+  copy = gutenberg:62251 (Poems of Alice Meynell, complete edition, Toronto 1923)
+  reason: reissued PG file, credit line absent; level 0 (The Shepherdess reached level 1 through two independent witnesses and stays).
+
+ella-wheeler-wilcox/solitude
+  copy = gutenberg:16776 (Poems of Passion, 1883): credit absent; level 0.
+
+francis-ledwidge/lament-for-thomas-macdonagh
+  copy = gutenberg:53621 (Complete Poems, ed. Lord Dunsany, 1919): credit absent; level 0.
+
+alice-dunbar-nelson/i-sit-and-sew ; gwendolyn-bennett/hatred ; helene-johnson/sonnet-to-a-negro-in-harlem
+  copy = gutenberg:76889 (Caroling Dusk, ed. Cullen, 1927): credit absent; level 0. Dunbar-Nelson's poem was first printed in 1920 in a magazine; look for it on a scan-backed page.
+
+h-d/sea-rose
+  copy = gutenberg:28665 (Sea Garden, 1916): credit absent; level 0. (US edition only; died 1961.)
+
+felicia-hemans/the-homes-of-england ; felicia-hemans/the-graves-of-a-household
+  copy = gutenberg:66785 (Poems of Felicia Hemans, Nimmo 1875, complete copyright edition): credit absent; level 0.
+
+sara-teasdale/barter
+  copy = gutenberg:442 (Love Songs, 1918 reprint of the 1917 edition; e-text by A. Light): level 0.
+
+charlotte-perkins-gilman/similar-cases
+  copy = gutenberg:60481 (In This Our World): credit absent; level 0.
+
+walter-scott/lochinvar
+  copy = gutenberg:4010#start=Oh!%20young%20Lochinvar...  (Marmion, Cassell 1888; stanza XII of canto V, 48 lines found by code at lines 4698-4752)
+  reason: transcribed by Sandra Laythorpe and David Price, no DP credit; level 0 with 7 substantive differences against the one witness. Excerpt of Marmion (excerpt_of = "Marmion"). Wikisource has Marmion/Canto Fifth; check that it is scan-backed.
+
+## No year on the copy-text's PG title page (published needs a source; plan 3.7)
+
+charles-g-d-roberts/tantramar-revisited : gutenberg:6956 (In Divers Tones), DP credit, title found by code (65 lines). Needs the edition year from a scan or Wikidata P577 for the book.
+isabella-valancy-crawford/the-canoe : gutenberg:6815 (Old Spookses' Pass, Malcolm's Katie, and other poems), DP credit, title found (74 lines). Same.
+emily-bronte/remembrance : gutenberg:1019 (Poems by Currer, Ellis, and Acton Bell), "REMEMBRANCE." found (32 lines). Title page of the PG file prints no year; wants the Wikidata P577 of the 1846 volume.
+james-joyce/chamber-music-i : gutenberg:2817 / 20601 (Chamber Music): no year on the title page; chosen only by the first line "Strings in the earth and air".
+
+## Not found in the text tried
+
+archibald-lampman/heat : Among the Millet (PG #12413) and Lyrics of Earth (#12664) have no plain-text file on the mirror listing; Alcyone (#22833) does not hold it.
+duncan-campbell-scott/the-forsaken : not in Labor and the Angel (#53445) or Lundy's Lane (#22717) by title heading.
+rabindranath-tagore/gitanjali-35 : Gitanjali (PG #7164) did not match "Where the mind is without fear" at 0.75.
+sarojini-naidu/in-the-bazaars-of-hyderabad : not in #680.
+toru-dutt/sita : not found by heading in #23245.
+francis-ledwidge : "Lament for Thomas MacDonagh" found, see above.
+
+## Not reached (no copy-text located; the Wikisource search from this session was too slow to finish)
+
+Labouring-class: Stephen Duck, Mary Collier, Mary Leapor, Ann Yearsley, Ebenezer Elliott, Thomas Cooper, Joseph Skipsey, Ellen Johnston, Janet Hamilton (none has a single-author PG volume; Bloomfield done).
+Indigenous North America: Alexander Posey, John Rollin Ridge (Mount Shasta), Zitkala-Sa's verse, Jane Johnston Schoolcraft (only what Henry Schoolcraft printed in the 19th century; PG #56368 and #35152 are his books).
+Black poets: George Moses Horton, James Monroe Whitfield, Angelina Weld Grimke (Tenebris and The Black Finger were not found by title in #11986 or #76889), Arna Bontemps, Sterling Brown (US only).
+Canada: Marjorie Pickthall. Australia and New Zealand: Neilson (The Orange Tree), Brennan, Gilmore (US), Baughan, Dennis (PG #4730 has no DP credit). South Asia: Derozio, Aurobindo, Manmohan Ghose, M. M. Dutt. Caribbean: McKay's Songs of Jamaica, Egbert Martin, Redcam, Marson. Africa: Pringle (Wikisource: A Treasury of South African Poetry and Verse/Thomas Pringle), Campbell (US), Plomer (US), Slater, Fairbridge. Wales: Dyer's Grongar Hill (Wikisource: The Poems of John Dyer/Grongar Hill), Ernest Rhys. Ireland: Mangan, Ferguson, Pearse, Gore-Booth, Tynan, Stephens, Colum (US), Hyde. Scotland: Hogg, Fergusson (Wikisource: The Book of Scottish Song/Daft Days is an anthology page), Davidson (Wikisource: The Yellow Book/Volume 2/Thirty Bob a Week), Angus, MacDiarmid (US), Muir (US), Scott's Proud Maisie and "Breathes there the man".
+Women to 1700 and 1700-1830: Elizabeth I, Whitney, Mary Sidney, Lanyer, Wroth, Cavendish, Chudleigh, Killigrew (PG #41076 is the 1967 Morton edition's text of the 1686 volume; modern editor: rights unclear, held), Seward, More, Robinson, Baillie, D. Wordsworth, Tighe, Landon. Victorian and American: Procter (PG #2303/2304 are David Price texts, no DP), Webster, Michael Field, M. E. Coleridge, Sigourney, Piatt, H. H. Jackson, Thaxter, Bates, Reese. 20th century: Wickham, Cornford, Sitwell, Ridge, Bogan, Taggard, Adams, Warner.

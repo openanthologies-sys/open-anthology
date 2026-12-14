@@ -1,0 +1,37 @@
+{
+ "poem": "walt-whitman/o-me-o-life",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/By the Roadside/O Me! O Life!@10396457#start=O%20me%21%20O%20life%21%20of%20the%20questions%20of%20these%20recurring%2C&end=That%20the%20powerful%20play%20goes%20on%2C%20and%20you%20may%20contribute%20a%20verse.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10396457&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c49541804406a1fb63c9608725ab25a7660ad7f85e4ea343505bc0f23e9e6d9d",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/walt-whitman/o-me-o-life.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "O Me! O Life!",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/221"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FBy+the+Roadside%2FO+Me%21+O+Life%21&oldid=10396457"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

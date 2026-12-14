@@ -1,6 +1,6 @@
 {
  "poem": "robert-louis-stevenson/my-shadow",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:A Child's Garden of Verses/My Shadow@11623986#start=I%20HAVE%20a%20little%20shadow%20that%20goes%20in%20and%20out%20with%20me%2C&end=Had%20stayed%20at%20home%20behind%20me%20and%20was%20fast%20asleep%20in%20bed.",
   "format": "ws-html",
@@ -39,8 +39,8 @@
     16,
     16
    ],
-   "identical_lines": 14,
-   "accidental_lines": 2,
+   "identical_lines": 15,
+   "accidental_lines": 1,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true

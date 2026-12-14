@@ -1,0 +1,41 @@
+{
+ "poem": "felicia-hemans/the-graves-of-a-household",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Records of Woman: with Other Poems/The Graves of a Household@9732737#start=They%20grew%20in%20beauty%2C%20side%20by%20side%2C&end=And%20nought%20beyond%2C%20oh%2C%20earth%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9732737&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "72907f27bcfdc9ed3cc849f4d6b850f07f5d8165e54c67c8c0cfcd3718a28de0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/felicia-hemans/the-graves-of-a-household.1.ws.html",
+  "source": "ws:Records of Woman.pdf",
+  "edition": "Felicia Hemans, Records of Woman: with Other Poems (Edinburgh, William Blackwood and Sons, 1828)",
+  "edition_year": 1828,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Records_of_Woman.pdf&oldid=15284046 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Records of Woman.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Graves of a Household",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Records of Woman.pdf/307",
+   "Page:Records of Woman.pdf/308",
+   "Page:Records of Woman.pdf/309"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Records+of+Woman%3A+with+Other+Poems%2FThe+Graves+of+a+Household&oldid=9732737"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

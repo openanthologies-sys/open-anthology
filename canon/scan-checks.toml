@@ -335,3 +335,13 @@ page = "https://en.wikisource.org/wiki/Page%3AThrough_the_Looking-Glass%2C_and_W
 note = "the third letter of the word is damaged in this scan: it can be read as d (the transcription's wade) or as b (wabe, as in the mirror-printed stanza above it and the last stanza). The only witness (PG #12) reads wabe."
 checked_by = "Claude (agent)"
 checked = "2026-12-07"
+
+[[check]]
+poem = "john-keats/la-belle-dame-sans-merci"
+line = "45"
+copy = "is"
+verdict = "agrees"
+page = "https://en.wikisource.org/wiki/Page%3AKeats_-_Poetical_Works%2C_DeWolfe%2C_1884.djvu/258"
+checked_by = "Claude (agent)"
+checked = "2026-12-13"
+note = "the page prints 'And is this is why I sojourn here,' (a misprint in this edition; the witnesses read 'And this is why'); a candidate for re-pointing to a better edition (rule 3)"

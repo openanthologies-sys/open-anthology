@@ -1,0 +1,601 @@
+# selection-leads Part 1.2, second pass (leads2): major poets with no poem in the book.
+
+[[poem]]
+poet = "william-barnes"
+work_id = "william-barnes/my-orchad-in-linden-lea"
+slug = "my-orchad-in-linden-lea"
+copy = "gutenberg:21785#start=%27Ithin%20the%20woodlands%2C%20flow%27ry%20gle%C3%A4ded%2C&end=Do%20le%C3%A4n%20down%20low%20in%20Linden%20Lea.&end_occurrence=3&title=MY%20ORCHA%27D%20IN%20LINDEN%20LEA."
+witnesses = []
+tier = "first-500-life70"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #21785"
+
+[[poem]]
+poet = "william-barnes"
+work_id = "william-barnes/woak-hill"
+slug = "woak-hill"
+copy = "gutenberg:21785#start=When%20sycamore%20leaves%20wer%20a-spread%C3%A8n%2C&end=My%20guide%20vrom%20Woak%20Hill.&title=WOAK%20HILL."
+witnesses = []
+tier = "first-500-life70"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, PG #21785"
+
+[[poem]]
+poet = "frances-ellen-watkins-harper"
+work_id = "frances-ellen-watkins-harper/learning-to-read"
+slug = "learning-to-read"
+copy = "gutenberg:69249#start=Very%20soon%20the%20Yankee%20teachers&end=As%20the%20queen%20upon%20her%20throne.&title=LEARNING%20TO%20READ."
+witnesses = []
+tier = "first-500"
+published = 1891
+pub_evidence = "by 1891: title page of the copy-text edition, PG #69249"
+
+[[poem]]
+poet = "george-crabbe"
+work_id = "george-crabbe/peter-grimes"
+slug = "peter-grimes"
+title = "Peter Grimes"
+title_evidence = "the heading printed in the copy-text ('LETTER XXII. PETER GRIMES.', The Borough)"
+copy = "gutenberg:46858#start=Old%20Peter%20Grimes%20made%20fishing%20his%20employ%3B%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%7D&end=%22Again%20they%20come%2C%22%20and%20mutter%27d%20as%20he%20died.&title=_PETER%20GRIMES._"
+witnesses = []
+tier = "first-500"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, PG #46858 (The Borough first appeared in 1810)"
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/adlestrop"
+slug = "adlestrop"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Adlestrop@15826101#start=Yes.%20I%20remember%20Adlestrop%E2%80%94&end=Of%20Oxfordshire%20and%20Gloucestershire."
+witnesses = ["gutenberg:22423#first=Yes.%20I%20remember%20Adlestrop"]
+tier = "first-500"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/the-owl"
+slug = "the-owl"
+copy = "wikisource:Poems (Edward Thomas, 1917)/The Owl@15826036#start=Downhill%20I%20came%2C%20hungry%2C%20and%20yet%20not%20starved%3B&end=Soldiers%20and%20poor%2C%20unable%20to%20rejoice."
+witnesses = ["gutenberg:22423#first=Downhill%20I%20came%2C%20hungry%2C%20and%20yet%20not%20starved"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/rain"
+slug = "rain"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Rain@15826190#start=Rain%2C%20midnight%20rain%2C%20nothing%20but%20the%20wild%20rain&end=Cannot%2C%20the%20tempest%20tells%20me%2C%20disappoint."
+witnesses = ["gutenberg:22423#first=Rain%2C%20midnight%20rain%2C%20nothing%20but%20the%20wild%20rain"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+
+[[poem]]
+poet = "edgar-lee-masters"
+work_id = "edgar-lee-masters/the-hill"
+slug = "the-hill"
+copy = "se:edgar-lee-masters_spoon-river-anthology#the-hill?file=text/the-hill.xhtml"
+witnesses = ["gutenberg:65807#first=Where%20are%20Elmer%2C%20Herman%2C%20Bert%2C%20Tom%20and%20Charley%2C"]
+tier = "first-500"
+published = 1915
+pub_evidence = "wikidata:Q461760 P577 (Spoon River Anthology, the book containing the poem)"
+# Where are Elmer, Herman, Bert, Tom and Charley,
+
+[[poem]]
+poet = "edgar-lee-masters"
+work_id = "edgar-lee-masters/lucinda-matlock"
+slug = "lucinda-matlock"
+copy = "se:edgar-lee-masters_spoon-river-anthology#lucinda-matlock?file=text/spoon-river-anthology.xhtml"
+witnesses = ["gutenberg:58992#first=I%20went%20to%20the%20dances%20at%20Chandlerville%2C", "gutenberg:65807#first=I%20went%20to%20the%20dances%20at%20Chandlerville%2C"]
+tier = "first-500-life70"
+published = 1915
+pub_evidence = "wikidata:Q461760 P577 (Spoon River Anthology, the book containing the poem)"
+# I went to the dances at Chandlerville,
+
+[[poem]]
+poet = "edgar-lee-masters"
+work_id = "edgar-lee-masters/anne-rutledge"
+slug = "anne-rutledge"
+copy = "se:edgar-lee-masters_spoon-river-anthology#anne-rutledge?file=text/spoon-river-anthology.xhtml"
+witnesses = ["gutenberg:58992#first=Out%20of%20me%20unworthy%20and%20unknown", "gutenberg:65807#first=Out%20of%20me%20unworthy%20and%20unknown"]
+tier = "first-500-life70"
+published = 1915
+pub_evidence = "wikidata:Q461760 P577 (Spoon River Anthology, the book containing the poem)"
+# Out of me unworthy and unknown
+
+[[poem]]
+poet = "edgar-lee-masters"
+work_id = "edgar-lee-masters/fiddler-jones"
+slug = "fiddler-jones"
+copy = "se:edgar-lee-masters_spoon-river-anthology#fiddler-jones?file=text/spoon-river-anthology.xhtml"
+witnesses = ["gutenberg:65807#first=The%20earth%20keeps%20some%20vibration%20going"]
+tier = "first-500-life70"
+published = 1915
+pub_evidence = "wikidata:Q461760 P577 (Spoon River Anthology, the book containing the poem)"
+# The earth keeps some vibration going
+
+[[poem]]
+poet = "edgar-lee-masters"
+work_id = "edgar-lee-masters/petit-the-poet"
+slug = "petit-the-poet"
+copy = "se:edgar-lee-masters_spoon-river-anthology#petit-the-poet?file=text/spoon-river-anthology.xhtml"
+witnesses = ["gutenberg:58992#first=Seeds%20in%20a%20dry%20pod%2C%20tick%2C%20tick%2C%20tick%2C"]
+tier = "standard"
+published = 1915
+pub_evidence = "wikidata:Q461760 P577 (Spoon River Anthology, the book containing the poem)"
+# Seeds in a dry pod, tick, tick, tick,
+
+[[poem]]
+poet = "phillis-wheatley"
+work_id = "phillis-wheatley/on-being-brought-from-africa-to-america"
+slug = "on-being-brought-from-africa-to-america"
+copy = "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral#on-being-brought-from-africa-to-america?file=text/poems-on-various-subjects-religious-and-moral.xhtml"
+witnesses = ["gutenberg:409#first=%E2%80%99Twas%20mercy%20brought%20me%20from%20my%20Pagan%20land%2C"]
+tier = "first-500"
+published = 1773
+pub_evidence = "by 1773: title page of the 1773 edition named by Standard Ebooks (Internet Archive record, date 1773), https://archive.org/details/poemsonvarioussu273whea"
+# ’Twas mercy brought me from my Pagan land,
+
+[[poem]]
+poet = "phillis-wheatley"
+work_id = "phillis-wheatley/on-imagination"
+slug = "on-imagination"
+copy = "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral#on-imagination?file=text/poems-on-various-subjects-religious-and-moral.xhtml"
+witnesses = ["gutenberg:409#first=Thy%20various%20works%2C%20imperial%20queen%2C%20we%20see%2C"]
+tier = "first-500-life70"
+published = 1773
+pub_evidence = "by 1773: title page of the 1773 edition named by Standard Ebooks (Internet Archive record, date 1773), https://archive.org/details/poemsonvarioussu273whea"
+# Thy various works, imperial queen, we see,
+
+[[poem]]
+poet = "phillis-wheatley"
+work_id = "phillis-wheatley/to-s-m-a-young-african-painter"
+slug = "to-s-m-a-young-african-painter"
+copy = "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral#to-s-m-a-young-african-painter-on-seeing-his-works?file=text/poems-on-various-subjects-religious-and-moral.xhtml"
+witnesses = ["gutenberg:409#first=To%20show%20the%20lab%E2%80%99ring%20bosom%E2%80%99s%20deep%20intent%2C"]
+tier = "first-500-life70"
+published = 1773
+pub_evidence = "by 1773: title page of the 1773 edition named by Standard Ebooks (Internet Archive record, date 1773), https://archive.org/details/poemsonvarioussu273whea"
+# To show the lab’ring bosom’s deep intent,
+
+[[poem]]
+poet = "phillis-wheatley"
+work_id = "phillis-wheatley/to-the-university-of-cambridge-in-new-england"
+slug = "to-the-university-of-cambridge-in-new-england"
+copy = "se:phillis-wheatley_poems-on-various-subjects-religious-and-moral#to-the-university-of-cambridge-in-new-england?file=text/poems-on-various-subjects-religious-and-moral.xhtml"
+witnesses = ["gutenberg:409#first=While%20an%20intrinsic%20ardor%20prompts%20to%20write%2C"]
+tier = "first-500-life70"
+published = 1773
+pub_evidence = "by 1773: title page of the 1773 edition named by Standard Ebooks (Internet Archive record, date 1773), https://archive.org/details/poemsonvarioussu273whea"
+# While an intrinsic ardor prompts to write,
+
+[[poem]]
+poet = "stephen-crane"
+work_id = "stephen-crane/i-saw-a-man-pursuing-the-horizon"
+slug = "i-saw-a-man-pursuing-the-horizon"
+title_from = "first-line"
+copy = "gutenberg:40786#start=I%20saw%20a%20man%20pursuing%20the%20horizon%3B&end=And%20ran%20on."
+witnesses = ["gutenberg:58992#first=I%20saw%20a%20man%20pursuing%20the%20horizon%3B"]
+tier = "first-500"
+published = 1905
+pub_evidence = "by 1905: title page of the copy-text edition, PG #40786 (a reprint of The Black Riders and Other Lines, first published 1895)"
+
+
+[[poem]]
+poet = "henry-king"
+work_id = "henry-king/the-exequy"
+slug = "the-exequy"
+title = "The Exequy"
+title_evidence = "the heading printed in the copy-text ('The Exequy.')"
+copy = "gutenberg:46856#start=Accept%2C%20thou%20Shrine%20of%20my%20dead%20Saint%2C&end=Till%20we%20shall%20meet%20and%20never%20part.%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20120"
+witnesses = ["gutenberg:66619#first=Accept%2C%20thou%20Shrine%20of%20my%20dead%20Saint%2C", "gutenberg:2620#first=Accept%2C%20thou%20Shrine%20of%20my%20dead%20Saint%2C"]
+tier = "first-500"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, PG #46856 (Saintsbury, Minor Poets of the Caroline Period, vol. 3)"
+
+[[poem]]
+poet = "ernest-dowson"
+work_id = "ernest-dowson/non-sum-qualis-eram-bonae-sub-regno-cynarae"
+slug = "non-sum-qualis-eram-bonae-sub-regno-cynarae"
+copy = "gutenberg:8497#start=Last%20night%2C%20ah%2C%20yesternight%2C%20betwixt%20her%20lips%20and%20mine&end=I%20have%20been%20faithful%20to%20thee%2C%20Cynara%21%20in%20my%20fashion.&end_occurrence=4&title=NON%20SUM%20QUALIS%20ERAM%20BONAE%20SUB%20REGNO%20CYNARAE"
+witnesses = ["gutenberg:2620#first=Last%20night%2C%20ah%2C%20yesternight%2C%20betwixt%20her%20lips%20and%20mine"]
+tier = "first-500"
+published = 1896
+pub_evidence = "by 1896: PG #8497 prints the poem under the heading VERSES, which Symons's Memoir in the same file dates 1896 (the \"Verses\" of 1896)"
+
+[[poem]]
+poet = "ernest-dowson"
+work_id = "ernest-dowson/vitae-summa-brevis"
+slug = "vitae-summa-brevis"
+title = "Vitae summa brevis spem nos vetat incohare longam"
+title_evidence = "the Latin line printed above the poem in the copy-text (PG #8497, under VERSES)"
+copy = "gutenberg:8497#start=They%20are%20not%20long%2C%20the%20weeping%20and%20the%20laughter.&end=Within%20a%20dream."
+witnesses = []
+tier = "standard"
+published = 1896
+pub_evidence = "by 1896: PG #8497 prints the poem as the epigraph of VERSES, which Symons's Memoir in the same file dates 1896 (the \"Verses\" of 1896)"
+
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/old-man"
+slug = "old-man"
+copy = "se:edward-thomas_poetry#old-man?file=text/poetry.xhtml"
+witnesses = ["gutenberg:22732#first=OLD%20Man%2C%20or%20Lad%27s-love%2C--in%20the%20name%20there%27s"]
+tier = "standard"
+published = 1918
+pub_evidence = "by 1918: title page of Last Poems, PG #22732 (the poem is printed there)"
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/as-the-teams-head-brass"
+slug = "as-the-teams-head-brass"
+copy = "wikisource:Poems (Edward Thomas, 1917)/As the team's head-brass@15825811#start=As%20the%20team%27s%20head-brass%20flashed%20out%20on%20the%20turn&end=After%20the%20ploughshare%20and%20the%20stumbling%20team."
+witnesses = ["gutenberg:22423#first=As%20the%20team%27s%20head-brass%20flashed%20out%20on%20the%20turn"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/lights-out"
+slug = "lights-out"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Lights Out@15826210#start=I%20have%20come%20to%20the%20borders%20of%20sleep%2C&end=And%20myself."
+witnesses = ["gutenberg:22423#first=I%20have%20come%20to%20the%20borders%20of%20sleep%2C"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/tall-nettles"
+slug = "tall-nettles"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Tall Nettles@15826125#start=Tall%20nettles%20cover%20up%2C%20as%20they%20have%20done&end=Except%20to%20prove%20the%20sweetness%20of%20a%20shower."
+witnesses = ["gutenberg:22423#first=Tall%20nettles%20cover%20up%2C%20as%20they%20have%20done"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/in-memoriam-easter-1915"
+slug = "in-memoriam-easter-1915"
+copy = "wikisource:Poems (Edward Thomas, 1917)/In Memoriam@15825862#start=The%20flowers%20left%20thick%20at%20nightfall%20in%20the%20wood&end=Have%20gathered%20them%20and%20will%20do%20never%20again."
+witnesses = ["gutenberg:22423#first=The%20flowers%20left%20thick%20at%20nightfall%20in%20the%20wood"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/cock-crow"
+slug = "cock-crow"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Cock-crow@15826212#start=Out%20of%20the%20wood%20of%20thoughts%20that%20grows%20by%20night&end=The%20milkers%20lace%20their%20boots%20up%20at%20the%20farms."
+witnesses = ["gutenberg:22423#first=Out%20of%20the%20wood%20of%20thoughts%20that%20grows%20by%20night"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/the-cherry-trees"
+slug = "the-cherry-trees"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Cherry Trees@15825868#start=The%20cherry%20trees%20bend%20over%20and%20are%20shedding&end=This%20early%20May%20morn%20when%20there%20is%20none%20to%20wed."
+witnesses = ["gutenberg:22423#first=The%20cherry%20trees%20bend%20over%20and%20are%20shedding"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/liberty"
+slug = "liberty"
+copy = "wikisource:Poems (Edward Thomas, 1917)/Liberty@15826155#start=The%20last%20light%20has%20gone%20out%20of%20the%20world%2C%20except&end=And%20this%20moon%20that%20leaves%20me%20dark%20within%20the%20door."
+witnesses = ["gutenberg:22423#first=The%20last%20light%20has%20gone%20out%20of%20the%20world%2C%20except"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/october"
+slug = "october"
+copy = "wikisource:Poems (Edward Thomas, 1917)/October@15826145#start=The%20green%20elm%20with%20the%20one%20great%20bough%20of%20gold&end=Shall%20no%20more%20blackened%20and%20obscured%20be."
+witnesses = ["gutenberg:22423#first=The%20green%20elm%20with%20the%20one%20great%20bough%20of%20gold"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/the-gallows"
+slug = "the-gallows"
+copy = "wikisource:Poems (Edward Thomas, 1917)/The Gallows@15826185#start=There%20was%20a%20weasel%20lived%20in%20the%20sun&end=On%20the%20dead%20oak%20tree%20bough.&end_occurrence=4"
+witnesses = ["gutenberg:22423#first=There%20was%20a%20weasel%20lived%20in%20the%20sun"]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+[[poem]]
+poet = "edward-thomas"
+work_id = "edward-thomas/the-sign-post"
+slug = "the-sign-post"
+copy = "wikisource:Poems (Edward Thomas, 1917)/The Sign-post@15825782#start=The%20dim%20sea%20glints%20chill.%20The%20white%20sun%20is%20shy%2C&end=Wondering%20where%20he%20shall%20journey%2C%20O%20where%3F%22"
+witnesses = ["gutenberg:22423#first=The%20dim%20sea%20glints%20chill.%20The%20white%20sun%20is%20shy."]
+tier = "standard"
+published = 1917
+pub_evidence = "by 1917: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_%28Edward_Thomas%2C_1917%29.djvu"
+# Wikisource Poems (Edward Thomas, 1917).djvu (1917), page quality 4
+
+
+[[poem]]
+poet = "julia-ward-howe"
+work_id = "julia-ward-howe/battle-hymn-of-the-republic"
+slug = "battle-hymn-of-the-republic"
+title = "Battle Hymn of the Republic"
+title_evidence = "the title printed in the copy-text (The Atlantic Monthly, 1862) and the Wikidata label of Q583210"
+copy = "wikisource:The Atlantic Monthly/Battle Hymn of the Republic@13848003#start=Mine%20eyes%20have%20seen%20the%20glory%20of%20the%20coming%20of%20the%20Lord%3A&end=While%20God%20is%20marching%20on."
+witnesses = []
+wikidata = "Q583210"
+tier = "first-500"
+published = 1862
+pub_evidence = "wikidata:Q583210 P577 (first printed in The Atlantic Monthly, 1862, the copy-text page)"
+# Wikisource None (1862), page quality 4
+
+[[poem]]
+poet = "sidney-lanier"
+work_id = "sidney-lanier/the-marshes-of-glynn"
+slug = "the-marshes-of-glynn"
+copy = "wikisource:Hymns of the Marshes/The Marshes of Glynn@9663910#start=Glooms%20of%20the%20live-oaks%2C%20beautiful-braided%20and%20woven&end=On%20the%20length%20and%20the%20breadth%20of%20the%20marvellous%20marshes%20of%20Glynn.&occurrence=1"
+witnesses = ["gutenberg:2621#first=Glooms%20of%20the%20live-oaks%2C%20beautiful-braided%20and%20woven"]
+tier = "first-500"
+published = 1912
+pub_evidence = "by 1912: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AHymns_of_the_Marshes.djvu"
+# Wikisource Hymns of the Marshes.djvu (1912), page quality 4
+
+
+[[poem]]
+poet = "charlotte-mew"
+work_id = "charlotte-mew/the-farmers-bride"
+slug = "the-farmers-bride"
+copy = "wikisource:The Farmer's Bride/The Farmer's Bride@11642682#start=THREE%20Summers%20since%20I%20chose%20a%20maid%2C&end=The%20brown%20of%20her%E2%80%94her%20eyes%2C%20her%20hair%2C%20her%20hair%21"
+witnesses = []
+tier = "first-500"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Farmer%27s_Bride_%28New_Edition%29.djvu"
+# Wikisource The Farmer's Bride (New Edition).djvu (1921), page quality 4
+
+[[poem]]
+poet = "charlotte-mew"
+work_id = "charlotte-mew/sea-love"
+slug = "sea-love"
+copy = "wikisource:The Farmer's Bride/Sea Love@11642788#start=TIDE%20be%20runnin%27%20the%20great%20world%20over%3A&end=Than%20the%20wind%20goin%27%20over%20my%20hand."
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Farmer%27s_Bride_%28New_Edition%29.djvu"
+# Wikisource The Farmer's Bride (New Edition).djvu (1921), page quality 3
+
+[[poem]]
+poet = "charlotte-mew"
+work_id = "charlotte-mew/the-shade-catchers"
+slug = "the-shade-catchers"
+copy = "wikisource:The Farmer's Bride/The Shade-Catchers@11642777#start=I%20THINK%20they%20were%20about%20as%20high&end=They%20left%20the%20shade%20in%20the%20sunny%20street."
+witnesses = []
+tier = "standard"
+published = 1921
+pub_evidence = "by 1921: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_Farmer%27s_Bride_%28New_Edition%29.djvu"
+# Wikisource The Farmer's Bride (New Edition).djvu (1921), page quality 3
+
+
+[[poem]]
+poet = "herman-melville"
+work_id = "herman-melville/shiloh-a-requiem"
+slug = "shiloh-a-requiem"
+title = "Shiloh: A Requiem"
+title_evidence = "the heading printed above the poem in the copy-text (Wikisource page title; scan Battle-Pieces and Aspects of the War, 1866)"
+copy = "wikisource:Battle-Pieces and Aspects of the War/Shiloh@9655686#start=Skimming%20lightly%2C%20wheeling%20still%2C&end=And%20all%20is%20hushed%20at%20Shiloh."
+witnesses = []
+tier = "first-500"
+published = 1866
+pub_evidence = "by 1866: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABattle-Pieces_and_Aspects_of_the_War.djvu"
+# Wikisource Battle-Pieces and Aspects of the War.djvu (1866), page quality 3
+
+[[poem]]
+poet = "herman-melville"
+work_id = "herman-melville/the-march-into-virginia"
+slug = "the-march-into-virginia"
+title = "The March into Virginia"
+title_evidence = "the heading printed above the poem in the copy-text (Wikisource page title; scan Battle-Pieces and Aspects of the War, 1866)"
+copy = "wikisource:Battle-Pieces and Aspects of the War/The March into Virginia@9655253#start=Did%20all%20the%20lets%20and%20bars%20appear&end=The%20throe%20of%20Second%20Manassas%20share."
+witnesses = []
+tier = "first-500-life70"
+published = 1866
+pub_evidence = "by 1866: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABattle-Pieces_and_Aspects_of_the_War.djvu"
+# Wikisource Battle-Pieces and Aspects of the War.djvu (1866), page quality 3
+
+[[poem]]
+poet = "herman-melville"
+work_id = "herman-melville/the-portent"
+slug = "the-portent"
+title = "The Portent"
+title_evidence = "the heading printed above the poem in the copy-text (Wikisource page title; scan Battle-Pieces and Aspects of the War, 1866)"
+copy = "wikisource:Battle-Pieces and Aspects of the War/The Portent@9655574#start=Hanging%20from%20the%20beam%2C&end=The%20meteor%20of%20the%20war."
+witnesses = []
+tier = "standard"
+published = 1866
+pub_evidence = "by 1866: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABattle-Pieces_and_Aspects_of_the_War.djvu"
+# Wikisource Battle-Pieces and Aspects of the War.djvu (1866), page quality 4
+
+[[poem]]
+poet = "herman-melville"
+work_id = "herman-melville/malvern-hill"
+slug = "malvern-hill"
+title = "Malvern Hill"
+title_evidence = "the heading printed above the poem in the copy-text (Wikisource page title; scan Battle-Pieces and Aspects of the War, 1866)"
+copy = "wikisource:Battle-Pieces and Aspects of the War/Malvern Hill@9655696#start=Ye%20elms%20that%20wave%20on%20Malvern%20Hill&end=Leaves%20must%20be%20green%20in%20Spring."
+witnesses = []
+tier = "first-500-life70"
+published = 1866
+pub_evidence = "by 1866: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABattle-Pieces_and_Aspects_of_the_War.djvu"
+# Wikisource Battle-Pieces and Aspects of the War.djvu (1866), page quality 3
+
+[[poem]]
+poet = "herman-melville"
+work_id = "herman-melville/a-utilitarian-view-of-the-monitors-fight"
+slug = "a-utilitarian-view-of-the-monitors-fight"
+title = "A Utilitarian View of the Monitor's Fight"
+title_evidence = "the heading printed above the poem in the copy-text (Wikisource page title; scan Battle-Pieces and Aspects of the War, 1866)"
+copy = "wikisource:Battle-Pieces and Aspects of the War/A Utilitarian View of the Monitor's Fight@9655685#start=Plain%20be%20the%20phrase%2C%20yet%20apt%20the%20verse%2C&end=And%20a%20singe%20runs%20through%20lace%20and%20feather."
+witnesses = []
+tier = "first-500-life70"
+published = 1866
+pub_evidence = "by 1866: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ABattle-Pieces_and_Aspects_of_the_War.djvu"
+# Wikisource Battle-Pieces and Aspects of the War.djvu (1866), page quality 3
+
+[[poem]]
+poet = "charlotte-turner-smith"
+work_id = "charlotte-turner-smith/written-at-the-close-of-spring"
+slug = "written-at-the-close-of-spring"
+title = "Written at the Close of Spring"
+title_evidence = "the title printed above the sonnet in the copy-text edition (Elegiac Sonnets, Sonnet II)"
+copy = "wikisource:Elegiac Sonnets, and Other Poems, Volume 1, The Ninth Edition/Sonnet II@10276264#start=THE%20garlands%20fade%20that%20Spring%20so%20lately%20wove%2C&end=Ah%21%20why%20has%20happiness%E2%80%94%E2%80%94no%20second%20Spring%3F"
+witnesses = []
+tier = "first-500"
+published = 1800
+pub_evidence = "by 1800: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AElegiac_Sonnets_1.pdf"
+# Wikisource Elegiac Sonnets 1.pdf (1800), page quality 4
+
+[[poem]]
+poet = "charlotte-turner-smith"
+work_id = "charlotte-turner-smith/written-in-the-church-yard-at-middleton-in-sussex"
+slug = "written-in-the-church-yard-at-middleton-in-sussex"
+title = "Written in the Church-yard at Middleton in Sussex"
+title_evidence = "the title printed above the sonnet in the copy-text edition (Elegiac Sonnets, Sonnet XLIV)"
+copy = "wikisource:Elegiac Sonnets, and Other Poems, Volume 1, The Ninth Edition/Sonnet XLIV@10276294#start=PRESS%27D%20by%20the%20Moon%2C%20mute%20arbitress%20of%20tides%2C&end=To%20gaze%20with%20envy%20on%20their%20gloomy%20rest."
+witnesses = []
+tier = "first-500-life70"
+published = 1800
+pub_evidence = "by 1800: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AElegiac_Sonnets_1.pdf"
+# Wikisource Elegiac Sonnets 1.pdf (1800), page quality 3
+
+
+[[poem]]
+poet = "dorothy-parker"
+work_id = "dorothy-parker/resume"
+slug = "resume"
+title = "Résumé"
+title_evidence = "the heading printed above the poem in the copy-text (Enough Rope, 1926)"
+copy = "wikisource:Enough Rope/Résumé@12398370#start=RAZORS%20pain%20you%3B&end=You%20might%20as%20well%20live."
+witnesses = []
+tier = "first-500"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AEnough_Rope_-_Parker_-_1926.djvu"
+# Wikisource Enough Rope - Parker - 1926.djvu (1926), page quality 4
+
+[[poem]]
+poet = "dorothy-parker"
+work_id = "dorothy-parker/one-perfect-rose"
+slug = "one-perfect-rose"
+title = "One Perfect Rose"
+title_evidence = "the heading printed above the poem in the copy-text (Enough Rope, 1926)"
+copy = "wikisource:Enough Rope/One Perfect Rose@12400164#start=A%20SINGLE%20flow%E2%80%99r%20he%20sent%20me%2C%20since%20we%20met.&end=One%20perfect%20rose.&end_occurrence=3"
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AEnough_Rope_-_Parker_-_1926.djvu"
+# Wikisource Enough Rope - Parker - 1926.djvu (1926), page quality 4
+
+[[poem]]
+poet = "dorothy-parker"
+work_id = "dorothy-parker/unfortunate-coincidence"
+slug = "unfortunate-coincidence"
+title = "Unfortunate Coincidence"
+title_evidence = "the heading printed above the poem in the copy-text (Enough Rope, 1926)"
+copy = "wikisource:Enough Rope/Unfortunate Coincidence@12398005#start=BY%20the%20time%20you%20swear%20you%E2%80%99re%20his%2C&end=One%20of%20you%20is%20lying."
+witnesses = []
+tier = "standard"
+published = 1926
+pub_evidence = "by 1926: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AEnough_Rope_-_Parker_-_1926.djvu"
+# Wikisource Enough Rope - Parker - 1926.djvu (1926), page quality 4
+
+
+[[poem]]
+poet = "anne-finch"
+work_id = "anne-finch/the-spleen"
+slug = "the-spleen"
+copy = "wikisource:The Poems of Anne Countess of Winchilsea/The Spleen@14914967#start=What%20art%20thou%2C%20SPLEEN%2C%20which%20ev%27ry%20thing%20dost%20ape%3F&end=And%20sunk%20beneath%20thy%20Chain%20to%20a%20lamented%20Grave.%20150"
+witnesses = []
+tier = "first-500-life70"
+published = 1903
+pub_evidence = "by 1903: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3APoems_of_Anne_Countess_of_Winchilsea_1903.djvu"
+# Wikisource Poems of Anne Countess of Winchilsea 1903.djvu (1903), page quality 4
+
+[[poem]]
+poet = "charlotte-turner-smith"
+work_id = "charlotte-turner-smith/to-the-moon"
+slug = "to-the-moon"
+title = "To the Moon"
+title_evidence = "the title printed above the sonnet in the copy-text edition (Elegiac Sonnets, Sonnet IV)"
+copy = "wikisource:Elegiac Sonnets, and Other Poems, Volume 1, The Ninth Edition/Sonnet IV@15230478#start=QUEEN%20of%20the%20silver%20bow%21%E2%80%94by%20thy%20pale%20beam%2C&end=Poor%20wearied%20pilgrim%E2%80%94%E2%80%94in%20this%20toiling%20scene%21"
+witnesses = []
+tier = "first-500-life70"
+published = 1800
+pub_evidence = "by 1800: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AElegiac_Sonnets_1.pdf"
+# Wikisource Elegiac Sonnets 1.pdf (1800), page quality 3
+
+
+[[poem]]
+poet = "w-h-davies"
+work_id = "w-h-davies/the-kingfisher"
+slug = "the-kingfisher"
+title = "The Kingfisher"
+title_evidence = "the heading of the poem in the copy-text edition (Wikisource page title The Kingfisher)"
+copy = "wikisource:The Collected Poems of William H. Davies/The Kingfisher@15085169#start=It%20was%20the%20Rainbow%20gave%20thee%20birth%2C&end=Sigh%20with%20her%20bosom%20over%20me."
+witnesses = []
+tier = "first-500"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3AThe_collected_poems_of_William_H._Davies_%28IA_collectedpoemsof00davi%29.pdf"
+# Wikisource The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf (1916), page quality 4
+
+[[poem]]
+poet = "james-elroy-flecker"
+work_id = "james-elroy-flecker/gates-of-damascus"
+slug = "gates-of-damascus"
+title = "Gates of Damascus"
+title_evidence = "the heading of the poem in the copy-text edition (Wikisource page title)"
+copy = "wikisource:The collected poems of James Elroy Flecker/Gates of Damascus@4665679#start=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C&end=Who%20walks%20thy%20garden%20eve%20on%20eve%2C%20and%20bows%20his%20head%2C%20and%20calls%20thee%20Friend."
+witnesses = ["gutenberg:9506#first=Four%20great%20gates%20has%20the%20city%20of%20Damascus%2C"]
+tier = "first-500"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACollected_poems_of_Flecker.djvu"
+# Wikisource Collected poems of Flecker.djvu (1916), page quality 4
+
+[[poem]]
+poet = "james-elroy-flecker"
+work_id = "james-elroy-flecker/the-dying-patriot"
+slug = "the-dying-patriot"
+title = "The Dying Patriot"
+title_evidence = "the heading of the poem in the copy-text edition (Wikisource page title)"
+copy = "wikisource:The collected poems of James Elroy Flecker/The Dying Patriot@15700296#start=Day%20breaks%20on%20England%20down%20the%20Kentish%20hills%2C&end=Where%20the%20fleet%20of%20stars%20is%20anchored%20and%20the%20young%20Star-captains%20glow."
+witnesses = ["gutenberg:9506#first=Day%20breaks%20on%20England%20down%20the%20Kentish%20hills%2C"]
+tier = "first-500-life70"
+published = 1916
+pub_evidence = "by 1916: title page of the copy-text edition, https://en.wikisource.org/wiki/Index%3ACollected_poems_of_Flecker.djvu"
+# Wikisource Collected poems of Flecker.djvu (1916), page quality 4
+

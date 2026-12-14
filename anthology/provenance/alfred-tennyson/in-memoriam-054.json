@@ -1,0 +1,39 @@
+{
+ "poem": "alfred-tennyson/in-memoriam-054",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:In Memoriam (Tennyson)/Canto 54@11724741#start=The%20wish%2C%20that%20of%20the%20living%20whole&end=And%20faintly%20trust%20the%20larger%20hope.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11724741&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cd80cb7fa143980aa553e155030f8dd6f6dd35cf163610619c0a54a298327231",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/alfred-tennyson/in-memoriam-054.1.ws.html",
+  "source": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "edition": "Alfred Tennyson, In Memoriam (London, Edward Moxon, 1850)",
+  "edition_year": 1850,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:In_memoriam_(IA_inmemoriam00tennrich).pdf&oldid=11762772 (Index page fields; scan of the title page linked there)",
+  "family": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "LIV",
+  "title_source": "editor",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:In memoriam (IA inmemoriam00tennrich).pdf/98",
+   "Page:In memoriam (IA inmemoriam00tennrich).pdf/99"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=In+Memoriam+%28Tennyson%29%2FCanto+54&oldid=11724741"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "william-morris/the-haystack-in-the-floods",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22650#start=Had%20she%20come%20all%20the%20way%20for%20this%2C&end=Beside%20the%20haystack%20in%20the%20floods.&end_occurrence=2&title=THE%20HAYSTACK%20IN%20THE%20FLOODS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/6/5/22650/22650-8.txt",
+  "sha256": "fe3a1c36e088a84e022cf402a6066962a9ad488a1ee8c31eb6d5ea6d493239ba",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-morris/the-haystack-in-the-floods.1.pg.txt",
+  "source": "pg:22650",
+  "edition": "William Morris, The Defence of Guenevere and Other Poems (1908)",
+  "edition_year": 1908,
+  "edition_evidence": "PG #22650 transcribed title page (lines copied): Produced by Thierry Alberto, Stephen Blundell and the / 1908",
+  "family": "pg:22650",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Haystack in the Floods",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

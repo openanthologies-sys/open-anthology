@@ -1,0 +1,135 @@
+{
+ "poem": "william-shakespeare/full-fathom-five",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Tempest (1918) Yale/Text/Act I@16523871#start=%27Full%20fathom%20five%20thy%20father%20lies%3B&end=%27Hark%21%20now%20I%20hear%20them%2C%E2%80%94Ding-dong%2C%20bell.%27",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16523871&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5211e1dc7d8f207fedc6908fecd5eb0058241dc14b4a56cc7e76e51beabf51d1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-shakespeare/full-fathom-five.1.ws.html",
+  "source": "ws:Tempest (1918) Yale.djvu",
+  "edition": "William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Tempest_(1918)_Yale.djvu&oldid=14331630 (Index page fields: Publisher, Address, Year)",
+  "family": "ws:Tempest (1918) Yale.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Full fathom five thy father lies",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 0,
+   "after": 54
+  },
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Tempest (1918) Yale.djvu/31"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Tempest+%281918%29+Yale%2FText%2FAct+I&oldid=16523871"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:19221#start=Full%20fathom%20five%20thy%20father%20lies%3A&end=Ding%2C%20dong%2C%20Bell.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/william-shakespeare/full-fathom-five.2.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    9,
+    9
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "8:Burthen: ‘Ding-dong!’->",
+     "copy_line": 8,
+     "witness_line": null,
+     "copy": "Burthen: ‘Ding-dong!’",
+     "witness": "",
+     "copy_text": "_Burthen:_ ‘Ding-dong!’",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:66619#start=Full%20fathom%20five%20thy%20father%20lies%3B&end=Ding-dong%2C%20bell%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-shakespeare/full-fathom-five.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    9,
+    10
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "8:Burthen:->",
+     "copy_line": 8,
+     "witness_line": null,
+     "copy": "Burthen:",
+     "witness": "",
+     "copy_text": "_Burthen:_ ‘Ding-dong!’",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=Full%20fathom%20five%20thy%20father%20lies%3A&end=Ding%2C%20dong%2C%20Bell.",
+   "difference": "8:Burthen: ‘Ding-dong!’->",
+   "category": "variant",
+   "copy": "Burthen: ‘Ding-dong!’",
+   "witness_reading": "",
+   "copy_text": "_Burthen:_ ‘Ding-dong!’",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Full%20fathom%20five%20thy%20father%20lies%3B&end=Ding-dong%2C%20bell%21",
+   "difference": "8:Burthen:->",
+   "category": "variant",
+   "copy": "Burthen:",
+   "witness_reading": "",
+   "copy_text": "_Burthen:_ ‘Ding-dong!’",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

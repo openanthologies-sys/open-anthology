@@ -1,0 +1,35 @@
+{
+ "poem": "anonymous/the-daemon-lover",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:25511#start=%E2%80%98O%20whare%20hae%20ye%20been%2C%20my%20dearest%20dear%2C&end=Perish%E2%80%99d%20all%20on%20the%20coast%20of%20Spain.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/5/5/1/25511/25511-0.txt",
+  "sha256": "57382d63d1fa2854443fed8604f4e6fb16a0928fc0269fa023a63d6c954cc376",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/the-daemon-lover.1.pg.txt",
+  "source": "pg:25511",
+  "edition": "Frank Sidgwick, Ballads of Mystery and Miracle and Fyttes of Mirth Popular Ballads of the Olden Times - Second Series (1904)",
+  "edition_year": 1904,
+  "edition_evidence": "PG #25511 transcribed title page (line copied): London. MCMIV",
+  "family": "pg:25511",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "The Daemon Lover",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:44593#first=%E2%80%98O%20where%20hae%20ye%20been%2C%20my%20long%2C%20long%20love%2C",
+   "error": "PG #44593: best match for '‘O where hae ye been, my long, long love,' is weak (0.44)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

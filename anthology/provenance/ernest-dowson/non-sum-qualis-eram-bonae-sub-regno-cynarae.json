@@ -1,0 +1,51 @@
+{
+ "poem": "ernest-dowson/non-sum-qualis-eram-bonae-sub-regno-cynarae",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:8497#start=Last%20night%2C%20ah%2C%20yesternight%2C%20betwixt%20her%20lips%20and%20mine&end=I%20have%20been%20faithful%20to%20thee%2C%20Cynara%21%20in%20my%20fashion.&end_occurrence=4&title=NON%20SUM%20QUALIS%20ERAM%20BONAE%20SUB%20REGNO%20CYNARAE",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/8/4/9/8497/8497-0.txt",
+  "sha256": "31b58552b8f4e7f69e151b7390441da4a2da955f91ae85a7a98a242dcf7a8fed",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ernest-dowson/non-sum-qualis-eram-bonae-sub-regno-cynarae.1.pg.txt",
+  "source": "pg:8497",
+  "edition": "The Poems and Prose of Ernest Dowson, with a Memoir by Arthur Symons (New York, Modern Library, 1919; a 1922 reprint also exists)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #8497 title page (lines copied): THE POEMS AND PROSE / OF / ERNEST DOWSON / with a MEMOIR by ARTHUR SYMONS; the file prints no imprint year. Internet Archive catalog records of the same title: https://archive.org/details/poemsandproseofe00dowsuoft (New York: Modern Library, 1919) and https://archive.org/details/poemsproseoferne0000unse_j2c3 (1922): the latest is taken as the upper bound",
+  "family": "pg:8497",
+  "proofread": "Distributed Proofreaders (PG file credit: 'Produced by the Online Distributed Proofreading Team')",
+  "title": "Non Sum Qualis Eram Bonae Sub Regno Cynarae",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=Last%20night%2C%20ah%2C%20yesternight%2C%20betwixt%20her%20lips%20and%20mine&end=I%20have%20been%20faithful%20to%20thee%2C%20Cynara%21%20in%20my%20fashion.&end_occurrence=4",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/ernest-dowson/non-sum-qualis-eram-bonae-sub-regno-cynarae.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credit: 'Produced by the Online Distributed Proofreading Team')",
+  "level 2: agrees with pg:2620"
+ ]
+}

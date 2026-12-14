@@ -23,7 +23,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=Let%20the%20bird%20of%20loudest%20lay&end=Number%20there%20in%20love%20was%20slain.",
+   "locator": "gutenberg:66619#start=Let%20the%20bird%20of%20loudest%20lay&end=As%20chorus%20to%20their%20tragic%20scene.",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -34,21 +34,21 @@
    "independent": true,
    "lines": [
     68,
-    28
+    52
    ],
-   "identical_lines": 18,
-   "accidental_lines": 10,
+   "identical_lines": 33,
+   "accidental_lines": 19,
    "stanza_breaks_differ": true,
    "substantive": [
     {
-     "key": "29:Hearts remote, yet not asunder; Distance, and no space was seen ’Twixt the turtle and his queen: But in them it were a wonder. So between them love did shine, That the turtle saw his right Flaming in the phoenix’ sight; Either was the other’s mine. Property was thus appalled, That the self was not the same; Single nature’s double name Neither two nor one was called. Reason, in itself confounded, Saw division grow together, To themselves yet either neither, Simple were so well compounded, That it cried, How true a twain Seemeth this concordant one! Love hath reason, reason none, If what parts can so remain. Whereupon it made this threne To the phoenix and the dove, Co-supremes and stars of love, As chorus to their tragic scene. Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.->",
-     "copy_line": 29,
+     "key": "53:Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.->",
+     "copy_line": 53,
      "witness_line": null,
-     "copy": "Hearts remote, yet not asunder; Distance, and no space was seen ’Twixt the turtle and his queen: But in them it were a wonder. So between them love did shine, That the turtle saw his right Flaming in the phoenix’ sight; Either was the other’s mine. Property was thus appalled, That the self was not the same; Single nature’s double name Neither two nor one was called. Reason, in itself confounded, Saw division grow together, To themselves yet either neither, Simple were so well compounded, That it cried, How true a twain Seemeth this concordant one! Love hath reason, reason none, If what parts can so remain. Whereupon it made this threne To the phoenix and the dove, Co-supremes and stars of love, As chorus to their tragic scene. Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.",
+     "copy": "Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.",
      "witness": "",
-     "copy_text": "Hearts remote, yet not asunder;",
+     "copy_text": "Threnos.",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -56,7 +56,23 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Let%20the%20bird%20of%20loudest%20lay&end=As%20chorus%20to%20their%20tragic%20scene.",
+   "difference": "53:Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.->",
+   "category": "variant",
+   "copy": "Threnos. Beauty, truth, and rarity, Grace in all simplicity, Here enclosed in cinders lie. Death is now the phoenix’ nest; And the turtle’s loyal breast To eternity doth rest, Leaving no posterity: ’Twas not their infirmity, It was married chastity. Truth may seem, but cannot be; Beauty brag, but ’tis not she; Truth and beauty buried be. To this urn let those repair That are either true or fair; For these dead birds sigh a prayer.",
+   "witness_reading": "",
+   "copy_text": "Threnos.",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Works of William Shakespeare (1887), as transcribed in Project Gutenberg #100 and corrected by Standard Ebooks against scans of that edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

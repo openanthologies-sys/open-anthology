@@ -1,0 +1,30 @@
+{
+ "poem": "toru-dutt/our-casuarina-tree",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:23245#start=Like%20a%20huge%20Python%2C%20winding%20round%20and%20round&end=May%20Love%20defend%20thee%20from%20Oblivion%27s%20curse.&title=OUR%20CASUARINA%20TREE.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/3/2/4/23245/23245-8.txt",
+  "sha256": "8ada2ca2be2c110776e7a0d7bc89217c549c736cf3f72531d666104ac0249c8a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/toru-dutt/our-casuarina-tree.1.pg.txt",
+  "source": "pg:23245",
+  "edition": "Toru Dutt and Edmund Gosse, Ancient Ballads and Legends of Hindustan (1885)",
+  "edition_year": 1885,
+  "edition_evidence": "PG #23245 transcribed title page (lines copied): Produced by Thierry Alberto, Stephen Blundell and the",
+  "family": "pg:23245",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Our Casuarina Tree",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

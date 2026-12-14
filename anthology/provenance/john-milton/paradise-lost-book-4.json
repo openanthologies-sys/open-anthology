@@ -1,0 +1,233 @@
+{
+ "poem": "john-milton/paradise-lost-book-4",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Paradise Lost (1890)/Book 4@8897274#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=And%20wisdom%2C%20which%20alone%20is%20truly%20fair.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=8897274&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b4459a2a1edf76a10aacd5c15c54a592cd9e0c6c203fd84fe6eb64a4d96c8be1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/john-milton/paradise-lost-book-4.1.ws.html",
+  "source": "ws:Paradise lost by Milton, John.djvu",
+  "edition": "John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+  "edition_year": 1890,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Paradise_lost_by_Milton,_John.djvu&oldid=16435685 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Paradise lost by Milton, John.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Book IV",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 448,
+   "after": 524
+  },
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Paradise lost by Milton, John.djvu/132",
+   "Page:Paradise lost by Milton, John.djvu/133",
+   "Page:Paradise lost by Milton, John.djvu/134"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+4&oldid=8897274"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/26/26-0.txt",
+   "sha256": "8ca3f3e3ad7f1e1f3672df538f0a10b93601b2f55a01d97be0561b52971a9e80",
+   "excerpt": "sources/excerpts/john-milton/paradise-lost-book-4.2.pg.txt",
+   "source": "pg:26",
+   "edition": "",
+   "family": "pg:26",
+   "independent": true,
+   "lines": [
+    43,
+    55
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "30:platan;->platane;",
+     "copy_line": 30,
+     "witness_line": 30,
+     "copy": "platan;",
+     "witness": "platane;",
+     "copy_text": "Under a platan; yet methought less fair,",
+     "witness_text": "Under a platane; yet methought less fair,",
+     "status": "accepted"
+    },
+    {
+     "key": "33:criedst->cryedst",
+     "copy_line": 33,
+     "witness_line": 33,
+     "copy": "criedst",
+     "witness": "cryedst",
+     "copy_text": "Thou following criedst aloud, ‘Return, fair Eve;",
+     "witness_text": "Thou following cryedst aloud, “Return, fair Eve;",
+     "status": "accepted"
+    },
+    {
+     "key": "34:fliest->flyest",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "fliest",
+     "witness": "flyest",
+     "copy_text": "Whom fliest thou? whom thou fliest, of him thou art,",
+     "witness_text": "Whom flyest thou? whom thou flyest, of him thou art,",
+     "status": "accepted"
+    },
+    {
+     "key": "34:fliest,->flyest,",
+     "copy_line": 34,
+     "witness_line": 34,
+     "copy": "fliest,",
+     "witness": "flyest,",
+     "copy_text": "Whom fliest thou? whom thou fliest, of him thou art,",
+     "witness_text": "Whom flyest thou? whom thou flyest, of him thou art,",
+     "status": "accepted"
+    },
+    {
+     "key": "41:Seized->Seised",
+     "copy_line": 41,
+     "witness_line": 41,
+     "copy": "Seized",
+     "witness": "Seised",
+     "copy_text": "Seized mine; I yielded, and from that time see",
+     "witness_text": "Seised mine: I yielded; and from that time see",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->So spake our general mother, and with eyes Of conjugal attraction unreproved, And meek surrender, half-embracing leaned On our first father; half her swelling breast Naked met his, under the flowing gold Of her loose tresses hid: he in delight Both of her beauty, and submissive charms, Smiled with superiour love, as Jupiter On Juno smiles, when he impregns the clouds That shed Mayflowers; and pressed her matron lip With kisses pure: Aside the Devil turned For envy; yet with jealous leer malign",
+     "copy_line": null,
+     "witness_line": 44,
+     "copy": "",
+     "witness": "So spake our general mother, and with eyes Of conjugal attraction unreproved, And meek surrender, half-embracing leaned On our first father; half her swelling breast Naked met his, under the flowing gold Of her loose tresses hid: he in delight Both of her beauty, and submissive charms, Smiled with superiour love, as Jupiter On Juno smiles, when he impregns the clouds That shed Mayflowers; and pressed her matron lip With kisses pure: Aside the Devil turned For envy; yet with jealous leer malign",
+     "copy_text": "And wisdom, which alone is truly fair.”",
+     "witness_text": "So spake our general mother, and with eyes",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "30:platan;->platane;",
+   "category": "spelling",
+   "copy": "platan;",
+   "witness_reading": "platane;",
+   "copy_text": "Under a platan; yet methought less fair,",
+   "witness_text": "Under a platane; yet methought less fair,",
+   "proposal": "copy",
+   "reason": "spelling only: 'platan;' in the copy-text edition, 'platane;' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/133",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "33:criedst->cryedst",
+   "category": "spelling",
+   "copy": "criedst",
+   "witness_reading": "cryedst",
+   "copy_text": "Thou following criedst aloud, ‘Return, fair Eve;",
+   "witness_text": "Thou following cryedst aloud, “Return, fair Eve;",
+   "proposal": "copy",
+   "reason": "spelling only: 'criedst' in the copy-text edition, 'cryedst' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/133",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "34:fliest->flyest",
+   "category": "spelling",
+   "copy": "fliest",
+   "witness_reading": "flyest",
+   "copy_text": "Whom fliest thou? whom thou fliest, of him thou art,",
+   "witness_text": "Whom flyest thou? whom thou flyest, of him thou art,",
+   "proposal": "copy",
+   "reason": "spelling only: 'fliest' in the copy-text edition, 'flyest' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/133",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "34:fliest,->flyest,",
+   "category": "spelling",
+   "copy": "fliest,",
+   "witness_reading": "flyest,",
+   "copy_text": "Whom fliest thou? whom thou fliest, of him thou art,",
+   "witness_text": "Whom flyest thou? whom thou flyest, of him thou art,",
+   "proposal": "copy",
+   "reason": "spelling only: 'fliest,' in the copy-text edition, 'flyest,' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/133",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "41:Seized->Seised",
+   "category": "spelling",
+   "copy": "Seized",
+   "witness_reading": "Seised",
+   "copy_text": "Seized mine; I yielded, and from that time see",
+   "witness_text": "Seised mine: I yielded; and from that time see",
+   "proposal": "copy",
+   "reason": "spelling only: 'Seized' in the copy-text edition, 'Seised' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AParadise_lost_by_Milton%2C_John.djvu/134",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:26#start=That%20day%20I%20oft%20remember%2C%20when%20from%20sleep&end=For%20envy%3B%20yet%20with%20jealous%20leer%20malign",
+   "difference": "None:->So spake our general mother, and with eyes Of conjugal attraction unreproved, And meek surrender, half-embracing leaned On our first father; half her swelling breast Naked met his, under the flowing gold Of her loose tresses hid: he in delight Both of her beauty, and submissive charms, Smiled with superiour love, as Jupiter On Juno smiles, when he impregns the clouds That shed Mayflowers; and pressed her matron lip With kisses pure: Aside the Devil turned For envy; yet with jealous leer malign",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "So spake our general mother, and with eyes Of conjugal attraction unreproved, And meek surrender, half-embracing leaned On our first father; half her swelling breast Naked met his, under the flowing gold Of her loose tresses hid: he in delight Both of her beauty, and submissive charms, Smiled with superiour love, as Jupiter On Juno smiles, when he impregns the clouds That shed Mayflowers; and pressed her matron lip With kisses pure: Aside the Devil turned For envy; yet with jealous leer malign",
+   "copy_text": "And wisdom, which alone is truly fair.”",
+   "witness_text": "So spake our general mother, and with eyes",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows John Milton, Paradise Lost (Chicago, Donohue & Henneberry, 1890)",
+   "scan": "https://en.wikisource.org/w/index.php?title=Paradise+Lost+%281890%29%2FBook+4&oldid=8897274",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "poem": "edward-thomas/the-sign-post",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems (Edward Thomas, 1917)/The Sign-post@15825782#start=The%20dim%20sea%20glints%20chill.%20The%20white%20sun%20is%20shy%2C&end=Wondering%20where%20he%20shall%20journey%2C%20O%20where%3F%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15825782&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "0ab27f6a26a035f9f8ccc5ff9329ab0bd253d246e21a2934f9d02ac1e6d8fb7b",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edward-thomas/the-sign-post.1.ws.html",
+  "source": "ws:Poems (Edward Thomas, 1917).djvu",
+  "edition": "Edward Thomas, Poems (London, Selwyn & Blount, 1917)",
+  "edition_year": 1917,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Edward_Thomas,_1917).djvu&oldid=15826220 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Edward Thomas, 1917).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Sign-post",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Edward Thomas, 1917).djvu/15",
+   "Page:Poems (Edward Thomas, 1917).djvu/16"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Edward+Thomas%2C+1917%29%2FThe+Sign-post&oldid=15825782"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:22423#start=THE%20dim%20sea%20glints%20chill.%20The%20white%20sun%20is%20shy.&end=Wondering%20where%20he%20shall%20journey%2C%20O%20where%3F%22",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/2/4/2/22423/22423.txt",
+   "sha256": "8697628240fad44da31c2278f2b7c9b1d08c0987293c7820463584cec7f27839",
+   "excerpt": "sources/excerpts/edward-thomas/the-sign-post.2.pg.txt",
+   "source": "pg:22423",
+   "edition": "",
+   "family": "pg:22423",
+   "independent": true,
+   "lines": [
+    30,
+    30
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 3,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: agrees with pg:22423",
+  "level 3: Wikisource scan pages all validated (quality 4)"
+ ]
+}

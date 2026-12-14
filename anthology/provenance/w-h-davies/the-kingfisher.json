@@ -1,0 +1,38 @@
+{
+ "poem": "w-h-davies/the-kingfisher",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Collected Poems of William H. Davies/The Kingfisher@15085169#start=It%20was%20the%20Rainbow%20gave%20thee%20birth%2C&end=Sigh%20with%20her%20bosom%20over%20me.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15085169&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "dc96ea9805086a55e17d9e6f879e3d46785efa6ba222dd6dde8d5184fab48e8f",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/w-h-davies/the-kingfisher.1.ws.html",
+  "source": "ws:The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf",
+  "edition": "William Henry Davies, The Collected Poems of William H. Davies (New York, A. A. Knopf, 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_collected_poems_of_William_H._Davies_(IA_collectedpoemsof00davi).pdf&oldid=16121527 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Kingfisher",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:The collected poems of William H. Davies (IA collectedpoemsof00davi).pdf/28"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Collected+Poems+of+William+H.+Davies%2FThe+Kingfisher&oldid=15085169"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

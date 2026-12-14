@@ -1,0 +1,157 @@
+# Leads batch 3: poems held for normalizer faults that are now fixed (normalizer VERSION 3).
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/under-the-greenwood-tree"
+slug = "under-the-greenwood-tree"
+title = "Under the greenwood tree"
+title_evidence = "the first line of the song as printed in the copy-text"
+copy = "gutenberg:66619#start=Under%20the%20greenwood%20tree%2C&end=But%20winter%20and%20rough%20weather.&end_occurrence=2"
+witnesses = ["gutenberg:2621#first=Under%20the%20greenwood%20tree"]
+tier = "standard"
+published = 1623
+pub_evidence = "wikidata:Q237572 P577 (the play's first publication, First Folio)"
+excerpt_of = "As You Like It"
+excerpt_evidence = "As You Like It, II. v (two stanzas, the second sung after dialogue); text from The Oxford Book of English Verse no. 135 (PG #66619)"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/blow-blow-thou-winter-wind"
+slug = "blow-blow-thou-winter-wind"
+title = "Blow, blow, thou winter wind"
+title_evidence = "the first line of the song as printed in the copy-text"
+copy = "wikisource:As You Like It (1919) Yale/Text/Act II@16522750#start=Ami.%20%27Blow%2C%20blow%2C%20thou%20winter%20wind%2C&end=This%20life%20is%20most%20jolly.%27"
+witnesses = ["gutenberg:66619#first=Blow%2C%20blow%2C%20thou%20winter%20wind"]
+tier = "standard"
+published = 1623
+pub_evidence = "wikidata:Q237572 P577 (the play's first publication, First Folio)"
+excerpt_of = "As You Like It"
+excerpt_evidence = "the song as printed in As You Like It, II. vii (Yale Shakespeare, Wikisource); line numbers from the numbering printed in the copy-text"
+first_line_number = 174
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/o-mistress-mine"
+slug = "o-mistress-mine"
+title = "O mistress mine"
+title_evidence = "the first line of the song as printed in the copy-text (OBEV no. 133, headed 'Sweet-and-Twenty')"
+copy = "gutenberg:66619#start=O%20mistress%20mine%2C%20where%20are%20you%20roaming%3F&end=Youth%E2%80%99s%20a%20stuff%20will%20not%20endure."
+witnesses = ["gutenberg:19221#first=O%20Mistress%20mine%2C%20where%20are%20you%20roaming%3F"]
+tier = "standard"
+published = 1623
+pub_evidence = "wikidata:Q221211 P577 (the play's first publication, First Folio)"
+excerpt_of = "Twelfth Night"
+excerpt_evidence = "Twelfth Night, II. iii (two stanzas, sung with dialogue between); text from The Oxford Book of English Verse no. 133 (PG #66619); the Yale Shakespeare text on Wikisource splits the song and, in the importer, leaves a stray indent on its first line"
+
+[[poem]]
+poet = "william-shakespeare"
+work_id = "william-shakespeare/come-away-come-away-death"
+slug = "come-away-come-away-death"
+title = "Come away, come away, death"
+title_evidence = "the first line of the song as printed in the copy-text (OBEV no. 134, headed 'Dirge')"
+copy = "gutenberg:66619#start=Come%20away%2C%20come%20away%2C%20death%2C&end=To%20weep%20there%21"
+witnesses = ["gutenberg:19221#first=Come%20away%2C%20come%20away%2C%20death"]
+tier = "standard"
+published = 1623
+pub_evidence = "wikidata:Q221211 P577 (the play's first publication, First Folio)"
+excerpt_of = "Twelfth Night"
+excerpt_evidence = "Twelfth Night, II. iv; text from The Oxford Book of English Verse no. 134 (PG #66619); the Yale Shakespeare text on Wikisource gives a stray indent on the first line in the importer"
+
+[[poem]]
+poet = "john-dryden"
+work_id = "john-dryden/mac-flecknoe"
+slug = "mac-flecknoe"
+title = "Mac Flecknoe"
+title_evidence = "the copy-text's own heading (PG #51652)"
+copy = "gutenberg:51652#start=All%20human%20things%20are%20subject%20to%20decay%2C&end=With%20double%20portion%20of%20his%20father%27s%20art."
+witnesses = ["gutenberg:11488#first=All%20human%20things%20are%20subject%20to%20decay%2C"]
+tier = "first-500-life70"
+published = 1808
+pub_evidence = "by 1808: PG #51652 title page of the copy-text edition (line copied): 1808."
+
+[[poem]]
+poet = "john-newton"
+work_id = "john-newton/amazing-grace"
+slug = "amazing-grace"
+title = "Amazing Grace"
+title_evidence = "docs/selection-leads.md (the hymn's usual title); the copy-text heading is 'Faith's Review and Expectation' (Olney Hymns, Book I, Hymn 41)"
+copy = "wikisource:Olney Hymns (1840)/Book 1/Hymn 41@15417564#start=1%20Amazing%20grace%21%20%28how%20sweet%20the%20sound%21%29&end=Will%20be%20for%20ever%20mine."
+witnesses = []
+wikidata = "Q210211"
+tier = "first-500"
+published = 1779
+pub_evidence = "wikidata:Q210211 P577"
+
+[[poem]]
+poet = "walter-scott"
+work_id = "walter-scott/lochinvar"
+slug = "lochinvar"
+title = "Lochinvar"
+title_evidence = "the heading printed in the copy-text (LOCHINVAR. Lady Heron's Song)"
+copy = "wikisource:Marmion/Canto Fifth@15220818#start=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west%2C&end=360Have%20ye%20e%27er%20heard%20of%20gallant%20like%20young%20Lochinvar%3F"
+witnesses = ["gutenberg:2620#first=O%2C%20young%20Lochinvar%20is%20come%20out%20of%20the%20west"]
+tier = "first-500-life70"
+wikidata = "Q919929"
+published = 1808
+pub_evidence = "wikidata:Q919929 P577"
+excerpt_of = "Marmion"
+excerpt_evidence = "Marmion, Canto V, stanza XII (Lady Heron's song), 48 lines; line numbers from the margin of the copy-text (Bayne 1889)"
+first_line_number = 313
+
+[[poem]]
+poet = "duncan-campbell-scott"
+work_id = "duncan-campbell-scott/off-riviere-du-loup"
+slug = "off-riviere-du-loup"
+title = "Off Rivière du Loup"
+title_evidence = "the copy-text's own heading (OFF RIVIÈRE DU LOUP)"
+copy = "gutenberg:52898#start=O%20ship%20incoming%20from%20the%20sea&end=Soft%20blowing%20from%20the%20pleasant%20plain."
+witnesses = []
+tier = "first-500"
+published = 1893
+pub_evidence = "by 1893: PG #52898 title page of the copy-text edition (The Magic House, 1893)"
+
+# ---- added by the coordinator after the normalizer's apparatus and gloss rules were widened
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/the-millers-tale"
+slug = "the-millers-tale"
+title = "The Miller's Tale"
+title_evidence = "heading in the copy-text (THE MILLERES TALE, PG #22120 contents line 101)"
+copy = "gutenberg:22120#start=Whylom%20ther%20was%20dwellinge%20at%20Oxenford&end=This%20tale%20is%20doon,%20and%20god%20save%20al%20the%20route!%20%20%20%20%20%20%20%20%20%20%20%20%20%20%203854"
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #22120 (title page lines in its edition record)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "PG #22120 Skeat vol. 4: Milleres Tale, Group A ll. 3187-3854 (whole tale)"
+first_line_number = 3187
+
+[[poem]]
+poet = "geoffrey-chaucer"
+work_id = "geoffrey-chaucer/the-pardoners-tale"
+slug = "the-pardoners-tale"
+title = "The Pardoner's Tale"
+title_evidence = "heading in the copy-text (THE PARDONERS TALE, PG #22120 contents line 132)"
+copy = "gutenberg:22120#start=In%20Flaundres%20whylom%20was%20a%20companye&end=Anon%20they%20kiste,%20and%20riden%20forth%20hir%20weye.%20%20%20%20%20%20%20%20%20%20%20%20%5BT.%2012902."
+witnesses = []
+tier = "first-500"
+published = 1900
+pub_evidence = "by 1900: title page of the copy-text edition, PG #22120 (title page lines in its edition record)"
+excerpt_of = "The Canterbury Tales"
+excerpt_evidence = "PG #22120 Skeat vol. 4: Pardoners Tale, Group C ll. 463-968 (the tale, without its prologue)"
+first_line_number = 463
+
+[[poem]]
+poet = "anonymous"
+work_id = "anonymous/i-sing-of-a-maiden"
+slug = "i-sing-of-a-maiden"
+title_from = "first-line"
+copy = "gutenberg:66619#start=I%20sing%20of%20a%20maiden&end=Goddes%20mother%20be."
+witnesses = []
+tier = "standard"
+published = 1900
+pub_evidence = "by 1900: printed in Project Gutenberg #66619, title verso: \"_Impression of 1931_ / _First edition, 1900_\""
+basis_published = 1900
+basis_editor_died = 1944
+# basis: The Oxford Book of English Verse (first edition 1900, PG #66619 title verso); editor Arthur Quiller-Couch died 1944 (wikidata:Q322871 P570)

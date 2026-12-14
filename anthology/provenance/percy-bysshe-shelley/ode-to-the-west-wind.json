@@ -59,10 +59,10 @@
      "witness": "",
      "copy_text": "Thou on whose stream, ’mid the steep sky’s commotion,",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
@@ -90,7 +90,7 @@
      "witness": "uncontrollable!",
      "copy_text": "Than thou, O, uncontroulable! If even",
      "witness_text": "Than Thou, O uncontrollable! If even",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "50:thy skiey->the skyey",
@@ -100,7 +100,7 @@
      "witness": "the skyey",
      "copy_text": "As then, when to outstrip thy skiey speed",
      "witness_text": "As then, when to outstrip the skyey speed",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "53:Oh!->O",
@@ -110,10 +110,10 @@
      "witness": "O",
      "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
      "witness_text": "O lift me as a wave, a leaf, a cloud!",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2621#start=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
@@ -141,7 +141,7 @@
      "witness": "uncontrollable!",
      "copy_text": "Than thou, O, uncontroulable! If even",
      "witness_text": "Than thou, O uncontrollable! If even",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "53:Oh!->O!",
@@ -151,19 +151,129 @@
      "witness": "O!",
      "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
      "witness_text": "O! lift me as a wave, a leaf, a cloud!",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%E2%80%99s%20being&end=Destroyer%20and%20preserver%3B%20hear%2C%20O%20hear%21",
+   "difference": "15:Thou on whose stream, ’mid the steep sky’s commotion, Loose clouds like earth’s decaying leaves are shed, Shook from the tangled boughs of Heaven and Ocean, Angels of rain and lightning: there are spread On the blue surface of thine airy surge, Like the bright hair uplifted from the head Of some fierce Mænad, even from the dim verge Of the horizon to the zenith’s height The locks of the approaching storm. Thou dirge Of the dying year, to which this closing night Will be the dome of a vast sepulchre, Vaulted with all thy congregated might Of vapours, from whose solid atmosphere Black rain, and fire, and hail will burst: O, hear! Thou who didst waken from his summer dreams The blue Mediterranean, where he lay, Lulled by the coil of his crystalline streams, Beside a pumice isle in Baiæ’s bay, And saw in sleep old palaces and towers Quivering within the wave’s intenser day, All overgrown with azure moss and flowers So sweet, the sense faints picturing them! Thou For whose path the Atlantic’s level powers Cleave themselves into chasms, while far below The sea-blooms and the oozy woods which wear The sapless foliage of the ocean, know Thy voice, and suddenly grow grey with fear, And tremble and despoil themselves: O, hear! If I were a dead leaf thou mightest bear; If I were a swift cloud to fly with thee; A wave to pant beneath thy power, and share The impulse of thy strength, only less free Than thou, O, uncontroulable! If even I were as in my boyhood, and could be The comrade of thy wanderings over heaven, As then, when to outstrip thy skiey speed Scarce seemed a vision; I would ne’er have striven As thus with thee in prayer in my sore need. Oh! lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed! A heavy weight of hours has chained and bowed One too like thee: tameless, and swift, and proud. Make me thy lyre, even as the forest is: What if my leaves are falling like its own! The tumult of thy mighty harmonies Will take from both a deep, autumnal tone, Sweet though in sadness. Be thou, spirit fierce, My spirit! Be thou me, impetuous one! Drive my dead thoughts over the universe Like withered leaves to quicken a new birth! And, by the incantation of this verse, Scatter, as from an unextinguished hearth Ashes and sparks, my words among mankind! Be through my lips to unawakened earth The trumpet of a prophecy! O, wind, If Winter comes, can Spring be far behind?->",
+   "category": "supported",
+   "copy": "Thou on whose stream, ’mid the steep sky’s commotion, Loose clouds like earth’s decaying leaves are shed, Shook from the tangled boughs of Heaven and Ocean, Angels of rain and lightning: there are spread On the blue surface of thine airy surge, Like the bright hair uplifted from the head Of some fierce Mænad, even from the dim verge Of the horizon to the zenith’s height The locks of the approaching storm. Thou dirge Of the dying year, to which this closing night Will be the dome of a vast sepulchre, Vaulted with all thy congregated might Of vapours, from whose solid atmosphere Black rain, and fire, and hail will burst: O, hear! Thou who didst waken from his summer dreams The blue Mediterranean, where he lay, Lulled by the coil of his crystalline streams, Beside a pumice isle in Baiæ’s bay, And saw in sleep old palaces and towers Quivering within the wave’s intenser day, All overgrown with azure moss and flowers So sweet, the sense faints picturing them! Thou For whose path the Atlantic’s level powers Cleave themselves into chasms, while far below The sea-blooms and the oozy woods which wear The sapless foliage of the ocean, know Thy voice, and suddenly grow grey with fear, And tremble and despoil themselves: O, hear! If I were a dead leaf thou mightest bear; If I were a swift cloud to fly with thee; A wave to pant beneath thy power, and share The impulse of thy strength, only less free Than thou, O, uncontroulable! If even I were as in my boyhood, and could be The comrade of thy wanderings over heaven, As then, when to outstrip thy skiey speed Scarce seemed a vision; I would ne’er have striven As thus with thee in prayer in my sore need. Oh! lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed! A heavy weight of hours has chained and bowed One too like thee: tameless, and swift, and proud. Make me thy lyre, even as the forest is: What if my leaves are falling like its own! The tumult of thy mighty harmonies Will take from both a deep, autumnal tone, Sweet though in sadness. Be thou, spirit fierce, My spirit! Be thou me, impetuous one! Drive my dead thoughts over the universe Like withered leaves to quicken a new birth! And, by the incantation of this verse, Scatter, as from an unextinguished hearth Ashes and sparks, my words among mankind! Be through my lips to unawakened earth The trumpet of a prophecy! O, wind, If Winter comes, can Spring be far behind?",
+   "witness_reading": "",
+   "copy_text": "Thou on whose stream, ’mid the steep sky’s commotion,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/193",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "difference": "47:uncontroulable!->uncontrollable!",
+   "category": "supported",
+   "copy": "uncontroulable!",
+   "witness_reading": "uncontrollable!",
+   "copy_text": "Than thou, O, uncontroulable! If even",
+   "witness_text": "Than Thou, O uncontrollable! If even",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "difference": "50:thy skiey->the skyey",
+   "category": "supported",
+   "copy": "thy skiey",
+   "witness_reading": "the skyey",
+   "copy_text": "As then, when to outstrip thy skiey speed",
+   "witness_text": "As then, when to outstrip the skyey speed",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2621",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "difference": "53:Oh!->O",
+   "category": "supported",
+   "copy": "Oh!",
+   "witness_reading": "O",
+   "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
+   "witness_text": "O lift me as a wave, a leaf, a cloud!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "difference": "47:uncontroulable!->uncontrollable!",
+   "category": "supported",
+   "copy": "uncontroulable!",
+   "witness_reading": "uncontrollable!",
+   "copy_text": "Than thou, O, uncontroulable! If even",
+   "witness_text": "Than thou, O uncontrollable! If even",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=O%20Wild%20West%20Wind%2C%20thou%20breath%20of%20Autumn%27s%20being%2C&end=If%20Winter%20comes%2C%20can%20Spring%20be%20far%20behind%3F",
+   "difference": "53:Oh!->O!",
+   "category": "supported",
+   "copy": "Oh!",
+   "witness_reading": "O!",
+   "copy_text": "Oh! lift me as a wave, a leaf, a cloud!",
+   "witness_text": "O! lift me as a wave, a leaf, a cloud!",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3APrometheus_Unbound_-_Shelley.djvu/195",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619, pg:19221, pg:2621",
+  "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

@@ -1,0 +1,65 @@
+# selection-leads Part 1.2 (major poets with no poem in the book): leads held, not imported. One per entry: work id, locator tried, reason.
+
+thomas-wyatt/forget-not-yet, thomas-campion/to-lesbia, henry-king/the-exequy, charlotte-turner-smith/the-first-swallow, stephen-crane/the-peaks
+  copy tried = Home Book of Verse (PG #2619-#2622) or the Oxford Book span
+  reason: the only indexed copy is the Home Book of Verse (no Distributed Proofreaders credit, level 0); Oxford Book spans for the others ran on into the next poem. Not re-pointed.
+
+henry-howard-earl-of-surrey ("Wyatt resteth here"), thomas-campion (My Sweetest Lesbia), robert-southwell (other), chidiock-tichborne/elegy, anne-bradstreet (all five leads), katherine-philips (both), lady-mary-wortley-montagu (both), anne-finch (The Spleen; The Introduction; A Nocturnal Reverie is imported), james-thomson-1700-1748 (Rule, Britannia; The Seasons excerpt)
+  reason: no copy-text located. Tichborne's Elegy: Wikisource first-line search found no scan-backed page (2026-12-13). The poets are in none of the indexed anthologies or the poets' own PG books (Bradstreet, Philips, Montagu, Finch have no PG verse book). Rule, Britannia is in the Golden Treasury scan (PG #19221, Wikisource) and was found twice on the PG file only; not imported because works.csv files it under james-thomson (1834-1882, B.V.), a different poet: needs the new slug james-thomson-1700-1748 and a Wikidata QID check before import.
+
+christopher-smart/song-to-david
+  copy tried = gutenberg:66619 (Oxford Book, 109-line excerpt)
+  reason: plan marks it held as an unmarked excerpt; the Oxford Book prints a selection of stanzas. Jubilate Agno (first printed 1939) is a rights trap: not attempted.
+
+edward-fitzgerald/rubaiyat (first edition, 1859)
+  reason: translation (plan D7, cap 5%); no PG or scan-backed copy of the first edition was pointed in this pass (the Oxford Book prints a later-edition quatrain sequence). Flagged for the owner; not imported.
+
+george-crabbe (The Village excerpt; Peter Grimes excerpt), anna-laetitia-barbauld (The Rights of Woman; Washing-Day; To a Little Invisible Being), william-morris/the-defence-of-guenevere (excerpt), william-barnes (Woak Hill; Linden Lea), julia-ward-howe/battle-hymn-of-the-republic, frances-ellen-watkins-harper (Bury Me in a Free Land; The Slave Mother; Learning to Read; The Slave Auction), phillis-wheatley (all five)
+  reason: not reached. Crabbe excerpts need first_line_number and excerpt_of research (plan 1.6). Harper: PG #679 (Judith Boss, no Distributed Proofreaders credit; first-line search found neither poem under the remembered first lines). Wheatley: PG #409 (Judith Boss, level 0 unless a witness is found); "On being brought from Africa to America" located in it (206-line span, ran on), not imported. Howe: not found in an indexed source.
+
+edward-thomas (Adlestrop; The Owl; Rain; As the Team's Head-Brass; Old Man; Lights Out; In Memoriam)
+  copy tried = gutenberg:22423 (Poems, Selwyn & Blount, 1917; "Produced by Lewis Jones", no Distributed Proofreaders credit)
+  reason: spans are right (Adlestrop 16 lines, The Owl 16 lines) but import was level 0 and no independent witness exists in the cached anthologies. Hold until a witness or a scan-backed Wikisource copy is found. Files removed.
+
+hart-crane/chaplinesque, hart-crane/my-grandmothers-love-letters
+  copy tried = gutenberg:77837 (White Buildings, Boni & Liveright, 1926; no Distributed Proofreaders credit)
+  reason: level 0 import; no witness. Files removed. At Melville's Tomb, Voyages II, To Brooklyn Bridge not tried (The Bridge 1930 not on PG).
+
+stephen-crane (War Is Kind; In the desert; A man said to the universe; I saw a man)
+  copy tried = gutenberg:9870 (War Is Kind 1899, anonymous PG volunteer), gutenberg:40786 (Black Riders 1905 reprint)
+  reason: level 0 (no Distributed Proofreaders credit). "War Is Kind" imported with the slug "1899" (heading is a year): removed. "I saw a man" (PG #58992 Untermeyer, 1919 edition) is rung e and was not kept.
+
+herman-melville/shiloh-a-requiem, herman-melville/the-march-into-virginia, herman-melville/the-maldive-shark
+  copy tried = gutenberg:12384 (Battle-Pieces 1866), gutenberg:12841 (John Marr 1922 reissue)
+  reason: spans are right (Shiloh 19 lines to "And all is hushed at Shiloh.", March into Virginia 36 lines) but the PG files credit no Distributed Proofreaders (level 0); the headings are "A Requiem." and a line of the title, giving slugs from the first line. Files removed. John Marr's 1922 edition is not Melville's own (the 1888 book is); do not use it as the copy-text.
+
+adelaide-crapsey/november-night, adelaide-crapsey/triad
+  copy tried = gutenberg:63010 (Verse, Knopf 1926 printing), witness gutenberg:65807 (New Poetry)
+  reason: level 0 even with the New Poetry witness (the cinquain lines are laid out differently, so the witness did not resolve). Files removed.
+
+vachel-lindsay/abraham-lincoln-walks-at-midnight (gutenberg:1021), vachel-lindsay/general-william-booth-enters-into-heaven (gutenberg:424)
+  reason: #1021 prints no year or credit (level 0; the stage directions are re-laid out by the PG volunteer: typography that is part of the poem); #424 no hit on the first line. Lindsay died 1931; rights are not the issue.
+
+dorothy-parker/resume, dorothy-parker/unfortunate-coincidence, dorothy-parker/one-perfect-rose
+  copy tried = gutenberg:68353 (Enough Rope, Boni & Liveright, 1926)
+  reason: level 0 (no Distributed Proofreaders credit; no witness). Files removed. US edition only; the whole of Enough Rope is on PG #68353 if a proofread copy appears.
+
+hilaire-belloc/matilda, hilaire-belloc/jim, hilaire-belloc/tarantella
+  copy tried = gutenberg:27424 (Cautionary Tales for Children)
+  reason: the PG file's title page lists printings "First published by Eveleigh Nash, 1907 / Duckworth, 1918 / ..." up to 1957, so the copy-text edition cannot be dated 1930 or earlier: edition_year trap. Tarantella: PG #60487 (Verses 1916) first line not matched. Belloc died 1953: US edition only.
+
+james-elroy-flecker/to-a-poet-a-thousand-years-hence (gutenberg:3039), sidney-lanier (Marshes of Glynn, Chattahoochee; gutenberg:579), edgar-lee-masters (Lucinda Matlock, Anne Rutledge, Fiddler Jones; gutenberg:1280), ernest-dowson (Cynara, Vitae Summa Brevis; gutenberg:8497), w-h-davies/leisure, alfred-noyes (other)
+  reason: no title-page year in the PG file (3039 and 579 are 1990s etexts with only licence headers; 1280 and 8497 print no imprint year), so no named edition and edition_year: the build would refuse them. Spans were fine (Chattahoochee 52 lines to a footer "1877."). Davies: Foliage (PG #9323) is not the book of "Leisure" (Songs of Joy, 1911). Dowson: LiC or Wikisource scan of Verses (1896) would do.
+
+john-masefield/cargoes was imported (Selected Poems 1922); "The Highwayman" imported from Collected Poems vol. 1 (1913), Noyes's first printing was Blackwood's 1906.
+
+john-crowe-ransom (all four), robinson-jeffers (Shine, Perishing Republic; Hurt Hawks; To the Stone-Cutters), archibald-macleish (Ars Poetica; You, Andrew Marvell), jean-toomer (Georgia Dusk, November Cotton Flower, Portrait in Georgia), elinor-wylie (Wild Peaches; Let No Charitable Hope)
+  reason: Ransom, Jeffers, MacLeish: no PG book and no scan-backed Wikisource copy found (searches of 2026-12-13: first-line searches returned no quality-3 page of an edition up to 1930); Ransom's "Bells for John Whiteside's Daughter" and "Blue Girls" are revised texts (trap). Toomer's other poems and Wylie's Wild Peaches sit in multi-part layouts (Wild Peaches is five numbered sonnets); not pointed.
+
+marianne-moore (Poetry; The Fish; A Grave; Marriage), gertrude-stein (Tender Buttons; Susie Asado), mina-loy (Lunar Baedeker; Love Songs), w-h-auden (Poems 1930: The Watershed, Taller To-day, This lunar beauty)
+  reason: held as instructed. Typography untested for Moore (syllabic indents; 1921 text of "Poetry" vs later cuts), Stein and Loy; the 1930 Poems text of Auden was not found.
+
+amy-lawrence-lowell/lilacs, amy-lawrence-lowell/madonna-of-the-evening-flowers, charlotte-mew (all four leads)
+  reason: Lowell's Lilacs and Madonna are in books (Pictures of the Floating World, 1919) not on PG. Mew's The Farmer's Bride is PG #71305 (title page prints no year, no credit): not imported.
+
+Imported for the record (not held): see canon/imports/leads-new-poets.toml. Poems whose titles are the source's own first line (title_from) because the source gives no heading: Surrey, Behn ("Love Arm'd" is printed beside the poem), both Rochester pieces, Lowell's "Patterns" (indexed in the Home Book of Verse under that title).

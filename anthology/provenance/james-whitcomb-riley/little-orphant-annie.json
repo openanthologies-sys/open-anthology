@@ -55,7 +55,7 @@
      "witness": "an’",
      "copy_text": "An’ wash the cups and saucers up, an’ brush the crumbs away,",
      "witness_text": "An’ wash the cups an’ saucers up, an’ brush the crumbs away,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:board-an’-keep;->board an’-keep;",
@@ -65,7 +65,7 @@
      "witness": "board an’-keep;",
      "copy_text": "An’ make the fire, an’ bake the bread, an’ earn her board-an’-keep;",
      "witness_text": "An’ make the fire, an’ bake the bread, an’ earn her board an’-keep;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "41:an’->and",
@@ -75,7 +75,7 @@
      "witness": "and",
      "copy_text": "You better mind yer parents, an’ yer teachers fond an’ dear,",
      "witness_text": "You better mind yer parents, an’ yer teachers fond and dear,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -83,7 +83,53 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Little%20Orphant%20Annie%27s%20come%20to%20our%20house%20to%20stay%2C&end=Out%21&end_occurrence=4",
+   "difference": "2:and->an’",
+   "category": "variant",
+   "copy": "and",
+   "witness_reading": "an’",
+   "copy_text": "An’ wash the cups and saucers up, an’ brush the crumbs away,",
+   "witness_text": "An’ wash the cups an’ saucers up, an’ brush the crumbs away,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/92",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Little%20Orphant%20Annie%27s%20come%20to%20our%20house%20to%20stay%2C&end=Out%21&end_occurrence=4",
+   "difference": "4:board-an’-keep;->board an’-keep;",
+   "category": "variant",
+   "copy": "board-an’-keep;",
+   "witness_reading": "board an’-keep;",
+   "copy_text": "An’ make the fire, an’ bake the bread, an’ earn her board-an’-keep;",
+   "witness_text": "An’ make the fire, an’ bake the bread, an’ earn her board an’-keep;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/92",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Little%20Orphant%20Annie%27s%20come%20to%20our%20house%20to%20stay%2C&end=Out%21&end_occurrence=4",
+   "difference": "41:an’->and",
+   "category": "variant",
+   "copy": "an’",
+   "witness_reading": "and",
+   "copy_text": "You better mind yer parents, an’ yer teachers fond an’ dear,",
+   "witness_text": "You better mind yer parents, an’ yer teachers fond and dear,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Multiple, Poems That Every Child Should Know, ed. Mary Elizabeth Burt (New York, Grosset & Dunlap, 1904)",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/94",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

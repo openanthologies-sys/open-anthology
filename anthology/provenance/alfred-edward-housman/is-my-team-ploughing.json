@@ -1,0 +1,42 @@
+{
+ "poem": "alfred-edward-housman/is-my-team-ploughing",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:A Shropshire Lad/Is my team ploughing@14462104#start=%27Is%20my%20team%20ploughing%2C&end=Never%20ask%20me%20whose.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14462104&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "fefce6659d28fbf8fce975a70031a50b1ae771fc82c2c8a1047ffd73cae85581",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-edward-housman/is-my-team-ploughing.1.ws.html",
+  "source": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "edition": "A. E. Housman, A Shropshire Lad (New York, John Lane Company, 1906)",
+  "edition_year": 1906,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:A_Shropshire_lad_(IA_shropshirelad00hous).pdf&oldid=15555558 (Index page fields; scan of the title page linked there)",
+  "family": "ws:A Shropshire lad (IA shropshirelad00hous).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Is my team ploughing",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/52",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/53",
+   "Page:A Shropshire lad (IA shropshirelad00hous).pdf/54"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=A+Shropshire+Lad%2FIs+my+team+ploughing&oldid=14462104"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

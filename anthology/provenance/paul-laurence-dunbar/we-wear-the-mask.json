@@ -1,6 +1,6 @@
 {
  "poem": "paul-laurence-dunbar/we-wear-the-mask",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wspages:Lyrics of Lowly Life Dunbar (1896).djvu@193#start=WE%20wear%20the%20mask%20that%20grins%20and%20lies%2C&end=We%20wear%20the%20mask%21&title=WE%20WEAR%20THE%20MASK.",
   "format": "ws-html",
@@ -32,15 +32,15 @@
    "sha256": "89771d42cd18853c2cba92af47aac394152881d0c5ec500776e5c362122f7327",
    "excerpt": "sources/excerpts/paul-laurence-dunbar/we-wear-the-mask.2.pg.txt",
    "source": "pg:18338",
-   "edition": "THE COMPLETE POEMS OF PAUL LAURENCE DUNBAR WITH THE INTRODUCTION TO \"LYRICS OF LOWLY LIFE\" BY W. D. HOWELLS NEW YORK DODD, MEAD AND COMPANY 1922",
+   "edition": "Paul Laurence Dunbar, The Complete Poems of Paul Laurence Dunbar (1922)",
    "family": "pg:18338",
    "independent": true,
    "lines": [
     15,
     15
    ],
-   "identical_lines": 14,
-   "accidental_lines": 1,
+   "identical_lines": 15,
+   "accidental_lines": 0,
    "stanza_breaks_differ": false,
    "substantive": [],
    "agrees": true

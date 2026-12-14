@@ -1,0 +1,30 @@
+{
+ "poem": "isabella-valancy-crawford/the-canoe",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:6815#start=My%20masters%20twain%20made%20me%20a%20bed&end=As%20white%20locks%20of%20tall%20waterfalls.&title=THE%20CANOE.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/8/1/6815/6815.txt",
+  "sha256": "a2935818568b0dd3cd3d2c2b165f2640977a688dd9b2d83cf3febc4c2c53ffb7",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/isabella-valancy-crawford/the-canoe.1.pg.txt",
+  "source": "pg:6815",
+  "edition": "Isabella Valancy Crawford, Old Spookses' Pass, Malcolm's Katie, and Other Poems (Toronto, James Bain & Son, 1884)",
+  "edition_year": 1884,
+  "edition_evidence": "PG #6815 title page prints no year; the year from https://en.wikisource.org/wiki/Isabella_Valancy_Crawford_(1924)/Bibliography (Index:Isabella Valancy Crawford (1924) Makers of Canadian Literature.pdf): 'Toronto: James Bain & Son, 1884'",
+  "family": "pg:6815",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Vital Debroey, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team. This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions. HTML version by Al Haines.')",
+  "title": "The Canoe",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Vital Debroey, Juliet Sutherland, Charles Franks and the Online Distributed Proofreading Team. This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions. HTML version by Al Haines.')",
+  "not level 2: no independent witness"
+ ]
+}

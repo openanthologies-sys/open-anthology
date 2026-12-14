@@ -1,0 +1,35 @@
+{
+ "poem": "john-donne/hymn-to-god-my-god-in-my-sickness",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "se:john-donne_poetry#hymn-to-god-my-god-in-my-sickness?file=text%2Fdivine-poems.xhtml",
+  "format": "se-xml",
+  "url": "https://raw.githubusercontent.com/standardebooks/john-donne_poetry/master/src/epub/text/divine-poems.xhtml",
+  "sha256": "87ed28f23163d6722279dcec641d15a30592564850883d511815d605740d4a15",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/john-donne/hymn-to-god-my-god-in-my-sickness.1.se.xml",
+  "source": "se:john-donne_poetry",
+  "edition": "The Poems of John Donne, ed. Herbert J. C. Grierson, vol. 1 (Oxford, Clarendon Press, 1912)",
+  "edition_year": 1912,
+  "edition_evidence": "https://archive.org/details/poemsofjohndonne01donn_1 (title page; named in the SE content.opf dc:source)",
+  "family": "se:john-donne_poetry (Grierson 1912; probably shares a transcription with PG #48688)",
+  "proofread": "Standard Ebooks production (proofread against page scans)",
+  "title": "Hymn to God, My God, in My Sickness",
+  "title_source": "source heading",
+  "dc_source": [
+   "https://archive.org/details/poemsofjohndonne01donn_1",
+   "https://archive.org/details/poemswithelegie00chamgoog",
+   "https://archive.org/details/poemswithelegie01chamgoog"
+  ]
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Standard Ebooks production (proofread against page scans)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "poem": "ernest-dowson/vitae-summa-brevis",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:8497#start=They%20are%20not%20long%2C%20the%20weeping%20and%20the%20laughter.&end=Within%20a%20dream.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/8/4/9/8497/8497-0.txt",
+  "sha256": "31b58552b8f4e7f69e151b7390441da4a2da955f91ae85a7a98a242dcf7a8fed",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ernest-dowson/vitae-summa-brevis.1.pg.txt",
+  "source": "pg:8497",
+  "edition": "The Poems and Prose of Ernest Dowson, with a Memoir by Arthur Symons (New York, Modern Library, 1919; a 1922 reprint also exists)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #8497 title page (lines copied): THE POEMS AND PROSE / OF / ERNEST DOWSON / with a MEMOIR by ARTHUR SYMONS; the file prints no imprint year. Internet Archive catalog records of the same title: https://archive.org/details/poemsandproseofe00dowsuoft (New York: Modern Library, 1919) and https://archive.org/details/poemsproseoferne0000unse_j2c3 (1922): the latest is taken as the upper bound",
+  "family": "pg:8497",
+  "proofread": "Distributed Proofreaders (PG file credit: 'Produced by the Online Distributed Proofreading Team')",
+  "title": "Vitae summa brevis spem nos vetat incohare longam",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credit: 'Produced by the Online Distributed Proofreading Team')",
+  "not level 2: no independent witness"
+ ]
+}

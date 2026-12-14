@@ -1,0 +1,51 @@
+{
+ "poem": "paul-laurence-dunbar/a-negro-love-song",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:18338#start=Seen%20my%20lady%20home%20las%27%20night%2C&end=Jump%20back%2C%20honey%2C%20jump%20back.&end_occurrence=9&title=A%20NEGRO%20LOVE%20SONG",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/8/3/3/18338/18338-8.txt",
+  "sha256": "89771d42cd18853c2cba92af47aac394152881d0c5ec500776e5c362122f7327",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/paul-laurence-dunbar/a-negro-love-song.1.pg.txt",
+  "source": "pg:18338",
+  "edition": "Paul Laurence Dunbar, The Complete Poems of Paul Laurence Dunbar (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #18338 transcribed title page (lines copied): THE COMPLETE POEMS / OF / PAUL LAURENCE DUNBAR / WITH THE INTRODUCTION TO / \"LYRICS OF LOWLY LIFE\" / BY / W. D. HOWELLS / NEW YORK / DODD, MEAD AND COMPANY / 1922",
+  "family": "pg:18338",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "A Negro Love Song",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=Seen%20my%20lady%20home%20las%27%20night%2C&end=%5BFootnote%201%3A%20Copyright%20by%20Dodd%2C%20Mead%20%26%20Company.%5D",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/paul-laurence-dunbar/a-negro-love-song.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 23,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Leonard Johnson and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "level 2: agrees with pg:11986"
+ ]
+}

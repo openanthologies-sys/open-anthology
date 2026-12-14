@@ -1,0 +1,78 @@
+{
+ "poem": "ezra-pound/the-coming-of-war-actaeon",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:55564#start=An%20image%20of%20Lethe%2C&end=The%20silent%20cort%C3%A8ge.&title=The%20Coming%20of%20War%3A%20Actaeon",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/5/5/6/55564/55564-0.txt",
+  "sha256": "9c4a85d159aed91456d3646524c6aa3e552b9d9106cdb600c103a681f4dab3f0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ezra-pound/the-coming-of-war-actaeon.1.pg.txt",
+  "source": "pg:55564",
+  "edition": "Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #55564 transcribed title page (lines copied): LUSTRA OF EZRA POUND / [Illustration: / _From photo portrait by Alvin Langdon Coburn._ / EZRA POUND.] / LUSTRA / OF / EZRA POUND / _Definition_--“LUSTRUM: an offering for the sins of the whole / people, made by the censors at the expiration of their / five years of office.”",
+  "family": "pg:55564",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "title": "The Coming of War: Actaeon",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=An%20image%20of%20Lethe%2C&end=The%20silent%20cort%C3%A8ge.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/ezra-pound/the-coming-of-war-actaeon.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    20,
+    20
+   ],
+   "identical_lines": 19,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "19:Hosts->Host",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "Hosts",
+     "witness": "Host",
+     "copy_text": "Hosts of an ancient people,",
+     "witness_text": "Host of an ancient people,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=An%20image%20of%20Lethe%2C&end=The%20silent%20cort%C3%A8ge.",
+   "difference": "19:Hosts->Host",
+   "category": "variant",
+   "copy": "Hosts",
+   "witness_reading": "Host",
+   "copy_text": "Hosts of an ancient people,",
+   "witness_text": "Host of an ancient people,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

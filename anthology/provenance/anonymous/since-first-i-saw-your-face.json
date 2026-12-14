@@ -1,0 +1,51 @@
+{
+ "poem": "anonymous/since-first-i-saw-your-face",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:27129#start=Since%20first%20I%20saw%20your%20face%20I%20resolved%20to%20honour%20and%20renown%20ye%2C&end=There%2C%20O%20there%21%20where%27er%20I%20go%20I%27ll%20leave%20my%20heart%20behind%20me.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/7/1/2/27129/27129-8.txt",
+  "sha256": "49b490b391d7c79b10dcda26db8907c0bf7634a4f267f8738478705b4f528d7f",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/since-first-i-saw-your-face.1.pg.txt",
+  "source": "pg:27129",
+  "edition": "A. H. Bullen, Lyrics from the Song-Books of the Elizabethan Age (London, John C. Nimmo, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "PG #27129 transcribed title page (line copied): 1887.",
+  "family": "pg:27129",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Bethanne M. Simms, Nigel Blower and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "Since First I saw your Face",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Since%20first%20I%20saw%20your%20face%20I%20resolved%20to%20honour%20and%20renown%20ye%3B&end=There%2C%20O%20there%21%20where%E2%80%99er%20I%20go%20I%E2%80%99ll%20leave%20my%20heart%20behind%20me%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/anonymous/since-first-i-saw-your-face.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 0,
+   "accidental_lines": 12,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Bethanne M. Simms, Nigel Blower and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "level 2: agrees with pg:66619"
+ ]
+}

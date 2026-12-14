@@ -38,9 +38,9 @@ from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 
-from .normalize import EPUB_NS, XHTML_NS, typography, word_chars
+from .normalize import EPUB_NS, XHTML_NS, opening_caps, typography, word_chars
 
-VERSION = "1"
+VERSION = "2"
 
 KINDS = ("p", "h", "quote", "verse", "list", "break", "note")
 
@@ -763,9 +763,25 @@ def parse(excerpt: str, fmt: str, **options) -> list[Block]:
     """``options``: ``drop_refs`` (pg-text) removes note references whose notes are not in the excerpt."""
     if fmt not in PARSERS:
         raise ValueError(f"unknown prose excerpt format {fmt!r}")
-    if fmt == "pg-text":
-        return parse_pg_prose(excerpt, **options)
-    return PARSERS[fmt](excerpt)
+    blocks = parse_pg_prose(excerpt, **options) if fmt == "pg-text" else PARSERS[fmt](excerpt)
+    return _whole_work(blocks)
+
+
+# Project Gutenberg sets a superscript in braces: "the 8{th} century", "II{me} Partie"
+_SUPERSCRIPT = re.compile(r"(?<=[0-9IVXLCivxlc])\{(th|st|nd|rd|d|me|er|e|re|o|a)\}")
+
+
+def _whole_work(blocks: list[Block]) -> list[Block]:
+    """Passes over the whole work: superscript braces dropped, and the first paragraph's opening
+    word read in sentence case when the edition sets it in capitals (Bacon's "STUDIES serve")."""
+    for b in blocks:
+        b.text = _SUPERSCRIPT.sub(r"\1", b.text)
+        b.lines = [(ind, _SUPERSCRIPT.sub(r"\1", t)) for ind, t in b.lines]
+    first = next((b for b in blocks if b.kind not in ("h", "note", "break")), None)
+    # a speaker set in capitals ("READER: Now you will...", Hind Swaraj) is a label, kept as printed
+    if first is not None and first.kind == "p" and not re.match(r"\W*[A-Z][A-Z\-]+:", first.text):
+        first.text = opening_caps(first.text)
+    return blocks
 
 
 def normalize(excerpt: str, fmt: str, **options) -> str:

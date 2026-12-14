@@ -1,0 +1,203 @@
+{
+ "poem": "claude-mckay/flame-heart",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:64989#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%E2%80%99s%20red%20in%20warm%20December.&title=FLAME-HEART",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/4/9/8/64989/64989-0.txt",
+  "sha256": "b569ed2b429b7481ca64657dd0abe5afcc500d45d389ecb410b5194bfe10f1b1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/claude-mckay/flame-heart.1.pg.txt",
+  "source": "pg:64989",
+  "edition": "Claude McKay and Max Eastman, Harlem shadows (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #64989 transcribed title page (lines copied): HARLEM SHADOWS / THE POEMS OF / CLAUDE McKAY / WITH AN INTRODUCTION BY / MAX EASTMAN / [Illustration] / NEW YORK / HARCOURT, BRACE AND COMPANY / COPYRIGHT, 1922, BY / HARCOURT, BRACE AND COMPANY, INC.",
+  "family": "pg:64989",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "title": "Flame-heart",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/1/9/8/11986/11986-0.txt",
+   "sha256": "33d9b7f9debfdf74cd40fe926657f5674a1b685d04d285b54b20497f76a68428",
+   "excerpt": "sources/excerpts/claude-mckay/flame-heart.2.pg.txt",
+   "source": "pg:11986",
+   "edition": "The Book of American Negro Poetry, ed. James Weldon Johnson (1922)",
+   "family": "pg:11986",
+   "independent": true,
+   "lines": [
+    30,
+    30
+   ],
+   "identical_lines": 14,
+   "accidental_lines": 11,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:I have forgot->Forgotten is",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "I have forgot",
+     "witness": "Forgotten is",
+     "copy_text": "I have forgot the special, startling season",
+     "witness_text": "Forgotten is the special, startling season",
+     "status": "drafted"
+    },
+    {
+     "key": "6:the pimento’s->some beloved tree’s",
+     "copy_line": 6,
+     "witness_line": 6,
+     "copy": "the pimento’s",
+     "witness": "some beloved tree’s",
+     "copy_text": "Of the pimento’s flowering and fruiting;",
+     "witness_text": "Of some beloved tree’s flowering and fruiting,",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->I",
+     "copy_line": null,
+     "witness_line": 12,
+     "copy": "",
+     "witness": "I",
+     "copy_text": "But cannot recollect the high days when",
+     "witness_text": "But I cannot bring back to mind just when",
+     "status": "drafted"
+    },
+    {
+     "key": "12:recollect the high days->bring back to mind just",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "recollect the high days",
+     "witness": "bring back to mind just",
+     "copy_text": "But cannot recollect the high days when",
+     "witness_text": "But I cannot bring back to mind just when",
+     "status": "drafted"
+    },
+    {
+     "key": "17:by-road->bye road",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "by-road",
+     "witness": "bye road",
+     "copy_text": "The yellow by-road mazing from the main,",
+     "witness_text": "The yellow bye road mazing from the main,",
+     "status": "drafted"
+    },
+    {
+     "key": "21:of->o’",
+     "copy_line": 21,
+     "witness_line": 21,
+     "copy": "of",
+     "witness": "o’",
+     "copy_text": "What weeks, what months, what time of the mild year",
+     "witness_text": "What weeks, what months, what time o’ the mild year",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "5:I have forgot->Forgotten is",
+   "category": "variant",
+   "copy": "I have forgot",
+   "witness_reading": "Forgotten is",
+   "copy_text": "I have forgot the special, startling season",
+   "witness_text": "Forgotten is the special, startling season",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "6:the pimento’s->some beloved tree’s",
+   "category": "variant",
+   "copy": "the pimento’s",
+   "witness_reading": "some beloved tree’s",
+   "copy_text": "Of the pimento’s flowering and fruiting;",
+   "witness_text": "Of some beloved tree’s flowering and fruiting,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "None:->I",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "I",
+   "copy_text": "But cannot recollect the high days when",
+   "witness_text": "But I cannot bring back to mind just when",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "12:recollect the high days->bring back to mind just",
+   "category": "variant",
+   "copy": "recollect the high days",
+   "witness_reading": "bring back to mind just",
+   "copy_text": "But cannot recollect the high days when",
+   "witness_text": "But I cannot bring back to mind just when",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "17:by-road->bye road",
+   "category": "variant",
+   "copy": "by-road",
+   "witness_reading": "bye road",
+   "copy_text": "The yellow by-road mazing from the main,",
+   "witness_text": "The yellow bye road mazing from the main,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:11986#start=So%20much%20have%20I%20forgotten%20in%20ten%20years%2C&end=Beneath%20the%20poinsettia%27s%20red%20in%20warm%20December.",
+   "difference": "21:of->o’",
+   "category": "variant",
+   "copy": "of",
+   "witness_reading": "o’",
+   "copy_text": "What weeks, what months, what time of the mild year",
+   "witness_text": "What weeks, what months, what time o’ the mild year",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Claude McKay and Max Eastman, Harlem shadows (1922)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at https://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/64989-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

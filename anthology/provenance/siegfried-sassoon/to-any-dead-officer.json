@@ -1,0 +1,152 @@
+{
+ "poem": "siegfried-sassoon/to-any-dead-officer",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:14757#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=It%27s%20night%2C%20and%20then%20it%27s%20not%20worth%20while%20to%20wake%21%29&title=TO%20ANY%20DEAD%20OFFICER",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/7/5/14757/14757-0.txt",
+  "sha256": "a8595dc2c6da1fec58a448bd2637e3cd4e95103319300e06b9b5474d74a6c8ee",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/siegfried-sassoon/to-any-dead-officer.1.pg.txt",
+  "source": "pg:14757",
+  "edition": "Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+  "edition_year": 1919,
+  "edition_evidence": "PG #14757 transcribed title page (lines copied): THE WAR POEMS OF SIEGFRIED SASSOON / 1919 / LONDON: WILLIAM HEINEMANN / Dans la trêve désolée de cette matinée, ces hommes qui avaient été / tenaillés par la fatigue, fouettés par la pluie, bouleversés par toute / une nuit de tonnerre, ces rescapés des volcans et de l'inondation / entrevoyaient à quel point la guerre, aussi hideuse au moral qu'au / physique, non seulement viole le bon sens, avilit",
+  "family": "pg:14757",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "title": "To Any Dead Officer",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:8930#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=I%20wish%20they%27d%20killed%20you%20in%20a%20decent%20show.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/8/9/3/8930/8930-8.txt",
+   "sha256": "d4ba7111b1d0d14080d5bce429724bd796f330562b6182cd0bbb88e4f284dab3",
+   "excerpt": "sources/excerpts/siegfried-sassoon/to-any-dead-officer.2.pg.txt",
+   "source": "pg:8930",
+   "edition": "",
+   "family": "pg:8930",
+   "independent": true,
+   "lines": [
+    32,
+    41
+   ],
+   "identical_lines": 29,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:plain;->pain;",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "plain;",
+     "witness": "pain;",
+     "copy_text": "For when I shut my eyes your face shows plain;",
+     "witness_text": "For when I shut my eyes your face shows pain;",
+     "status": "accepted"
+    },
+    {
+     "key": "None:->Good-bye, old lad! Remember me to God, And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+     "copy_line": null,
+     "witness_line": 34,
+     "copy": "",
+     "witness": "Good-bye, old lad! Remember me to God, And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+     "copy_text": "It’s night, and then it’s not worth while to wake!)",
+     "witness_text": "Good-bye, old lad! Remember me to God,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:45199#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=I%20wish%20they%27d%20killed%20you%20in%20a%20decent%20show.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/5/1/9/45199/45199-0.txt",
+   "sha256": "729ba39a26cdd0ac61499c7bc365b1df5447d50dd7788102d929c616eace0dd1",
+   "excerpt": "sources/excerpts/siegfried-sassoon/to-any-dead-officer.3.pg.txt",
+   "source": "pg:45199",
+   "edition": "",
+   "family": "pg:45199",
+   "independent": true,
+   "lines": [
+    32,
+    41
+   ],
+   "identical_lines": 30,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "None:->Good-bye, old lad! Remember me to God,. And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+     "copy_line": null,
+     "witness_line": 34,
+     "copy": "",
+     "witness": "Good-bye, old lad! Remember me to God,. And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+     "copy_text": "It’s night, and then it’s not worth while to wake!)",
+     "witness_text": "Good-bye, old lad! Remember me to God,.",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:8930#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=I%20wish%20they%27d%20killed%20you%20in%20a%20decent%20show.",
+   "difference": "5:plain;->pain;",
+   "category": "supported",
+   "copy": "plain;",
+   "witness_reading": "pain;",
+   "copy_text": "For when I shut my eyes your face shows plain;",
+   "witness_text": "For when I shut my eyes your face shows pain;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:45199",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:8930#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=I%20wish%20they%27d%20killed%20you%20in%20a%20decent%20show.",
+   "difference": "None:->Good-bye, old lad! Remember me to God, And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Good-bye, old lad! Remember me to God, And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+   "copy_text": "It’s night, and then it’s not worth while to wake!)",
+   "witness_text": "Good-bye, old lad! Remember me to God,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:45199#start=Well%2C%20how%20are%20things%20in%20Heaven%3F%20I%20wish%20you%27d%20say%2C&end=I%20wish%20they%27d%20killed%20you%20in%20a%20decent%20show.",
+   "difference": "None:->Good-bye, old lad! Remember me to God,. And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Good-bye, old lad! Remember me to God,. And tell Him that our Politicians swear They won’t give in till Prussian Rule’s been trod Under the Heel of England Are you there? Yes and the War won’t end for at least two years; But we’ve got stacks of men I’m blind with tears, Staring into the dark. Cheero! I wish they’d killed you in a decent show.",
+   "copy_text": "It’s night, and then it’s not worth while to wake!)",
+   "witness_text": "Good-bye, old lad! Remember me to God,.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Siegfried Sassoon, The War Poems of Siegfried Sassoon (1919)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Ted Garvin, Linda Cantoni, and the PG Online Distributed Proofreading Team. [credit in the superseded file old/14757-8.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

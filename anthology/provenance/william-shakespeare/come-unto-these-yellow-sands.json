@@ -1,0 +1,189 @@
+{
+ "poem": "william-shakespeare/come-unto-these-yellow-sands",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Tempest (1918) Yale/Text/Act I@16523871#start=%27Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow.%27",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=16523871&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "5211e1dc7d8f207fedc6908fecd5eb0058241dc14b4a56cc7e76e51beabf51d1",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-shakespeare/come-unto-these-yellow-sands.1.ws.html",
+  "source": "ws:Tempest (1918) Yale.djvu",
+  "edition": "William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Tempest_(1918)_Yale.djvu&oldid=14331630 (Index page fields: Publisher, Address, Year)",
+  "family": "ws:Tempest (1918) Yale.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Come unto these yellow sands",
+  "title_source": "editor",
+  "outside_span": {
+   "before": 0,
+   "after": 9
+  },
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Tempest (1918) Yale.djvu/30"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Tempest+%281918%29+Yale%2FText%2FAct+I&oldid=16523871"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/william-shakespeare/come-unto-these-yellow-sands.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    13,
+    13
+   ],
+   "identical_lines": 3,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "3:Curtsied->Court’sied",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "Curtsied",
+     "witness": "Court’sied",
+     "copy_text": "Curtsied when you have, and kiss’d",
+     "witness_text": "Court’sied when you have, and kiss’d,—",
+     "status": "drafted"
+    },
+    {
+     "key": "8:Burthen dispersedly:->",
+     "copy_line": 8,
+     "witness_line": null,
+     "copy": "Burthen dispersedly:",
+     "witness": "",
+     "copy_text": "_Burthen dispersedly:_ ‘Bow, wow.’",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "9:Ari->",
+     "copy_line": 9,
+     "witness_line": null,
+     "copy": "Ari",
+     "witness": "",
+     "copy_text": "_Ari_. ‘The watch-dogs bark:’",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "10:Burthen dispersedly:->",
+     "copy_line": 10,
+     "witness_line": null,
+     "copy": "Burthen dispersedly:",
+     "witness": "",
+     "copy_text": "_Burthen dispersedly:_ ‘Bow, wow.’",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "11:Ari->",
+     "copy_line": 11,
+     "witness_line": null,
+     "copy": "Ari",
+     "witness": "",
+     "copy_text": "_Ari_. ‘Hark, hark! I hear",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "difference": "3:Curtsied->Court’sied",
+   "category": "version",
+   "copy": "Curtsied",
+   "witness_reading": "Court’sied",
+   "copy_text": "Curtsied when you have, and kiss’d",
+   "witness_text": "Court’sied when you have, and kiss’d,—",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 13 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "difference": "8:Burthen dispersedly:->",
+   "category": "version",
+   "copy": "Burthen dispersedly:",
+   "witness_reading": "",
+   "copy_text": "_Burthen dispersedly:_ ‘Bow, wow.’",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 13 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "difference": "9:Ari->",
+   "category": "version",
+   "copy": "Ari",
+   "witness_reading": "",
+   "copy_text": "_Ari_. ‘The watch-dogs bark:’",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 13 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "difference": "10:Burthen dispersedly:->",
+   "category": "version",
+   "copy": "Burthen dispersedly:",
+   "witness_reading": "",
+   "copy_text": "_Burthen dispersedly:_ ‘Bow, wow.’",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 13 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=Come%20unto%20these%20yellow%20sands%2C&end=Cry%2C%20Cock-a-diddle-dow%21",
+   "difference": "11:Ari->",
+   "category": "version",
+   "copy": "Ari",
+   "witness_reading": "",
+   "copy_text": "_Ari_. ‘Hark, hark! I hear",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 4 of 13 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ATempest_%281918%29_Yale.djvu/30",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

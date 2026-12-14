@@ -44,7 +44,7 @@
      "witness": "in",
      "copy_text": "And quench its speed i’ the slushy sand.",
      "witness_text": "And quench its speed in the slushy sand.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:spurt->spirt",
@@ -54,7 +54,7 @@
      "witness": "spirt",
      "copy_text": "And blue spurt of a lighted match,",
      "witness_text": "And blue spirt of a lighted match,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:thro’->through",
@@ -64,7 +64,7 @@
      "witness": "through",
      "copy_text": "And a voice less loud, thro’ its joys and fears,",
      "witness_text": "And a voice less loud, through its joys and fears,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -72,7 +72,53 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=The%20gray%20sea%20and%20the%20long%20black%20land%3B&end=Than%20the%20two%20hearts%20beating%20each%20to%20each%21",
+   "difference": "6:i’->in",
+   "category": "variant",
+   "copy": "i’",
+   "witness_reading": "in",
+   "copy_text": "And quench its speed i’ the slushy sand.",
+   "witness_text": "And quench its speed in the slushy sand.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20gray%20sea%20and%20the%20long%20black%20land%3B&end=Than%20the%20two%20hearts%20beating%20each%20to%20each%21",
+   "difference": "10:spurt->spirt",
+   "category": "variant",
+   "copy": "spurt",
+   "witness_reading": "spirt",
+   "copy_text": "And blue spurt of a lighted match,",
+   "witness_text": "And blue spirt of a lighted match,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=The%20gray%20sea%20and%20the%20long%20black%20land%3B&end=Than%20the%20two%20hearts%20beating%20each%20to%20each%21",
+   "difference": "11:thro’->through",
+   "category": "variant",
+   "copy": "thro’",
+   "witness_reading": "through",
+   "copy_text": "And a voice less loud, thro’ its joys and fears,",
+   "witness_text": "And a voice less loud, through its joys and fears,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

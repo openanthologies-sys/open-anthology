@@ -44,7 +44,7 @@
      "witness": "Through",
      "copy_text": "Thro’ richest purple to the view",
      "witness_text": "Through richest purple, to the view",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "36:Fav’rite->favourite",
@@ -54,7 +54,7 @@
      "witness": "favourite",
      "copy_text": "A Fav’rite has no friend!",
      "witness_text": "A favourite has no friend!",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -85,7 +85,7 @@
      "witness": "Through",
      "copy_text": "Thro’ richest purple to the view",
      "witness_text": "Through richest purple to the view",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:Presumptuous->Presumptous",
@@ -95,7 +95,7 @@
      "witness": "Presumptous",
      "copy_text": "Presumptuous Maid! with looks intent",
      "witness_text": "Presumptous Maid! with looks intent",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "36:Fav’rite->Favorite",
@@ -105,7 +105,7 @@
      "witness": "Favorite",
      "copy_text": "A Fav’rite has no friend!",
      "witness_text": "A Favorite has no friend!",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -113,7 +113,92 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=%27Twas%20on%20a%20lofty%20vase%27s%20side&end=Nor%20all%20that%20glisters%2C%20gold%21&occurrence=1",
+   "difference": "17:Thro’->Through",
+   "category": "check-scan",
+   "copy": "Thro’",
+   "witness_reading": "Through",
+   "copy_text": "Thro’ richest purple to the view",
+   "witness_text": "Through richest purple, to the view",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=%27Twas%20on%20a%20lofty%20vase%27s%20side&end=Nor%20all%20that%20glisters%2C%20gold%21&occurrence=1",
+   "difference": "36:Fav’rite->favourite",
+   "category": "spelling",
+   "copy": "Fav’rite",
+   "witness_reading": "favourite",
+   "copy_text": "A Fav’rite has no friend!",
+   "witness_text": "A favourite has no friend!",
+   "proposal": "copy",
+   "reason": "spelling only: 'Fav’rite' in the copy-text edition, 'favourite' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2622#start=%27Twas%20on%20a%20lofty%20vase%27s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold.",
+   "difference": "17:Thro’->Through",
+   "category": "check-scan",
+   "copy": "Thro’",
+   "witness_reading": "Through",
+   "copy_text": "Thro’ richest purple to the view",
+   "witness_text": "Through richest purple to the view",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2622#start=%27Twas%20on%20a%20lofty%20vase%27s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold.",
+   "difference": "25:Presumptuous->Presumptous",
+   "category": "supported",
+   "copy": "Presumptuous",
+   "witness_reading": "Presumptous",
+   "copy_text": "Presumptuous Maid! with looks intent",
+   "witness_text": "Presumptous Maid! with looks intent",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2622#start=%27Twas%20on%20a%20lofty%20vase%27s%20side%2C&end=Nor%20all%20that%20glisters%2C%20gold.",
+   "difference": "36:Fav’rite->Favorite",
+   "category": "spelling",
+   "copy": "Fav’rite",
+   "witness_reading": "Favorite",
+   "copy_text": "A Fav’rite has no friend!",
+   "witness_text": "A Favorite has no friend!",
+   "proposal": "copy",
+   "reason": "spelling only: 'Fav’rite' in the copy-text edition, 'Favorite' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

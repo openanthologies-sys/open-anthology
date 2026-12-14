@@ -28,7 +28,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from . import collate as C
-from .extract import Excerpt, ExtractError, extract, pg_body, pg_find_first_line, ws_quality
+from .extract import Excerpt, ExtractError, _refrain_window, extract, pg_body, pg_find_first_line, ws_quality
 from .fetch import REPO, FetchError, Fetcher, Locator, parse_locator, pg_text
 from .normalize import VERSION as NORMALIZER_VERSION
 from .normalize import apply_emendations, clean_title, normalize, parse, word_chars
@@ -163,7 +163,10 @@ def resolve_pg_witness(fetcher: Fetcher, num: str, copy_body: str, first: str | 
             if blank >= 2 and got >= target:
                 break
             continue
-        if k > s and (_GLOSS.search(line) or (blank >= 2 and _HEADING.match(line))):
+        if k > s and _GLOSS.search(line):
+            blank = 0  # a page-foot gloss inside the poem (OBEV): pass over it, the verse goes on
+            continue
+        if k > s and blank >= 2 and _HEADING.match(line):
             break
         if k > s and blank >= 2 and len(line) - len(line.lstrip()) < base:
             break
@@ -180,9 +183,10 @@ def resolve_pg_witness(fetcher: Fetcher, num: str, copy_body: str, first: str | 
     exact = [i for i, l in enumerate(L) if " ".join(l.split()) == " ".join(start_text.split())]
     if len(exact) > 1:
         params["occurrence"] = str(exact.index(s) + 1)
-    ends = [i for i in range(s, last + 1) if " ".join(L[i].split()) == " ".join(end_text.split())]
-    if len(ends) > 1:  # the last line is a refrain
-        params["end_occurrence"] = str(len(ends))
+    ends = [i for i in range(s, len(L)) if " ".join(L[i].split()) == " ".join(end_text.split())]
+    near = [i for i in ends if i - ends[0] <= _refrain_window(ends[0] - s)]
+    if len(near) > 1:  # the last line is a refrain, or recurs soon after: say which one
+        params["end_occurrence"] = str(ends.index(last) + 1)
     return Locator("gutenberg", str(num), "", params)
 
 
@@ -235,8 +239,12 @@ def _write(path: Path, text: str) -> None:
 
 
 def witness_record(copy_body: str, ex: Excerpt, info: dict, copy_family: str, path: Path,
-                   adjudications: list[dict]) -> dict:
+                   adjudications: list[dict], excerpt: bool = False) -> dict:
     body = normalize(ex.text, ex.fmt)
+    # a witness cut by its own anchors agrees with a copy-text cut the same way (limitations A3):
+    # verse next to its span, when the poem is not a declared excerpt, keeps it from counting
+    out = ex.meta.get("outside") or {}
+    cut = {k: len(v) for k, v in out.items() if v} if not excerpt else {}
     col = C.collate(copy_body, body)
     accepted = {a["difference"] for a in adjudications if a.get("witness") == ex.locator and a.get("accepted")}
     drafted = {a["difference"] for a in adjudications if a.get("witness") == ex.locator}
@@ -272,7 +280,8 @@ def witness_record(copy_body: str, ex: Excerpt, info: dict, copy_family: str, pa
         "accidental_lines": col.accidental,
         "stanza_breaks_differ": col.stanza_breaks_differ,
         "substantive": diffs,
-        "agrees": all(d["status"] == "accepted" for d in diffs),
+        **({"span_cut": cut} if cut else {}),
+        "agrees": all(d["status"] == "accepted" for d in diffs) and not cut,
     }
 
 
@@ -316,6 +325,25 @@ def compute_level(prov: dict) -> tuple[int, list[str]]:
     return level, why
 
 
+def check_span(ex: Excerpt, meta: dict) -> None:
+    """A copy-text span must hold the whole poem (pipeline-limitations A1, A2): verse in the same
+    run just before the start or just after the end means the anchors cut the poem. That is an
+    error unless the poem is a declared excerpt (``excerpt_of``) or the batch entry says why the
+    neighbouring lines are not part of the poem (``span_ok``, e.g. an epigraph or a gloss)."""
+    out = ex.meta.get("outside") or {}
+    before, after = out.get("before") or [], out.get("after") or []
+    if (before or after) and not meta.get("excerpt_of") and not meta.get("span_ok"):
+        bits = []
+        if before:
+            bits.append(f"{len(before)} verse line(s) just before the start (nearest: {before[-1]!r})")
+        if after:
+            bits.append(f"{len(after)} verse line(s) just after the end (nearest: {after[0]!r})")
+        sug = ex.meta.get("suggested_locator")
+        raise ImportError_(f"{ex.locator}: span cuts the poem: " + "; ".join(bits)
+                           + ". Fix the anchors (occurrence, end_occurrence), or set excerpt_of or span_ok"
+                           + (f". The whole run of verse is {sug}" if sug else ""))
+
+
 def import_poem(
     copy_locator: str,
     poet: str,
@@ -330,6 +358,7 @@ def import_poem(
 ) -> Paths:
     editions = load_editions() if editions is None else editions
     ex = extract(copy_locator, fetcher)
+    check_span(ex, extra_meta or {})
     info = source_info(ex, editions)
     body = normalize(ex.text, ex.fmt)
     lines, _ = C.verse_lines(body)
@@ -376,7 +405,8 @@ def import_poem(
             continue
         pw = paths.excerpt(n, wex.fmt)
         _write(pw, wex.text)
-        wit.append(witness_record(final, wex, source_info(wex, editions), info["family"], pw, adjudications))
+        wit.append(witness_record(final, wex, source_info(wex, editions), info["family"], pw, adjudications,
+                                  excerpt=bool((extra_meta or {}).get("excerpt_of"))))
 
     prov = {
         "poem": f"{poet}/{paths.slug}",
@@ -396,6 +426,8 @@ def import_poem(
             "proofread": proofread_reason(ex, info),
             "title": title,
             "title_source": title_source,
+            **({"outside_span": {k: len(v) for k, v in ex.meta["outside"].items()}}
+               if any((ex.meta.get("outside") or {}).values()) else {}),
             **({"page_qualities": ex.meta.get("page_qualities"), "scan_pages": ex.meta.get("scan_pages"),
                 "page_url": ex.meta.get("url")} if ex.fmt == "ws-html" else {}),
             **({"dc_source": ex.meta.get("dc_source")} if ex.fmt == "se-xml" else {}),
@@ -482,7 +514,7 @@ def relevel_offline(poem_path: Path) -> tuple[int, int, dict]:
         col = C.collate(body, normalize(wtext, w["format"]))
         accepted = {a["difference"] for a in prov.get("adjudications", [])
                     if a.get("witness") == w["locator"] and a.get("accepted")}
-        w["agrees"] = all(d.key() in accepted for d in col.substantive)
+        w["agrees"] = all(d.key() in accepted for d in col.substantive) and not w.get("span_cut")
     level, _ = compute_level(fresh)
     return prov["level"], level, prov
 
@@ -491,7 +523,7 @@ def relevel_offline(poem_path: Path) -> tuple[int, int, dict]:
 
 META_KEYS = ("published", "pub_evidence", "wikidata", "work_id", "tier", "forms", "themes", "collection", "title_evidence",
              "basis_published", "basis_editor_died", "order", "excerpt_of", "first_line_number",
-             "excerpt_evidence")
+             "excerpt_evidence", "span_ok")
 
 
 def import_batch(path: Path, fetcher: Fetcher, only: list[str] = ()) -> int:

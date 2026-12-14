@@ -1,0 +1,51 @@
+{
+ "poem": "william-morris/praise-of-my-lady",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22650#start=My%20lady%20seems%20of%20ivory&end=_Beata%20mea%20Domina%21_&end_occurrence=18&title=PRAISE%20OF%20MY%20LADY",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/6/5/22650/22650-8.txt",
+  "sha256": "fe3a1c36e088a84e022cf402a6066962a9ad488a1ee8c31eb6d5ea6d493239ba",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-morris/praise-of-my-lady.1.pg.txt",
+  "source": "pg:22650",
+  "edition": "William Morris, The Defence of Guenevere and Other Poems (1908)",
+  "edition_year": 1908,
+  "edition_evidence": "PG #22650 transcribed title page (lines copied): Produced by Thierry Alberto, Stephen Blundell and the / 1908",
+  "family": "pg:22650",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "title": "Praise of My Lady",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=My%20lady%20seems%20of%20ivory&end=Beata%20mea%20Domina%21&end_occurrence=22",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/william-morris/praise-of-my-lady.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    88,
+    88
+   ],
+   "identical_lines": 80,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, Stephen Blundell and the Online Distributed Proofreading Team at https://www.pgdp.net')",
+  "level 2: agrees with pg:2620"
+ ]
+}

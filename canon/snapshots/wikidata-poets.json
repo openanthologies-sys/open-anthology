@@ -11,6 +11,30 @@
   "enwiki": "A. A. Milne",
   "wikisource": "Author:Alan Alexander Milne"
  },
+ "adelaide-anne-procter": {
+  "name": "Adelaide Anne Procter",
+  "sort_name": "Procter, Adelaide Anne",
+  "born": 1825,
+  "died": 1864,
+  "wikidata": "Q4681673",
+  "description": "English poet and philanthropist (1825–1864)",
+  "birthplace": "Bloomsbury",
+  "deathplace": "London",
+  "enwiki": "Adelaide Anne Procter",
+  "wikisource": "Author:Adelaide Anne Procter"
+ },
+ "alan-seeger": {
+  "name": "Alan Seeger",
+  "sort_name": "Seeger, Alan",
+  "born": 1888,
+  "died": 1916,
+  "wikidata": "Q1849302",
+  "description": "American poet and soldier (1888-1916)",
+  "birthplace": "New York City",
+  "deathplace": "Belloy-en-Santerre",
+  "enwiki": "Alan Seeger",
+  "wikisource": "Author:Alan Seeger"
+ },
  "alexander-pope": {
   "name": "Alexander Pope",
   "sort_name": "Pope, Alexander",
@@ -47,6 +71,18 @@
   "enwiki": "Alfred Kreymborg",
   "wikisource": "Author:Alfred Francis Kreymborg"
  },
+ "alfred-noyes": {
+  "name": "Alfred Noyes",
+  "sort_name": "Noyes, Alfred",
+  "born": 1880,
+  "died": 1958,
+  "wikidata": "Q1390604",
+  "description": "English poet (1880–1958)",
+  "birthplace": "Wolverhampton",
+  "deathplace": "Ventnor",
+  "enwiki": "Alfred Noyes",
+  "wikisource": "Author:Alfred Noyes"
+ },
  "alfred-tennyson": {
   "name": "Alfred Tennyson",
   "sort_name": "Tennyson, Alfred",
@@ -70,6 +106,54 @@
   "deathplace": "Putney",
   "enwiki": "Algernon Charles Swinburne",
   "wikisource": "Author:Algernon Charles Swinburne"
+ },
+ "alice-dunbar-nelson": {
+  "name": "Alice Dunbar Nelson",
+  "sort_name": "Nelson, Alice Dunbar",
+  "born": 1875,
+  "died": 1935,
+  "wikidata": "Q3611679",
+  "description": "American writer, activist (1875-1935)",
+  "birthplace": "New Orleans",
+  "deathplace": "Philadelphia",
+  "enwiki": "Alice Dunbar Nelson",
+  "wikisource": "Author:Alice Dunbar-Nelson"
+ },
+ "alice-meynell": {
+  "name": "Alice Meynell",
+  "sort_name": "Meynell, Alice",
+  "born": 1847,
+  "died": 1922,
+  "wikidata": "Q3611689",
+  "description": "English publisher, editor, writer, poet, activist (1847–1922)",
+  "birthplace": "Barnes",
+  "deathplace": "London",
+  "enwiki": "Alice Meynell",
+  "wikisource": "Author:Alice Christiana Gertrude Thompson Meynell"
+ },
+ "amy-lawrence-lowell": {
+  "name": "Amy Lawrence Lowell",
+  "sort_name": "Lowell, Amy Lawrence",
+  "born": 1874,
+  "died": 1925,
+  "wikidata": "Q265841",
+  "description": "US writer (1874-1925)",
+  "birthplace": "Brookline",
+  "deathplace": "Brookline",
+  "enwiki": "Amy Lowell",
+  "wikisource": "Author:Amy Lawrence Lowell"
+ },
+ "amy-levy": {
+  "name": "Amy Levy",
+  "sort_name": "Levy, Amy",
+  "born": 1861,
+  "died": 1889,
+  "wikidata": "Q275367",
+  "description": "British poet, novelist, writer (1861–1889)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Amy Levy",
+  "wikisource": "Author:Amy Judith Levy"
  },
  "andrew-barton-paterson": {
   "name": "Andrew Barton Paterson",
@@ -95,6 +179,30 @@
   "enwiki": "Andrew Marvell",
   "wikisource": "Author:Andrew Marvell"
  },
+ "angelina-weld-grimke": {
+  "name": "Angelina Weld Grimké",
+  "sort_name": "Grimké, Angelina Weld",
+  "born": 1880,
+  "died": 1958,
+  "wikidata": "Q2849427",
+  "description": "American poet, playwright, and journalist (1880–1958)",
+  "birthplace": "Boston",
+  "deathplace": "New York City",
+  "enwiki": "Angelina Weld Grimké",
+  "wikisource": "Author:Angelina Weld Grimké"
+ },
+ "anna-laetitia-barbauld": {
+  "name": "Anna Laetitia Barbauld",
+  "sort_name": "Barbauld, Anna Laetitia",
+  "born": 1743,
+  "died": 1825,
+  "wikidata": "Q268305",
+  "description": "English author (1743–1825)",
+  "birthplace": "Kibworth Harcourt",
+  "deathplace": "Stoke Newington",
+  "enwiki": "Anna Laetitia Barbauld",
+  "wikisource": "Author:Anna Laetitia Barbauld"
+ },
  "anne-barnard": {
   "name": "Anne Barnard",
   "sort_name": "Barnard, Anne",
@@ -106,6 +214,68 @@
   "deathplace": "London",
   "enwiki": "Lady Anne Barnard",
   "wikisource": "Author:Anne Barnard"
+ },
+ "anne-finch": {
+  "name": "Anne Finch, Countess of Winchilsea",
+  "sort_name": "Winchilsea, Anne Finch, Countess of",
+  "born": "",
+  "died": 1720,
+  "wikidata": "Q527500",
+  "description": "British countess and poet (1661-1720)",
+  "birthplace": "Sydmonton",
+  "deathplace": "Westminster",
+  "enwiki": "Anne Finch, Countess of Winchilsea",
+  "wikisource": "Author:Anne Kingsmill Finch",
+  "sort_year": "1660",
+  "sort_year_evidence": "wikidata:Q527500 P569 earliest of [1660, 1661]"
+ },
+ "anne-spencer": {
+  "name": "Anne Spencer",
+  "sort_name": "Spencer, Anne",
+  "born": 1882,
+  "died": 1975,
+  "wikidata": "Q4121378",
+  "description": "American poet (1882–1975)",
+  "birthplace": "Henry County",
+  "deathplace": "Lynchburg",
+  "enwiki": "Anne Spencer",
+  "wikisource": "Author:Annie Bethel Scales Spencer"
+ },
+ "aphra-behn": {
+  "name": "Aphra Behn",
+  "sort_name": "Behn, Aphra",
+  "born": 1640,
+  "died": 1689,
+  "wikidata": "Q231886",
+  "description": "British playwright, poet and spy (1640–1689)",
+  "birthplace": "Canterbury",
+  "deathplace": "London",
+  "enwiki": "Aphra Behn",
+  "wikisource": "Author:Aphra Behn"
+ },
+ "archibald-lampman": {
+  "name": "Archibald Lampman",
+  "sort_name": "Lampman, Archibald",
+  "born": 1861,
+  "died": 1899,
+  "wikidata": "Q2228698",
+  "description": "Canadian poet (1861–1899)",
+  "birthplace": "Ottawa",
+  "deathplace": "Ottawa",
+  "enwiki": "Archibald Lampman",
+  "wikisource": "Author:Archibald Lampman"
+ },
+ "arna-bontemps": {
+  "name": "Arna Bontemps",
+  "sort_name": "Bontemps, Arna",
+  "born": 1902,
+  "died": 1973,
+  "wikidata": "Q690103",
+  "description": "American poet, novelist (1902–1973)",
+  "birthplace": "Alexandria",
+  "deathplace": "Nashville",
+  "enwiki": "Arna Bontemps",
+  "wikisource": "Author:Arna Wendell Bontemps"
  },
  "arthur-davison-ficke": {
   "name": "Arthur Davison Ficke",
@@ -131,6 +301,18 @@
   "enwiki": "Arthur Hugh Clough",
   "wikisource": "Author:Arthur Hugh Clough"
  },
+ "augustus-toplady": {
+  "name": "Augustus Toplady",
+  "sort_name": "Toplady, Augustus",
+  "born": 1740,
+  "died": 1778,
+  "wikidata": "Q712167",
+  "description": "British hymn writer, Anglican cleric (1740–1778)",
+  "birthplace": "Farnham",
+  "deathplace": "London",
+  "enwiki": "Augustus Toplady",
+  "wikisource": "Author:Augustus Montague Toplady"
+ },
  "ben-jonson": {
   "name": "Ben Jonson",
   "sort_name": "Jonson, Ben",
@@ -154,6 +336,18 @@
   "deathplace": "",
   "enwiki": "Blind Harry",
   "wikisource": "Author:Blind Harry"
+ },
+ "bliss-carman": {
+  "name": "Bliss Carman",
+  "sort_name": "Carman, Bliss",
+  "born": 1861,
+  "died": 1929,
+  "wikidata": "Q3068116",
+  "description": "Canadian-American author (1861–1929)",
+  "birthplace": "Fredericton",
+  "deathplace": "New Canaan",
+  "enwiki": "Bliss Carman",
+  "wikisource": "Author:Bliss Carman"
  },
  "bret-harte": {
   "name": "Bret Harte",
@@ -203,6 +397,30 @@
   "enwiki": "",
   "wikisource": "Author:Caroline Keppel"
  },
+ "celia-thaxter": {
+  "name": "Celia Thaxter",
+  "sort_name": "Thaxter, Celia",
+  "born": 1835,
+  "died": 1894,
+  "wikidata": "Q3664258",
+  "description": "American writer (1835-1894)",
+  "birthplace": "Portsmouth",
+  "deathplace": "Appledore Island",
+  "enwiki": "Celia Thaxter",
+  "wikisource": "Author:Celia Laighton Thaxter"
+ },
+ "charles-g-d-roberts": {
+  "name": "Charles G. D. Roberts",
+  "sort_name": "Roberts, Charles G. D.",
+  "born": 1860,
+  "died": 1943,
+  "wikidata": "Q5077925",
+  "description": "Canadian poet (1860–1943)",
+  "birthplace": "Douglas",
+  "deathplace": "Toronto",
+  "enwiki": "Charles G. D. Roberts",
+  "wikisource": "Author:Charles George Douglas Roberts"
+ },
  "charles-kingsley": {
   "name": "Charles Kingsley",
   "sort_name": "Kingsley, Charles",
@@ -227,6 +445,18 @@
   "enwiki": "Charles Lamb",
   "wikisource": "Author:Charles Lamb"
  },
+ "charles-sorley": {
+  "name": "Charles Sorley",
+  "sort_name": "Sorley, Charles",
+  "born": 1895,
+  "died": 1915,
+  "wikidata": "Q1066097",
+  "description": "British poet (1895–1915)",
+  "birthplace": "Aberdeen",
+  "deathplace": "Hulluch",
+  "enwiki": "Charles Sorley",
+  "wikisource": "Author:Charles Hamilton Sorley"
+ },
  "charles-wesley": {
   "name": "Charles Wesley",
   "sort_name": "Wesley, Charles",
@@ -250,6 +480,30 @@
   "deathplace": "Cóbh",
   "enwiki": "Charles Wolfe",
   "wikisource": "Author:Charles Wolfe"
+ },
+ "charlotte-mew": {
+  "name": "Charlotte Mew",
+  "sort_name": "Mew, Charlotte",
+  "born": 1869,
+  "died": 1928,
+  "wikidata": "Q458169",
+  "description": "British poet (1869–1928)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Charlotte Mew",
+  "wikisource": "Author:Charlotte Mew"
+ },
+ "charlotte-turner-smith": {
+  "name": "Charlotte Turner Smith",
+  "sort_name": "Smith, Charlotte Turner",
+  "born": 1749,
+  "died": 1806,
+  "wikidata": "Q442902",
+  "description": "English poet, novelist (1749–1806)",
+  "birthplace": "London",
+  "deathplace": "Tilford",
+  "enwiki": "Charlotte Smith (writer)",
+  "wikisource": "Author:Charlotte Turner Smith"
  },
  "christina-rossetti": {
   "name": "Christina Rossetti",
@@ -359,6 +613,30 @@
   "enwiki": "Dorothea Mackellar",
   "wikisource": "Author:Isobel Marion Dorothea Mackellar"
  },
+ "dorothy-parker": {
+  "name": "Dorothy Parker",
+  "sort_name": "Parker, Dorothy",
+  "born": 1893,
+  "died": 1967,
+  "wikidata": "Q270707",
+  "description": "American poet, short story writer, critic and satirist (1893-1967)",
+  "birthplace": "West End",
+  "deathplace": "New York City",
+  "enwiki": "Dorothy Parker",
+  "wikisource": "Author:Dorothy Parker"
+ },
+ "duncan-campbell-scott": {
+  "name": "Duncan Campbell Scott",
+  "sort_name": "Scott, Duncan Campbell",
+  "born": 1862,
+  "died": 1947,
+  "wikidata": "Q1265363",
+  "description": "Canadian civil servant and writer (1862–1947)",
+  "birthplace": "Ottawa",
+  "deathplace": "Ottawa",
+  "enwiki": "Duncan Campbell Scott",
+  "wikisource": "Author:Duncan Campbell Scott"
+ },
  "e-e-cummings": {
   "name": "E. E. Cummings",
   "sort_name": "Cummings, E. E.",
@@ -371,6 +649,18 @@
   "enwiki": "E. E. Cummings",
   "wikisource": "Author:Edward Estlin Cummings"
  },
+ "ebenezer-elliott": {
+  "name": "Ebenezer Elliott",
+  "sort_name": "Elliott, Ebenezer",
+  "born": 1781,
+  "died": 1849,
+  "wikidata": "Q715338",
+  "description": "British poet (1781-1849)",
+  "birthplace": "Masbrough",
+  "deathplace": "Barnsley",
+  "enwiki": "Ebenezer Elliott",
+  "wikisource": "Author:Ebenezer Elliott"
+ },
  "edgar-allan-poe": {
   "name": "Edgar Allan Poe",
   "sort_name": "Poe, Edgar Allan",
@@ -382,6 +672,18 @@
   "deathplace": "Baltimore",
   "enwiki": "Edgar Allan Poe",
   "wikisource": "Author:Edgar Allan Poe"
+ },
+ "edgar-lee-masters": {
+  "name": "Edgar Lee Masters",
+  "sort_name": "Masters, Edgar Lee",
+  "born": 1868,
+  "died": 1950,
+  "wikidata": "Q468247",
+  "description": "American writer (1868–1950)",
+  "birthplace": "Garnett",
+  "deathplace": "Melrose Park",
+  "enwiki": "Edgar Lee Masters",
+  "wikisource": "Author:Edgar Lee Masters"
  },
  "edmund-sears": {
   "name": "Edmund Sears",
@@ -443,6 +745,18 @@
   "enwiki": "Edward Lear",
   "wikisource": "Author:Edward Lear"
  },
+ "edward-thomas": {
+  "name": "Edward Thomas",
+  "sort_name": "Thomas, Edward",
+  "born": 1878,
+  "died": 1917,
+  "wikidata": "Q1293865",
+  "description": "British poet and journalist (1878–1917)",
+  "birthplace": "Lambeth",
+  "deathplace": "Arras",
+  "enwiki": "Edward Thomas (poet)",
+  "wikisource": "Author:Edward Thomas"
+ },
  "edward-young": {
   "name": "Edward Young",
   "sort_name": "Young, Edward",
@@ -479,6 +793,18 @@
   "enwiki": "Edwin Markham",
   "wikisource": "Author:Edwin Markham"
  },
+ "elinor-wylie": {
+  "name": "Elinor Wylie",
+  "sort_name": "Wylie, Elinor",
+  "born": 1885,
+  "died": 1928,
+  "wikidata": "Q460055",
+  "description": "American poet (1885-1928)",
+  "birthplace": "Somerville",
+  "deathplace": "New York City",
+  "enwiki": "Elinor Wylie",
+  "wikisource": "Author:Elinor Morton Wylie"
+ },
  "elizabeth-barrett-browning": {
   "name": "Elizabeth Barrett Browning",
   "sort_name": "Browning, Elizabeth Barrett",
@@ -490,6 +816,18 @@
   "deathplace": "Florence",
   "enwiki": "Elizabeth Barrett Browning",
   "wikisource": "Author:Elizabeth Barrett Browning"
+ },
+ "ella-wheeler-wilcox": {
+  "name": "Ella Wheeler Wilcox",
+  "sort_name": "Wilcox, Ella Wheeler",
+  "born": 1850,
+  "died": 1919,
+  "wikidata": "Q448376",
+  "description": "American author and poet (1850–1919)",
+  "birthplace": "Janesville",
+  "deathplace": "New Haven County",
+  "enwiki": "Ella Wheeler Wilcox",
+  "wikisource": "Author:Ella Wheeler Wilcox"
  },
  "emily-bronte": {
   "name": "Emily Brontë",
@@ -539,6 +877,18 @@
   "enwiki": "Epes Sargent (poet)",
   "wikisource": "Author:Epes Sargent"
  },
+ "ernest-dowson": {
+  "name": "Ernest Dowson",
+  "sort_name": "Dowson, Ernest",
+  "born": 1867,
+  "died": 1900,
+  "wikidata": "Q1231493",
+  "description": "English writer (1867-1900)",
+  "birthplace": "Lee",
+  "deathplace": "Lewisham",
+  "enwiki": "Ernest Dowson",
+  "wikisource": "Author:Ernest Christopher Dowson"
+ },
  "ernest-thayer": {
   "name": "Ernest Thayer",
   "sort_name": "Thayer, Ernest",
@@ -586,6 +936,42 @@
   "deathplace": "Dublin",
   "enwiki": "Felicia Hemans",
   "wikisource": "Author:Felicia Dorothea Hemans"
+ },
+ "fenton-johnson": {
+  "name": "Fenton Johnson",
+  "sort_name": "Johnson, Fenton",
+  "born": 1888,
+  "died": 1958,
+  "wikidata": "Q5443624",
+  "description": "American poet (1888–1958)",
+  "birthplace": "Chicago",
+  "deathplace": "Chicago",
+  "enwiki": "Fenton Johnson (poet)",
+  "wikisource": "Author:Fenton Johnson"
+ },
+ "frances-ellen-watkins-harper": {
+  "name": "Frances Ellen Watkins Harper",
+  "sort_name": "Harper, Frances Ellen Watkins",
+  "born": 1825,
+  "died": 1911,
+  "wikidata": "Q5478699",
+  "description": "American writer",
+  "birthplace": "Baltimore",
+  "deathplace": "Philadelphia",
+  "enwiki": "Frances Ellen Watkins Harper",
+  "wikisource": "Author:Frances Ellen Watkins Harper"
+ },
+ "francis-ledwidge": {
+  "name": "Francis Ledwidge",
+  "sort_name": "Ledwidge, Francis",
+  "born": 1887,
+  "died": 1917,
+  "wikidata": "Q1387970",
+  "description": "Irish poet (1887-1917)",
+  "birthplace": "Slane",
+  "deathplace": "Boezinge",
+  "enwiki": "Francis Ledwidge",
+  "wikisource": "Author:Francis Ledwidge"
  },
  "francis-thompson": {
   "name": "Francis Thompson",
@@ -647,6 +1033,18 @@
   "enwiki": "Geoffrey Chaucer",
   "wikisource": "Author:Geoffrey Chaucer"
  },
+ "george-crabbe": {
+  "name": "George Crabbe",
+  "sort_name": "Crabbe, George",
+  "born": 1754,
+  "died": 1832,
+  "wikidata": "Q903516",
+  "description": "English poet, surgeon, and clergyman (1754-1832)",
+  "birthplace": "Aldeburgh",
+  "deathplace": "Trowbridge",
+  "enwiki": "George Crabbe",
+  "wikisource": "Author:George Crabbe"
+ },
  "george-herbert": {
   "name": "George Herbert",
   "sort_name": "Herbert, George",
@@ -707,6 +1105,18 @@
   "enwiki": "George Wither",
   "wikisource": "Author:George Wither"
  },
+ "georgia-douglas-johnson": {
+  "name": "Georgia Douglas Johnson",
+  "sort_name": "Johnson, Georgia Douglas",
+  "born": 1880,
+  "died": 1966,
+  "wikidata": "Q5547461",
+  "description": "American poet and playwright",
+  "birthplace": "Atlanta",
+  "deathplace": "Washington, D.C.",
+  "enwiki": "Georgia Douglas Johnson",
+  "wikisource": "Author:Georgia Douglas Camp Johnson"
+ },
  "gerard-manley-hopkins": {
   "name": "Gerard Manley Hopkins",
   "sort_name": "Hopkins, Gerard Manley",
@@ -731,6 +1141,18 @@
   "enwiki": "Gerard Nolst Trenité",
   "wikisource": "Author:Gerard Nolst Trenité"
  },
+ "gwendolyn-bennett": {
+  "name": "Gwendolyn B. Bennett",
+  "sort_name": "Bennett, Gwendolyn B.",
+  "born": 1902,
+  "died": 1981,
+  "wikidata": "Q3780149",
+  "description": "American writer (1902–1981)",
+  "birthplace": "Giddings",
+  "deathplace": "Reading",
+  "enwiki": "Gwendolyn B. Bennett",
+  "wikisource": "Author:Gwendolyn Bennetta Bennett"
+ },
  "h-d": {
   "name": "H.D.",
   "sort_name": "H.D.",
@@ -743,6 +1165,30 @@
   "enwiki": "H.D.",
   "wikisource": "Author:Hilda Doolittle"
  },
+ "helen-hunt-jackson": {
+  "name": "Helen Hunt Jackson",
+  "sort_name": "Jackson, Helen Hunt",
+  "born": 1830,
+  "died": 1885,
+  "wikidata": "Q462363",
+  "description": "American novelist, poet, writer, activist (1830–1885)",
+  "birthplace": "Amherst",
+  "deathplace": "San Francisco",
+  "enwiki": "Helen Hunt Jackson",
+  "wikisource": "Author:Helen Maria Fiske Hunt Jackson"
+ },
+ "helene-johnson": {
+  "name": "Helene Johnson",
+  "sort_name": "Johnson, Helene",
+  "born": 1906,
+  "died": 1995,
+  "wikidata": "Q1601979",
+  "description": "American poet (1906–1995)",
+  "birthplace": "Boston",
+  "deathplace": "Manhattan",
+  "enwiki": "Helene Johnson",
+  "wikisource": "Author:Helene Johnson"
+ },
  "henry-carey": {
   "name": "Henry Carey",
   "sort_name": "Carey, Henry",
@@ -754,6 +1200,54 @@
   "deathplace": "London",
   "enwiki": "Henry Carey (writer)",
   "wikisource": "Author:Henry Carey (1687-1743)"
+ },
+ "henry-howard-earl-of-surrey": {
+  "name": "Henry Howard, Earl of Surrey",
+  "sort_name": "Surrey, Henry Howard, Earl of",
+  "born": 1516,
+  "died": 1547,
+  "wikidata": "Q372211",
+  "description": "16th-century English nobleman; (1516-1547)",
+  "birthplace": "Hunsdon",
+  "deathplace": "Tower Hill",
+  "enwiki": "Henry Howard, Earl of Surrey",
+  "wikisource": "Author:Henry Howard"
+ },
+ "henry-kendall": {
+  "name": "Henry Kendall",
+  "sort_name": "Kendall, Henry",
+  "born": 1839,
+  "died": 1882,
+  "wikidata": "Q918350",
+  "description": "Australian author and bush poet (1839-1882)",
+  "birthplace": "New South Wales",
+  "deathplace": "Redfern",
+  "enwiki": "Henry Kendall (poet)",
+  "wikisource": "Author:Thomas Henry Kendall"
+ },
+ "henry-king": {
+  "name": "Henry King",
+  "sort_name": "King, Henry",
+  "born": 1592,
+  "died": 1669,
+  "wikidata": "Q5724347",
+  "description": "British bishop",
+  "birthplace": "Worminghall",
+  "deathplace": "Chichester",
+  "enwiki": "Henry King (poet)",
+  "wikisource": "Author:Henry King (1592-1669)"
+ },
+ "henry-lawson": {
+  "name": "Henry Lawson",
+  "sort_name": "Lawson, Henry",
+  "born": 1867,
+  "died": 1922,
+  "wikidata": "Q453577",
+  "description": "Australian writer and poet (1867–1922)",
+  "birthplace": "Grenfell",
+  "deathplace": "Sydney",
+  "enwiki": "Henry Lawson",
+  "wikisource": "Author:Henry Lawson"
  },
  "henry-vaughan": {
   "name": "Henry Vaughan",
@@ -791,6 +1285,30 @@
   "enwiki": "Henry Wotton",
   "wikisource": "Author:Henry Wotton"
  },
+ "herman-melville": {
+  "name": "Herman Melville",
+  "sort_name": "Melville, Herman",
+  "born": 1819,
+  "died": 1891,
+  "wikidata": "Q4985",
+  "description": "American writer and poet (1819–1891)",
+  "birthplace": "Manhattan",
+  "deathplace": "New York City",
+  "enwiki": "Herman Melville",
+  "wikisource": "Author:Herman Melville"
+ },
+ "isaac-rosenberg": {
+  "name": "Isaac Rosenberg",
+  "sort_name": "Rosenberg, Isaac",
+  "born": 1890,
+  "died": 1918,
+  "wikidata": "Q1673451",
+  "description": "British poet and artist (1890-1918)",
+  "birthplace": "Bristol",
+  "deathplace": "Arras",
+  "enwiki": "Isaac Rosenberg",
+  "wikisource": "Author:Isaac Rosenberg"
+ },
  "isaac-watts": {
   "name": "Isaac Watts",
   "sort_name": "Watts, Isaac",
@@ -802,6 +1320,42 @@
   "deathplace": "London",
   "enwiki": "Isaac Watts",
   "wikisource": "Author:Isaac Watts"
+ },
+ "isabella-valancy-crawford": {
+  "name": "Isabella Valancy Crawford",
+  "sort_name": "Crawford, Isabella Valancy",
+  "born": 1850,
+  "died": 1887,
+  "wikidata": "Q537087",
+  "description": "Canadian writer (1850-1887)",
+  "birthplace": "Dublin",
+  "deathplace": "Toronto",
+  "enwiki": "Isabella Valancy Crawford",
+  "wikisource": "Author:Isabella Valancy Crawford"
+ },
+ "james-elroy-flecker": {
+  "name": "James Elroy Flecker",
+  "sort_name": "Flecker, James Elroy",
+  "born": 1884,
+  "died": 1915,
+  "wikidata": "Q1680343",
+  "description": "English poet (1884-1915)",
+  "birthplace": "London",
+  "deathplace": "Davos",
+  "enwiki": "James Elroy Flecker",
+  "wikisource": "Author:James Elroy Flecker"
+ },
+ "james-hogg": {
+  "name": "James Hogg",
+  "sort_name": "Hogg, James",
+  "born": 1770,
+  "died": 1835,
+  "wikidata": "Q941810",
+  "description": "British poet and novelist (1770–1835)",
+  "birthplace": "Ettrick",
+  "deathplace": "Yarrow",
+  "enwiki": "James Hogg",
+  "wikisource": "Author:James Hogg"
  },
  "james-oppenheim": {
   "name": "James Oppenheim",
@@ -839,6 +1393,18 @@
   "enwiki": "James Thomson (poet, born 1834)",
   "wikisource": "Author:James Thomson (1834-1882)"
  },
+ "james-weldon-johnson": {
+  "name": "James Weldon Johnson",
+  "sort_name": "Johnson, James Weldon",
+  "born": 1871,
+  "died": 1938,
+  "wikidata": "Q478450",
+  "description": "American writer and activist (1871–1938)",
+  "birthplace": "Jacksonville",
+  "deathplace": "Wiscasset",
+  "enwiki": "James Weldon Johnson",
+  "wikisource": "Author:James Weldon Johnson"
+ },
  "james-whitcomb-riley": {
   "name": "James Whitcomb Riley",
   "sort_name": "Riley, James Whitcomb",
@@ -850,6 +1416,42 @@
   "deathplace": "Indianapolis",
   "enwiki": "James Whitcomb Riley",
   "wikisource": "Author:James Whitcomb Riley"
+ },
+ "jean-ingelow": {
+  "name": "Jean Ingelow",
+  "sort_name": "Ingelow, Jean",
+  "born": 1820,
+  "died": 1897,
+  "wikidata": "Q467915",
+  "description": "British writer (1820–1897)",
+  "birthplace": "Boston",
+  "deathplace": "Kensington",
+  "enwiki": "Jean Ingelow",
+  "wikisource": "Author:Jean Ingelow"
+ },
+ "jean-toomer": {
+  "name": "Jean Toomer",
+  "sort_name": "Toomer, Jean",
+  "born": 1894,
+  "died": 1967,
+  "wikidata": "Q1277467",
+  "description": "American poet and novelist (1894–1967)",
+  "birthplace": "Washington, D.C.",
+  "deathplace": "Doylestown",
+  "enwiki": "Jean Toomer",
+  "wikisource": "Author:Jean Toomer"
+ },
+ "joanna-baillie": {
+  "name": "Joanna Baillie",
+  "sort_name": "Baillie, Joanna",
+  "born": 1762,
+  "died": 1851,
+  "wikidata": "Q463302",
+  "description": "Scottish poet and dramatist (1762-1851)",
+  "birthplace": "Bothwell",
+  "deathplace": "Hampstead",
+  "enwiki": "Joanna Baillie",
+  "wikisource": "Author:Joanna Baillie"
  },
  "john-bunyan": {
   "name": "John Bunyan",
@@ -875,6 +1477,18 @@
   "enwiki": "John Clare",
   "wikisource": "Author:John Clare"
  },
+ "john-davidson": {
+  "name": "John Davidson",
+  "sort_name": "Davidson, John",
+  "born": 1857,
+  "died": 1909,
+  "wikidata": "Q4171981",
+  "description": "Scottish poet (1857-1909)",
+  "birthplace": "Barrhead",
+  "deathplace": "Penzance",
+  "enwiki": "John Davidson (poet)",
+  "wikisource": "Author:John Davidson (1857-1909)"
+ },
  "john-donne": {
   "name": "John Donne",
   "sort_name": "Donne, John",
@@ -898,6 +1512,18 @@
   "deathplace": "London",
   "enwiki": "John Dryden",
   "wikisource": "Author:John Dryden"
+ },
+ "john-dyer": {
+  "name": "John Dyer",
+  "sort_name": "Dyer, John",
+  "born": 1699,
+  "died": 1757,
+  "wikidata": "Q3397435",
+  "description": "Welsh cleric, poet and painter",
+  "birthplace": "Llanfynydd",
+  "deathplace": "Coningsby",
+  "enwiki": "John Dyer",
+  "wikisource": "Author:John Dyer"
  },
  "john-fletcher": {
   "name": "John Fletcher",
@@ -959,6 +1585,18 @@
   "enwiki": "John Keats",
   "wikisource": "Author:John Keats"
  },
+ "john-masefield": {
+  "name": "John Masefield",
+  "sort_name": "Masefield, John",
+  "born": 1878,
+  "died": 1967,
+  "wikidata": "Q471413",
+  "description": "English poet and writer (1878–1967)",
+  "birthplace": "Ledbury",
+  "deathplace": "Abingdon-on-Thames",
+  "enwiki": "John Masefield",
+  "wikisource": "Author:John Masefield"
+ },
  "john-mccrae": {
   "name": "John McCrae",
   "sort_name": "McCrae, John",
@@ -982,6 +1620,18 @@
   "deathplace": "St Luke's",
   "enwiki": "John Milton",
   "wikisource": "Author:John Milton"
+ },
+ "john-newton": {
+  "name": "John Newton",
+  "sort_name": "Newton, John",
+  "born": 1725,
+  "died": 1807,
+  "wikidata": "Q357301",
+  "description": "Anglican clergyman, slave trader and abolitionist (1725–1807)",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "John Newton",
+  "wikisource": "Author:John Newton (1725-1807)"
  },
  "john-skelton": {
   "name": "John Skelton",
@@ -1007,6 +1657,18 @@
   "enwiki": "John Suckling (poet)",
   "wikisource": "Author:John Suckling"
  },
+ "john-wilmot-2nd-earl-of-rochester": {
+  "name": "John Wilmot, 2nd Earl of Rochester",
+  "sort_name": "Rochester, John Wilmot, 2nd Earl of",
+  "born": 1647,
+  "died": 1680,
+  "wikidata": "Q358912",
+  "description": "English poet, and peer of the realm (1647-1680)",
+  "birthplace": "Ditchley",
+  "deathplace": "Woodstock",
+  "enwiki": "John Wilmot, 2nd Earl of Rochester",
+  "wikisource": "Author:John Wilmot"
+ },
  "jonathan-swift": {
   "name": "Jonathan Swift",
   "sort_name": "Swift, Jonathan",
@@ -1030,6 +1692,18 @@
   "deathplace": "Port Hope",
   "enwiki": "Joseph M. Scriven",
   "wikisource": "Author:Joseph Medlicott Scriven"
+ },
+ "joseph-plunkett": {
+  "name": "Joseph Plunkett",
+  "sort_name": "Plunkett, Joseph",
+  "born": 1887,
+  "died": 1916,
+  "wikidata": "Q284156",
+  "description": "Irish nationalist, poet, journalist and 1916 Easter Rising leader",
+  "birthplace": "Dublin",
+  "deathplace": "Kilmainham Gaol",
+  "enwiki": "Joseph Plunkett",
+  "wikisource": "Author:Joseph Mary Plunkett"
  },
  "josuah-sylvester": {
   "name": "Josuah Sylvester",
@@ -1055,6 +1729,32 @@
   "enwiki": "Joyce Kilmer",
   "wikisource": "Author:Alfred Joyce Kilmer"
  },
+ "julia-ward-howe": {
+  "name": "Julia Ward Howe",
+  "sort_name": "Howe, Julia Ward",
+  "born": 1819,
+  "died": 1910,
+  "wikidata": "Q241299",
+  "description": "American abolitionist, social activist, and poet",
+  "birthplace": "New York City",
+  "deathplace": "Portsmouth",
+  "enwiki": "Julia Ward Howe",
+  "wikisource": "Author:Julia Ward Howe"
+ },
+ "katharine-tynan": {
+  "name": "Katharine Tynan",
+  "sort_name": "Tynan, Katharine",
+  "born": "",
+  "died": 1931,
+  "wikidata": "Q6376239",
+  "description": "Irish poet",
+  "birthplace": "Dublin",
+  "deathplace": "Wimbledon",
+  "enwiki": "Katharine Tynan",
+  "wikisource": "Author:Katharine Tynan Hinkson",
+  "sort_year": "1859",
+  "sort_year_evidence": "wikidata:Q6376239 P569 earliest of [1859, 1861]"
+ },
  "katherine-hankey": {
   "name": "Katherine Hankey",
   "sort_name": "Hankey, Katherine",
@@ -1066,6 +1766,18 @@
   "deathplace": "",
   "enwiki": "Katherine Hankey",
   "wikisource": "Author:Katherine Hankey"
+ },
+ "katherine-mansfield": {
+  "name": "Katherine Mansfield",
+  "sort_name": "Mansfield, Katherine",
+  "born": 1888,
+  "died": 1923,
+  "wikidata": "Q270632",
+  "description": "New Zealand author (1888–1923)",
+  "birthplace": "Wellington",
+  "deathplace": "Avon",
+  "enwiki": "Katherine Mansfield",
+  "wikisource": "Author:Katherine Mansfield"
  },
  "langston-hughes": {
   "name": "Langston Hughes",
@@ -1126,6 +1838,42 @@
   "deathplace": "Missolonghi",
   "enwiki": "Lord Byron",
   "wikisource": "Author:George Gordon Byron"
+ },
+ "louise-imogen-guiney": {
+  "name": "Louise Imogen Guiney",
+  "sort_name": "Guiney, Louise Imogen",
+  "born": 1861,
+  "died": 1920,
+  "wikidata": "Q6688798",
+  "description": "American writer (1861-1920)",
+  "birthplace": "Roxbury",
+  "deathplace": "Chipping Campden",
+  "enwiki": "Louise Imogen Guiney",
+  "wikisource": "Author:Louise Imogen Guiney"
+ },
+ "lydia-sigourney": {
+  "name": "Lydia Sigourney",
+  "sort_name": "Sigourney, Lydia",
+  "born": 1791,
+  "died": 1865,
+  "wikidata": "Q4418695",
+  "description": "American poet (1791–1865)",
+  "birthplace": "Norwich",
+  "deathplace": "Hartford",
+  "enwiki": "Lydia Sigourney",
+  "wikisource": "Author:Lydia Huntley Sigourney"
+ },
+ "marjorie-pickthall": {
+  "name": "Marjorie Pickthall",
+  "sort_name": "Pickthall, Marjorie",
+  "born": 1883,
+  "died": 1922,
+  "wikidata": "Q6766322",
+  "description": "Canadian writer (1883–1922)",
+  "birthplace": "Gunnersbury",
+  "deathplace": "Vancouver",
+  "enwiki": "Marjorie Pickthall",
+  "wikisource": "Author:Marjorie Pickthall"
  },
  "matthew-arnold": {
   "name": "Matthew Arnold",
@@ -1211,6 +1959,18 @@
   "enwiki": "Paul Laurence Dunbar",
   "wikisource": "Author:Paul Laurence Dunbar"
  },
+ "pauline-johnson": {
+  "name": "Pauline Johnson",
+  "sort_name": "Johnson, Pauline",
+  "born": 1861,
+  "died": 1913,
+  "wikidata": "Q2716914",
+  "description": "Canadian poet and performer (1861–1913)",
+  "birthplace": "Six Nations of the Grand River 40",
+  "deathplace": "Vancouver",
+  "enwiki": "E. Pauline Johnson",
+  "wikisource": "Author:Emily Pauline Johnson"
+ },
  "percy-bysshe-shelley": {
   "name": "Percy Bysshe Shelley",
   "sort_name": "Shelley, Percy Bysshe",
@@ -1222,6 +1982,18 @@
   "deathplace": "Gulf of La Spezia",
   "enwiki": "Percy Bysshe Shelley",
   "wikisource": "Author:Percy Bysshe Shelley"
+ },
+ "philip-freneau": {
+  "name": "Philip Freneau",
+  "sort_name": "Freneau, Philip",
+  "born": 1752,
+  "died": 1832,
+  "wikidata": "Q1353873",
+  "description": "American poet, nationalist, polemicist, sea captain and newspaper editor (1752-1832)",
+  "birthplace": "New York City",
+  "deathplace": "Freehold",
+  "enwiki": "Philip Freneau",
+  "wikisource": "Author:Philip Morin Freneau"
  },
  "philip-sidney": {
   "name": "Philip Sidney",
@@ -1246,6 +2018,30 @@
   "deathplace": "Boston",
   "enwiki": "Phillips Brooks",
   "wikisource": "Author:Phillips Brooks"
+ },
+ "phillis-wheatley": {
+  "name": "Phillis Wheatley",
+  "sort_name": "Wheatley, Phillis",
+  "born": 1753,
+  "died": 1784,
+  "wikidata": "Q257911",
+  "description": "first African-American poet (1753–1784)",
+  "birthplace": "Senegambia",
+  "deathplace": "Boston",
+  "enwiki": "Phillis Wheatley",
+  "wikisource": "Author:Phillis Wheatley"
+ },
+ "rabindranath-tagore": {
+  "name": "Rabindranath Tagore",
+  "sort_name": "Tagore, Rabindranath",
+  "born": 1861,
+  "died": 1941,
+  "wikidata": "Q7241",
+  "description": "Bengali poet, philosopher and polymath (1861–1941)",
+  "birthplace": "Kolkata",
+  "deathplace": "Kolkata",
+  "enwiki": "Rabindranath Tagore",
+  "wikisource": "Author:Rabindranath Tagore"
  },
  "ralph-waldo-emerson": {
   "name": "Ralph Waldo Emerson",
@@ -1311,6 +2107,18 @@
   "enwiki": "Robert Blair (poet)",
   "wikisource": "Author:Robert Blair"
  },
+ "robert-bloomfield": {
+  "name": "Robert Bloomfield",
+  "sort_name": "Bloomfield, Robert",
+  "born": 1766,
+  "died": 1823,
+  "wikidata": "Q3434598",
+  "description": "Shoemaker, poet and maker of aeolian harps",
+  "birthplace": "Honington",
+  "deathplace": "Shefford",
+  "enwiki": "Robert Bloomfield",
+  "wikisource": "Author:Robert Bloomfield"
+ },
  "robert-browning": {
   "name": "Robert Browning",
   "sort_name": "Browning, Robert",
@@ -1334,6 +2142,18 @@
   "deathplace": "Dumfries",
   "enwiki": "Robert Burns",
   "wikisource": "Author:Robert Burns (1759-1796)"
+ },
+ "robert-fergusson": {
+  "name": "Robert Fergusson",
+  "sort_name": "Fergusson, Robert",
+  "born": 1750,
+  "died": 1774,
+  "wikidata": "Q981990",
+  "description": "Scottish poet and writer (1750-1774)",
+  "birthplace": "Edinburgh",
+  "deathplace": "Edinburgh",
+  "enwiki": "Robert Fergusson",
+  "wikisource": "Author:Robert Fergusson"
  },
  "robert-frost": {
   "name": "Robert Frost",
@@ -1407,6 +2227,18 @@
   "enwiki": "Robert Southey",
   "wikisource": "Author:Robert Southey"
  },
+ "robert-southwell": {
+  "name": "Robert Southwell",
+  "sort_name": "Southwell, Robert",
+  "born": 1561,
+  "died": 1595,
+  "wikidata": "Q1380904",
+  "description": "English Jesuit and poet (1561–1595)",
+  "birthplace": "Norfolk",
+  "deathplace": "Tyburn",
+  "enwiki": "Robert Southwell (priest)",
+  "wikisource": "Author:Robert Southwell"
+ },
  "robert-w-service": {
   "name": "Robert W. Service",
   "sort_name": "Service, Robert W.",
@@ -1442,6 +2274,20 @@
   "deathplace": "Aegean Sea",
   "enwiki": "Rupert Brooke",
   "wikisource": "Author:Rupert Chawner Brooke"
+ },
+ "samuel-daniel": {
+  "name": "Samuel Daniel",
+  "sort_name": "Daniel, Samuel",
+  "born": "",
+  "died": 1619,
+  "wikidata": "Q954735",
+  "description": "Poet and historian",
+  "birthplace": "Taunton",
+  "deathplace": "Beckington",
+  "enwiki": "Samuel Daniel",
+  "wikisource": "Author:Samuel Daniel",
+  "sort_year": "1562",
+  "sort_year_evidence": "wikidata:Q954735 P569 earliest of [1562, 1563]"
  },
  "samuel-johnson": {
   "name": "Samuel Johnson",
@@ -1491,6 +2337,30 @@
   "enwiki": "Sarah Josepha Hale",
   "wikisource": "Author:Sarah Josepha Hale"
  },
+ "sarojini-naidu": {
+  "name": "Sarojini Naidu",
+  "sort_name": "Naidu, Sarojini",
+  "born": 1879,
+  "died": 1949,
+  "wikidata": "Q250165",
+  "description": "Indian poet, politician, governor of the United Provinces of Agra and Oudh from1947 to 1949",
+  "birthplace": "Hyderabad",
+  "deathplace": "Lucknow",
+  "enwiki": "Sarojini Naidu",
+  "wikisource": "Author:Sarojini Naidu"
+ },
+ "sidney-lanier": {
+  "name": "Sidney Lanier",
+  "sort_name": "Lanier, Sidney",
+  "born": 1842,
+  "died": 1881,
+  "wikidata": "Q773736",
+  "description": "American musician and poet (1842–1881)",
+  "birthplace": "Macon",
+  "deathplace": "Lynn",
+  "enwiki": "Sidney Lanier",
+  "wikisource": "Author:Sidney Clopton Lanier"
+ },
  "siegfried-sassoon": {
   "name": "Siegfried Sassoon",
   "sort_name": "Sassoon, Siegfried",
@@ -1502,6 +2372,18 @@
   "deathplace": "Heytesbury",
   "enwiki": "Siegfried Sassoon",
   "wikisource": "Author:Siegfried Sassoon"
+ },
+ "stephen-crane": {
+  "name": "Stephen Crane",
+  "sort_name": "Crane, Stephen",
+  "born": 1871,
+  "died": 1900,
+  "wikidata": "Q206534",
+  "description": "American novelist, short story writer, poet, and journalist (1871–1900)",
+  "birthplace": "Newark",
+  "deathplace": "Badenweiler",
+  "enwiki": "Stephen Crane",
+  "wikisource": "Author:Stephen Crane"
  },
  "swami-vivekananda": {
   "name": "Swami Vivekananda",
@@ -1538,6 +2420,18 @@
   "deathplace": "Boulogne-sur-Mer",
   "enwiki": "Thomas Campbell (poet)",
   "wikisource": "Author:Thomas Campbell (1777-1844)"
+ },
+ "thomas-campion": {
+  "name": "Thomas Campion",
+  "sort_name": "Campion, Thomas",
+  "born": 1567,
+  "died": 1620,
+  "wikidata": "Q455618",
+  "description": "English composer, poet and physician",
+  "birthplace": "London",
+  "deathplace": "London",
+  "enwiki": "Thomas Campion",
+  "wikisource": "Author:Thomas Campion"
  },
  "thomas-carew": {
   "name": "Thomas Carew",
@@ -1601,6 +2495,18 @@
   "enwiki": "Thomas Hood",
   "wikisource": "Author:Thomas Hood (1799-1845)"
  },
+ "thomas-lovell-beddoes": {
+  "name": "Thomas Lovell Beddoes",
+  "sort_name": "Beddoes, Thomas Lovell",
+  "born": 1803,
+  "died": 1849,
+  "wikidata": "Q2165597",
+  "description": "English poet, dramatist and physician (1803–1849)",
+  "birthplace": "Clifton",
+  "deathplace": "Basel",
+  "enwiki": "Thomas Lovell Beddoes",
+  "wikisource": "Author:Thomas Lovell Beddoes"
+ },
  "thomas-moore": {
   "name": "Thomas Moore",
   "sort_name": "Moore, Thomas",
@@ -1624,6 +2530,78 @@
   "deathplace": "London",
   "enwiki": "Thomas Nashe",
   "wikisource": "Author:Thomas Nashe"
+ },
+ "thomas-pringle": {
+  "name": "Thomas Pringle",
+  "sort_name": "Pringle, Thomas",
+  "born": 1789,
+  "died": 1834,
+  "wikidata": "Q380383",
+  "description": "Scottish writer, poet, abolitionist (1789-1834)",
+  "birthplace": "Scotland",
+  "deathplace": "London",
+  "enwiki": "Thomas Pringle",
+  "wikisource": "Author:Thomas Pringle"
+ },
+ "thomas-traherne": {
+  "name": "Thomas Traherne",
+  "sort_name": "Traherne, Thomas",
+  "born": 1636,
+  "died": 1674,
+  "wikidata": "Q2044035",
+  "description": "English poet",
+  "birthplace": "Hereford",
+  "deathplace": "Teddington",
+  "enwiki": "Thomas Traherne",
+  "wikisource": "Author:Thomas Traherne"
+ },
+ "thomas-wyatt": {
+  "name": "Thomas Wyatt",
+  "sort_name": "Wyatt, Thomas",
+  "born": 1503,
+  "died": 1542,
+  "wikidata": "Q314325",
+  "description": "English poet and diplomat (1503-1542)",
+  "birthplace": "Maidstone",
+  "deathplace": "Sherborne",
+  "enwiki": "Thomas Wyatt (poet)",
+  "wikisource": "Author:Thomas Wyatt"
+ },
+ "toru-dutt": {
+  "name": "Toru Dutt",
+  "sort_name": "Dutt, Toru",
+  "born": 1856,
+  "died": 1877,
+  "wikidata": "Q7827414",
+  "description": "Bengali poet and translator (1856–1877)",
+  "birthplace": "Kolkata",
+  "deathplace": "Kolkata",
+  "enwiki": "Toru Dutt",
+  "wikisource": "Author:Toru Dutt"
+ },
+ "violet-jacob": {
+  "name": "Violet Jacob",
+  "sort_name": "Jacob, Violet",
+  "born": 1863,
+  "died": 1946,
+  "wikidata": "Q543788",
+  "description": "Scottish writer (1863–1946)",
+  "birthplace": "House of Dun",
+  "deathplace": "Kirriemuir",
+  "enwiki": "Violet Jacob",
+  "wikisource": "Author:Violet Jacob"
+ },
+ "w-h-davies": {
+  "name": "W. H. Davies",
+  "sort_name": "Davies, W. H.",
+  "born": 1871,
+  "died": 1940,
+  "wikidata": "Q985138",
+  "description": "Welsh poet and writer (1871–1940)",
+  "birthplace": "Newport",
+  "deathplace": "Glendower And Railings To Front",
+  "enwiki": "W. H. Davies",
+  "wikisource": "Author:William Henry Davies"
  },
  "wallace-stevens": {
   "name": "Wallace Stevens",
@@ -1673,6 +2651,18 @@
   "enwiki": "Walter Raleigh",
   "wikisource": "Author:Walter Raleigh (1554-1618)"
  },
+ "walter-savage-landor": {
+  "name": "Walter Savage Landor",
+  "sort_name": "Landor, Walter Savage",
+  "born": 1775,
+  "died": 1864,
+  "wikidata": "Q645138",
+  "description": "English writer, poet, and activist (1775–1864)",
+  "birthplace": "Warwick",
+  "deathplace": "Florence",
+  "enwiki": "Walter Savage Landor",
+  "wikisource": "Author:Walter Savage Landor"
+ },
  "walter-scott": {
   "name": "Walter Scott",
   "sort_name": "Scott, Walter",
@@ -1684,6 +2674,18 @@
   "deathplace": "Abbotsford House",
   "enwiki": "Walter Scott",
   "wikisource": "Author:Walter Scott"
+ },
+ "waring-cuney": {
+  "name": "Waring Cuney",
+  "sort_name": "Cuney, Waring",
+  "born": 1906,
+  "died": 1976,
+  "wikidata": "Q2159886",
+  "description": "American writer (1906–1976)",
+  "birthplace": "Washington, D.C.",
+  "deathplace": "New York City",
+  "enwiki": "Waring Cuney",
+  "wikisource": "Author:William Waring Cuney"
  },
  "wilfred-owen": {
   "name": "Wilfred Owen",
@@ -1708,6 +2710,18 @@
   "deathplace": "Virginia Water",
   "enwiki": "Wilfrid Wilson Gibson",
   "wikisource": "Author:Wilfrid Wilson Gibson"
+ },
+ "william-barnes": {
+  "name": "William Barnes",
+  "sort_name": "Barnes, William",
+  "born": 1801,
+  "died": 1886,
+  "wikidata": "Q716856",
+  "description": "English writer, poet, clergyman, and philologist (1801–1886)",
+  "birthplace": "Dorset",
+  "deathplace": "Winterborne Came",
+  "enwiki": "William Barnes",
+  "wikisource": "Author:William Barnes"
  },
  "william-blake": {
   "name": "William Blake",
@@ -1840,6 +2854,18 @@
   "deathplace": "",
   "enwiki": "William Miller (poet)",
   "wikisource": "Author:William Miller (1810-1872)"
+ },
+ "william-morris": {
+  "name": "William Morris",
+  "sort_name": "Morris, William",
+  "born": 1834,
+  "died": 1896,
+  "wikidata": "Q182589",
+  "description": "textile designer, artist, writer, printer (1834–1896)",
+  "birthplace": "Walthamstow",
+  "deathplace": "Hammersmith",
+  "enwiki": "William Morris",
+  "wikisource": "Author:William Morris (1834-1896)"
  },
  "william-shakespeare": {
   "name": "William Shakespeare",

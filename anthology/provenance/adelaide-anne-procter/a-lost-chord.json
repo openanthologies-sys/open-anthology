@@ -1,0 +1,39 @@
+{
+ "poem": "adelaide-anne-procter/a-lost-chord",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "wikisource:Poems (Procter)/A Lost Chord@14689367#start=EATED%20one%20day%20at%20the%20Organ%2C&end=I%20shall%20hear%20that%20grand%20Amen",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14689367&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "2e536c9e10b8bec8b223fce1f28db12d57da8cca8b1291ae2317dd75778d1243",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/adelaide-anne-procter/a-lost-chord.1.ws.html",
+  "source": "ws:Poems Procter.djvu",
+  "edition": "Adelaide Anne Procter, Poems (Boston, James R Osgood & Co, 1877)",
+  "edition_year": 1877,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_Procter.djvu&oldid=14689463 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems Procter.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "A Lost Chord",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems Procter.djvu/221",
+   "Page:Poems Procter.djvu/222"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+%28Procter%29%2FA+Lost+Chord&oldid=14689367"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

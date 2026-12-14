@@ -73,20 +73,39 @@
      "witness": "Nicaean",
      "copy_text": "Like those Nicean barks of yore,",
      "witness_text": "Like those Nicaean barks of yore,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=Helen%2C%20thy%20beauty%20is%20to%20me&end=Are%20Holy%20Land%21",
+   "difference": "2:Nicean->Nicaean",
+   "category": "supported",
+   "copy": "Nicean",
+   "witness_reading": "Nicaean",
+   "copy_text": "Like those Nicean barks of yore,",
+   "witness_text": "Like those Nicaean barks of yore,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_Bells_and_Other_Poems_%281912%29.pdf/206",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "level 2: agrees with pg:66619",
+  "level 2: agrees with pg:66619, pg:2620",
   "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "poem": "percy-bysshe-shelley/ode-to-liberty",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Complete Poetical Works of Percy Bysshe Shelley (ed. Hutchinson, 1914)/Ode to Liberty@13995389#start=I&end=Hiss%20round%20a%20drowner%27s%20head%20in%20their%20tempestuous%20play.%20285",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13995389&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "3d719a14d01068adb407d7c2b725ddc29456345b194aa2df874fd1f68aecb5a4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/percy-bysshe-shelley/ode-to-liberty.1.ws.html",
+  "source": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "edition": "Percy Bysshe Shelley, The Complete Poetical Works of Percy Bysshe Shelley, ed. Thomas Hutchinson (London, Clarendon Press (Oxford University), 1914)",
+  "edition_year": 1914,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poetical_works_of_Percy_Bysshe_Shelley,_including_materials_never_before_printed_in_any_edition_of_the_poems.djvu&oldid=16092108 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Ode to Liberty",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/628",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/629",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/630",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/631",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/632",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/633",
+   "Page:The complete poetical works of Percy Bysshe Shelley, including materials never before printed in any edition of the poems.djvu/634"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Complete+Poetical+Works+of+Percy+Bysshe+Shelley+%28ed.+Hutchinson%2C+1914%29%2FOde+to+Liberty&oldid=13995389"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

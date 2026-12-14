@@ -1,0 +1,51 @@
+{
+ "poem": "walter-savage-landor/i-strove-with-none",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=I%20strove%20with%20none%2C%20for%20none%20was%20worth%20my%20strife.&end=It%20sinks%2C%20and%20I%20am%20ready%20to%20depart.&title=_576._%20_Finis_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walter-savage-landor/i-strove-with-none.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "Finis",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:21628#start=I%20strove%20with%20none%2C%20for%20none%20was%20worth%20my%20strife.&end=It%20sinks%2C%20and%20I%20am%20ready%20to%20depart.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/1/6/2/21628/21628-8.txt",
+   "sha256": "37f8b8c1dc89c66b09a594b00ec074c28319fa4e7e56c1cba63be4f476459786",
+   "excerpt": "sources/excerpts/walter-savage-landor/i-strove-with-none.2.pg.txt",
+   "source": "pg:21628",
+   "edition": "",
+   "family": "pg:21628",
+   "independent": true,
+   "lines": [
+    4,
+    4
+   ],
+   "identical_lines": 2,
+   "accidental_lines": 2,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:21628"
+ ]
+}

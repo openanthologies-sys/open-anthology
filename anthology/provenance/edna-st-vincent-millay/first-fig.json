@@ -1,0 +1,51 @@
+{
+ "poem": "edna-st-vincent-millay/first-fig",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:59167#start=My%20candle%20burns%20at%20both%20ends%3B&end=It%20gives%20a%20lovely%20light%21",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/9/1/6/59167/59167-0.txt",
+  "sha256": "57f729dc620a2eebd7bc3c5da98b84079b5160703f204ca70731bb25f173ca76",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edna-st-vincent-millay/first-fig.1.pg.txt",
+  "source": "pg:59167",
+  "edition": "Poems by Edna St. Vincent Millay ❦ London Martin Secker 1923",
+  "edition_year": 1923,
+  "edition_evidence": "PG #59167 transcribed title page (lines copied): Poems _by_ / Edna St. Vincent Millay / ❦ / London / Martin Secker / 1923",
+  "family": "pg:59167",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "title": "First Fig",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:4399#start=My%20candle%20burns%20at%20both%20ends%3B&end=It%20gives%20a%20lovely%20light%21",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/4/3/9/4399/4399.txt",
+   "sha256": "781423644cdc33c9cc5d418c65debab9095c11f4aed6a22ec222cb7da09438d7",
+   "excerpt": "sources/excerpts/edna-st-vincent-millay/first-fig.2.pg.txt",
+   "source": "pg:4399",
+   "edition": "",
+   "family": "pg:4399",
+   "independent": true,
+   "lines": [
+    4,
+    4
+   ],
+   "identical_lines": 4,
+   "accidental_lines": 0,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "level 2: agrees with pg:4399"
+ ]
+}

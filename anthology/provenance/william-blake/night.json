@@ -53,7 +53,7 @@
      "witness": "grove,",
      "copy_text": "Farewell green fields and happy groves,",
      "witness_text": "Farewell, green fields and happy grove,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "11:moves->move",
@@ -63,7 +63,7 @@
      "witness": "move",
      "copy_text": "Where lambs have nibbled, silent moves",
      "witness_text": "Where lambs have nibbled, silent move",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:And->On",
@@ -73,7 +73,7 @@
      "witness": "On",
      "copy_text": "And each sleeping bosom.",
      "witness_text": "On each sleeping bosom.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "39:Is->Are",
@@ -83,7 +83,7 @@
      "witness": "Are",
      "copy_text": "Is driven away,",
      "witness_text": "Are driven away",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -114,7 +114,7 @@
      "witness": "grove,",
      "copy_text": "Farewell green fields and happy groves,",
      "witness_text": "Farewell, green fields and happy grove,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "10:took->ta’en",
@@ -124,7 +124,7 @@
      "witness": "ta’en",
      "copy_text": "Where flocks have took delight;",
      "witness_text": "Where flocks have ta’en delight;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "11:moves->move",
@@ -134,7 +134,7 @@
      "witness": "move",
      "copy_text": "Where lambs have nibbled, silent moves",
      "witness_text": "Where lambs have nibbled, silent move",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:And->On",
@@ -144,7 +144,7 @@
      "witness": "On",
      "copy_text": "And each sleeping bosom.",
      "witness_text": "On each sleeping bosom.",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "39:Is->Are",
@@ -154,7 +154,7 @@
      "witness": "Are",
      "copy_text": "Is driven away,",
      "witness_text": "Are driven away",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -162,7 +162,146 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%E2%80%99er%20the%20fold.%E2%80%99",
+   "difference": "9:groves,->grove,",
+   "category": "check-scan",
+   "copy": "groves,",
+   "witness_reading": "grove,",
+   "copy_text": "Farewell green fields and happy groves,",
+   "witness_text": "Farewell, green fields and happy grove,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%E2%80%99er%20the%20fold.%E2%80%99",
+   "difference": "11:moves->move",
+   "category": "check-scan",
+   "copy": "moves",
+   "witness_reading": "move",
+   "copy_text": "Where lambs have nibbled, silent moves",
+   "witness_text": "Where lambs have nibbled, silent move",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%E2%80%99er%20the%20fold.%E2%80%99",
+   "difference": "16:And->On",
+   "category": "check-scan",
+   "copy": "And",
+   "witness_reading": "On",
+   "copy_text": "And each sleeping bosom.",
+   "witness_text": "On each sleeping bosom.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=The%20sun%20descending%20in%20the%20west%2C&end=As%20I%20guard%20o%E2%80%99er%20the%20fold.%E2%80%99",
+   "difference": "39:Is->Are",
+   "category": "check-scan",
+   "copy": "Is",
+   "witness_reading": "Are",
+   "copy_text": "Is driven away,",
+   "witness_text": "Are driven away",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "difference": "9:groves,->grove,",
+   "category": "check-scan",
+   "copy": "groves,",
+   "witness_reading": "grove,",
+   "copy_text": "Farewell green fields and happy groves,",
+   "witness_text": "Farewell, green fields and happy grove,",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "difference": "10:took->ta’en",
+   "category": "supported",
+   "copy": "took",
+   "witness_reading": "ta’en",
+   "copy_text": "Where flocks have took delight;",
+   "witness_text": "Where flocks have ta’en delight;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "difference": "11:moves->move",
+   "category": "check-scan",
+   "copy": "moves",
+   "witness_reading": "move",
+   "copy_text": "Where lambs have nibbled, silent moves",
+   "witness_text": "Where lambs have nibbled, silent move",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "difference": "16:And->On",
+   "category": "check-scan",
+   "copy": "And",
+   "witness_reading": "On",
+   "copy_text": "And each sleeping bosom.",
+   "witness_text": "On each sleeping bosom.",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/20",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20sun%20descending%20in%20the%20West%2C&end=As%20I%20guard%20o%27er%20the%20fold.%22",
+   "difference": "39:Is->Are",
+   "category": "check-scan",
+   "copy": "Is",
+   "witness_reading": "Are",
+   "copy_text": "Is driven away,",
+   "witness_text": "Are driven away",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3ASongs_of_Innocence_and_of_Experience%2C_copy_Z%2C_1826_%28Library_of_Congress%29.pdf/21",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

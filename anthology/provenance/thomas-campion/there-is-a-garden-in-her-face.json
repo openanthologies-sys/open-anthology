@@ -1,0 +1,198 @@
+{
+ "poem": "thomas-campion/there-is-a-garden-in-her-face",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:66619#start=There%20is%20a%20garden%20in%20her%20face&end=Till%20%E2%80%98Cherry-ripe%E2%80%99%20themselves%20do%20cry.&end_occurrence=3&title=_168._%20_Cherry-Ripe_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+  "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/thomas-campion/there-is-a-garden-in-her-face.1.pg.txt",
+  "source": "pg:66619",
+  "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+  "edition_year": 1931,
+  "edition_evidence": "PG #66619 title page: 'Impression of 1931', 'First edition, 1900'",
+  "family": "pg:66619 (OBEV, Clarendon impression)",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "title": "Cherry-Ripe",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=There%20is%20a%20garden%20in%20her%20face&end=Till%20%22Cherry-ripe%22%20themselves%20do%20cry.&end_occurrence=3",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/thomas-campion/there-is-a-garden-in-her-face.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/thomas-campion/there-is-a-garden-in-her-face.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    18,
+    18
+   ],
+   "identical_lines": 9,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "4:flow:->grow;",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "flow:",
+     "witness": "grow;",
+     "copy_text": "Wherein all pleasant fruits do flow:",
+     "witness_text": "Wherein all pleasant fruits do grow;",
+     "status": "drafted"
+    },
+    {
+     "key": "5:which->that",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "which",
+     "witness": "that",
+     "copy_text": "There cherries grow which none may buy",
+     "witness_text": "There cherries grow that none may buy,",
+     "status": "drafted"
+    },
+    {
+     "key": "11:nor->no",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "nor",
+     "witness": "no",
+     "copy_text": "Yet them nor peer nor prince can buy",
+     "witness_text": "Yet them no peer nor prince can buy",
+     "status": "drafted"
+    },
+    {
+     "key": "16:attempt->approach",
+     "copy_line": 16,
+     "witness_line": 16,
+     "copy": "attempt",
+     "witness": "approach",
+     "copy_text": "All that attempt with eye or hand",
+     "witness_text": "All that approach with eye or hand",
+     "status": "drafted"
+    },
+    {
+     "key": "17:Those->These",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "Those",
+     "witness": "These",
+     "copy_text": "Those sacred cherries to come nigh,",
+     "witness_text": "These sacred cherries to come nigh,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "difference": "4:flow:->grow;",
+   "category": "version",
+   "copy": "flow:",
+   "witness_reading": "grow;",
+   "copy_text": "Wherein all pleasant fruits do flow:",
+   "witness_text": "Wherein all pleasant fruits do grow;",
+   "proposal": null,
+   "reason": "this witness differs in 5 of 18 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "difference": "5:which->that",
+   "category": "version",
+   "copy": "which",
+   "witness_reading": "that",
+   "copy_text": "There cherries grow which none may buy",
+   "witness_text": "There cherries grow that none may buy,",
+   "proposal": null,
+   "reason": "this witness differs in 5 of 18 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "difference": "11:nor->no",
+   "category": "version",
+   "copy": "nor",
+   "witness_reading": "no",
+   "copy_text": "Yet them nor peer nor prince can buy",
+   "witness_text": "Yet them no peer nor prince can buy",
+   "proposal": null,
+   "reason": "this witness differs in 5 of 18 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "difference": "16:attempt->approach",
+   "category": "version",
+   "copy": "attempt",
+   "witness_reading": "approach",
+   "copy_text": "All that attempt with eye or hand",
+   "witness_text": "All that approach with eye or hand",
+   "proposal": null,
+   "reason": "this witness differs in 5 of 18 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=There%20is%20a%20garden%20in%20her%20face&end=--Till%20Cherry-Ripe%20themselves%20do%20cry%21&occurrence=1",
+   "difference": "17:Those->These",
+   "category": "version",
+   "copy": "Those",
+   "witness_reading": "These",
+   "copy_text": "Those sacred cherries to come nigh,",
+   "witness_text": "These sacred cherries to come nigh,",
+   "proposal": null,
+   "reason": "this witness differs in 5 of 18 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images available at The Internet Archive) [credit in the superseded file old/66619-0.txt]')",
+  "level 2: agrees with pg:2620"
+ ]
+}

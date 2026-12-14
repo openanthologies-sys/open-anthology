@@ -1,0 +1,45 @@
+{
+ "poem": "andrew-marvell/on-a-drop-of-dew",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Miscellaneous Poems (Marvell)/On a Drop of Dew@15467998#start=See%20how%20the%20Orient%20Dew%2C&end=Into%20the%20Glories%20of%20th%27%20Almighty%20Sun.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15467998&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b7936df12b68d6356a9c1bd8b970c20ef2ced93dc72785ee9138be76caf72b92",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/andrew-marvell/on-a-drop-of-dew.1.ws.html",
+  "source": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "edition": "Andrew Marvell, Miscellaneous Poems (London, Robert Boulter, 1681)",
+  "edition_year": 1681,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Miscellaneous_Poems_-_Marvell_(1681).djvu&oldid=15696079 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Miscellaneous Poems - Marvell (1681).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "On a Drop of Dew",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/10",
+   "Page:Miscellaneous Poems - Marvell (1681).djvu/11"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Miscellaneous+Poems+%28Marvell%29%2FOn+a+Drop+of+Dew&oldid=15467998"
+ },
+ "witnesses": [],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:66619#first=See%20how%20the%20Orient%20Dew%2C",
+   "error": "PG #66619: no poem starting like 'See how the Orient Dew,'"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

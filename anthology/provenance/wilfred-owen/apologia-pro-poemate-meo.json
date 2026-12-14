@@ -1,0 +1,40 @@
+{
+ "poem": "wilfred-owen/apologia-pro-poemate-meo",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Apologia pro Poemate Meo@3741128#start=I%2C%20too%2C%20saw%20God%20through%20mud%2C%E2%80%94&end=Your%20tears%3A%20You%20are%20not%20worth%20their%20merriment.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3741128&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "df370aa30a2bcdf236dd4e17cca65540a257538489603028aafc3d3e5f13cb8f",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/apologia-pro-poemate-meo.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Apologia pro Poemate Meo",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/24",
+   "Page:Poems (Owen, 1920).djvu/25"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FApologia+pro+Poemate+Meo&oldid=3741128"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

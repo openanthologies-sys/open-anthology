@@ -1,0 +1,38 @@
+{
+ "poem": "carl-sandburg/child-of-the-romans",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Chicago Poems/Child of the Romans@10083937#start=The%20dago%20shovelman%20sits%20by%20the%20railroad%20track&end=Standing%20slender%20on%20the%20tables%20in%20the%20dining%20cars.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=10083937&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d04c86f6fd1050bf9b407ad122d522469c28a25809a85b1defad720ac73c0382",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/carl-sandburg/child-of-the-romans.1.ws.html",
+  "source": "ws:Chicago Poems.djvu",
+  "edition": "Carl Sandburg, Chicago Poems (New York, Henry Holt & Co., 1916)",
+  "edition_year": 1916,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Chicago_Poems.djvu&oldid=11212968 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Chicago Poems.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Child of the Romans",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Chicago Poems.djvu/42"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Chicago+Poems%2FChild+of+the+Romans&oldid=10083937"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

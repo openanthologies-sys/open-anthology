@@ -1,0 +1,39 @@
+{
+ "poem": "angelina-weld-grimke/tenebris",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Caroling Dusk/Tenebris@14868867#start=There%20is%20a%20tree%2C%20by%20day%2C&end=Or%20is%20it%20a%20shadow%3F&title=TENEBRIS",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14868867&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "cc1d58be39bb056208c0015284348111e29de3c7d8d9a3d9752a8bfa7070e285",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/angelina-weld-grimke/tenebris.1.ws.html",
+  "source": "ws:Caroling Dusk.pdf",
+  "edition": "Caroling Dusk, ed. Countee Cullen (New York, Harper & Row, Publishers, 1927)",
+  "edition_year": 1927,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Caroling_Dusk.pdf&oldid=16118338 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Caroling Dusk.pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tenebris",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Caroling Dusk.pdf/62",
+   "Page:Caroling Dusk.pdf/63"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Caroling+Dusk%2FTenebris&oldid=14868867"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

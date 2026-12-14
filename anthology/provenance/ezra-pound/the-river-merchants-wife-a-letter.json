@@ -1,0 +1,78 @@
+{
+ "poem": "ezra-pound/the-river-merchants-wife-a-letter",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:55564#start=While%20my%20hair%20was%20still%20cut%20straight%20across%20my%20forehead&end=As%20far%20as%20Cho-fu-Sa.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/5/5/6/55564/55564-0.txt",
+  "sha256": "9c4a85d159aed91456d3646524c6aa3e552b9d9106cdb600c103a681f4dab3f0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/ezra-pound/the-river-merchants-wife-a-letter.1.pg.txt",
+  "source": "pg:55564",
+  "edition": "Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+  "edition_year": 1916,
+  "edition_evidence": "PG #55564 transcribed title page (lines copied): LUSTRA OF EZRA POUND / [Illustration: / _From photo portrait by Alvin Langdon Coburn._ / EZRA POUND.] / LUSTRA / OF / EZRA POUND / _Definition_--“LUSTRUM: an offering for the sins of the whole / people, made by the censors at the expiration of their / five years of office.”",
+  "family": "pg:55564",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "title": "The River-Merchant’s Wife: A Letter",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:65807#start=While%20my%20hair%20was%20still%20cut%20straight%20across%20my%20forehead&end=_From%20the%20Chinese%20of%20Li%20Po._",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/5/8/0/65807/65807-0.txt",
+   "sha256": "43d948175ea4641aad2da10a9bf25b4eb747ba6432cbeb858026973f0d0feb30",
+   "excerpt": "sources/excerpts/ezra-pound/the-river-merchants-wife-a-letter.2.pg.txt",
+   "source": "pg:65807",
+   "edition": "The New Poetry: An Anthology, ed. Harriet Monroe and Alice Corbin Henderson (1920)",
+   "family": "pg:65807",
+   "independent": true,
+   "lines": [
+    30,
+    30
+   ],
+   "identical_lines": 24,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "27:Kiang,->",
+     "copy_line": 27,
+     "witness_line": null,
+     "copy": "Kiang,",
+     "witness": "",
+     "copy_text": "If you are coming down through the narrows of the river Kiang,",
+     "witness_text": "",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:65807#start=While%20my%20hair%20was%20still%20cut%20straight%20across%20my%20forehead&end=_From%20the%20Chinese%20of%20Li%20Po._",
+   "difference": "27:Kiang,->",
+   "category": "variant",
+   "copy": "Kiang,",
+   "witness_reading": "",
+   "copy_text": "If you are coming down through the narrows of the river Kiang,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Ezra Pound and Bai Li, Lustra of Ezra Pound (1916)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Chuck Greif, ellinora, Bryan Ness and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/55564-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

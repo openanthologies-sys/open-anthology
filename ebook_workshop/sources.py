@@ -130,6 +130,29 @@ class Poem:
     def anchor(self) -> str:
         return f"poem-{self.slug}"
 
+    @property
+    def labelled_excerpt(self) -> bool:
+        """An excerpt whose own title is only a section label ("Book I", "Canto III", "XXI")."""
+        return bool(self.excerpt_of) and self.title != self.excerpt_of and is_section_label(self.title)
+
+    @property
+    def display_title(self) -> str:
+        """The title readers see: a bare section label is joined to the work it comes from."""
+        return f"{self.excerpt_of}, {self.title}" if self.labelled_excerpt else self.title
+
+
+_SECTION_WORDS = r"(?:book|buke|part|canto|epistle|section|sestiad|chapter|fytte|fitt|stave|duan|lesson|eclogue)"
+_ROMAN = r"(?:(?=[ivxlc])c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3}))"
+_ORDINAL = rf"(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|eleuenth|{_ROMAN}|\d+)"
+_SECTION_LABEL = re.compile(
+    rf"^(?:{_SECTION_WORDS}\.?\s+(?:the\s+)?{_ORDINAL}|{_ORDINAL}\s+{_SECTION_WORDS}|{_ROMAN}|\d+)\.?"
+    rf"(?:\s*[,.:]\s*(?:{_ORDINAL}|{_SECTION_WORDS}\s+{_ORDINAL}))?$", re.I)
+
+
+def is_section_label(title: str) -> bool:
+    """True for titles that only number a part of a longer work: "Book I", "Part the First, V", "XXI"."""
+    return bool(_SECTION_LABEL.match(" ".join(title.replace("_", "").split())))
+
 
 @dataclass
 class Poet:

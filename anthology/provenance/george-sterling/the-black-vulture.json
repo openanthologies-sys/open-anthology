@@ -9,7 +9,7 @@
   "retrieved": "2026-12-07",
   "excerpt": "sources/excerpts/george-sterling/the-black-vulture.1.pg.txt",
   "source": "pg:56764",
-  "edition": "THE HOUSE OF ORCHIDS AND OTHER POEMS BY GEORGE STERLING Author of “The Testimony of the Suns” and “A Wine of Wizardry” A. M. ROBERTSON SAN FRANCISCO 1911",
+  "edition": "George Sterling, The House of Orchids, and Other Poems (1911)",
   "edition_year": 1911,
   "edition_evidence": "PG #56764 transcribed title page (lines copied): THE HOUSE OF ORCHIDS / AND OTHER POEMS / BY / GEORGE STERLING / Author of “The Testimony of the Suns” / and “A Wine of Wizardry” / A. M. ROBERTSON / SAN FRANCISCO / 1911",
   "family": "pg:56764",
@@ -44,19 +44,38 @@
      "witness": "fulfillment",
      "copy_text": "To make their dream and its fulfilment one,",
      "witness_text": "To make their dream and its fulfillment one,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:58992#start=Aloof%20upon%20the%20day%E2%80%99s%20immeasured%20dome%2C&end=His%20roads%20between%20the%20thunder%20and%20the%20sun.",
+   "difference": "11:fulfilment->fulfillment",
+   "category": "spelling",
+   "copy": "fulfilment",
+   "witness_reading": "fulfillment",
+   "copy_text": "To make their dream and its fulfilment one,",
+   "witness_text": "To make their dream and its fulfillment one,",
+   "proposal": "copy",
+   "reason": "spelling only: 'fulfilment' in the copy-text edition, 'fulfillment' in the witness",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Distributed Proofreaders (PG file credits: 'Produced by Larry B. Harrison, Bryan Ness, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.)')",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:58992"
  ]
 }

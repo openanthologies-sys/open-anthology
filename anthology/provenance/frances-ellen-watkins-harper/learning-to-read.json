@@ -1,0 +1,30 @@
+{
+ "poem": "frances-ellen-watkins-harper/learning-to-read",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:69249#start=Very%20soon%20the%20Yankee%20teachers&end=As%20the%20queen%20upon%20her%20throne.&title=LEARNING%20TO%20READ.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/9/2/4/69249/69249-0.txt",
+  "sha256": "31b9f1e97cefb0bec30d3ca8099d00326be9e8e06590613b948d7f65309efe20",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/frances-ellen-watkins-harper/learning-to-read.1.pg.txt",
+  "source": "pg:69249",
+  "edition": "Frances E. Watkins Harper, Sketches of Southern Life (Philadelphia, Ferguson Bros. & Co., 1891)",
+  "edition_year": 1891,
+  "edition_evidence": "PG #69249 transcribed title page (lines copied): SKETCHES / OF / SOUTHERN LIFE. / BY / FRANCES E. WATKINS HARPER. / PHILADELPHIA: / FERGUSON BROS. & CO., Printers No. 15 North Seventh Street. / 1891.",
+  "family": "pg:69249",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.)')",
+  "title": "Learning to Read",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Richard Tonsing and the Online Distributed Proofreading Team at https://www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.)')",
+  "not level 2: no independent witness"
+ ]
+}

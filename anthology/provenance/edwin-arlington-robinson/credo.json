@@ -1,0 +1,37 @@
+{
+ "poem": "edwin-arlington-robinson/credo",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Children of the Night (1921)/Credo@11250589#start=I%20cannot%20find%20my%20way%3A%20there%20is%20no%20star&end=I%20feel%20the%20coming%20glory%20of%20the%20Light%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11250589&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "f8899e1ef2a4853c2f1e27fa87b1de7d05e0d359a78f779fe48a0bb10f6ccd7a",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/edwin-arlington-robinson/credo.1.ws.html",
+  "source": "ws:The children of the night.djvu",
+  "edition": "Edwin Arlington Robinson, The Children of the Night (New York, Scribner's, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The children of the night.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Credo",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The children of the night.djvu/71"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Children+of+the+Night+%281921%29%2FCredo&oldid=11250589"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

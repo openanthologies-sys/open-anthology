@@ -1,0 +1,51 @@
+{
+ "poem": "robert-louis-stevenson/sing-me-a-song-of-a-lad-that-is-gone",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:487#start=Sing%20me%20a%20song%20of%20a%20lad%20that%20is%20gone%2C&end=All%20that%20was%20me%20is%20gone.&occurrence=1",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/8/487/487-0.txt",
+  "sha256": "80525ff7e547addb1208dbe73dce3a4cb18388bd7c8797d0444e64eda7173e8b",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-louis-stevenson/sing-me-a-song-of-a-lad-that-is-gone.1.pg.txt",
+  "source": "pg:487",
+  "edition": "Robert Louis Stevenson, Songs of Travel and Other Verses, eighth impression (London, Chatto & Windus, 1908)",
+  "edition_year": 1908,
+  "edition_evidence": "PG #487 transcribed title page (lines copied): Songs of Travel / AND OTHER VERSES / BY / ROBERT LOUIS STEVENSON / EIGHTH IMPRESSION / LONDON / CHATTO & WINDUS / 1908",
+  "family": "pg:487",
+  "proofread": "",
+  "title": "Sing me a song of a lad that is gone",
+  "title_source": "first line"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2619#start=Sing%20me%20a%20song%20of%20a%20lad%20that%20is%20gone%3B&end=All%20that%20was%20me%20is%20gone.&occurrence=1",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/1/2619/2619-0.txt",
+   "sha256": "82b4538fe41e030e529daa3767b6f9f08960e645385fef086795c28edfdf5385",
+   "excerpt": "sources/excerpts/robert-louis-stevenson/sing-me-a-song-of-a-lad-that-is-gone.2.pg.txt",
+   "source": "pg:2619",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 1",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 21,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:2619)"
+ ]
+}

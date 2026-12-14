@@ -53,7 +53,7 @@
      "witness": "But",
      "copy_text": "By just exchange one to the other given:",
      "witness_text": "But just exchange one for another given:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "2:to the other->for another",
@@ -63,10 +63,10 @@
      "witness": "for another",
      "copy_text": "By just exchange one to the other given:",
      "witness_text": "But just exchange one for another given:",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:19221#start=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his%2C&end=My%20true-love%20hath%20my%20heart%2C%20and%20I%20have%20his.",
@@ -91,11 +91,48 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his%2C&end=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his.&end_occurrence=2",
+   "difference": "2:By->But",
+   "category": "supported",
+   "copy": "By",
+   "witness_reading": "But",
+   "copy_text": "By just exchange one to the other given:",
+   "witness_text": "But just exchange one for another given:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his%2C&end=My%20true%20love%20hath%20my%20heart%2C%20and%20I%20have%20his.&end_occurrence=2",
+   "difference": "2:to the other->for another",
+   "category": "supported",
+   "copy": "to the other",
+   "witness_reading": "for another",
+   "copy_text": "By just exchange one to the other given:",
+   "witness_text": "But just exchange one for another given:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/31",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:19221"
+  "level 2: agrees with pg:66619, pg:19221"
  ]
 }

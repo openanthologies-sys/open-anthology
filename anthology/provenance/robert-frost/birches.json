@@ -53,7 +53,7 @@
      "witness": "many-coloured",
      "copy_text": "As the breeze rises, and turn many-colored",
      "witness_text": "As the breeze rises, and turn many-coloured",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "50:willfully->wilfully",
@@ -63,19 +63,56 @@
      "witness": "wilfully",
      "copy_text": "May no fate willfully misunderstand me",
      "witness_text": "May no fate wilfully misunderstand me",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:59824#start=When%20I%20see%20birches%20bend%20to%20left%20and%20right&end=One%20could%20do%20worse%20than%20be%20a%20swinger%20of%20birches.",
+   "difference": "8:many-colored->many-coloured",
+   "category": "spelling",
+   "copy": "many-colored",
+   "witness_reading": "many-coloured",
+   "copy_text": "As the breeze rises, and turn many-colored",
+   "witness_text": "As the breeze rises, and turn many-coloured",
+   "proposal": "copy",
+   "reason": "spelling only: 'many-colored' in the copy-text edition, 'many-coloured' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/170",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:59824#start=When%20I%20see%20birches%20bend%20to%20left%20and%20right&end=One%20could%20do%20worse%20than%20be%20a%20swinger%20of%20birches.",
+   "difference": "50:willfully->wilfully",
+   "category": "spelling",
+   "copy": "willfully",
+   "witness_reading": "wilfully",
+   "copy_text": "May no fate willfully misunderstand me",
+   "witness_text": "May no fate wilfully misunderstand me",
+   "proposal": "copy",
+   "reason": "spelling only: 'willfully' in the copy-text edition, 'wilfully' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobert_Frost_-_Collected_Poems_%281930%29.pdf/171",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:59824"
  ]
 }

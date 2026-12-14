@@ -1,0 +1,30 @@
+{
+ "poem": "thomas-traherne/wonder",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:61586#start=How%20like%20an%20Angel%20came%20I%20down%21&end=When%20I%20was%20born.&title=WONDER",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/1/5/8/61586/61586-0.txt",
+  "sha256": "fbe213d4e1cad631233e06fada59292145e9aaa500afa184252a7017d9ceff82",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/thomas-traherne/wonder.1.pg.txt",
+  "source": "pg:61586",
+  "edition": "Thomas Traherne, The Poetical Works of Thomas Traherne, 1636?-1674, from the original manuscripts, ed. Bertram Dobell (1906)",
+  "edition_year": 1906,
+  "edition_evidence": "PG #61586 transcribed title page (lines copied): THE POETICAL WORKS OF / 1906",
+  "family": "pg:61586",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Karin Spence, Tim Lindell and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/61586-8.txt]')",
+  "title": "Wonder",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Karin Spence, Tim Lindell and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/61586-8.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

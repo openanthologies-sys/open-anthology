@@ -1,0 +1,38 @@
+{
+ "poem": "marjorie-pickthall/on-a-violet-leaf-from-keats-grave",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Canadian Singers and Their Songs/Marjorie Pickthall@9876364#start=After%20the%20sharp%20salt%20kiss%2C&end=His%20nightingale%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9876364&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "b960e5c97e4962fa3c34a069621bc5b85df26050ae246fa659ded6d51623ecd9",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/marjorie-pickthall/on-a-violet-leaf-from-keats-grave.1.ws.html",
+  "source": "ws:Canadian Singers and Their Songs.djvu",
+  "edition": "Canadian Singers and Their Songs: A Collection of Portraits and Autograph Poems, ed. Caswell, Edwards S., comp (Toronto, McClelland & Stewart, 1919)",
+  "edition_year": 1919,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Canadian_Singers_and_Their_Songs.djvu&oldid=14606183 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Canadian Singers and Their Songs.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "On a Violet Leaf from Keats' Grave",
+  "title_source": "editor",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Canadian Singers and Their Songs.djvu/117"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Canadian+Singers+and+Their+Songs%2FMarjorie+Pickthall&oldid=9876364"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

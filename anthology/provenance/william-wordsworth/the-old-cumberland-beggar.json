@@ -1,0 +1,59 @@
+{
+ "poem": "william-wordsworth/the-old-cumberland-beggar",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lyrical Ballads (1800)/Volume 2/The Old Cumberland Beggar@9398746#start=I%20saw%20an%20aged%20Beggar%20in%20my%20walk%2C&end=So%20in%20the%20eye%20of%20Nature%20let%20him%20die.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9398746&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "795d35af4bb909cf94535235e70144c68d262549c07550cc25350e7668684bf3",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/the-old-cumberland-beggar.1.ws.html",
+  "source": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "edition": "William Wordsworth, Lyrical Ballads, vol. II (London, Biggs and Co. Bristol, 1800)",
+  "edition_year": 1800,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrical_ballads,_Volume_2,_Wordsworth,_1800.djvu&oldid=11249990 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "The Old Cumberland Beggar",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/159",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/160",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/161",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/162",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/163",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/164",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/165",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/166",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/167",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/168",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/169",
+   "Page:Lyrical ballads, Volume 2, Wordsworth, 1800.djvu/170"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lyrical+Ballads+%281800%29%2FVolume+2%2FThe+Old+Cumberland+Beggar&oldid=9398746"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

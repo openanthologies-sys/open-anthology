@@ -248,3 +248,10 @@ source = "ws:Poems of William Dunbar (1834) Vol 1.djvu"
 edition = "The Poems of William Dunbar, ed. David Laing (Edinburgh, 1834), a standard edition by 1930"
 highest_available = true
 searched = "Wikisource search for the first line (main and Page namespaces), 2026-12-07: the lifetime print (Chepman and Myllar, Edinburgh, 1508) is not on Wikisource; hits: this edition and the Oxford Book (quality 1)"
+
+[poem."william-blake/the-lamb"]
+rung = "a"
+source = "ws:Songs of Innocence and of Experience, copy Z, 1826 (Library of Congress).pdf"
+edition = "Songs of Innocence and of Experience, copy Z (relief etching printed by Blake, 1826; Library of Congress)"
+highest_available = true
+searched = "rung (a) is the highest: Blake's own relief-etched printing, dated 1826 on the Wikisource Index page (Index:Songs_of_Innocence_and_of_Experience,_copy_Z,_1826_(Library_of_Congress).pdf, oldid 15642653), in his lifetime; recorded 2026-12-13 when the repaired span exposed a variant"

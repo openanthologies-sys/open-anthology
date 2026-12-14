@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/sam-bass",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:21300#start=Sam%20Bass%20was%20born%20in%20Indiana%2C%20it%20was%20his%20native%20home%2C&end=But%20if%20I%27m%20right%20in%20my%20surmise%20he%27s%20gone%20the%20other%20way.&title=SAM%20BASS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/1/3/0/21300/21300-8.txt",
+  "sha256": "4bd131b4dfde200d838856a2fa16f7ff9ebd46ffd59cf84a8916098eb547d799",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anonymous/sam-bass.1.pg.txt",
+  "source": "pg:21300",
+  "edition": "John A. Lomax, Cowboy Songs and Other Frontier Ballads (New York, The Macmillan Company, 1929; first edition 1910, new edition with additions 1916)",
+  "edition_year": 1929,
+  "edition_evidence": "PG #21300 transcribed title page (line copied): 1929",
+  "family": "pg:21300",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "title": "Sam Bass",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by The Online Distributed Proofreading Team at http://www.pgdp.net. Music transcribed by Linda Cantoni, Joyce Wilson, Espe (Nada Prodanovic), and the PG Finale Project Team.')",
+  "not level 2: no independent witness"
+ ]
+}

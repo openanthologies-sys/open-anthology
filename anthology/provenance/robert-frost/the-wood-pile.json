@@ -1,0 +1,101 @@
+{
+ "poem": "robert-frost/the-wood-pile",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:78327#start=Out%20walking%20in%20the%20frozen%20swamp%20one%20grey%20day%2C&end=With%20the%20slow%20smokeless%20burning%20of%20decay.&title=_The%20Wood-Pile_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/7/8/3/2/78327/78327-0.txt",
+  "sha256": "6bb6e9afc1869c12a6732c02660d62408ecaa5e14f9758e44cb9d215429ee5fd",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-frost/the-wood-pile.1.pg.txt",
+  "source": "pg:78327",
+  "edition": "Robert Frost, Collected poems of Robert Frost (1930)",
+  "edition_year": 1930,
+  "edition_evidence": "PG #78327 transcribed title page (lines copied): [Illustration: Robert Frost] / COLLECTED POEMS OF ROBERT FROST / [Illustration] / NEW YORK / HENRY HOLT AND COMPANY / _Fourth Printing_ / Copyright 1930 by Henry Holt and Company, Inc / Manufactured in the United States of America",
+  "family": "pg:78327",
+  "proofread": "",
+  "title": "The Wood-Pile",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:3026#start=OUT%20walking%20in%20the%20frozen%20swamp%20one%20grey%20day&end=With%20the%20slow%20smokeless%20burning%20of%20decay.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/3/0/2/3026/3026-8.txt",
+   "sha256": "e279af8cf93eeb522276c75ce9f3e333d58b9d2bf07cc63407f1b0406b69ed6e",
+   "excerpt": "sources/excerpts/robert-frost/the-wood-pile.2.pg.txt",
+   "source": "pg:3026",
+   "edition": "",
+   "family": "pg:3026",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 36,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:through.->down.",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "through.",
+     "witness": "down.",
+     "copy_text": "One foot went through. The view was all in lines",
+     "witness_text": "One foot went down. The view was all in lines",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:59824#start=Out%20walking%20in%20the%20frozen%20swamp%20one%20gray%20day&end=With%20the%20slow%20smokeless%20burning%20of%20decay.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/5/9/8/2/59824/59824-0.txt",
+   "sha256": "9464fef58e701ddba51095c0263794833e30d7825053a5e238770b80afed18fd",
+   "excerpt": "sources/excerpts/robert-frost/the-wood-pile.3.pg.txt",
+   "source": "pg:59824",
+   "edition": "",
+   "family": "pg:59824",
+   "independent": true,
+   "lines": [
+    40,
+    40
+   ],
+   "identical_lines": 34,
+   "accidental_lines": 6,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:3026#start=OUT%20walking%20in%20the%20frozen%20swamp%20one%20grey%20day&end=With%20the%20slow%20smokeless%20burning%20of%20decay.",
+   "difference": "5:through.->down.",
+   "category": "supported",
+   "copy": "through.",
+   "witness_reading": "down.",
+   "copy_text": "One foot went through. The view was all in lines",
+   "witness_text": "One foot went down. The view was all in lines",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:59824",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:3026, pg:59824)"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "poem": "robert-burns/for-a-that-and-a-that",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/For a' that and a' that@15152162#start=Is%20there%2C%20for%20honest%20poverty%2C&end=Shall%20brothers%20be%20for%20a%27%20that.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15152162&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "7b92ca5010262961ed3ad136a27363508be5c7a6259f13139cfbdbc3ff89355c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-burns/for-a-that-and-a-that.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "For a’ that and a’ that",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/311"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FFor+a%27+that+and+a%27+that&oldid=15152162"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

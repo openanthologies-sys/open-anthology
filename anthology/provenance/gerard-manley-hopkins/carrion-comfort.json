@@ -1,0 +1,39 @@
+{
+ "poem": "gerard-manley-hopkins/carrion-comfort",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Gerard Manley Hopkins/Carrion Comfort@6593213#start=Not%2C%20I%27ll%20not%2C%20carrion%20comfort%2C%20Despair%2C%20not%20feast%20on%20thee%3B&end=Of%20now%20done%20darkness%20I%20wretch%20lay%20wrestling%20with%20%28my%20God%21%29%20my%20God.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593213&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "4c5ea18bca990488ac3a4df19535355c1de3efec63b7b1d6db058f9234d38591",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/gerard-manley-hopkins/carrion-comfort.1.ws.html",
+  "source": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "edition": "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Carrion Comfort",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/78",
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/79"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Gerard+Manley+Hopkins%2FCarrion+Comfort&oldid=6593213"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

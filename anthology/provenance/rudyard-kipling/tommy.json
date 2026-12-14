@@ -1,0 +1,43 @@
+{
+ "poem": "rudyard-kipling/tommy",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Ballads and Barrack-Room Ballads/Tommy@12477784#start=I%20went%20into%20a%20public-%E2%80%99ouse%20to%20get%20a%20pint%20o%E2%80%99%20beer%2C&end=An%E2%80%99%20Tommy%20ain%E2%80%99t%20a%20bloomin%E2%80%99%20fool%E2%80%94you%20bet%20that%20Tommy%20sees%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12477784&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "12460847ad25bb6ad5b4eac14d7bed30485b12105d787d65fdfe7317d86e0991",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/rudyard-kipling/tommy.1.ws.html",
+  "source": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "edition": "Rudyard Kipling, Ballads and Barrack-Room Ballads (New York and London, Macmillan and Co., 1892)",
+  "edition_year": 1892,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Ballads_and_Barrack-Room_Ballads_(1892).djvu&oldid=12476892 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Ballads and Barrack-Room Ballads (1892).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Tommy",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/158",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/159",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/160",
+   "Page:Ballads and Barrack-Room Ballads (1892).djvu/161"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Ballads+and+Barrack-Room+Ballads%2FTommy&oldid=12477784"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

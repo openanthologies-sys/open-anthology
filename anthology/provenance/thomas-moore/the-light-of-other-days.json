@@ -93,7 +93,7 @@
      "witness": "hath",
      "copy_text": "Ere slumber’s chain has bound me,",
      "witness_text": "Ere Slumber’s chain hath bound me,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "12:has->hath",
@@ -103,7 +103,7 @@
      "witness": "hath",
      "copy_text": "Ere slumber’s chain has bound me,",
      "witness_text": "Ere Slumber’s chain hath bound me,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "26:has->hath",
@@ -113,20 +113,75 @@
      "witness": "hath",
      "copy_text": "Ere slumber’s chain has bound me,",
      "witness_text": "Ere Slumber’s chain hath bound me,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Oft%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "difference": "2:has->hath",
+   "category": "supported",
+   "copy": "has",
+   "witness_reading": "hath",
+   "copy_text": "Ere slumber’s chain has bound me,",
+   "witness_text": "Ere Slumber’s chain hath bound me,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/304",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2619#start=Oft%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "difference": "12:has->hath",
+   "category": "supported",
+   "copy": "has",
+   "witness_reading": "hath",
+   "copy_text": "Ere slumber’s chain has bound me,",
+   "witness_text": "Ere Slumber’s chain hath bound me,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/304",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2619#start=Oft%20in%20the%20stilly%20night%2C&end=Of%20other%20days%20around%20me.&end_occurrence=2",
+   "difference": "26:has->hath",
+   "category": "supported",
+   "copy": "has",
+   "witness_reading": "hath",
+   "copy_text": "Ere slumber’s chain has bound me,",
+   "witness_text": "Ere Slumber’s chain hath bound me,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems_that_every_child_should_know_%28ed._Burt%2C_1904%29.djvu/304",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 3,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
-  "level 2: agrees with pg:66619, pg:19221",
+  "level 2: agrees with pg:66619, pg:19221, pg:2619",
   "level 3: Wikisource scan pages all validated (quality 4)"
  ]
 }

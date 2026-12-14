@@ -1,0 +1,37 @@
+{
+ "poem": "alfred-tennyson/in-memoriam-007",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:In Memoriam (Tennyson)/Canto 7@11698820#start=Dark%20house%2C%20by%20which%20once%20more%20I%20stand&end=On%20the%20bald%20street%20breaks%20the%20blank%20day.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11698820&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "43fc8133368f38ba152889bf6dcdcf41a1b66e4f8a38013e0c8e33c284e01b14",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/alfred-tennyson/in-memoriam-007.1.ws.html",
+  "source": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "edition": "Alfred Tennyson, In Memoriam (London, Edward Moxon, 1850)",
+  "edition_year": 1850,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:In_memoriam_(IA_inmemoriam00tennrich).pdf&oldid=11762772 (Index page fields; scan of the title page linked there)",
+  "family": "ws:In memoriam (IA inmemoriam00tennrich).pdf",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "VII",
+  "title_source": "editor",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:In memoriam (IA inmemoriam00tennrich).pdf/29"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=In+Memoriam+%28Tennyson%29%2FCanto+7&oldid=11698820"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

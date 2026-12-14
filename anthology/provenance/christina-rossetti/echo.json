@@ -1,0 +1,39 @@
+{
+ "poem": "christina-rossetti/echo",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Goblin Market and Other Poems (1862)/Echo@13254376#start=Come%20to%20me%20in%20the%20silence%20of%20the%20night%3B&end=As%20long%20ago%2C%20my%20love%2C%20how%20long%20ago%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13254376&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c672e1475fa08ea103625fe80e34721b506d86d984c5e04bb49e81a98783bef0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/christina-rossetti/echo.1.ws.html",
+  "source": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "edition": "Christina Georgina Rossetti, Goblin Market and Other Poems (London & Cambridge, UK, Macmillan & Co., 1862)",
+  "edition_year": 1862,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Goblin_Market_and_Other_Poems_-_C_G_Rossetti_(1862,_1st_ed).djvu&oldid=16358882 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Echo",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/96",
+   "Page:Goblin Market and Other Poems - C G Rossetti (1862, 1st ed).djvu/97"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Goblin+Market+and+Other+Poems+%281862%29%2FEcho&oldid=13254376"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

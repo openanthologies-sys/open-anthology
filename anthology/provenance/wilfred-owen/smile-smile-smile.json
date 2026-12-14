@@ -1,0 +1,38 @@
+{
+ "poem": "wilfred-owen/smile-smile-smile",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems by Wilfred Owen/Smile, Smile, Smile@3741203#start=Head%20to%20limp%20head%2C%20the%20sunk-eyed%20wounded%20scanned&end=Say%3A%20How%20they%20smile%21%20They%27re%20happy%20now%2C%20poor%20things.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=3741203&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "1312a6daa4a5604567eee076b9ac925dc5d38088f5aad442b99c6ef2d778a4e4",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/wilfred-owen/smile-smile-smile.1.ws.html",
+  "source": "ws:Poems (Owen, 1920).djvu",
+  "edition": "Wilfred Owen, Poems by Wilfred Owen (Chatto & Windus, 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_(Owen,_1920).djvu&oldid=11207725 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems (Owen, 1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "Smile, Smile, Smile",
+  "title_source": "source heading",
+  "page_qualities": [
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems (Owen, 1920).djvu/46"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+by+Wilfred+Owen%2FSmile%2C+Smile%2C+Smile&oldid=3741203"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

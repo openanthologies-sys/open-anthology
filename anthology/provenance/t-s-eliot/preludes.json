@@ -1,0 +1,56 @@
+{
+ "poem": "t-s-eliot/preludes",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:1459#start=The%20winter%20evening%20settles%20down&end=Gathering%20fuel%20in%20vacant%20lots.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/1/4/5/1459/1459-0.txt",
+  "sha256": "df90391c3117b14f8d0b7dcd8f6f40aef2abacd38cecc201e1aa84451bc42ce1",
+  "retrieved": "2026-12-07",
+  "excerpt": "sources/excerpts/t-s-eliot/preludes.1.pg.txt",
+  "source": "pg:1459",
+  "edition": "T. S. Eliot, Prufrock and Other Observations (1917)",
+  "edition_year": 1917,
+  "edition_evidence": "wikidata:Q3924786 P577 (Prufrock and Other Observations); PG #1459 prints no title-page year",
+  "family": "pg:1459",
+  "proofread": "",
+  "title": "Preludes",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:1567#start=The%20winter%20evening%20settles%20down&end=Gathering%20fuel%20in%20vacant%20lots.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/5/6/1567/1567-0.txt",
+   "sha256": "db45150e3ced12ce8acab9d2896d0298e739832c16591429ff9b644d49d27b1d",
+   "excerpt": "sources/excerpts/t-s-eliot/preludes.2.pg.txt",
+   "source": "pg:1567",
+   "edition": "T. S. Eliot, Poems (1920)",
+   "family": "pg:1567",
+   "independent": true,
+   "lines": [
+    54,
+    54
+   ],
+   "identical_lines": 53,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [
+  {
+   "locator": "gutenberg:58992#first=The%20winter%20evening%20settles%20down",
+   "error": "PG #58992: best match for 'The winter evening settles down' is weak (0.21)"
+  }
+ ],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:1567)"
+ ]
+}

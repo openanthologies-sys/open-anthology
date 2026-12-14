@@ -1,0 +1,29 @@
+# Edition records for leads-early.toml (title-page lines copied by code from the cached PG texts).
+
+[source."pg:9601"]
+edition = "Alexander Pope, The Poetical Works of Alexander Pope, Volume 2 (1856)"
+edition_year = 1856
+evidence = "PG #9601 transcribed title page (lines copied): Produced by Jonathan Ingram, David King and PG Distributed Proofreaders / THE / POETICAL WORKS / OF / ALEXANDER POPE. / _With Memoir, Critical Dissertation, and Explanatory Notes_, / BY THE / REV. GEORGE GILFILLAN. / VOL. II. / M.DCCC.LVI. / THE GENIUS AND POETRY OF POPE. / Few poets during their lifetime have been at once so much admired and so"
+family = "pg:9601"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, David King and PG Distributed Proofreaders')"
+
+
+[source."se:thomas-gray_poetry"]
+edition = "Thomas Gray, The Poetical Works of Thomas Gray, ed. John Bradshaw (1891), as transcribed by Standard Ebooks against scans of that edition"
+edition_year = 1891
+evidence = "https://archive.org/details/worksofthomasgra00grayiala (Internet Archive metadata: title 'The poetical works of Thomas Gray', date 1891; named in the SE content.opf dc:source)"
+family = "se:thomas-gray_poetry"
+
+[source."pg:22421"]
+edition = "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)"
+edition_year = 1898
+evidence = "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE"
+family = "pg:22421"
+proofread = "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')"
+
+
+[source."ws:Tempest (1918) Yale.djvu"]
+edition = "William Shakespeare, The Tempest, ed. Chauncey B. Tinker (New Haven, Yale University Press, 1918)"
+edition_year = 1918
+evidence = "https://en.wikisource.org/w/index.php?title=Index:Tempest_(1918)_Yale.djvu&oldid=14331630 (Index page fields: Publisher, Address, Year)"
+family = "ws:Tempest (1918) Yale.djvu"

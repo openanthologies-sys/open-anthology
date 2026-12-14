@@ -53,7 +53,7 @@
      "witness": "or",
      "copy_text": "Myrrh from the forest, and gold from the mine?",
      "witness_text": "Myrrh from the forest, or gold from the mine?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "None:->Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
@@ -63,7 +63,7 @@
      "witness": "Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
      "copy_text": "Dearer to God are the prayers of the poor.",
      "witness_text": "Brightest and best of the Sons of the morning!",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -71,7 +71,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2619#start=Brightest%20and%20best%20of%20the%20Sons%20of%20the%20morning%21&end=Guide%20where%20our%20Infant%20Redeemer%20is%20laid%21&occurrence=1&end_occurrence=2",
+   "difference": "12:and->or",
+   "category": "variant",
+   "copy": "and",
+   "witness_reading": "or",
+   "copy_text": "Myrrh from the forest, and gold from the mine?",
+   "witness_text": "Myrrh from the forest, or gold from the mine?",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AA_Selection_of_Hymns_Used_in_the_Parish_Church%2C_and_the_Church_of_the_Holy_Trinity%2C_Ulverston%2C_Ed._by_R._Daniel.djvu/16",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2619#start=Brightest%20and%20best%20of%20the%20Sons%20of%20the%20morning%21&end=Guide%20where%20our%20Infant%20Redeemer%20is%20laid%21&occurrence=1&end_occurrence=2",
+   "difference": "None:->Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "Brightest and best of the Sons of the morning! Dawn on our darkness and lend us thine aid! Star of the East, the horizon adorning, Guide where our Infant Redeemer is laid!",
+   "copy_text": "Dearer to God are the prayers of the poor.",
+   "witness_text": "Brightest and best of the Sons of the morning!",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows A Selection of Hymns, Used in the Parish Church, and the Church of The Holy Trinity, Ulverston, ed. Robert Daniel (1863)",
+   "scan": "https://en.wikisource.org/w/index.php?title=A+Selection+of+Hymns%2C+Used+in+the+Parish+Church%2C+and+the+Church+of+the+Holy+Trinity%2C+Ulverston%2FHymn+11&oldid=10473807",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

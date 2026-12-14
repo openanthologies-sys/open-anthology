@@ -1,12 +1,12 @@
 {
  "poem": "anonymous/as-i-was-walking-all-alane",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wspages:Golden Treasury of English Songs and Lyrics.djvu@104#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&contentmodel=wikitext&disablelimitreport=1&format=json&formatversion=2&prop=text&text=%3Cpages+index%3D%22Golden+Treasury+of+English+Songs+and+Lyrics.djvu%22+from%3D104+to%3D104+%2F%3E&title=Golden+Treasury+of+English+Songs+and+Lyrics.djvu",
   "sha256": "084cfad5c853e6bee738786cf0411e101d7ecb7c2259068fe46394122b97bc44",
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/anonymous/as-i-was-walking-all-alane.1.ws.html",
   "source": "ws:Golden Treasury of English Songs and Lyrics.djvu",
   "edition": "The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
@@ -26,7 +26,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
+   "locator": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
    "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
@@ -37,11 +37,11 @@
    "independent": true,
    "lines": [
     20,
-    4
+    20
    ],
-   "identical_lines": 1,
-   "accidental_lines": 1,
-   "stanza_breaks_differ": true,
+   "identical_lines": 8,
+   "accidental_lines": 4,
+   "stanza_breaks_differ": false,
    "substantive": [
     {
      "key": "3:t’other->tither did",
@@ -64,27 +64,77 @@
      "status": "accepted"
     },
     {
-     "key": "4:today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to->",
+     "key": "4:today?’->the day?’",
      "copy_line": 4,
-     "witness_line": null,
-     "copy": "today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to",
-     "witness": "",
+     "witness_line": 4,
+     "copy": "today?’",
+     "witness": "the day?’",
      "copy_text": "‘Where sall we gang and dine today?’",
-     "witness_text": "",
-     "status": "accepted"
+     "witness_text": "‘Whar sall we gang and dine the day?’",
+     "status": "drafted"
     },
     {
-     "key": "9:hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’->day?’",
-     "copy_line": 9,
-     "witness_line": 4,
-     "copy": "hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’",
-     "witness": "day?’",
-     "copy_text": "‘His hound is to the hunting gane,",
-     "witness_text": "‘Whar sall we gang and dine the day?’",
-     "status": "accepted"
+     "key": "None:->his",
+     "copy_line": null,
+     "witness_line": 8,
+     "copy": "",
+     "witness": "his",
+     "copy_text": "But his hawk, his hound, and lady fair.",
+     "witness_text": "But his hawk, his hound, and his lady fair.",
+     "status": "drafted"
+    },
+    {
+     "key": "11:another->anither",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "another",
+     "witness": "anither",
+     "copy_text": "His lady’s ta’en another mate,",
+     "witness_text": "His lady’s ta’en anither mate,",
+     "status": "drafted"
+    },
+    {
+     "key": "14:pick->pike",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "pick",
+     "witness": "pike",
+     "copy_text": "And I’ll pick out his bonny blue een:",
+     "witness_text": "And I’ll pike out his bonny blue e’en:",
+     "status": "drafted"
+    },
+    {
+     "key": "17:makes->maks",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "makes",
+     "witness": "maks",
+     "copy_text": "‘Mony a one for him makes mane,",
+     "witness_text": "‘Mony a one for him maks mane,",
+     "status": "drafted"
+    },
+    {
+     "key": "18:where->whar",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "where",
+     "witness": "whar",
+     "copy_text": "But nane sall ken where he is gane;",
+     "witness_text": "But nane sall ken whar he is gane:",
+     "status": "drafted"
+    },
+    {
+     "key": "19:arc->are",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "arc",
+     "witness": "are",
+     "copy_text": "O’er his white banes. when they arc bare.",
+     "witness_text": "O’er his white banes, when they are bare,",
+     "status": "drafted"
     }
    ],
-   "agrees": true
+   "agrees": false
   },
   {
    "locator": "gutenberg:19221#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%22&occurrence=1",
@@ -118,7 +168,7 @@
    "agrees": true
   },
   {
-   "locator": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=As%20I%20was%20walking%20all%20alane%2C",
+   "locator": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/4/4/5/9/44593/44593-0.txt",
    "sha256": "caf5a71072d36775264ff22dd9212500d34ddea0600b42eaafc4e5ee774309e9",
@@ -129,31 +179,121 @@
    "independent": true,
    "lines": [
     20,
-    1
+    21
    ],
-   "identical_lines": 0,
-   "accidental_lines": 1,
+   "identical_lines": 5,
+   "accidental_lines": 6,
    "stanza_breaks_differ": true,
    "substantive": [
     {
-     "key": "2:I heard twa corbies making a mane; The tane unto the t’other say, ‘Where sall we gang and dine today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to the hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’->",
-     "copy_line": 2,
-     "witness_line": null,
-     "copy": "I heard twa corbies making a mane; The tane unto the t’other say, ‘Where sall we gang and dine today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to the hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’",
-     "witness": "",
-     "copy_text": "I heard twa corbies making a mane;",
-     "witness_text": "",
-     "status": "accepted"
+     "key": "3:t’other->tither did",
+     "copy_line": 3,
+     "witness_line": 3,
+     "copy": "t’other",
+     "witness": "tither did",
+     "copy_text": "The tane unto the t’other say,",
+     "witness_text": "The tane unto the tither did say,",
+     "status": "drafted"
+    },
+    {
+     "key": "4:‘Where->‘Whar",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "‘Where",
+     "witness": "‘Whar",
+     "copy_text": "‘Where sall we gang and dine today?’",
+     "witness_text": "‘Whar sall we gang and dine the day?’",
+     "status": "drafted"
+    },
+    {
+     "key": "4:today?’->the day?’",
+     "copy_line": 4,
+     "witness_line": 4,
+     "copy": "today?’",
+     "witness": "the day?’",
+     "copy_text": "‘Where sall we gang and dine today?’",
+     "witness_text": "‘Whar sall we gang and dine the day?’",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->his",
+     "copy_line": null,
+     "witness_line": 8,
+     "copy": "",
+     "witness": "his",
+     "copy_text": "But his hawk, his hound, and lady fair.",
+     "witness_text": "But his hawk, his hound, and his lady fair.",
+     "status": "drafted"
+    },
+    {
+     "key": "11:another->anither",
+     "copy_line": 11,
+     "witness_line": 11,
+     "copy": "another",
+     "witness": "anither",
+     "copy_text": "His lady’s ta’en another mate,",
+     "witness_text": "His lady’s ta’en anither mate,",
+     "status": "drafted"
+    },
+    {
+     "key": "14:pick->pike",
+     "copy_line": 14,
+     "witness_line": 14,
+     "copy": "pick",
+     "witness": "pike",
+     "copy_text": "And I’ll pick out his bonny blue een:",
+     "witness_text": "And I’ll pike out his bonny blue e’en:",
+     "status": "drafted"
+    },
+    {
+     "key": "17:makes->maks",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "makes",
+     "witness": "maks",
+     "copy_text": "‘Mony a one for him makes mane,",
+     "witness_text": "‘Mony a one for him maks mane,",
+     "status": "drafted"
+    },
+    {
+     "key": "18:where->whar",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "where",
+     "witness": "whar",
+     "copy_text": "But nane sall ken where he is gane;",
+     "witness_text": "But nane sall ken whar he is gane:",
+     "status": "drafted"
+    },
+    {
+     "key": "19:arc->are",
+     "copy_line": 19,
+     "witness_line": 19,
+     "copy": "arc",
+     "witness": "are",
+     "copy_text": "O’er his white banes. when they arc bare.",
+     "witness_text": "O’er his white banes, when they are bare,",
+     "status": "drafted"
+    },
+    {
+     "key": "None:->FOOTNOTES:",
+     "copy_line": null,
+     "witness_line": 21,
+     "copy": "",
+     "witness": "FOOTNOTES:",
+     "copy_text": "The wind sall blaw for evermair.’",
+     "witness_text": "FOOTNOTES:",
+     "status": "drafted"
     }
    ],
-   "agrees": true
+   "agrees": false
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
  "adjudications": [
   {
-   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
    "difference": "3:t’other->tither did",
    "category": "supported",
    "copy": "t’other",
@@ -171,7 +311,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
    "difference": "4:‘Where->‘Whar",
    "category": "supported",
    "copy": "‘Where",
@@ -189,7 +329,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
    "difference": "4:today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to->",
    "category": "supported",
    "copy": "today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to",
@@ -207,7 +347,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
    "difference": "9:hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’->day?’",
    "category": "supported",
    "copy": "hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’",
@@ -243,7 +383,7 @@
    "accepted_on": "2026-12-06"
   },
   {
-   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=As%20I%20was%20walking%20all%20alane%2C",
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=%E2%80%98Whar%20sall%20we%20gang%20and%20dine%20the%20day%3F%E2%80%99",
    "difference": "2:I heard twa corbies making a mane; The tane unto the t’other say, ‘Where sall we gang and dine today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to the hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’->",
    "category": "supported",
    "copy": "I heard twa corbies making a mane; The tane unto the t’other say, ‘Where sall we gang and dine today?’ In behint yon auld fail dyke, I wot there lies a new-slain Knight; And naebody kens that he lies there, But his hawk, his hound, and lady fair. ‘His hound is to the hunting gane, His hawk to fetch the wild-fowl hame, His lady’s ta’en another mate, So we may mak our dinner sweet. ‘Ye’ll sit on his white hause-bane, And I’ll pick out his bonny blue een: Wi’ ae lock o’ his gowden hair We’ll theek our nest when it grows bare. ‘Mony a one for him makes mane, But nane sall ken where he is gane; O’er his white banes. when they arc bare. The wind sall blaw for evermair.’",
@@ -259,12 +399,267 @@
    "accepted_by": "rule",
    "rule": "independent-witness-agrees",
    "accepted_on": "2026-12-06"
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "4:today?’->the day?’",
+   "category": "version",
+   "copy": "today?’",
+   "witness_reading": "the day?’",
+   "copy_text": "‘Where sall we gang and dine today?’",
+   "witness_text": "‘Whar sall we gang and dine the day?’",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "None:->his",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "his",
+   "copy_text": "But his hawk, his hound, and lady fair.",
+   "witness_text": "But his hawk, his hound, and his lady fair.",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "11:another->anither",
+   "category": "version",
+   "copy": "another",
+   "witness_reading": "anither",
+   "copy_text": "His lady’s ta’en another mate,",
+   "witness_text": "His lady’s ta’en anither mate,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "14:pick->pike",
+   "category": "version",
+   "copy": "pick",
+   "witness_reading": "pike",
+   "copy_text": "And I’ll pick out his bonny blue een:",
+   "witness_text": "And I’ll pike out his bonny blue e’en:",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "17:makes->maks",
+   "category": "version",
+   "copy": "makes",
+   "witness_reading": "maks",
+   "copy_text": "‘Mony a one for him makes mane,",
+   "witness_text": "‘Mony a one for him maks mane,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "18:where->whar",
+   "category": "version",
+   "copy": "where",
+   "witness_reading": "whar",
+   "copy_text": "But nane sall ken where he is gane;",
+   "witness_text": "But nane sall ken whar he is gane:",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=As%20I%20was%20walking%20all%20alane&end=The%20wind%20sall%20blaw%20for%20evermair.%E2%80%99",
+   "difference": "19:arc->are",
+   "category": "version",
+   "copy": "arc",
+   "witness_reading": "are",
+   "copy_text": "O’er his white banes. when they arc bare.",
+   "witness_text": "O’er his white banes, when they are bare,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "3:t’other->tither did",
+   "category": "version",
+   "copy": "t’other",
+   "witness_reading": "tither did",
+   "copy_text": "The tane unto the t’other say,",
+   "witness_text": "The tane unto the tither did say,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "4:‘Where->‘Whar",
+   "category": "version",
+   "copy": "‘Where",
+   "witness_reading": "‘Whar",
+   "copy_text": "‘Where sall we gang and dine today?’",
+   "witness_text": "‘Whar sall we gang and dine the day?’",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "4:today?’->the day?’",
+   "category": "version",
+   "copy": "today?’",
+   "witness_reading": "the day?’",
+   "copy_text": "‘Where sall we gang and dine today?’",
+   "witness_text": "‘Whar sall we gang and dine the day?’",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "None:->his",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "his",
+   "copy_text": "But his hawk, his hound, and lady fair.",
+   "witness_text": "But his hawk, his hound, and his lady fair.",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "11:another->anither",
+   "category": "version",
+   "copy": "another",
+   "witness_reading": "anither",
+   "copy_text": "His lady’s ta’en another mate,",
+   "witness_text": "His lady’s ta’en anither mate,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "14:pick->pike",
+   "category": "version",
+   "copy": "pick",
+   "witness_reading": "pike",
+   "copy_text": "And I’ll pick out his bonny blue een:",
+   "witness_text": "And I’ll pike out his bonny blue e’en:",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "17:makes->maks",
+   "category": "version",
+   "copy": "makes",
+   "witness_reading": "maks",
+   "copy_text": "‘Mony a one for him makes mane,",
+   "witness_text": "‘Mony a one for him maks mane,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "18:where->whar",
+   "category": "version",
+   "copy": "where",
+   "witness_reading": "whar",
+   "copy_text": "But nane sall ken where he is gane;",
+   "witness_text": "But nane sall ken whar he is gane:",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "19:arc->are",
+   "category": "version",
+   "copy": "arc",
+   "witness_reading": "are",
+   "copy_text": "O’er his white banes. when they arc bare.",
+   "witness_text": "O’er his white banes, when they are bare,",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:44593#start=As%20I%20was%20walking%20all%20alane%2C&end=FOOTNOTES%3A&end_occurrence=1",
+   "difference": "None:->FOOTNOTES:",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "FOOTNOTES:",
+   "copy_text": "The wind sall blaw for evermair.’",
+   "witness_text": "FOOTNOTES:",
+   "proposal": null,
+   "reason": "this witness differs in 6 of 20 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
   }
  ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:66619, pg:19221, pg:44593"
+  "level 2: agrees with pg:19221"
  ]
 }

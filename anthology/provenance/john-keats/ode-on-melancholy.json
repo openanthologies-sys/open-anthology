@@ -48,7 +48,7 @@
      "witness": "nor",
      "copy_text": "Nor let the beetle, or the death-moth be",
      "witness_text": "Nor let the beetle, nor the death-moth be",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "14:hills->hill",
@@ -58,7 +58,7 @@
      "witness": "hill",
      "copy_text": "And hides the green hills in an April shroud;",
      "witness_text": "And hides the green hill in an April shroud;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "16:salt-sand wave,->salt sand-wave,",
@@ -68,7 +68,7 @@
      "witness": "salt sand-wave,",
      "copy_text": "Or on the rainbow of the salt-sand wave,",
      "witness_text": "Or on the rainbow of the salt sand-wave,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "25:Aye,->Ay,",
@@ -78,7 +78,7 @@
      "witness": "Ay,",
      "copy_text": "Aye, in the very temple of Delight",
      "witness_text": "Ay, in the very temple of Delight",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -86,7 +86,68 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=No%2C%20no%21%20go%20not%20to%20Lethe%2C%20neither%20twist&end=And%20be%20among%20her%20cloudy%20trophies%20hung.",
+   "difference": "6:or->nor",
+   "category": "variant",
+   "copy": "or",
+   "witness_reading": "nor",
+   "copy_text": "Nor let the beetle, or the death-moth be",
+   "witness_text": "Nor let the beetle, nor the death-moth be",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=No%2C%20no%21%20go%20not%20to%20Lethe%2C%20neither%20twist&end=And%20be%20among%20her%20cloudy%20trophies%20hung.",
+   "difference": "14:hills->hill",
+   "category": "variant",
+   "copy": "hills",
+   "witness_reading": "hill",
+   "copy_text": "And hides the green hills in an April shroud;",
+   "witness_text": "And hides the green hill in an April shroud;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=No%2C%20no%21%20go%20not%20to%20Lethe%2C%20neither%20twist&end=And%20be%20among%20her%20cloudy%20trophies%20hung.",
+   "difference": "16:salt-sand wave,->salt sand-wave,",
+   "category": "variant",
+   "copy": "salt-sand wave,",
+   "witness_reading": "salt sand-wave,",
+   "copy_text": "Or on the rainbow of the salt-sand wave,",
+   "witness_text": "Or on the rainbow of the salt sand-wave,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=No%2C%20no%21%20go%20not%20to%20Lethe%2C%20neither%20twist&end=And%20be%20among%20her%20cloudy%20trophies%20hung.",
+   "difference": "25:Aye,->Ay,",
+   "category": "variant",
+   "copy": "Aye,",
+   "witness_reading": "Ay,",
+   "copy_text": "Aye, in the very temple of Delight",
+   "witness_text": "Ay, in the very temple of Delight",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Complete Poetical Works of John Keats, Cabinet Edition (Boston and New York, Houghton, Mifflin and Company, 1900), text of the Cambridge Edition",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

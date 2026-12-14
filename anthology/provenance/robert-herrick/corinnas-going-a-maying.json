@@ -1,0 +1,101 @@
+{
+ "poem": "robert-herrick/corinnas-going-a-maying",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22421#start=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn&end=Come%2C%20my%20Corinna%2C%20come%2C%20let%27s%20go%20a-Maying.&title=178.%20CORINNA%27S%20GOING%20A-MAYING.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/4/2/22421/22421-0.txt",
+  "sha256": "ac763c7edb406dd90e8bd23223314f1971a4f11b591088e78183fde6101133e0",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-herrick/corinnas-going-a-maying.1.pg.txt",
+  "source": "pg:22421",
+  "edition": "Robert Herrick, The Hesperides & Noble Numbers: Vol. 1 and 2, ed. Alfred W. Pollard (1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #22421 transcribed title page (lines copied): ROBERT HERRICK / THE HESPERIDES & NOBLE / NUMBERS: EDITED BY / ALFRED POLLARD / WITH A PREFACE BY / A. C. SWINBURNE / VOL. I. / _REVISED EDITION_ / [Illustration] / LONDON: NEW YORK: / LAWRENCE & BULLEN, LTD., CHARLES SCRIBNER'S SONS, / 16 HENRIETTA STREET, W.C. 153-157 FIFTH AVENUE",
+  "family": "pg:22421",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "title": "Corinna’s Going A-maying",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2621#start=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn&end=Come%2C%20my%20Corinna%2C%20come%2C%20let%27s%20go%20a-Maying.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2621/2621-0.txt",
+   "sha256": "1d27eac7e300784fb596c0a6c5137076a8d5e0df8e8bc768670817ab3f245e05",
+   "excerpt": "sources/excerpts/robert-herrick/corinnas-going-a-maying.2.pg.txt",
+   "source": "pg:2621",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 3",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    70,
+    70
+   ],
+   "identical_lines": 47,
+   "accidental_lines": 22,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "13:Whereas->When as",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Whereas",
+     "witness": "When as",
+     "copy_text": "Whereas a thousand virgins on this day",
+     "witness_text": "When as a thousand virgins on this day",
+     "status": "accepted"
+    }
+   ],
+   "agrees": true
+  },
+  {
+   "locator": "gutenberg:66619#start=Get%20up%2C%20get%20up%20for%20shame%21%20The%20blooming%20morn&end=Come%2C%20my%20Corinna%2C%20come%2C%20let%E2%80%99s%20go%20a-Maying.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-herrick/corinnas-going-a-maying.3.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    70,
+    70
+   ],
+   "identical_lines": 40,
+   "accidental_lines": 30,
+   "stanza_breaks_differ": true,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2621#start=Get%20up%2C%20get%20up%20for%20shame%2C%20the%20blooming%20morn&end=Come%2C%20my%20Corinna%2C%20come%2C%20let%27s%20go%20a-Maying.",
+   "difference": "13:Whereas->When as",
+   "category": "supported",
+   "copy": "Whereas",
+   "witness_reading": "When as",
+   "copy_text": "Whereas a thousand virgins on this day",
+   "witness_text": "When as a thousand virgins on this day",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Stephen Blundell and the Online Distributed Proofreading Team')",
+  "level 2: agrees with pg:2621, pg:66619"
+ ]
+}

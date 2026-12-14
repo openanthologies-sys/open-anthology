@@ -1,0 +1,30 @@
+{
+ "poem": "jean-toomer/song-of-the-son",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:60093#start=Pour%20O%20pour%20that%20parting%20soul%20in%20song%2C&end=Caroling%20softly%20souls%20of%20slavery.&title=SONG%20OF%20THE%20SON",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/0/0/9/60093/60093-0.txt",
+  "sha256": "e1f26c81a7ca6c10d9826042926a182e0547a33e14430c20755393500ba14b11",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/jean-toomer/song-of-the-son.1.pg.txt",
+  "source": "pg:60093",
+  "edition": "Jean Toomer and Waldo David Frank, Cane (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #60093 transcribed title page (lines copied): CANE / COPYRIGHT © 1923 BY BONI & LIVERIGHT",
+  "family": "pg:60093",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Robert Tonsing, and the Online Distributed Proofreading Team [credit in the superseded file old/60093-0.txt]')",
+  "title": "Song of the Son",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by: Tim Lindell, Robert Tonsing, and the Online Distributed Proofreading Team [credit in the superseded file old/60093-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "poem": "percy-bysshe-shelley/loves-philosophy",
- "normalizer": "2",
+ "normalizer": "3",
  "copy_text": {
   "locator": "wikisource:The Hundred Best Poems (lyrical) in the English language - second series/Love's Philosophy@13228961#start=THE%20fountains%20mingle%20with%20the%20river%2C&end=If%20thou%20kiss%20not%20me%3F",
   "format": "ws-html",
@@ -59,8 +59,8 @@
     16,
     16
    ],
-   "identical_lines": 9,
-   "accidental_lines": 7,
+   "identical_lines": 10,
+   "accidental_lines": 6,
    "stanza_breaks_differ": true,
    "substantive": [],
    "agrees": true

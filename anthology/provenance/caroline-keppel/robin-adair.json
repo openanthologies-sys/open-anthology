@@ -6,7 +6,7 @@
   "format": "ws-html",
   "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14706807&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
   "sha256": "b7853ab9e38c962fb43c88186fe03cfeb61a5cb6225518f7571d4a179ca7ef93",
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-13",
   "excerpt": "sources/excerpts/caroline-keppel/robin-adair.1.ws.html",
   "source": "ws:Robin Adair (1).pdf",
   "edition": "Robin Adair (Edinburgh, 1818)",
@@ -28,7 +28,7 @@
  },
  "witnesses": [
   {
-   "locator": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%3B&end_occurrence=4",
+   "locator": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
    "format": "pg-text",
    "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
    "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
@@ -39,7 +39,7 @@
    "independent": true,
    "lines": [
     24,
-    36
+    48
    ],
    "identical_lines": 6,
    "accidental_lines": 9,
@@ -53,7 +53,7 @@
      "witness": "He whom",
      "copy_text": "What was’t I wish’d to see?",
      "witness_text": "He whom I wished to see,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:What->",
@@ -63,7 +63,7 @@
      "witness": "",
      "copy_text": "What wish’d too hear?",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "4:too->for to",
@@ -73,7 +73,7 @@
      "witness": "for to",
      "copy_text": "What wish’d too hear?",
      "witness_text": "Wished for to hear;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "6:this town->life",
@@ -83,7 +83,7 @@
      "witness": "life",
      "copy_text": "Made this town a heaven on earth:",
      "witness_text": "Made life a heaven on earth?",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "7:Oh! they are->O, they’re",
@@ -93,7 +93,7 @@
      "witness": "O, they’re",
      "copy_text": "Oh! they are all fled with thee,",
      "witness_text": "O, they’re all fled with thee,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "15:Oh!->O,",
@@ -103,7 +103,7 @@
      "witness": "O,",
      "copy_text": "Oh! it was parting with",
      "witness_text": "O, it was parting with",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:thou’rt cold to->thou art far from",
@@ -113,7 +113,7 @@
      "witness": "thou art far from",
      "copy_text": "But now thou’rt cold to me,",
      "witness_text": "But now thou art far from me,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "19:thou’rt cold to me,->I never see",
@@ -123,7 +123,7 @@
      "witness": "I never see",
      "copy_text": "But now thou’rt cold to me,",
      "witness_text": "But now I never see",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "23:Oh!->O,",
@@ -133,17 +133,17 @@
      "witness": "O,",
      "copy_text": "Oh! I can ne’er forget",
      "witness_text": "O, I can ne’er forget",
-     "status": "open"
+     "status": "drafted"
     },
     {
-     "key": "None:->Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair;",
+     "key": "None:->Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair; When thou wert far at sea, Many made love to me, But still I thought on thee, Robin Adair! Come to my heart again, Robin Adair; Never to part again, Robin Adair; And if thou still art true, I will be constant too, And will wed none but you, Robin Adair!",
      "copy_line": null,
      "witness_line": 25,
      "copy": "",
-     "witness": "Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair;",
+     "witness": "Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair; When thou wert far at sea, Many made love to me, But still I thought on thee, Robin Adair! Come to my heart again, Robin Adair; Never to part again, Robin Adair; And if thou still art true, I will be constant too, And will wed none but you, Robin Adair!",
      "copy_text": "Robin Adair.",
      "witness_text": "Welcome on shore again,",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -151,7 +151,158 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "3:What was’t->He whom",
+   "category": "version",
+   "copy": "What was’t",
+   "witness_reading": "He whom",
+   "copy_text": "What was’t I wish’d to see?",
+   "witness_text": "He whom I wished to see,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "4:What->",
+   "category": "version",
+   "copy": "What",
+   "witness_reading": "",
+   "copy_text": "What wish’d too hear?",
+   "witness_text": "",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "4:too->for to",
+   "category": "version",
+   "copy": "too",
+   "witness_reading": "for to",
+   "copy_text": "What wish’d too hear?",
+   "witness_text": "Wished for to hear;",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "6:this town->life",
+   "category": "version",
+   "copy": "this town",
+   "witness_reading": "life",
+   "copy_text": "Made this town a heaven on earth:",
+   "witness_text": "Made life a heaven on earth?",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "7:Oh! they are->O, they’re",
+   "category": "version",
+   "copy": "Oh! they are",
+   "witness_reading": "O, they’re",
+   "copy_text": "Oh! they are all fled with thee,",
+   "witness_text": "O, they’re all fled with thee,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "15:Oh!->O,",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "O,",
+   "copy_text": "Oh! it was parting with",
+   "witness_text": "O, it was parting with",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "17:thou’rt cold to->thou art far from",
+   "category": "version",
+   "copy": "thou’rt cold to",
+   "witness_reading": "thou art far from",
+   "copy_text": "But now thou’rt cold to me,",
+   "witness_text": "But now thou art far from me,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "19:thou’rt cold to me,->I never see",
+   "category": "version",
+   "copy": "thou’rt cold to me,",
+   "witness_reading": "I never see",
+   "copy_text": "But now thou’rt cold to me,",
+   "witness_text": "But now I never see",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "23:Oh!->O,",
+   "category": "version",
+   "copy": "Oh!",
+   "witness_reading": "O,",
+   "copy_text": "Oh! I can ne’er forget",
+   "witness_text": "O, I can ne’er forget",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=What%27s%20this%20dull%20town%20to%20me%3F&end=Robin%20Adair%21&end_occurrence=8",
+   "difference": "None:->Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair; When thou wert far at sea, Many made love to me, But still I thought on thee, Robin Adair! Come to my heart again, Robin Adair; Never to part again, Robin Adair; And if thou still art true, I will be constant too, And will wed none but you, Robin Adair!",
+   "category": "version",
+   "copy": "",
+   "witness_reading": "Welcome on shore again, Robin Adair! Welcome once more again, Robin Adair! I feel thy trembling hand; Tears in thy eyelids stand, To greet thy native land, Robin Adair! Long I ne’er saw thee, love, Robin Adair; Still I prayed for thee, love, Robin Adair; When thou wert far at sea, Many made love to me, But still I thought on thee, Robin Adair! Come to my heart again, Robin Adair; Never to part again, Robin Adair; And if thou still art true, I will be constant too, And will wed none but you, Robin Adair!",
+   "copy_text": "Robin Adair.",
+   "witness_text": "Welcome on shore again,",
+   "proposal": null,
+   "reason": "this witness differs in 8 of 24 lines: another version of the poem. Choosing the version (and so the copy-text) is the owner's decision.",
+   "scan": "https://en.wikisource.org/wiki/Page%3ARobin_Adair_%281%29.pdf/2",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

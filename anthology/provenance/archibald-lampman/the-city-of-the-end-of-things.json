@@ -1,0 +1,30 @@
+{
+ "poem": "archibald-lampman/the-city-of-the-end-of-things",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:22833#start=Beside%20the%20pounding%20cataracts&end=Is%20deathless%20and%20eternal%20there.&title=THE%20CITY%20OF%20THE%20END%20OF%20THINGS",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/2/8/3/22833/22833-8.txt",
+  "sha256": "bbe112b4dfb210d10df92e383f929e9fe9fe163118b6465dafbdc30c6b12520c",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/archibald-lampman/the-city-of-the-end-of-things.1.pg.txt",
+  "source": "pg:22833",
+  "edition": "Archibald Lampman, Alcyone (1899)",
+  "edition_year": 1899,
+  "edition_evidence": "PG #22833 transcribed title page (lines copied): Produced by Thierry Alberto, V. L. Simpson and the Online / 1899",
+  "family": "pg:22833",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, V. L. Simpson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions (www.canadiana.org))')",
+  "title": "The City of the End of Things",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Thierry Alberto, V. L. Simpson and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by the Canadian Institute for Historical Microreproductions (www.canadiana.org))')",
+  "not level 2: no independent witness"
+ ]
+}

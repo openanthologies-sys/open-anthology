@@ -1,0 +1,30 @@
+{
+ "poem": "anonymous/the-gipsy-laddie",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:20624#start=There%20cam%20singers%20to%20Earl%20Cassillis%27%20gates%2C&end=For%20the%20stealing%20of%20a%20wanton%20lady.%27",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/0/6/2/20624/20624-8.txt",
+  "sha256": "681532199d90600acf9598e6728e27291939188726643cc6ea8290f4ef3b6938",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/anonymous/the-gipsy-laddie.1.pg.txt",
+  "source": "pg:20624",
+  "edition": "Frank Sidgwick, Ballads of Scottish Tradition and Romance, Popular Ballads of the Olden Time - Third Series (1906)",
+  "edition_year": 1906,
+  "edition_evidence": "PG #20624 transcribed title page (line copied): London. MCMVI",
+  "family": "pg:20624",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "The Gipsy Laddie",
+  "title_source": "editor"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Louise Hope, Paul Murray and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

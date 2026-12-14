@@ -1,0 +1,39 @@
+{
+ "poem": "walt-whitman/come-up-from-the-fields-father",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Leaves of Grass (1882)/Drum-Taps/Come Up from the Fields Father@15822342#start=Come%20up%20from%20the%20fields%20father%2C%20here%27s%20a%20letter%20from%20our%20Pete%2C&end=To%20follow%2C%20to%20seek%2C%20to%20be%20with%20her%20dear%20dead%20son.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=15822342&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c3774eeb5b88d74c33f6df750ea10605d0722a21fecbd1ccde68addfcca99fb7",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/walt-whitman/come-up-from-the-fields-father.1.ws.html",
+  "source": "ws:Leaves of Grass (1882).djvu",
+  "edition": "Walt Whitman, Leaves of Grass (1882) (Philadelphia, Rees Welsh & Co., 1882)",
+  "edition_year": 1882,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Leaves_of_Grass_(1882).djvu&oldid=12784268 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Leaves of Grass (1882).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Come Up from the Fields Father",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Leaves of Grass (1882).djvu/242",
+   "Page:Leaves of Grass (1882).djvu/243"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Leaves+of+Grass+%281882%29%2FDrum-Taps%2FCome+Up+from+the+Fields+Father&oldid=15822342"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

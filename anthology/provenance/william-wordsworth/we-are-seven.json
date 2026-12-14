@@ -1,0 +1,45 @@
+{
+ "poem": "william-wordsworth/we-are-seven",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Lyrical Ballads (1798)/We are seven@13902565#start=A%20simple%20child%2C%20dear%20brother%20Jim%2C&end=And%20said%2C%20%22Nay%2C%20we%20are%20seven%21%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=13902565&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "6beab8af85e9b7bf17ea3cc536f95c5f2e9c4f23b49c80e7805b49aa843aceb8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-wordsworth/we-are-seven.1.ws.html",
+  "source": "ws:Lyrical Ballads (Coleridge).djvu",
+  "edition": "William Wordsworth and Samuel Taylor Coleridge, Lyrical Ballads, with a few other poems (London, J. & A. Arch, 1798)",
+  "edition_year": 1798,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Lyrical_Ballads_(Coleridge).djvu&oldid=13397243 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Lyrical Ballads (Coleridge).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "We are seven",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Lyrical Ballads (Coleridge).djvu/130",
+   "Page:Lyrical Ballads (Coleridge).djvu/131",
+   "Page:Lyrical Ballads (Coleridge).djvu/132",
+   "Page:Lyrical Ballads (Coleridge).djvu/133",
+   "Page:Lyrical Ballads (Coleridge).djvu/134"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Lyrical+Ballads+%281798%29%2FWe+are+seven&oldid=13902565"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

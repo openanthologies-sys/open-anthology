@@ -1,0 +1,30 @@
+{
+ "poem": "william-barnes/my-orchad-in-linden-lea",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:21785#start=%27Ithin%20the%20woodlands%2C%20flow%27ry%20gle%C3%A4ded%2C&end=Do%20le%C3%A4n%20down%20low%20in%20Linden%20Lea.&end_occurrence=3&title=MY%20ORCHA%27D%20IN%20LINDEN%20LEA.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/2/1/7/8/21785/21785-8.txt",
+  "sha256": "cbe6da419502052a1a5802fa941425deda03cae6ddd29887859fcc3710bd65ed",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/william-barnes/my-orchad-in-linden-lea.1.pg.txt",
+  "source": "pg:21785",
+  "edition": "William Barnes, Poems of Rural Life in the Dorset Dialect (1903)",
+  "edition_year": 1903,
+  "edition_evidence": "PG #21785 transcribed title page (lines copied): Produced by Jonathan Ingram, Lesley Halamek and the Online / LONDON: KEGAN PAUL, TRENCH, TRÜBNER & Co., LTD. 1903",
+  "family": "pg:21785",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Lesley Halamek and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "title": "My Orcha’d in Linden Lea",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Jonathan Ingram, Lesley Halamek and the Online Distributed Proofreading Team at http://www.pgdp.net')",
+  "not level 2: no independent witness"
+ ]
+}

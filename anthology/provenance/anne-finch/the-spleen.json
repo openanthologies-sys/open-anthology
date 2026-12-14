@@ -1,0 +1,46 @@
+{
+ "poem": "anne-finch/the-spleen",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poems of Anne Countess of Winchilsea/The Spleen@14914967#start=What%20art%20thou%2C%20SPLEEN%2C%20which%20ev%27ry%20thing%20dost%20ape%3F&end=And%20sunk%20beneath%20thy%20Chain%20to%20a%20lamented%20Grave.%20150",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14914967&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "c965d6ac4b416f63b07bdcd3694ca77ed503ab556594d90c6d53d47f535b8cc8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/anne-finch/the-spleen.1.ws.html",
+  "source": "ws:Poems of Anne Countess of Winchilsea 1903.djvu",
+  "edition": "Anne, Countess of Winchilsea, The Poems of Anne Countess of Winchilsea: from the original edition of 1713 and from unpublished manuscripts, ed. Myra Reynolds (Chicago, University of Chicago Press, 1903)",
+  "edition_year": 1903,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Anne_Countess_of_Winchilsea_1903.djvu&oldid=15801443 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Anne Countess of Winchilsea 1903.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 4 (min over pages)",
+  "title": "The Spleen",
+  "title_source": "source heading",
+  "page_qualities": [
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "scan_pages": [
+   "Page:Poems of Anne Countess of Winchilsea 1903.djvu/386",
+   "Page:Poems of Anne Countess of Winchilsea 1903.djvu/387",
+   "Page:Poems of Anne Countess of Winchilsea 1903.djvu/388",
+   "Page:Poems of Anne Countess of Winchilsea 1903.djvu/389",
+   "Page:Poems of Anne Countess of Winchilsea 1903.djvu/390"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poems+of+Anne+Countess+of+Winchilsea%2FThe+Spleen&oldid=14914967"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "validated-scan",
+ "level": 2,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 4 (min over pages)",
+  "level 2: basis = \"validated-scan\" (no independent witness; every scan page validated, quality 4)"
+ ]
+}

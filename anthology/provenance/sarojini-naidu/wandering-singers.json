@@ -1,0 +1,39 @@
+{
+ "poem": "sarojini-naidu/wandering-singers",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Golden Threshold/Folk Songs/Wandering Singers@4846646#start=Where%20the%20voice%20of%20the%20wind%20calls%20our%20wandering%20feet%2C&end=The%20voice%20of%20the%20wind%20is%20the%20voice%20of%20our%20fate.&title=WANDERING%20SINGERS",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=4846646&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "d90e56614bb78282c098aa95dfd9ca48eebd470072424843058e577395990ed3",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/sarojini-naidu/wandering-singers.1.ws.html",
+  "source": "ws:The Golden Threshold.djvu",
+  "edition": "Sarojini Naidu, The Golden Threshold (William Heinemann, 1905)",
+  "edition_year": 1905,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Golden_Threshold.djvu&oldid=11211026 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Golden Threshold.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Wandering Singers",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Golden Threshold.djvu/38",
+   "Page:The Golden Threshold.djvu/39"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Golden+Threshold%2FFolk+Songs%2FWandering+Singers&oldid=4846646"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

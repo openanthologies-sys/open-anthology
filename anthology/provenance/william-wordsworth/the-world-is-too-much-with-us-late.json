@@ -51,7 +51,7 @@
      "witness": "rising",
      "copy_text": "Have sight of Proteus coming from the sea;",
      "witness_text": "Have sight of Proteus rising from the sea;",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -82,7 +82,7 @@
      "witness": "rising",
      "copy_text": "Have sight of Proteus coming from the sea;",
      "witness_text": "Have sight of Proteus rising from the sea;",
-     "status": "open"
+     "status": "drafted"
     }
    ],
    "agrees": false
@@ -90,7 +90,38 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreath%C3%A8d%20horn.",
+   "difference": "13:coming->rising",
+   "category": "check-scan",
+   "copy": "coming",
+   "witness_reading": "rising",
+   "copy_text": "Have sight of Proteus coming from the sea;",
+   "witness_text": "Have sight of Proteus rising from the sea;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/134",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2621#start=The%20world%20is%20too%20much%20with%20us%3B%20late%20and%20soon%2C&end=Or%20hear%20old%20Triton%20blow%20his%20wreathed%20horn.",
+   "difference": "13:coming->rising",
+   "category": "check-scan",
+   "copy": "coming",
+   "witness_reading": "rising",
+   "copy_text": "Have sight of Proteus coming from the sea;",
+   "witness_text": "Have sight of Proteus rising from the sea;",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoems%2C_in_two_volumes_%28IA_poemsintwovolume01word%29.pdf/134",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
  "scan_checks": [],
  "level": 1,
  "level_reasons": [

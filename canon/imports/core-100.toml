@@ -35,7 +35,7 @@ pub_evidence = "by 1855: title page of the copy-text edition, https://en.wikisou
 [[poem]]
 poet = "john-keats"
 work_id = "john-keats/la-belle-dame-sans-merci"
-copy = "wikisource:The Poetical Works of John Keats/La Belle Dame sans Merci@13917845#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&occurrence=2"
+copy = "wikisource:The Poetical Works of John Keats/La Belle Dame sans Merci@13917845#start=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C&end=And%20no%20birds%20sing.&occurrence=1&end_occurrence=2"
 witnesses = ["gutenberg:66619#first=%E2%80%98O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C", "gutenberg:19221#first=%22O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C", "gutenberg:2620#first=O%20what%20can%20ail%20thee%2C%20knight-at-arms%2C"]
 wikidata = "Q2605026"
 tier = "core"
@@ -254,7 +254,7 @@ pub_evidence = "wikidata:Q3201713 P577"
 [[poem]]
 poet = "robert-frost"
 work_id = "robert-frost/mending-wall"
-copy = "wikisource:Collected Poems of Robert Frost (1930)/Mending Wall@16154907#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%98Good%20fences%20make%20good%20neighbours.%E2%80%99&occurrence=2"
+copy = "wikisource:Collected Poems of Robert Frost (1930)/Mending Wall@16154907#start=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C&end=He%20says%20again%2C%20%E2%80%98Good%20fences%20make%20good%20neighbours.%E2%80%99&occurrence=1"
 witnesses = ["gutenberg:58992#first=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C", "gutenberg:65807#first=Something%20there%20is%20that%20doesn%E2%80%99t%20love%20a%20wall%2C"]
 wikidata = "Q12404873"
 tier = "core"
@@ -407,7 +407,7 @@ tier = "core"
 [[poem]]
 poet = "john-dryden"
 work_id = "john-dryden/a-song-for-st-cecilias-day-1687"
-copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@64-65#start=From%20harmony%2C%20from%20heavenly%20harmony&end=And%20Music%20shall%20untune%20the%20sky."
+copy = "wspages:Golden Treasury of English Songs and Lyrics.djvu@64-65#start=From%20Harmony%2C%20from%20heavenly%20Harmony&end=And%20Music%20shall%20untune%20the%20sky."
 title = "A Song for St. Cecilia’s Day, 1687"
 title_evidence = "the Oxford Book of English Verse (1900), no. 399 (PG #66619; canon/signals/pg66619-obev.csv)"
 slug = "from-harmony-from-heavenly-harmony"
@@ -431,7 +431,7 @@ pub_evidence = "wikidata:Q7810956 P577"
 [[poem]]
 poet = "robert-burns"
 work_id = "robert-burns/ae-fond-kiss"
-copy = "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=2"
+copy = "wikisource:The Book of Scottish Song/Ae fond kiss@14637912#start=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B&end=Warring%20sighs%20and%20groans%20I%27ll%20wage%20thee.&occurrence=1&end_occurrence=2"
 witnesses = ["gutenberg:66619#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B", "gutenberg:2620#first=Ae%20fond%20kiss%2C%20and%20then%20we%20sever%3B"]
 wikidata = "Q15726350"
 tier = "core"
@@ -442,7 +442,7 @@ pub_evidence = "by 1843: title page of the copy-text edition, https://en.wikisou
 [[poem]]
 poet = "thomas-campbell"
 work_id = "thomas-campbell/the-battle-of-the-baltic"
-copy = "wikisource:The poetical works of Thomas Campbell/Battle of the Baltic@15858331#start=Of%20Nelson%20and%20the%20North%2C&end=Elsinore%21"
+copy = "wikisource:The poetical works of Thomas Campbell/Battle of the Baltic@15858331#start=Of%20Nelson%20and%20the%20North%2C&end=Of%20the%20brave%21%E2%80%94"
 witnesses = ["gutenberg:66619#first=Of%20Nelson%20and%20the%20North", "gutenberg:19221#first=Of%20Nelson%20and%20the%20North"]
 wikidata = "Q4872840"
 tier = "core"
@@ -523,7 +523,7 @@ pub_evidence = "by 1897: title page of the copy-text edition, https://en.wikisou
 [[poem]]
 poet = "alfred-tennyson"
 work_id = "alfred-tennyson/maud"
-copy = "wikisource:Maud, and other poems/Maud@13869154#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=2"
+copy = "wikisource:Maud, and other poems/Maud@13869154#start=Come%20into%20the%20garden%2C%20Maud%2C&end=And%20blossom%20in%20purple%20and%20red.&occurrence=1"
 witnesses = ["gutenberg:66619#first=Come%20into%20the%20garden%2C%20Maud%2C", "gutenberg:2620#first=Come%20into%20the%20garden%2C%20Maud%2C"]
 wikidata = "Q6792271"
 tier = "core"

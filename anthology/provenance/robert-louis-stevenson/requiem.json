@@ -1,0 +1,51 @@
+{
+ "poem": "robert-louis-stevenson/requiem",
+ "normalizer": "3",
+ "copy_text": {
+  "locator": "gutenberg:438#start=UNDER%20the%20wide%20and%20starry%20sky%2C&end=_And%20the%20hunter%20home%20from%20the%20hill_.&title=XXI%E2%80%94REQUIEM",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/4/3/438/438-0.txt",
+  "sha256": "1b9b1b7156266a111d099d1d14532fb50ab7e7bd1e7d5710d73d01e9f16ee97d",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-louis-stevenson/requiem.1.pg.txt",
+  "source": "pg:438",
+  "edition": "Robert Louis Stevenson, Underwoods, ninth edition (London, Chatto & Windus, 1898)",
+  "edition_year": 1898,
+  "edition_evidence": "PG #438 transcribed title page (lines copied): UNDERWOODS / BY / ROBERT LOUIS STEVENSON / NINTH EDITION / LONDON / CHATTO & WINDUS / 1898",
+  "family": "pg:438",
+  "proofread": "",
+  "title": "Requiem",
+  "title_source": "editor"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=Under%20the%20wide%20and%20starry%20sky&end=_And%20the%20hunter%20home%20from%20the%20hill._",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-louis-stevenson/requiem.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    8,
+    8
+   ],
+   "identical_lines": 5,
+   "accidental_lines": 3,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "basis": "collated",
+ "level": 1,
+ "level_reasons": [
+  "level 1: basis = \"collated\" (copy-text not from a known proofread source; agrees on every word with the independent transcription pg:66619)"
+ ]
+}

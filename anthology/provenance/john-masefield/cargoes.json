@@ -1,0 +1,30 @@
+{
+ "poem": "john-masefield/cargoes",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:61286#start=Quinquireme%20of%20Nineveh%20from%20distant%20Ophir&end=Firewood%2C%20iron-ware%2C%20and%20cheap%20tin%20trays.&title=CARGOES",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/1/2/8/61286/61286-0.txt",
+  "sha256": "597bf82bad168d888785bd4daa41c02a9e6f9934decba7ffdbb6d8e282a46f5c",
+  "retrieved": "2026-12-08",
+  "excerpt": "sources/excerpts/john-masefield/cargoes.1.pg.txt",
+  "source": "pg:61286",
+  "edition": "John Masefield, Selected Poems (1922)",
+  "edition_year": 1922,
+  "edition_evidence": "PG #61286 transcribed title page (lines copied): Selected Poems / [Illustration: 1922]",
+  "family": "pg:61286",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/61286-0.txt]')",
+  "title": "Cargoes",
+  "title_source": "source heading"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/American Libraries.) [credit in the superseded file old/61286-0.txt]')",
+  "not level 2: no independent witness"
+ ]
+}

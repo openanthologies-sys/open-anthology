@@ -51,10 +51,10 @@
      "witness": "bonnie",
      "copy_text": "As fair art thou, my bonie lass,",
      "witness_text": "As fair art thou, my bonnie lass,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
@@ -82,7 +82,7 @@
      "witness": "thou",
      "copy_text": "As fair art thou, my bonie lass,",
      "witness_text": "As fair thou art, my bonnie lass,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:thou,->",
@@ -92,7 +92,7 @@
      "witness": "",
      "copy_text": "As fair art thou, my bonie lass,",
      "witness_text": "",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "5:bonie->bonnie",
@@ -102,7 +102,7 @@
      "witness": "bonnie",
      "copy_text": "As fair art thou, my bonie lass,",
      "witness_text": "As fair thou art, my bonnie lass,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "16:Tho’->Though",
@@ -112,7 +112,7 @@
      "witness": "Though",
      "copy_text": "Tho’ it were ten thousand mile.",
      "witness_text": "Though it were ten thousand mile.",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -120,11 +120,96 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=O%20my%20Luve%E2%80%99s%20like%20a%20red%2C%20red%20rose&end=Tho%E2%80%99%20it%20were%20ten%20thousand%20mile.",
+   "difference": "5:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "As fair art thou, my bonie lass,",
+   "witness_text": "As fair art thou, my bonnie lass,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
+   "difference": "None:->thou",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "thou",
+   "copy_text": "As fair art thou, my bonie lass,",
+   "witness_text": "As fair thou art, my bonnie lass,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
+   "difference": "5:thou,->",
+   "category": "variant",
+   "copy": "thou,",
+   "witness_reading": "",
+   "copy_text": "As fair art thou, my bonie lass,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
+   "difference": "5:bonie->bonnie",
+   "category": "spelling",
+   "copy": "bonie",
+   "witness_reading": "bonnie",
+   "copy_text": "As fair art thou, my bonie lass,",
+   "witness_text": "As fair thou art, my bonnie lass,",
+   "proposal": "copy",
+   "reason": "spelling only: 'bonie' in the copy-text edition, 'bonnie' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/289",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%2C%20my%20luve%27s%20like%20a%20red%2C%20red%20rose&end=Though%20it%20were%20ten%20thousand%20mile.",
+   "difference": "16:Tho’->Though",
+   "category": "supported",
+   "copy": "Tho’",
+   "witness_reading": "Though",
+   "copy_text": "Tho’ it were ten thousand mile.",
+   "witness_text": "Though it were ten thousand mile.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619",
+   "scan": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FA+red%2C+red+Rose&oldid=14217104",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:66619"
  ]
 }

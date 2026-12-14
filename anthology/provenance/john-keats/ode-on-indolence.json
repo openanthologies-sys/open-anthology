@@ -1,0 +1,39 @@
+{
+ "poem": "john-keats/ode-on-indolence",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The complete poetical works and letters of John Keats/Ode on Indolence@12996780#start=One%20morn%20before%20me%20were%20three%20figures%20seen%2C&end=Into%20the%20clouds%2C%20and%20nevermore%20return%21",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=12996780&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "14c127f8252c194b5af6540504e2761e2bf8d5e6a367df960fcbdfd8cee01e39",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/john-keats/ode-on-indolence.1.ws.html",
+  "source": "ws:The complete poetical works and letters of John Keats, 1899.djvu",
+  "edition": "John Keats, The Complete Poetical Works and Letters of John Keats, ed. Horace Elisha Scudder (Boston and New York, Houghton Mifflin, 1899)",
+  "edition_year": 1899,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_complete_poetical_works_and_letters_of_John_Keats,_1899.djvu&oldid=15334428 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The complete poetical works and letters of John Keats, 1899.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Ode on Indolence",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The complete poetical works and letters of John Keats, 1899.djvu/172",
+   "Page:The complete poetical works and letters of John Keats, 1899.djvu/173"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+complete+poetical+works+and+letters+of+John+Keats%2FOde+on+Indolence&oldid=12996780"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

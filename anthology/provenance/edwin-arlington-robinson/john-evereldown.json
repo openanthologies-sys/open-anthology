@@ -1,0 +1,39 @@
+{
+ "poem": "edwin-arlington-robinson/john-evereldown",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Children of the Night (1921)/John Evereldown@11248664#start=%22Where%20are%20you%20going%20to-night%2C%20to-night%2C%E2%80%94&end=And%20that%27s%20why%20I%27m%20going%20to%20Tilbury%20Town.%22",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=11248664&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "8bfc4ed155bd09cfa6f9574f4d64a68cd9f830e0d07740067daf45e3404505ec",
+  "retrieved": "2026-12-14",
+  "excerpt": "sources/excerpts/edwin-arlington-robinson/john-evereldown.1.ws.html",
+  "source": "ws:The children of the night.djvu",
+  "edition": "Edwin Arlington Robinson, The Children of the Night (New York, Scribner's, 1921)",
+  "edition_year": 1921,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_children_of_the_night.djvu&oldid=13696796 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The children of the night.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "John Evereldown",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The children of the night.djvu/36",
+   "Page:The children of the night.djvu/37"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Children+of+the+Night+%281921%29%2FJohn+Evereldown&oldid=11248664"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

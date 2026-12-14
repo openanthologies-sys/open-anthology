@@ -1,0 +1,373 @@
+{
+ "poem": "robert-burns/mary-morison",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poetical Works of Robert Burns/Mary Morison@14718013#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14718013&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "da071eb61d1e7954a40c161f41c8171567958a9d35fc909acd6ad38de05d4ab3",
+  "retrieved": "2026-12-06",
+  "excerpt": "sources/excerpts/robert-burns/mary-morison.1.ws.html",
+  "source": "ws:The poetical works of Robert Burns.djvu",
+  "edition": "Robert Burns, The Poetical Works of Robert Burns, ed. Alexander Smith (New York, F. A. Stokes, 1887)",
+  "edition_year": 1887,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_poetical_works_of_Robert_Burns.djvu&oldid=16118249 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The poetical works of Robert Burns.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Mary Morison",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:The poetical works of Robert Burns.djvu/325"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poetical+Works+of+Robert+Burns%2FMary+Morison&oldid=14718013"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:66619#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%E2%80%99%20Mary%20Morison.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/6/6/6/1/66619/66619-0.txt",
+   "sha256": "c347e0466b477cb9031801071df80fe0f3cf08b4f3e44a643a58ce4443f2cf69",
+   "excerpt": "sources/excerpts/robert-burns/mary-morison.2.pg.txt",
+   "source": "pg:66619",
+   "edition": "The Oxford Book of English Verse 1250-1900, ed. Arthur Quiller-Couch (Clarendon Press; first edition 1900, impression of 1931)",
+   "family": "pg:66619 (OBEV, Clarendon impression)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 17,
+   "accidental_lines": 5,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "5:blithely->blythely",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "blithely",
+     "witness": "blythely",
+     "copy_text": "How blithely wad I bide the stoure,",
+     "witness_text": "How blythely wad I bide the stour",
+     "status": "accepted"
+    },
+    {
+     "key": "5:stoure,->stour",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "stoure,",
+     "witness": "stour",
+     "copy_text": "How blithely wad I bide the stoure,",
+     "witness_text": "How blythely wad I bide the stour",
+     "status": "accepted"
+    },
+    {
+     "key": "12:or->nor",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "or",
+     "witness": "nor",
+     "copy_text": "I sat, but neither heard or saw:",
+     "witness_text": "I sat, but neither heard nor saw:",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:19221#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/9/2/2/19221/19221-8.txt",
+   "sha256": "300c5120841e2d684afb571439ff3143138dfe9f7b0897288bfee1661b22febb",
+   "excerpt": "sources/excerpts/robert-burns/mary-morison.3.pg.txt",
+   "source": "pg:19221",
+   "edition": "The Golden Treasury, ed. Francis Turner Palgrave",
+   "family": "pg:19221 (Golden Treasury)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 13,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:blithely->blythely",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "blithely",
+     "witness": "blythely",
+     "copy_text": "How blithely wad I bide the stoure,",
+     "witness_text": "How blythely wad I bide the stoure,",
+     "status": "accepted"
+    },
+    {
+     "key": "12:or->nor",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "or",
+     "witness": "nor",
+     "copy_text": "I sat, but neither heard or saw:",
+     "witness_text": "I sat, but neither heard nor saw:",
+     "status": "drafted"
+    },
+    {
+     "key": "18:die?->dee?",
+     "copy_line": 18,
+     "witness_line": 18,
+     "copy": "die?",
+     "witness": "dee?",
+     "copy_text": "Wha for thy sake wad gladly die?",
+     "witness_text": "Wha for thy sake wad gladly dee?",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  },
+  {
+   "locator": "gutenberg:2620#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-burns/mary-morison.4.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    24,
+    24
+   ],
+   "identical_lines": 12,
+   "accidental_lines": 8,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "5:stoure,->stour",
+     "copy_line": 5,
+     "witness_line": 5,
+     "copy": "stoure,",
+     "witness": "stour",
+     "copy_text": "How blithely wad I bide the stoure,",
+     "witness_text": "How blithely wad I bide the stour",
+     "status": "accepted"
+    },
+    {
+     "key": "10:thro’->through",
+     "copy_line": 10,
+     "witness_line": 10,
+     "copy": "thro’",
+     "witness": "through",
+     "copy_text": "The dance gaed thro’ the lighted ha’,",
+     "witness_text": "The dance gaed through the lighted ha’,",
+     "status": "accepted"
+    },
+    {
+     "key": "12:or->nor",
+     "copy_line": 12,
+     "witness_line": 12,
+     "copy": "or",
+     "witness": "nor",
+     "copy_text": "I sat, but neither heard or saw:",
+     "witness_text": "I sat, but neither heard nor saw:",
+     "status": "drafted"
+    },
+    {
+     "key": "13:Tho’->Though",
+     "copy_line": 13,
+     "witness_line": 13,
+     "copy": "Tho’",
+     "witness": "Though",
+     "copy_text": "Tho’ this was fair, and that was braw,",
+     "witness_text": "Though this was fair, and that was braw,",
+     "status": "accepted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%E2%80%99%20Mary%20Morison.",
+   "difference": "5:blithely->blythely",
+   "category": "spelling",
+   "copy": "blithely",
+   "witness_reading": "blythely",
+   "copy_text": "How blithely wad I bide the stoure,",
+   "witness_text": "How blythely wad I bide the stour",
+   "proposal": "copy",
+   "reason": "spelling only: 'blithely' in the copy-text edition, 'blythely' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%E2%80%99%20Mary%20Morison.",
+   "difference": "5:stoure,->stour",
+   "category": "spelling",
+   "copy": "stoure,",
+   "witness_reading": "stour",
+   "copy_text": "How blithely wad I bide the stoure,",
+   "witness_text": "How blythely wad I bide the stour",
+   "proposal": "copy",
+   "reason": "spelling only: 'stoure,' in the copy-text edition, 'stour' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%E2%80%99%20Mary%20Morison.",
+   "difference": "12:or->nor",
+   "category": "check-scan",
+   "copy": "or",
+   "witness_reading": "nor",
+   "copy_text": "I sat, but neither heard or saw:",
+   "witness_text": "I sat, but neither heard nor saw:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "5:blithely->blythely",
+   "category": "spelling",
+   "copy": "blithely",
+   "witness_reading": "blythely",
+   "copy_text": "How blithely wad I bide the stoure,",
+   "witness_text": "How blythely wad I bide the stoure,",
+   "proposal": "copy",
+   "reason": "spelling only: 'blithely' in the copy-text edition, 'blythely' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "12:or->nor",
+   "category": "check-scan",
+   "copy": "or",
+   "witness_reading": "nor",
+   "copy_text": "I sat, but neither heard or saw:",
+   "witness_text": "I sat, but neither heard nor saw:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "18:die?->dee?",
+   "category": "supported",
+   "copy": "die?",
+   "witness_reading": "dee?",
+   "copy_text": "Wha for thy sake wad gladly die?",
+   "witness_text": "Wha for thy sake wad gladly dee?",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "5:stoure,->stour",
+   "category": "spelling",
+   "copy": "stoure,",
+   "witness_reading": "stour",
+   "copy_text": "How blithely wad I bide the stoure,",
+   "witness_text": "How blithely wad I bide the stour",
+   "proposal": "copy",
+   "reason": "spelling only: 'stoure,' in the copy-text edition, 'stour' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "10:thro’->through",
+   "category": "supported",
+   "copy": "thro’",
+   "witness_reading": "through",
+   "copy_text": "The dance gaed thro’ the lighted ha’,",
+   "witness_text": "The dance gaed through the lighted ha’,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "12:or->nor",
+   "category": "check-scan",
+   "copy": "or",
+   "witness_reading": "nor",
+   "copy_text": "I sat, but neither heard or saw:",
+   "witness_text": "I sat, but neither heard nor saw:",
+   "proposal": null,
+   "reason": "every independent witness reads otherwise here; compare the scan page: if the copy-text transcription is wrong, record an emendation with the scan as evidence",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20Mary%2C%20at%20thy%20window%20be%2C&end=The%20thought%20o%27%20Mary%20Morison.",
+   "difference": "13:Tho’->Though",
+   "category": "supported",
+   "copy": "Tho’",
+   "witness_reading": "Though",
+   "copy_text": "Tho’ this was fair, and that was braw,",
+   "witness_text": "Though this was fair, and that was braw,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AThe_poetical_works_of_Robert_Burns.djvu/325",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

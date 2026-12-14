@@ -104,9 +104,20 @@ class ProseNormalizerTests(unittest.TestCase):
         self.assertEqual(len(blocks[1].lines), 6)
 
     def test_normalization_changes_no_letters_of_kept_text(self):
+        # only the opening word's capitals are read in sentence case (the edition's "STUDIES serve")
         ex = fixture("bacon-of-studies.pg.txt")
         body = prose.normalize(ex, "pg-text")
-        self.assertEqual(prose.word_chars(ex), prose.word_chars(body))
+        self.assertEqual(prose.word_chars(ex).replace("STUDIESserve", "Studiesserve", 1), prose.word_chars(body))
+
+    def test_opening_capitals_and_superscripts(self):
+        more = " and so the sentence runs on, long enough to be a paragraph and not a heading.\n\nAnother paragraph follows here.\n"
+
+        def first(text):
+            return prose.normalize(text + more, "pg-text").split(" and so")[0]
+        self.assertEqual(first("THE chief advantage that would result"), "The chief advantage that would result")
+        # a speaker label in capitals is kept as printed (Hind Swaraj)
+        self.assertEqual(first("READER: Now you will have to explain"), "READER: Now you will have to explain")
+        self.assertEqual(first("In the 8{th} century, II{me} Partie"), "In the 8th century, IIme Partie")
 
     def test_sanity_catches_extraction_faults(self):
         ex = fixture("bacon-of-studies.pg.txt")

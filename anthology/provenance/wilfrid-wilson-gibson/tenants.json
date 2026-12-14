@@ -71,19 +71,38 @@
      "witness": "seemed,",
      "copy_text": "It stood, that over us there stole the dread",
      "witness_text": "It seemed, that over us there stole the dread",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   }
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:9546#start=Suddenly%2C%20out%20of%20dark%20and%20leafy%20ways%2C&end=Within%20its%20walls%2C%20were%20sleeping%20in%20our%20bed.",
+   "difference": "11:stood,->seemed,",
+   "category": "supported",
+   "copy": "stood,",
+   "witness_reading": "seemed,",
+   "copy_text": "It stood, that over us there stole the dread",
+   "witness_text": "It seemed, that over us there stole the dread",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:65807",
+   "scan": "https://en.wikisource.org/wiki/Page%3APoetry%2C_a_magazine_of_verse%2C_Volume_7_%28October_1915-March_1916%29.djvu/366",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
  "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "level 2: agrees with pg:65807"
+  "level 2: agrees with pg:65807, pg:9546"
  ]
 }

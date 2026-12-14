@@ -1,0 +1,146 @@
+{
+ "poem": "robert-browning/two-in-the-campagna",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Men and Women (Browning)/Volume 2/Two in the Campagna@14744953#start=1.&end=Of%20finite%20hearts%20that%20yearn.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14744953&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "e1d0f555bf84a2f0ead0cdfb18ae55db1bb0522605993277a040359922ab04ce",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-browning/two-in-the-campagna.1.ws.html",
+  "source": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "edition": "Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Men_and_Women,_Volume_2_-_Browning_(1855).djvu&oldid=14786355 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Two in the Campagna",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/213",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/214",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/215",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/216",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/217"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Men+and+Women+%28Browning%29%2FVolume+2%2FTwo+in+the+Campagna&oldid=14744953"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:2620#start=I%20wonder%20do%20you%20feel%20to-day&end=Of%20finite%20hearts%20that%20yearn.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/2/6/2/2620/2620-0.txt",
+   "sha256": "22010468aeee9c6583ad59fa48800b093ca15bae2e8938b13571bb9880de2004",
+   "excerpt": "sources/excerpts/robert-browning/two-in-the-campagna.2.pg.txt",
+   "source": "pg:2620",
+   "edition": "The Home Book of Verse, ed. Burton Egbert Stevenson, vol. 2",
+   "family": "pg:2619-2622 (Home Book of Verse)",
+   "independent": true,
+   "lines": [
+    60,
+    60
+   ],
+   "identical_lines": 42,
+   "accidental_lines": 15,
+   "stanza_breaks_differ": false,
+   "substantive": [
+    {
+     "key": "7:tantalised->tantalized",
+     "copy_line": 7,
+     "witness_line": 7,
+     "copy": "tantalised",
+     "witness": "tantalized",
+     "copy_text": "Has tantalised me many times,",
+     "witness_text": "Has tantalized me many times,",
+     "status": "accepted"
+    },
+    {
+     "key": "24:An->And",
+     "copy_line": 24,
+     "witness_line": 24,
+     "copy": "An",
+     "witness": "And",
+     "copy_text": "An everlasting wash of air—",
+     "witness_text": "And everlasting wash of air -",
+     "status": "drafted"
+    },
+    {
+     "key": "26:there,->here,",
+     "copy_line": 26,
+     "witness_line": 26,
+     "copy": "there,",
+     "witness": "here,",
+     "copy_text": "Such life there, through such lengths of hours,",
+     "witness_text": "Such life here, through such lengths of hours,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:2620#start=I%20wonder%20do%20you%20feel%20to-day&end=Of%20finite%20hearts%20that%20yearn.",
+   "difference": "7:tantalised->tantalized",
+   "category": "spelling",
+   "copy": "tantalised",
+   "witness_reading": "tantalized",
+   "copy_text": "Has tantalised me many times,",
+   "witness_text": "Has tantalized me many times,",
+   "proposal": "copy",
+   "reason": "spelling only: 'tantalised' in the copy-text edition, 'tantalized' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_2_-_Browning_%281855%29.djvu/213",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20wonder%20do%20you%20feel%20to-day&end=Of%20finite%20hearts%20that%20yearn.",
+   "difference": "24:An->And",
+   "category": "variant",
+   "copy": "An",
+   "witness_reading": "And",
+   "copy_text": "An everlasting wash of air—",
+   "witness_text": "And everlasting wash of air -",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_2_-_Browning_%281855%29.djvu/214",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=I%20wonder%20do%20you%20feel%20to-day&end=Of%20finite%20hearts%20that%20yearn.",
+   "difference": "26:there,->here,",
+   "category": "variant",
+   "copy": "there,",
+   "witness_reading": "here,",
+   "copy_text": "Such life there, through such lengths of hours,",
+   "witness_text": "Such life here, through such lengths of hours,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AMen_and_Women%2C_Volume_2_-_Browning_%281855%29.djvu/215",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}

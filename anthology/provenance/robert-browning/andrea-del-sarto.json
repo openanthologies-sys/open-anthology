@@ -1,0 +1,63 @@
+{
+ "poem": "robert-browning/andrea-del-sarto",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Men and Women (Browning)/Volume 2/Andrea Del Sarto, (called \"The Faultless Painter\")@14680275#start=But%20do%20not%20let%20us%20quarrel%20any%20more%2C&end=Again%20the%20Cousin%27s%20whistle%21%20Go%2C%20my%20Love.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=14680275&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "ac1f8b5bc39d48d85d86e0e7c4a08e5d55409ba0c52d0b27321bbea317e80521",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/robert-browning/andrea-del-sarto.1.ws.html",
+  "source": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "edition": "Robert Browning, Men and Women, vol. 2 (London, Chapman and Hall, 1855)",
+  "edition_year": 1855,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Men_and_Women,_Volume_2_-_Browning_(1855).djvu&oldid=14786355 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Men and Women, Volume 2 - Browning (1855).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Andrea Del Sarto, (called “The Faultless Painter”)",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/9",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/10",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/11",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/12",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/13",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/14",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/15",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/16",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/17",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/18",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/19",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/20",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/21",
+   "Page:Men and Women, Volume 2 - Browning (1855).djvu/22"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Men+and+Women+%28Browning%29%2FVolume+2%2FAndrea+Del+Sarto%2C+%28called+%22The+Faultless+Painter%22%29&oldid=14680275"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

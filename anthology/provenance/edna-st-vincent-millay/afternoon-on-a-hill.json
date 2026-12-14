@@ -1,0 +1,51 @@
+{
+ "poem": "edna-st-vincent-millay/afternoon-on-a-hill",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:59167#start=I%20will%20be%20the%20gladdest%20thing&end=And%20then%20start%20down.&title=_Afternoon%20on%20a%20Hill_",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/5/9/1/6/59167/59167-0.txt",
+  "sha256": "57f729dc620a2eebd7bc3c5da98b84079b5160703f204ca70731bb25f173ca76",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/edna-st-vincent-millay/afternoon-on-a-hill.1.pg.txt",
+  "source": "pg:59167",
+  "edition": "Poems by Edna St. Vincent Millay ❦ London Martin Secker 1923",
+  "edition_year": 1923,
+  "edition_evidence": "PG #59167 transcribed title page (lines copied): Poems _by_ / Edna St. Vincent Millay / ❦ / London / Martin Secker / 1923",
+  "family": "pg:59167",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "title": "Afternoon on a Hill",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:109#start=I%20will%20be%20the%20gladdest%20thing&end=And%20then%20start%20down%21&occurrence=2",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/1/0/109/109-0.txt",
+   "sha256": "303519d6b733a5902003cf83408f3ad6af97c0bd36f1081c439f512a9e9cbfce",
+   "excerpt": "sources/excerpts/edna-st-vincent-millay/afternoon-on-a-hill.2.pg.txt",
+   "source": "pg:109",
+   "edition": "",
+   "family": "pg:109",
+   "independent": true,
+   "lines": [
+    12,
+    12
+   ],
+   "identical_lines": 11,
+   "accidental_lines": 1,
+   "stanza_breaks_differ": false,
+   "substantive": [],
+   "agrees": true
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 2,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Charlie Howard, and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made')",
+  "level 2: agrees with pg:109"
+ ]
+}

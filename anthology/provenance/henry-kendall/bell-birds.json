@@ -1,0 +1,39 @@
+{
+ "poem": "henry-kendall/bell-birds",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:The Poems of Henry Kendall/Bell-Birds@9529234#start=By%20channels%20of%20coolness%20the%20echoes%20are%20calling%2C&end=With%20glimpses%20of%20creeks%20and%20a%20vision%20of%20mosses.&title=BELL-BIRDS",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=9529234&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "93efd6e298a7658ac30c6191201bf82880182b05dc3ce1cf9843d9e50260f7a8",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/henry-kendall/bell-birds.1.ws.html",
+  "source": "ws:The Poems of Henry Kendall (1920).djvu",
+  "edition": "Thomas Henry Kendall, The Poems of Henry Kendall (Sydney, Angus & Robertson Ltd., 1920)",
+  "edition_year": 1920,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:The_Poems_of_Henry_Kendall_(1920).djvu&oldid=15756077 (Index page fields; scan of the title page linked there)",
+  "family": "ws:The Poems of Henry Kendall (1920).djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "Bell-birds",
+  "title_source": "source heading",
+  "page_qualities": [
+   3,
+   3
+  ],
+  "scan_pages": [
+   "Page:The Poems of Henry Kendall (1920).djvu/118",
+   "Page:The Poems of Henry Kendall (1920).djvu/119"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=The+Poems+of+Henry+Kendall%2FBell-Birds&oldid=9529234"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -53,7 +53,7 @@
      "witness": "doun",
      "copy_text": "And waly waly down the brae,",
      "witness_text": "And waly, waly, doun the brae,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "5:leant->lean’d",
@@ -63,7 +63,7 @@
      "witness": "lean’d",
      "copy_text": "I leant my back unto an aik,",
      "witness_text": "I lean’d my back unto an aik,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:thought->thocht",
@@ -73,7 +73,7 @@
      "witness": "thocht",
      "copy_text": "I thought it was a trusty tree;",
      "witness_text": "I thocht it was a trustie tree;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "6:trusty->trustie",
@@ -83,7 +83,7 @@
      "witness": "trustie",
      "copy_text": "I thought it was a trusty tree;",
      "witness_text": "I thocht it was a trustie tree;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "8:lichtly->lichtlie",
@@ -93,7 +93,7 @@
      "witness": "lichtlie",
      "copy_text": "Sae my true Love did lichtly me.",
      "witness_text": "Sae my true love did lichtlie me.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "9:but->gin",
@@ -103,7 +103,7 @@
      "witness": "gin",
      "copy_text": "O waly waly, but love be bonny",
      "witness_text": "O waly, waly, gin love be bonnie",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "9:bonny->bonnie",
@@ -113,7 +113,7 @@
      "witness": "bonnie",
      "copy_text": "O waly waly, but love be bonny",
      "witness_text": "O waly, waly, gin love be bonnie",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "13:head?->heid,",
@@ -123,7 +123,7 @@
      "witness": "heid,",
      "copy_text": "O wherefore should I busk my head?",
      "witness_text": "O wherefore should I busk my heid,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "17:Arthur-seat sail->Arthur’s Seat sall",
@@ -133,7 +133,7 @@
      "witness": "Arthur’s Seat sall",
      "copy_text": "Now Arthur-seat sail be my bed;",
      "witness_text": "Now Arthur’s Seat sall be my bed,",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "18:shall->sall",
@@ -143,7 +143,7 @@
      "witness": "sall",
      "copy_text": "The sheets shall ne’er be prest by me:",
      "witness_text": "The sheets sall ne’er be ’filed by me;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "18:prest->’filed",
@@ -153,7 +153,7 @@
      "witness": "’filed",
      "copy_text": "The sheets shall ne’er be prest by me:",
      "witness_text": "The sheets sall ne’er be ’filed by me;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "19:sail->sall",
@@ -163,7 +163,7 @@
      "witness": "sall",
      "copy_text": "Saint Anton’s well sail be my drink,",
      "witness_text": "Saint Anton’s well sall be my drink;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "29:came->cam",
@@ -173,7 +173,7 @@
      "witness": "cam",
      "copy_text": "When we came in by Glasgow town",
      "witness_text": "When we cam in by Glasgow toun,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "29:town->toun,",
@@ -183,7 +183,7 @@
      "witness": "toun,",
      "copy_text": "When we came in by Glasgow town",
      "witness_text": "When we cam in by Glasgow toun,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "30:sight->sicht",
@@ -193,7 +193,7 @@
      "witness": "sicht",
      "copy_text": "We were a comely sight to see;",
      "witness_text": "We were a comely sicht to see;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "32:mysell->mysel",
@@ -203,7 +203,7 @@
      "witness": "mysel",
      "copy_text": "And I mysell in cramasie.",
      "witness_text": "And I mysel in cramasie.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "35:lockt->lock’d",
@@ -213,7 +213,7 @@
      "witness": "lock’d",
      "copy_text": "I had lockt my heart in a case of gowd",
      "witness_text": "I had lock’d my heart in a case o’ gowd.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "35:of->o’",
@@ -223,7 +223,7 @@
      "witness": "o’",
      "copy_text": "I had lockt my heart in a case of gowd",
      "witness_text": "I had lock’d my heart in a case o’ gowd.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "36:with->wi’",
@@ -233,7 +233,7 @@
      "witness": "wi’",
      "copy_text": "And pinn’d it with a siller pin.",
      "witness_text": "And pinn’d it wi’ a siller pin.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "39:mysell->mysel",
@@ -243,7 +243,7 @@
      "witness": "mysel",
      "copy_text": "And I mysell were dead and gane,",
      "witness_text": "And I mysel were dead and gane,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -274,7 +274,7 @@
      "witness": "sall",
      "copy_text": "Now Arthur-seat sail be my bed;",
      "witness_text": "Now Arthur-seat sall be my bed;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "18:shall->sall",
@@ -284,7 +284,7 @@
      "witness": "sall",
      "copy_text": "The sheets shall ne’er be prest by me:",
      "witness_text": "The sheets sall ne’er be prest by me:",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "19:sail->sall",
@@ -294,7 +294,7 @@
      "witness": "sall",
      "copy_text": "Saint Anton’s well sail be my drink,",
      "witness_text": "Saint Anton’s well sall be my drink,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "36:with->wi’",
@@ -304,10 +304,10 @@
      "witness": "wi’",
      "copy_text": "And pinn’d it with a siller pin.",
      "witness_text": "And pinn’d it wi’ a siller pin.",
-     "status": "open"
+     "status": "accepted"
     }
    ],
-   "agrees": false
+   "agrees": true
   },
   {
    "locator": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
@@ -335,7 +335,7 @@
      "witness": "leaned",
      "copy_text": "I leant my back unto an aik,",
      "witness_text": "I leaned my back unto an aik,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "10:time->",
@@ -345,7 +345,7 @@
      "witness": "",
      "copy_text": "A little time while it is new;",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "None:->when",
@@ -355,7 +355,7 @@
      "witness": "when",
      "copy_text": "A little time while it is new;",
      "witness_text": "A little while when it is new;",
-     "status": "open"
+     "status": "drafted"
     },
     {
      "key": "17:sail->sall",
@@ -365,7 +365,7 @@
      "witness": "sall",
      "copy_text": "Now Arthur-seat sail be my bed;",
      "witness_text": "Now Arthur-seat sall be my bed;",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "19:sail->sall",
@@ -375,7 +375,7 @@
      "witness": "sall",
      "copy_text": "Saint Anton’s well sail be my drink,",
      "witness_text": "Saint Anton’s well sall be my drink,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "21:Marti’mas->Martinmas",
@@ -385,7 +385,7 @@
      "witness": "Martinmas",
      "copy_text": "Marti’mas wind, when wilt thou blaw",
      "witness_text": "Martinmas wind, when wilt thou blaw",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "29:came->cam",
@@ -395,7 +395,7 @@
      "witness": "cam",
      "copy_text": "When we came in by Glasgow town",
      "witness_text": "When we cam in by Glasgow town",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "31:the->",
@@ -405,7 +405,7 @@
      "witness": "",
      "copy_text": "My Love was clad in the black velvét,",
      "witness_text": "",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "32:mysell->mysel",
@@ -415,7 +415,7 @@
      "witness": "mysel",
      "copy_text": "And I mysell in cramasie.",
      "witness_text": "And I mysel in cramasie.",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "35:lockt->locked",
@@ -425,7 +425,7 @@
      "witness": "locked",
      "copy_text": "I had lockt my heart in a case of gowd",
      "witness_text": "I had locked my heart in a case of gowd",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "38:set->sat",
@@ -435,7 +435,7 @@
      "witness": "sat",
      "copy_text": "And set upon the nurse’s knee,",
      "witness_text": "And sat upon the nurse’s knee,",
-     "status": "open"
+     "status": "accepted"
     },
     {
      "key": "39:mysell->mysel",
@@ -445,7 +445,7 @@
      "witness": "mysel",
      "copy_text": "And I mysell were dead and gane,",
      "witness_text": "And I mysel were dead and gane,",
-     "status": "open"
+     "status": "accepted"
     }
    ],
    "agrees": false
@@ -453,11 +453,654 @@
  ],
  "failed_witnesses": [],
  "emendations": [],
- "adjudications": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "2:down->doun",
+   "category": "supported",
+   "copy": "down",
+   "witness_reading": "doun",
+   "copy_text": "And waly waly down the brae,",
+   "witness_text": "And waly, waly, doun the brae,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "5:leant->lean’d",
+   "category": "supported",
+   "copy": "leant",
+   "witness_reading": "lean’d",
+   "copy_text": "I leant my back unto an aik,",
+   "witness_text": "I lean’d my back unto an aik,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "6:thought->thocht",
+   "category": "supported",
+   "copy": "thought",
+   "witness_reading": "thocht",
+   "copy_text": "I thought it was a trusty tree;",
+   "witness_text": "I thocht it was a trustie tree;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "6:trusty->trustie",
+   "category": "supported",
+   "copy": "trusty",
+   "witness_reading": "trustie",
+   "copy_text": "I thought it was a trusty tree;",
+   "witness_text": "I thocht it was a trustie tree;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "8:lichtly->lichtlie",
+   "category": "supported",
+   "copy": "lichtly",
+   "witness_reading": "lichtlie",
+   "copy_text": "Sae my true Love did lichtly me.",
+   "witness_text": "Sae my true love did lichtlie me.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "9:but->gin",
+   "category": "supported",
+   "copy": "but",
+   "witness_reading": "gin",
+   "copy_text": "O waly waly, but love be bonny",
+   "witness_text": "O waly, waly, gin love be bonnie",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "9:bonny->bonnie",
+   "category": "supported",
+   "copy": "bonny",
+   "witness_reading": "bonnie",
+   "copy_text": "O waly waly, but love be bonny",
+   "witness_text": "O waly, waly, gin love be bonnie",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "13:head?->heid,",
+   "category": "supported",
+   "copy": "head?",
+   "witness_reading": "heid,",
+   "copy_text": "O wherefore should I busk my head?",
+   "witness_text": "O wherefore should I busk my heid,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "17:Arthur-seat sail->Arthur’s Seat sall",
+   "category": "variant",
+   "copy": "Arthur-seat sail",
+   "witness_reading": "Arthur’s Seat sall",
+   "copy_text": "Now Arthur-seat sail be my bed;",
+   "witness_text": "Now Arthur’s Seat sall be my bed,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "18:shall->sall",
+   "category": "supported",
+   "copy": "shall",
+   "witness_reading": "sall",
+   "copy_text": "The sheets shall ne’er be prest by me:",
+   "witness_text": "The sheets sall ne’er be ’filed by me;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "18:prest->’filed",
+   "category": "supported",
+   "copy": "prest",
+   "witness_reading": "’filed",
+   "copy_text": "The sheets shall ne’er be prest by me:",
+   "witness_text": "The sheets sall ne’er be ’filed by me;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "19:sail->sall",
+   "category": "spelling",
+   "copy": "sail",
+   "witness_reading": "sall",
+   "copy_text": "Saint Anton’s well sail be my drink,",
+   "witness_text": "Saint Anton’s well sall be my drink;",
+   "proposal": "copy",
+   "reason": "spelling only: 'sail' in the copy-text edition, 'sall' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "29:came->cam",
+   "category": "supported",
+   "copy": "came",
+   "witness_reading": "cam",
+   "copy_text": "When we came in by Glasgow town",
+   "witness_text": "When we cam in by Glasgow toun,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "29:town->toun,",
+   "category": "supported",
+   "copy": "town",
+   "witness_reading": "toun,",
+   "copy_text": "When we came in by Glasgow town",
+   "witness_text": "When we cam in by Glasgow toun,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "30:sight->sicht",
+   "category": "supported",
+   "copy": "sight",
+   "witness_reading": "sicht",
+   "copy_text": "We were a comely sight to see;",
+   "witness_text": "We were a comely sicht to see;",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221, gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "32:mysell->mysel",
+   "category": "supported",
+   "copy": "mysell",
+   "witness_reading": "mysel",
+   "copy_text": "And I mysell in cramasie.",
+   "witness_text": "And I mysel in cramasie.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "35:lockt->lock’d",
+   "category": "supported",
+   "copy": "lockt",
+   "witness_reading": "lock’d",
+   "copy_text": "I had lockt my heart in a case of gowd",
+   "witness_text": "I had lock’d my heart in a case o’ gowd.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "35:of->o’",
+   "category": "supported",
+   "copy": "of",
+   "witness_reading": "o’",
+   "copy_text": "I had lockt my heart in a case of gowd",
+   "witness_text": "I had lock’d my heart in a case o’ gowd.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "36:with->wi’",
+   "category": "supported",
+   "copy": "with",
+   "witness_reading": "wi’",
+   "copy_text": "And pinn’d it with a siller pin.",
+   "witness_text": "And pinn’d it wi’ a siller pin.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:66619#start=O%20waly%2C%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "39:mysell->mysel",
+   "category": "supported",
+   "copy": "mysell",
+   "witness_reading": "mysel",
+   "copy_text": "And I mysell were dead and gane,",
+   "witness_text": "And I mysel were dead and gane,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20waly%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "17:sail->sall",
+   "category": "spelling",
+   "copy": "sail",
+   "witness_reading": "sall",
+   "copy_text": "Now Arthur-seat sail be my bed;",
+   "witness_text": "Now Arthur-seat sall be my bed;",
+   "proposal": "copy",
+   "reason": "spelling only: 'sail' in the copy-text edition, 'sall' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20waly%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "18:shall->sall",
+   "category": "supported",
+   "copy": "shall",
+   "witness_reading": "sall",
+   "copy_text": "The sheets shall ne’er be prest by me:",
+   "witness_text": "The sheets sall ne’er be prest by me:",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20waly%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "19:sail->sall",
+   "category": "spelling",
+   "copy": "sail",
+   "witness_reading": "sall",
+   "copy_text": "Saint Anton’s well sail be my drink,",
+   "witness_text": "Saint Anton’s well sall be my drink,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sail' in the copy-text edition, 'sall' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:19221#start=O%20waly%20waly%2C%20up%20the%20bank%2C&end=And%20the%20green%20grass%20growing%20over%20me%21",
+   "difference": "36:with->wi’",
+   "category": "supported",
+   "copy": "with",
+   "witness_reading": "wi’",
+   "copy_text": "And pinn’d it with a siller pin.",
+   "witness_text": "And pinn’d it wi’ a siller pin.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:2620",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "5:leant->leaned",
+   "category": "supported",
+   "copy": "leant",
+   "witness_reading": "leaned",
+   "copy_text": "I leant my back unto an aik,",
+   "witness_text": "I leaned my back unto an aik,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/101",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "10:time->",
+   "category": "supported",
+   "copy": "time",
+   "witness_reading": "",
+   "copy_text": "A little time while it is new;",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "None:->when",
+   "category": "variant",
+   "copy": "",
+   "witness_reading": "when",
+   "copy_text": "A little time while it is new;",
+   "witness_text": "A little while when it is new;",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows The Golden Treasury of English Songs and Lyrics, ed. Francis Turner Palgrave (Cambridge, MacMillan & Co., Ltd., 1861)",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "17:sail->sall",
+   "category": "spelling",
+   "copy": "sail",
+   "witness_reading": "sall",
+   "copy_text": "Now Arthur-seat sail be my bed;",
+   "witness_text": "Now Arthur-seat sall be my bed;",
+   "proposal": "copy",
+   "reason": "spelling only: 'sail' in the copy-text edition, 'sall' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "19:sail->sall",
+   "category": "spelling",
+   "copy": "sail",
+   "witness_reading": "sall",
+   "copy_text": "Saint Anton’s well sail be my drink,",
+   "witness_text": "Saint Anton’s well sall be my drink,",
+   "proposal": "copy",
+   "reason": "spelling only: 'sail' in the copy-text edition, 'sall' in the witness",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "same-word-spelling",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "21:Marti’mas->Martinmas",
+   "category": "supported",
+   "copy": "Marti’mas",
+   "witness_reading": "Martinmas",
+   "copy_text": "Marti’mas wind, when wilt thou blaw",
+   "witness_text": "Martinmas wind, when wilt thou blaw",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "29:came->cam",
+   "category": "supported",
+   "copy": "came",
+   "witness_reading": "cam",
+   "copy_text": "When we came in by Glasgow town",
+   "witness_text": "When we cam in by Glasgow town",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "31:the->",
+   "category": "supported",
+   "copy": "the",
+   "witness_reading": "",
+   "copy_text": "My Love was clad in the black velvét,",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "32:mysell->mysel",
+   "category": "supported",
+   "copy": "mysell",
+   "witness_reading": "mysel",
+   "copy_text": "And I mysell in cramasie.",
+   "witness_text": "And I mysel in cramasie.",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "35:lockt->locked",
+   "category": "supported",
+   "copy": "lockt",
+   "witness_reading": "locked",
+   "copy_text": "I had lockt my heart in a case of gowd",
+   "witness_text": "I had locked my heart in a case of gowd",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "38:set->sat",
+   "category": "supported",
+   "copy": "set",
+   "witness_reading": "sat",
+   "copy_text": "And set upon the nurse’s knee,",
+   "witness_text": "And sat upon the nurse’s knee,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:66619, gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  },
+  {
+   "witness": "gutenberg:2620#start=O%20waly%20waly%20up%20the%20bank%2C&end=Unknown",
+   "difference": "39:mysell->mysel",
+   "category": "supported",
+   "copy": "mysell",
+   "witness_reading": "mysel",
+   "copy_text": "And I mysell were dead and gane,",
+   "witness_text": "And I mysel were dead and gane,",
+   "proposal": "copy",
+   "reason": "the copy-text reading is also the reading of gutenberg:19221",
+   "scan": "https://en.wikisource.org/wiki/Page%3AGolden_Treasury_of_English_Songs_and_Lyrics.djvu/102",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": true,
+   "accepted_by": "rule",
+   "rule": "independent-witness-agrees",
+   "accepted_on": "2026-12-14"
+  }
+ ],
  "scan_checks": [],
- "level": 1,
+ "level": 2,
  "level_reasons": [
   "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
-  "not level 2: independent witness has unresolved substantive differences"
+  "level 2: agrees with pg:19221"
  ]
 }

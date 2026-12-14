@@ -1,0 +1,37 @@
+{
+ "poem": "gerard-manley-hopkins/no-worst-there-is-none-pitched-past-pitch",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "wikisource:Poems of Gerard Manley Hopkins/No worst, there is none. Pitched past pitch of grief@6593214#start=No%20worst%2C%20there%20is%20none.%20Pitched%20past%20pitch%20of%20grief%2C&end=Life%20death%20does%20end%20and%20each%20day%20dies%20with%20sleep.",
+  "format": "ws-html",
+  "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&formatversion=2&oldid=6593214&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates",
+  "sha256": "85317954c65cb9dc29bff8776e8b33206bfe76d53f15f968481186894f4ec4b6",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/gerard-manley-hopkins/no-worst-there-is-none-pitched-past-pitch.1.ws.html",
+  "source": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "edition": "Gerard Manley Hopkins, Poems of Gerard Manley Hopkins (London, Humphrey Milford, 1918)",
+  "edition_year": 1918,
+  "edition_evidence": "https://en.wikisource.org/w/index.php?title=Index:Poems_of_Gerard_Manley_Hopkins,_1918.djvu&oldid=11211376 (Index page fields; scan of the title page linked there)",
+  "family": "ws:Poems of Gerard Manley Hopkins, 1918.djvu",
+  "proofread": "Wikisource scan-backed text, page quality 3 (min over pages)",
+  "title": "No worst, there is none. Pitched past pitch of grief",
+  "title_source": "source heading",
+  "page_qualities": [
+   3
+  ],
+  "scan_pages": [
+   "Page:Poems of Gerard Manley Hopkins, 1918.djvu/79"
+  ],
+  "page_url": "https://en.wikisource.org/w/index.php?title=Poems+of+Gerard+Manley+Hopkins%2FNo+worst%2C+there+is+none.+Pitched+past+pitch+of+grief&oldid=6593214"
+ },
+ "witnesses": [],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Wikisource scan-backed text, page quality 3 (min over pages)",
+  "not level 2: no independent witness"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "poem": "d-h-lawrence/snake",
+ "normalizer": "2",
+ "copy_text": {
+  "locator": "gutenberg:60337#start=A%20snake%20came%20to%20my%20water-trough&title=SNAKE&end=A%20pettiness.",
+  "format": "pg-text",
+  "url": "https://gutenberg.pglaf.org/6/0/3/3/60337/60337-0.txt",
+  "sha256": "32a08b362718ac78709fd25913675fd0d869ceb43ff097980302e3165d6a5b0a",
+  "retrieved": "2026-12-13",
+  "excerpt": "sources/excerpts/d-h-lawrence/snake.1.pg.txt",
+  "source": "pg:60337",
+  "edition": "D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+  "edition_year": 1923,
+  "edition_evidence": "PG #60337 transcribed title page (lines copied): BIRDS, BEASTS AND / FLOWERS / _By the same Author_ / The Lost Girl / Women in Love / Aaron’s Rod / The Ladybird / Kangaroo / Sea and Sardinia / New Poems",
+  "family": "pg:60337",
+  "proofread": "Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/60337-0.txt]')",
+  "title": "Snake",
+  "title_source": "source heading"
+ },
+ "witnesses": [
+  {
+   "locator": "gutenberg:9640#start=A%20snake%20came%20to%20my%20water-trough&end=A%20pettiness.",
+   "format": "pg-text",
+   "url": "https://gutenberg.pglaf.org/9/6/4/9640/9640-8.txt",
+   "sha256": "c4093fd32cbeef0ee11c0294d49e3dc72d8f5a691274429cf356221a01e89b0d",
+   "excerpt": "sources/excerpts/d-h-lawrence/snake.2.pg.txt",
+   "source": "pg:9640",
+   "edition": "Georgian poetry, 1920-22, ed. Edward Howard Marsh (1922)",
+   "family": "pg:9640",
+   "independent": true,
+   "lines": [
+    78,
+    81
+   ],
+   "identical_lines": 65,
+   "accidental_lines": 9,
+   "stanza_breaks_differ": true,
+   "substantive": [
+    {
+     "key": "17:second comer,->second-comer,",
+     "copy_line": 17,
+     "witness_line": 17,
+     "copy": "second comer,",
+     "witness": "second-comer,",
+     "copy_text": "And I, like a second comer, waiting.",
+     "witness_text": "And I, like a second-comer, waiting.",
+     "status": "drafted"
+    },
+    {
+     "key": "35:so->",
+     "copy_line": 35,
+     "witness_line": null,
+     "copy": "so",
+     "witness": "",
+     "copy_text": "Was it humility, to feel so honoured?",
+     "witness_text": "",
+     "status": "drafted"
+    },
+    {
+     "key": "45:dickered->flickered",
+     "copy_line": 45,
+     "witness_line": 47,
+     "copy": "dickered",
+     "witness": "flickered",
+     "copy_text": "And dickered his tongue like a forked night on the air, so black,",
+     "witness_text": "And flickered his tongue like a forked night on the air, so black,",
+     "status": "drafted"
+    },
+    {
+     "key": "53:farther,->further,",
+     "copy_line": 53,
+     "witness_line": 56,
+     "copy": "farther,",
+     "witness": "further,",
+     "copy_text": "And as he slowly drew up, snake-easing his shoulders, and entered farther,",
+     "witness_text": "further,",
+     "status": "drafted"
+    }
+   ],
+   "agrees": false
+  }
+ ],
+ "failed_witnesses": [],
+ "emendations": [],
+ "adjudications": [
+  {
+   "witness": "gutenberg:9640#start=A%20snake%20came%20to%20my%20water-trough&end=A%20pettiness.",
+   "difference": "17:second comer,->second-comer,",
+   "category": "variant",
+   "copy": "second comer,",
+   "witness_reading": "second-comer,",
+   "copy_text": "And I, like a second comer, waiting.",
+   "witness_text": "And I, like a second-comer, waiting.",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9640#start=A%20snake%20came%20to%20my%20water-trough&end=A%20pettiness.",
+   "difference": "35:so->",
+   "category": "variant",
+   "copy": "so",
+   "witness_reading": "",
+   "copy_text": "Was it humility, to feel so honoured?",
+   "witness_text": "",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9640#start=A%20snake%20came%20to%20my%20water-trough&end=A%20pettiness.",
+   "difference": "45:dickered->flickered",
+   "category": "variant",
+   "copy": "dickered",
+   "witness_reading": "flickered",
+   "copy_text": "And dickered his tongue like a forked night on the air, so black,",
+   "witness_text": "And flickered his tongue like a forked night on the air, so black,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  },
+  {
+   "witness": "gutenberg:9640#start=A%20snake%20came%20to%20my%20water-trough&end=A%20pettiness.",
+   "difference": "53:farther,->further,",
+   "category": "variant",
+   "copy": "farther,",
+   "witness_reading": "further,",
+   "copy_text": "And as he slowly drew up, snake-easing his shoulders, and entered farther,",
+   "witness_text": "further,",
+   "proposal": "copy",
+   "reason": "the witness's own reading; the copy-text follows D. H. Lawrence, Birds, Beasts and Flowers Poems by D. H. Lawrence (1923)",
+   "scan": "",
+   "drafted_by": "Claude (agent draft)",
+   "drafted": "2026-12-14",
+   "accepted": false
+  }
+ ],
+ "scan_checks": [],
+ "level": 1,
+ "level_reasons": [
+  "level 1: Distributed Proofreaders (PG file credits: 'Produced by Tim Lindell, Chuck Greif and the Online Distributed Proofreading Team at http://www.pgdp.net (This file was produced from images generously made available by The Internet Archive/Canadian Libraries) [credit in the superseded file old/60337-0.txt]')",
+  "not level 2: independent witness has unresolved substantive differences"
+ ]
+}
