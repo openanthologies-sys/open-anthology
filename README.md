@@ -17,7 +17,6 @@ records where it came from and how far it has been checked.
 |---|---|---|
 | Poetry, 500 poems | [500 poems, 228 poets](dist/open-anthology-500-us.epub) | [500 poems, 199 poets](dist/open-anthology-500-life70.epub) |
 | Poetry, full | [1053 poems, 229 poets](dist/open-anthology-us.epub) | [913 poems, 199 poets](dist/open-anthology-life70.epub) |
-| Poetry, core (about 100 poems) | [101 poems](dist/open-anthology-core-us.epub) | [93 poems](dist/open-anthology-core-life70.epub) |
 | One Hundred Essays | [106 works, 102 authors](dist/one-hundred-essays-us.epub) | not built |
 
 - **United States edition:** works that are in the public domain in the United States (published
